@@ -345,7 +345,7 @@ def suggest(prefix):
         if len(found) >= 8:
             break
     for item in found:
-        item['gloss'] = ' ｜ '.join(part.strip() for part in item['gloss'].splitlines() if part.strip())[:48]
+        item['gloss'] = ' ｜ '.join(part.strip().replace('【常用】', '') for part in item['gloss'].splitlines() if part.strip())[:48]
     return found
 
 

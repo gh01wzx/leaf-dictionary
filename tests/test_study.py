@@ -343,7 +343,10 @@ class StudyTests(helpers.TempData, unittest.TestCase):
             lines = text.split('\n')
             self.assertTrue(1 <= len(lines) <= 4, word)
             for line in lines:
-                self.assertRegex(line, '^' + pos + '：\\S', word)
+                self.assertRegex(line, '^(【常用】)?' + pos + '：\\S', word)
+            common = [line.startswith('【常用】') for line in lines]
+            self.assertTrue(common[0], f'{word}: the first sense is the most common one')
+            self.assertEqual(common, sorted(common, reverse=True), f'{word}: common senses come first')
 
     def test_goal_settings_keep_minimum_at_or_below_goal(self):
         self.assertEqual((app.get_settings()['daily_goal'], app.get_settings()['daily_minimum']), (30, 8))

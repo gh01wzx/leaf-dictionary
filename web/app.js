@@ -3,7 +3,16 @@ const $ = selector => document.querySelector(selector);
 const $$ = selector => [...document.querySelectorAll(selector)];
 const escapeHTML = value => String(value ?? '').replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 // Core definitions put each sense on its own line; compact lists show them on one line.
-const oneLine = value => String(value ?? '').split(/\n+/).map(part => part.trim()).filter(Boolean).join(' ｜ ');
+// A line starting with 【常用】 is a common sense; it is listed first and shown with a tag.
+const COMMON_MARK = '【常用】';
+const oneLine = value => String(value ?? '').split(/\n+/).map(part => part.trim().replace(COMMON_MARK, '')).filter(Boolean).join(' ｜ ');
+function senseLinesHTML(value) {
+  const lines = String(value ?? '').split(/\n+/).map(part => part.trim()).filter(Boolean);
+  if (!lines.some(line => line.startsWith(COMMON_MARK))) return escapeHTML(value);
+  return lines.map(line => line.startsWith(COMMON_MARK)
+    ? `<span class="sense-line common"><span class="common-tag">常用</span>${escapeHTML(line.slice(COMMON_MARK.length))}</span>`
+    : `<span class="sense-line">${escapeHTML(line)}</span>`).join('');
+}
 const icons = {
   leaf:'<path d="M5 19c0-8 5-14 15-14 0 10-6 15-14 15"/><path d="M5 19c3-4 6-7 10-9"/>',
   search:'<circle cx="10.5" cy="10.5" r="6.5"/><path d="m16 16 4.5 4.5"/>',
@@ -383,7 +392,7 @@ function senseHTML(sense, hideDefinition = false) {
   return `<div class="sense"><div class="sense-head"><span class="pos">${escapeHTML(sense.pos_label)}</span><strong>${escapeHTML(sense.gloss)}</strong>${sense.section_label ? `<small class="muted">${escapeHTML(sense.section_label)}</small>` : ''}</div>${hideDefinition ? '' : `<p>${escapeHTML(sense.definition)}</p>`}${sense.verified_usage && sense.usage ? `<p class="usage">${escapeHTML(sense.usage)}</p>` : ''}${example ? `<div class="example"><p lang="en">${escapeHTML(example.text)}</p><p>${escapeHTML(example.translation)}</p></div>` : ''}</div>`;
 }
 function coreHTML(meaning, scope) {
-  return `<section class="core"><div class="core-head"><span class="label">${escapeHTML(meaning.core_label || '核心释义')}${meaning.custom_definition ? '<span class="pill accent tiny">我的释义</span>' : ''}</span><button class="link-button" data-edit-definition="${scope}">${icon('edit')}用自己的话改写</button></div><p class="core-text">${escapeHTML(meaning.core_meaning)}</p></section>`;
+  return `<section class="core"><div class="core-head"><span class="label">${escapeHTML(meaning.core_label || '核心释义')}${meaning.custom_definition ? '<span class="pill accent tiny">我的释义</span>' : ''}</span><button class="link-button" data-edit-definition="${scope}">${icon('edit')}用自己的话改写</button></div><p class="core-text">${senseLinesHTML(meaning.core_meaning)}</p></section>`;
 }
 function explanationHTML(meaning, hasContext, scope, word, includeCore = true) {
   const parts = includeCore ? [coreHTML(meaning, scope)] : [];
@@ -574,7 +583,7 @@ function renderReviewCard(card) {
       inputPlaced = true;
       return `<input class="cloze-input" id="cloze-input" autocomplete="off" spellcheck="false" autocapitalize="off" aria-label="填入单词" size="${Math.max(5, s.text.length + 2)}">`;
     }).join('');
-    prompt = `<p class="cloze-meaning"><span class="label">意思</span><span>${escapeHTML(cloze.hint)}</span></p>
+    prompt = `<p class="cloze-meaning"><span class="label">意思</span><span>${senseLinesHTML(cloze.hint)}</span></p>
       <p class="cloze-sentence" lang="en">${sentence}</p>
       ${cloze.own ? `<p class="muted small">来自${escapeHTML(cloze.source || '你的阅读')}</p>` : ''}
       <div id="cloze-feedback" class="cloze-feedback" aria-live="polite"></div>
@@ -809,7 +818,7 @@ function renderSheet(detail, result) {
   ].filter(Boolean);
   const history = detail.history.length ? `<div class="history" aria-label="复习记录">${detail.history.slice(-30).map(h => `<span class="dot-r r${Math.min(h.rating, 3)}" title="${dateLabel(h.created)} · ${RATING_NAMES[h.rating] || ''}"></span>`).join('')}</div>` : '';
   $('#sheet-body').innerHTML = `<div class="facts">${facts.map(f => `<span>${escapeHTML(f)}</span>`).join('')}</div>${history}
-    ${result.found ? explanationHTML(result.explanation, false, 'sheet', card.word) : `<p class="core-text">${escapeHTML(card.meaning)}</p>`}
+    ${result.found ? explanationHTML(result.explanation, false, 'sheet', card.word) : `<p class="core-text">${senseLinesHTML(card.meaning)}</p>`}
     <div id="sheet-contexts">${encountersHTML(detail.encounters, card.word)}</div>
     <form class="own-sentence" id="sheet-sentence"><label for="sheet-sentence-text">${icon('pen')}用它造个句子</label><div class="inline-field"><input id="sheet-sentence-text" maxlength="500" lang="en" placeholder="Write your own sentence…"><button class="button secondary" type="submit">保存</button></div></form>
     <div class="sheet-actions"><button class="button secondary" data-sheet-toggle="${card.id}">${icon(card.paused ? 'play' : 'pause')}${card.paused ? '恢复复习' : '暂停复习'}</button><button class="button ghost danger" data-sheet-delete="${card.id}">${icon('trash')}移除</button></div>`;
