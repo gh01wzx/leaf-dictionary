@@ -29,29 +29,41 @@ class ReviewFlowTests(unittest.TestCase):
             result=app.rate({'id':row_id,'rating':rating,'version':row['card_json']})
         return result, Card.from_json(self.row(row_id)['card_json'])
 
-    def test_remembered_words_progress_from_learning_to_longer_intervals(self):
+    def test_remembered_words_progress_in_days_without_minute_steps(self):
         row_id=self.create()
         _,first=self.answer(row_id,3)
-        self.assertEqual(first.due-self.start,timedelta(minutes=10))
+        self.assertEqual(first.state,State.Review)
+        self.assertGreaterEqual(first.due-self.start,timedelta(days=1))
         _,second=self.answer(row_id,3)
-        self.assertEqual(second.state,State.Review)
-        second_interval=second.due-first.due
-        self.assertGreaterEqual(second_interval,timedelta(days=1))
+        self.assertGreater(second.due-first.due,first.due-self.start)
         _,third=self.answer(row_id,3)
-        self.assertGreater(third.due-second.due,second_interval)
+        self.assertGreater(third.due-second.due,second.due-first.due)
 
-    def test_forgetting_a_review_word_returns_to_short_relearning(self):
+    def test_forgetting_is_rescheduled_in_days_and_repeated_the_same_day(self):
         row_id=self.create()
         self.answer(row_id,3); _,learned=self.answer(row_id,3)
-        _,forgotten=self.answer(row_id,1)
-        self.assertEqual(forgotten.state,State.Relearning)
-        self.assertEqual(forgotten.due-learned.due,timedelta(minutes=10))
+        result,forgotten=self.answer(row_id,1)
+        self.assertLess(forgotten.stability,learned.stability)
+        self.assertGreaterEqual(forgotten.due-learned.due,timedelta(days=1))
+        self.assertTrue(result['again_today'])
+        # The same-day repeat consolidates the word but leaves the FSRS schedule alone.
+        with patch('app.now',return_value=learned.due+timedelta(minutes=5)):
+            repeat=app.review_next()['card']
+            self.assertEqual(repeat['id'],row_id)
+            self.assertTrue(repeat['repeat'])
+            self.assertEqual(repeat['mode'],'recognize')
+            out=app.rate({'id':row_id,'rating':3,'version':repeat['card_json']})
+            self.assertTrue(out['repeat'])
+            self.assertIsNone(app.review_next()['card'])
+            with self.assertRaises(app.ReviewConflict):
+                app.rate({'id':row_id,'rating':3,'version':repeat['card_json']})
+        self.assertEqual(self.row(row_id)['card_json'],forgotten.to_json())
 
     def test_hard_is_a_successful_recall_and_different_from_forgotten(self):
         hard_id=self.create(); forgot_id=self.create('bank')
         _,hard=self.answer(hard_id,2); _,forgot=self.answer(forgot_id,1)
         self.assertGreater(hard.stability,forgot.stability)
-        self.assertGreater(hard.due,forgot.due)
+        self.assertGreaterEqual(hard.due,forgot.due)
 
     def test_schedule_and_log_use_the_identical_timestamp(self):
         row_id=self.create(); at=self.start+timedelta(hours=2)
@@ -86,11 +98,11 @@ class ReviewFlowTests(unittest.TestCase):
             self.assertEqual(db.execute('SELECT COUNT(*) FROM reviews').fetchone()[0],2)
         self.assertEqual(self.row(row_id)['card_json'],updated['card_json'])
 
-    def test_queue_waits_until_due_and_does_not_advance_when_viewed(self):
+    def test_answered_word_returns_on_its_day_and_viewing_does_not_change_it(self):
         row_id=self.create(); _,card=self.answer(row_id,3)
         before=self.row(row_id)['card_json']
-        # Right after answering, the same word is not shown again early.
-        with patch('app.now',return_value=card.due-timedelta(microseconds=1)):
+        end_of_day=app.day_start(app.study_day(card.last_review)+timedelta(days=1))
+        with patch('app.now',return_value=end_of_day-timedelta(minutes=1)):
             self.assertIsNone(app.review_next(last=row_id)['card'])
         with patch('app.now',return_value=card.due):
             self.assertEqual(app.review_next(last=row_id)['card']['id'],row_id)

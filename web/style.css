@@ -577,3 +577,4 @@ body:has(#view-review:not([hidden])) .toast { top: 12px; bottom: auto; left: aut
 .sense-line + .sense-line { margin-top: 2px; }
 .sense-line:not(.common) { color: var(--text-2); }
 .common-tag { display: inline-block; vertical-align: 2px; margin-right: 8px; padding: 0 7px; border-radius: 6px; background: var(--accent); color: var(--accent-text); font-size: 11px; font-weight: 650; line-height: 18px; letter-spacing: .04em; }
+.task-strip .goal-fill.min { background: color-mix(in srgb, var(--accent) 75%, #9be3b9); }

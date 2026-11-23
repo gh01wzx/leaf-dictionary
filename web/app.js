@@ -148,11 +148,17 @@ function renderStats(data) {
   $('#home-breakdown').textContent = data.total ? (data.due ? `现在可学 ${data.due} 个` : q.new_total ? `还可加学 ${q.new_total} 个新词` : '当前没有到期的词') : '';
   $('#goal-mix').innerHTML = g.reviewed ? `今天每个词的最近回答：<span class="mix r3">记得 ${g.good}</span><span class="mix r2">费力想起 ${g.hard}</span><span class="mix r1">不记得 ${g.forgot}</span>` : '';
   paintGoalBar($('#home-goal-bar'), g);
-  // Review header.
-  paintGoalBar($('#review-goal-bar'), g);
-  $('#review-goal-label').innerHTML = `今日已学 <strong>${g.done}</strong> / ${g.target}${g.met_goal ? ' · 完成' : g.met_minimum ? ' · 已达最低' : ` · 最低 ${g.minimum}`}`;
-  $('#queue-pills').innerHTML = data.total ? `<span class="pill" title="已到时间的旧词，包括需要再练的词">待复习 ${q.review_ready}</span><span class="pill accent" title="今天安排的、尚未开始学的词">待学新词 ${q.new_left}</span>${q.later_today ? `<span class="pill" title="今天晚些时候才到期，不计入现在可学的数量">稍后回来 ${q.later_today}</span>` : ''}` : '';
-  $('#review-sub').textContent = data.due ? `现在可学 ${data.due} 个 · 先回忆，再看答案` : '先回忆，再看答案 · 达成目标后也可以继续';
+  // Review header: today's task, like a word app's daily list. A word is
+  // finished for today once it is answered 记得; others come back this session.
+  const taskPct = q.task_total ? Math.round(q.finished / q.task_total * 100) : 0;
+  $('#task-fill').style.width = taskPct + '%';
+  $('#task-fill').className = 'goal-fill ' + (q.task_total && !q.remaining ? 'goal' : 'min');
+  $('#task-bar').setAttribute('aria-valuemax', String(q.task_total));
+  $('#task-bar').setAttribute('aria-valuenow', String(q.finished));
+  $('#task-bar').setAttribute('aria-valuetext', `今日任务已完成 ${q.finished} 个，共 ${q.task_total} 个`);
+  $('#task-label').innerHTML = q.task_total ? `今日任务 已完成 <strong>${q.finished}</strong> / ${q.task_total}` : '今日任务 0';
+  $('#queue-pills').innerHTML = data.total ? `<span class="pill" title="今天到期、还没复习的词">复习 ${q.due_today}</span><span class="pill accent" title="今天安排的新词">新词 ${q.new_left}</span>${q.repeats ? `<span class="pill warn" title="今天答了“不记得”或“费力想起”，本轮还会再出现，答“记得”才算完成">再练 ${q.repeats}</span>` : ''}` : '';
+  $('#review-sub').textContent = q.remaining ? `今日任务还剩 ${q.remaining} 个 · 先回忆，再看答案` : (q.task_total ? '今日任务完成' : '先回忆，再看答案');
   renderReviewOverview(data);
   // Week chart with the goal drawn as a dashed line.
   const goalChanged = !previous?.goal || previous.goal.target !== g.target || previous.goal.minimum !== g.minimum;
@@ -526,11 +532,12 @@ function renderReviewDone(stats) {
     : ready ? '<button class="button primary" id="retry-review">继续学习</button>'
     : plan.batch ? `<button class="button primary continue-learning" data-extra-new="${plan.batch}">${icon('plus')}再学 ${plan.batch} 个新词</button>`
     : '<button class="button primary" data-view="lookup">继续阅读</button>';
-  const next = q.next_due ? `下一次复习：${dateLabel(q.next_due, {hour:'2-digit', minute:'2-digit'})}${q.later_today ? ` · 今天稍后还有 ${q.later_today} 个词` : ''}。留在这里，到时间会自动出现。` : '';
+  const tomorrow = Object.values(stats.forecast || {})[0] || 0;
+  const next = !ready && stats.active ? (tomorrow ? `明天约有 ${tomorrow} 个词到期。` : q.next_due ? `下一次复习：${dateLabel(q.next_due)}。` : '') : '';
   $('#review-content').innerHTML = `<div class="done glass strong">
     <div class="done-icon ${g.met_goal ? 'ok' : ''}">${icon(g.met_goal ? 'check' : q.next_due ? 'clock' : 'leaf')}</div>
     <h2>${plan.title}</h2><p class="muted done-description">${plan.description}</p>
-    ${stats.total ? `<div class="done-progress"><strong>${g.done}</strong><span>个词已学<span class="muted small">今日目标 ${g.target} 个 · 重复练习不累加</span></span>${g.met_goal ? '<span class="pill ok">已达成</span>' : ''}</div>` : ''}
+    ${stats.total ? `<div class="done-progress"><strong>${q.finished}</strong><span>个词今天完成<span class="muted small">今日已学 ${g.done} 个 · 每日目标 ${g.target} 个</span></span>${g.met_goal ? '<span class="pill ok">目标达成</span>' : ''}</div>` : ''}
     <div class="done-actions">${action}${stats.total && stats.active && (plan.batch || ready) ? '<button class="button ghost" data-view="lookup">回到阅读</button>' : ''}</div>
     ${plan.batch && stats.active ? `<p class="muted small">还有 ${q.new_total} 个未学新词 · 每轮学完可继续添加</p>` : ''}
     ${next ? `<div class="next-review">${icon('clock')}<span>${next}</span></div>` : ''}
@@ -572,7 +579,7 @@ function renderReviewCard(card) {
   const cloze = card.mode === 'cloze' ? card.cloze : null;
   const progress = card.progress;
   const tag = cloze ? '<span class="mode-tag alt">写出这个词</span>' : '<span class="mode-tag">想一想意思</span>';
-  const state = `<span class="pill">${STATE_LABEL[progress.state] || ''}</span>${card.learned_ahead ? '<span class="pill">提前一点</span>' : ''}`;
+  const state = card.repeat ? '<span class="pill warn">再练一次</span>' : `<span class="pill">${STATE_LABEL[progress.state] || ''}</span>`;
   const leech = progress.leech ? `<div class="leech">${icon('spark')}<span>这个词已经忘了 ${progress.failures} 次。翻开后试试<strong>用自己的话改写释义</strong>，或<strong>写一个自己的句子</strong>，比反复看更有效。</span></div>` : '';
   let prompt;
   if (cloze) {
@@ -599,7 +606,7 @@ function renderReviewCard(card) {
     </article>
     <div id="rating-dock" class="rating-dock glass strong" hidden>
       <div class="rating-buttons">${RATINGS.map(([n, label, help]) => `<button class="rate r${n}" data-rating="${n}"><kbd>${n}</kbd><strong>${label}</strong><small>${help}</small></button>`).join('')}</div>
-      <p class="muted small rating-tip">按真实回忆情况选，系统自动安排下次复习。看了答案才想起来，请选“不记得”。</p>
+      <p class="muted small rating-tip">${card.repeat ? '再练是为了巩固，不改变下次复习时间。答“记得”，这个词今天就完成了。' : '按真实回忆选。“不记得”“费力想起”的词本轮稍后会再出现，答“记得”才算完成。'}</p>
     </div>`;
   review.startedAt = Date.now();
   if (currentView === 'review' && !anyDialogOpen()) (cloze && card.typing ? $('#cloze-input') : $('#reveal'))?.focus({preventScroll:true});
@@ -672,7 +679,8 @@ async function submitRating(rating) {
     lastRated = {review_id:data.review_id, card_id:card.id, word:card.word, version:data.review_version};
     $('#undo-review').hidden = false;
     $('#undo-review').title = `撤销对 “${card.word}” 的评分（Ctrl+Z）`;
-    const next = `${card.word} · ${Study.intervalLabel(data.due)}再复习`;
+    const next = data.repeat ? (data.again_today ? `${card.word} · 稍后再练一次` : `${card.word} · 今天完成`)
+      : `${card.word} · ${Study.intervalLabel(data.due)}再复习${data.again_today ? '，本轮稍后再练' : ''}`;
     toast(milestone ? `${milestone}　${next}` : next, {action:undoLastRating, duration:milestone ? 8000 : undefined, celebrate:Boolean(milestone)});
     if (currentView === 'review' && review === session) {
       stopSpeech();

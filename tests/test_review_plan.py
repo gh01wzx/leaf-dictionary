@@ -49,7 +49,7 @@ class ReviewPlanTests(helpers.TempData, unittest.TestCase):
         self.assertEqual(result['goal']['done'], 4)
         self.assertEqual(result['queue']['new_total'], 0)
         self.assertEqual(result['queue']['continue_batch'], 0)
-        self.assertEqual(result['queue']['later_today'], 4)
+        self.assertEqual((result['queue']['remaining'], result['queue']['finished']), (0, 4))
         self.assertEqual(result['goal']['new_today'], len(ids))
         self.assertEqual(result['goal']['old_today'], 0)
 
@@ -75,29 +75,27 @@ class ReviewPlanTests(helpers.TempData, unittest.TestCase):
         stats = app.stats()
         self.assertEqual(stats['queue']['extra_new'], 0)
         self.assertEqual(stats['goal']['done'], 0)
-        self.assertEqual(stats['queue']['review_ready'], 1)
+        self.assertEqual(stats['queue']['review_ready'], 0, 'a word answered 记得 is scheduled days ahead')
         self.assertEqual(stats['streak'], 0)  # one word is below the default minimum
 
-    def test_due_learning_then_due_reviews_then_new_words(self):
+    def test_everything_due_today_is_available_now_then_new_words(self):
         old = helpers.collect('bank')['id']
         learning = helpers.collect('field')['id']
         new = helpers.collect('exert')['id']
-        future = helpers.collect('reluctant')['id']
+        later = helpers.collect('reluctant')['id']
         self.set_state(old, self.current - timedelta(days=2))
         self.set_state(learning, self.current, State.Learning)
-        self.set_state(future, self.current + timedelta(minutes=2), State.Relearning)
-        self.assertEqual(app.review_next()['card']['id'], learning)
-        result = self.grade(learning)
-        self.assertEqual(result['card']['id'], old)
-        result = self.grade(old)
-        self.assertEqual(result['card']['id'], new)
-        result = self.grade(new)
-        self.assertIsNone(result['card'])
-        self.assertIsNone(app.review_next(focus=future)['card'])
-        self.current += timedelta(minutes=2)
-        result = app.review_next()
-        self.assertEqual(result['card']['id'], future)
-        self.assertEqual(result['stats']['queue']['ready'], 1)
+        self.set_state(later, self.current + timedelta(minutes=30), State.Relearning)
+        stats = app.stats()['queue']
+        self.assertEqual((stats['due_today'], stats['new_left'], stats['task_total']), (3, 1, 4))
+        order = []
+        result = {'card':app.review_next()['card']}
+        while result['card']:
+            order.append(result['card']['id'])
+            result = self.grade(result['card']['id'])
+        self.assertEqual(order, [old, learning, later, new], 'words due later today do not make the queue wait')
+        self.assertEqual(result['stats']['queue']['remaining'], 0)
+        self.assertEqual(result['stats']['queue']['finished'], 4)
 
     def test_delayed_recall_excludes_immediate_repeats_cloze_and_future_records(self):
         first = helpers.collect('bank')['id']
@@ -136,7 +134,7 @@ class ReviewPlanTests(helpers.TempData, unittest.TestCase):
         self.set_state(ids[2], tomorrow + timedelta(hours=1), paused=True)
         self.set_state(ids[3], tomorrow + timedelta(days=6))
         stats = app.stats()
-        self.assertEqual(stats['queue']['later_today'], 1)
+        self.assertEqual(stats['queue']['due_today'], 1, 'a word due later today is part of today\'s task')
         self.assertEqual(sum(stats['forecast'].values()), 2)
         self.assertEqual(list(stats['forecast'].values()), [1, 0, 0, 0, 0, 0, 1])
         self.assertEqual(stats['queue']['new_total'], 1)
@@ -171,3 +169,49 @@ class ReviewPlanTests(helpers.TempData, unittest.TestCase):
 
 if __name__ == '__main__':
     unittest.main()
+
+
+class InSessionRepeatTests(helpers.TempData, unittest.TestCase):
+    def test_forgotten_word_returns_after_a_gap_and_until_remembered(self):
+        app.update_settings({'new_per_day':6})
+        for w in ('bank', 'field', 'exert', 'reluctant', 'subtle', 'whim'):
+            helpers.collect(w)
+        first = app.review_next()['card']
+        app.rate({'id':first['id'], 'rating':1, 'version':first['card_json']})
+        shown = []
+        for _ in range(3):
+            card = app.review_next(last=(shown or [first['id']])[-1])['card']
+            self.assertNotEqual(card['id'], first['id'], 'a repeat waits for a few other words')
+            app.rate({'id':card['id'], 'rating':3, 'version':card['card_json']})
+            shown.append(card['id'])
+        repeat = app.review_next(last=shown[-1])['card']
+        self.assertEqual(repeat['id'], first['id'])
+        self.assertTrue(repeat['repeat'])
+        before = helpers.full_row(first['id'])['card_json']
+        app.rate({'id':first['id'], 'rating':2, 'version':repeat['card_json']})
+        self.assertEqual(helpers.full_row(first['id'])['card_json'], before, 'repeats never change FSRS')
+        queue = app.stats()['queue']
+        self.assertEqual(queue['repeats'], 1, '费力想起 still needs another pass')
+        # When the repeat is all that is left it comes back at once, never a wait screen.
+        for _ in range(2):
+            card = app.review_next(last=first['id'])['card']
+            if card['id'] == first['id']:
+                break
+            app.rate({'id':card['id'], 'rating':3, 'version':card['card_json']})
+        card = app.review_next(last=first['id'])['card']
+        self.assertEqual(card['id'], first['id'])
+        app.rate({'id':first['id'], 'rating':3, 'version':card['card_json']})
+        queue = app.stats()['queue']
+        self.assertEqual((queue['remaining'], queue['finished'], queue['task_total']), (0, 6, 6))
+        self.assertIsNone(app.review_next()['card'])
+
+    def test_undo_restores_a_repeat(self):
+        card_id = helpers.collect('bank')['id']
+        card = app.review_next()['card']
+        app.rate({'id':card_id, 'rating':1, 'version':card['card_json']})
+        repeat = app.review_next()['card']
+        result = app.rate({'id':card_id, 'rating':3, 'version':repeat['card_json']})
+        self.assertEqual(app.stats()['queue']['remaining'], 0)
+        app.undo_review({'review_id':result['review_id']})
+        self.assertEqual(app.stats()['queue']['repeats'], 1)
+        self.assertTrue(app.review_next()['card']['repeat'])

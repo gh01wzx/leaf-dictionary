@@ -56,8 +56,14 @@ DICTIONARY_PATH = data_file('dictionary.sqlite3')
 # A study day starts at 04:00 local time, so late-night reading counts toward
 # the day you are still living in (the convention used by Anki and SuperMemo).
 DAY_START_HOUR = 4
-# Learning steps are shown only when due. Daily goals never gate the queue.
+# Daily task (like MaiMemo / Anki "learn"): everything due today plus today's new
+# words is available at once; nothing waits for a clock time. A word answered
+# 不记得 or 费力想起 comes back in the same session after a few other words and
+# keeps coming back until it is answered 记得. Only the first answer of the day
+# updates FSRS; same-day repeats consolidate without changing the interval.
 CONTINUE_BATCH_SIZE = 10
+DONE_RATING = 3                     # 记得 finishes a word for today
+REPEAT_GAP = {1:3, 2:5}             # other words shown before a repeat comes back
 # daily_goal / daily_minimum: how many different words to review per study day
 # (a habit target and the smallest amount that still counts as a "kept" day).
 DEFAULT_SETTINGS = {'new_per_day':10, 'retention':0.9, 'typing':True, 'daily_goal':30, 'daily_minimum':8}
@@ -94,9 +100,12 @@ def day_start(day):
 
 @lru_cache(maxsize=8)
 def scheduler(retention):
+    # No minute-level learning steps: every graded answer is scheduled in days,
+    # so the queue never empties and refills during a session. Same-day
+    # repetition is handled by the in-session repeat queue instead.
     # Fuzzing spreads words collected together over neighbouring days, which
     # avoids review spikes without changing the expected retention.
-    return Scheduler(desired_retention=retention, enable_fuzzing=True)
+    return Scheduler(desired_retention=retention, learning_steps=(), relearning_steps=(), enable_fuzzing=True)
 
 
 class ClosingConnection(sqlite3.Connection):
@@ -512,45 +521,55 @@ def undo_collection(data):
 
 # ------------------------------------------------------------------- review
 
-def queue_counts(db, current, settings=None):
-    stamp = current.isoformat()
+TODAY_SQL = '''today AS (SELECT id,card_id,rating,mode,prev_card_json FROM reviews
+        WHERE created>=:low AND created<:high AND julianday(created) BETWEEN julianday(:start) AND julianday(:now)),
+    latest AS (SELECT t.card_id,t.rating,t.id FROM today t WHERE t.id=(SELECT MAX(id) FROM today u WHERE u.card_id=t.card_id))'''
+
+
+def today_params(current):
     start = day_start(study_day(current))
+    return {'low':(start - timedelta(days=1)).isoformat(), 'high':(current + timedelta(days=1)).isoformat(),
+        'start':start.isoformat(), 'now':current.isoformat(),
+        'end':day_start(study_day(current) + timedelta(days=1)).isoformat(),
+        'prior_high':(start + timedelta(days=1)).isoformat()}
+
+
+def queue_counts(db, current, settings=None):
+    """Today's task: due words not yet answered today, today's new words, and repeats."""
     settings = settings or get_settings(db)
-    row = db.execute(f'''SELECT COUNT(*) AS total, SUM(c.paused=0) AS active,
+    params = {**today_params(current), 'mastered':MASTERED_DAYS, 'done':DONE_RATING}
+    row = db.execute(f'''WITH {TODAY_SQL} SELECT COUNT(*) AS total, SUM(c.paused=0) AS active,
         SUM(c.paused=0 AND {STATE_SQL}=2 AND {STABILITY_SQL}>=:mastered) AS mastered,
-        SUM(c.paused=0 AND {SEEN_SQL} AND {STATE_SQL} IN (1,3) AND c.due<=:now) AS learning_due,
-        SUM(c.paused=0 AND {SEEN_SQL} AND {STATE_SQL}=2 AND c.due<=:now) AS review_due,
+        SUM(c.paused=0 AND {SEEN_SQL} AND c.due<:end AND c.id NOT IN (SELECT card_id FROM today)) AS due_today,
         SUM(c.paused=0 AND NOT {SEEN_SQL}) AS new_total,
-        SUM(c.paused=0 AND {SEEN_SQL} AND c.due>:now AND c.due<:end) AS later_today,
-        MIN(CASE WHEN c.paused=0 AND {SEEN_SQL} AND {STATE_SQL} IN (1,3) AND c.due>:now THEN c.due END) AS next_learning,
-        MIN(CASE WHEN c.paused=0 AND {SEEN_SQL} AND c.due>:now THEN c.due END) AS next_due
-        FROM cards c''', {'now':stamp, 'end':day_start(study_day(current) + timedelta(days=1)).isoformat(),
-                            'mastered':MASTERED_DAYS}).fetchone()
-    # Look at today's candidate words first. The time index narrows the range;
-    # the offset-aware comparison also accepts records from older backups.
-    activity = db.execute('''WITH today_reviews AS (
-        SELECT card_id,prev_card_json FROM reviews WHERE created>=:low AND created<:high
-        AND julianday(created) BETWEEN julianday(:start) AND julianday(:now))
-        SELECT (SELECT COUNT(*) FROM today_reviews) AS attempts,
-        COUNT(*) AS introduced FROM (SELECT DISTINCT card_id FROM today_reviews
+        SUM(c.paused=0 AND c.id IN (SELECT card_id FROM latest WHERE rating<:done)) AS repeats,
+        MIN(CASE WHEN c.paused=0 AND {SEEN_SQL} AND c.due>=:end THEN c.due END) AS next_due
+        FROM cards c''', params).fetchone()
+    activity = db.execute(f'''WITH {TODAY_SQL} SELECT (SELECT COUNT(*) FROM today) AS attempts,
+        (SELECT COUNT(*) FROM latest l JOIN cards c ON c.id=l.card_id WHERE l.rating>=:done) AS finished,
+        (SELECT COUNT(*) FROM latest) AS touched,
+        (SELECT COUNT(*) FROM (SELECT DISTINCT card_id FROM today
             WHERE prev_card_json IS NULL OR json_extract(prev_card_json,'$.last_review') IS NULL) AS t
-        WHERE NOT EXISTS (SELECT 1 FROM reviews old WHERE old.card_id=t.card_id
-            AND old.created<:prior_high AND julianday(old.created)<julianday(:start))''',
-        {'low':(start - timedelta(days=1)).isoformat(), 'high':(current + timedelta(days=1)).isoformat(),
-         'start':start.isoformat(), 'now':stamp, 'prior_high':(start + timedelta(days=1)).isoformat()}).fetchone()
-    new_today, attempts_today = activity['introduced'], activity['attempts']
+            WHERE NOT EXISTS (SELECT 1 FROM reviews old WHERE old.card_id=t.card_id
+            AND old.created<:prior_high AND julianday(old.created)<julianday(:start))) AS introduced''',
+        params).fetchone()
+    new_today = activity['introduced']
     extra = extra_new_today(db, current)
-    new_left = min(row['new_total'] or 0, max(0, settings['new_per_day'] + extra - new_today))
-    learning_due, review_due = row['learning_due'] or 0, row['review_due'] or 0
+    new_total = row['new_total'] or 0
+    new_left = min(new_total, max(0, settings['new_per_day'] + extra - new_today))
+    due_today, repeats = row['due_today'] or 0, row['repeats'] or 0
+    remaining = due_today + new_left + repeats
+    finished = activity['finished']
     return {'total':row['total'], 'active':row['active'] or 0, 'mastered':row['mastered'] or 0,
-        'learning_due':learning_due, 'review_due':review_due, 'new_left':new_left,
-        'new_total':row['new_total'] or 0, 'new_today':new_today, 'new_per_day':settings['new_per_day'], 'extra_new':extra,
-        'attempts_today':attempts_today, 'due':learning_due + review_due + new_left,
-        'review_ready':learning_due + review_due, 'ready':learning_due + review_due + new_left,
-        'later_today':row['later_today'] or 0,
-        'can_add_new':max(0, (row['new_total'] or 0) - new_left),
-        'continue_batch':min(CONTINUE_BATCH_SIZE, max(0, (row['new_total'] or 0) - new_left)),
-        'next_learning':row['next_learning'], 'next_due':row['next_due']}
+        'due_today':due_today, 'repeats':repeats, 'new_left':new_left,
+        'new_total':new_total, 'new_today':new_today, 'new_per_day':settings['new_per_day'], 'extra_new':extra,
+        'attempts_today':activity['attempts'], 'finished':finished, 'touched':activity['touched'],
+        # Today's task: words finished today plus everything still to do.
+        'task_total':finished + remaining, 'remaining':remaining,
+        'due':remaining, 'ready':remaining, 'review_ready':due_today,
+        'can_add_new':max(0, new_total - new_left),
+        'continue_batch':min(CONTINUE_BATCH_SIZE, max(0, new_total - new_left)),
+        'next_due':row['next_due']}
 
 
 def extra_new_today(db, current):
@@ -590,22 +609,42 @@ def add_new_today(data):
 
 
 def pick_next(db, current, last=None, focus=None, counts=None):
-    """One queue for due retrievals followed by the planned first encounters."""
+    """Next word of today's task. Returns (row, is_repeat).
+
+    Order: repeats that have waited long enough, then due words, then new
+    words; a repeat that has not waited long enough is shown only when
+    nothing else is left, and never twice in a row while others remain.
+    """
     counts = counts or queue_counts(db, current)
-    params = {'now':current.isoformat(), 'new_left':counts['new_left'], 'focus':focus}
+    params = {**today_params(current), 'done':DONE_RATING, 'new_left':counts['new_left']}
+    repeats = [dict(r) for r in db.execute(f'''WITH {TODAY_SQL}
+        SELECT l.card_id,l.rating,l.id AS last_id,(SELECT COUNT(*) FROM today t WHERE t.id>l.id) AS since
+        FROM latest l JOIN cards c ON c.id=l.card_id WHERE c.paused=0 AND l.rating<:done ORDER BY l.id''', params)]
+    by_id = lambda card_id: db.execute('SELECT * FROM cards WHERE id=?', (card_id,)).fetchone()  # noqa: E731
     if focus:
-        row = db.execute(f'''SELECT c.* FROM cards c WHERE c.id=:focus AND c.paused=0
-            AND (({SEEN_SQL} AND c.due<=:now) OR (NOT {SEEN_SQL} AND :new_left>0))''', params).fetchone()
+        if any(r['card_id'] == focus for r in repeats):
+            return by_id(focus), True
+        row = db.execute(f'''WITH {TODAY_SQL} SELECT c.* FROM cards c WHERE c.id=:focus AND c.paused=0
+            AND c.id NOT IN (SELECT card_id FROM today)
+            AND (({SEEN_SQL} AND c.due<:end) OR (NOT {SEEN_SQL} AND :new_left>0))''',
+            {**params, 'focus':focus}).fetchone()
         if row:
             return row, False
-    row = db.execute(f'''SELECT c.* FROM cards c WHERE c.paused=0 AND {SEEN_SQL} AND c.due<=:now
-        ORDER BY CASE WHEN {STATE_SQL} IN (1,3) THEN 0 ELSE 1 END, c.due, c.id LIMIT 1''', params).fetchone()
+    ready = [r for r in repeats if r['since'] >= REPEAT_GAP.get(r['rating'], 3)]
+    if ready:
+        return by_id(ready[0]['card_id']), True
+    row = db.execute(f'''WITH {TODAY_SQL} SELECT c.* FROM cards c WHERE c.paused=0 AND {SEEN_SQL}
+        AND c.due<:end AND c.id NOT IN (SELECT card_id FROM today) ORDER BY c.due, c.id LIMIT 1''', params).fetchone()
     if row:
         return row, False
     if counts['new_left']:
         row = db.execute(f'''SELECT c.* FROM cards c WHERE c.paused=0 AND NOT {SEEN_SQL}
             ORDER BY c.created DESC,c.id DESC LIMIT 1''').fetchone()
-        return row, False
+        if row:
+            return row, False
+    waiting = [r for r in repeats if r['card_id'] != last] or repeats
+    if waiting:
+        return by_id(waiting[0]['card_id']), True
     return None, False
 
 
@@ -692,7 +731,7 @@ def card_progress(fs, history, current, retention):
         'leech':failures >= LEECH_FAILURES}
 
 
-def review_payload(row, learned_ahead):
+def review_payload(row, repeat=False):
     current = now()
     card = dict(row)
     with connect() as db:
@@ -725,12 +764,12 @@ def review_payload(row, learned_ahead):
     card.pop('explanation_json', None)
     card['meaning'] = explanation.get('core_meaning') or card['meaning']
     card.update(explanation=explanation, phonetic=phonetic, encounters=[e for e in encounters if e['context']],
-        learned_ahead=learned_ahead)
+        repeat=repeat)
     fs = Card.from_json(card['card_json'])
     card['progress'] = card_progress(fs, history, current, settings['retention'])
     # Receptive first, productive once the word is established.
     mode, cloze = 'recognize', None
-    if settings['typing'] and fs.state == State.Review and (fs.stability or 0) >= 3 and len(history) % 2 == 1:
+    if not repeat and settings['typing'] and fs.state == State.Review and (fs.stability or 0) >= 3 and len(history) % 2 == 1:
         cloze = build_cloze(card['word'], word_forms(card['word'], explanation.get('lemma', '')),
             example_pool(card, encounters, explanation), len(history) // 2)
         if cloze:
@@ -745,8 +784,8 @@ def review_next(last=None, focus=None):
         db.execute('BEGIN')
         current = now()
         summary = stats(db, current)
-        row, ahead = pick_next(db, current, last, focus, summary['queue'])
-    return {'card':review_payload(row, ahead) if row else None, 'stats':summary}
+        row, repeat = pick_next(db, current, last, focus, summary['queue'])
+    return {'card':review_payload(row, repeat) if row else None, 'stats':summary}
 
 
 class ReviewConflict(ValueError):
@@ -759,6 +798,7 @@ def rate(data):
         raise ValueError('请选择：不记得、费力想起或记得。')
     rating = Rating(data['rating'])
     mode = data.get('mode') if data.get('mode') in ('recognize', 'cloze') else 'recognize'
+    repeat = False
     duration = data.get('duration_ms')
     duration = max(0, min(int(duration), 3_600_000)) if isinstance(duration, (int, float)) and not isinstance(duration, bool) else None
     with connect() as db:
@@ -769,18 +809,31 @@ def rate(data):
         if data.get('version') != row['card_json']:
             raise ReviewConflict('这个词已经记录过本次回答，已为你更新复习列表。')
         reviewed_at = now()
-        previous = Card.from_json(row['card_json'])
-        if previous.last_review is None and queue_counts(db, reviewed_at)['new_left'] == 0:
-            raise ReviewConflict('今天的新词名额已经用完，已更新复习列表。')
-        if previous.last_review is not None and datetime.fromisoformat(row['due']) > reviewed_at:
-            raise ReviewConflict('这个词还没到复习时间，系统会在到期后安排。')
-        retention = get_settings(db)['retention']
-        card, log = scheduler(retention).review_card(previous, rating, review_datetime=reviewed_at, review_duration=duration)
         stamp = reviewed_at.isoformat()
-        db.execute('UPDATE cards SET card_json=?,due=?,updated=? WHERE id=?', (card.to_json(), card.due.isoformat(), stamp, card_id))
+        previous = Card.from_json(row['card_json'])
+        params = today_params(reviewed_at)
+        answered_today = db.execute(f'''WITH {TODAY_SQL} SELECT rating FROM latest WHERE card_id=:card''',
+            {**params, 'card':card_id}).fetchone()
+        if answered_today:
+            # Same-day repeat: consolidates the word for today; FSRS is untouched.
+            if answered_today['rating'] >= DONE_RATING:
+                raise ReviewConflict('这个词今天已经完成，已为你更新复习列表。')
+            repeat, card, mode = True, previous, 'practice'
+            log_json = json.dumps({'card_id':previous.card_id, 'rating':int(rating), 'review_datetime':stamp,
+                'review_duration':duration, 'practice':True})
+        else:
+            if previous.last_review is None and queue_counts(db, reviewed_at)['new_left'] == 0:
+                raise ReviewConflict('今天的新词名额已经用完，已更新复习列表。')
+            if previous.last_review is not None and row['due'] >= params['end']:
+                raise ReviewConflict('这个词还没到复习时间，系统会在到期后安排。')
+            retention = get_settings(db)['retention']
+            card, log = scheduler(retention).review_card(previous, rating, review_datetime=reviewed_at, review_duration=duration)
+            log_json = log.to_json()
+            db.execute('UPDATE cards SET card_json=?,due=?,updated=? WHERE id=?', (card.to_json(), card.due.isoformat(), stamp, card_id))
         review_id = db.execute('''INSERT INTO reviews(card_id,rating,created,log_json,prev_card_json,prev_due,mode,duration_ms)
-            VALUES(?,?,?,?,?,?,?,?)''', (card_id, int(rating), stamp, log.to_json(), row['card_json'], row['due'], mode, duration)).lastrowid
-    result = {'due':card.due.isoformat(), 'review_id':review_id, 'card_id':card_id, 'review_version':card.to_json()}
+            VALUES(?,?,?,?,?,?,?,?)''', (card_id, int(rating), stamp, log_json, row['card_json'], row['due'], mode, duration)).lastrowid
+    result = {'due':card.due.isoformat(), 'review_id':review_id, 'card_id':card_id, 'review_version':card.to_json(),
+        'repeat':repeat, 'again_today':int(rating) < DONE_RATING}
     if data.get('include_next') is True:
         result.update(review_next(last=card_id))
     else:
@@ -1094,7 +1147,7 @@ def import_backup(data):
                 values = (mapping[row['card_id']], int(row['rating']), datetime.fromisoformat(row['created']).astimezone(timezone.utc).isoformat(), row['log_json'])
                 if not db.execute('SELECT 1 FROM reviews WHERE card_id=? AND rating=? AND created=? AND log_json=?', values).fetchone():
                     db.execute('INSERT INTO reviews(card_id,rating,created,log_json,mode,duration_ms) VALUES(?,?,?,?,?,?)',
-                        values + (row.get('mode') if row.get('mode') in ('recognize', 'cloze') else None,
+                        values + (row.get('mode') if row.get('mode') in ('recognize', 'cloze', 'practice') else None,
                                   row.get('duration_ms') if isinstance(row.get('duration_ms'), int) else None))
         for row in definitions:
             word = normalize(text_field(row, 'word', 120))

@@ -39,7 +39,7 @@ class StudyTests(helpers.TempData, unittest.TestCase):
         self.assertEqual(queue['new_total'], 2)
         unseen = next(i for i in ids if i not in seen)
         self.mature(unseen, reviews=2)
-        self.assertGreaterEqual(app.stats()['queue']['review_due'], 1)
+        self.assertGreaterEqual(app.stats()['queue']['due_today'], 1)
 
     def test_newest_words_are_introduced_first(self):
         helpers.collect('bank')
@@ -298,19 +298,22 @@ class StudyTests(helpers.TempData, unittest.TestCase):
             result = app.rate({'id':card_id, 'rating':1, 'version':first['card_json']})
             goal = result['stats']['goal']
             self.assertEqual((goal['done'], goal['recalled'], goal['forgot']), (1, 0, 1))
-        with patch('app.now', return_value=datetime.fromisoformat(result['due'])):
+        with patch('app.now', return_value=start + timedelta(minutes=1)):
             again = app.review_next(focus=card_id)['card']
+            self.assertTrue(again['repeat'])
             result = app.rate({'id':card_id, 'rating':2, 'version':again['card_json']})
             goal = result['stats']['goal']
             self.assertEqual((goal['done'], goal['hard'], goal['forgot']), (1, 1, 0))
             other = app.review_next(last=card_id)['card']
+            self.assertNotEqual(other['id'], card_id)
             app.rate({'id':other['id'], 'rating':3, 'version':other['card_json']})
             stats = app.stats()
             self.assertEqual((stats['goal']['done'], stats['goal']['good']), (2, 1))
             self.assertEqual(stats['week'][stats['today']], 2)
             self.assertEqual(stats['review_attempts_today'], 3)
-        with patch('app.now', return_value=datetime.fromisoformat(result['due'])):
-            again = app.review_next(focus=card_id)['card']
+        with patch('app.now', return_value=start + timedelta(minutes=2)):
+            again = app.review_next()['card']
+            self.assertEqual(again['id'], card_id, '费力想起 also comes back until 记得')
             result = app.rate({'id':card_id, 'rating':1, 'version':again['card_json']})
             self.assertEqual(result['stats']['goal']['done'], 2, 'forgetting never reduces daily practice progress')
             self.assertEqual(result['stats']['goal']['recalled'], 1)
