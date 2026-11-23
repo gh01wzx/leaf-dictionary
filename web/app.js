@@ -2,6 +2,8 @@
 const $ = selector => document.querySelector(selector);
 const $$ = selector => [...document.querySelectorAll(selector)];
 const escapeHTML = value => String(value ?? '').replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+// Core definitions put each sense on its own line; compact lists show them on one line.
+const oneLine = value => String(value ?? '').split(/\n+/).map(part => part.trim()).filter(Boolean).join(' ｜ ');
 const icons = {
   leaf:'<path d="M5 19c0-8 5-14 15-14 0 10-6 15-14 15"/><path d="M5 19c3-4 6-7 10-9"/>',
   search:'<circle cx="10.5" cy="10.5" r="6.5"/><path d="m16 16 4.5 4.5"/>',
@@ -157,7 +159,7 @@ function renderStats(data) {
     applySizes($('#week-chart'));
   }
   if (JSON.stringify(previous?.recent) !== JSON.stringify(data.recent)) {
-    $('#recent-list').innerHTML = data.recent.length ? data.recent.map(row => `<button class="recent glass" data-open-card="${row.id}"><strong>${escapeHTML(row.word)}</strong><span>${escapeHTML(row.meaning)}</span></button>`).join('')
+    $('#recent-list').innerHTML = data.recent.length ? data.recent.map(row => `<button class="recent glass" data-open-card="${row.id}"><strong>${escapeHTML(row.word)}</strong><span>${escapeHTML(oneLine(row.meaning))}</span></button>`).join('')
       : '<div class="empty glass"><strong>生词本还是空的</strong><p class="muted">查一个词，点“加入生词本”，它就会出现在这里。</p></div>';
   }
   if (!previous?.goal || previous.today !== data.today) return '';
@@ -264,7 +266,7 @@ function hideSuggestions() {
 function renderSuggestions() {
   const list = $('#suggestions');
   if (!suggestions.length) { hideSuggestions(); return; }
-  list.innerHTML = suggestions.map((item, i) => `<li role="option" id="sg-${i}" class="${i === suggestionIndex ? 'active' : ''}" aria-selected="${i === suggestionIndex}" data-suggest="${escapeHTML(item.word)}"><strong>${escapeHTML(item.word)}</strong><span>${escapeHTML(item.gloss)}</span>${item.own ? '<em>生词本</em>' : ''}</li>`).join('');
+  list.innerHTML = suggestions.map((item, i) => `<li role="option" id="sg-${i}" class="${i === suggestionIndex ? 'active' : ''}" aria-selected="${i === suggestionIndex}" data-suggest="${escapeHTML(item.word)}"><strong>${escapeHTML(item.word)}</strong><span>${escapeHTML(oneLine(item.gloss))}</span>${item.own ? '<em>生词本</em>' : ''}</li>`).join('');
   list.hidden = false;
   $('#query').setAttribute('aria-expanded', 'true');
   if (suggestionIndex >= 0) $('#query').setAttribute('aria-activedescendant', 'sg-' + suggestionIndex);
@@ -462,7 +464,7 @@ async function persistDefinition(reset = false) {
       if ($('#library-search').value.trim()) await loadLibrary();
       else {
         const row = [...$('#library-list').querySelectorAll('.word-row')].find(el => el.querySelector('strong').textContent === editor.word);
-        if (row) row.querySelector('.row-meaning').textContent = change.meaning ?? $('#definition-original').textContent;
+        if (row) row.querySelector('.row-meaning').textContent = oneLine(change.meaning ?? $('#definition-original').textContent);
       }
     }
     toast(reset ? '已恢复原释义' : '已保存，查词和复习都会用你的释义');
@@ -572,7 +574,7 @@ function renderReviewCard(card) {
       inputPlaced = true;
       return `<input class="cloze-input" id="cloze-input" autocomplete="off" spellcheck="false" autocapitalize="off" aria-label="填入单词" size="${Math.max(5, s.text.length + 2)}">`;
     }).join('');
-    prompt = `<p class="cloze-meaning"><span class="label">意思</span>${escapeHTML(cloze.hint)}</p>
+    prompt = `<p class="cloze-meaning"><span class="label">意思</span><span>${escapeHTML(cloze.hint)}</span></p>
       <p class="cloze-sentence" lang="en">${sentence}</p>
       ${cloze.own ? `<p class="muted small">来自${escapeHTML(cloze.source || '你的阅读')}</p>` : ''}
       <div id="cloze-feedback" class="cloze-feedback" aria-live="polite"></div>
@@ -770,7 +772,7 @@ function strengthHTML(row) {
   return `<span class="strength" title="模型估计的记忆强度 ${r}%，不代表实际测试成绩"><span class="meter"><span data-w="${r}"></span></span>${due ? '<span class="due-now">待复习</span>' : `<span class="muted">${Study.intervalLabel(row.due)}</span>`}</span>`;
 }
 function libraryRowHTML(row) {
-  return `<button class="word-row" data-open-card="${row.id}"><span class="row-main"><strong>${escapeHTML(row.word)}</strong><span class="row-meaning">${escapeHTML(row.meaning)}</span></span><span class="row-side">${strengthHTML(row)}${row.failures >= 3 ? '<span class="pill warn">常忘</span>' : ''}</span></button>`;
+  return `<button class="word-row" data-open-card="${row.id}"><span class="row-main"><strong>${escapeHTML(row.word)}</strong><span class="row-meaning">${escapeHTML(oneLine(row.meaning))}</span></span><span class="row-side">${strengthHTML(row)}${row.failures >= 3 ? '<span class="pill warn">常忘</span>' : ''}</span></button>`;
 }
 async function openCard(id) {
   const sheet = $('#card-sheet'), request = sheetRequest.start();
@@ -807,7 +809,7 @@ function renderSheet(detail, result) {
   ].filter(Boolean);
   const history = detail.history.length ? `<div class="history" aria-label="复习记录">${detail.history.slice(-30).map(h => `<span class="dot-r r${Math.min(h.rating, 3)}" title="${dateLabel(h.created)} · ${RATING_NAMES[h.rating] || ''}"></span>`).join('')}</div>` : '';
   $('#sheet-body').innerHTML = `<div class="facts">${facts.map(f => `<span>${escapeHTML(f)}</span>`).join('')}</div>${history}
-    ${result.found ? explanationHTML(result.explanation, false, 'sheet', card.word) : `<p>${escapeHTML(card.meaning)}</p>`}
+    ${result.found ? explanationHTML(result.explanation, false, 'sheet', card.word) : `<p class="core-text">${escapeHTML(card.meaning)}</p>`}
     <div id="sheet-contexts">${encountersHTML(detail.encounters, card.word)}</div>
     <form class="own-sentence" id="sheet-sentence"><label for="sheet-sentence-text">${icon('pen')}用它造个句子</label><div class="inline-field"><input id="sheet-sentence-text" maxlength="500" lang="en" placeholder="Write your own sentence…"><button class="button secondary" type="submit">保存</button></div></form>
     <div class="sheet-actions"><button class="button secondary" data-sheet-toggle="${card.id}">${icon(card.paused ? 'play' : 'pause')}${card.paused ? '恢复复习' : '暂停复习'}</button><button class="button ghost danger" data-sheet-delete="${card.id}">${icon('trash')}移除</button></div>`;

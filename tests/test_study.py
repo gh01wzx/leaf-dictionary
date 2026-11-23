@@ -1,6 +1,7 @@
 """Review science: daily new-word cap, interleaving, receptive -> productive, undo, own sentences."""
 from datetime import datetime, timedelta, timezone
 from unittest.mock import patch
+import json
 import unittest
 
 from fsrs import Card, Rating, State
@@ -322,6 +323,27 @@ class StudyTests(helpers.TempData, unittest.TestCase):
         with app.connect() as db:
             db.execute('INSERT INTO reviews(card_id,rating,created,log_json) VALUES(?,?,?,?)', (card['id'], 4, app.now().isoformat(), '{}'))
         self.assertEqual(app.stats()['goal']['done'], 1)
+
+    def test_multi_line_definitions_keep_lines_and_suggestions_join_them(self):
+        helpers.collect('prompt')
+        text = '动词：促使（prompt sb to do）\n名词：提示；提示词'
+        app.edit_definition({'word':'prompt', 'meaning':text, 'expected':''})
+        self.assertEqual(app.dictionary_explain({'query':'prompt'})['explanation']['core_meaning'], text)
+        self.assertEqual(app.library()[0]['meaning'], text)
+        gloss = next(item['gloss'] for item in app.suggest('prom') if item['word'] == 'prompt')
+        self.assertNotIn('\n', gloss)
+        self.assertIn(' ｜ ', gloss)
+
+    def test_reviewed_core_definitions_are_well_formed(self):
+        path = app.HOME / 'reviews' / 'core-definitions-2026-11-23' / 'definitions.json'
+        definitions = json.loads(path.read_text(encoding='utf-8'))
+        self.assertGreaterEqual(len(definitions), 900)
+        pos = r'(名词|动词|形容词|副词|介词|连词|感叹词|代词|短语)'
+        for word, text in definitions.items():
+            lines = text.split('\n')
+            self.assertTrue(1 <= len(lines) <= 4, word)
+            for line in lines:
+                self.assertRegex(line, '^' + pos + '：\\S', word)
 
     def test_goal_settings_keep_minimum_at_or_below_goal(self):
         self.assertEqual((app.get_settings()['daily_goal'], app.get_settings()['daily_minimum']), (30, 8))
