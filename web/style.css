@@ -578,3 +578,9 @@ body:has(#view-review:not([hidden])) .toast { top: 12px; bottom: auto; left: aut
 .sense-line:not(.common) { color: var(--text-2); }
 .common-tag { display: inline-block; vertical-align: 2px; margin-right: 8px; padding: 0 7px; border-radius: 6px; background: var(--accent); color: var(--accent-text); font-size: 11px; font-weight: 650; line-height: 18px; letter-spacing: .04em; }
 .task-strip .goal-fill.min { background: color-mix(in srgb, var(--accent) 75%, #9be3b9); }
+.base-form { margin-bottom: 14px; padding: 14px 18px; border-radius: var(--radius-m); border: 1px dashed var(--hairline-strong); display: grid; gap: 6px; }
+.base-form.primary { border: 1px solid color-mix(in srgb, var(--accent) 45%, transparent); background: color-mix(in srgb, var(--accent-soft) 60%, transparent); }
+.base-form-head { display: flex; align-items: center; gap: 10px; flex-wrap: wrap; }
+.base-form-head strong { font: 650 20px/1.2 var(--font-en); }
+.base-form p { color: var(--text-2); font-size: 14px; }
+.base-form .button-row { margin-top: 4px; }

@@ -1,0 +1,50 @@
+# Leaf — notes for AI agents
+
+Leaf is an offline English → Chinese reading dictionary with FSRS vocabulary review, used by one person on Windows. Python standard-library HTTP server (`app.py`) + vanilla JS front end (`web/`), packaged into `Leaf.exe` with PyInstaller. Replies and UI text are in Chinese.
+
+## Ground rules
+
+- **Never commit `user_data/`** (the personal word list, review history and backups) or anything generated from it except through the definitions workflow below. It is git-ignored.
+- **Test against a copy of the data**, never the real collection: `python app.py --no-browser --port 49195 --data-dir <temp copy>`. Scripts that change the collection (`scripts/definitions.py apply / convert`) back it up first to `user_data/backups/`.
+- Big read-only dictionaries live in `data/` beside `Leaf.exe`; they are not bundled into the exe.
+- Work on `main`; push when the owner asks. Commit messages in English.
+
+## Updating core definitions (the most common request)
+
+Curated core definitions are tracked in **`definitions/`** — read **`definitions/README.md`** first. In short:
+
+1. `python scripts/definitions.py status` — which words are already curated (ledger `definitions/core.json`) and which are new.
+2. `python scripts/definitions.py pending` — writes the new words, with hints, to `definitions/inbox/`.
+3. Write `definitions/batches/<date>-<name>.txt` following the format rules (one sense per line, `【常用】` on common senses first, base forms, Chinese).
+4. `python scripts/definitions.py check <file>` then `apply <file>`; commit the batch, `core.json` and `LOG.md`.
+
+Words the owner edited by hand in the app are kept unless `--force` is given.
+
+## Layout
+
+| Path | What |
+|---|---|
+| `app.py` | Server: lookup, base forms (`base_form`), collection, daily review task (`queue_counts`, `pick_next`, `rate`), stats, backups, window presence / single instance |
+| `dictionary_engine.py`, `learner_dictionary.py`, `learner_corrections.py` | Dictionary presentation from Open Dictionary (learner) + ECDICT |
+| `web/` | `index.html`, `app.js` (UI), `study.js` (pure helpers, tested in Node), `style.css` |
+| `definitions/` | Curated definitions ledger, batches, base-form plan |
+| `scripts/definitions.py` | status / pending / check / apply / forms / convert |
+| `reviews/` | Historical audit records |
+| `tests/` | `python -m unittest discover -s tests` and `node --test tests/test_requests.cjs tests/test_study.cjs`; `python tests/packaged_smoke.py` runs the built exe |
+
+## Review model (keep consistent)
+
+- FSRS-6 with **no minute-level learning steps**; only the first answer of a word each study day updates FSRS. Same-day repeats (answers 不记得 / 费力想起 come back after 3 / 5 other words until 记得) are stored with `mode='practice'`.
+- Today's task = words due before the end of the study day (04:00 local) + today's new words + repeats. Nothing waits for a clock time.
+- Three answers: 1 不记得, 2 费力想起, 3 记得.
+
+## Build and release
+
+```bash
+python -m unittest discover -s tests
+node --test tests/test_requests.cjs tests/test_study.cjs
+powershell -ExecutionPolicy Bypass -File build.ps1   # needs: pip install pyinstaller
+python tests/packaged_smoke.py
+```
+
+`Leaf.exe` stops when its last window closes, and a newer build replaces an older running one on launch, so the owner only needs to close and reopen the window after a rebuild. If `Leaf.exe` is locked during a build, rename it aside first (Windows allows renaming a running exe).

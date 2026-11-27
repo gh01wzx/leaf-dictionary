@@ -1,0 +1,3630 @@
+{
+ "abet": {
+  "text": "【常用】动词：教唆，协助（做坏事）（aid and abet 同谋）",
+  "batch": "2026-11-23-core"
+ },
+ "abortive": {
+  "text": "【常用】形容词：失败的，夭折的（尝试、政变等未成功）",
+  "batch": "2026-11-23-core"
+ },
+ "abrupt": {
+  "text": "【常用】形容词：突然的，意外的\n【常用】形容词：（态度、言语）唐突的，生硬的\n副词：abruptly 突然地；唐突地（加 -ly）",
+  "batch": "2026-11-27-base-forms"
+ },
+ "accompaniment": {
+  "text": "【常用】名词：伴奏\n名词：配菜；伴随物",
+  "batch": "2026-11-23-core"
+ },
+ "accreditation": {
+  "text": "【常用】名词：（官方）认证，资格认可",
+  "batch": "2026-11-23-core"
+ },
+ "acerbic": {
+  "text": "【常用】形容词：（言语）尖刻的，辛辣的",
+  "batch": "2026-11-23-core"
+ },
+ "acute": {
+  "text": "【常用】形容词：严重的，剧烈的（acute pain / shortage）\n【常用】形容词：（疾病）急性的\n形容词：（感觉）敏锐的",
+  "batch": "2026-11-23-core"
+ },
+ "administer": {
+  "text": "【常用】动词：管理，执行（administer a program）\n【常用】动词：给（药），施用（administer a drug）\n动词：主持（宣誓、考试等）",
+  "batch": "2026-11-27-base-forms"
+ },
+ "affidavit": {
+  "text": "【常用】名词：宣誓书，宣誓证词",
+  "batch": "2026-11-23-core"
+ },
+ "affiliate": {
+  "text": "【常用】名词：分支机构，附属机构\n【常用】动词：使隶属，使加入（be affiliated with）",
+  "batch": "2026-11-23-core"
+ },
+ "aftermath": {
+  "text": "【常用】名词：（灾难、冲突的）后果，余波",
+  "batch": "2026-11-23-core"
+ },
+ "agony": {
+  "text": "【常用】名词：极度痛苦（身体或精神）",
+  "batch": "2026-11-23-core"
+ },
+ "aide": {
+  "text": "【常用】名词：助手，助理（政要的）\n名词：副官",
+  "batch": "2026-11-23-core"
+ },
+ "alas": {
+  "text": "【常用】感叹词：唉，可惜（书面）",
+  "batch": "2026-11-23-core"
+ },
+ "alimony": {
+  "text": "【常用】名词：（离婚后付给前配偶的）赡养费",
+  "batch": "2026-11-23-core"
+ },
+ "alluring": {
+  "text": "【常用】形容词：诱人的，迷人的",
+  "batch": "2026-11-23-core"
+ },
+ "allusion": {
+  "text": "【常用】名词：暗指，影射，典故（make an allusion to）",
+  "batch": "2026-11-23-core"
+ },
+ "aloof": {
+  "text": "【常用】形容词：冷淡的，疏远的，不合群的",
+  "batch": "2026-11-23-core"
+ },
+ "alter ego": {
+  "text": "【常用】名词：另一个自我，第二人格\n名词：知己，密友",
+  "batch": "2026-11-23-core"
+ },
+ "amber": {
+  "text": "【常用】名词：琥珀\n名词：琥珀色；（交通灯）黄灯",
+  "batch": "2026-11-23-core"
+ },
+ "ambivalent": {
+  "text": "【常用】形容词：矛盾的，摇摆不定的（同时有两种相反的感受）",
+  "batch": "2026-11-23-core"
+ },
+ "amid": {
+  "text": "【常用】介词：在……之中，在……期间（amid the chaos）",
+  "batch": "2026-11-23-core"
+ },
+ "amiss": {
+  "text": "【常用】形容词：有问题的，不对劲的（something is amiss）",
+  "batch": "2026-11-23-core"
+ },
+ "amorous": {
+  "text": "【常用】形容词：多情的，表示爱意的",
+  "batch": "2026-11-23-core"
+ },
+ "amount to": {
+  "text": "【常用】动词：总计达到\n【常用】动词：相当于，等于（amount to nothing 毫无意义）",
+  "batch": "2026-11-27-base-forms"
+ },
+ "amphibious": {
+  "text": "【常用】形容词：两栖的（动物、车辆）\n形容词：（军事）水陆两栖的，登陆的",
+  "batch": "2026-11-23-core"
+ },
+ "ample": {
+  "text": "【常用】形容词：充足的，足够有余的\n形容词：宽敞的；丰满的",
+  "batch": "2026-11-23-core"
+ },
+ "anarchism": {
+  "text": "【常用】名词：无政府主义",
+  "batch": "2026-11-23-core"
+ },
+ "anecdote": {
+  "text": "【常用】名词：趣闻，轶事\n名词：（不足为凭的）个例",
+  "batch": "2026-11-23-core"
+ },
+ "anesthesia": {
+  "text": "【常用】名词：麻醉",
+  "batch": "2026-11-23-core"
+ },
+ "anguish": {
+  "text": "【常用】名词：极度痛苦，苦恼（多指精神上）",
+  "batch": "2026-11-23-core"
+ },
+ "anonymity": {
+  "text": "【常用】名词：匿名，无名\n名词：默默无闻",
+  "batch": "2026-11-23-core"
+ },
+ "anteroom": {
+  "text": "【常用】名词：前厅，接待室",
+  "batch": "2026-11-23-core"
+ },
+ "anticlimactic": {
+  "text": "【常用】形容词：虎头蛇尾的，令人扫兴的",
+  "batch": "2026-11-23-core"
+ },
+ "apocryphal": {
+  "text": "【常用】形容词：（故事）杜撰的，真实性可疑的",
+  "batch": "2026-11-23-core"
+ },
+ "appalled": {
+  "text": "【常用】形容词：震惊的，惊骇的（对恶劣的事）",
+  "batch": "2026-11-23-core"
+ },
+ "appendectomy": {
+  "text": "【常用】名词：阑尾切除术",
+  "batch": "2026-11-23-core"
+ },
+ "apprehensive": {
+  "text": "【常用】形容词：忧虑的，担心的（apprehensive about）",
+  "batch": "2026-11-23-core"
+ },
+ "ardent": {
+  "text": "【常用】形容词：热情的，热切的（ardent supporter）",
+  "batch": "2026-11-23-core"
+ },
+ "ardor": {
+  "text": "【常用】名词：热情，热忱",
+  "batch": "2026-11-23-core"
+ },
+ "arduous": {
+  "text": "【常用】形容词：艰巨的，费力的",
+  "batch": "2026-11-23-core"
+ },
+ "aristocratic": {
+  "text": "【常用】形容词：贵族的\n形容词：有贵族气派的",
+  "batch": "2026-11-23-core"
+ },
+ "armada": {
+  "text": "【常用】名词：舰队；大批（船只、车辆）",
+  "batch": "2026-11-23-core"
+ },
+ "armistice": {
+  "text": "【常用】名词：停战协定",
+  "batch": "2026-11-23-core"
+ },
+ "arsenal": {
+  "text": "【常用】名词：军火库；武器储备\n【常用】名词：（应对问题的）一整套手段",
+  "batch": "2026-11-23-core"
+ },
+ "ascent": {
+  "text": "【常用】名词：上升，攀登\n【常用】名词：（地位的）上升，崛起\n名词：上坡路",
+  "batch": "2026-11-23-core"
+ },
+ "aspiring": {
+  "text": "【常用】形容词：有抱负的，想成为……的（aspiring writer）",
+  "batch": "2026-11-23-core"
+ },
+ "assuage": {
+  "text": "【常用】动词：减轻，缓和（痛苦、焦虑、内疚）",
+  "batch": "2026-11-23-core"
+ },
+ "assurance": {
+  "text": "【常用】名词：保证，担保\n【常用】名词：自信，把握",
+  "batch": "2026-11-23-core"
+ },
+ "astute": {
+  "text": "【常用】形容词：精明的，敏锐的",
+  "batch": "2026-11-23-core"
+ },
+ "atelier": {
+  "text": "【常用】名词：（艺术家、设计师的）工作室",
+  "batch": "2026-11-23-core"
+ },
+ "atrocity": {
+  "text": "【常用】名词：暴行，残暴行为",
+  "batch": "2026-11-23-core"
+ },
+ "atrophy": {
+  "text": "【常用】动词：（肌肉、器官）萎缩\n【常用】动词：（能力）退化，衰退\n名词：萎缩；衰退",
+  "batch": "2026-11-27-base-forms"
+ },
+ "audacious": {
+  "text": "【常用】形容词：大胆的，敢于冒险的\n形容词：鲁莽的，放肆的",
+  "batch": "2026-11-23-core"
+ },
+ "auspices": {
+  "text": "【常用】名词：赞助，主持（under the auspices of）",
+  "batch": "2026-11-23-core"
+ },
+ "avail": {
+  "text": "【常用】名词：效用（to no avail 徒劳）\n动词：利用（avail oneself of）",
+  "batch": "2026-11-23-core"
+ },
+ "avert": {
+  "text": "【常用】动词：防止，避免（坏事发生）\n【常用】动词：转移（目光）（avert one's eyes）",
+  "batch": "2026-11-23-core"
+ },
+ "avid": {
+  "text": "【常用】形容词：热衷的，渴望的（an avid reader）\n副词：avidly 热切地，贪婪地（加 -ly）",
+  "batch": "2026-11-27-base-forms"
+ },
+ "awe": {
+  "text": "【常用】名词：敬畏，惊叹（in awe of）\n动词：使敬畏",
+  "batch": "2026-11-23-core"
+ },
+ "ballot": {
+  "text": "【常用】名词：选票；投票\n动词：投票表决",
+  "batch": "2026-11-23-core"
+ },
+ "barb": {
+  "text": "【常用】名词：挖苦话，带刺的话\n名词：倒刺，倒钩",
+  "batch": "2026-11-23-core"
+ },
+ "barge": {
+  "text": "【常用】名词：驳船\n【常用】动词：乱闯，冲撞（barge in / into）",
+  "batch": "2026-11-27-base-forms"
+ },
+ "barrage": {
+  "text": "【常用】名词：（问题、批评等）接连不断，一连串\n【常用】名词：密集炮火",
+  "batch": "2026-11-23-core"
+ },
+ "barter": {
+  "text": "【常用】动词：以物易物\n名词：易货交易",
+  "batch": "2026-11-23-core"
+ },
+ "bask": {
+  "text": "【常用】动词：晒太阳，取暖\n【常用】动词：沉浸于（赞美、关注）（bask in）",
+  "batch": "2026-11-23-core"
+ },
+ "beakish": {
+  "text": "【常用】形容词：（鼻子）像鸟喙的，鹰钩状的",
+  "batch": "2026-11-23-core"
+ },
+ "bedridden": {
+  "text": "【常用】形容词：卧床不起的",
+  "batch": "2026-11-23-core"
+ },
+ "bedroll": {
+  "text": "【常用】名词：铺盖卷",
+  "batch": "2026-11-23-core"
+ },
+ "befall": {
+  "text": "【常用】动词：（坏事）降临到，发生在（书面）",
+  "batch": "2026-11-23-core"
+ },
+ "belated": {
+  "text": "【常用】形容词：迟来的，误期的（belated apology）",
+  "batch": "2026-11-23-core"
+ },
+ "beleaguer": {
+  "text": "【常用】动词：使烦恼，使处境艰难\n动词：围困",
+  "batch": "2026-11-23-core"
+ },
+ "beleaguered": {
+  "text": "【常用】形容词：处境艰难的，饱受困扰的\n形容词：被围困的",
+  "batch": "2026-11-23-core"
+ },
+ "berating": {
+  "text": "【常用】动词：严厉斥责（berate 的现在分词）",
+  "batch": "2026-11-23-core"
+ },
+ "bereft": {
+  "text": "【常用】形容词：缺乏的，失去的（bereft of）\n【常用】形容词：丧失亲人而悲痛的",
+  "batch": "2026-11-23-core"
+ },
+ "berserk": {
+  "text": "【常用】形容词：狂暴的，失控的（go berserk）",
+  "batch": "2026-11-23-core"
+ },
+ "besiege": {
+  "text": "【常用】动词：包围，围攻\n【常用】动词：（请求、人群）纷纷涌向，困扰",
+  "batch": "2026-11-23-core"
+ },
+ "besmirch": {
+  "text": "【常用】动词：玷污，诋毁（名誉）",
+  "batch": "2026-11-23-core"
+ },
+ "betroth": {
+  "text": "【常用】动词：使订婚（be betrothed to）",
+  "batch": "2026-11-23-core"
+ },
+ "blackwater fever": {
+  "text": "【常用】名词：黑尿热（疟疾并发症）",
+  "batch": "2026-11-23-core"
+ },
+ "bleak": {
+  "text": "【常用】形容词：（前景）暗淡的，无望的\n形容词：荒凉的，阴冷的",
+  "batch": "2026-11-23-core"
+ },
+ "blithe": {
+  "text": "【常用】形容词：漫不经心的，满不在乎的\n形容词：快乐无忧的\n副词：blithely 满不在乎地（加 -ly）",
+  "batch": "2026-11-27-base-forms"
+ },
+ "blurt": {
+  "text": "【常用】动词：脱口而出（blurt out）",
+  "batch": "2026-11-23-core"
+ },
+ "boast": {
+  "text": "【常用】动词：自夸，吹嘘（boast about / of）\n【常用】动词：拥有（值得骄傲的事物）（The city boasts a fine museum）\n名词：自夸的话",
+  "batch": "2026-11-27-base-forms"
+ },
+ "bohemian": {
+  "text": "【常用】形容词：放荡不羁的，不守常规的（多指艺术家）\n名词：放荡不羁的文人",
+  "batch": "2026-11-23-core"
+ },
+ "boisterous": {
+  "text": "【常用】形容词：喧闹的，活跃的",
+  "batch": "2026-11-23-core"
+ },
+ "bombard": {
+  "text": "【常用】动词：轰炸，炮击\n【常用】动词：（问题、信息）连番轰炸（bombard sb with）\n名词：bombardment 轰炸；连番轰炸（加 -ment）",
+  "batch": "2026-11-27-base-forms"
+ },
+ "bombardier": {
+  "text": "【常用】名词：（轰炸机）投弹手\n名词：炮兵下士",
+  "batch": "2026-11-23-core"
+ },
+ "bore": {
+  "text": "【常用】动词：使厌烦\n【常用】名词：令人厌烦的人或事\n【常用】动词：bear 的过去式\n动词：钻（孔）",
+  "batch": "2026-11-23-core"
+ },
+ "boulevardier": {
+  "text": "【常用】名词：（常出入时髦场所的）都市闲人，纨绔子弟",
+  "batch": "2026-11-23-core"
+ },
+ "bouquet": {
+  "text": "【常用】名词：花束\n名词：（酒的）香气",
+  "batch": "2026-11-23-core"
+ },
+ "bout": {
+  "text": "【常用】名词：一阵，一次发作（a bout of flu）\n名词：（拳击等）一场比赛",
+  "batch": "2026-11-23-core"
+ },
+ "bow door": {
+  "text": "【常用】名词：（船的）艏门，船头舱门",
+  "batch": "2026-11-23-core"
+ },
+ "brackish": {
+  "text": "【常用】形容词：（水）微咸的",
+  "batch": "2026-11-23-core"
+ },
+ "braintrust": {
+  "text": "【常用】名词：智囊团",
+  "batch": "2026-11-23-core"
+ },
+ "brandished": {
+  "text": "【常用】动词：挥舞（武器等）（brandish 的过去式）",
+  "batch": "2026-11-23-core"
+ },
+ "breed": {
+  "text": "【常用】动词：繁殖，饲养\n【常用】名词：品种\n【常用】动词：滋生，导致（familiarity breeds contempt）",
+  "batch": "2026-11-23-core"
+ },
+ "bristle": {
+  "text": "【常用】动词：发怒，恼火（bristle at）\n【常用】动词：布满（bristle with）\n动词：（毛发）竖起\n名词：硬毛，鬃毛",
+  "batch": "2026-11-27-base-forms"
+ },
+ "bronchitis": {
+  "text": "【常用】名词：支气管炎",
+  "batch": "2026-11-23-core"
+ },
+ "bulge": {
+  "text": "【常用】动词：鼓起，凸出\n【常用】名词：凸起，鼓包\n名词：（数量）激增",
+  "batch": "2026-11-23-core"
+ },
+ "burgeon": {
+  "text": "【常用】动词：迅速发展，激增",
+  "batch": "2026-11-23-core"
+ },
+ "burly": {
+  "text": "【常用】形容词：魁梧的，粗壮结实的",
+  "batch": "2026-11-23-core"
+ },
+ "bustling": {
+  "text": "【常用】形容词：熙熙攘攘的，繁忙热闹的",
+  "batch": "2026-11-23-core"
+ },
+ "cactus": {
+  "text": "【常用】名词：仙人掌",
+  "batch": "2026-11-23-core"
+ },
+ "cagey": {
+  "text": "【常用】形容词：讳莫如深的，不肯直说的",
+  "batch": "2026-11-23-core"
+ },
+ "callous": {
+  "text": "【常用】形容词：冷酷无情的，麻木不仁的",
+  "batch": "2026-11-23-core"
+ },
+ "callus": {
+  "text": "【常用】名词：老茧，胼胝\n名词：（骨折处的）骨痂",
+  "batch": "2026-11-23-core"
+ },
+ "candid": {
+  "text": "【常用】形容词：坦率的，直言不讳的\n形容词：（照片）抓拍的",
+  "batch": "2026-11-23-core"
+ },
+ "canonical": {
+  "text": "【常用】形容词：公认的，权威的，正统的\n【常用】形容词：（技术上）标准的，规范的\n形容词：（作品）官方设定的，正典的",
+  "batch": "2026-11-23-core"
+ },
+ "careening": {
+  "text": "【常用】动词：（失控地）疾驰，猛冲（careen 的现在分词）",
+  "batch": "2026-11-23-core"
+ },
+ "career": {
+  "text": "【常用】名词：职业，生涯\n动词：（失控地）飞驰，猛冲（career down the road）",
+  "batch": "2026-11-27-base-forms"
+ },
+ "carnival": {
+  "text": "【常用】名词：狂欢节，嘉年华\n名词：流动游乐场",
+  "batch": "2026-11-23-core"
+ },
+ "cash in": {
+  "text": "【常用】动词：趁机获利（cash in on）\n【常用】动词：把……兑换成现金",
+  "batch": "2026-11-23-core"
+ },
+ "casserole": {
+  "text": "【常用】名词：砂锅菜，焙盘菜\n名词：（带盖的）砂锅，焙盘",
+  "batch": "2026-11-23-core"
+ },
+ "castrate": {
+  "text": "【常用】动词：阉割\n动词：削弱，使失去力量",
+  "batch": "2026-11-23-core"
+ },
+ "catalyst": {
+  "text": "【常用】名词：促成因素，导火索（catalyst for change）\n【常用】名词：催化剂",
+  "batch": "2026-11-23-core"
+ },
+ "catapult": {
+  "text": "【常用】动词：猛然推上（某地位）；弹射\n名词：弹弓；投石器；（航母）弹射器",
+  "batch": "2026-11-23-core"
+ },
+ "catcall": {
+  "text": "【常用】名词：（表示不满或调戏的）嘘声，口哨\n动词：喝倒彩；吹口哨调戏",
+  "batch": "2026-11-23-core"
+ },
+ "catch wind of": {
+  "text": "【常用】短语：听到……的风声，得知（catch-caught-caught）",
+  "batch": "2026-11-27-base-forms"
+ },
+ "cede": {
+  "text": "【常用】动词：割让，让出（领土、权利）",
+  "batch": "2026-11-27-base-forms"
+ },
+ "cellar": {
+  "text": "【常用】名词：地窖，地下室\n名词：酒窖；（收藏的）酒",
+  "batch": "2026-11-27-base-forms"
+ },
+ "centimos": {
+  "text": "【常用】名词：分（某些货币单位，1/100）（céntimo 的复数）",
+  "batch": "2026-11-23-core"
+ },
+ "chaise": {
+  "text": "【常用】名词：躺椅（chaise longue）\n名词：轻便马车",
+  "batch": "2026-11-23-core"
+ },
+ "chant": {
+  "text": "【常用】动词：反复呼喊，齐声喊（口号）\n【常用】名词：口号；圣歌\n动词：吟唱，诵经",
+  "batch": "2026-11-23-core"
+ },
+ "chic": {
+  "text": "【常用】形容词：别致的，时髦雅致的\n名词：时髦，优雅",
+  "batch": "2026-11-23-core"
+ },
+ "choppy": {
+  "text": "【常用】形容词：（水面）波涛起伏的\n【常用】形容词：断断续续的，不连贯的",
+  "batch": "2026-11-23-core"
+ },
+ "chronological": {
+  "text": "【常用】形容词：按时间顺序的",
+  "batch": "2026-11-23-core"
+ },
+ "chuckle": {
+  "text": "【常用】动词：轻声笑，暗笑\n名词：轻笑",
+  "batch": "2026-11-23-core"
+ },
+ "chum": {
+  "text": "【常用】名词：好友，伙伴（口语）",
+  "batch": "2026-11-23-core"
+ },
+ "chummy": {
+  "text": "【常用】形容词：亲密的，友好的（口语）",
+  "batch": "2026-11-23-core"
+ },
+ "churn": {
+  "text": "【常用】动词：搅动，翻腾\n【常用】动词：大量生产（churn out）\n动词：（胃）翻腾，（心里）不安",
+  "batch": "2026-11-23-core"
+ },
+ "chute": {
+  "text": "【常用】名词：滑道，斜槽\n名词：降落伞（口语，parachute 的简称）",
+  "batch": "2026-11-27-base-forms"
+ },
+ "citadel": {
+  "text": "【常用】名词：城堡，要塞\n名词：堡垒，大本营（比喻）",
+  "batch": "2026-11-23-core"
+ },
+ "clad": {
+  "text": "【常用】形容词：穿着……的（leather-clad）\n【常用】形容词：覆盖着……的（ivy-clad）",
+  "batch": "2026-11-23-core"
+ },
+ "clamber": {
+  "text": "【常用】动词：（手脚并用地）攀爬",
+  "batch": "2026-11-23-core"
+ },
+ "clandestine": {
+  "text": "【常用】形容词：秘密的，暗中的",
+  "batch": "2026-11-23-core"
+ },
+ "clemency": {
+  "text": "【常用】名词：宽大处理，仁慈\n名词：（官方的）减刑，赦免",
+  "batch": "2026-11-23-core"
+ },
+ "cling": {
+  "text": "【常用】动词：紧抓，紧贴（cling-clung-clung）\n【常用】动词：坚持，不放弃（信念、希望）（cling to）",
+  "batch": "2026-11-27-base-forms"
+ },
+ "clingy": {
+  "text": "【常用】形容词：黏人的，过分依赖的\n形容词：（衣服）紧贴身体的",
+  "batch": "2026-11-23-core"
+ },
+ "clucking": {
+  "text": "【常用】动词：（母鸡）咯咯叫（cluck 的现在分词）\n【常用】动词：咂舌（表示担忧或不满）",
+  "batch": "2026-11-23-core"
+ },
+ "clutch": {
+  "text": "【常用】动词：紧抓，攥紧\n名词：（汽车）离合器\n名词：手拿包；掌控（in the clutches of）",
+  "batch": "2026-11-23-core"
+ },
+ "coalition": {
+  "text": "【常用】名词：联盟，联合政府",
+  "batch": "2026-11-23-core"
+ },
+ "cobble": {
+  "text": "【常用】动词：拼凑（cobble together）\n名词：鹅卵石（铺路用）",
+  "batch": "2026-11-23-core"
+ },
+ "cobble together": {
+  "text": "【常用】动词：拼凑，草草凑成",
+  "batch": "2026-11-23-core"
+ },
+ "cockpit": {
+  "text": "【常用】名词：（飞机）驾驶舱；（赛车）驾驶座\n名词：冲突中心，战场",
+  "batch": "2026-11-23-core"
+ },
+ "cocoa": {
+  "text": "【常用】名词：可可粉\n【常用】名词：热可可（饮料）",
+  "batch": "2026-11-23-core"
+ },
+ "codeine": {
+  "text": "【常用】名词：可待因（止痛止咳药）",
+  "batch": "2026-11-23-core"
+ },
+ "cogwheel": {
+  "text": "【常用】名词：齿轮",
+  "batch": "2026-11-23-core"
+ },
+ "collectivize": {
+  "text": "【常用】动词：使集体化",
+  "batch": "2026-11-23-core"
+ },
+ "column": {
+  "text": "【常用】名词：柱子\n【常用】名词：（表格的）纵列；（报刊的）栏\n【常用】名词：专栏\n名词：（人、车的）纵队",
+  "batch": "2026-11-23-core"
+ },
+ "columnist": {
+  "text": "【常用】名词：专栏作家",
+  "batch": "2026-11-23-core"
+ },
+ "comic": {
+  "text": "【常用】形容词：滑稽的，好笑的\n【常用】名词：连环画；喜剧演员\n副词：comically 滑稽地（加 -ly）",
+  "batch": "2026-11-27-base-forms"
+ },
+ "comintern": {
+  "text": "【常用】名词：共产国际（1919–1943）",
+  "batch": "2026-11-23-core"
+ },
+ "commando": {
+  "text": "【常用】名词：突击队员；突击队",
+  "batch": "2026-11-23-core"
+ },
+ "commemorative": {
+  "text": "【常用】形容词：纪念性的（commemorative stamp）",
+  "batch": "2026-11-23-core"
+ },
+ "commodore": {
+  "text": "【常用】名词：海军准将\n名词：船队队长",
+  "batch": "2026-11-23-core"
+ },
+ "commotion": {
+  "text": "【常用】名词：骚动，混乱，喧闹",
+  "batch": "2026-11-23-core"
+ },
+ "complexion": {
+  "text": "【常用】名词：肤色，面色\n名词：（事情的）性质，局面（put a different complexion on）",
+  "batch": "2026-11-23-core"
+ },
+ "compound": {
+  "text": "【常用】动词：使（问题）加重\n【常用】名词：化合物；混合物\n名词：（有围墙的）院落，大院\n形容词：复合的",
+  "batch": "2026-11-23-core"
+ },
+ "conceive": {
+  "text": "【常用】动词：构想，设想\n【常用】动词：怀孕",
+  "batch": "2026-11-23-core"
+ },
+ "concise": {
+  "text": "【常用】形容词：简明的，简洁的",
+  "batch": "2026-11-23-core"
+ },
+ "conducive": {
+  "text": "【常用】形容词：有助于……的（conducive to）",
+  "batch": "2026-11-23-core"
+ },
+ "confer": {
+  "text": "【常用】动词：授予（称号、权利）\n【常用】动词：商讨，协商（confer with）",
+  "batch": "2026-11-23-core"
+ },
+ "confide": {
+  "text": "【常用】动词：吐露（秘密、心事）（confide in sb 信任某人并倾诉）",
+  "batch": "2026-11-23-core"
+ },
+ "congenial": {
+  "text": "【常用】形容词：（人）意气相投的，和善的\n形容词：（环境）宜人的，合意的",
+  "batch": "2026-11-23-core"
+ },
+ "conjectural": {
+  "text": "【常用】形容词：推测的，猜测的",
+  "batch": "2026-11-23-core"
+ },
+ "conjecture": {
+  "text": "【常用】名词：推测，猜想\n动词：推测，猜想",
+  "batch": "2026-11-23-core"
+ },
+ "connotation": {
+  "text": "【常用】名词：隐含意义，言外之意",
+  "batch": "2026-11-23-core"
+ },
+ "consort": {
+  "text": "【常用】动词：厮混，来往（consort with，多含贬义）\n名词：（君主的）配偶",
+  "batch": "2026-11-23-core"
+ },
+ "consummate": {
+  "text": "【常用】形容词：技艺高超的，完美的\n动词：完成（交易）；（婚姻）圆房",
+  "batch": "2026-11-23-core"
+ },
+ "contend": {
+  "text": "【常用】动词：应对，处理（困难）（contend with）\n【常用】动词：主张，声称\n动词：竞争，争夺（contend for）",
+  "batch": "2026-11-23-core"
+ },
+ "contest": {
+  "text": "【常用】名词：比赛，竞赛；争夺\n【常用】动词：对……提出异议（contest a result）\n动词：争夺",
+  "batch": "2026-11-23-core"
+ },
+ "contingent": {
+  "text": "【常用】形容词：取决于……的（contingent on）\n名词：（派出的）代表团，分遣队",
+  "batch": "2026-11-23-core"
+ },
+ "contort": {
+  "text": "【常用】动词：（使）扭曲，（使）变形",
+  "batch": "2026-11-23-core"
+ },
+ "convalescing": {
+  "text": "【常用】动词：康复，休养（convalesce 的现在分词）",
+  "batch": "2026-11-23-core"
+ },
+ "convene": {
+  "text": "【常用】动词：召集（会议）；集合",
+  "batch": "2026-11-23-core"
+ },
+ "convent": {
+  "text": "【常用】名词：女修道院",
+  "batch": "2026-11-23-core"
+ },
+ "convivial": {
+  "text": "【常用】形容词：欢乐的，宴饮交际的\n形容词：好交际的",
+  "batch": "2026-11-23-core"
+ },
+ "conviviality": {
+  "text": "【常用】名词：欢乐的气氛，友好热闹",
+  "batch": "2026-11-23-core"
+ },
+ "convoy": {
+  "text": "【常用】名词：车队，船队（结队行进）\n动词：护送，护航",
+  "batch": "2026-11-23-core"
+ },
+ "convulsive": {
+  "text": "【常用】形容词：抽搐的，痉挛般的（convulsive laughter）",
+  "batch": "2026-11-23-core"
+ },
+ "coolie": {
+  "text": "【常用】名词：苦力（旧称，含贬义）",
+  "batch": "2026-11-23-core"
+ },
+ "cordon": {
+  "text": "【常用】名词：警戒线，封锁线\n【常用】动词：封锁（cordon off）",
+  "batch": "2026-11-23-core"
+ },
+ "corkscrew": {
+  "text": "【常用】名词：开塞钻，红酒起子\n形容词：螺旋状的",
+  "batch": "2026-11-23-core"
+ },
+ "corollary": {
+  "text": "【常用】名词：必然结果，推论",
+  "batch": "2026-11-23-core"
+ },
+ "coronation": {
+  "text": "【常用】名词：加冕礼",
+  "batch": "2026-11-23-core"
+ },
+ "corps": {
+  "text": "【常用】名词：军团；兵种部队\n【常用】名词：（从事某工作的）团体（press corps 记者团）",
+  "batch": "2026-11-23-core"
+ },
+ "cortege": {
+  "text": "【常用】名词：送葬队伍；随行人员",
+  "batch": "2026-11-23-core"
+ },
+ "cosmopolitan": {
+  "text": "【常用】形容词：（城市）国际化的，多元文化的\n【常用】形容词：（人）见多识广的，有国际视野的",
+  "batch": "2026-11-23-core"
+ },
+ "cot": {
+  "text": "【常用】名词：（英）婴儿床\n【常用】名词：（美）折叠床，行军床",
+  "batch": "2026-11-23-core"
+ },
+ "counseled": {
+  "text": "【常用】动词：劝告，建议（counsel 的过去式）\n【常用】动词：（心理）辅导（counsel 的过去式）",
+  "batch": "2026-11-23-core"
+ },
+ "count": {
+  "text": "【常用】动词：数，计算\n【常用】动词：重要，有价值\n【常用】名词：总数；计数\n名词：伯爵",
+  "batch": "2026-11-23-core"
+ },
+ "countess": {
+  "text": "【常用】名词：伯爵夫人；女伯爵",
+  "batch": "2026-11-23-core"
+ },
+ "court martial": {
+  "text": "【常用】名词：军事法庭\n【常用】动词：送交军事法庭审判",
+  "batch": "2026-11-23-core"
+ },
+ "courteous": {
+  "text": "【常用】形容词：有礼貌的，谦恭的",
+  "batch": "2026-11-23-core"
+ },
+ "cramped": {
+  "text": "【常用】形容词：（空间）狭窄的，拥挤的",
+  "batch": "2026-11-23-core"
+ },
+ "creel": {
+  "text": "【常用】名词：（钓鱼用的）鱼篓",
+  "batch": "2026-11-23-core"
+ },
+ "crest": {
+  "text": "【常用】名词：（山、浪的）顶峰\n名词：（鸟的）冠；（家族、团体的）徽章\n动词：到达顶点",
+  "batch": "2026-11-23-core"
+ },
+ "crippling": {
+  "text": "【常用】形容词：严重损害的，使瘫痪的（crippling debt）\n形容词：致残的",
+  "batch": "2026-11-23-core"
+ },
+ "croft": {
+  "text": "【常用】名词：（苏格兰的）小农场，佃农田",
+  "batch": "2026-11-23-core"
+ },
+ "cropped": {
+  "text": "【常用】形容词：（头发）剪短的\n【常用】形容词：（图片）裁剪过的\n形容词：（衣服）短款的，露腰的",
+  "batch": "2026-11-23-core"
+ },
+ "crusty": {
+  "text": "【常用】形容词：有硬皮的，外皮酥脆的\n【常用】形容词：（人）脾气暴躁的，粗暴的",
+  "batch": "2026-11-23-core"
+ },
+ "crutch": {
+  "text": "【常用】名词：拐杖（on crutches 拄着拐杖）\n【常用】名词：精神支柱，依赖（比喻）",
+  "batch": "2026-11-27-base-forms"
+ },
+ "crystalline": {
+  "text": "【常用】形容词：晶体的，结晶的\n形容词：清澈透明的",
+  "batch": "2026-11-23-core"
+ },
+ "cufflink": {
+  "text": "【常用】名词：袖扣",
+  "batch": "2026-11-23-core"
+ },
+ "culminate": {
+  "text": "【常用】动词：最终达到（高潮），以……告终（culminate in）",
+  "batch": "2026-11-23-core"
+ },
+ "cunning": {
+  "text": "【常用】形容词：狡猾的，诡计多端的\n名词：狡猾，诡计",
+  "batch": "2026-11-23-core"
+ },
+ "curtail": {
+  "text": "【常用】动词：削减，限制，缩短",
+  "batch": "2026-11-23-core"
+ },
+ "dainty": {
+  "text": "【常用】形容词：小巧精致的，秀气的\n形容词：（动作）轻盈优雅的",
+  "batch": "2026-11-23-core"
+ },
+ "dapper": {
+  "text": "【常用】形容词：（男子）衣着整洁利落的",
+  "batch": "2026-11-23-core"
+ },
+ "dart": {
+  "text": "【常用】动词：猛冲，飞奔\n【常用】名词：飞镖\n动词：投射（目光）（dart a glance）",
+  "batch": "2026-11-23-core"
+ },
+ "debilitate": {
+  "text": "【常用】动词：使衰弱，削弱",
+  "batch": "2026-11-23-core"
+ },
+ "debonair": {
+  "text": "【常用】形容词：（男子）温文尔雅的，风度翩翩的",
+  "batch": "2026-11-23-core"
+ },
+ "debut": {
+  "text": "【常用】名词：首次登台，首次亮相\n【常用】动词：首次推出，首次亮相",
+  "batch": "2026-11-23-core"
+ },
+ "decadence": {
+  "text": "【常用】名词：堕落，颓废，奢靡",
+  "batch": "2026-11-23-core"
+ },
+ "decree": {
+  "text": "【常用】名词：法令，判决\n【常用】动词：下令，颁布",
+  "batch": "2026-11-23-core"
+ },
+ "deem": {
+  "text": "【常用】动词：认为，视为（正式）",
+  "batch": "2026-11-23-core"
+ },
+ "deference": {
+  "text": "【常用】名词：尊重，顺从（in deference to 出于对……的尊重）",
+  "batch": "2026-11-23-core"
+ },
+ "defiance": {
+  "text": "【常用】名词：违抗，蔑视（in defiance of）",
+  "batch": "2026-11-23-core"
+ },
+ "delicacy": {
+  "text": "【常用】名词：佳肴，珍馐\n【常用】名词：微妙，棘手（需要谨慎处理）\n名词：精致；纤弱",
+  "batch": "2026-11-23-core"
+ },
+ "delirious": {
+  "text": "【常用】形容词：神志不清的，说胡话的\n【常用】形容词：极度兴奋的",
+  "batch": "2026-11-23-core"
+ },
+ "demagogic": {
+  "text": "【常用】形容词：煽动民心的，蛊惑人心的",
+  "batch": "2026-11-23-core"
+ },
+ "demagogue": {
+  "text": "【常用】名词：煽动家，蛊惑民心的政客",
+  "batch": "2026-11-23-core"
+ },
+ "demeanor": {
+  "text": "【常用】名词：举止，神态，态度",
+  "batch": "2026-11-23-core"
+ },
+ "denunciation": {
+  "text": "【常用】名词：公开谴责\n名词：告发",
+  "batch": "2026-11-23-core"
+ },
+ "deprave": {
+  "text": "【常用】动词：使堕落，使腐化",
+  "batch": "2026-11-23-core"
+ },
+ "deprivation": {
+  "text": "【常用】名词：匮乏，缺失（sleep deprivation）\n名词：贫困",
+  "batch": "2026-11-23-core"
+ },
+ "derelict": {
+  "text": "【常用】形容词：废弃的，破败的\n形容词：玩忽职守的\n名词：流浪汉",
+  "batch": "2026-11-23-core"
+ },
+ "dereliction": {
+  "text": "【常用】名词：失职，玩忽职守（dereliction of duty）\n名词：荒废",
+  "batch": "2026-11-23-core"
+ },
+ "dervish": {
+  "text": "【常用】名词：（伊斯兰教苏菲派）托钵僧，旋转舞修行者",
+  "batch": "2026-11-23-core"
+ },
+ "desolation": {
+  "text": "【常用】名词：荒凉，荒芜\n【常用】名词：凄凉，孤寂悲痛",
+  "batch": "2026-11-23-core"
+ },
+ "despair": {
+  "text": "【常用】名词：绝望（in despair）\n【常用】动词：绝望（despair of）\n形容词：despairing 绝望的",
+  "batch": "2026-11-27-base-forms"
+ },
+ "destitute": {
+  "text": "【常用】形容词：赤贫的，一无所有的",
+  "batch": "2026-11-23-core"
+ },
+ "detonate": {
+  "text": "【常用】动词：引爆；爆炸",
+  "batch": "2026-11-23-core"
+ },
+ "devise": {
+  "text": "【常用】动词：设计，想出（办法、计划）",
+  "batch": "2026-11-23-core"
+ },
+ "dictum": {
+  "text": "【常用】名词：格言，名言\n名词：权威意见",
+  "batch": "2026-11-23-core"
+ },
+ "diehard": {
+  "text": "【常用】名词：顽固分子，死硬派；铁杆支持者\n【常用】形容词：顽固的，死忠的",
+  "batch": "2026-11-23-core"
+ },
+ "dike": {
+  "text": "【常用】名词：堤坝，堤防\n名词：沟渠",
+  "batch": "2026-11-23-core"
+ },
+ "directive": {
+  "text": "【常用】名词：指令，指示",
+  "batch": "2026-11-23-core"
+ },
+ "disarming": {
+  "text": "【常用】形容词：让人放下戒心的，消除敌意的（a disarming smile）\n副词：disarmingly 令人消除敌意地（加 -ly）",
+  "batch": "2026-11-27-base-forms"
+ },
+ "disband": {
+  "text": "【常用】动词：解散（组织、队伍）",
+  "batch": "2026-11-23-core"
+ },
+ "discern": {
+  "text": "【常用】动词：察觉，看出\n【常用】动词：辨别，分辨",
+  "batch": "2026-11-23-core"
+ },
+ "disciple": {
+  "text": "【常用】名词：门徒，追随者",
+  "batch": "2026-11-23-core"
+ },
+ "disdainful": {
+  "text": "【常用】形容词：轻蔑的，鄙视的（disdainful of）\n副词：disdainfully 轻蔑地（加 -ly）",
+  "batch": "2026-11-27-base-forms"
+ },
+ "disgorge": {
+  "text": "【常用】动词：吐出，涌出\n动词：（车辆）涌出（乘客）",
+  "batch": "2026-11-23-core"
+ },
+ "disheartening": {
+  "text": "【常用】形容词：令人沮丧的，使人泄气的",
+  "batch": "2026-11-23-core"
+ },
+ "disheveled": {
+  "text": "【常用】形容词：（头发、衣服）凌乱的，不整洁的",
+  "batch": "2026-11-23-core"
+ },
+ "disillusioned": {
+  "text": "【常用】形容词：幻想破灭的，大失所望的",
+  "batch": "2026-11-23-core"
+ },
+ "dismay": {
+  "text": "【常用】名词：沮丧，惊愕\n动词：使沮丧，使惊愕",
+  "batch": "2026-11-23-core"
+ },
+ "dispel": {
+  "text": "【常用】动词：消除，驱散（疑虑、恐惧、谣言）",
+  "batch": "2026-11-23-core"
+ },
+ "displace": {
+  "text": "【常用】动词：迫使离开家园（displaced people 流离失所者）\n【常用】动词：取代，替代\n动词：移动……的位置",
+  "batch": "2026-11-23-core"
+ },
+ "disposition": {
+  "text": "【常用】名词：性情，性格\n名词：倾向，意向（a disposition to do）\n名词：（正式）处置，安排",
+  "batch": "2026-11-23-core"
+ },
+ "dissension": {
+  "text": "【常用】名词：意见分歧，纠纷，不和",
+  "batch": "2026-11-23-core"
+ },
+ "dissipate": {
+  "text": "【常用】动词：（使）消散，逐渐消失\n动词：挥霍，浪费",
+  "batch": "2026-11-23-core"
+ },
+ "diversion": {
+  "text": "【常用】名词：转移注意力（的事）\n【常用】名词：（交通）改道\n名词：消遣，娱乐",
+  "batch": "2026-11-23-core"
+ },
+ "doddering": {
+  "text": "【常用】形容词：（因年老）步履蹒跚的，老态龙钟的",
+  "batch": "2026-11-23-core"
+ },
+ "doldrums": {
+  "text": "【常用】名词：低迷，停滞不前（in the doldrums）\n名词：情绪低落",
+  "batch": "2026-11-23-core"
+ },
+ "dossier": {
+  "text": "【常用】名词：档案，卷宗",
+  "batch": "2026-11-23-core"
+ },
+ "draped": {
+  "text": "【常用】动词：披上，搭着（drape 的过去式）\n形容词：（布料）垂挂着的",
+  "batch": "2026-11-23-core"
+ },
+ "dreaded": {
+  "text": "【常用】形容词：可怕的，令人畏惧的",
+  "batch": "2026-11-23-core"
+ },
+ "dreary": {
+  "text": "【常用】形容词：沉闷的，单调乏味的\n形容词：阴沉的",
+  "batch": "2026-11-23-core"
+ },
+ "drench": {
+  "text": "【常用】动词：使湿透，浸透",
+  "batch": "2026-11-23-core"
+ },
+ "droll": {
+  "text": "【常用】形容词：滑稽的，冷幽默的",
+  "batch": "2026-11-23-core"
+ },
+ "drolly": {
+  "text": "【常用】副词：滑稽地，冷幽默地",
+  "batch": "2026-11-23-core"
+ },
+ "drowsy": {
+  "text": "【常用】形容词：昏昏欲睡的\n形容词：令人昏昏欲睡的",
+  "batch": "2026-11-23-core"
+ },
+ "dubious": {
+  "text": "【常用】形容词：可疑的，靠不住的\n【常用】形容词：怀疑的，半信半疑的（dubious about）",
+  "batch": "2026-11-23-core"
+ },
+ "dugout": {
+  "text": "【常用】名词：防空洞，掩体\n名词：（棒球）球员休息区\n名词：独木舟",
+  "batch": "2026-11-23-core"
+ },
+ "duress": {
+  "text": "【常用】名词：胁迫，强迫（under duress）",
+  "batch": "2026-11-23-core"
+ },
+ "dwelling": {
+  "text": "【常用】名词：住所，住宅（正式）",
+  "batch": "2026-11-23-core"
+ },
+ "dwindle": {
+  "text": "【常用】动词：逐渐减少，缩小",
+  "batch": "2026-11-23-core"
+ },
+ "dysentery": {
+  "text": "【常用】名词：痢疾",
+  "batch": "2026-11-23-core"
+ },
+ "earmark": {
+  "text": "【常用】动词：指定（资金）用途，专款专用\n名词：特征，标记",
+  "batch": "2026-11-23-core"
+ },
+ "earnest": {
+  "text": "【常用】形容词：认真的，诚挚的\n【常用】名词：认真（in earnest 认真地；正式地）",
+  "batch": "2026-11-23-core"
+ },
+ "earshot": {
+  "text": "【常用】名词：听力所及范围（within / out of earshot）",
+  "batch": "2026-11-23-core"
+ },
+ "easement": {
+  "text": "【常用】名词：（对他人土地的）使用权，地役权",
+  "batch": "2026-11-23-core"
+ },
+ "effervescence": {
+  "text": "【常用】名词：活泼，欢腾\n名词：冒泡，起泡",
+  "batch": "2026-11-23-core"
+ },
+ "effrontery": {
+  "text": "【常用】名词：厚颜无耻，放肆",
+  "batch": "2026-11-23-core"
+ },
+ "egalitarian": {
+  "text": "【常用】形容词：平等主义的\n名词：平等主义者",
+  "batch": "2026-11-23-core"
+ },
+ "egotistical": {
+  "text": "【常用】形容词：自负的，以自我为中心的",
+  "batch": "2026-11-23-core"
+ },
+ "elope": {
+  "text": "【常用】动词：私奔",
+  "batch": "2026-11-23-core"
+ },
+ "elusive": {
+  "text": "【常用】形容词：难以捉摸的，难找到的\n形容词：难以理解的，难以描述的",
+  "batch": "2026-11-23-core"
+ },
+ "emaciate": {
+  "text": "【常用】动词：使消瘦，使憔悴（常用 emaciated 骨瘦如柴的）",
+  "batch": "2026-11-23-core"
+ },
+ "emancipation": {
+  "text": "【常用】名词：解放，摆脱束缚",
+  "batch": "2026-11-23-core"
+ },
+ "embellish": {
+  "text": "【常用】动词：（叙述）添油加醋\n【常用】动词：装饰，美化",
+  "batch": "2026-11-23-core"
+ },
+ "embody": {
+  "text": "【常用】动词：体现，代表\n动词：包含",
+  "batch": "2026-11-23-core"
+ },
+ "emboss": {
+  "text": "【常用】动词：压印凸纹，使有浮雕图案",
+  "batch": "2026-11-23-core"
+ },
+ "emulsion": {
+  "text": "【常用】名词：乳状液\n名词：乳胶漆",
+  "batch": "2026-11-23-core"
+ },
+ "encumbering": {
+  "text": "【常用】动词：妨碍，拖累（encumber 的现在分词）",
+  "batch": "2026-11-23-core"
+ },
+ "engram": {
+  "text": "【常用】名词：记忆痕迹，印迹",
+  "batch": "2026-11-23-core"
+ },
+ "engrossing": {
+  "text": "【常用】形容词：引人入胜的，使人全神贯注的",
+  "batch": "2026-11-23-core"
+ },
+ "enlist": {
+  "text": "【常用】动词：参军，入伍\n【常用】动词：争取（帮助、支持）（enlist sb's help）",
+  "batch": "2026-11-23-core"
+ },
+ "ensuing": {
+  "text": "【常用】形容词：随后的，接着发生的",
+  "batch": "2026-11-23-core"
+ },
+ "entangle": {
+  "text": "【常用】动词：使卷入（困境、纠纷）\n【常用】动词：使缠住",
+  "batch": "2026-11-23-core"
+ },
+ "entourage": {
+  "text": "【常用】名词：随行人员，随从",
+  "batch": "2026-11-23-core"
+ },
+ "enviable": {
+  "text": "【常用】形容词：令人羡慕的",
+  "batch": "2026-11-23-core"
+ },
+ "envoy": {
+  "text": "【常用】名词：使节，特使",
+  "batch": "2026-11-23-core"
+ },
+ "ephemeral": {
+  "text": "【常用】形容词：短暂的，转瞬即逝的",
+  "batch": "2026-11-23-core"
+ },
+ "err": {
+  "text": "【常用】动词：犯错，出错（To err is human）\n【常用】短语：err on the side of 宁可偏向（稳妥的一方）",
+  "batch": "2026-11-27-base-forms"
+ },
+ "euphoric": {
+  "text": "【常用】形容词：欣喜若狂的，极度兴奋的",
+  "batch": "2026-11-23-core"
+ },
+ "evade": {
+  "text": "【常用】动词：逃避，回避（责任、问题）\n【常用】动词：躲避（追捕）",
+  "batch": "2026-11-23-core"
+ },
+ "evocative": {
+  "text": "【常用】形容词：唤起回忆或感受的，引起联想的（evocative of）",
+  "batch": "2026-11-23-core"
+ },
+ "exacerbate": {
+  "text": "【常用】动词：使恶化，使加剧",
+  "batch": "2026-11-23-core"
+ },
+ "exasperate": {
+  "text": "【常用】动词：激怒，使恼火",
+  "batch": "2026-11-23-core"
+ },
+ "exclaim": {
+  "text": "【常用】动词：惊叫，呼喊",
+  "batch": "2026-11-23-core"
+ },
+ "excursion": {
+  "text": "【常用】名词：短途旅行，远足\n名词：（暂时）涉足，尝试（某领域）",
+  "batch": "2026-11-23-core"
+ },
+ "exert": {
+  "text": "【常用】动词：施加（影响、压力）；运用（权力）\n【常用】动词：尽力，努力（exert oneself）",
+  "batch": "2026-11-23-core"
+ },
+ "exhilaration": {
+  "text": "【常用】名词：兴奋，振奋",
+  "batch": "2026-11-23-core"
+ },
+ "exodus": {
+  "text": "【常用】名词：大批离开，大规模撤离",
+  "batch": "2026-11-23-core"
+ },
+ "expedient": {
+  "text": "【常用】形容词：权宜的，有利于眼前的\n【常用】名词：权宜之计",
+  "batch": "2026-11-23-core"
+ },
+ "exquisite": {
+  "text": "【常用】形容词：精美的，精致的\n形容词：（感受）剧烈的，极度的\n副词：exquisitely 精美地；极其（加 -ly）",
+  "batch": "2026-11-27-base-forms"
+ },
+ "extravagant": {
+  "text": "【常用】形容词：奢侈的，挥霍的\n【常用】形容词：过分的，夸张的（extravagant claims）",
+  "batch": "2026-11-23-core"
+ },
+ "extricate": {
+  "text": "【常用】动词：使摆脱，使解脱（困境）（extricate oneself from）",
+  "batch": "2026-11-23-core"
+ },
+ "fabulous": {
+  "text": "【常用】形容词：极好的，绝妙的（口语）\n形容词：惊人的，巨大的（fabulous wealth）\n形容词：传说中的",
+  "batch": "2026-11-23-core"
+ },
+ "famine": {
+  "text": "【常用】名词：饥荒",
+  "batch": "2026-11-23-core"
+ },
+ "fasces": {
+  "text": "【常用】名词：（古罗马）束棒（权力象征）",
+  "batch": "2026-11-23-core"
+ },
+ "fasten": {
+  "text": "【常用】动词：系牢，扣紧，固定",
+  "batch": "2026-11-23-core"
+ },
+ "feisty": {
+  "text": "【常用】形容词：精力充沛且好斗的，有闯劲的",
+  "batch": "2026-11-23-core"
+ },
+ "felt hat": {
+  "text": "【常用】名词：毡帽",
+  "batch": "2026-11-23-core"
+ },
+ "femme fatale": {
+  "text": "【常用】名词：蛇蝎美人（有致命吸引力的女人）",
+  "batch": "2026-11-23-core"
+ },
+ "ferocious": {
+  "text": "【常用】形容词：凶猛的，残暴的\n【常用】形容词：猛烈的，极度的（ferocious competition）",
+  "batch": "2026-11-23-core"
+ },
+ "fervent": {
+  "text": "【常用】形容词：热情的，热诚的（fervent supporter）",
+  "batch": "2026-11-23-core"
+ },
+ "fiasco": {
+  "text": "【常用】名词：惨败，彻底失败",
+  "batch": "2026-11-27-base-forms"
+ },
+ "filch": {
+  "text": "【常用】动词：偷窃（小东西），顺手牵羊",
+  "batch": "2026-11-23-core"
+ },
+ "filial": {
+  "text": "【常用】形容词：子女的（filial piety 孝道）",
+  "batch": "2026-11-23-core"
+ },
+ "flare": {
+  "text": "【常用】动词：（情绪、冲突）突然爆发（flare up）\n【常用】动词：（火焰）突然燃起\n名词：照明弹，信号弹",
+  "batch": "2026-11-23-core"
+ },
+ "fliers": {
+  "text": "【常用】名词：传单（flier 的复数）\n名词：飞行员，乘机者（flier 的复数）",
+  "batch": "2026-11-23-core"
+ },
+ "fling": {
+  "text": "【常用】动词：猛扔，抛\n【常用】名词：一时的风流韵事，短暂的放纵",
+  "batch": "2026-11-23-core"
+ },
+ "flippant": {
+  "text": "【常用】形容词：轻率的，不严肃的\n副词：flippantly 轻率地（加 -ly）",
+  "batch": "2026-11-27-base-forms"
+ },
+ "flurry": {
+  "text": "【常用】名词：一阵忙乱，一连串（a flurry of activity）\n名词：小阵雪，阵风",
+  "batch": "2026-11-23-core"
+ },
+ "folly": {
+  "text": "【常用】名词：愚蠢，蠢事",
+  "batch": "2026-11-23-core"
+ },
+ "fomenting": {
+  "text": "【常用】动词：煽动，挑起（foment 的现在分词）",
+  "batch": "2026-11-23-core"
+ },
+ "for if": {
+  "text": "【常用】短语：因为如果……（for 表原因 + if 表假设，非固定搭配）",
+  "batch": "2026-11-23-core"
+ },
+ "foray": {
+  "text": "【常用】名词：（初次）尝试，涉足（a foray into politics）\n名词：突袭，侵袭",
+  "batch": "2026-11-27-base-forms"
+ },
+ "forlorn": {
+  "text": "【常用】形容词：孤苦伶仃的，凄凉的\n形容词：（希望）渺茫的（a forlorn hope）\n副词：forlornly 孤零零地（加 -ly）",
+  "batch": "2026-11-27-base-forms"
+ },
+ "formidable": {
+  "text": "【常用】形容词：令人敬畏的，强大的\n【常用】形容词：艰难的，难对付的",
+  "batch": "2026-11-23-core"
+ },
+ "forthright": {
+  "text": "【常用】形容词：直率的，直截了当的\n名词：forthrightness 直率，坦诚（加 -ness）",
+  "batch": "2026-11-27-base-forms"
+ },
+ "fortitude": {
+  "text": "【常用】名词：坚韧，刚毅",
+  "batch": "2026-11-23-core"
+ },
+ "foster": {
+  "text": "【常用】动词：促进，培养（感情、能力）\n【常用】动词：寄养，代养\n【常用】形容词：寄养的（foster parents）",
+  "batch": "2026-11-23-core"
+ },
+ "foulard": {
+  "text": "【常用】名词：薄绸，绸巾",
+  "batch": "2026-11-23-core"
+ },
+ "fraternity": {
+  "text": "【常用】名词：（美国大学）兄弟会\n名词：兄弟情谊\n名词：同行，同业者",
+  "batch": "2026-11-23-core"
+ },
+ "frenzy": {
+  "text": "【常用】名词：狂乱，疯狂（in a frenzy）\n名词：一阵狂热（a frenzy of activity）",
+  "batch": "2026-11-27-base-forms"
+ },
+ "frivolous": {
+  "text": "【常用】形容词：轻浮的，不严肃的\n形容词：琐碎的，无意义的",
+  "batch": "2026-11-23-core"
+ },
+ "frolic": {
+  "text": "【常用】动词：嬉戏，玩耍\n名词：嬉戏",
+  "batch": "2026-11-23-core"
+ },
+ "furor": {
+  "text": "【常用】名词：轰动，群情激愤",
+  "batch": "2026-11-23-core"
+ },
+ "fuselage": {
+  "text": "【常用】名词：（飞机）机身",
+  "batch": "2026-11-23-core"
+ },
+ "fuzzy": {
+  "text": "【常用】形容词：模糊的，不清楚的\n【常用】形容词：毛茸茸的",
+  "batch": "2026-11-23-core"
+ },
+ "gait": {
+  "text": "【常用】名词：步态，步伐",
+  "batch": "2026-11-23-core"
+ },
+ "garment": {
+  "text": "【常用】名词：衣服（一件）",
+  "batch": "2026-11-23-core"
+ },
+ "garrulous": {
+  "text": "【常用】形容词：喋喋不休的，话多的",
+  "batch": "2026-11-23-core"
+ },
+ "gauze": {
+  "text": "【常用】名词：纱布，薄纱",
+  "batch": "2026-11-23-core"
+ },
+ "genial": {
+  "text": "【常用】形容词：和蔼的，亲切的",
+  "batch": "2026-11-23-core"
+ },
+ "genteel": {
+  "text": "【常用】形容词：文雅的，有教养的\n形容词：故作高雅的",
+  "batch": "2026-11-23-core"
+ },
+ "glamorous": {
+  "text": "【常用】形容词：迷人的，富有魅力的，光鲜的",
+  "batch": "2026-11-23-core"
+ },
+ "glare": {
+  "text": "【常用】动词：怒视，瞪（glare at）\n【常用】名词：刺眼的强光\n名词：怒视",
+  "batch": "2026-11-23-core"
+ },
+ "glint": {
+  "text": "【常用】名词：闪光\n【常用】名词：（眼中流露的）神色\n动词：闪烁",
+  "batch": "2026-11-23-core"
+ },
+ "glittering": {
+  "text": "【常用】形容词：闪闪发光的\n【常用】形容词：辉煌的，光彩夺目的（glittering career）",
+  "batch": "2026-11-23-core"
+ },
+ "gondola": {
+  "text": "【常用】名词：（威尼斯）贡多拉，平底船\n名词：缆车吊舱",
+  "batch": "2026-11-23-core"
+ },
+ "goo": {
+  "text": "【常用】名词：黏糊糊的东西",
+  "batch": "2026-11-23-core"
+ },
+ "gown": {
+  "text": "【常用】名词：长礼服，长袍\n【常用】名词：（大学）学位袍；（医院）病号服",
+  "batch": "2026-11-23-core"
+ },
+ "grace": {
+  "text": "【常用】名词：优雅，优美\n【常用】名词：风度，体面\n名词：恩典；宽限期\n动词：使增光（grace with）",
+  "batch": "2026-11-23-core"
+ },
+ "granary": {
+  "text": "【常用】名词：粮仓",
+  "batch": "2026-11-23-core"
+ },
+ "grandiloquent": {
+  "text": "【常用】形容词：夸夸其谈的，浮夸的",
+  "batch": "2026-11-23-core"
+ },
+ "gratifying": {
+  "text": "【常用】形容词：令人满意的，令人欣慰的",
+  "batch": "2026-11-23-core"
+ },
+ "gratis": {
+  "text": "【常用】副词：免费地\n形容词：免费的",
+  "batch": "2026-11-23-core"
+ },
+ "gravitate": {
+  "text": "【常用】动词：被吸引，倾向（gravitate toward）",
+  "batch": "2026-11-23-core"
+ },
+ "graze": {
+  "text": "【常用】动词：（牛羊）吃草\n【常用】动词：擦伤；擦过\n名词：擦伤",
+  "batch": "2026-11-23-core"
+ },
+ "gregarious": {
+  "text": "【常用】形容词：爱交际的，合群的\n形容词：（动物）群居的",
+  "batch": "2026-11-23-core"
+ },
+ "grim": {
+  "text": "【常用】形容词：严峻的，令人担忧的\n【常用】形容词：严肃的，阴沉的",
+  "batch": "2026-11-23-core"
+ },
+ "grippe": {
+  "text": "【常用】名词：流行性感冒（旧称）",
+  "batch": "2026-11-23-core"
+ },
+ "grotesque": {
+  "text": "【常用】形容词：怪诞的，奇形怪状的\n形容词：荒谬的，令人厌恶的",
+  "batch": "2026-11-23-core"
+ },
+ "grove": {
+  "text": "【常用】名词：小树林；果园（olive grove）",
+  "batch": "2026-11-23-core"
+ },
+ "grueling": {
+  "text": "【常用】形容词：累人的，艰苦的",
+  "batch": "2026-11-23-core"
+ },
+ "guerrilla": {
+  "text": "【常用】名词：游击队员\n【常用】形容词：游击（战）的",
+  "batch": "2026-11-27-base-forms"
+ },
+ "gulf": {
+  "text": "【常用】名词：海湾\n【常用】名词：鸿沟，分歧",
+  "batch": "2026-11-23-core"
+ },
+ "gullible": {
+  "text": "【常用】形容词：容易上当的，轻信的",
+  "batch": "2026-11-23-core"
+ },
+ "gully": {
+  "text": "【常用】名词：冲沟，溪谷",
+  "batch": "2026-11-23-core"
+ },
+ "gunk": {
+  "text": "【常用】名词：黏稠的脏东西",
+  "batch": "2026-11-23-core"
+ },
+ "gymnasium": {
+  "text": "【常用】名词：体育馆，健身房",
+  "batch": "2026-11-23-core"
+ },
+ "hacienda": {
+  "text": "【常用】名词：（西班牙语地区的）大庄园",
+  "batch": "2026-11-23-core"
+ },
+ "haggard": {
+  "text": "【常用】形容词：憔悴的，形容枯槁的",
+  "batch": "2026-11-23-core"
+ },
+ "hail": {
+  "text": "【常用】名词：冰雹\n【常用】动词：招手叫（车），招呼\n【常用】动词：来自（hail from）\n动词：赞扬，称颂（hail as）",
+  "batch": "2026-11-23-core"
+ },
+ "hamper": {
+  "text": "【常用】动词：妨碍，阻碍\n名词：大篮子（装食物或脏衣服）",
+  "batch": "2026-11-23-core"
+ },
+ "harmonica": {
+  "text": "【常用】名词：口琴",
+  "batch": "2026-11-23-core"
+ },
+ "harrowing": {
+  "text": "【常用】形容词：令人痛苦的，惨痛的",
+  "batch": "2026-11-23-core"
+ },
+ "hasty": {
+  "text": "【常用】形容词：匆忙的，草率的（a hasty decision）\n副词：hastily 匆忙地（加 -ly）",
+  "batch": "2026-11-27-base-forms"
+ },
+ "havoc": {
+  "text": "【常用】名词：浩劫，大混乱（wreak havoc）",
+  "batch": "2026-11-23-core"
+ },
+ "hayseed": {
+  "text": "【常用】名词：乡巴佬（贬义）",
+  "batch": "2026-11-23-core"
+ },
+ "haze": {
+  "text": "【常用】名词：薄雾，阴霾\n名词：迷糊，恍惚",
+  "batch": "2026-11-23-core"
+ },
+ "headscarf": {
+  "text": "【常用】名词：头巾",
+  "batch": "2026-11-23-core"
+ },
+ "heady": {
+  "text": "【常用】形容词：令人兴奋的，令人陶醉的",
+  "batch": "2026-11-23-core"
+ },
+ "heap": {
+  "text": "【常用】名词：一堆\n【常用】名词：大量（heaps of）\n动词：堆积；大量给予（heap praise on）",
+  "batch": "2026-11-23-core"
+ },
+ "hedgerow": {
+  "text": "【常用】名词：（田边的）灌木树篱",
+  "batch": "2026-11-23-core"
+ },
+ "heed": {
+  "text": "【常用】动词：注意，听从（劝告）\n【常用】名词：注意（pay heed to）",
+  "batch": "2026-11-23-core"
+ },
+ "helter-skelter": {
+  "text": "【常用】副词：慌乱地，乱七八糟地\n形容词：杂乱无章的",
+  "batch": "2026-11-23-core"
+ },
+ "henceforth": {
+  "text": "【常用】副词：从此以后，今后",
+  "batch": "2026-11-23-core"
+ },
+ "heroine": {
+  "text": "【常用】名词：女英雄\n【常用】名词：女主角",
+  "batch": "2026-11-23-core"
+ },
+ "herring": {
+  "text": "【常用】名词：鲱鱼",
+  "batch": "2026-11-23-core"
+ },
+ "high-handed": {
+  "text": "【常用】形容词：专横的，霸道的\n副词：high-handedly 专横地（加 -ly）",
+  "batch": "2026-11-27-base-forms"
+ },
+ "hilt": {
+  "text": "【常用】名词：（刀剑的）柄\n【常用】短语：to the hilt 完全地，彻底地",
+  "batch": "2026-11-23-core"
+ },
+ "hinge": {
+  "text": "【常用】动词：取决于（hinge on）\n【常用】名词：铰链，合页\n名词：关键，转折点",
+  "batch": "2026-11-27-base-forms"
+ },
+ "hitch": {
+  "text": "【常用】名词：（小）障碍，故障（without a hitch 顺利地）\n动词：系住，挂上\n动词：搭便车（hitch a ride）",
+  "batch": "2026-11-23-core"
+ },
+ "hobble": {
+  "text": "【常用】动词：一瘸一拐地走\n动词：妨碍，束缚",
+  "batch": "2026-11-23-core"
+ },
+ "horde": {
+  "text": "【常用】名词：一大群（人或动物）",
+  "batch": "2026-11-23-core"
+ },
+ "hothouse": {
+  "text": "【常用】名词：温室\n名词：（压力、竞争激烈的）温床，高压环境",
+  "batch": "2026-11-23-core"
+ },
+ "hound": {
+  "text": "【常用】动词：不断纠缠，追逼（be hounded by）\n名词：猎犬",
+  "batch": "2026-11-27-base-forms"
+ },
+ "hulk": {
+  "text": "【常用】名词：庞然大物，笨重的大块头\n名词：（废船的）船体",
+  "batch": "2026-11-23-core"
+ },
+ "hull": {
+  "text": "【常用】名词：船体\n名词：（种子、果实的）外壳",
+  "batch": "2026-11-23-core"
+ },
+ "hunch": {
+  "text": "【常用】名词：直觉，预感\n【常用】动词：弓背，耸肩（hunch over）",
+  "batch": "2026-11-23-core"
+ },
+ "hurl": {
+  "text": "【常用】动词：猛扔，用力投掷\n【常用】动词：大声说出（辱骂、指责）（hurl insults）",
+  "batch": "2026-11-23-core"
+ },
+ "hyperbolic": {
+  "text": "【常用】形容词：夸张的，夸大其词的\n副词：hyperbolically 夸张地（加 -ly）",
+  "batch": "2026-11-27-base-forms"
+ },
+ "hysteria": {
+  "text": "【常用】名词：歇斯底里，情绪失控\n【常用】名词：（群体的）狂热，恐慌",
+  "batch": "2026-11-23-core"
+ },
+ "hysterical": {
+  "text": "【常用】形容词：歇斯底里的，情绪失控的\n【常用】形容词：极其滑稽的（口语）",
+  "batch": "2026-11-23-core"
+ },
+ "illicit": {
+  "text": "【常用】形容词：非法的，违禁的\n【常用】形容词：不正当的（illicit affair）",
+  "batch": "2026-11-23-core"
+ },
+ "imitative": {
+  "text": "【常用】形容词：模仿的，缺乏独创性的",
+  "batch": "2026-11-23-core"
+ },
+ "immense": {
+  "text": "【常用】形容词：巨大的，极大的",
+  "batch": "2026-11-23-core"
+ },
+ "impart": {
+  "text": "【常用】动词：传授，告知（知识、信息）\n动词：赋予（品质、味道）",
+  "batch": "2026-11-27-base-forms"
+ },
+ "impeachable": {
+  "text": "【常用】形容词：可弹劾的\n形容词：可质疑的",
+  "batch": "2026-11-23-core"
+ },
+ "imperative": {
+  "text": "【常用】形容词：紧迫的，必要的（it is imperative that）\n名词：必要的事，迫切需要\n名词：（语法）祈使语气",
+  "batch": "2026-11-23-core"
+ },
+ "impermanence": {
+  "text": "【常用】名词：无常，非永久性",
+  "batch": "2026-11-23-core"
+ },
+ "impose": {
+  "text": "【常用】动词：强制实行，施加（规定、税、负担）\n【常用】动词：添麻烦，打扰（impose on）\n动词：强加（意愿）",
+  "batch": "2026-11-23-core"
+ },
+ "impregnable": {
+  "text": "【常用】形容词：坚不可摧的，无法攻破的",
+  "batch": "2026-11-23-core"
+ },
+ "improbability": {
+  "text": "【常用】名词：不大可能，不可信",
+  "batch": "2026-11-23-core"
+ },
+ "improbable": {
+  "text": "【常用】形容词：不大可能发生的，难以置信的",
+  "batch": "2026-11-23-core"
+ },
+ "in lieu": {
+  "text": "【常用】短语：代替（in lieu of）",
+  "batch": "2026-11-23-core"
+ },
+ "in sympathy with": {
+  "text": "【常用】短语：赞同，支持\n短语：同情",
+  "batch": "2026-11-23-core"
+ },
+ "inauspicious": {
+  "text": "【常用】形容词：不吉利的，开局不利的",
+  "batch": "2026-11-23-core"
+ },
+ "incarcerate": {
+  "text": "【常用】动词：监禁，关押",
+  "batch": "2026-11-23-core"
+ },
+ "incite": {
+  "text": "【常用】动词：煽动，激起（暴力、骚乱）",
+  "batch": "2026-11-23-core"
+ },
+ "incongruous": {
+  "text": "【常用】形容词：不协调的，不相称的\n副词：incongruously 不协调地（加 -ly）",
+  "batch": "2026-11-27-base-forms"
+ },
+ "indignant": {
+  "text": "【常用】形容词：愤慨的，义愤的",
+  "batch": "2026-11-23-core"
+ },
+ "induce": {
+  "text": "【常用】动词：引起，导致（induce sleep）\n【常用】动词：劝诱，促使（induce sb to do）\n动词：催产",
+  "batch": "2026-11-23-core"
+ },
+ "inertia": {
+  "text": "【常用】名词：惰性，迟缓，不愿改变\n【常用】名词：惯性",
+  "batch": "2026-11-23-core"
+ },
+ "inexplicable": {
+  "text": "【常用】形容词：无法解释的，费解的",
+  "batch": "2026-11-23-core"
+ },
+ "inflict": {
+  "text": "【常用】动词：使遭受（伤害、痛苦）（inflict sth on sb）",
+  "batch": "2026-11-23-core"
+ },
+ "influx": {
+  "text": "【常用】名词：涌入，流入（大量人或物）",
+  "batch": "2026-11-23-core"
+ },
+ "infuse": {
+  "text": "【常用】动词：使充满，注入（感情、品质）（infuse sb with）\n动词：浸泡（茶叶等）",
+  "batch": "2026-11-23-core"
+ },
+ "ingenuity": {
+  "text": "【常用】名词：独创性，聪明才智",
+  "batch": "2026-11-23-core"
+ },
+ "insatiable": {
+  "text": "【常用】形容词：贪得无厌的，无法满足的\n副词：insatiably 贪得无厌地（加 -ly）",
+  "batch": "2026-11-27-base-forms"
+ },
+ "insouciance": {
+  "text": "【常用】名词：漫不经心，无忧无虑",
+  "batch": "2026-11-23-core"
+ },
+ "instigate": {
+  "text": "【常用】动词：煽动，挑起\n【常用】动词：发起，促成（调查等）",
+  "batch": "2026-11-23-core"
+ },
+ "insurgent": {
+  "text": "【常用】名词：叛乱者，起义者\n形容词：叛乱的",
+  "batch": "2026-11-23-core"
+ },
+ "intensification": {
+  "text": "【常用】名词：加剧，增强",
+  "batch": "2026-11-23-core"
+ },
+ "intercede": {
+  "text": "【常用】动词：求情，说情（intercede for）\n动词：调解",
+  "batch": "2026-11-23-core"
+ },
+ "interment": {
+  "text": "【常用】名词：埋葬，安葬",
+  "batch": "2026-11-23-core"
+ },
+ "intermittent": {
+  "text": "【常用】形容词：间歇的，断断续续的\n副词：intermittently 断断续续地（加 -ly）",
+  "batch": "2026-11-27-base-forms"
+ },
+ "internment": {
+  "text": "【常用】名词：（战时的）拘禁，扣押",
+  "batch": "2026-11-23-core"
+ },
+ "intoxicated": {
+  "text": "【常用】形容词：喝醉的\n形容词：陶醉的，兴奋的（intoxicated by）",
+  "batch": "2026-11-23-core"
+ },
+ "inundate": {
+  "text": "【常用】动词：使应接不暇（be inundated with）\n动词：淹没",
+  "batch": "2026-11-23-core"
+ },
+ "jagged": {
+  "text": "【常用】形容词：参差不齐的，锯齿状的",
+  "batch": "2026-11-23-core"
+ },
+ "jaundiced": {
+  "text": "【常用】形容词：有偏见的，愤世嫉俗的（a jaundiced view）\n形容词：患黄疸的",
+  "batch": "2026-11-23-core"
+ },
+ "jaunt": {
+  "text": "【常用】名词：短途游玩",
+  "batch": "2026-11-23-core"
+ },
+ "jeering": {
+  "text": "【常用】动词：嘲笑，起哄（jeer 的现在分词）\n形容词：嘲弄的",
+  "batch": "2026-11-23-core"
+ },
+ "jibe": {
+  "text": "【常用】名词：嘲讽，讥笑\n动词：与……一致（jibe with，美式）",
+  "batch": "2026-11-23-core"
+ },
+ "jittery": {
+  "text": "【常用】形容词：紧张不安的，神经过敏的",
+  "batch": "2026-11-23-core"
+ },
+ "jockey": {
+  "text": "【常用】动词：争夺，钩心斗角（jockey for position）\n【常用】名词：赛马骑师",
+  "batch": "2026-11-23-core"
+ },
+ "jolt": {
+  "text": "【常用】名词：颠簸，震动\n【常用】名词：震惊，冲击\n动词：使颠簸；使震惊",
+  "batch": "2026-11-23-core"
+ },
+ "jovial": {
+  "text": "【常用】形容词：快活的，友好的",
+  "batch": "2026-11-23-core"
+ },
+ "jubilant": {
+  "text": "【常用】形容词：欢欣鼓舞的，喜气洋洋的\n副词：jubilantly 欢欣鼓舞地（加 -ly）",
+  "batch": "2026-11-27-base-forms"
+ },
+ "juxtaposition": {
+  "text": "【常用】名词：并列，并置（以形成对比）",
+  "batch": "2026-11-23-core"
+ },
+ "knack": {
+  "text": "【常用】名词：诀窍，本领（a knack for）",
+  "batch": "2026-11-23-core"
+ },
+ "lacerated": {
+  "text": "【常用】形容词：划破的，撕裂的",
+  "batch": "2026-11-23-core"
+ },
+ "laconic": {
+  "text": "【常用】形容词：简洁的，言简意赅的，寡言的",
+  "batch": "2026-11-23-core"
+ },
+ "laden": {
+  "text": "【常用】形容词：满载的，装满的（laden with）\n【常用】形容词：充满（某种情绪）的",
+  "batch": "2026-11-23-core"
+ },
+ "lance": {
+  "text": "【常用】动词：（用刀）切开（脓疮）\n名词：长矛\n动词：刺穿",
+  "batch": "2026-11-27-base-forms"
+ },
+ "lanky": {
+  "text": "【常用】形容词：瘦高的，细长的",
+  "batch": "2026-11-23-core"
+ },
+ "lark": {
+  "text": "【常用】名词：玩闹，乐子（for a lark 闹着玩）\n【常用】名词：云雀",
+  "batch": "2026-11-23-core"
+ },
+ "lasso": {
+  "text": "【常用】名词：套索\n动词：用套索套",
+  "batch": "2026-11-23-core"
+ },
+ "lavish": {
+  "text": "【常用】形容词：奢华的，铺张的\n【常用】形容词：慷慨的，大量的\n动词：慷慨给予（lavish sth on sb）",
+  "batch": "2026-11-23-core"
+ },
+ "liaison": {
+  "text": "【常用】名词：联络，联系\n【常用】名词：联络人\n名词：私通，暧昧关系",
+  "batch": "2026-11-23-core"
+ },
+ "lie": {
+  "text": "【常用】动词：躺，平躺（lie-lay-lain）\n【常用】动词：位于，处于\n【常用】动词：说谎（lie-lied-lied）\n名词：谎言",
+  "batch": "2026-11-27-base-forms"
+ },
+ "lily": {
+  "text": "【常用】名词：百合",
+  "batch": "2026-11-23-core"
+ },
+ "lithe": {
+  "text": "【常用】形容词：柔软灵活的，轻盈的",
+  "batch": "2026-11-23-core"
+ },
+ "loath": {
+  "text": "【常用】形容词：不情愿的（loath to do）",
+  "batch": "2026-11-23-core"
+ },
+ "lob": {
+  "text": "【常用】动词：高抛（球）\n名词：高球，吊球",
+  "batch": "2026-11-23-core"
+ },
+ "lucrative": {
+  "text": "【常用】形容词：赚钱的，有利可图的",
+  "batch": "2026-11-23-core"
+ },
+ "lull": {
+  "text": "【常用】名词：暂时平静，间歇\n【常用】动词：使放松警惕（lull sb into）\n动词：使平静，哄（入睡）",
+  "batch": "2026-11-23-core"
+ },
+ "lumber": {
+  "text": "【常用】动词：笨重地移动\n【常用】名词：（美）木材，木料",
+  "batch": "2026-11-23-core"
+ },
+ "lump": {
+  "text": "【常用】名词：块，团\n【常用】名词：肿块\n【常用】动词：把……归为一类（lump together）",
+  "batch": "2026-11-23-core"
+ },
+ "lurch": {
+  "text": "【常用】动词：突然倾斜，蹒跚\n【常用】短语：leave sb in the lurch 弃某人于困境\n名词：突然倾斜",
+  "batch": "2026-11-23-core"
+ },
+ "macabre": {
+  "text": "【常用】形容词：恐怖的，令人毛骨悚然的（与死亡有关）",
+  "batch": "2026-11-23-core"
+ },
+ "macho": {
+  "text": "【常用】形容词：大男子气概的，逞强的",
+  "batch": "2026-11-23-core"
+ },
+ "magnate": {
+  "text": "【常用】名词：大亨，巨头",
+  "batch": "2026-11-23-core"
+ },
+ "maimed": {
+  "text": "【常用】形容词：致残的，残缺的",
+  "batch": "2026-11-23-core"
+ },
+ "mammoth": {
+  "text": "【常用】形容词：巨大的，庞大的\n【常用】名词：猛犸象",
+  "batch": "2026-11-23-core"
+ },
+ "mandate": {
+  "text": "【常用】名词：授权，委托\n【常用】动词：强制要求，规定\n名词：（选民给的）执政授权",
+  "batch": "2026-11-23-core"
+ },
+ "manifest": {
+  "text": "【常用】动词：显示，表现\n【常用】形容词：明显的\n名词：（货物、乘客）清单",
+  "batch": "2026-11-23-core"
+ },
+ "mannequin": {
+  "text": "【常用】名词：人体模型",
+  "batch": "2026-11-23-core"
+ },
+ "manor": {
+  "text": "【常用】名词：庄园；庄园宅第",
+  "batch": "2026-11-23-core"
+ },
+ "manuscript": {
+  "text": "【常用】名词：手稿，原稿",
+  "batch": "2026-11-23-core"
+ },
+ "martyrs": {
+  "text": "【常用】名词：殉道者，烈士（martyr 的复数）",
+  "batch": "2026-11-23-core"
+ },
+ "masonry": {
+  "text": "【常用】名词：砖石结构，砌体",
+  "batch": "2026-11-23-core"
+ },
+ "matricide": {
+  "text": "【常用】名词：弑母（罪）；弑母者",
+  "batch": "2026-11-23-core"
+ },
+ "meager": {
+  "text": "【常用】形容词：微薄的，贫乏的",
+  "batch": "2026-11-23-core"
+ },
+ "meddle": {
+  "text": "【常用】动词：干涉，管闲事（meddle in）",
+  "batch": "2026-11-23-core"
+ },
+ "mediocrity": {
+  "text": "【常用】名词：平庸\n名词：平庸的人",
+  "batch": "2026-11-23-core"
+ },
+ "mercurial": {
+  "text": "【常用】形容词：（情绪）多变的，反复无常的\n副词：mercurially 反复无常地（加 -ly）",
+  "batch": "2026-11-27-base-forms"
+ },
+ "meritorious": {
+  "text": "【常用】形容词：值得称赞的，有功的",
+  "batch": "2026-11-23-core"
+ },
+ "merry": {
+  "text": "【常用】形容词：欢乐的，愉快的（Merry Christmas）\n形容词：微醉的（口语）",
+  "batch": "2026-11-23-core"
+ },
+ "methodical": {
+  "text": "【常用】形容词：有条不紊的，按部就班的\n副词：methodically 有条不紊地（加 -ly）",
+  "batch": "2026-11-27-base-forms"
+ },
+ "meticulous": {
+  "text": "【常用】形容词：一丝不苟的，极其仔细的",
+  "batch": "2026-11-23-core"
+ },
+ "militia": {
+  "text": "【常用】名词：民兵组织；民兵",
+  "batch": "2026-11-23-core"
+ },
+ "miniature": {
+  "text": "【常用】形容词：微型的，小型的\n名词：缩微模型\n名词：微型画",
+  "batch": "2026-11-23-core"
+ },
+ "ministration": {
+  "text": "【常用】名词：照料，帮助（多用复数 ministrations）",
+  "batch": "2026-11-23-core"
+ },
+ "mischief": {
+  "text": "【常用】名词：淘气，恶作剧\n名词：伤害，损害",
+  "batch": "2026-11-23-core"
+ },
+ "mischievous": {
+  "text": "【常用】形容词：淘气的，调皮的\n形容词：恶意的，有害的",
+  "batch": "2026-11-23-core"
+ },
+ "mishap": {
+  "text": "【常用】名词：小事故，不幸（without mishap 顺利地）",
+  "batch": "2026-11-27-base-forms"
+ },
+ "modest": {
+  "text": "【常用】形容词：谦虚的\n【常用】形容词：适度的，不大的（modest income）\n形容词：（衣着）端庄的，朴素的",
+  "batch": "2026-11-23-core"
+ },
+ "moldy": {
+  "text": "【常用】形容词：发霉的",
+  "batch": "2026-11-23-core"
+ },
+ "monastery": {
+  "text": "【常用】名词：（男）修道院；寺院",
+  "batch": "2026-11-23-core"
+ },
+ "monocle": {
+  "text": "【常用】名词：单片眼镜",
+  "batch": "2026-11-23-core"
+ },
+ "morbid": {
+  "text": "【常用】形容词：病态的，对死亡等阴暗事物着迷的\n形容词：（医学）病态的，疾病的",
+  "batch": "2026-11-23-core"
+ },
+ "mortar": {
+  "text": "【常用】名词：砂浆，灰泥\n【常用】名词：迫击炮\n名词：研钵（mortar and pestle）",
+  "batch": "2026-11-23-core"
+ },
+ "motif": {
+  "text": "【常用】名词：（作品中反复出现的）主题，主旨\n【常用】名词：图案，花纹",
+  "batch": "2026-11-23-core"
+ },
+ "motley": {
+  "text": "【常用】形容词：混杂的，形形色色的（a motley crew）",
+  "batch": "2026-11-23-core"
+ },
+ "mourn": {
+  "text": "【常用】动词：哀悼，悲痛（mourn for / over）",
+  "batch": "2026-11-23-core"
+ },
+ "mumps": {
+  "text": "【常用】名词：腮腺炎",
+  "batch": "2026-11-23-core"
+ },
+ "municipal": {
+  "text": "【常用】形容词：市政的，市级的",
+  "batch": "2026-11-23-core"
+ },
+ "munition": {
+  "text": "【常用】名词：军需品，弹药（多用复数 munitions）",
+  "batch": "2026-11-23-core"
+ },
+ "mutilation": {
+  "text": "【常用】名词：致残，肢解\n名词：毁坏",
+  "batch": "2026-11-23-core"
+ },
+ "mutter": {
+  "text": "【常用】动词：嘀咕，低声抱怨\n名词：低语，咕哝",
+  "batch": "2026-11-23-core"
+ },
+ "ménage": {
+  "text": "【常用】名词：家庭，一家人",
+  "batch": "2026-11-23-core"
+ },
+ "nape": {
+  "text": "【常用】名词：后颈，颈背（nape of the neck）",
+  "batch": "2026-11-23-core"
+ },
+ "neat": {
+  "text": "【常用】形容词：整洁的，整齐的\n【常用】形容词：巧妙的；很棒的（口语）\n形容词：（酒）纯的，不掺水的",
+  "batch": "2026-11-23-core"
+ },
+ "nemesis": {
+  "text": "【常用】名词：克星，劲敌\n名词：报应，天谴",
+  "batch": "2026-11-23-core"
+ },
+ "nifty": {
+  "text": "【常用】形容词：巧妙实用的，灵巧的（口语）",
+  "batch": "2026-11-23-core"
+ },
+ "nightmarish": {
+  "text": "【常用】形容词：噩梦般的，可怕的",
+  "batch": "2026-11-23-core"
+ },
+ "nonchalance": {
+  "text": "【常用】名词：冷漠，若无其事，淡定",
+  "batch": "2026-11-23-core"
+ },
+ "nonchalant": {
+  "text": "【常用】形容词：若无其事的，漫不经心的\n副词：nonchalantly 若无其事地（加 -ly）",
+  "batch": "2026-11-27-base-forms"
+ },
+ "notwithstanding": {
+  "text": "【常用】介词：尽管，虽然\n【常用】副词：尽管如此",
+  "batch": "2026-11-23-core"
+ },
+ "nucleus": {
+  "text": "【常用】名词：核心，中心\n【常用】名词：细胞核；原子核",
+  "batch": "2026-11-23-core"
+ },
+ "nudge": {
+  "text": "【常用】动词：（用肘）轻推\n【常用】动词：（温和地）推动，劝说\n名词：轻推",
+  "batch": "2026-11-23-core"
+ },
+ "oarsmen": {
+  "text": "【常用】名词：划桨手，桨手（oarsman 的复数）",
+  "batch": "2026-11-23-core"
+ },
+ "obligatory": {
+  "text": "【常用】形容词：义务的，强制性的\n形容词：例行的，照例的",
+  "batch": "2026-11-23-core"
+ },
+ "oblige": {
+  "text": "【常用】动词：迫使，使不得不（be obliged to）\n【常用】动词：帮忙，施惠于\n动词：感激（I'm obliged to you）",
+  "batch": "2026-11-23-core"
+ },
+ "obliterate": {
+  "text": "【常用】动词：彻底摧毁，消灭\n【常用】动词：抹去，使消失",
+  "batch": "2026-11-23-core"
+ },
+ "obscenity": {
+  "text": "【常用】名词：淫秽，猥亵\n【常用】名词：脏话，下流话",
+  "batch": "2026-11-23-core"
+ },
+ "observance": {
+  "text": "【常用】名词：（对法律、习俗的）遵守\n【常用】名词：（宗教）仪式，纪念活动",
+  "batch": "2026-11-23-core"
+ },
+ "offshore": {
+  "text": "【常用】形容词：近海的，海上的\n【常用】形容词：离岸的，境外的（offshore account）",
+  "batch": "2026-11-23-core"
+ },
+ "ominous": {
+  "text": "【常用】形容词：不祥的，预示凶兆的",
+  "batch": "2026-11-23-core"
+ },
+ "omnipresent": {
+  "text": "【常用】形容词：无所不在的",
+  "batch": "2026-11-23-core"
+ },
+ "omniscient": {
+  "text": "【常用】形容词：无所不知的，全知的",
+  "batch": "2026-11-23-core"
+ },
+ "ordeal": {
+  "text": "【常用】名词：严峻考验，痛苦经历",
+  "batch": "2026-11-23-core"
+ },
+ "ore": {
+  "text": "【常用】名词：矿石",
+  "batch": "2026-11-23-core"
+ },
+ "ornate": {
+  "text": "【常用】形容词：装饰华丽的\n形容词：（文风）辞藻华丽的",
+  "batch": "2026-11-23-core"
+ },
+ "orphanage": {
+  "text": "【常用】名词：孤儿院",
+  "batch": "2026-11-23-core"
+ },
+ "orthopedic": {
+  "text": "【常用】形容词：骨科的，矫形的",
+  "batch": "2026-11-23-core"
+ },
+ "ostentatious": {
+  "text": "【常用】形容词：炫耀的，卖弄的，招摇的\n副词：ostentatiously 炫耀地，招摇地（加 -ly）",
+  "batch": "2026-11-27-base-forms"
+ },
+ "outright": {
+  "text": "【常用】形容词：完全的，彻底的\n【常用】副词：直截了当地；当场\n形容词：直截了当的，公开的",
+  "batch": "2026-11-23-core"
+ },
+ "outtakes": {
+  "text": "【常用】名词：（未采用的）剪辑片段，花絮（outtake 的复数）",
+  "batch": "2026-11-23-core"
+ },
+ "outward": {
+  "text": "【常用】形容词：表面的，外表的（outward appearance）\n形容词：向外的\n副词：outwardly 表面上（加 -ly）",
+  "batch": "2026-11-27-base-forms"
+ },
+ "oversight": {
+  "text": "【常用】名词：疏忽，失察\n【常用】名词：监督，监管",
+  "batch": "2026-11-23-core"
+ },
+ "overtones": {
+  "text": "【常用】名词：弦外之音，暗含的意味（overtone 的复数）\n名词：泛音（overtone 的复数）",
+  "batch": "2026-11-23-core"
+ },
+ "overture": {
+  "text": "【常用】名词：主动示好，提议（make overtures to）\n【常用】名词：序曲，前奏曲",
+  "batch": "2026-11-27-base-forms"
+ },
+ "packard": {
+  "text": "【常用】名词：帕卡德（美国老牌豪华汽车品牌）",
+  "batch": "2026-11-23-core"
+ },
+ "pandemonium": {
+  "text": "【常用】名词：大混乱，喧嚣",
+  "batch": "2026-11-23-core"
+ },
+ "parade": {
+  "text": "【常用】名词：游行；阅兵\n【常用】动词：炫耀，卖弄\n动词：游行",
+  "batch": "2026-11-23-core"
+ },
+ "parching": {
+  "text": "【常用】形容词：炙热干燥的\n形容词：使人口渴的",
+  "batch": "2026-11-23-core"
+ },
+ "parlor": {
+  "text": "【常用】名词：客厅，会客室\n【常用】名词：（某些服务性）店铺（beauty parlor）",
+  "batch": "2026-11-23-core"
+ },
+ "partisan": {
+  "text": "【常用】形容词：党派性的，偏袒的\n【常用】名词：（政党的）坚定支持者\n名词：游击队员",
+  "batch": "2026-11-23-core"
+ },
+ "pasty": {
+  "text": "【常用】形容词：（脸色）苍白的\n名词：（英）肉馅饼",
+  "batch": "2026-11-23-core"
+ },
+ "patronizing": {
+  "text": "【常用】形容词：居高临下的，摆出恩赐态度的",
+  "batch": "2026-11-23-core"
+ },
+ "patrons": {
+  "text": "【常用】名词：主顾，顾客（patron 的复数）\n【常用】名词：赞助人（patron 的复数）",
+  "batch": "2026-11-23-core"
+ },
+ "peat": {
+  "text": "【常用】名词：泥炭",
+  "batch": "2026-11-23-core"
+ },
+ "peculiarity": {
+  "text": "【常用】名词：特点，特性\n【常用】名词：怪癖，古怪之处",
+  "batch": "2026-11-23-core"
+ },
+ "peer": {
+  "text": "【常用】名词：同龄人，同辈（peer pressure）\n【常用】动词：凝视，费力地看（peer at）\n名词：（英国）贵族",
+  "batch": "2026-11-23-core"
+ },
+ "pelt": {
+  "text": "【常用】动词：连续投掷（pelt sb with）\n【常用】动词：（雨）猛烈地下\n名词：（动物的）毛皮",
+  "batch": "2026-11-23-core"
+ },
+ "penitentiary": {
+  "text": "【常用】名词：（美）监狱",
+  "batch": "2026-11-23-core"
+ },
+ "pension": {
+  "text": "【常用】名词：养老金，退休金",
+  "batch": "2026-11-23-core"
+ },
+ "penthouse": {
+  "text": "【常用】名词：顶层豪华公寓",
+  "batch": "2026-11-23-core"
+ },
+ "peril": {
+  "text": "【常用】名词：危险（in peril）",
+  "batch": "2026-11-23-core"
+ },
+ "perpetual": {
+  "text": "【常用】形容词：永久的，持续不断的\n【常用】形容词：没完没了的，反复的",
+  "batch": "2026-11-23-core"
+ },
+ "personage": {
+  "text": "【常用】名词：要人，名人",
+  "batch": "2026-11-23-core"
+ },
+ "pervade": {
+  "text": "【常用】动词：弥漫，遍及",
+  "batch": "2026-11-23-core"
+ },
+ "pessimistic": {
+  "text": "【常用】形容词：悲观的",
+  "batch": "2026-11-23-core"
+ },
+ "petite": {
+  "text": "【常用】形容词：（女子）娇小的",
+  "batch": "2026-11-23-core"
+ },
+ "petty": {
+  "text": "【常用】形容词：琐碎的，不重要的\n【常用】形容词：心胸狭窄的，小气的\n【常用】形容词：轻微的（petty crime）",
+  "batch": "2026-11-23-core"
+ },
+ "pheasant": {
+  "text": "【常用】名词：雉，野鸡",
+  "batch": "2026-11-23-core"
+ },
+ "philandering": {
+  "text": "【常用】名词：拈花惹草，玩弄女性\n形容词：花心的",
+  "batch": "2026-11-23-core"
+ },
+ "photogenic": {
+  "text": "【常用】形容词：上镜的",
+  "batch": "2026-11-23-core"
+ },
+ "picaresque": {
+  "text": "【常用】形容词：（小说）流浪汉题材的",
+  "batch": "2026-11-23-core"
+ },
+ "pictorialist": {
+  "text": "【常用】名词：画意派摄影师",
+  "batch": "2026-11-23-core"
+ },
+ "pidgin": {
+  "text": "【常用】名词：洋泾浜语，混杂语言",
+  "batch": "2026-11-23-core"
+ },
+ "pilgrim": {
+  "text": "【常用】名词：朝圣者\n名词：（到某地的）游客，向往者（如 a pilgrim to the museum）\n名词：（Pilgrims）1620 年到达美洲的英国清教徒移民",
+  "batch": "2026-11-27-new-words"
+ },
+ "pillbox": {
+  "text": "【常用】名词：药盒\n名词：（混凝土）碉堡\n名词：（无檐圆筒形）女帽",
+  "batch": "2026-11-23-core"
+ },
+ "pinochle": {
+  "text": "【常用】名词：皮纳克尔（一种纸牌游戏）",
+  "batch": "2026-11-23-core"
+ },
+ "pittance": {
+  "text": "【常用】名词：微薄的收入，少量的钱",
+  "batch": "2026-11-23-core"
+ },
+ "placards": {
+  "text": "【常用】名词：标语牌，告示牌（placard 的复数）",
+  "batch": "2026-11-23-core"
+ },
+ "plaque": {
+  "text": "【常用】名词：（纪念）匾额，铭牌\n【常用】名词：牙菌斑；（血管）斑块",
+  "batch": "2026-11-23-core"
+ },
+ "plaster": {
+  "text": "【常用】名词：灰泥，石膏\n【常用】动词：涂满，贴满（plaster with）\n名词：（英）创可贴",
+  "batch": "2026-11-23-core"
+ },
+ "plausible": {
+  "text": "【常用】形容词：貌似合理的，可信的",
+  "batch": "2026-11-23-core"
+ },
+ "plebiscite": {
+  "text": "【常用】名词：全民公决",
+  "batch": "2026-11-23-core"
+ },
+ "plight": {
+  "text": "【常用】名词：困境，苦境",
+  "batch": "2026-11-23-core"
+ },
+ "plowshare": {
+  "text": "【常用】名词：犁铧",
+  "batch": "2026-11-23-core"
+ },
+ "plucky": {
+  "text": "【常用】形容词：有胆量的，勇敢的\n名词：pluckiness 勇气，胆量（加 -ness）",
+  "batch": "2026-11-27-base-forms"
+ },
+ "plummet": {
+  "text": "【常用】动词：骤降，暴跌\n动词：垂直落下",
+  "batch": "2026-11-23-core"
+ },
+ "plunge": {
+  "text": "【常用】动词：（价格等）暴跌，骤降\n【常用】动词：跳入，猛冲\n【常用】动词：投入，使陷入（plunge into）\n名词：暴跌；跳水",
+  "batch": "2026-11-23-core"
+ },
+ "plurality": {
+  "text": "【常用】名词：（选举中的）相对多数票\n名词：多样性，多元",
+  "batch": "2026-11-23-core"
+ },
+ "pock": {
+  "text": "【常用】名词：痘痕，麻点；（表面的）凹坑",
+  "batch": "2026-11-23-core"
+ },
+ "poignant": {
+  "text": "【常用】形容词：令人心酸的，深深打动人的",
+  "batch": "2026-11-23-core"
+ },
+ "pompous": {
+  "text": "【常用】形容词：自命不凡的，浮夸的",
+  "batch": "2026-11-23-core"
+ },
+ "pontoon": {
+  "text": "【常用】名词：浮筒；浮桥",
+  "batch": "2026-11-23-core"
+ },
+ "posterior": {
+  "text": "【常用】形容词：后部的，后面的\n名词：臀部（幽默）",
+  "batch": "2026-11-23-core"
+ },
+ "posterity": {
+  "text": "【常用】名词：后代，后世（for posterity）",
+  "batch": "2026-11-23-core"
+ },
+ "postscript": {
+  "text": "【常用】名词：（信末）附言，P.S.\n名词：（事件的）后续，补记",
+  "batch": "2026-11-23-core"
+ },
+ "posturing": {
+  "text": "【常用】名词：装腔作势，故作姿态",
+  "batch": "2026-11-23-core"
+ },
+ "potboiler": {
+  "text": "【常用】名词：（为赚钱而粗制滥造的）作品",
+  "batch": "2026-11-23-core"
+ },
+ "pounce": {
+  "text": "【常用】动词：猛扑（pounce on）\n【常用】动词：抓住（错误、机会）（pounce on）",
+  "batch": "2026-11-23-core"
+ },
+ "pounding": {
+  "text": "【常用】形容词：（心脏）怦怦直跳的\n【常用】名词：猛击，重击；重创",
+  "batch": "2026-11-23-core"
+ },
+ "pout": {
+  "text": "【常用】动词：撅嘴（表示不满或撒娇）\n名词：撅嘴",
+  "batch": "2026-11-23-core"
+ },
+ "prance": {
+  "text": "【常用】动词：神气活现地走，雀跃\n动词：（马）腾跃",
+  "batch": "2026-11-23-core"
+ },
+ "precarious": {
+  "text": "【常用】形容词：不稳定的，岌岌可危的",
+  "batch": "2026-11-23-core"
+ },
+ "precipice": {
+  "text": "【常用】名词：悬崖\n【常用】名词：危急关头，边缘",
+  "batch": "2026-11-23-core"
+ },
+ "precipitate": {
+  "text": "【常用】动词：促成，加速（危机等）\n形容词：仓促的，鲁莽的",
+  "batch": "2026-11-23-core"
+ },
+ "preempted": {
+  "text": "【常用】动词：先发制人，抢先阻止（preempt 的过去式）\n动词：取代（原定节目）（preempt 的过去式）",
+  "batch": "2026-11-23-core"
+ },
+ "prefiguration": {
+  "text": "【常用】名词：预示，预兆，雏形",
+  "batch": "2026-11-23-core"
+ },
+ "premier": {
+  "text": "【常用】名词：总理，首相\n【常用】形容词：首要的，最重要的\n动词：首映",
+  "batch": "2026-11-23-core"
+ },
+ "premise": {
+  "text": "【常用】名词：前提，假设\n【常用】名词：（复数 premises）房屋，场所",
+  "batch": "2026-11-23-core"
+ },
+ "preoccupation": {
+  "text": "【常用】名词：全神贯注，心事；令人关注的事",
+  "batch": "2026-11-23-core"
+ },
+ "presume": {
+  "text": "【常用】动词：假定，推测\n动词：冒昧（presume to do）",
+  "batch": "2026-11-23-core"
+ },
+ "pretension": {
+  "text": "【常用】名词：自命不凡，矫饰\n名词：自称，要求（pretensions to）",
+  "batch": "2026-11-23-core"
+ },
+ "pretext": {
+  "text": "【常用】名词：借口，托词（on the pretext of）",
+  "batch": "2026-11-23-core"
+ },
+ "prevalent": {
+  "text": "【常用】形容词：普遍的，盛行的",
+  "batch": "2026-11-23-core"
+ },
+ "price in": {
+  "text": "【常用】动词：（市场）把……计入价格，已反映在价格中",
+  "batch": "2026-11-23-core"
+ },
+ "princely": {
+  "text": "【常用】形容词：（数额）可观的（常含反讽）\n形容词：王子的，王子般的",
+  "batch": "2026-11-23-core"
+ },
+ "prodigal": {
+  "text": "【常用】形容词：挥霍的，浪费的\n【常用】名词：浪子（the prodigal son）",
+  "batch": "2026-11-23-core"
+ },
+ "prodigious": {
+  "text": "【常用】形容词：巨大的，惊人的",
+  "batch": "2026-11-23-core"
+ },
+ "profane": {
+  "text": "【常用】形容词：亵渎的，不敬的\n【常用】形容词：粗俗的（profane language）\n形容词：世俗的",
+  "batch": "2026-11-23-core"
+ },
+ "proffering": {
+  "text": "【常用】动词：提供，提出（proffer 的现在分词）",
+  "batch": "2026-11-23-core"
+ },
+ "profligate": {
+  "text": "【常用】形容词：挥霍的，放荡的\n名词：挥霍者",
+  "batch": "2026-11-23-core"
+ },
+ "proliferate": {
+  "text": "【常用】动词：激增，迅速扩散",
+  "batch": "2026-11-23-core"
+ },
+ "promenade": {
+  "text": "【常用】名词：（海滨）散步道\n动词：散步，闲逛",
+  "batch": "2026-11-23-core"
+ },
+ "prompt": {
+  "text": "【常用】动词：促使，导致（prompt sb to do）\n【常用】形容词：迅速的，及时的\n【常用】名词：提示；（AI）提示词\n动词：提示，提词\n副词：promptly 迅速地；准时地（加 -ly）",
+  "batch": "2026-11-27-base-forms"
+ },
+ "pronouncement": {
+  "text": "【常用】名词：声明，宣告",
+  "batch": "2026-11-23-core"
+ },
+ "prose": {
+  "text": "【常用】名词：散文，白话文（相对诗歌）",
+  "batch": "2026-11-23-core"
+ },
+ "prospect": {
+  "text": "【常用】名词：前景，可能性（the prospect of）\n名词：有希望的人选\n动词：勘探，勘察（prospect for gold）",
+  "batch": "2026-11-23-core"
+ },
+ "protracted": {
+  "text": "【常用】形容词：拖延的，旷日持久的",
+  "batch": "2026-11-23-core"
+ },
+ "protrude": {
+  "text": "【常用】动词：突出，伸出",
+  "batch": "2026-11-23-core"
+ },
+ "protégé": {
+  "text": "【常用】名词：门生，被提携者",
+  "batch": "2026-11-23-core"
+ },
+ "provision": {
+  "text": "【常用】名词：提供，供应\n【常用】名词：（法律、合同的）条款\n【常用】名词：（复数 provisions）粮食，补给",
+  "batch": "2026-11-23-core"
+ },
+ "prowl": {
+  "text": "【常用】动词：（伺机）潜行，悄悄徘徊",
+  "batch": "2026-11-23-core"
+ },
+ "prudish": {
+  "text": "【常用】形容词：过分拘谨的，假正经的",
+  "batch": "2026-11-23-core"
+ },
+ "pseudonym": {
+  "text": "【常用】名词：笔名，化名",
+  "batch": "2026-11-23-core"
+ },
+ "psyche": {
+  "text": "【常用】名词：心灵，精神，心理",
+  "batch": "2026-11-23-core"
+ },
+ "puddle": {
+  "text": "【常用】名词：水坑，水洼",
+  "batch": "2026-11-23-core"
+ },
+ "puny": {
+  "text": "【常用】形容词：弱小的，微不足道的",
+  "batch": "2026-11-23-core"
+ },
+ "purport": {
+  "text": "【常用】动词：声称，自称（purport to be）\n名词：要旨，意义",
+  "batch": "2026-11-23-core"
+ },
+ "purr": {
+  "text": "【常用】动词：（猫）发出呼噜声\n动词：（机器）低沉平稳地运转\n名词：呼噜声",
+  "batch": "2026-11-27-base-forms"
+ },
+ "quintessential": {
+  "text": "【常用】形容词：典型的，最具代表性的\n副词：quintessentially 典型地（加 -ly）",
+  "batch": "2026-11-27-base-forms"
+ },
+ "quirk": {
+  "text": "【常用】名词：怪癖，古怪之处\n【常用】名词：偶然，巧合（a quirk of fate）",
+  "batch": "2026-11-23-core"
+ },
+ "rabid": {
+  "text": "【常用】形容词：偏激的，狂热的\n【常用】形容词：患狂犬病的",
+  "batch": "2026-11-23-core"
+ },
+ "rake": {
+  "text": "【常用】名词：耙子\n【常用】动词：用耙子耙\n名词：浪荡子",
+  "batch": "2026-11-23-core"
+ },
+ "ramble": {
+  "text": "【常用】动词：漫步，闲逛\n【常用】动词：漫无边际地闲聊",
+  "batch": "2026-11-23-core"
+ },
+ "rambunctious": {
+  "text": "【常用】形容词：吵闹难管的，精力过剩的",
+  "batch": "2026-11-23-core"
+ },
+ "rampart": {
+  "text": "【常用】名词：壁垒，城墙",
+  "batch": "2026-11-23-core"
+ },
+ "rash": {
+  "text": "【常用】形容词：轻率的，鲁莽的\n【常用】名词：皮疹\n副词：rashly 轻率地（加 -ly）",
+  "batch": "2026-11-27-base-forms"
+ },
+ "rattle": {
+  "text": "【常用】动词：发出咔嗒声\n【常用】动词：使紧张，使慌乱\n名词：拨浪鼓；咔嗒声",
+  "batch": "2026-11-23-core"
+ },
+ "rattling": {
+  "text": "【常用】形容词：嘎嘎作响的\n【常用】动词：使人不安（rattle 的现在分词）",
+  "batch": "2026-11-23-core"
+ },
+ "ravage": {
+  "text": "【常用】动词：严重破坏，蹂躏（多用被动）",
+  "batch": "2026-11-23-core"
+ },
+ "ravishing": {
+  "text": "【常用】形容词：美丽动人的，令人陶醉的",
+  "batch": "2026-11-23-core"
+ },
+ "readily": {
+  "text": "【常用】副词：容易地，轻易地\n【常用】副词：乐意地，欣然地",
+  "batch": "2026-11-23-core"
+ },
+ "rebuffed": {
+  "text": "【常用】动词：断然拒绝，回绝（rebuff 的过去式）",
+  "batch": "2026-11-23-core"
+ },
+ "reconnaissance": {
+  "text": "【常用】名词：侦察；勘察",
+  "batch": "2026-11-23-core"
+ },
+ "recuperate": {
+  "text": "【常用】动词：康复，恢复（体力）\n动词：收回（损失）",
+  "batch": "2026-11-23-core"
+ },
+ "recuperative": {
+  "text": "【常用】形容词：有助于恢复的",
+  "batch": "2026-11-23-core"
+ },
+ "reek": {
+  "text": "【常用】动词：散发臭味\n【常用】动词：充满（不好的意味）（reek of）\n名词：臭味",
+  "batch": "2026-11-23-core"
+ },
+ "reel": {
+  "text": "【常用】动词：蹒跚，摇晃\n【常用】动词：（因震惊而）晕头转向\n【常用】名词：卷轴，线轴",
+  "batch": "2026-11-23-core"
+ },
+ "referendum": {
+  "text": "【常用】名词：全民公决",
+  "batch": "2026-11-23-core"
+ },
+ "regale": {
+  "text": "【常用】动词：（用故事等）款待，使愉快（regale sb with）",
+  "batch": "2026-11-23-core"
+ },
+ "regime": {
+  "text": "【常用】名词：政权，政体\n【常用】名词：（管理、饮食等）制度，方案",
+  "batch": "2026-11-23-core"
+ },
+ "rejoice": {
+  "text": "【常用】动词：欣喜，高兴",
+  "batch": "2026-11-23-core"
+ },
+ "relentless": {
+  "text": "【常用】形容词：持续的，不停的\n【常用】形容词：无情的，不屈不挠的",
+  "batch": "2026-11-23-core"
+ },
+ "relish": {
+  "text": "【常用】动词：享受，喜爱\n【常用】名词：享受，乐趣（with relish）\n名词：调味品",
+  "batch": "2026-11-23-core"
+ },
+ "remark": {
+  "text": "【常用】名词：评论，言论\n【常用】动词：评论，说起\n动词：注意到",
+  "batch": "2026-11-23-core"
+ },
+ "rendezvous": {
+  "text": "【常用】名词：约会，会面；约会地点\n动词：会合，会面",
+  "batch": "2026-11-23-core"
+ },
+ "repercussion": {
+  "text": "【常用】名词：（意想不到的）后果，影响（多用复数）",
+  "batch": "2026-11-23-core"
+ },
+ "repulse": {
+  "text": "【常用】动词：使厌恶\n【常用】动词：击退\n动词：拒绝",
+  "batch": "2026-11-23-core"
+ },
+ "requiem": {
+  "text": "【常用】名词：安魂曲；安魂弥撒",
+  "batch": "2026-11-23-core"
+ },
+ "rescind": {
+  "text": "【常用】动词：撤销，废除（决定、法律）",
+  "batch": "2026-11-23-core"
+ },
+ "reserve": {
+  "text": "【常用】动词：预订\n【常用】动词：保留，留出\n【常用】名词：储备\n名词：沉默寡言，矜持",
+  "batch": "2026-11-23-core"
+ },
+ "reservist": {
+  "text": "【常用】名词：后备军人",
+  "batch": "2026-11-23-core"
+ },
+ "resignation": {
+  "text": "【常用】名词：辞职\n【常用】名词：（无奈的）顺从，听天由命",
+  "batch": "2026-11-23-core"
+ },
+ "resound": {
+  "text": "【常用】动词：回荡，回响\n【常用】动词：引起强烈反响（resounding success）",
+  "batch": "2026-11-23-core"
+ },
+ "respite": {
+  "text": "【常用】名词：暂缓，喘息",
+  "batch": "2026-11-23-core"
+ },
+ "retainer": {
+  "text": "【常用】名词：预付聘金，律师费\n名词：牙齿保持器\n名词：（旧时的）家臣，仆从",
+  "batch": "2026-11-23-core"
+ },
+ "retelling": {
+  "text": "【常用】名词：重述，改编",
+  "batch": "2026-11-23-core"
+ },
+ "retrace": {
+  "text": "【常用】动词：折回，沿原路返回（retrace one's steps）\n【常用】动词：追溯，回顾",
+  "batch": "2026-11-23-core"
+ },
+ "retrofit": {
+  "text": "【常用】动词：（给旧设备、建筑）加装，改装\n名词：改装，翻新",
+  "batch": "2026-11-23-core"
+ },
+ "reverberation": {
+  "text": "【常用】名词：回响，回声\n【常用】名词：（持续的）影响（多用复数）",
+  "batch": "2026-11-23-core"
+ },
+ "revolt": {
+  "text": "【常用】名词：反抗，起义\n【常用】动词：反抗，起义\n动词：使厌恶",
+  "batch": "2026-11-23-core"
+ },
+ "rheumatic": {
+  "text": "【常用】形容词：风湿病的",
+  "batch": "2026-11-23-core"
+ },
+ "rigid": {
+  "text": "【常用】形容词：僵硬的，刚性的\n【常用】形容词：死板的，严格的",
+  "batch": "2026-11-23-core"
+ },
+ "ringmaster": {
+  "text": "【常用】名词：马戏团领班",
+  "batch": "2026-11-23-core"
+ },
+ "rink": {
+  "text": "【常用】名词：溜冰场",
+  "batch": "2026-11-23-core"
+ },
+ "rip up": {
+  "text": "【常用】动词：撕碎\n【常用】动词：撕毁，废弃（协议、计划）",
+  "batch": "2026-11-27-base-forms"
+ },
+ "rivet": {
+  "text": "【常用】动词：吸引（注意力），使目不转睛（be riveted）\n【常用】名词：铆钉\n动词：用铆钉固定",
+  "batch": "2026-11-23-core"
+ },
+ "riveting": {
+  "text": "【常用】形容词：引人入胜的，扣人心弦的",
+  "batch": "2026-11-23-core"
+ },
+ "rollicking": {
+  "text": "【常用】形容词：欢闹的，嬉闹的",
+  "batch": "2026-11-23-core"
+ },
+ "rout": {
+  "text": "【常用】名词：溃败，惨败\n【常用】动词：击溃，彻底打败",
+  "batch": "2026-11-23-core"
+ },
+ "ruddy": {
+  "text": "【常用】形容词：（脸色）红润的",
+  "batch": "2026-11-23-core"
+ },
+ "ruse": {
+  "text": "【常用】名词：诡计，计策",
+  "batch": "2026-11-23-core"
+ },
+ "saber": {
+  "text": "【常用】名词：军刀，马刀",
+  "batch": "2026-11-23-core"
+ },
+ "sangfroid": {
+  "text": "【常用】名词：沉着，镇定自若",
+  "batch": "2026-11-23-core"
+ },
+ "satire": {
+  "text": "【常用】名词：讽刺；讽刺作品",
+  "batch": "2026-11-23-core"
+ },
+ "satirical": {
+  "text": "【常用】形容词：讽刺的",
+  "batch": "2026-11-23-core"
+ },
+ "scalp": {
+  "text": "【常用】名词：头皮\n动词：倒卖（门票）",
+  "batch": "2026-11-23-core"
+ },
+ "scarcely": {
+  "text": "【常用】副词：几乎不，几乎没有\n副词：刚刚……就（scarcely … when）",
+  "batch": "2026-11-23-core"
+ },
+ "scarcity": {
+  "text": "【常用】名词：缺乏，稀缺",
+  "batch": "2026-11-23-core"
+ },
+ "sciatic": {
+  "text": "【常用】形容词：坐骨的，坐骨神经的（sciatic nerve）",
+  "batch": "2026-11-23-core"
+ },
+ "sciatica": {
+  "text": "【常用】名词：坐骨神经痛",
+  "batch": "2026-11-23-core"
+ },
+ "scold": {
+  "text": "【常用】动词：责骂，训斥",
+  "batch": "2026-11-27-base-forms"
+ },
+ "scoop": {
+  "text": "【常用】动词：（用勺）舀，挖\n【常用】名词：一勺\n【常用】名词：（新闻）独家报道",
+  "batch": "2026-11-23-core"
+ },
+ "scornful": {
+  "text": "【常用】形容词：轻蔑的，鄙视的",
+  "batch": "2026-11-23-core"
+ },
+ "scramble": {
+  "text": "【常用】动词：争抢，抢夺（scramble for）\n【常用】动词：（手脚并用地）攀爬\n【常用】动词：炒（蛋）；搅乱",
+  "batch": "2026-11-23-core"
+ },
+ "scrawny": {
+  "text": "【常用】形容词：骨瘦如柴的",
+  "batch": "2026-11-23-core"
+ },
+ "scrub brush": {
+  "text": "【常用】名词：硬毛刷，板刷",
+  "batch": "2026-11-23-core"
+ },
+ "scruffy": {
+  "text": "【常用】形容词：邋遢的，不整洁的",
+  "batch": "2026-11-23-core"
+ },
+ "secrecy": {
+  "text": "【常用】名词：保密，秘密（in secrecy）",
+  "batch": "2026-11-23-core"
+ },
+ "sentry": {
+  "text": "【常用】名词：哨兵，岗哨",
+  "batch": "2026-11-27-base-forms"
+ },
+ "sever": {
+  "text": "【常用】动词：切断，割断\n【常用】动词：断绝（关系）",
+  "batch": "2026-11-23-core"
+ },
+ "shack": {
+  "text": "【常用】名词：简陋小屋，棚屋",
+  "batch": "2026-11-27-base-forms"
+ },
+ "shard": {
+  "text": "【常用】名词：（玻璃、陶瓷的）碎片",
+  "batch": "2026-11-23-core"
+ },
+ "sheer": {
+  "text": "【常用】形容词：完全的，纯粹的（sheer luck）\n形容词：陡峭的\n形容词：（织物）极薄的，透明的",
+  "batch": "2026-11-23-core"
+ },
+ "shell out": {
+  "text": "【常用】动词：（不情愿地）付款，掏钱（shell out for）",
+  "batch": "2026-11-23-core"
+ },
+ "shinny up": {
+  "text": "【常用】动词：（手脚并用地）爬上（树、杆子）",
+  "batch": "2026-11-27-base-forms"
+ },
+ "shiver": {
+  "text": "【常用】动词：（因冷、怕）颤抖，哆嗦\n名词：颤抖",
+  "batch": "2026-11-23-core"
+ },
+ "shrapnel": {
+  "text": "【常用】名词：弹片",
+  "batch": "2026-11-23-core"
+ },
+ "shrewd": {
+  "text": "【常用】形容词：精明的，敏锐的",
+  "batch": "2026-11-23-core"
+ },
+ "shriek": {
+  "text": "【常用】动词：尖叫\n【常用】名词：尖叫声",
+  "batch": "2026-11-27-base-forms"
+ },
+ "shrivel": {
+  "text": "【常用】动词：枯萎，皱缩",
+  "batch": "2026-11-23-core"
+ },
+ "shriveling": {
+  "text": "【常用】形容词：枯萎的，干瘪的\n动词：萎缩，减弱（shrivel 的现在分词）",
+  "batch": "2026-11-23-core"
+ },
+ "shroud": {
+  "text": "【常用】动词：笼罩，遮蔽（shrouded in mystery）\n【常用】名词：裹尸布\n名词：遮蔽物",
+  "batch": "2026-11-23-core"
+ },
+ "shudder": {
+  "text": "【常用】动词：（因恐惧、厌恶）战栗\n动词：（机器）剧烈震动\n名词：战栗",
+  "batch": "2026-11-23-core"
+ },
+ "sideswipe": {
+  "text": "【常用】动词：侧面擦撞\n名词：顺带的挖苦，旁敲侧击",
+  "batch": "2026-11-23-core"
+ },
+ "siesta": {
+  "text": "【常用】名词：午睡",
+  "batch": "2026-11-23-core"
+ },
+ "sieve": {
+  "text": "【常用】名词：筛子，滤网\n动词：筛，过滤",
+  "batch": "2026-11-23-core"
+ },
+ "singe": {
+  "text": "【常用】动词：烧焦（表面、毛发）",
+  "batch": "2026-11-23-core"
+ },
+ "sinusitis": {
+  "text": "【常用】名词：鼻窦炎",
+  "batch": "2026-11-23-core"
+ },
+ "sketch": {
+  "text": "【常用】名词：素描，草图\n【常用】动词：画草图；概述\n名词：概述\n名词：（喜剧）小品",
+  "batch": "2026-11-23-core"
+ },
+ "skylight": {
+  "text": "【常用】名词：天窗",
+  "batch": "2026-11-23-core"
+ },
+ "slander": {
+  "text": "【常用】名词：诽谤，诋毁\n动词：诽谤",
+  "batch": "2026-11-23-core"
+ },
+ "slangy": {
+  "text": "【常用】形容词：俚语化的，口语化的\n名词：slanginess 俚语化（加 -ness）",
+  "batch": "2026-11-27-base-forms"
+ },
+ "slant": {
+  "text": "【常用】动词：倾斜\n【常用】名词：（看问题的）角度，倾向\n名词：倾斜",
+  "batch": "2026-11-23-core"
+ },
+ "slate": {
+  "text": "【常用】名词：板岩，石板\n【常用】动词：预定，计划（be slated for / to do）\n名词：候选人名单",
+  "batch": "2026-11-23-core"
+ },
+ "slender": {
+  "text": "【常用】形容词：苗条的，纤细的\n【常用】形容词：微薄的，微小的（slender chance）",
+  "batch": "2026-11-23-core"
+ },
+ "slide": {
+  "text": "【常用】动词：滑动，滑落（slide-slid-slid）\n【常用】动词：悄悄地移动\n名词：滑梯；（演示文稿）幻灯片",
+  "batch": "2026-11-27-base-forms"
+ },
+ "slit": {
+  "text": "【常用】名词：狭长切口，裂缝\n动词：切开，划开",
+  "batch": "2026-11-23-core"
+ },
+ "slog": {
+  "text": "【常用】动词：艰难地行进\n【常用】动词：埋头苦干\n名词：艰苦的工作",
+  "batch": "2026-11-23-core"
+ },
+ "slur": {
+  "text": "【常用】名词：诋毁，污蔑\n【常用】动词：含糊不清地说",
+  "batch": "2026-11-23-core"
+ },
+ "smack": {
+  "text": "【常用】动词：啪地打，掌掴\n【常用】动词：带有……的意味（smack of）\n名词：一巴掌",
+  "batch": "2026-11-27-base-forms"
+ },
+ "snob-appeal": {
+  "text": "【常用】名词：对势利者的吸引力，显摆身份的魅力",
+  "batch": "2026-11-23-core"
+ },
+ "socialite": {
+  "text": "【常用】名词：社交名流",
+  "batch": "2026-11-27-base-forms"
+ },
+ "sodden": {
+  "text": "【常用】形容词：湿透的",
+  "batch": "2026-11-23-core"
+ },
+ "soggy": {
+  "text": "【常用】形容词：湿透的，湿软的",
+  "batch": "2026-11-23-core"
+ },
+ "sole": {
+  "text": "【常用】形容词：唯一的，独有的\n【常用】名词：脚底；鞋底\n名词：鳎鱼",
+  "batch": "2026-11-23-core"
+ },
+ "soppy": {
+  "text": "【常用】形容词：多愁善感的，肉麻的",
+  "batch": "2026-11-23-core"
+ },
+ "spaniel": {
+  "text": "【常用】名词：西班牙猎犬",
+  "batch": "2026-11-23-core"
+ },
+ "sparse": {
+  "text": "【常用】形容词：稀疏的，稀少的\n副词：sparsely 稀疏地（sparsely populated）（加 -ly）",
+  "batch": "2026-11-27-base-forms"
+ },
+ "spectacular": {
+  "text": "【常用】形容词：壮观的，惊人的",
+  "batch": "2026-11-23-core"
+ },
+ "splay": {
+  "text": "【常用】动词：张开，展开（手指、双腿）",
+  "batch": "2026-11-23-core"
+ },
+ "spontaneity": {
+  "text": "【常用】名词：自发性，自然而然",
+  "batch": "2026-11-23-core"
+ },
+ "spree": {
+  "text": "【常用】名词：狂欢，无节制的一阵（shopping spree）",
+  "batch": "2026-11-23-core"
+ },
+ "sprig": {
+  "text": "【常用】名词：小枝，嫩枝",
+  "batch": "2026-11-23-core"
+ },
+ "spring": {
+  "text": "【常用】名词：春天\n【常用】动词：跳，跃（spring-sprang-sprung）\n【常用】动词：突然出现（spring up）\n名词：弹簧；泉水",
+  "batch": "2026-11-27-base-forms"
+ },
+ "spur": {
+  "text": "【常用】动词：激励，促进\n【常用】名词：激励，刺激（on the spur of the moment 一时冲动）\n名词：马刺",
+  "batch": "2026-11-23-core"
+ },
+ "squabbles": {
+  "text": "【常用】名词：（为小事）争吵（squabble 的复数）",
+  "batch": "2026-11-23-core"
+ },
+ "squat": {
+  "text": "【常用】动词：蹲下\n动词：擅自占用（空屋）\n形容词：矮胖的",
+  "batch": "2026-11-23-core"
+ },
+ "squeal": {
+  "text": "【常用】动词：尖叫\n名词：尖叫声；刺耳声\n动词：告密（口语）",
+  "batch": "2026-11-23-core"
+ },
+ "squint": {
+  "text": "【常用】动词：眯着眼看\n名词：斜视",
+  "batch": "2026-11-23-core"
+ },
+ "stagger": {
+  "text": "【常用】动词：蹒跚，摇晃\n【常用】动词：使震惊（staggering）\n动词：错开（时间）",
+  "batch": "2026-11-23-core"
+ },
+ "stalwart": {
+  "text": "【常用】名词：坚定的拥护者\n【常用】形容词：忠实的，坚定的",
+  "batch": "2026-11-23-core"
+ },
+ "standstill": {
+  "text": "【常用】名词：停顿，停滞（come to a standstill）",
+  "batch": "2026-11-23-core"
+ },
+ "startling": {
+  "text": "【常用】形容词：惊人的，令人吃惊的\n副词：startlingly 惊人地（加 -ly）",
+  "batch": "2026-11-27-base-forms"
+ },
+ "status quo": {
+  "text": "【常用】名词：现状",
+  "batch": "2026-11-23-core"
+ },
+ "stench": {
+  "text": "【常用】名词：恶臭",
+  "batch": "2026-11-23-core"
+ },
+ "sterling": {
+  "text": "【常用】形容词：优秀的，可靠的\n【常用】名词：英镑",
+  "batch": "2026-11-23-core"
+ },
+ "stern": {
+  "text": "【常用】形容词：严厉的，严峻的\n名词：船尾",
+  "batch": "2026-11-23-core"
+ },
+ "stethoscope": {
+  "text": "【常用】名词：听诊器",
+  "batch": "2026-11-23-core"
+ },
+ "stipulation": {
+  "text": "【常用】名词：规定，条款，条件",
+  "batch": "2026-11-23-core"
+ },
+ "stoke": {
+  "text": "【常用】动词：煽动，激起（情绪）\n【常用】动词：给（火）添燃料",
+  "batch": "2026-11-23-core"
+ },
+ "strafe": {
+  "text": "【常用】动词：（飞机）低空扫射",
+  "batch": "2026-11-23-core"
+ },
+ "straggler": {
+  "text": "【常用】名词：掉队者，落伍者",
+  "batch": "2026-11-23-core"
+ },
+ "strain": {
+  "text": "【常用】名词：压力，负担\n【常用】动词：拉伤；使紧张\n【常用】动词：尽力（strain to hear）\n动词：过滤",
+  "batch": "2026-11-23-core"
+ },
+ "strapping": {
+  "text": "【常用】形容词：高大健壮的",
+  "batch": "2026-11-23-core"
+ },
+ "stratified": {
+  "text": "【常用】形容词：分层的，有层次的\n【常用】形容词：（社会）阶层分明的",
+  "batch": "2026-11-23-core"
+ },
+ "straw": {
+  "text": "【常用】名词：稻草，麦秆\n【常用】名词：吸管\n【常用】短语：the last straw 压垮骆驼的最后一根稻草",
+  "batch": "2026-11-23-core"
+ },
+ "streaked": {
+  "text": "【常用】形容词：有条纹的（streaked with）",
+  "batch": "2026-11-23-core"
+ },
+ "stream into": {
+  "text": "【常用】动词：涌入，鱼贯而入",
+  "batch": "2026-11-27-base-forms"
+ },
+ "strenuous": {
+  "text": "【常用】形容词：费力的，艰苦的\n形容词：（努力）坚持不懈的，强烈的",
+  "batch": "2026-11-23-core"
+ },
+ "strewn": {
+  "text": "【常用】形容词：散落的，遍布的（strewn with）（strew 的过去分词）",
+  "batch": "2026-11-23-core"
+ },
+ "strike": {
+  "text": "【常用】动词：撞击，打击（strike-struck-struck）\n【常用】动词：（想法）突然想到，给人印象（It strikes me that）\n【常用】动词：罢工\n名词：罢工；袭击",
+  "batch": "2026-11-27-base-forms"
+ },
+ "striplight": {
+  "text": "【常用】名词：条形灯，日光灯管",
+  "batch": "2026-11-23-core"
+ },
+ "strobe": {
+  "text": "【常用】名词：频闪灯",
+  "batch": "2026-11-23-core"
+ },
+ "stumble": {
+  "text": "【常用】动词：绊倒，跌跌撞撞\n【常用】动词：偶然发现（stumble upon）\n动词：结结巴巴地说，出错",
+  "batch": "2026-11-23-core"
+ },
+ "suave": {
+  "text": "【常用】形容词：（男子）温文尔雅的，圆滑世故的",
+  "batch": "2026-11-23-core"
+ },
+ "sublet": {
+  "text": "【常用】动词：转租\n名词：转租的房子",
+  "batch": "2026-11-23-core"
+ },
+ "subside": {
+  "text": "【常用】动词：平息，减弱\n【常用】动词：（水位）回落；（地面）下沉",
+  "batch": "2026-11-27-base-forms"
+ },
+ "subsist": {
+  "text": "【常用】动词：维持生活，勉强生存（subsist on）",
+  "batch": "2026-11-23-core"
+ },
+ "subversive": {
+  "text": "【常用】形容词：颠覆性的\n名词：颠覆分子",
+  "batch": "2026-11-23-core"
+ },
+ "sullen": {
+  "text": "【常用】形容词：闷闷不乐的，阴沉的",
+  "batch": "2026-11-23-core"
+ },
+ "superfluous": {
+  "text": "【常用】形容词：多余的，不必要的",
+  "batch": "2026-11-23-core"
+ },
+ "superstructure": {
+  "text": "【常用】名词：（船、建筑的）上层结构\n名词：上层建筑（社会理论）",
+  "batch": "2026-11-23-core"
+ },
+ "swanky": {
+  "text": "【常用】形容词：豪华的，时髦阔气的（口语）",
+  "batch": "2026-11-23-core"
+ },
+ "swastika": {
+  "text": "【常用】名词：（纳粹）卐字标志\n名词：（宗教）卍字符",
+  "batch": "2026-11-27-base-forms"
+ },
+ "sway": {
+  "text": "【常用】动词：摇摆，摆动\n【常用】动词：影响，左右（他人的看法）\n名词：影响力，支配（hold sway）",
+  "batch": "2026-11-23-core"
+ },
+ "swerve": {
+  "text": "【常用】动词：突然转向，急转弯",
+  "batch": "2026-11-27-base-forms"
+ },
+ "swig": {
+  "text": "【常用】动词：大口喝\n名词：一大口",
+  "batch": "2026-11-23-core"
+ },
+ "swindle": {
+  "text": "【常用】动词：诈骗，骗取\n【常用】名词：骗局",
+  "batch": "2026-11-23-core"
+ },
+ "swirl": {
+  "text": "【常用】动词：打旋，旋转\n名词：旋涡；旋转",
+  "batch": "2026-11-23-core"
+ },
+ "swoop": {
+  "text": "【常用】动词：俯冲，猛扑\n【常用】短语：in one fell swoop 一下子，一举\n动词：突然袭击",
+  "batch": "2026-11-23-core"
+ },
+ "synagogue": {
+  "text": "【常用】名词：犹太教堂",
+  "batch": "2026-11-23-core"
+ },
+ "syndicate": {
+  "text": "【常用】名词：财团，企业联合组织\n【常用】名词：犯罪集团\n动词：（文章、节目）同时在多家媒体发表",
+  "batch": "2026-11-23-core"
+ },
+ "tableau": {
+  "text": "【常用】名词：（如画的）场面，画面\n名词：（演员静止不动的）造型表演",
+  "batch": "2026-11-23-core"
+ },
+ "tack": {
+  "text": "【常用】动词：附加，追加（tack on）\n【常用】动词：（用图钉）钉住\n名词：图钉；方针（change tack 改变策略）\n动词：（帆船）抢风航行",
+  "batch": "2026-11-27-base-forms"
+ },
+ "tamer": {
+  "text": "【常用】形容词：更温顺的，更平淡的（tame 的比较级）\n名词：驯兽师",
+  "batch": "2026-11-23-core"
+ },
+ "tantalizing": {
+  "text": "【常用】形容词：诱人的，可望而不可即的",
+  "batch": "2026-11-23-core"
+ },
+ "tantamount": {
+  "text": "【常用】形容词：等同于，无异于（tantamount to）",
+  "batch": "2026-11-23-core"
+ },
+ "taper": {
+  "text": "【常用】动词：逐渐变细\n【常用】动词：逐渐减少（taper off）\n名词：细蜡烛",
+  "batch": "2026-11-23-core"
+ },
+ "tarmac": {
+  "text": "【常用】名词：柏油路面\n【常用】名词：（机场的）停机坪，跑道",
+  "batch": "2026-11-23-core"
+ },
+ "tarot": {
+  "text": "【常用】名词：塔罗牌",
+  "batch": "2026-11-23-core"
+ },
+ "tart": {
+  "text": "【常用】名词：果馅饼，水果挞\n【常用】形容词：（言语）尖刻的\n形容词：酸的",
+  "batch": "2026-11-23-core"
+ },
+ "tedium": {
+  "text": "【常用】名词：单调乏味，沉闷",
+  "batch": "2026-11-23-core"
+ },
+ "teeter": {
+  "text": "【常用】动词：摇摇欲坠，站立不稳\n【常用】动词：濒临（teeter on the brink of）",
+  "batch": "2026-11-23-core"
+ },
+ "temperament": {
+  "text": "【常用】名词：气质，性情\n名词：（易激动的）脾气",
+  "batch": "2026-11-23-core"
+ },
+ "tenuous": {
+  "text": "【常用】形容词：薄弱的，牵强的（a tenuous link）\n形容词：不稳固的",
+  "batch": "2026-11-23-core"
+ },
+ "testament": {
+  "text": "【常用】名词：证明，证据（a testament to）\n名词：遗嘱（last will and testament）\n名词：（基督教）《圣经》新约或旧约",
+  "batch": "2026-11-23-core"
+ },
+ "thatch": {
+  "text": "【常用】名词：茅草屋顶\n动词：用茅草盖（屋顶）\n名词：浓密的头发",
+  "batch": "2026-11-23-core"
+ },
+ "thresh": {
+  "text": "【常用】动词：打谷，脱粒",
+  "batch": "2026-11-23-core"
+ },
+ "thwart": {
+  "text": "【常用】动词：阻挠，挫败",
+  "batch": "2026-11-23-core"
+ },
+ "tipple": {
+  "text": "【常用】动词：常喝酒，小酌\n名词：酒，饮料（口语）",
+  "batch": "2026-11-23-core"
+ },
+ "tit for tat": {
+  "text": "【常用】短语：针锋相对，以牙还牙",
+  "batch": "2026-11-23-core"
+ },
+ "toehold": {
+  "text": "【常用】名词：初步的立足之地（gain a toehold）\n名词：立足点（尤指攀岩时）",
+  "batch": "2026-11-23-core"
+ },
+ "tomb": {
+  "text": "【常用】名词：坟墓，陵墓",
+  "batch": "2026-11-23-core"
+ },
+ "trample": {
+  "text": "【常用】动词：踩踏，践踏\n【常用】动词：粗暴对待，无视（权利、感情）（trample on）",
+  "batch": "2026-11-23-core"
+ },
+ "treacherous": {
+  "text": "【常用】形容词：（道路、天气）危险的，暗藏危险的\n【常用】形容词：背信弃义的，奸诈的",
+  "batch": "2026-11-23-core"
+ },
+ "treachery": {
+  "text": "【常用】名词：背叛，背信弃义",
+  "batch": "2026-11-23-core"
+ },
+ "trek": {
+  "text": "【常用】名词：长途跋涉\n【常用】动词：（艰难地）长途跋涉",
+  "batch": "2026-11-23-core"
+ },
+ "tributary": {
+  "text": "【常用】名词：支流\n形容词：进贡的，附属的",
+  "batch": "2026-11-23-core"
+ },
+ "tribute": {
+  "text": "【常用】名词：致敬，颂词（pay tribute to）\n【常用】名词：（体现某品质的）证明（a tribute to）\n名词：贡品",
+  "batch": "2026-11-23-core"
+ },
+ "triceratops": {
+  "text": "【常用】名词：三角龙",
+  "batch": "2026-11-23-core"
+ },
+ "triumvirate": {
+  "text": "【常用】名词：三巨头，三人统治集团",
+  "batch": "2026-11-23-core"
+ },
+ "tryst": {
+  "text": "【常用】名词：（恋人的）幽会",
+  "batch": "2026-11-23-core"
+ },
+ "tuberculosis": {
+  "text": "【常用】名词：结核病，肺结核",
+  "batch": "2026-11-23-core"
+ },
+ "tumultuous": {
+  "text": "【常用】形容词：动荡的，混乱的\n【常用】形容词：喧闹的，热烈的（tumultuous applause）",
+  "batch": "2026-11-23-core"
+ },
+ "turban": {
+  "text": "【常用】名词：（男子）缠头巾",
+  "batch": "2026-11-23-core"
+ },
+ "turmoil": {
+  "text": "【常用】名词：混乱，动乱\n【常用】名词：（内心的）慌乱，焦虑",
+  "batch": "2026-11-23-core"
+ },
+ "turnip": {
+  "text": "【常用】名词：芜菁，大头菜",
+  "batch": "2026-11-23-core"
+ },
+ "turret": {
+  "text": "【常用】名词：塔楼，角楼\n名词：（坦克、军舰的）炮塔",
+  "batch": "2026-11-23-core"
+ },
+ "tycoonish": {
+  "text": "【常用】形容词：大亨派头的，富豪作风的",
+  "batch": "2026-11-23-core"
+ },
+ "ubiquitous": {
+  "text": "【常用】形容词：无处不在的，随处可见的",
+  "batch": "2026-11-23-core"
+ },
+ "ulcer": {
+  "text": "【常用】名词：溃疡",
+  "batch": "2026-11-23-core"
+ },
+ "uncanny": {
+  "text": "【常用】形容词：神秘的，不可思议的（an uncanny resemblance）\n副词：uncannily 出奇地（加 -ly）",
+  "batch": "2026-11-27-base-forms"
+ },
+ "undauntable": {
+  "text": "【常用】形容词：不屈不挠的，吓不倒的",
+  "batch": "2026-11-23-core"
+ },
+ "undebonair": {
+  "text": "【常用】形容词：不潇洒的，缺乏风度的",
+  "batch": "2026-11-23-core"
+ },
+ "undertaker": {
+  "text": "【常用】名词：殡仪员，殡葬承办人",
+  "batch": "2026-11-27-base-forms"
+ },
+ "unintelligible": {
+  "text": "【常用】形容词：难以理解的，听不懂的",
+  "batch": "2026-11-23-core"
+ },
+ "universality": {
+  "text": "【常用】名词：普遍性",
+  "batch": "2026-11-23-core"
+ },
+ "unnerve": {
+  "text": "【常用】动词：使紧张不安，使丧失勇气",
+  "batch": "2026-11-23-core"
+ },
+ "unpretentious": {
+  "text": "【常用】形容词：朴实无华的，不装腔作势的",
+  "batch": "2026-11-23-core"
+ },
+ "unruly": {
+  "text": "【常用】形容词：难以控制的，不守规矩的\n形容词：（头发）蓬乱的",
+  "batch": "2026-11-23-core"
+ },
+ "unscathed": {
+  "text": "【常用】形容词：毫发无损的，未受伤的",
+  "batch": "2026-11-23-core"
+ },
+ "untrammeled": {
+  "text": "【常用】形容词：不受限制的，自由自在的",
+  "batch": "2026-11-23-core"
+ },
+ "unwitting": {
+  "text": "【常用】形容词：不知情的，无意的（an unwitting accomplice）",
+  "batch": "2026-11-23-core"
+ },
+ "upheaval": {
+  "text": "【常用】名词：剧变，动荡",
+  "batch": "2026-11-23-core"
+ },
+ "uproar": {
+  "text": "【常用】名词：骚动，喧嚣\n【常用】名词：（公众的）强烈抗议，哗然",
+  "batch": "2026-11-23-core"
+ },
+ "uproarious": {
+  "text": "【常用】形容词：极其滑稽的，令人捧腹的\n形容词：喧闹的",
+  "batch": "2026-11-23-core"
+ },
+ "usher": {
+  "text": "【常用】动词：开创，引进（usher in）\n【常用】动词：引领，引导（入座）\n名词：引座员",
+  "batch": "2026-11-23-core"
+ },
+ "utterly": {
+  "text": "【常用】副词：完全地，彻底地",
+  "batch": "2026-11-23-core"
+ },
+ "vacate": {
+  "text": "【常用】动词：腾出，空出（房间、座位）\n动词：辞去（职位）",
+  "batch": "2026-11-23-core"
+ },
+ "valise": {
+  "text": "【常用】名词：小旅行箱",
+  "batch": "2026-11-23-core"
+ },
+ "vandalism": {
+  "text": "【常用】名词：故意破坏公物（的行为）",
+  "batch": "2026-11-23-core"
+ },
+ "vantage": {
+  "text": "【常用】名词：有利位置，优势（vantage point 观察点）",
+  "batch": "2026-11-23-core"
+ },
+ "veer": {
+  "text": "【常用】动词：突然转向\n【常用】动词：（观点、话题）转变",
+  "batch": "2026-11-23-core"
+ },
+ "vehement": {
+  "text": "【常用】形容词：激烈的，强烈的\n副词：vehemently 激烈地（加 -ly）",
+  "batch": "2026-11-27-base-forms"
+ },
+ "veneer": {
+  "text": "【常用】名词：虚饰，假象（a veneer of）\n名词：（木材的）饰面薄板",
+  "batch": "2026-11-23-core"
+ },
+ "verge": {
+  "text": "【常用】名词：边缘（on the verge of 濒于）\n【常用】动词：接近，濒临（verge on）\n名词：（英）路边草带",
+  "batch": "2026-11-23-core"
+ },
+ "vicar": {
+  "text": "【常用】名词：（英国国教的）教区牧师",
+  "batch": "2026-11-23-core"
+ },
+ "villa": {
+  "text": "【常用】名词：别墅",
+  "batch": "2026-11-23-core"
+ },
+ "vivacious": {
+  "text": "【常用】形容词：活泼的，有活力的（多形容女性）",
+  "batch": "2026-11-23-core"
+ },
+ "voyeur": {
+  "text": "【常用】名词：偷窥者\n名词：窥探他人隐私的人",
+  "batch": "2026-11-23-core"
+ },
+ "wad": {
+  "text": "【常用】名词：（纸、布等的）一团\n【常用】名词：一沓（钞票）",
+  "batch": "2026-11-23-core"
+ },
+ "wade": {
+  "text": "【常用】动词：涉水，蹚水\n【常用】动词：费力地处理，啃完（wade through）",
+  "batch": "2026-11-23-core"
+ },
+ "wail": {
+  "text": "【常用】动词：哀号，恸哭\n名词：哀号声；（警笛的）尖啸",
+  "batch": "2026-11-23-core"
+ },
+ "wangle": {
+  "text": "【常用】动词：（用计谋）弄到，骗取",
+  "batch": "2026-11-23-core"
+ },
+ "wanton": {
+  "text": "【常用】形容词：肆意的，无端的（wanton destruction）\n形容词：放荡的",
+  "batch": "2026-11-23-core"
+ },
+ "warden": {
+  "text": "【常用】名词：（美）监狱长\n【常用】名词：管理员，看守人",
+  "batch": "2026-11-23-core"
+ },
+ "wardrobe": {
+  "text": "【常用】名词：衣柜\n【常用】名词：（个人的）全部衣服",
+  "batch": "2026-11-23-core"
+ },
+ "wary": {
+  "text": "【常用】形容词：小心的，警惕的（wary of）",
+  "batch": "2026-11-23-core"
+ },
+ "watchful": {
+  "text": "【常用】形容词：警惕的，留心的\n名词：watchfulness 警惕（加 -ness）",
+  "batch": "2026-11-27-base-forms"
+ },
+ "weary": {
+  "text": "【常用】形容词：疲倦的\n【常用】形容词：厌倦的（weary of）\n动词：使疲倦\n副词：wearily 疲倦地，厌烦地（加 -ly）",
+  "batch": "2026-11-27-base-forms"
+ },
+ "wheedle": {
+  "text": "【常用】动词：哄骗，用甜言蜜语诱使（wheedle sb into doing）",
+  "batch": "2026-11-23-core"
+ },
+ "whiff": {
+  "text": "【常用】名词：一股（气味）\n【常用】名词：迹象，一点点（a whiff of scandal）",
+  "batch": "2026-11-23-core"
+ },
+ "whim": {
+  "text": "【常用】名词：一时的兴致，突发奇想（on a whim）",
+  "batch": "2026-11-23-core"
+ },
+ "whimsical": {
+  "text": "【常用】形容词：异想天开的，古怪有趣的\n形容词：反复无常的",
+  "batch": "2026-11-23-core"
+ },
+ "whiz": {
+  "text": "【常用】名词：高手，能手（a computer whiz）\n动词：飞驰，嗖地掠过",
+  "batch": "2026-11-23-core"
+ },
+ "wilt": {
+  "text": "【常用】动词：（植物）枯萎，凋谢\n【常用】动词：（人）萎靡，泄气",
+  "batch": "2026-11-27-base-forms"
+ },
+ "wily": {
+  "text": "【常用】形容词：狡猾的，诡计多端的",
+  "batch": "2026-11-23-core"
+ },
+ "wispy": {
+  "text": "【常用】形容词：（头发、云、烟）稀疏的，纤细的",
+  "batch": "2026-11-23-core"
+ },
+ "wistful": {
+  "text": "【常用】形容词：渴望而惆怅的，若有所思的\n副词：wistfully 惆怅地（加 -ly）",
+  "batch": "2026-11-27-base-forms"
+ },
+ "wit": {
+  "text": "【常用】名词：风趣，机智\n【常用】名词：（复数 wits）头脑，才智（at one's wits' end 束手无策）\n名词：风趣的人",
+  "batch": "2026-11-23-core"
+ },
+ "with bearing of": {
+  "text": "【常用】短语：带着……的风度、仪态（常作 with the bearing of）",
+  "batch": "2026-11-23-core"
+ },
+ "withhold": {
+  "text": "【常用】动词：扣留，拒绝给予（withhold payment）\n【常用】动词：隐瞒（信息）",
+  "batch": "2026-11-23-core"
+ },
+ "wrenching": {
+  "text": "【常用】形容词：令人痛苦的，揪心的（gut-wrenching）\n动词：猛拧，猛扭（wrench 的现在分词）",
+  "batch": "2026-11-23-core"
+ },
+ "writhe": {
+  "text": "【常用】动词：（因疼痛）扭动，翻滚\n动词：（因羞愧等）十分难受",
+  "batch": "2026-11-23-core"
+ },
+ "wry": {
+  "text": "【常用】形容词：苦笑的，带讽刺幽默的（a wry smile）\n副词：wryly 苦笑地（加 -ly）",
+  "batch": "2026-11-27-base-forms"
+ },
+ "yearning": {
+  "text": "【常用】名词：渴望，向往\n动词：渴望（yearn 的现在分词）",
+  "batch": "2026-11-23-core"
+ },
+ "zest": {
+  "text": "【常用】名词：热情，兴致（zest for life）\n名词：（柑橘的）外皮碎屑",
+  "batch": "2026-11-23-core"
+ },
+ "zestful": {
+  "text": "【常用】形容词：热情洋溢的，充满活力的",
+  "batch": "2026-11-23-core"
+ },
+ "zinger": {
+  "text": "【常用】名词：妙语，俏皮话，犀利的反击",
+  "batch": "2026-11-23-core"
+ }
+}

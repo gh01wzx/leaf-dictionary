@@ -20,6 +20,7 @@ from functools import lru_cache
 import hashlib
 from http.server import BaseHTTPRequestHandler, ThreadingHTTPServer
 import json
+import os
 from pathlib import Path
 import re
 import secrets
@@ -29,6 +30,7 @@ import sqlite3
 import subprocess
 import sys
 import threading
+from time import monotonic
 import urllib.request
 from urllib.parse import parse_qs, urlsplit
 import webbrowser
@@ -45,7 +47,7 @@ from learner_dictionary import info as learner_info  # noqa: E402
 from learner_dictionary import stored_explanation  # noqa: E402
 from offline_speech import SpeechUnavailable, pronounce, speech_status  # noqa: E402
 
-VERSION = '1.1.0'
+VERSION = '1.2.0'
 APP_ID = 'leaf-offline-dictionary-v1'
 TOKEN = secrets.token_urlsafe(32)
 CURATED = json.loads(data_file('insights.json').read_text(encoding='utf-8'))
@@ -403,7 +405,155 @@ def dictionary_explain(data):
         apply_core_definition(result['explanation'], custom)
         if result.get('saved_card') and custom:
             result['saved_card']['meaning'] = custom['meaning']
+        result['base_form'] = base_form(query)
+        if result['base_form']:
+            with connect() as db:
+                held = db.execute('SELECT id FROM cards WHERE word=? COLLATE NOCASE', (result['base_form']['word'],)).fetchone()
+            result['base_form']['saved_id'] = held['id'] if held else None
     return result
+
+
+# ---------------------------------------------------------------- base forms
+# Learn the base form, recognise its forms: frenzies -> frenzy (plural),
+# caught wind of -> catch wind of, ostentatiously -> ostentatious + -ly.
+INFLECTION_LABELS = {'p':'过去式', 'd':'过去分词', 'i':'现在分词', '3':'第三人称单数', 's':'复数', 'r':'比较级', 't':'最高级'}
+FORM_OF = re.compile(r'(的(过去式|过去分词|现在分词|第三人称|复数|比较级|最高级|动名词|变体|异体|另一种拼写))|^(过去式|复数)')
+# suffix, base endings to try, part of speech the base must have, label, explanation
+DERIVATIONS = (
+    ('ically', ('ic', 'ical'), 'adj', '-ly', '形容词加 -ly 变成副词，意思是“……地”'),
+    ('ably', ('able',), 'adj', '-ly', '形容词加 -ly 变成副词，意思是“……地”'),
+    ('ibly', ('ible',), 'adj', '-ly', '形容词加 -ly 变成副词，意思是“……地”'),
+    ('ily', ('y',), 'adj', '-ly', '形容词加 -ly 变成副词，意思是“……地”'),
+    ('ly', ('', 'e', 'le'), 'adj', '-ly', '形容词加 -ly 变成副词，意思是“……地”'),
+    ('iness', ('y',), 'adj', '-ness', '形容词加 -ness 变成名词，表示这种性质或状态'),
+    ('ness', ('',), 'adj', '-ness', '形容词加 -ness 变成名词，表示这种性质或状态'),
+    ('ment', ('', 'e'), 'verb', '-ment', '动词加 -ment 变成名词，表示这个动作或结果'),
+)
+# Common words whose meaning drifted away from the apparent base.
+PARTICLES = {'up', 'down', 'in', 'into', 'on', 'onto', 'off', 'out', 'of', 'to', 'for', 'with', 'at', 'by',
+    'over', 'away', 'back', 'through', 'around', 'about', 'across', 'along', 'apart', 'aside', 'behind'}
+NOT_DERIVED = {'scarcely', 'hardly', 'lately', 'nearly', 'shortly', 'barely', 'presently', 'readily', 'fairly',
+    'directly', 'business', 'department', 'apartment', 'likely', 'early', 'only', 'supply', 'apply', 'reply'}
+
+
+def learner_headword(word):
+    doc = learner_entry(word)
+    return doc if doc and doc['word'] == word else None
+
+
+ECDICT_POS = {'adj':('a.', 'adj.'), 'verb':('v.', 'vt.', 'vi.')}
+
+
+def has_pos(word, pos):
+    """Whether a headword exists with this part of speech (learner corpus, then ECDICT)."""
+    doc = learner_headword(word)
+    if doc and any(sense['pos'] == pos for sense in doc['senses']):
+        return True
+    row = lexicon().execute('SELECT translation FROM words WHERE word=?', (word,)).fetchone()
+    return bool(row) and any(line.strip().startswith(ECDICT_POS[pos]) for line in (row['translation'] or '').splitlines())
+
+
+def frequency_rank(word):
+    row = lexicon().execute('SELECT rank FROM words WHERE word=?', (word,)).fetchone()
+    return row['rank'] if row and row['rank'] else 10 ** 7
+
+
+def is_form_entry(doc):
+    """True when an entry is only a form of another word (or has no everyday sense at all)."""
+    main = [s for s in doc['senses'] if s['section'] == 'main']
+    return not main or all(FORM_OF.search(s.get('gloss', '') + s.get('definition', '')[:30]) for s in main)
+
+
+REGULAR_ENDINGS = (('ing', ('', 'e', '-1'), '现在分词'), ('ied', ('y',), '过去式和过去分词'), ('ed', ('', 'e', '-1'), '过去式和过去分词'),
+    ('ies', ('y',), '复数或第三人称单数'), ('es', ('',), '复数或第三人称单数'), ('s', ('',), '复数或第三人称单数'))
+
+
+def regular_base(word):
+    """purring -> purr, when the dictionary's own lemma is missing or obscure."""
+    for suffix, endings, label in REGULAR_ENDINGS:
+        if word.endswith(suffix) and len(word) - len(suffix) >= 3:
+            stem = word[:-len(suffix)]
+            for ending in endings:
+                candidate = stem[:-1] if ending == '-1' else stem + ending
+                doc = learner_headword(candidate)
+                if candidate != word and doc and not is_form_entry(doc):
+                    return candidate, label
+            return None
+    return None
+
+
+def inflection_of(word):
+    """(base, label) when ECDICT records word as an inflected form of another word."""
+    row = lexicon().execute('SELECT exchange FROM words WHERE word=?', (word,)).fetchone()
+    parts = dict(part.split(':', 1) for part in (row['exchange'] if row else '').split('/') if ':' in part)
+    base, codes = parts.get('0'), parts.get('1', '')
+    if not base:
+        # Some inflections are only listed in the forms table (shinnied -> shinny).
+        options = [r[0] for r in lexicon().execute('SELECT word FROM forms WHERE form=? LIMIT 2', (word,))]
+        base = options[0] if len(options) == 1 else None
+    if not base or base == word:
+        return None
+    codes = [c for c in codes if c in INFLECTION_LABELS]
+    label = '过去式和过去分词' if set(codes) >= {'p', 'd'} else '、'.join(dict.fromkeys(INFLECTION_LABELS[c] for c in codes)) or '变化形式'
+    return base, label
+
+
+def base_form(word):
+    """Suggest the form worth learning first, or None when word already is one."""
+    if not word or not re.fullmatch(r"[a-z][a-z' -]*", word):
+        return None
+    if ' ' in word:
+        first, rest = word.split(' ', 1)
+        found = inflection_of(first)
+        if not found:
+            return None
+        base, label = found
+        phrase = f'{base} {rest}'
+        known = learner_entry(phrase) or lexicon().execute('SELECT 1 FROM words WHERE word=?', (phrase,)).fetchone()
+        first_doc = learner_headword(first)
+        pure_form = not first_doc or is_form_entry(first_doc)
+        if not (known or pure_form or rest.split(' ')[0] in PARTICLES):
+            return None  # "felt hat" is a hat made of felt, not a form of "feel hat"
+        return {'word':phrase, 'kind':'phrase', 'label':f'{first} 是 {base} 的{label}', 'primary':True,
+            'note':f'{word} 是短语 {phrase} 的变化形式（{first} 是 {base} 的{label}）。学原形短语，各种时态都能认出来。'}
+    own = learner_headword(word)
+    independent = bool(own) and not is_form_entry(own)
+    found = inflection_of(word)
+    if not found and own and is_form_entry(own):
+        related = learner_entry(word, '')
+        if related and related['word'] != word:
+            found = related['word'], '变化形式'
+    if found:
+        base, label = found
+        # The base must be a real headword; for words that are common in their own
+        # right (bore, running) only point to a base that is more common still.
+        base_doc = learner_headword(base)
+        if not base_doc or is_form_entry(base_doc):
+            found = regular_base(word)
+            base, label = found if found else (base, label)
+            base_doc = learner_headword(base) if found else None
+        if base_doc and (not independent or frequency_rank(base) < frequency_rank(word)):
+            return {'word':base, 'kind':'inflection', 'label':label, 'primary':not independent,
+                'note':(f'{word} 是 {base} 的{label}。' + ('它本身也是常用词，可以按需要选择收录哪一个。' if independent
+                        else f'建议学原形 {base}，变化形式自然就能认出来。'))}
+    if word in NOT_DERIVED:
+        return None
+    for suffix, endings, pos, affix, meaning in DERIVATIONS:
+        if not word.endswith(suffix) or len(word) - len(suffix) < 3:
+            continue
+        stem = word[:-len(suffix)]
+        # gently -> gentle, not gent: of the valid bases, take the most common one.
+        # -ment nouns often drift (garment is not "gar"); require a base at least
+        # roughly as common as the noun. -ly and -ness are regular.
+        limit = frequency_rank(word) * 3 if affix == '-ment' else float('inf')
+        candidates = sorted((frequency_rank(c), c) for c in {stem + e for e in endings}
+            if c != word and has_pos(c, pos) and frequency_rank(c) <= limit)
+        if candidates:
+            candidate = candidates[0][1]
+            return {'word':candidate, 'kind':'derivation', 'label':f'{candidate} + {affix}', 'primary':True,
+                'note':f'{word} = {candidate} + {affix}：{meaning}。学会 {candidate}，{word} 就能看懂。'}
+        break
+    return None
 
 
 def compact_card(row):
@@ -1171,7 +1321,9 @@ ASSETS = {'/':('index.html', 'text/html; charset=utf-8'), '/app.js':('app.js', '
 @lru_cache(maxsize=16)
 def asset(name):
     raw = (BUNDLE / 'web' / name).read_bytes()
-    return raw.replace(b'__CSRF_TOKEN__', TOKEN.encode()).replace(b'__VERSION__', VERSION.encode()) if name == 'index.html' else raw
+    if name != 'index.html':
+        return raw
+    return raw.replace(b'__CSRF_TOKEN__', TOKEN.encode()).replace(b'__BUILD__', BUILD_ID.encode()).replace(b'__VERSION__', VERSION.encode())
 
 
 def app_info():
@@ -1211,7 +1363,7 @@ class Handler(BaseHTTPRequestHandler):
         path = parsed.path
         try:
             if path == '/api/health':
-                return self.send({'app':APP_ID})
+                return self.send({'app':APP_ID, 'version':VERSION, 'build':BUILD_ID})
             if path == '/api/info':
                 return self.send(app_info())
             if path == '/api/settings':
@@ -1281,6 +1433,13 @@ class Handler(BaseHTTPRequestHandler):
                 self.send({'ok':True})
                 threading.Thread(target=self.server.shutdown, daemon=True).start()
                 return
+            if path == '/api/presence':
+                client = text_field(data, 'client', 80)
+                if not client or data.get('state') not in ('open', 'closed'):
+                    raise ValueError('页面状态格式不正确。')
+                if self.server.presence:
+                    self.server.presence.update(client, data['state'])
+                return self.send({'ok':True, 'build':BUILD_ID})
             self.send({'error':'Not found'}, 404)
         except SpeechUnavailable as e:
             self.send({'error':str(e)}, 503)
@@ -1292,8 +1451,125 @@ class Handler(BaseHTTPRequestHandler):
             self.send({'error':'操作没有完成，数据已保留。请重试。'}, 500)
 
 
+class Presence:
+    """Stop the local service once no Leaf window is open.
+
+    Each page reports itself open on load and every 20 seconds, and closed when
+    it is closed (a keepalive request on pagehide). A reload closes and reopens
+    within the grace period, so it does not stop the service. If a window
+    vanishes without saying goodbye (crash, killed browser) the service stops
+    after STALE seconds without a heartbeat. Closing the window therefore
+    really closes Leaf, and the next double-click starts the current build.
+    """
+    GRACE = 6
+    STALE = 30 * 60
+    FIRST_PAGE = 3 * 60
+
+    def __init__(self, stop):
+        self.stop, self.clients, self.lock = stop, {}, threading.Lock()
+        self.started, self.timer = monotonic(), None
+        threading.Thread(target=self._watch, daemon=True).start()
+
+    def update(self, client, state):
+        with self.lock:
+            if self.timer:
+                self.timer.cancel()
+                self.timer = None
+            if state == 'open':
+                self.clients[client] = monotonic()
+            else:
+                self.clients.pop(client, None)
+                if not self.clients:
+                    self.timer = threading.Timer(self.GRACE, self._stop_if_empty)
+                    self.timer.daemon = True
+                    self.timer.start()
+
+    def _stop_if_empty(self):
+        with self.lock:
+            empty = not self.clients
+        if empty:
+            self.stop()
+
+    def _watch(self):
+        while True:
+            threading.Event().wait(30)
+            with self.lock:
+                cutoff = monotonic() - self.STALE
+                stale = [c for c, seen in self.clients.items() if seen < cutoff]
+                for client in stale:
+                    del self.clients[client]
+                never_opened = not self.clients and not stale and monotonic() - self.started > self.FIRST_PAGE and self.timer is None
+                lost = bool(stale) and not self.clients
+            if lost or never_opened:
+                self.stop()
+                return
+
+
+def compute_build_id():
+    """Identifies this exact program, so a newer copy can replace an older running one."""
+    if FROZEN:
+        stat = Path(sys.executable).stat()
+        return f'{VERSION}-{stat.st_size}-{int(stat.st_mtime)}'
+    digest = hashlib.sha1()
+    for path in [Path(__file__), *sorted((BUNDLE / 'web').glob('*'))]:
+        digest.update(path.read_bytes())
+    return f'{VERSION}-{digest.hexdigest()[:10]}'
+
+
+BUILD_ID = compute_build_id()
+
+
+def instance_file():
+    return DATA_DIR / 'instance.json'
+
+
+def probe(url):
+    try:
+        with urllib.request.urlopen(url + '/api/health', timeout=2) as response:
+            return json.load(response)
+    except Exception:
+        return None
+
+
+def stop_running_instance(url, port):
+    """Ask an older Leaf on this port to quit; fall back to ending that Leaf process."""
+    try:
+        info = json.loads(instance_file().read_text(encoding='utf-8'))
+        if info.get('port') == port and info.get('token'):
+            request = urllib.request.Request(url + '/api/quit', data=b'{}', headers={
+                'Content-Type':'application/json', 'X-Leaf-Token':info['token'], 'Host':f'127.0.0.1:{port}'})
+            urllib.request.urlopen(request, timeout=3).close()
+            return True
+    except Exception:
+        pass
+    if sys.platform != 'win32':
+        return False
+    # Versions before 1.2 left no instance file. End only a process that is a
+    # Leaf.exe listening on our port; its data is safe (SQLite commits atomically).
+    script = (f"$p = Get-NetTCPConnection -State Listen -LocalPort {port} -ErrorAction SilentlyContinue | "
+              "Select-Object -First 1 -ExpandProperty OwningProcess; "
+              "if ($p) { $proc = Get-Process -Id $p -ErrorAction SilentlyContinue; "
+              "if ($proc -and $proc.ProcessName -eq 'Leaf') { Stop-Process -Id $p -Force; 'stopped' } }")
+    try:
+        result = subprocess.run(['powershell', '-NoProfile', '-NonInteractive', '-Command', script],
+            capture_output=True, text=True, timeout=20, creationflags=getattr(subprocess, 'CREATE_NO_WINDOW', 0))
+        return 'stopped' in result.stdout
+    except (OSError, subprocess.TimeoutExpired):
+        return False
+
+
+def bind_after_handover(port, attempts=40):
+    for _ in range(attempts):
+        try:
+            return Server(('127.0.0.1', port), Handler)
+        except OSError:
+            threading.Event().wait(0.25)
+    return None
+
+
 class Server(ThreadingHTTPServer):
     daemon_threads = True
+    presence = None
     # HTTPServer enables SO_REUSEADDR, which on Windows lets a second Leaf bind
     # the same port instead of failing, leaving idle duplicate servers behind.
     # Claim the port exclusively so a second launch hands over to the first.
@@ -1322,6 +1598,7 @@ def main():
     parser.add_argument('--port', type=int, default=49183)
     parser.add_argument('--no-browser', action='store_true')
     parser.add_argument('--data-dir')
+    parser.add_argument('--exit-when-closed', action='store_true', help='with --no-browser: still stop when the last page closes (tests)')
     args = parser.parse_args()
     if args.data_dir:
         DATA_DIR = Path(args.data_dir).resolve()
@@ -1329,20 +1606,29 @@ def main():
     try:
         server = Server(('127.0.0.1', args.port), Handler)
     except OSError:
-        try:
-            # This loopback probe only checks an existing local instance.
-            with urllib.request.urlopen(url + '/api/health', timeout=2) as response:
-                if json.load(response).get('app') == APP_ID:
-                    if not args.no_browser:
-                        open_app(url)
-                    return
-        except Exception:
-            pass
-        if sys.platform == 'win32':
-            import ctypes
-            ctypes.windll.user32.MessageBoxW(0, f'本地端口被其他程序占用。请关闭占用 {args.port} 端口的程序后重试。', 'Leaf 词典', 0x10)
-        raise SystemExit(1)
+        server = None
+        running = probe(url)  # loopback only: is it Leaf, and which build?
+        if running and running.get('app') == APP_ID:
+            if running.get('build') != BUILD_ID and stop_running_instance(url, args.port):
+                server = bind_after_handover(args.port)
+            if server is None:
+                if not args.no_browser:
+                    open_app(url)
+                return
+        if server is None:
+            if sys.platform == 'win32':
+                import ctypes
+                ctypes.windll.user32.MessageBoxW(0, f'本地端口被其他程序占用。请关闭占用 {args.port} 端口的程序后重试。', 'Leaf 词典', 0x10)
+            raise SystemExit(1)
     initialize()
+    instance = {'pid':os.getpid(), 'port':args.port, 'build':BUILD_ID, 'token':TOKEN}
+    try:
+        instance_file().write_text(json.dumps(instance), encoding='utf-8')
+    except OSError:
+        pass
+    if not args.no_browser or args.exit_when_closed:
+        # Closing the last window stops the service (see Presence).
+        server.presence = Presence(lambda: threading.Thread(target=server.shutdown, daemon=True).start())
     if not args.no_browser:
         threading.Timer(0.2, open_app, (url,)).start()
     try:
@@ -1351,6 +1637,11 @@ def main():
         pass
     finally:
         server.server_close()
+        try:
+            if json.loads(instance_file().read_text(encoding='utf-8')).get('pid') == os.getpid():
+                instance_file().unlink()
+        except (OSError, ValueError):
+            pass
 
 
 if __name__ == '__main__':

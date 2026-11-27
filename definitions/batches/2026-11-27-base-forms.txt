@@ -1,0 +1,84 @@
+# Batch 2026-11-27-base-forms
+# Inflected and derived words in the collection were replaced by their base form
+# (see definitions/base-forms.json). One entry per line: word|line||line||line
+abrupt|【常用】形容词：突然的，意外的||【常用】形容词：（态度、言语）唐突的，生硬的||副词：abruptly 突然地；唐突地（加 -ly）
+administer|【常用】动词：管理，执行（administer a program）||【常用】动词：给（药），施用（administer a drug）||动词：主持（宣誓、考试等）
+amount to|【常用】动词：总计达到||【常用】动词：相当于，等于（amount to nothing 毫无意义）
+atrophy|【常用】动词：（肌肉、器官）萎缩||【常用】动词：（能力）退化，衰退||名词：萎缩；衰退
+avid|【常用】形容词：热衷的，渴望的（an avid reader）||副词：avidly 热切地，贪婪地（加 -ly）
+barge|【常用】名词：驳船||【常用】动词：乱闯，冲撞（barge in / into）
+blithe|【常用】形容词：漫不经心的，满不在乎的||形容词：快乐无忧的||副词：blithely 满不在乎地（加 -ly）
+boast|【常用】动词：自夸，吹嘘（boast about / of）||【常用】动词：拥有（值得骄傲的事物）（The city boasts a fine museum）||名词：自夸的话
+bombard|【常用】动词：轰炸，炮击||【常用】动词：（问题、信息）连番轰炸（bombard sb with）||名词：bombardment 轰炸；连番轰炸（加 -ment）
+bristle|【常用】动词：发怒，恼火（bristle at）||【常用】动词：布满（bristle with）||动词：（毛发）竖起||名词：硬毛，鬃毛
+career|【常用】名词：职业，生涯||动词：（失控地）飞驰，猛冲（career down the road）
+catch wind of|【常用】短语：听到……的风声，得知（catch-caught-caught）
+cede|【常用】动词：割让，让出（领土、权利）
+cellar|【常用】名词：地窖，地下室||名词：酒窖；（收藏的）酒
+chute|【常用】名词：滑道，斜槽||名词：降落伞（口语，parachute 的简称）
+cling|【常用】动词：紧抓，紧贴（cling-clung-clung）||【常用】动词：坚持，不放弃（信念、希望）（cling to）
+comic|【常用】形容词：滑稽的，好笑的||【常用】名词：连环画；喜剧演员||副词：comically 滑稽地（加 -ly）
+crutch|【常用】名词：拐杖（on crutches 拄着拐杖）||【常用】名词：精神支柱，依赖（比喻）
+despair|【常用】名词：绝望（in despair）||【常用】动词：绝望（despair of）||形容词：despairing 绝望的
+disarming|【常用】形容词：让人放下戒心的，消除敌意的（a disarming smile）||副词：disarmingly 令人消除敌意地（加 -ly）
+disdainful|【常用】形容词：轻蔑的，鄙视的（disdainful of）||副词：disdainfully 轻蔑地（加 -ly）
+err|【常用】动词：犯错，出错（To err is human）||【常用】短语：err on the side of 宁可偏向（稳妥的一方）
+exquisite|【常用】形容词：精美的，精致的||形容词：（感受）剧烈的，极度的||副词：exquisitely 精美地；极其（加 -ly）
+fiasco|【常用】名词：惨败，彻底失败
+flippant|【常用】形容词：轻率的，不严肃的||副词：flippantly 轻率地（加 -ly）
+foray|【常用】名词：（初次）尝试，涉足（a foray into politics）||名词：突袭，侵袭
+forlorn|【常用】形容词：孤苦伶仃的，凄凉的||形容词：（希望）渺茫的（a forlorn hope）||副词：forlornly 孤零零地（加 -ly）
+forthright|【常用】形容词：直率的，直截了当的||名词：forthrightness 直率，坦诚（加 -ness）
+frenzy|【常用】名词：狂乱，疯狂（in a frenzy）||名词：一阵狂热（a frenzy of activity）
+guerrilla|【常用】名词：游击队员||【常用】形容词：游击（战）的
+hasty|【常用】形容词：匆忙的，草率的（a hasty decision）||副词：hastily 匆忙地（加 -ly）
+high-handed|【常用】形容词：专横的，霸道的||副词：high-handedly 专横地（加 -ly）
+hinge|【常用】动词：取决于（hinge on）||【常用】名词：铰链，合页||名词：关键，转折点
+hound|【常用】动词：不断纠缠，追逼（be hounded by）||名词：猎犬
+hyperbolic|【常用】形容词：夸张的，夸大其词的||副词：hyperbolically 夸张地（加 -ly）
+impart|【常用】动词：传授，告知（知识、信息）||动词：赋予（品质、味道）
+incongruous|【常用】形容词：不协调的，不相称的||副词：incongruously 不协调地（加 -ly）
+insatiable|【常用】形容词：贪得无厌的，无法满足的||副词：insatiably 贪得无厌地（加 -ly）
+intermittent|【常用】形容词：间歇的，断断续续的||副词：intermittently 断断续续地（加 -ly）
+jubilant|【常用】形容词：欢欣鼓舞的，喜气洋洋的||副词：jubilantly 欢欣鼓舞地（加 -ly）
+lie|【常用】动词：躺，平躺（lie-lay-lain）||【常用】动词：位于，处于||【常用】动词：说谎（lie-lied-lied）||名词：谎言
+lance|【常用】动词：（用刀）切开（脓疮）||名词：长矛||动词：刺穿
+mercurial|【常用】形容词：（情绪）多变的，反复无常的||副词：mercurially 反复无常地（加 -ly）
+methodical|【常用】形容词：有条不紊的，按部就班的||副词：methodically 有条不紊地（加 -ly）
+mishap|【常用】名词：小事故，不幸（without mishap 顺利地）
+nonchalant|【常用】形容词：若无其事的，漫不经心的||副词：nonchalantly 若无其事地（加 -ly）
+ostentatious|【常用】形容词：炫耀的，卖弄的，招摇的||副词：ostentatiously 炫耀地，招摇地（加 -ly）
+outward|【常用】形容词：表面的，外表的（outward appearance）||形容词：向外的||副词：outwardly 表面上（加 -ly）
+overture|【常用】名词：主动示好，提议（make overtures to）||【常用】名词：序曲，前奏曲
+plucky|【常用】形容词：有胆量的，勇敢的||名词：pluckiness 勇气，胆量（加 -ness）
+prompt|【常用】动词：促使，导致（prompt sb to do）||【常用】形容词：迅速的，及时的||【常用】名词：提示；（AI）提示词||动词：提示，提词||副词：promptly 迅速地；准时地（加 -ly）
+purr|【常用】动词：（猫）发出呼噜声||动词：（机器）低沉平稳地运转||名词：呼噜声
+quintessential|【常用】形容词：典型的，最具代表性的||副词：quintessentially 典型地（加 -ly）
+rash|【常用】形容词：轻率的，鲁莽的||【常用】名词：皮疹||副词：rashly 轻率地（加 -ly）
+rip up|【常用】动词：撕碎||【常用】动词：撕毁，废弃（协议、计划）
+scold|【常用】动词：责骂，训斥
+sentry|【常用】名词：哨兵，岗哨
+shack|【常用】名词：简陋小屋，棚屋
+shinny up|【常用】动词：（手脚并用地）爬上（树、杆子）
+shriek|【常用】动词：尖叫||【常用】名词：尖叫声
+slangy|【常用】形容词：俚语化的，口语化的||名词：slanginess 俚语化（加 -ness）
+slide|【常用】动词：滑动，滑落（slide-slid-slid）||【常用】动词：悄悄地移动||名词：滑梯；（演示文稿）幻灯片
+smack|【常用】动词：啪地打，掌掴||【常用】动词：带有……的意味（smack of）||名词：一巴掌
+socialite|【常用】名词：社交名流
+sparse|【常用】形容词：稀疏的，稀少的||副词：sparsely 稀疏地（sparsely populated）（加 -ly）
+spring|【常用】名词：春天||【常用】动词：跳，跃（spring-sprang-sprung）||【常用】动词：突然出现（spring up）||名词：弹簧；泉水
+startling|【常用】形容词：惊人的，令人吃惊的||副词：startlingly 惊人地（加 -ly）
+stream into|【常用】动词：涌入，鱼贯而入
+strike|【常用】动词：撞击，打击（strike-struck-struck）||【常用】动词：（想法）突然想到，给人印象（It strikes me that）||【常用】动词：罢工||名词：罢工；袭击
+subside|【常用】动词：平息，减弱||【常用】动词：（水位）回落；（地面）下沉
+swastika|【常用】名词：（纳粹）卐字标志||名词：（宗教）卍字符
+swerve|【常用】动词：突然转向，急转弯
+tack|【常用】动词：附加，追加（tack on）||【常用】动词：（用图钉）钉住||名词：图钉；方针（change tack 改变策略）||动词：（帆船）抢风航行
+uncanny|【常用】形容词：神秘的，不可思议的（an uncanny resemblance）||副词：uncannily 出奇地（加 -ly）
+undertaker|【常用】名词：殡仪员，殡葬承办人
+vehement|【常用】形容词：激烈的，强烈的||副词：vehemently 激烈地（加 -ly）
+watchful|【常用】形容词：警惕的，留心的||名词：watchfulness 警惕（加 -ness）
+weary|【常用】形容词：疲倦的||【常用】形容词：厌倦的（weary of）||动词：使疲倦||副词：wearily 疲倦地，厌烦地（加 -ly）
+wilt|【常用】动词：（植物）枯萎，凋谢||【常用】动词：（人）萎靡，泄气
+wistful|【常用】形容词：渴望而惆怅的，若有所思的||副词：wistfully 惆怅地（加 -ly）
+wry|【常用】形容词：苦笑的，带讽刺幽默的（a wry smile）||副词：wryly 苦笑地（加 -ly）

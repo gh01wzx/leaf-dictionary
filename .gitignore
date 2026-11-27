@@ -23,3 +23,6 @@ __pycache__/
 *.pyc
 .DS_Store
 Thumbs.db
+
+# AI definition work in progress (generated from your collection)
+definitions/inbox/

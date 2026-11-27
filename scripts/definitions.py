@@ -1,0 +1,283 @@
+"""Curated core definitions: what has been written, what is still pending, and how to apply a batch.
+
+The ledger definitions/core.json records every curated definition and the batch
+that produced it. AI agents (or people) write new batches in the simple text
+format described in definitions/README.md; this tool checks and applies them.
+
+    python scripts/definitions.py status
+    python scripts/definitions.py pending                  # write definitions/inbox/pending-<date>.txt
+    python scripts/definitions.py check FILE
+    python scripts/definitions.py apply FILE [--force]     # back up, write to the collection, update the ledger
+    python scripts/definitions.py forms                    # inflected / derived words that could become base forms
+    python scripts/definitions.py convert definitions/base-forms.json   # replace them in the collection
+
+All commands that read the collection accept --data-dir (default: user_data).
+"""
+from __future__ import annotations
+
+import argparse
+from datetime import datetime, timezone
+import json
+from pathlib import Path
+import re
+import sys
+
+ROOT = Path(__file__).resolve().parents[1]
+sys.path.insert(0, str(ROOT))
+import app  # noqa: E402
+
+DEFS = ROOT / 'definitions'
+LEDGER = DEFS / 'core.json'
+LOG = DEFS / 'LOG.md'
+INBOX = DEFS / 'inbox'
+MARK = '【常用】'
+POS = ('名词', '动词', '形容词', '副词', '介词', '连词', '感叹词', '代词', '短语', '限定词', '数词', '前缀', '后缀')
+LINE = re.compile(r'^(%s)?(%s)：\S.*$' % (re.escape(MARK), '|'.join(POS)))
+MAX_LINES, MAX_LINE = 6, 70
+
+
+# ------------------------------------------------------------------ ledger and batch files
+
+def load_ledger():
+    return json.loads(LEDGER.read_text(encoding='utf-8')) if LEDGER.exists() else {}
+
+
+def save_ledger(ledger):
+    LEDGER.write_text(json.dumps(dict(sorted(ledger.items())), ensure_ascii=False, indent=1) + '\n', encoding='utf-8', newline='\n')
+
+
+def parse_batch(path):
+    """word|line||line   (blank lines and lines starting with # are ignored)"""
+    entries, problems = {}, []
+    for number, raw in enumerate(Path(path).read_text(encoding='utf-8').splitlines(), 1):
+        line = raw.strip()
+        if not line or line.startswith('#'):
+            continue
+        if '|' not in line:
+            problems.append(f'第 {number} 行：缺少“|”分隔')
+            continue
+        word, body = line.split('|', 1)
+        word = word.strip()
+        if word != app.normalize(word):
+            problems.append(f'第 {number} 行：词头应写成小写原样 “{app.normalize(word)}”')
+        if not body.strip():
+            problems.append(f'{word}：还没有写释义')
+            continue
+        if word in entries:
+            problems.append(f'{word}：重复出现')
+        entries[word] = '\n'.join(part.strip() for part in body.split('||'))
+        problems += [f'{word}：{p}' for p in check_text(entries[word])]
+    return entries, problems
+
+
+def check_text(text):
+    problems = []
+    lines = text.split('\n')
+    if not 1 <= len(lines) <= MAX_LINES:
+        problems.append(f'应写 1–{MAX_LINES} 行，现在 {len(lines)} 行')
+    for line in lines:
+        if not LINE.match(line):
+            problems.append(f'格式应为“【常用】词性：释义”或“词性：释义”：{line}')
+        if len(line) > MAX_LINE:
+            problems.append(f'这一行太长（{len(line)} 字）：{line}')
+    common = [line.startswith(MARK) for line in lines]
+    if not common[0]:
+        problems.append('第一行必须是最常用的意思，并以【常用】开头')
+    if common != sorted(common, reverse=True):
+        problems.append('标【常用】的行要排在其他行前面')
+    return problems
+
+
+# ------------------------------------------------------------------ collection helpers
+
+def use_data_dir(path):
+    if path:
+        app.DATA_DIR = Path(path).resolve()
+    app.initialize()
+
+
+def collection(db):
+    return {row['word']:dict(row) for row in db.execute('''SELECT c.id, c.word, COALESCE(d.meaning, c.meaning) AS meaning,
+        d.meaning AS personal FROM cards c LEFT JOIN definition_overrides d ON d.word=c.word''')}
+
+
+def log(line):
+    if not LOG.exists():
+        LOG.write_text('# 释义批次记录\n\n每次应用批次都会在这里追加一行。\n\n', encoding='utf-8', newline='\n')
+    with LOG.open('a', encoding='utf-8', newline='\n') as handle:
+        handle.write(line + '\n')
+
+
+# ------------------------------------------------------------------ commands
+
+def cmd_status(args):
+    use_data_dir(args.data_dir)
+    ledger = load_ledger()
+    with app.connect() as db:
+        words = collection(db)
+    curated = [w for w in words if w in ledger]
+    edited = [w for w in curated if words[w]['personal'] and words[w]['personal'] != ledger[w]['text']]
+    pending = sorted(w for w in words if w not in ledger)
+    batches = {}
+    for entry in ledger.values():
+        batches[entry['batch']] = batches.get(entry['batch'], 0) + 1
+    print(f'生词本 {len(words)} 个词：已整理 {len(curated)}，待整理 {len(pending)}，整理后被你手动改过 {len(edited)}')
+    print('台账批次：' + '，'.join(f'{name} {count} 条' for name, count in sorted(batches.items())))
+    if pending:
+        print('待整理：' + ' '.join(pending[:40]) + (' …' if len(pending) > 40 else ''))
+    if edited:
+        print('手动改过（apply 时会保留你的版本）：' + ' '.join(edited[:40]))
+
+
+def cmd_pending(args):
+    use_data_dir(args.data_dir)
+    ledger = load_ledger()
+    with app.connect() as db:
+        words = collection(db)
+    pending = sorted(w for w in words if w not in ledger)
+    if not pending:
+        print('没有待整理的词。')
+        return
+    INBOX.mkdir(parents=True, exist_ok=True)
+    out = Path(args.out) if args.out else INBOX / f'pending-{datetime.now():%Y-%m-%d}.txt'
+    lines = ['# 待整理的核心释义。按 definitions/README.md 的规则，在每个“词|”后面写释义。',
+             '# 写完运行：python scripts/definitions.py check 本文件 ；没问题再 apply。', '']
+    for word in pending:
+        hint = app.base_form(word)
+        doc = app.learner_entry(word)
+        senses = '; '.join(f"{s['pos']}:{s['gloss']}" for s in (doc['senses'] if doc else []) if s['section'] == 'main')[:200]
+        lines.append(f"# {word} | 现在：{' '.join(words[word]['meaning'].split())[:80]} | 词典：{senses or '无'}"
+                     + (f" | 原形建议：{hint['word']}（{hint['label']}）" if hint else ''))
+        lines.append(f'{word}|')
+    out.write_text('\n'.join(lines) + '\n', encoding='utf-8', newline='\n')
+    print(f'{len(pending)} 个词待整理，已写入 {out}')
+
+
+def cmd_check(args):
+    entries, problems = parse_batch(args.file)
+    print(f'{len(entries)} 条释义')
+    if problems:
+        print('\n'.join(problems))
+        raise SystemExit(1)
+    print('格式检查通过')
+
+
+def cmd_apply(args):
+    entries, problems = parse_batch(args.file)
+    if problems:
+        print('\n'.join(problems))
+        raise SystemExit('格式有问题，没有应用。')
+    use_data_dir(args.data_dir)
+    batch = args.batch or Path(args.file).stem
+    original = load_ledger()
+    ledger = dict(original)
+    app.backup_learning_database('before-definitions-' + re.sub(r'[^A-Za-z0-9-]', '', batch)[:40])
+    stamp = datetime.now(timezone.utc).isoformat()
+    applied, kept, absent = [], [], []
+    with app.connect() as db:
+        db.execute('BEGIN IMMEDIATE')
+        words = collection(db)
+        for word, text in entries.items():
+            if word not in words:
+                ledger[word] = {'text':text, 'batch':batch}
+                absent.append(word)
+                continue
+            # A curated word whose text you later changed in the app keeps your version.
+            personal = words[word]['personal']
+            curated = original.get(word, {}).get('text')
+            if curated and personal and personal not in (curated, text) and not args.force:
+                kept.append(word)
+                continue
+            ledger[word] = {'text':text, 'batch':batch}
+            db.execute('INSERT INTO definition_overrides(word,meaning,updated) VALUES(?,?,?) '
+                'ON CONFLICT(word) DO UPDATE SET meaning=excluded.meaning,updated=excluded.updated', (word, text, stamp))
+            applied.append(word)
+    save_ledger(ledger)
+    log(f'- {datetime.now():%Y-%m-%d} `{batch}`：{len(entries)} 条（写入生词本 {len(applied)}，保留手动修改 {len(kept)}，不在生词本 {len(absent)}）')
+    print(f'写入 {len(applied)} 条；保留你手动改过的 {len(kept)} 条 {kept[:20]}；不在生词本、只记入台账 {len(absent)} 条 {absent[:20]}')
+
+
+def cmd_forms(args):
+    use_data_dir(args.data_dir)
+    with app.connect() as db:
+        words = collection(db)
+    mapping = json.loads((DEFS / 'base-forms.json').read_text(encoding='utf-8')) if (DEFS / 'base-forms.json').exists() else {}
+    keep = set(mapping.get('keep', {}))
+    rows = []
+    for word in sorted(words):
+        hint = app.base_form(word)
+        if hint and hint['primary'] and word not in keep:
+            rows.append((word, hint['word'], hint['label'], hint['word'] in words))
+    for word, base, label, held in rows:
+        print(f'{word} -> {base}  （{label}{"，原形已在生词本，会合并" if held else ""}）')
+    print(f'{len(rows)} 个词可以换成原形。确认后写进 definitions/base-forms.json 的 "convert"，再运行 convert。')
+
+
+def merge_card(db, surface, base):
+    """Replace the card for `surface` by its base form, keeping schedule, history and contexts."""
+    rows = {r['word']:dict(r) for r in db.execute('''SELECT c.*, (SELECT COUNT(*) FROM reviews r WHERE r.card_id=c.id) AS review_count,
+        (SELECT MAX(created) FROM reviews r WHERE r.card_id=c.id) AS last_review
+        FROM cards c WHERE c.word IN (?, ?)''', (surface, base))}
+    old = rows.get(surface)
+    if not old:
+        return 'missing'
+    held = rows.get(base)
+    if held:
+        keeper = max((old, held), key=lambda r: (r['review_count'], r['last_review'] or '', r['word'] == base))
+        other = held if keeper is old else old
+        for e in db.execute('SELECT * FROM encounters WHERE card_id=?', (other['id'],)).fetchall():
+            app.remember_encounter(db, keeper['id'], e['context'], e['source'], e['created'])
+        app.remember_encounter(db, keeper['id'], other['context'], other['source'], other['created'])
+        db.execute('UPDATE reviews SET card_id=? WHERE card_id=?', (keeper['id'], other['id']))
+        db.execute('DELETE FROM cards WHERE id=?', (other['id'],))
+        db.execute('UPDATE cards SET word=?, lookups=?, created=?, explanation_json=? WHERE id=?',
+            (base, keeper['lookups'] + other['lookups'], min(keeper['created'], other['created']), '', keeper['id']))
+        result = 'merged'
+    else:
+        db.execute("UPDATE cards SET word=?, sense_key=?, explanation_json='' WHERE id=?",
+            (base, 'base:' + base, old['id']))
+        result = 'renamed'
+    db.execute('DELETE FROM definition_overrides WHERE word=?', (surface,))
+    return result
+
+
+def cmd_convert(args):
+    plan = json.loads(Path(args.file).read_text(encoding='utf-8'))
+    convert = plan.get('convert', {})
+    use_data_dir(args.data_dir)
+    app.backup_learning_database('before-base-forms')
+    results = {}
+    with app.connect() as db:
+        db.execute('BEGIN IMMEDIATE')
+        for surface, base in convert.items():
+            results[surface] = merge_card(db, surface, base)
+    # The converted forms are no longer study words; their base forms carry the definitions now.
+    ledger = load_ledger()
+    for surface, result in results.items():
+        if result != 'missing':
+            ledger.pop(surface, None)
+    save_ledger(ledger)
+    counts = {kind:sum(1 for v in results.values() if v == kind) for kind in ('renamed', 'merged', 'missing')}
+    log(f'- {datetime.now():%Y-%m-%d} 换成原形：改名 {counts["renamed"]}，合并 {counts["merged"]}，已不在生词本 {counts["missing"]}')
+    print(f'改名 {counts["renamed"]}，合并 {counts["merged"]}，已不在生词本 {counts["missing"]}')
+    print('接着用 apply 写入这些原形的释义（例如 definitions/batches/2026-11-27-base-forms.txt）。')
+
+
+def main(argv=None):
+    parser = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
+    sub = parser.add_subparsers(dest='command', required=True)
+    for name in ('status', 'pending', 'forms'):
+        p = sub.add_parser(name)
+        p.add_argument('--data-dir')
+        if name == 'pending':
+            p.add_argument('--out')
+    p = sub.add_parser('check'); p.add_argument('file')
+    p = sub.add_parser('apply'); p.add_argument('file'); p.add_argument('--batch'); p.add_argument('--force', action='store_true'); p.add_argument('--data-dir')
+    p = sub.add_parser('convert'); p.add_argument('file'); p.add_argument('--data-dir')
+    args = parser.parse_args(argv)
+    {'status':cmd_status, 'pending':cmd_pending, 'check':cmd_check, 'apply':cmd_apply,
+     'forms':cmd_forms, 'convert':cmd_convert}[args.command](args)
+
+
+if __name__ == '__main__':
+    main()

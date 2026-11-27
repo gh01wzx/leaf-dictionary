@@ -26,7 +26,7 @@
 
 ## 文件
 
-- `definitions.json`：新的核心释义（词 → 多行释义），可以用 `python scripts/apply_core_definitions.py reviews/core-definitions-2026-11-23/definitions.json` 重新应用。脚本会先备份学习数据库，不改动任何复习进度。
+- `definitions.json`：这一批的核心释义（词 → 多行释义）。现在统一由 `definitions/` 管理：台账 `definitions/core.json` 已收录这一批（批次名 `2026-11-23-core`），以后的新词按 `definitions/README.md` 整理。
 - `previous.json`：改写前的释义，便于对照或恢复。
 - `全部核心释义.md`：方便阅读的全文清单。
 

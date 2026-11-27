@@ -37,7 +37,7 @@ def main():
                 html = response.read().decode()
             token = re.search(r'name="leaf-token" content="([^"]+)"',html)[1]
             info=api('info')
-            assert info['version']=='1.1.0' and info['algorithm']=='FSRS-6'
+            assert info['version']=='1.2.0' and info['algorithm']=='FSRS-6'
             assert re.search(r'id="context-panel"[^>]*hidden', html)
             assert 'id="definition-dialog"' in html and 'id="card-sheet"' in html
             for asset, expected in (('requests.js','LatestRequest'),('speech.js','speakWord'),('study.js','checkAnswer'),('app.js','libraryPageSize'),('style.css','prefers-reduced-motion')):

@@ -329,6 +329,8 @@ async function searchWord(word) {
 function saveButtonHTML(result) {
   const saved = result.saved_card;
   if (result.can_save === false) return '<span class="pill muted-pill">暂缺中文解释</span>';
+  // When a base form is suggested, collecting that is the main action; this form stays available.
+  if (!saved && result.base_form?.primary) return `<button class="button ghost" id="save-word">仍收录 ${escapeHTML(result.query)}</button>`;
   if (!saved) return `<button class="button primary" id="save-word">${icon('plus')}加入生词本 <kbd>S</kbd></button>`;
   const newContext = result.context && (result.context !== saved.context || result.source !== saved.source);
   if (newContext) return `<button class="button secondary" id="save-word">${icon('quote')}保存这条原句</button>`;
@@ -346,14 +348,53 @@ function renderResult() {
   $('#search-result').innerHTML = `<article class="result glass strong">
     <header class="result-head"><div>${wordHeaderHTML(result.query, result.phonetic, `${meaning.part_of_speech ? `<span>${escapeHTML(meaning.part_of_speech)}</span>` : ''}${lemma}`)}</div>
       <div class="result-actions">${saveButtonHTML(result)}</div></header>
+    ${baseFormHTML(result)}
     ${explanationHTML(meaning, Boolean(result.context), 'lookup', result.query)}
     ${result.context ? `<details class="fold"><summary>本次原句</summary><blockquote>${highlightWord(result.context, result.query)}</blockquote></details>` : ''}
     <footer class="result-foot muted small"><span>${escapeHTML(result.dictionary_source || meaning.dictionary_source || '词典')}</span>${result.saved_card ? `<button class="link-button" data-open-card="${result.saved_card.id}">查看学习记录</button>` : ''}</footer>
   </article>`;
   bindFolds($('#search-result'));
 }
-async function saveCurrent() {
+function baseFormHTML(result) {
+  const b = result.base_form;
+  if (!b) return '';
+  const kind = {inflection:'变化形式', derivation:'派生词', phrase:'短语变形'}[b.kind] || '原形';
+  const action = b.saved_id
+    ? `<span class="pill ok">${icon('check')}${escapeHTML(b.word)} 已在生词本</span><button class="link-button" data-search="${escapeHTML(b.word)}">查看 ${escapeHTML(b.word)} →</button>`
+    : `<button class="button ${b.primary ? 'primary' : 'secondary'}" id="save-base">${icon('plus')}加入生词本：${escapeHTML(b.word)}${b.primary ? ' <kbd>S</kbd>' : ''}</button><button class="link-button" data-search="${escapeHTML(b.word)}">查看 ${escapeHTML(b.word)} →</button>`;
+  return `<section class="base-form${b.primary ? ' primary' : ''}"><div class="base-form-head"><span class="label">学原形</span><strong lang="en">${escapeHTML(b.word)}</strong><span class="pill tiny">${kind}</span></div><p>${escapeHTML(b.note)}</p><div class="button-row">${action}</div></section>`;
+}
+async function saveBase() {
+  const result = currentResult, base = result?.base_form;
+  if (!base || saveBusy || base.saved_id) return;
+  saveBusy = true;
+  const button = $('#save-base');
+  if (button) button.disabled = true;
+  try {
+    const data = await api('explain', {query:base.word, context:result.context, source:result.source, save:true});
+    if (!data.saved_card) throw new Error('这个词暂时无法收录，请稍后重试。');
+    refreshStats({force:true}).catch(() => {});
+    toast(`已加入生词本：${base.word}（来自 ${result.query}）`, {action:data.newly_collected ? async () => {
+      const card = data.saved_card;
+      await api('undo-collection', {id:card.id, created:card.created, version:card.card_json});
+      await refreshStats({force:true}); toast('已从生词本移除');
+      if (currentResult === data) { data.saved_card = null; renderResult(); }
+    } : undefined});
+    if (currentResult === result) { currentResult = data; $('#query').value = base.word; renderResult(); }
+  } catch (error) { toast(error.message, true); if (button?.isConnected) button.disabled = false; }
+  finally { saveBusy = false; }
+}
+// The keyboard shortcut S follows the main action; the "仍收录" button always saves this form.
+async function saveSurface() {
   if (!currentResult || saveBusy || !$('#save-word') || currentResult.can_save === false) return;
+  return saveThisForm();
+}
+async function saveCurrent() {
+  if (currentResult?.base_form?.primary && !currentResult.base_form.saved_id && !currentResult.saved_card && $('#save-base')) return saveBase();
+  if (!currentResult || saveBusy || !$('#save-word') || currentResult.can_save === false) return;
+  return saveThisForm();
+}
+async function saveThisForm() {
   const result = currentResult;
   saveBusy = true;
   const button = $('#save-word');
@@ -925,7 +966,8 @@ document.addEventListener('click', async event => {
       return;
     }
     switch (el.id) {
-      case 'save-word': return saveCurrent();
+      case 'save-word': return saveSurface();
+      case 'save-base': return saveBase();
       case 'clear-query': $('#query').value = ''; clearLookup(); updateContextState(); $('#query').focus(); return;
       case 'context-toggle': setContextOpen($('#context-panel').hidden); if (!$('#context-panel').hidden) $('#context').focus(); return;
       case 'retry-query': return searchWord($('#query').value);
@@ -943,7 +985,7 @@ document.addEventListener('click', async event => {
       case 'definition-restore': return persistDefinition(true);
       case 'import-button': return $('#import-file').click();
       case 'quit-button':
-        if (await confirmAction('退出 Leaf？', '停止本地服务后可以关闭这个窗口。下次双击 Leaf 即可重新打开。', '退出')) {
+        if (await confirmAction('退出 Leaf？', '学习记录已自动保存。直接关闭窗口也会退出；下次双击 Leaf 即可重新打开。', '退出')) {
           await api('quit', {});
           document.body.innerHTML = '<div class="farewell"><div class="glass strong done"><h2>学习记录已保存</h2><p class="muted">本地服务已停止，可以关闭这个窗口了。</p></div></div>';
         }
@@ -1047,3 +1089,20 @@ document.addEventListener('visibilitychange', () => {
   if (currentView === 'review' && !review.card && !review.loading && !extraBusy && !anyDialogOpen()) loadReview();
   else refreshStats().catch(() => {});
 });
+
+// ------------------------------------------------------------------ window presence
+// Tell the local service this window is open; when the last window closes the
+// service exits, so the next launch always runs the newest Leaf.exe.
+const clientId = (crypto.randomUUID && crypto.randomUUID()) || String(Math.random()).slice(2);
+function reportPresence(state) {
+  return fetch('/api/presence', {method:'POST', keepalive:state === 'closed',
+    headers:{'Content-Type':'application/json', 'X-Leaf-Token':token},
+    body:JSON.stringify({client:clientId, state})})
+    .then(response => { if (response.status === 403 && state === 'open') location.reload(); })
+    .catch(() => {});
+}
+reportPresence('open');
+setInterval(() => reportPresence('open'), 20000);
+window.addEventListener('pagehide', event => { if (!event.persisted) reportPresence('closed'); });
+window.addEventListener('pageshow', event => { if (event.persisted) reportPresence('open'); });
+document.addEventListener('visibilitychange', () => { if (!document.hidden) reportPresence('open'); });

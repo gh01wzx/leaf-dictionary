@@ -1,0 +1,67 @@
+# 核心释义：写法与流程（给 AI 和人看）
+
+生词本里每个词的“核心释义”由人工或 AI 逐条整理，写入 App 的“我的释义”。这个目录记录**整理过哪些词、用的什么写法**，下次只需要整理新增的词。
+
+## 文件
+
+| 文件 | 作用 |
+|---|---|
+| `core.json` | **台账**：所有整理过的词 → `{"text": 释义, "batch": 批次名}`。判断“上次弄了哪些”以它为准。 |
+| `batches/*.txt` | 每一批写好的释义原文（可复用、可审阅）。文件名就是批次名，如 `2026-11-27-base-forms`。 |
+| `base-forms.json` | 生词本里“变形 / 派生词 → 原形”的处理清单：`convert` 已换成原形，`keep` 刻意保留原词并写明原因。 |
+| `LOG.md` | 每次应用批次自动追加一行记录。 |
+| `inbox/` | `pending` 命令生成的待整理清单（来自本机生词本，不提交到 Git）。 |
+
+历史记录：第一批 916 条的原始记录在 `reviews/core-definitions-2026-11-23/`（含改写前的旧释义 `previous.json`）。
+
+## 下次让 AI 整理新词：四步
+
+```bash
+python scripts/definitions.py status        # 看看有多少新词待整理、哪些被手动改过
+python scripts/definitions.py pending       # 生成 definitions/inbox/pending-日期.txt
+```
+
+1. 把 `inbox/pending-日期.txt` 交给 AI，让它按下面的规则在每个 `词|` 后面写释义，并另存为 `definitions/batches/日期-简短说明.txt`（例如 `2026-12-10-new-words.txt`）。每个词上面的 `#` 注释行给出了现在的释义、词典义项和原形建议，可作参考。
+2. 检查格式：`python scripts/definitions.py check definitions/batches/文件名.txt`
+3. 应用：`python scripts/definitions.py apply definitions/batches/文件名.txt`
+   - 会先自动备份 `user_data/learning.sqlite3`，不改任何复习进度。
+   - 已整理过、之后你在 App 里**手动改过**的词，默认保留你的版本（加 `--force` 才覆盖）。
+   - 更新 `core.json` 和 `LOG.md`，把批次文件一起提交到 Git。
+
+如果新词里有变形或派生词（frenzies、ostentatiously…），先运行 `python scripts/definitions.py forms` 看建议，把确认要换的写进 `base-forms.json` 的 `convert`，运行 `python scripts/definitions.py convert definitions/base-forms.json`，再为这些原形写释义并 apply。
+
+## 释义写法（必须遵守，`check` 会检查）
+
+一条释义 = 若干行，每行一个意思。批次文件里一行写一个词：`词|第一行||第二行||第三行`。
+
+```
+prompt|【常用】动词：促使，导致（prompt sb to do）||【常用】形容词：迅速的，及时的||【常用】名词：提示；（AI）提示词||动词：提示，提词||副词：promptly 迅速地；准时地（加 -ly）
+```
+
+App 里显示为：
+
+```
+[常用] 动词：促使，导致（prompt sb to do）
+[常用] 形容词：迅速的，及时的
+[常用] 名词：提示；（AI）提示词
+       动词：提示，提词
+       副词：promptly 迅速地；准时地（加 -ly）
+```
+
+规则：
+
+1. **一行一个意思**，格式 `词性：释义`。词性只用：名词、动词、形容词、副词、介词、连词、感叹词、代词、短语、限定词、数词、前缀、后缀。用全角冒号“：”。
+2. **常用的放上面并标注**：最常见的意思写在第一行，行首加 `【常用】`；其他也很常见的意思同样加 `【常用】`；不常用的放在后面、不加标注。第一行必须是 `【常用】`，所有 `【常用】` 行都排在普通行前面。
+3. **简洁准确**：每行一般 25 字以内（上限 70 字），用常见、易懂的中文对应词，意思相近的用“，”或“；”并在一行；差别明显的分成两行（例如 bore 的“使厌烦”和“钻孔”）。
+4. **只写值得记的义项**，1–4 行为宜（上限 6 行）。生僻、专业、过时的义项留给词典的“更多常用义 / 专业用法”，不要写进来。
+5. **关键搭配放括号**：`（be riveted）`、`（on the verge of）`、`（prompt sb to do）`。
+6. **学原形**：词头用原形（frenzy 而不是 frenzies，ostentatious 而不是 ostentatiously）。
+   - 派生词在原形下面加一行，写出派生形式和构词：`副词：ostentatiously 炫耀地，招摇地（加 -ly）`、`名词：forthrightness 直率（加 -ness）`。
+   - 不规则动词在最常用那行注明变化：`（lie-lay-lain）`、`（strike-struck-struck）`。
+   - 意思已经变了的派生词保留原词（见 `base-forms.json` 的 `keep`，例如 interment、utterly）。
+7. 词头小写、与生词本里的写法完全一致；短语照写（`catch wind of`）。
+8. 中文要自己组织，不要整段照抄商业词典；不确定的意思宁可不写。
+
+## 给 AI 的提示词（可直接复制）
+
+> 请阅读 `definitions/README.md`，按其中“释义写法”为 `definitions/inbox/pending-日期.txt` 里的每个词写核心释义，输出到 `definitions/batches/日期-new-words.txt`，然后运行 `python scripts/definitions.py check` 修正所有问题，再运行 `apply`，最后运行测试并提交。
