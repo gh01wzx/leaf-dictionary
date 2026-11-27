@@ -26,10 +26,12 @@ Words the owner edited by hand in the app are kept unless `--force` is given.
 |---|---|
 | `app.py` | Server: lookup, base forms (`base_form`), collection, daily review task (`queue_counts`, `pick_next`, `rate`), stats, backups, window presence / single instance |
 | `dictionary_engine.py`, `learner_dictionary.py`, `learner_corrections.py` | Dictionary presentation from Open Dictionary (learner) + ECDICT |
-| `web/` | `index.html`, `app.js` (UI), `study.js` (pure helpers, tested in Node), `style.css` |
-| `definitions/` | Curated definitions ledger, batches, base-form plan |
+| `web/` | `index.html`, `app.js` (UI), `study.js` and `requests.js` (pure helpers, tested in Node), `speech.js`, `style.css` |
+| `offline_speech.py`, `paths.py` | Windows speech; app / data / user-data locations (source and frozen) |
+| `definitions/` | Curated definitions: ledger `core.json`, `batches/`, `base-forms.json`, `LOG.md`, `history/` (text before the first rewrite) |
 | `scripts/definitions.py` | status / pending / check / apply / forms / convert |
-| `reviews/` | Historical audit records |
+| `scripts/build_learner.py`, `build_dictionary.py` | Rebuild `data/learner.sqlite3` / `data/dictionary.sqlite3` (not needed to run) |
+| `reviews/` | Audit records of the learner dictionary and the one-off word import |
 | `tests/` | `python -m unittest discover -s tests` and `node --test tests/test_requests.cjs tests/test_study.cjs`; `python tests/packaged_smoke.py` runs the built exe |
 
 ## Review model (keep consistent)
@@ -37,6 +39,8 @@ Words the owner edited by hand in the app are kept unless `--force` is given.
 - FSRS-6 with **no minute-level learning steps**; only the first answer of a word each study day updates FSRS. Same-day repeats (answers 不记得 / 费力想起 come back after 3 / 5 other words until 记得) are stored with `mode='practice'`.
 - Today's task = words due before the end of the study day (04:00 local) + today's new words + repeats. Nothing waits for a clock time.
 - Three answers: 1 不记得, 2 费力想起, 3 记得.
+- Daily goal / minimum count distinct words practised today (not 记得 answers). Graded counts (reviews, failures, 常忘) skip `mode='practice'` rows.
+- Versioned assets (`/app.js?v=<build>`) are cached as immutable; restart `app.py` after editing `web/` so the build id changes.
 
 ## Build and release
 

@@ -37,7 +37,7 @@ def main():
                 html = response.read().decode()
             token = re.search(r'name="leaf-token" content="([^"]+)"',html)[1]
             info=api('info')
-            assert info['version']=='1.2.0' and info['algorithm']=='FSRS-6'
+            assert info['version']=='1.3.0' and info['algorithm']=='FSRS-6'
             assert re.search(r'id="context-panel"[^>]*hidden', html)
             assert 'id="definition-dialog"' in html and 'id="card-sheet"' in html
             for asset, expected in (('requests.js','LatestRequest'),('speech.js','speakWord'),('study.js','checkAnswer'),('app.js','libraryPageSize'),('style.css','prefers-reduced-motion')):
@@ -71,7 +71,7 @@ def main():
             api('settings', {'daily_goal':1, 'daily_minimum':1, 'new_per_day':1})
             completed = api('review')
             assert completed['stats']['goal']['met_goal'] and completed['card'] is None
-            assert completed['stats']['queue']['continue_batch'] == 1
+            assert completed['stats']['queue']['can_add_new'] == 1
             top_up = {'count':10, 'request_id':'packaged-continue', 'day':completed['stats']['today']}
             assert api('extra-new', top_up)['queue']['new_left'] == 1
             assert api('extra-new', top_up)['queue']['extra_new'] == 1

@@ -185,7 +185,7 @@ class StudyTests(helpers.TempData, unittest.TestCase):
         result = app.rate({'id':first['id'], 'rating':3, 'version':first['card_json'], 'include_next':True})
         self.assertIsNone(result['card'])
         self.assertEqual(result['stats']['goal']['done'], 1)
-        self.assertEqual(result['stats']['goal']['reachable'], 1)
+        self.assertEqual(result['stats']['queue']['remaining'], 0)
         self.assertIsNone(app.review_next(focus=other['id'], last=first['id'])['card'])
         with self.assertRaises(app.ReviewConflict):
             app.rate({'id':other['id'], 'rating':3, 'version':other['card_json']})
@@ -336,20 +336,6 @@ class StudyTests(helpers.TempData, unittest.TestCase):
         gloss = next(item['gloss'] for item in app.suggest('prom') if item['word'] == 'prompt')
         self.assertNotIn('\n', gloss)
         self.assertIn(' ｜ ', gloss)
-
-    def test_reviewed_core_definitions_are_well_formed(self):
-        path = app.HOME / 'reviews' / 'core-definitions-2026-11-23' / 'definitions.json'
-        definitions = json.loads(path.read_text(encoding='utf-8'))
-        self.assertGreaterEqual(len(definitions), 900)
-        pos = r'(名词|动词|形容词|副词|介词|连词|感叹词|代词|短语)'
-        for word, text in definitions.items():
-            lines = text.split('\n')
-            self.assertTrue(1 <= len(lines) <= 4, word)
-            for line in lines:
-                self.assertRegex(line, '^(【常用】)?' + pos + '：\\S', word)
-            common = [line.startswith('【常用】') for line in lines]
-            self.assertTrue(common[0], f'{word}: the first sense is the most common one')
-            self.assertEqual(common, sorted(common, reverse=True), f'{word}: common senses come first')
 
     def test_goal_settings_keep_minimum_at_or_below_goal(self):
         self.assertEqual((app.get_settings()['daily_goal'], app.get_settings()['daily_minimum']), (30, 8))

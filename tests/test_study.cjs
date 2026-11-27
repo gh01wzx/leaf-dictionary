@@ -50,7 +50,7 @@ test('interval labels are readable', () => {
 });
 
 test('goals never hide continuation; only the available word pool limits a batch', () => {
-  const stats = {total:915, active:915, goal:{met_goal:true, remaining:0}, queue:{ready:0, new_total:854, new_left:0}};
+  const stats = {total:915, active:915, goal:{met_goal:true, remaining:0}, queue:{remaining:0, new_total:854, new_left:0}};
   assert.equal(Study.reviewPlan(stats).batch, 10);
   assert.equal(Study.reviewPlan(stats).title, '今日任务完成');
   assert.match(Study.reviewPlan(stats).description, /目标也已达成/);
@@ -60,7 +60,7 @@ test('goals never hide continuation; only the available word pool limits a batch
   assert.equal(Study.reviewPlan(stats).batch, 4);
   stats.queue.new_left = 4;
   assert.equal(Study.reviewPlan(stats).batch, 0);
-  stats.queue.ready = 4;
+  stats.queue.remaining = 4;
   assert.equal(Study.reviewPlan(stats).title, '继续学习');
   stats.active = 0;
   assert.equal(Study.reviewPlan(stats).title, '生词都已暂停');

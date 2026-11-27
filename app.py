@@ -47,7 +47,7 @@ from learner_dictionary import info as learner_info  # noqa: E402
 from learner_dictionary import stored_explanation  # noqa: E402
 from offline_speech import SpeechUnavailable, pronounce, speech_status  # noqa: E402
 
-VERSION = '1.2.0'
+VERSION = '1.3.0'
 APP_ID = 'leaf-offline-dictionary-v1'
 TOKEN = secrets.token_urlsafe(32)
 CURATED = json.loads(data_file('insights.json').read_text(encoding='utf-8'))
@@ -63,7 +63,6 @@ DAY_START_HOUR = 4
 # 不记得 or 费力想起 comes back in the same session after a few other words and
 # keeps coming back until it is answered 记得. Only the first answer of the day
 # updates FSRS; same-day repeats consolidate without changing the interval.
-CONTINUE_BATCH_SIZE = 10
 DONE_RATING = 3                     # 记得 finishes a word for today
 REPEAT_GAP = {1:3, 2:5}             # other words shown before a repeat comes back
 # daily_goal / daily_minimum: how many different words to review per study day
@@ -84,6 +83,8 @@ STATE_SQL = "json_extract(c.card_json,'$.state')"
 SEEN_SQL = "json_extract(c.card_json,'$.last_review') IS NOT NULL"
 STABILITY_SQL = "json_extract(c.card_json,'$.stability')"
 STATE_NAMES = {State.Learning:'learning', State.Review:'review', State.Relearning:'relearning'}
+# Same-day repeats are stored with mode='practice'; only graded answers count as reviews.
+GRADED_SQL = "(r.mode IS NULL OR r.mode!='practice')"
 
 
 def now():
@@ -367,7 +368,7 @@ def text_field(data, key, limit):
     return value.strip()
 
 
-def dictionary_explain(data):
+def dictionary_explain(data, with_base=True):
     query = normalize(text_field(data, 'query', 120))
     context = text_field(data, 'context', 6000)
     source = text_field(data, 'source', 200)
@@ -405,7 +406,7 @@ def dictionary_explain(data):
         apply_core_definition(result['explanation'], custom)
         if result.get('saved_card') and custom:
             result['saved_card']['meaning'] = custom['meaning']
-        result['base_form'] = base_form(query)
+        result['base_form'] = base_form(query) if with_base else None
         if result['base_form']:
             with connect() as db:
                 held = db.execute('SELECT id FROM cards WHERE word=? COLLATE NOCASE', (result['base_form']['word'],)).fetchone()
@@ -584,7 +585,7 @@ def edit_definition(data):
     if meaning == '':
         raise ValueError('请先写下释义，再保存。')
     expected = text_field(data, 'expected', 100)
-    result = dictionary_explain({'query':word})
+    result = dictionary_explain({'query':word}, with_base=False)
     with connect() as db:
         db.execute('BEGIN IMMEDIATE')
         if not result['found'] and not db.execute('SELECT 1 FROM cards WHERE word=?', (word,)).fetchone():
@@ -697,7 +698,6 @@ def queue_counts(db, current, settings=None):
         FROM cards c''', params).fetchone()
     activity = db.execute(f'''WITH {TODAY_SQL} SELECT (SELECT COUNT(*) FROM today) AS attempts,
         (SELECT COUNT(*) FROM latest l JOIN cards c ON c.id=l.card_id WHERE l.rating>=:done) AS finished,
-        (SELECT COUNT(*) FROM latest) AS touched,
         (SELECT COUNT(*) FROM (SELECT DISTINCT card_id FROM today
             WHERE prev_card_json IS NULL OR json_extract(prev_card_json,'$.last_review') IS NULL) AS t
             WHERE NOT EXISTS (SELECT 1 FROM reviews old WHERE old.card_id=t.card_id
@@ -713,13 +713,10 @@ def queue_counts(db, current, settings=None):
     return {'total':row['total'], 'active':row['active'] or 0, 'mastered':row['mastered'] or 0,
         'due_today':due_today, 'repeats':repeats, 'new_left':new_left,
         'new_total':new_total, 'new_today':new_today, 'new_per_day':settings['new_per_day'], 'extra_new':extra,
-        'attempts_today':activity['attempts'], 'finished':finished, 'touched':activity['touched'],
+        'attempts_today':activity['attempts'], 'finished':finished,
         # Today's task: words finished today plus everything still to do.
-        'task_total':finished + remaining, 'remaining':remaining,
-        'due':remaining, 'ready':remaining, 'review_ready':due_today,
-        'can_add_new':max(0, new_total - new_left),
-        'continue_batch':min(CONTINUE_BATCH_SIZE, max(0, new_total - new_left)),
-        'next_due':row['next_due']}
+        'task_total':finished + remaining, 'remaining':remaining, 'due':remaining,
+        'can_add_new':max(0, new_total - new_left), 'next_due':row['next_due']}
 
 
 def extra_new_today(db, current):
@@ -872,10 +869,11 @@ def example_pool(card, encounters, explanation):
 
 
 def card_progress(fs, history, current, retention):
-    failures = sum(1 for r in history if r['rating'] == 1)
+    graded = [r for r in history if r.get('mode') != 'practice']
+    failures = sum(1 for r in graded if r['rating'] == 1)
     seen = fs.last_review is not None
     return {'is_new':not seen, 'state':STATE_NAMES.get(fs.state, 'learning') if seen else 'new',
-        'reviews':len(history), 'failures':failures,
+        'reviews':len(graded), 'failures':failures,
         'stability':round(fs.stability, 1) if fs.stability else None,
         'retrievability':round(scheduler(retention).get_card_retrievability(fs, current), 3) if seen else None,
         'leech':failures >= LEECH_FAILURES}
@@ -897,7 +895,7 @@ def review_payload(row, repeat=False):
             stored = None
     explanation, phonetic = None, ''
     try:
-        live = dictionary_explain({'query':card['word'], 'context':card['context'], 'source':card['source']})
+        live = dictionary_explain({'query':card['word'], 'context':card['context'], 'source':card['source']}, with_base=False)
         if live['found']:
             explanation, phonetic = live['explanation'], live.get('phonetic', '')
     except ValueError:
@@ -919,9 +917,10 @@ def review_payload(row, repeat=False):
     card['progress'] = card_progress(fs, history, current, settings['retention'])
     # Receptive first, productive once the word is established.
     mode, cloze = 'recognize', None
-    if not repeat and settings['typing'] and fs.state == State.Review and (fs.stability or 0) >= 3 and len(history) % 2 == 1:
+    graded = card['progress']['reviews']  # alternate by graded reviews; same-day repeats do not count
+    if not repeat and settings['typing'] and fs.state == State.Review and (fs.stability or 0) >= 3 and graded % 2 == 1:
         cloze = build_cloze(card['word'], word_forms(card['word'], explanation.get('lemma', '')),
-            example_pool(card, encounters, explanation), len(history) // 2)
+            example_pool(card, encounters, explanation), graded // 2)
         if cloze:
             mode = 'cloze'
             cloze['hint'] = cloze['gloss'] or explanation.get('core_meaning', '')
@@ -1079,17 +1078,14 @@ def stats(db=None, current=None):
     # spelling exercises measure different things from delayed meaning recall.
     mature = {}
     since = current - timedelta(days=30)
-    rows = db.execute('''SELECT card_id,rating,created,prev_card_json,mode FROM reviews
-        WHERE created>=? AND created<? AND prev_card_json IS NOT NULL
-        AND json_extract(prev_card_json,'$.state')=2 ORDER BY id''',
+    rows = db.execute('''SELECT card_id,rating,created FROM reviews r
+        WHERE created>=? AND created<? AND (mode IS NULL OR mode='recognize')
+        AND json_extract(prev_card_json,'$.state')=2
+        AND julianday(created)-julianday(json_extract(prev_card_json,'$.last_review'))>=1 ORDER BY id''',
         ((since - timedelta(days=1)).isoformat(), (current + timedelta(days=1)).isoformat()))
     for r in rows:
         moment = datetime.fromisoformat(r['created'])
-        prior = json.loads(r['prev_card_json'])
-        last_review = prior.get('last_review')
-        if not since <= moment <= current or r['mode'] == 'cloze' or not last_review:
-            continue
-        if moment - datetime.fromisoformat(last_review) < timedelta(days=1):
+        if not since <= moment <= current:
             continue
         key = (r['card_id'], study_day(moment))
         if key not in mature or moment < mature[key][0]:
@@ -1101,7 +1097,6 @@ def stats(db=None, current=None):
         ORDER BY c.created DESC,c.id DESC LIMIT 6''')]
     week = {day:len(latest.get(day, {})) for day in days}
     week_recalled = {day:remembered(latest.get(day, {})) for day in days}
-    week_reviewed = {day:len(latest.get(day, {})) for day in days}
     week_attempts = {day:attempts.get(day, 0) for day in days}
     # Habit progress counts distinct words practised, independent of recall success.
     minimum, target = settings['daily_minimum'], settings['daily_goal']
@@ -1123,22 +1118,16 @@ def stats(db=None, current=None):
             forecast[day] += 1
     todays = latest.get(str(today), {})
     done = len(todays)
-    due_by_tonight = db.execute(f'''SELECT c.id FROM cards c WHERE c.paused=0 AND {SEEN_SQL} AND c.due<?''',
-        (day_start(today + timedelta(days=1)).isoformat(),))
-    reachable = done + counts['new_left'] + sum(r[0] not in todays for r in due_by_tonight)
     breakdown = {'forgot':sum(r == 1 for r in todays.values()), 'hard':sum(r == 2 for r in todays.values()),
         'good':sum(r >= 3 for r in todays.values())}
     goal = {'target':target, 'minimum':minimum, 'done':done, 'reviewed':done,
         'recalled':remembered(todays), 'new_today':counts['new_today'],
         'old_today':max(0, done - counts['new_today']), **breakdown,
         'met_minimum':done >= minimum, 'met_goal':done >= target,
-        'remaining':max(0, target - done), 'to_minimum':max(0, minimum - done),
-        'reachable':reachable,
-        'new_available':max(0, counts['new_total'] - counts['new_left'])}
+        'remaining':max(0, target - done), 'to_minimum':max(0, minimum - done)}
     return {'goal':goal, 'total':counts['total'], 'active':counts['active'], 'mastered':counts['mastered'],
-        'due':counts['due'], 'queue':counts, 'reviewed_today':done, 'remembered_today':remembered(todays),
-        'review_attempts_today':week_attempts[str(today)], 'week':week, 'week_reviewed':week_reviewed,
-        'week_attempts':week_attempts, 'week_recalled':week_recalled, 'today':str(today), 'as_of':stamp, 'recent':recent,
+        'due':counts['due'], 'queue':counts, 'reviewed_today':done,
+        'review_attempts_today':week_attempts[str(today)], 'week':week, 'week_attempts':week_attempts, 'week_recalled':week_recalled, 'today':str(today), 'as_of':stamp, 'recent':recent,
         'day_ends_at':day_start(today + timedelta(days=1)).isoformat(),
         'next_due':counts['next_due'], 'streak':streak, 'forecast':forecast,
         'retention':{'target':settings['retention'], 'reviews':len(mature), 'rate':round(sum(rating > 1 for _, rating in mature.values()) / len(mature), 3) if mature else None}}
@@ -1150,9 +1139,10 @@ LIBRARY_FILTERS = {
     'all':'1',
     'due':f'c.paused=0 AND {SEEN_SQL} AND c.due<=:now',
     'new':f'c.paused=0 AND NOT {SEEN_SQL}',
-    'learning':f'c.paused=0 AND {SEEN_SQL} AND {STATE_SQL} IN (1,3)',
+    # 学习中: started but not yet mastered.
+    'learning':f'c.paused=0 AND {SEEN_SQL} AND NOT ({STATE_SQL}=2 AND {STABILITY_SQL}>={MASTERED_DAYS})',
     'mastered':f'c.paused=0 AND {STATE_SQL}=2 AND {STABILITY_SQL}>={MASTERED_DAYS}',
-    'struggling':f'(SELECT COUNT(*) FROM reviews r WHERE r.card_id=c.id AND r.rating=1)>=3',
+    'struggling':f'(SELECT COUNT(*) FROM reviews r WHERE r.card_id=c.id AND r.rating=1 AND {GRADED_SQL})>=3',
     'paused':'c.paused=1',
     'active':'c.paused=0',
 }
@@ -1202,9 +1192,9 @@ def _read_library(q, status, brief, sort, limit, *, paged, cursor=''):
     else:
         fields = ['id', 'word', 'meaning', 'context', 'source', 'due', 'paused', 'created', 'updated', 'lookups', 'card_json']
     columns = ','.join('c.' + k for k in dict.fromkeys(fields)) if brief else 'c.*'
-    counts = '' if paged else ', (SELECT COUNT(*) FROM reviews r WHERE r.card_id=c.id) AS reviews'
+    counts = '' if paged else f', (SELECT COUNT(*) FROM reviews r WHERE r.card_id=c.id AND {GRADED_SQL}) AS reviews'
     sql = (f'''SELECT {columns}, d.meaning AS personal_meaning,
-        (SELECT COUNT(*) FROM reviews r WHERE r.card_id=c.id AND r.rating=1) AS failures {counts}
+        (SELECT COUNT(*) FROM reviews r WHERE r.card_id=c.id AND r.rating=1 AND {GRADED_SQL}) AS failures {counts}
         {joined} WHERE {' AND '.join(where)}
         ORDER BY {', '.join(expr + ' ' + direction for expr in order)} LIMIT :limit''')
     with connect() as db:
@@ -1242,7 +1232,7 @@ def card_detail(card_id, include_explanation=False):
     card['progress'] = card_progress(Card.from_json(card['card_json']), history, now(), retention)
     detail = {'card':card, 'encounters':encounters, 'history':history}
     if include_explanation:
-        detail['result'] = dictionary_explain({'query':card['word'], 'context':card['context'], 'source':card['source']})
+        detail['result'] = dictionary_explain({'query':card['word'], 'context':card['context'], 'source':card['source']}, with_base=False)
     return detail
 
 
@@ -1338,11 +1328,11 @@ class Handler(BaseHTTPRequestHandler):
     def log_message(self, *args):
         pass
 
-    def send(self, payload, status=200, mime='application/json; charset=utf-8', attachment=False, cache=False):
+    def send(self, payload, status=200, mime='application/json; charset=utf-8', attachment=False, cache='no-store'):
         raw = json.dumps(payload, ensure_ascii=False).encode() if mime.startswith('application/json') else payload
         self.send_response(status)
         self.send_header('X-Content-Type-Options', 'nosniff')
-        self.send_header('Cache-Control', 'no-cache' if cache else 'no-store')
+        self.send_header('Cache-Control', cache)
         self.send_header('Content-Security-Policy', "default-src 'self'; script-src 'self'; style-src 'self'; img-src 'self' data:; media-src 'self' blob:; connect-src 'self'; frame-ancestors 'none'; base-uri 'none'; form-action 'self'")
         self.send_header('Content-Type', mime)
         self.send_header('Content-Length', str(len(raw)))
@@ -1377,10 +1367,8 @@ class Handler(BaseHTTPRequestHandler):
             if path == '/api/stats':
                 return self.send(stats())
             if path == '/api/library':
-                if 'limit' in qs:
-                    return self.send(library_page(arg('q')[:200], arg('status', 'all'), sort=arg('sort', 'recent'),
-                        limit=int(arg('limit')), cursor=arg('cursor')))
-                return self.send({'cards':library(arg('q')[:200], arg('status', 'all'), brief=True, sort=arg('sort', 'recent'))})
+                return self.send(library_page(arg('q')[:200], arg('status', 'all'), sort=arg('sort', 'recent'),
+                    limit=int(arg('limit', '40')), cursor=arg('cursor')))
             if path == '/api/review':
                 last, focus = arg('last'), arg('focus')
                 return self.send(review_next(int(last) if last.isdigit() else None, int(focus) if focus.isdigit() else None))
@@ -1389,7 +1377,9 @@ class Handler(BaseHTTPRequestHandler):
             if path not in ASSETS:
                 return self.send({'error':'Not found'}, 404)
             name, mime = ASSETS[path]
-            self.send(asset(name), mime=mime, cache=name != 'index.html')
+            # index.html links each asset with ?v=<build>, so those URLs never change content.
+            cache = 'no-store' if name == 'index.html' else ('max-age=31536000, immutable' if 'v' in qs else 'no-cache')
+            self.send(asset(name), mime=mime, cache=cache)
         except (ValueError, TypeError):
             self.send({'error':'查询条件无效，请重新选择。'}, 400)
         except Exception:

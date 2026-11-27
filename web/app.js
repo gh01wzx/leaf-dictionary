@@ -107,9 +107,9 @@ applyTheme(themeChoice);
 function goalSummary(data) {
   const g = data.goal;
   if (!data.total) return {state:'', label:'', text:'查词后加入生词本，就能开始学习。'};
-  if (g.met_goal) return {state:'goal', label:'目标完成', text:`今天已学 ${g.done} 个不同的词。目标已达成，还可以继续学。`};
-  if (g.met_minimum) return {state:'min', label:'已达最低', text:`今天已学 ${g.done} 个词，再学 ${g.remaining} 个达到每日目标。`};
-  return {state:'none', label:g.done ? '进行中' : '未开始', text:`先学 ${g.to_minimum} 个词，达到最低目标。同一个词重复练习只计一个。`};
+  if (g.met_goal) return {state:'goal', label:'目标完成', text:'目标已达成，想学可以继续。'};
+  if (g.met_minimum) return {state:'min', label:'已达最低', text:`再学 ${g.remaining} 个达到每日目标。`};
+  return {state:'none', label:g.done ? '进行中' : '未开始', text:`再学 ${g.to_minimum} 个达到最低目标。`};
 }
 function paintGoalBar(bar, g) {
   if (!bar) return;
@@ -144,9 +144,9 @@ function renderStats(data) {
   $('#goal-state').textContent = summary.label;
   $('#goal-state').hidden = !summary.label;
   $('#goal-state').className = 'pill ' + (summary.state === 'goal' ? 'ok' : summary.state === 'min' ? 'accent' : '');
-  $('#goal-text').textContent = summary.text + (data.streak > 1 ? ` 已连续 ${data.streak} 天达到最低目标。` : '');
+  $('#goal-text').textContent = summary.text + (data.streak > 1 ? `已连续 ${data.streak} 天。` : '');
   $('#home-breakdown').textContent = data.total ? (data.due ? `现在可学 ${data.due} 个` : q.new_total ? `还可加学 ${q.new_total} 个新词` : '当前没有到期的词') : '';
-  $('#goal-mix').innerHTML = g.reviewed ? `今天每个词的最近回答：<span class="mix r3">记得 ${g.good}</span><span class="mix r2">费力想起 ${g.hard}</span><span class="mix r1">不记得 ${g.forgot}</span>` : '';
+  $('#goal-mix').innerHTML = g.done ? `<span class="mix r3">记得 ${g.good}</span><span class="mix r2">费力想起 ${g.hard}</span><span class="mix r1">不记得 ${g.forgot}</span>` : '';
   paintGoalBar($('#home-goal-bar'), g);
   // Review header: today's task, like a word app's daily list. A word is
   // finished for today once it is answered 记得; others come back this session.
@@ -187,7 +187,7 @@ function renderReviewOverview(data) {
   $('#review-overview').hidden = !data.total;
   $('#overview-summary').textContent = `今天 ${g.done} 个词 · ${data.review_attempts_today} 次练习`;
   $('#review-today-stats').innerHTML = `<div><strong>${g.new_today}</strong><span>首次学习</span></div><div><strong>${g.old_today}</strong><span>复习旧词</span></div><div><strong>${data.review_attempts_today}</strong><span>总练习次数</span></div>`;
-  $('#review-count-note').textContent = `同一个词今天只计一个；新词反复练也仍算新词。最近回答：记得 ${g.good} · 费力想起 ${g.hard} · 不记得 ${g.forgot}。`;
+  $('#review-count-note').textContent = `同一个词今天只计一次。最近一次回答：记得 ${g.good} · 费力想起 ${g.hard} · 不记得 ${g.forgot}。`;
   const forecast = Object.entries(data.forecast), scale = Math.max(1, ...forecast.map(([, n]) => n));
   $('#review-forecast').innerHTML = forecast.map(([day, n], i) => {
     const label = `${dateLabel(day + 'T12:00:00')}：${n} 个词到期`;
@@ -195,7 +195,7 @@ function renderReviewOverview(data) {
   }).join('');
   applySizes($('#review-forecast'));
   const r = data.retention;
-  $('#recall-note').textContent = r.reviews ? `近 30 天延迟回忆成功率 ${Math.round(r.rate * 100)}%（${r.reviews} 次；仅统计间隔至少一天的看词回忆，同词同日取首次）。` : '积累间隔至少一天的看词回忆后，这里会显示回忆成功率。';
+  $('#recall-note').textContent = r.reviews ? `近 30 天隔天回忆成功率 ${Math.round(r.rate * 100)}%（${r.reviews} 次，目标 ${Math.round(r.target * 100)}%）。` : '复习过隔天的词后，这里会显示回忆成功率。';
 }
 function refreshStats({force = false} = {}) {
   if (statsPending && !force) return statsPending;
@@ -578,7 +578,7 @@ function renderReviewDone(stats) {
   $('#review-content').innerHTML = `<div class="done glass strong">
     <div class="done-icon ${g.met_goal ? 'ok' : ''}">${icon(g.met_goal ? 'check' : q.next_due ? 'clock' : 'leaf')}</div>
     <h2>${plan.title}</h2><p class="muted done-description">${plan.description}</p>
-    ${stats.total ? `<div class="done-progress"><strong>${q.finished}</strong><span>个词今天完成<span class="muted small">今日已学 ${g.done} 个 · 每日目标 ${g.target} 个</span></span>${g.met_goal ? '<span class="pill ok">目标达成</span>' : ''}</div>` : ''}
+    ${stats.total ? `<div class="done-progress"><strong>${g.done}</strong><span>个词今天已学<span class="muted small">每日目标 ${g.target} 个 · 最低 ${g.minimum} 个</span></span>${g.met_goal ? '<span class="pill ok">目标达成</span>' : ''}</div>` : ''}
     <div class="done-actions">${action}${stats.total && stats.active && (plan.batch || ready) ? '<button class="button ghost" data-view="lookup">回到阅读</button>' : ''}</div>
     ${plan.batch && stats.active ? `<p class="muted small">还有 ${q.new_total} 个未学新词 · 每轮学完可继续添加</p>` : ''}
     ${next ? `<div class="next-review">${icon('clock')}<span>${next}</span></div>` : ''}
@@ -716,7 +716,7 @@ async function submitRating(rating) {
   $$('[data-rating]').forEach(el => { el.disabled = true; });
   try {
     const data = await api('rate', {id:card.id, rating:Number(rating), version:card.card_json, mode:card.mode, duration_ms:Date.now() - session.startedAt, include_next:true});
-    const milestone = renderStats(data.stats);
+    const milestone = renderStats(data.stats);  // crossing the minimum or goal shows in the toast
     lastRated = {review_id:data.review_id, card_id:card.id, word:card.word, version:data.review_version};
     $('#undo-review').hidden = false;
     $('#undo-review').title = `撤销对 “${card.word}” 的评分（Ctrl+Z）`;
@@ -894,7 +894,7 @@ function renderSettings() {
   $('#setting-goal').value = settings.daily_goal;
   $('#setting-minimum').value = settings.daily_minimum;
   $$('#setting-retention [data-retention]').forEach(b => b.setAttribute('aria-checked', String(Number(b.dataset.retention) === settings.retention)));
-  $('#retention-note').textContent = {0.85:'复习最少，适合词很多的时候；忘得会多一些。', 0.9:'推荐。记忆效果和复习量比较平衡。', 0.95:'安排更密集的复习；实际复习量因词而异。这是安排目标，不是测试成绩。'}[settings.retention] || '';
+  $('#retention-note').textContent = {0.85:'复习最少，忘得也多一些。适合词很多的时候。', 0.9:'推荐。记忆效果和复习量比较平衡。', 0.95:'忘得更少，但复习明显更频繁。'}[settings.retention] || '';
   $('#setting-typing').checked = settings.typing;
   applyTheme(themeChoice);
 }

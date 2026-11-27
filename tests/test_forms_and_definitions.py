@@ -126,8 +126,15 @@ class PresenceTests(unittest.TestCase):
         thread = threading.Thread(target=server.serve_forever, daemon=True)
         thread.start()
         try:
-            found = app.probe(f'http://127.0.0.1:{server.server_port}')
+            base = f'http://127.0.0.1:{server.server_port}'
+            found = app.probe(base)
             self.assertEqual((found['app'], found['build']), (app.APP_ID, app.BUILD_ID))
+            import urllib.request
+            with urllib.request.urlopen(base + '/app.js?v=' + app.BUILD_ID) as response:
+                self.assertIn('immutable', response.headers['Cache-Control'], 'versioned assets are cached')
+            with urllib.request.urlopen(base + '/') as response:
+                self.assertEqual(response.headers['Cache-Control'], 'no-store')
+                self.assertIn(app.BUILD_ID, response.read().decode())
         finally:
             server.shutdown(); server.server_close(); thread.join()
 

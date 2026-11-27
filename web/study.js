@@ -66,7 +66,7 @@ globalThis.LeafStudy = (() => {
   // Goals describe progress; they never restrict the next learning session.
   function reviewPlan(stats) {
     const q = stats.queue, g = stats.goal;
-    const ready = q.ready ?? q.due ?? 0;
+    const ready = q.remaining ?? q.due ?? 0;
     const batch = Math.min(10, Math.max(0, q.new_total - q.new_left));
     return {
       ready, batch,

@@ -187,7 +187,6 @@ main { min-width: 0; outline: none; padding-bottom: 120px; }
 .icon-button { display: inline-grid; place-items: center; width: 34px; height: 34px; border: 0; border-radius: 10px; background: transparent; color: var(--text-3); font-size: 18px; }
 .icon-button:hover { background: var(--fill); color: var(--text); }
 .button-row { display: flex; flex-wrap: wrap; gap: 10px; align-items: center; margin-top: 18px; }
-.button-row.center { justify-content: center; }
 .pill { display: inline-flex; align-items: center; gap: 4px; padding: 3px 10px; border-radius: 99px; background: var(--fill); color: var(--text-2); font-size: 12px; font-weight: 500; white-space: nowrap; }
 .pill svg { width: 14px; height: 14px; }
 .pill.accent { background: var(--accent-soft); color: var(--accent); }
@@ -461,7 +460,7 @@ dialog[open] { animation: pop .22s var(--ease); }
 .facts span { font-size: 12px; padding: 3px 10px; border-radius: 99px; background: var(--fill); color: var(--text-2); }
 .history { display: flex; flex-wrap: wrap; gap: 4px; margin-bottom: 16px; }
 .dot-r { width: 10px; height: 10px; border-radius: 3px; }
-.dot-r.r1 { background: var(--r1); } .dot-r.r2 { background: var(--r2); } .dot-r.r3 { background: var(--r3); } .dot-r.r4 { background: var(--r4); }
+.dot-r.r1 { background: var(--r1); } .dot-r.r2 { background: var(--r2); } .dot-r.r3 { background: var(--r3); }
 .sheet-actions { display: flex; gap: 10px; justify-content: flex-end; margin-top: 20px; padding-top: 16px; border-top: 1px solid var(--hairline); }
 .dialog { width: min(560px, calc(100vw - 32px)); padding: 24px; }
 .dialog h2 { font-size: 20px; margin-bottom: 4px; }
@@ -565,8 +564,6 @@ body:has(#view-review:not([hidden])) .toast { top: 12px; bottom: auto; left: aut
 .ring.below .ring-value { stroke: var(--goal-below); }
 .ring.min .ring-value { stroke: color-mix(in srgb, var(--accent) 70%, #9be3b9); }
 .ring.goal .ring-value { stroke: var(--accent); }
-.done-goal { width: min(360px, 100%); margin: 4px 0; }
-.done-goal .today-big { justify-content: center; }
 .toast.celebrate { color: var(--accent); font-weight: 600; }
 .goal-mix { display: flex; flex-wrap: wrap; align-items: center; gap: 4px 12px; font-size: 13px; color: var(--text-3); margin-bottom: 4px; }
 .goal-mix:empty { display: none; }

@@ -75,7 +75,7 @@
             <article class="glass stat-card">
               <div class="eyebrow">近 7 天</div>
               <div id="week-chart" class="week-chart" role="group" aria-label="近 7 天每天学过的不同单词数"></div>
-              <p class="muted small" id="week-note">每天学过的词数，已去重 · 虚线是每日目标</p>
+              <p class="muted small" id="week-note">每天学过的不同单词 · 虚线是每日目标</p>
             </article>
           </div>
           <div class="section-head"><h2>最近收录</h2><button class="link-button" data-view="library">全部生词 →</button></div>
@@ -98,7 +98,7 @@
             <p class="muted small" id="review-count-note"></p>
             <div class="section-head"><h3>未来 7 天</h3><span class="muted small">按当前计划到期的词</span></div>
             <div class="review-forecast" id="review-forecast" role="group" aria-label="未来七天到期的单词数"></div>
-            <p class="muted small">这里只统计已经学过的词；新学、评分或暂停后，安排会随之变化。今天稍后到期的词单独显示在上方。</p>
+            <p class="muted small">只统计学过的词，会随评分、加学和暂停变化。</p>
             <p class="muted small" id="recall-note"></p>
           </div>
         </details>
@@ -116,7 +116,7 @@
             <button role="tab" data-filter="all" aria-selected="true">全部</button>
             <button role="tab" data-filter="due">待复习</button>
             <button role="tab" data-filter="new">新词</button>
-            <button role="tab" data-filter="learning">学习中</button>
+            <button role="tab" data-filter="learning" title="学过、还没掌握的词">学习中</button>
             <button role="tab" data-filter="mastered">已掌握</button>
             <button role="tab" data-filter="struggling">常忘</button>
             <button role="tab" data-filter="paused">已暂停</button>
@@ -172,7 +172,8 @@
             <h2>复习是怎样安排的</h2>
             <ul class="science">
               <li><strong>先想再看。</strong>主动回忆比反复阅读记得牢得多（检索练习效应，Roediger &amp; Karpicke 2006）。</li>
-              <li><strong>间隔重复。</strong>FSRS-6 根据每次回忆情况和实际间隔安排复习。先学到期的词，再学计划内的新词；刚答过的词等到时间再回来。</li>
+              <li><strong>间隔重复。</strong>FSRS-6 按每天第一次的回答，把下次复习安排到合适的那一天。今天到期的词和新词组成今日任务，打开就能学完，不用等时间。</li>
+              <li><strong>当场再练。</strong>答“不记得”或“费力想起”的词，本轮隔几个词后再出现，答“记得”才算完成。再练只巩固，不改变下次复习时间。</li>
               <li><strong>从认得到会用。</strong>新词先练“看词想意思”；记牢后交替练“看句子写出词”，产出型回忆更能迁移到使用（Nation 2013；Laufer &amp; Goldstein 2004）。</li>
               <li><strong>换着语境练。</strong>填空句子在你的原句、你的造句和词典例句之间轮换，帮助形成可迁移的理解。</li>
               <li><strong>自己造句。</strong>写出自己的句子是生成式学习，造的句子也会用于以后的填空。</li>
@@ -194,7 +195,7 @@
             <h2>快捷键</h2>
             <dl class="keys">
               <dt><kbd>/</kbd></dt><dd>查词</dd>
-              <dt><kbd>S</kbd></dt><dd>把当前词加入生词本</dd>
+              <dt><kbd>S</kbd></dt><dd>加入生词本（有原形时收录原形）</dd>
               <dt><kbd>R</kbd></dt><dd>开始复习</dd>
               <dt><kbd>空格</kbd></dt><dd>复习时翻开答案</dd>
               <dt><kbd>1</kbd>–<kbd>3</kbd></dt><dd>评分：不记得 / 费力想起 / 记得</dd>

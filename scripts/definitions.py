@@ -264,6 +264,10 @@ def cmd_convert(args):
 
 
 def main(argv=None):
+    # Output is Chinese; a piped Windows console defaults to a code page that cannot print it.
+    for stream in (sys.stdout, sys.stderr):
+        if hasattr(stream, 'reconfigure'):
+            stream.reconfigure(encoding='utf-8', errors='replace')
     parser = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
     sub = parser.add_subparsers(dest='command', required=True)
     for name in ('status', 'pending', 'forms'):

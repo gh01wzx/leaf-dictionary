@@ -12,7 +12,7 @@
 | `LOG.md` | 每次应用批次自动追加一行记录。 |
 | `inbox/` | `pending` 命令生成的待整理清单（来自本机生词本，不提交到 Git）。 |
 
-历史记录：第一批 916 条的原始记录在 `reviews/core-definitions-2026-11-23/`（含改写前的旧释义 `previous.json`）。
+第一批 916 条在 `batches/2026-11-23-core.txt`，改写前的旧释义存档在 `history/2026-11-23-previous.json`。
 
 ## 下次让 AI 整理新词：四步
 

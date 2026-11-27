@@ -38,7 +38,7 @@ class ReviewPlanTests(helpers.TempData, unittest.TestCase):
         result = self.grade(first['id'])
         self.assertTrue(result['stats']['goal']['met_goal'])
         self.assertIsNone(result['card'])
-        self.assertEqual(result['stats']['queue']['continue_batch'], 3)
+        self.assertEqual(result['stats']['queue']['can_add_new'], 3)
         result = app.add_new_today({'count':10, 'request_id':'continue-1', 'day':result['stats']['today']})
         self.assertEqual(result['queue']['new_left'], 3)
         self.assertEqual(result['queue']['extra_new'], 3, 'no phantom slots beyond available words')
@@ -48,7 +48,7 @@ class ReviewPlanTests(helpers.TempData, unittest.TestCase):
         result = app.stats()
         self.assertEqual(result['goal']['done'], 4)
         self.assertEqual(result['queue']['new_total'], 0)
-        self.assertEqual(result['queue']['continue_batch'], 0)
+        self.assertEqual(result['queue']['can_add_new'], 0)
         self.assertEqual((result['queue']['remaining'], result['queue']['finished']), (0, 4))
         self.assertEqual(result['goal']['new_today'], len(ids))
         self.assertEqual(result['goal']['old_today'], 0)
@@ -75,7 +75,7 @@ class ReviewPlanTests(helpers.TempData, unittest.TestCase):
         stats = app.stats()
         self.assertEqual(stats['queue']['extra_new'], 0)
         self.assertEqual(stats['goal']['done'], 0)
-        self.assertEqual(stats['queue']['review_ready'], 0, 'a word answered 记得 is scheduled days ahead')
+        self.assertEqual(stats['queue']['due_today'], 0, 'a word answered 记得 is scheduled days ahead')
         self.assertEqual(stats['streak'], 0)  # one word is below the default minimum
 
     def test_everything_due_today_is_available_now_then_new_words(self):
@@ -215,3 +215,19 @@ class InSessionRepeatTests(helpers.TempData, unittest.TestCase):
         app.undo_review({'review_id':result['review_id']})
         self.assertEqual(app.stats()['queue']['repeats'], 1)
         self.assertTrue(app.review_next()['card']['repeat'])
+
+
+class GradedCountTests(helpers.TempData, unittest.TestCase):
+    def test_same_day_repeats_are_not_counted_as_reviews_or_failures(self):
+        card_id = helpers.collect('bank')['id']
+        card = app.review_next()['card']
+        app.rate({'id':card_id, 'rating':1, 'version':card['card_json']})
+        for _ in range(3):
+            repeat = app.review_next()['card']
+            self.assertTrue(repeat['repeat'])
+            app.rate({'id':card_id, 'rating':1, 'version':repeat['card_json']})
+        progress = app.card_detail(card_id)['card']['progress']
+        self.assertEqual((progress['reviews'], progress['failures'], progress['leech']), (1, 1, False))
+        self.assertEqual(app.library(status='struggling'), [], 'one forgotten day is not "常忘"')
+        self.assertEqual([r['id'] for r in app.library(status='learning')], [card_id], '学习中 = started, not mastered')
+        self.assertEqual(app.library_page()['cards'][0]['failures'], 1)
