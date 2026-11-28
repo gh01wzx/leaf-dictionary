@@ -840,7 +840,7 @@ def build_cloze(word, forms, pool, rotation):
         # parts alternates text / matched form; keep the first match as the answer.
         segments = [{'text':part, 'blank':i % 2 == 1} for i, part in enumerate(parts) if part or i % 2 == 1]
         answer = next(seg['text'] for seg in segments if seg['blank'])
-        candidates.append({'segments':segments, 'answer':answer, 'gloss':example.get('gloss', ''), 'pos':example.get('pos', ''),
+        candidates.append({'segments':segments, 'answer':answer, 'hint':example.get('hint', ''),
             'translation':example.get('translation', '') if right - left == len(text) else '',
             'source':example.get('source', ''), 'own':example.get('own', False)})
     if not candidates:
@@ -851,21 +851,98 @@ def build_cloze(word, forms, pool, rotation):
     return choice
 
 
-def cloze_hint(core, pos, gloss, forms):
-    """The meaning shown above a blank: the matching line of the core definition.
+SENSE_POS = ('名词', '动词', '形容词', '副词', '介词', '连词', '感叹词', '代词', '短语', '限定词', '数词', '前缀', '后缀')
 
-    Dictionary sense glosses can be narrow (squeal → 猪叫声), so the core definition
-    wins. Lines that spell out a form of the answer (派生词行) would give it away."""
-    words = [f.lower() for f in forms if f]
-    lines = [line.strip() for line in str(core or '').splitlines() if line.strip()]
-    lines = [line for line in lines if not any(re.search(r'(?<![a-z])' + re.escape(w) + r'(?![a-z])', line.lower()) for w in words)]
-    if not lines:
-        return gloss
-    if pos:
-        for line in lines:
-            if line.replace('【常用】', '').startswith(pos + '：'):
-                return line
-    return lines[0]
+
+def mask_answer(line, forms):
+    """Hide the answer where a definition line spells it, e.g. a collocation （an avid reader）."""
+    for form in sorted((f for f in forms if f), key=len, reverse=True):
+        line = re.sub(r'(?<![A-Za-z])' + re.escape(form) + r'(?![A-Za-z])', '___', line, flags=re.I)
+    return line
+
+
+def core_lines(core, forms):
+    """Lines of a core definition: display text (answer hidden), 【常用】 flag, part of speech, meaning."""
+    lines = []
+    for raw in str(core or '').splitlines():
+        line = raw.strip()
+        if not line:
+            continue
+        body = line.replace('【常用】', '', 1)
+        pos, _, meaning = body.partition('：')
+        if pos not in SENSE_POS:
+            pos, meaning = '', body
+        lines.append({'text':mask_answer(line, forms), 'common':line.startswith('【常用】'), 'pos':pos, 'meaning':meaning})
+    return lines
+
+
+# Characters and pairs too general to show that two glosses mean the same thing.
+WEAK_CHARS = set('的地得了着之某或与和及一个种些等是在被把让使令对于为人加过去式所以而也都很有出成上下中')
+WEAK_PAIRS = {'令人', '使人', '让人', '难以', '可以', '一种', '一个', '某人', '某事', '某物', '东西', '事情', '进行',
+    '表示', '用于', '状态', '过去', '出来', '起来', '一样', '非常', '自己', '他们', '我们', '这个', '那个',
+    '一阵', '一次', '一段', '一些', '一下', '一点', '一般'}
+PARTICLES = set('的地得了着之')
+
+
+def chinese_units(text):
+    """Content characters and character pairs of a Chinese gloss."""
+    runs = re.findall(r'[\u4e00-\u9fff]+', text)
+    chars = {ch for run in runs for ch in run} - WEAK_CHARS
+    pairs = {run[i:i + 2] for run in runs for i in range(len(run) - 1)} - WEAK_PAIRS
+    return chars, {pair for pair in pairs if not set(pair) <= WEAK_CHARS and not set(pair) & PARTICLES}
+
+
+def sense_score(line, example):
+    """How clearly an example sentence uses the sense written on one core-definition line.
+
+    Strong evidence is a word the line shares with the gloss of the example's
+    dictionary sense or with the example's translation: a shared character pair, or
+    a one-character meaning (块, 团) found in the gloss. Stray shared characters only
+    add weight; on their own they mislead (前景 and 眼前的景色). The part of speech must
+    agree. Returns 0 unless there is strong evidence; 3 or more is a match."""
+    if line['pos'] and example.get('pos') and line['pos'] != '短语' and example['pos'] != line['pos']:
+        return 0
+    chars, pairs = chinese_units(line['meaning'])
+    gloss, translation = example.get('gloss', ''), example.get('translation', '')
+    gloss_chars, gloss_pairs = chinese_units(gloss)
+    _, text_pairs = chinese_units(translation)
+    singles = {t for t in re.split(r'[，,；;、（）()\s/…·“”"]+', line['meaning']) if len(t) == 1 and '\u4e00' <= t <= '\u9fff' and t not in WEAK_CHARS}
+    # A one-character meaning must be a whole gloss item (一团；一叠), not part of a word (配给).
+    items = set(re.split(r'[，,；;、\s]+', gloss))
+    strong = len(pairs & gloss_pairs) + len(pairs & text_pairs) + sum(t in items or '一' + t in items for t in singles)
+    return 2 * strong + len(chars & gloss_chars) if strong else 0
+
+
+def cloze_pool(core, pool, forms):
+    """Sentences for a blank, each with the meaning it is used in.
+
+    A blank must test the meaning shown above it, and that meaning should be one
+    worth learning. Dictionary sentences are kept only when their sense clearly
+    matches a 【常用】 line of the core definition (any line when none is tagged), and
+    that line is the hint. The learner's own sentences show the whole core
+    definition, since which sense they use is not known."""
+    lines = core_lines(core, forms)
+    target = {i for i, line in enumerate(lines) if line['common']} or set(range(len(lines)))
+    kept, matched = [], []
+    for example in pool:
+        if example.get('own') or not lines:
+            hint = '\n'.join(line['text'] for line in lines) or example.get('gloss', '')
+            if hint:
+                kept.append({**example, 'hint':hint})
+            continue
+        # The best line overall must be a target line: a sentence closer to a minor sense is not used.
+        score, earlier = max((sense_score(line, example), -i) for i, line in enumerate(lines))
+        if score >= 3 and -earlier in target:
+            matched.append((example, -earlier, score))
+    # Each line keeps only the dictionary sense(s) that fit it best: 可可粉 takes 可可粉, not 可可色.
+    sense = lambda example: (example.get('pos'), example.get('gloss'))
+    sense_best, line_best = {}, {}
+    for example, i, score in matched:
+        sense_best[sense(example)] = max(sense_best.get(sense(example), 0), score)
+    for example, i, _ in matched:
+        line_best[i] = max(line_best.get(i, 0), sense_best[sense(example)])
+    kept += [{**example, 'hint':lines[i]['text']} for example, i, _ in matched if sense_best[sense(example)] == line_best[i]]
+    return kept
 
 
 def example_pool(card, encounters, explanation):
@@ -876,7 +953,9 @@ def example_pool(card, encounters, explanation):
     if card['context'] and not any(p['text'] == card['context'] for p in pool):
         pool.append({'text':card['context'], 'source':card['source'] or '你的阅读', 'own':True})
     if explanation:
-        for sense in (explanation.get('learner_senses') or []) + (explanation.get('more_main_senses') or [])[:3]:
+        senses = [*(explanation.get('learner_senses') or []), *(explanation.get('more_main_senses') or []),
+            *(explanation.get('supplementary_senses') or [])]
+        for sense in senses:
             for example in sense.get('examples', [])[:2]:
                 if example.get('text'):
                     pool.append({'text':example['text'], 'translation':example.get('translation', ''), 'gloss':sense.get('gloss', ''),
@@ -937,11 +1016,11 @@ def review_payload(row, repeat=False):
     mode, cloze = 'recognize', None
     graded = card['progress']['reviews']  # alternate by graded reviews; same-day repeats do not count
     if not repeat and settings['typing'] and fs.state == State.Review and (fs.stability or 0) >= 3 and graded % 2 == 1:
-        cloze = build_cloze(card['word'], word_forms(card['word'], explanation.get('lemma', '')),
-            example_pool(card, encounters, explanation), graded // 2)
+        forms = word_forms(card['word'], explanation.get('lemma', ''))
+        pool = cloze_pool(explanation.get('core_meaning', ''), example_pool(card, encounters, explanation), forms)
+        cloze = build_cloze(card['word'], forms, pool, graded // 2)
         if cloze:
             mode = 'cloze'
-            cloze['hint'] = cloze_hint(explanation.get('core_meaning', ''), cloze['pos'], cloze['gloss'], cloze['accept'])
     card['mode'], card['cloze'], card['typing'] = mode, cloze, settings['typing']
     return card
 

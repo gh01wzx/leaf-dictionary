@@ -229,21 +229,58 @@ class GradedCountTests(helpers.TempData, unittest.TestCase):
         self.assertEqual(app.library_page()['cards'][0]['failures'], 1)
 
 
-class ClozeHintTests(unittest.TestCase):
-    CORE = '【常用】动词：尖叫\n名词：尖叫声；刺耳声\n动词：告密（口语）'
+def sentence(text, pos='', gloss='', translation=''):
+    return {'text':text, 'pos':pos, 'gloss':gloss, 'translation':translation, 'source':'词典例句'}
 
-    def test_core_line_with_the_example_part_of_speech_beats_a_narrow_gloss(self):
-        self.assertEqual(app.cloze_hint(self.CORE, '名词', '猪叫声', ['squeal']), '名词：尖叫声；刺耳声')
 
-    def test_own_sentence_gets_the_first_core_line(self):
-        self.assertEqual(app.cloze_hint(self.CORE, '', '', ['squeal']), '【常用】动词：尖叫')
+class ClozeSenseTests(unittest.TestCase):
+    """A blank tests the meaning shown above it, and that meaning is a common one."""
 
-    def test_lines_that_spell_the_answer_are_skipped(self):
-        core = '【常用】形容词：炫耀的\n副词：ostentatiously 炫耀地（加 -ly）'
-        self.assertEqual(app.cloze_hint(core, '副词', '', ['ostentatiously']), '【常用】形容词：炫耀的')
+    def hints(self, core, pool, forms):
+        return [(x['text'], x['hint']) for x in app.cloze_pool(core, pool, forms)]
 
-    def test_gloss_is_the_fallback(self):
-        self.assertEqual(app.cloze_hint('', '名词', '猪叫声', ['squeal']), '猪叫声')
+    def test_consort_practises_the_common_sense_not_the_royal_spouse(self):
+        core = '【常用】动词：厮混，来往（consort with，多含贬义）\n名词：（君主的）配偶'
+        pool = [sentence('She became consort to the king.', '名词', '君主的配偶', '她成为国王的配偶。'),
+            sentence('He was warned not to consort with the smugglers.', '动词', '与……交往；结伴', '有人警告他不要和那些走私者来往。'),
+            sentence('Her actions do not consort with her principles.', '动词', '相协调；一致', '她的行为与她的原则并不一致。')]
+        self.assertEqual(self.hints(core, pool, ['consort']),
+            [('He was warned not to consort with the smugglers.', '【常用】动词：厮混，来往（___ with，多含贬义）')])
+
+    def test_a_narrow_or_minor_sense_is_not_used(self):
+        core = '【常用】动词：尖叫\n名词：尖叫声；刺耳声\n动词：告密（口语）'
+        pool = [sentence('The pig gave a loud squeal when it was moved.', '名词', '猪叫声', '那头猪被挪动时发出一声响亮的尖叫。'),
+            sentence('She squealed when the cold water touched her feet.', '动词', '尖声叫喊', '冷水碰到她的脚时，她尖叫了一声。')]
+        self.assertEqual(self.hints(core, pool, ['squeal', 'squealed']),
+            [('She squealed when the cold water touched her feet.', '【常用】动词：尖叫')])
+
+    def test_one_shared_character_is_not_the_same_sense(self):
+        core = '【常用】形容词：有硬皮的，外皮酥脆的\n【常用】形容词：（人）脾气暴躁的，粗暴的'
+        pool = [sentence('She sounded crusty on the phone.', '形容词', '粗鲁易怒的；说话生硬的', '她在电话里听起来很生硬。')]
+        self.assertEqual(self.hints(core, pool, ['crusty']), [], '硬皮 and 生硬 share only 硬')
+        prospect = [sentence('A fine prospect of the valley.', '名词', '眼前的景色', '山谷的美丽景色。')]
+        self.assertEqual(self.hints('【常用】名词：前景，可能性', prospect, ['prospect']), [])
+
+    def test_one_character_meanings_match_whole_gloss_items_only(self):
+        lump = [sentence('There was a small lump of clay.', '名词', '结块；一团', '桌上有一小团黏土。')]
+        self.assertEqual(len(self.hints('【常用】名词：块，团', lump, ['lump'])), 1)
+        give = [sentence('The charity administered food to refugees.', '动词', '分发；配给', '慈善机构向难民分发了食物。')]
+        self.assertEqual(self.hints('【常用】动词：给（药），施用', give, ['administer', 'administered']), [])
+
+    def test_each_line_keeps_the_sense_that_fits_it_best(self):
+        pool = [sentence('Mix the cocoa into the flour.', '名词', '可可粉', '把可可粉拌进面粉里。'),
+            sentence('She wore a cocoa dress.', '名词', '可可色', '她穿着一条可可色的裙子。')]
+        self.assertEqual([t for t, _ in self.hints('【常用】名词：可可粉', pool, ['cocoa'])], ['Mix the cocoa into the flour.'])
+
+    def test_own_sentences_show_every_line_with_the_answer_hidden(self):
+        core = '【常用】形容词：热衷的（an avid reader）\n副词：avidly 热切地（加 -ly）'
+        own = {'text':'He is an avid collector.', 'own':True, 'source':'你的阅读'}
+        self.assertEqual(self.hints(core, [own], ['avid']),
+            [('He is an avid collector.', '【常用】形容词：热衷的（an ___ reader）\n副词：avidly 热切地（加 -ly）')])
+
+    def test_without_a_core_definition_the_gloss_is_the_hint(self):
+        pool = [sentence('A squeal of brakes.', '名词', '尖锐的叫声', '')]
+        self.assertEqual(self.hints('', pool, ['squeal']), [('A squeal of brakes.', '尖锐的叫声')])
 
 
 if __name__ == '__main__':

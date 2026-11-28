@@ -40,6 +40,7 @@ Words the owner edited by hand in the app are kept unless `--force` is given.
 - Today's task = words due before the end of the study day (04:00 local) + today's new words + repeats. Nothing waits for a clock time.
 - Three answers: 1 不记得, 2 费力想起, 3 记得.
 - Daily goal / minimum count distinct words practised today (not 记得 answers). Graded counts (reviews, failures, 常忘) skip `mode='practice'` rows.
+- Cloze (`cloze_pool`): a dictionary sentence is used only when its sense clearly matches a 【常用】 core line (shared Chinese words with the sense gloss / translation, same part of speech, best-fitting sense per line), and that line is the hint. Own sentences show the whole core definition. Never pair a hint with a sentence of another sense.
 - Versioned assets (`/app.js?v=<build>`) are cached as immutable; restart `app.py` after editing `web/` so the build id changes.
 
 ## Build and release
