@@ -167,10 +167,6 @@ class ReviewPlanTests(helpers.TempData, unittest.TestCase):
         self.assertEqual(app.stats()['queue']['new_left'], 1)
 
 
-if __name__ == '__main__':
-    unittest.main()
-
-
 class InSessionRepeatTests(helpers.TempData, unittest.TestCase):
     def test_forgotten_word_returns_after_a_gap_and_until_remembered(self):
         app.update_settings({'new_per_day':6})
@@ -231,3 +227,24 @@ class GradedCountTests(helpers.TempData, unittest.TestCase):
         self.assertEqual(app.library(status='struggling'), [], 'one forgotten day is not "常忘"')
         self.assertEqual([r['id'] for r in app.library(status='learning')], [card_id], '学习中 = started, not mastered')
         self.assertEqual(app.library_page()['cards'][0]['failures'], 1)
+
+
+class ClozeHintTests(unittest.TestCase):
+    CORE = '【常用】动词：尖叫\n名词：尖叫声；刺耳声\n动词：告密（口语）'
+
+    def test_core_line_with_the_example_part_of_speech_beats_a_narrow_gloss(self):
+        self.assertEqual(app.cloze_hint(self.CORE, '名词', '猪叫声', ['squeal']), '名词：尖叫声；刺耳声')
+
+    def test_own_sentence_gets_the_first_core_line(self):
+        self.assertEqual(app.cloze_hint(self.CORE, '', '', ['squeal']), '【常用】动词：尖叫')
+
+    def test_lines_that_spell_the_answer_are_skipped(self):
+        core = '【常用】形容词：炫耀的\n副词：ostentatiously 炫耀地（加 -ly）'
+        self.assertEqual(app.cloze_hint(core, '副词', '', ['ostentatiously']), '【常用】形容词：炫耀的')
+
+    def test_gloss_is_the_fallback(self):
+        self.assertEqual(app.cloze_hint('', '名词', '猪叫声', ['squeal']), '猪叫声')
+
+
+if __name__ == '__main__':
+    unittest.main()

@@ -840,7 +840,7 @@ def build_cloze(word, forms, pool, rotation):
         # parts alternates text / matched form; keep the first match as the answer.
         segments = [{'text':part, 'blank':i % 2 == 1} for i, part in enumerate(parts) if part or i % 2 == 1]
         answer = next(seg['text'] for seg in segments if seg['blank'])
-        candidates.append({'segments':segments, 'answer':answer, 'gloss':example.get('gloss', ''),
+        candidates.append({'segments':segments, 'answer':answer, 'gloss':example.get('gloss', ''), 'pos':example.get('pos', ''),
             'translation':example.get('translation', '') if right - left == len(text) else '',
             'source':example.get('source', ''), 'own':example.get('own', False)})
     if not candidates:
@@ -849,6 +849,23 @@ def build_cloze(word, forms, pool, rotation):
     # Any attested form of the word counts as "right word, other form".
     choice['accept'] = list(dict.fromkeys([choice['answer'], word, *forms]))
     return choice
+
+
+def cloze_hint(core, pos, gloss, forms):
+    """The meaning shown above a blank: the matching line of the core definition.
+
+    Dictionary sense glosses can be narrow (squeal → 猪叫声), so the core definition
+    wins. Lines that spell out a form of the answer (派生词行) would give it away."""
+    words = [f.lower() for f in forms if f]
+    lines = [line.strip() for line in str(core or '').splitlines() if line.strip()]
+    lines = [line for line in lines if not any(re.search(r'(?<![a-z])' + re.escape(w) + r'(?![a-z])', line.lower()) for w in words)]
+    if not lines:
+        return gloss
+    if pos:
+        for line in lines:
+            if line.replace('【常用】', '').startswith(pos + '：'):
+                return line
+    return lines[0]
 
 
 def example_pool(card, encounters, explanation):
@@ -862,7 +879,8 @@ def example_pool(card, encounters, explanation):
         for sense in (explanation.get('learner_senses') or []) + (explanation.get('more_main_senses') or [])[:3]:
             for example in sense.get('examples', [])[:2]:
                 if example.get('text'):
-                    pool.append({'text':example['text'], 'translation':example.get('translation', ''), 'gloss':sense.get('gloss', ''), 'source':'词典例句'})
+                    pool.append({'text':example['text'], 'translation':example.get('translation', ''), 'gloss':sense.get('gloss', ''),
+                        'pos':sense.get('pos_label', ''), 'source':'词典例句'})
         if explanation.get('example_en'):
             pool.append({'text':explanation['example_en'], 'translation':explanation.get('example_zh', ''), 'source':'词典例句'})
     return pool
@@ -923,7 +941,7 @@ def review_payload(row, repeat=False):
             example_pool(card, encounters, explanation), graded // 2)
         if cloze:
             mode = 'cloze'
-            cloze['hint'] = cloze['gloss'] or explanation.get('core_meaning', '')
+            cloze['hint'] = cloze_hint(explanation.get('core_meaning', ''), cloze['pos'], cloze['gloss'], cloze['accept'])
     card['mode'], card['cloze'], card['typing'] = mode, cloze, settings['typing']
     return card
 
