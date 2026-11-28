@@ -179,11 +179,13 @@ def dictionary_candidates(max_rank):
     only proper-name senses. Derived words (really, development) are common words in
     their own right here and get their own definition."""
     ledger = load_ledger()
+    skip = DEFS / 'skip.json'
+    left_out = set(json.loads(skip.read_text(encoding='utf-8'))['words']) if skip.exists() else set()
     db = app.lexicon()
     rows = db.execute('SELECT word, exchange, translation, rank FROM words WHERE rank<=? ORDER BY rank, word', (max_rank,)).fetchall()
     picked, skipped = [], {'no-entry':[], 'names':[]}
     for word, exchange, translation, rank in rows:
-        if word in ledger or word != word.lower() or not re.fullmatch(r"[a-z][a-z'-]*[a-z]|[a-z]", word):
+        if word in ledger or word in left_out or word != word.lower() or not re.fullmatch(r"[a-z][a-z'-]*[a-z]|[a-z]", word):
             continue
         lemma = next((g[2:] for g in (exchange or '').split('/') if g.startswith('0:')), '')
         if lemma and lemma.lower() != word:
