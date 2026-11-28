@@ -1,0 +1,238 @@
+# Batch 2026-11-29-dict-54: dictionary core definitions, frequency ranks (chunk dict-d-26).
+biochemistry|【常用】名词：生物化学||名词：（生物体的）化学特性，生化过程
+bequest|【常用】名词：遗赠；遗赠的财物（a bequest to sb）
+alum|【常用】名词：校友，毕业生（口语）||名词：明矾
+swab|【常用】名词：棉签，拭子；（拭子采集的）样本||【常用】动词：用拭子擦拭；用拖把擦洗（swab the deck）
+cleanser|【常用】名词：洁面乳，洗面奶||名词：清洁剂
+aimlessly|【常用】副词：漫无目的地（wander aimlessly）
+sully|【常用】动词：玷污，败坏（名声、形象等）||动词：弄脏
+heartless|【常用】形容词：无情的，狠心的
+alto|【常用】名词：女低音，中音部；女低音歌手||【常用】形容词：（乐器）中音的（alto sax）
+analyzer|【常用】名词：分析仪；分析程序||名词：分析者
+deadlock|【常用】名词：僵局（break the deadlock）||动词：（使）陷入僵局||名词：（计算机）死锁
+scorecard|【常用】名词：记分卡||名词：评分表，评估体系
+beater|【常用】名词：搅拌器，打蛋器||名词：破旧的车||名词：（wife/child beater）殴打（妻、儿等）的人||名词：敲击槌；（打猎时）驱赶猎物的人
+millet|【常用】名词：小米，粟
+introspection|【常用】名词：内省，自我反省
+measles|【常用】名词：麻疹
+myrtle|【常用】名词：桃金娘，香桃木（常绿灌木）
+karma|【常用】名词：因果报应（good/bad karma）||名词：（佛教、印度教）业，业力
+blissful|【常用】形容词：极其幸福的，无忧无虑的||副词：blissfully 幸福地；（对坏事）浑然不觉地（blissfully unaware）
+intoxicating|【常用】形容词：令人陶醉的，令人兴奋的||形容词：（酒等）醉人的
+indistinct|【常用】形容词：模糊的，不清楚的
+cyclone|【常用】名词：气旋，旋风，热带风暴
+veracity|【常用】名词：真实性，准确性（the veracity of sth）||名词：诚实
+ricochet|【常用】动词：弹开，跳飞（ricochet off sth）||名词：反弹，跳弹
+indigo|【常用】名词：靛蓝色，深紫蓝色||【常用】形容词：靛蓝色的||名词：靛蓝染料
+antiseptic|【常用】名词：消毒剂，抗菌剂||【常用】形容词：消毒的，抗菌的||形容词：（环境等）冷冰冰的，缺乏人情味的
+steeple|【常用】名词：（教堂的）尖塔，尖顶||动词：把（手指）搭成尖塔状
+summation|【常用】名词：总结，概括||名词：总和，求和||名词：（律师的）结案陈词
+oppressor|【常用】名词：压迫者
+vandal|【常用】名词：故意破坏公物者||名词：（Vandal）汪达尔人
+indisputable|【常用】形容词：无可争辩的，不容置疑的||副词：indisputably 无可争辩地
+pancreatic|【常用】形容词：胰腺的（pancreatic cancer）
+peregrine|【常用】名词：游隼（peregrine falcon）
+infighting|【常用】名词：内斗，内讧
+tiresome|【常用】形容词：烦人的，令人厌倦的
+chevron|【常用】名词：V形图案；人字形标志||名词：（军警制服上的）V形袖章
+schism|【常用】名词：（团体、教会的）分裂，分歧（schism between A and B）
+sentimentality|【常用】名词：多愁善感，感伤；煽情
+uptake|【常用】名词：采用率，接受程度（uptake of sth）||【常用】名词：（养分、氧气等的）吸收，摄取||名词：领悟，理解（slow/quick on the uptake）
+submissive|【常用】形容词：顺从的，唯命是从的||副词：submissively 顺从地
+earthen|【常用】形容词：泥土的，土筑的（earthen dam）||形容词：陶制的
+incontinence|【常用】名词：（大小便）失禁
+repugnant|【常用】形容词：令人极其反感的（repugnant to sb）
+ahh|【常用】感叹词：啊（表示满足、惊叹、恍然大悟等）
+fer|【常用】介词：= for（方言或口语拼写）
+rheumatoid|【常用】形容词：类风湿的（rheumatoid arthritis）
+anvil|【常用】名词：铁砧
+criminality|【常用】名词：犯罪行为；犯罪性质
+statistician|【常用】名词：统计学家，统计员
+electrically|【常用】副词：用电地，电动地；在电学方面（electrically powered）
+heh|【常用】感叹词：嘿，呵呵（轻笑或会意）
+psychosis|【常用】名词：精神病，精神错乱（复数 psychoses）
+headband|【常用】名词：束发带，头带，发箍
+coli|【常用】名词：（E. coli）大肠杆菌
+idealist|【常用】名词：理想主义者||名词：空想家||名词：唯心主义者
+libido|【常用】名词：性欲
+labeling|【常用】名词：贴标签；标签（上的说明）||名词：给人贴标签，归类
+meaningfully|【常用】副词：有意义地，切实地||副词：意味深长地
+humanly|【常用】副词：在人力所及的范围内（humanly possible）||副词：以人的方式，富有人情味地
+photovoltaic|【常用】形容词：光伏的，光电的（photovoltaic cell）
+vouch|【常用】动词：担保，保证（人品或真实性）（vouch for sb/sth）
+forester|【常用】名词：林务员，护林员
+instantaneously|【常用】副词：瞬间，立即
+admirably|【常用】副词：令人钦佩地，极好地
+shanty|【常用】名词：棚屋，简陋小屋（shanty town）||名词：水手号子，船歌（sea shanty）
+bridesmaid|【常用】名词：伴娘
+nay|【常用】副词：不（旧式用法或表决时）||【常用】名词：反对票；投反对票者||副词：不仅如此，甚至可以说
+supplementation|【常用】名词：补充（尤指营养）（vitamin supplementation）
+puke|【常用】动词：呕吐（puke up）||名词：呕吐物
+chalkboard|【常用】名词：黑板
+llama|【常用】名词：美洲驼，大羊驼
+irreplaceable|【常用】形容词：不可替代的，独一无二的
+deliverance|【常用】名词：解救，解脱（deliverance from sth）
+untapped|【常用】形容词：未开发的，未利用的（untapped potential）
+seamstress|【常用】名词：女裁缝
+polka|【常用】名词：波尔卡舞；波尔卡舞曲||名词：（polka dot）（衣料上的）圆点花纹
+travesty|【常用】名词：对……的嘲弄、歪曲；荒谬可耻之事（a travesty of justice）
+invertebrate|【常用】名词：无脊椎动物||形容词：无脊椎的
+goof|【常用】动词：犯愚蠢的错误，搞砸（goof up）||【常用】名词：愚蠢的错误；傻瓜||动词：闲混，胡闹（goof around/off）
+downtime|【常用】名词：停机时间，停工期||【常用】名词：休息放松的时间
+girth|【常用】名词：围长，腰围，粗细||名词：（马的）肚带
+scaffold|【常用】名词：脚手架||名词：绞刑架，断头台||名词：支架，（学习等的）支撑||动词：搭脚手架；为（学习等）提供支持
+marigold|【常用】名词：万寿菊；金盏花
+radon|【常用】名词：氡（放射性气体）
+salinity|【常用】名词：盐度，含盐量
+naturalized|【常用】形容词：入籍的（naturalized citizen）||形容词：（动植物）归化的，引入后在野外繁衍的
+receptacle|【常用】名词：容器||名词：（电源）插座
+craziness|【常用】名词：疯狂，荒唐；混乱忙乱
+unrecognizable|【常用】形容词：无法辨认的，面目全非的
+platelet|【常用】名词：血小板
+mausoleum|【常用】名词：陵墓
+spindle|【常用】名词：纺锤，纱锭||【常用】名词：轴，转轴
+erstwhile|【常用】形容词：以前的，昔日的
+pimple|【常用】名词：粉刺，青春痘
+cheater|【常用】名词：作弊者，骗子；出轨者
+untimely|【常用】形容词：过早的（untimely death）||形容词：不合时宜的
+unopened|【常用】形容词：未打开的，未拆封的
+reusable|【常用】形容词：可重复使用的
+snowman|【常用】名词：雪人
+vertebrate|【常用】名词：脊椎动物||形容词：有脊椎的
+fiscally|【常用】副词：财政上（fiscally responsible）
+indoctrination|【常用】名词：（思想）灌输，洗脑
+firefight|【常用】名词：交火，枪战
+lewd|【常用】形容词：下流的，淫秽的
+handset|【常用】名词：手机；手持设备||名词：（电话）听筒
+unresponsive|【常用】形容词：没有反应的，昏迷的||【常用】形容词：不予回应的，无动于衷的（unresponsive to sth）
+navigational|【常用】形容词：导航的，航行的
+permissive|【常用】形容词：宽容的，纵容的||形容词：许可的，准许的
+triathlon|【常用】名词：铁人三项（游泳、自行车、跑步）
+appraiser|【常用】名词：估价师，鉴定人
+quarterfinal|【常用】名词：四分之一决赛，八强赛
+hellish|【常用】形容词：地狱般的，极其糟糕的
+ascetic|【常用】形容词：苦行的，禁欲的||名词：苦行者，禁欲者
+orator|【常用】名词：演说家，雄辩家
+suburbia|【常用】名词：郊区（总称）；郊区居民的生活
+devolve|【常用】动词：下放，移交（权力、职责）（devolve to/on/upon）||【常用】动词：恶化，沦为（devolve into）
+turntable|【常用】名词：（唱机的）转盘；唱片机||名词：（铁路、微波炉等的）转台
+tightness|【常用】名词：紧；紧绷感（chest tightness）||名词：紧张，短缺
+unintentional|【常用】形容词：无意的，非故意的||副词：unintentionally 无意地
+upkeep|【常用】名词：维护，保养；维护费（the upkeep of sth）||名词：抚养（费），供养
+manhunt|【常用】名词：（对逃犯的）搜捕，追捕
+encore|【常用】名词：加演，返场||感叹词：再来一个！
+subconscious|【常用】形容词：潜意识的，下意识的||【常用】名词：潜意识||副词：subconsciously 下意识地
+aurora|【常用】名词：极光||名词：（Aurora）奥罗拉（罗马神话中的曙光女神）
+foundry|【常用】名词：铸造厂||名词：芯片代工厂
+amok|【常用】副词：失控地，横冲直撞地（run amok）
+medial|【常用】形容词：中间的；（解剖）内侧的
+mutilated|【常用】形容词：残缺不全的，被严重毁损的
+sleeveless|【常用】形容词：无袖的
+ssd|【常用】名词：固态硬盘（SSD，solid-state drive）
+vengeful|【常用】形容词：报复心重的，复仇的
+coincidental|【常用】形容词：巧合的||副词：coincidentally 巧合地，碰巧
+illogical|【常用】形容词：不合逻辑的，没道理的
+tung|【常用】名词：油桐（tung oil 桐油）
+collie|【常用】名词：柯利犬，牧羊犬
+sleet|【常用】名词：雨夹雪||动词：下雨夹雪
+hiccup|【常用】名词：嗝；打嗝（have hiccups）||【常用】名词：小问题，小波折||动词：打嗝
+lard|【常用】名词：猪油||动词：使充斥，使夹杂（be larded with）
+magnum|【常用】名词：大酒瓶（约1.5升）||【常用】名词：马格南手枪；马格南子弹||名词：（magnum opus）代表作，巨著
+monogamous|【常用】形容词：一夫一妻的；只有一个伴侣的
+playback|【常用】名词：（录音、录像的）播放，回放
+connectivity|【常用】名词：连接，联网能力；连通性
+phosphorylation|【常用】名词：磷酸化（作用）
+goodnight|【常用】感叹词：晚安||名词：晚安（kiss sb goodnight）
+unharmed|【常用】形容词：未受伤的，安然无恙的
+amp|【常用】名词：扩音器，功放||【常用】动词：增强；使兴奋（amp up）||名词：安培
+fn|【常用】名词：（键盘上的）功能键（Fn）
+gong|【常用】名词：锣||名词：奖章，奖项（英式口语）
+iteration|【常用】名词：（反复修改后的）版本||【常用】名词：迭代，重复
+compendium|【常用】名词：汇编，概要（a compendium of sth）
+fishy|【常用】形容词：可疑的||【常用】形容词：鱼腥味的，像鱼的
+gaseous|【常用】形容词：气体的，气态的
+rancid|【常用】形容词：（油脂类食物）变质发臭的，哈喇的
+devious|【常用】形容词：狡诈的，不光明正大的||形容词：（路线）迂回的
+lo|【常用】感叹词：（lo and behold）瞧，你看（表示惊讶）||形容词：低的（= low，非正式拼写）
+unimpressed|【常用】形容词：不以为然的，没觉得有什么了不起的（unimpressed by/with）
+indiscriminately|【常用】副词：不加区分地，任意地
+flammable|【常用】形容词：易燃的
+undersecretary|【常用】名词：副部长，次长；政务次官
+countenance|【常用】名词：面容，面部表情||【常用】动词：赞同，容许（常用于否定）（countenance doing）
+qa|【常用】名词：质量保证（QA，quality assurance）||名词：问答（Q&A，question and answer）
+sensibly|【常用】副词：明智地，合理地
+aegis|【常用】名词：庇护，支持，主办（under the aegis of）
+ow|【常用】感叹词：哎哟（表示疼痛）
+morphology|【常用】名词：形态；（生物）形态学||名词：（语言学）词法，形态学
+foursome|【常用】名词：四人组；四人活动
+mortuary|【常用】名词：太平间，停尸房；殡仪馆||形容词：丧葬的
+wont|【常用】形容词：习惯于，惯常（be wont to do）||名词：习惯（as is sb's wont）
+scarecrow|【常用】名词：稻草人
+runny|【常用】形容词：（鼻子）流鼻涕的（runny nose）||【常用】形容词：太稀的，流质的
+heartbroken|【常用】形容词：心碎的，极度伤心的
+vindictive|【常用】形容词：报复心强的，怀恨在心的
+landfall|【常用】名词：（风暴）登陆（make landfall）||名词：（航行后）抵达陆地，望见陆地
+cfa|【常用】名词：特许金融分析师（CFA，Chartered Financial Analyst）
+unfaithful|【常用】形容词：不忠的，出轨的（unfaithful to sb）||形容词：（翻译等）不忠实的
+pox|【常用】名词：痘疹类疾病（如天花、水痘）||名词：梅毒（the pox，旧用法）
+untouchable|【常用】形容词：碰不得的，不受惩处的||形容词：无可匹敌的||名词：（旧时印度种姓制度的）贱民
+savagely|【常用】副词：凶猛地，残暴地||副词：猛烈地，尖刻地
+correspondingly|【常用】副词：相应地
+deformation|【常用】名词：变形；畸形
+resumption|【常用】名词：恢复，重新开始（resumption of talks）
+negativity|【常用】名词：消极，负面情绪
+spar|【常用】动词：（拳击等）练习对打||【常用】动词：争论，斗嘴（spar with sb）||名词：（船的）桅杆，圆材
+abrasion|【常用】名词：擦伤||名词：磨损
+tutelage|【常用】名词：指导，教导（under the tutelage of sb）||名词：监护，保护
+juggernaut|【常用】名词：不可阻挡的强大力量；庞然大物||名词：重型大卡车（英式）
+superbly|【常用】副词：极好地，出色地
+stag|【常用】名词：成年雄鹿||名词：（stag party/night）（婚前）男子单身派对||副词：（男子）不带女伴地（go stag）
+payable|【常用】形容词：应付的（payable to sb）||形容词：（支票）以……为收款人的（make a check payable to）||名词：（payables）应付款项
+alertness|【常用】名词：警觉，清醒，机敏
+confederation|【常用】名词：联盟，同盟；邦联
+priestly|【常用】形容词：神父的，祭司的，牧师的
+aggrieved|【常用】形容词：愤愤不平的，感到委屈的||形容词：权利受侵害的（the aggrieved party）
+swatch|【常用】名词：（布料、颜色等的）小样，样片||名词：一小块，一片
+crypt|【常用】名词：（教堂的）地下室，地下墓室
+convoluted|【常用】形容词：错综复杂的，费解的||形容词：盘绕的，弯曲的
+quash|【常用】动词：撤销，宣布无效（判决等）||【常用】动词：平息，制止，压制（quash rumors）
+orc|【常用】名词：兽人（奇幻作品中的怪物）
+reproach|【常用】名词：责备，指责（beyond/above reproach 无可指责）||【常用】动词：责备，责怪（reproach sb for/with sth）||名词：耻辱
+reconstructive|【常用】形容词：重建的，修复的（reconstructive surgery）
+yer|【常用】限定词：= your（方言或口语拼写）||代词：= you（方言或口语拼写）
+dictatorial|【常用】形容词：独裁的；专横的
+novella|【常用】名词：中篇小说
+pneumatic|【常用】形容词：气动的||【常用】形容词：充气的（pneumatic tire）
+brainchild|【常用】名词：脑力成果，（某人的）创意（the brainchild of sb）
+duplex|【常用】名词：双户住宅，联式房屋；复式公寓||形容词：双重的；双向的，双面的（duplex printing）
+misfit|【常用】名词：格格不入的人，不合群的人||名词：不匹配，不合身
+lotus|【常用】名词：莲花，荷花；睡莲||名词：（lotus position）莲花坐，盘腿坐姿
+derision|【常用】名词：嘲笑，嘲弄
+loader|【常用】名词：装载机；装卸工||名词：（计算机）加载程序
+genie|【常用】名词：（神灯、瓶中的）精灵，神怪
+intonation|【常用】名词：语调||名词：（音乐）音准
+femur|【常用】名词：股骨，大腿骨
+slush|【常用】名词：半融的雪，雪泥||名词：（slush fund）（用于非法目的的）秘密资金||名词：刨冰饮料
+affordability|【常用】名词：负担能力，价格可承受性
+circumcision|【常用】名词：包皮环切（术），割礼
+crock|【常用】名词：陶罐，瓦罐||【常用】名词：胡说八道，鬼话（a crock of shit）||名词：老朽的人；破旧的车（英式口语）
+facsimile|【常用】名词：摹本，复制品||名词：传真
+yummy|【常用】形容词：好吃的，美味的
+sari|【常用】名词：纱丽（印度女装）
+tertiary|【常用】形容词：第三的，第三级的||形容词：高等（教育）的（tertiary education）
+senatorial|【常用】形容词：参议院的，参议员的
+causation|【常用】名词：因果关系；起因
+plagiarism|【常用】名词：抄袭，剽窃
+prep|【常用】名词：准备（工作）||【常用】动词：（使）做准备；备（料）（prep for）||名词：（prep school）预科学校，私立中学||名词：家庭作业（英国私立学校）
+yellowish|【常用】形容词：微黄的，发黄的
+soapy|【常用】形容词：满是肥皂的，似肥皂的||形容词：肥皂剧式的
+lupus|【常用】名词：（红斑）狼疮
+restorative|【常用】形容词：有助恢复的，使人恢复精力的||形容词：修复性的（restorative justice）||名词：恢复精力的东西，补药
+pharaoh|【常用】名词：法老（古埃及国王）
+psalm|【常用】名词：（《圣经·诗篇》中的）诗篇；圣歌，赞美诗
+impressively|【常用】副词：令人印象深刻地，了不起地
+suitably|【常用】副词：适当地，合适地||副词：理所当然地（有某种感受）（suitably impressed）
+foolproof|【常用】形容词：万无一失的；极其简单、不会用错的
+flipper|【常用】名词：（海豹、海龟等的）鳍状肢||【常用】名词：（潜水）脚蹼||名词：倒卖获利者（house flipper）||名词：（弹球机的）挡板
+fallow|【常用】形容词：休耕的（lie fallow）||形容词：（时期）闲置的，无成果的
+freshen|【常用】动词：使清新，使焕然一新||【常用】动词：梳洗一番（freshen up）||动词：续（杯）||动词：（风）变强

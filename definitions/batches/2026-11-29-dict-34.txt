@@ -1,0 +1,239 @@
+# Batch 2026-11-29-dict-34: dictionary core definitions, frequency ranks (chunk dict-d-6).
+unresolved|【常用】形容词：未解决的，悬而未决的
+depot|【常用】名词：仓库，储存处||【常用】名词：公交车总站；小型火车站或汽车站||名词：车辆段，（公交、火车）停放检修基地
+gambler|【常用】名词：赌徒；敢冒大风险的人
+sect|【常用】名词：宗派，教派
+sectarian|【常用】形容词：宗派的，教派之间的（sectarian violence）||形容词：派性强的，狭隘的
+resurrection|【常用】名词：复活；（the Resurrection）耶稣复活||名词：复兴，重新启用
+brittle|【常用】形容词：硬而易碎的，脆的||形容词：脆弱的，不稳固的||形容词：（声音、态度）尖利生硬的||名词：坚果脆糖
+adept|【常用】形容词：擅长的，熟练的（adept at/in）||名词：高手，行家
+handmade|【常用】形容词：手工制作的
+torque|【常用】名词：扭矩，转矩||动词：施加扭力，扭转
+outdated|【常用】形容词：过时的，陈旧的
+coastline|【常用】名词：海岸线
+cloudy|【常用】形容词：多云的，阴天的||【常用】形容词：（液体）浑浊的||形容词：模糊不清的
+thrift|【常用】名词：节俭，节约||名词：（美）储蓄银行||动词：逛旧货店淘货
+necessitate|【常用】动词：使成为必要，需要（necessitate doing）
+installment|【常用】名词：分期付款的一期（in installments）||【常用】名词：（连载、系列作品的）一集，一部
+daycare|【常用】名词：日托，日间照料||名词：日托中心，托儿所
+subsistence|【常用】名词：勉强维持的生活，生计（subsistence farming）
+subtract|【常用】动词：减去，扣除（subtract A from B）||名词：subtraction 减法（加 -ion）
+nourish|【常用】动词：滋养，给…营养||【常用】动词：培养，助长（情感、想法等）||形容词：nourishing 有营养的（加 -ing）
+slug|【常用】名词：蛞蝓，鼻涕虫||【常用】动词：用力打，重击（slug it out 一决胜负）||名词：子弹||名词：（烈酒）一小口||名词：（投币用的）假硬币
+understandably|【常用】副词：可以理解地，情有可原地
+likeness|【常用】名词：相像，相似||名词：画像，肖像
+strategically|【常用】副词：有策略地；战略上（strategically important）
+upbringing|【常用】名词：（儿时的）教养，抚养，成长教育
+sixteenth|【常用】数词：第十六（的）||名词：十六分之一
+intolerance|【常用】名词：不宽容，偏狭||【常用】名词：（对食物、药物的）不耐受（lactose intolerance）
+drinker|【常用】名词：喝酒的人（a heavy drinker）||名词：常喝某种饮料的人（coffee drinker）
+reflex|【常用】名词：反射动作；（reflexes）反应能力||【常用】形容词：反射性的，本能的
+slowdown|【常用】名词：减速，（经济等）放缓||名词：怠工
+conglomerate|【常用】名词：大型企业集团||名词：聚合物，混合体||名词：砾岩
+rust|【常用】名词：锈，铁锈||【常用】动词：（使）生锈||名词：铁锈色，红褐色||动词：（因荒废而）退化
+cheerleader|【常用】名词：啦啦队队员||名词：积极支持者，鼓吹者
+township|【常用】名词：（美、加）镇区||名词：（南非旧时的）黑人聚居城镇||名词：小镇
+insulate|【常用】动词：使隔热，使绝缘，使隔音||【常用】动词：使隔离，使免受影响（insulate sb from）
+honorary|【常用】形容词：荣誉的，名誉的（honorary degree）||形容词：（职位）义务的，无报酬的
+disproportionate|【常用】形容词：不成比例的，过大或过小的||副词：disproportionately 不成比例地（加 -ly）
+consolation|【常用】名词：安慰，慰藉；带来安慰的人或事||名词：安慰奖（consolation prize）
+operative|【常用】名词：特工，间谍；（政党）工作人员||【常用】形容词：有效的，起作用的，运转中的||形容词：最关键的（the operative word）||形容词：手术的||名词：工人，技工
+transmitter|【常用】名词：发射机，发射器||名词：传播者，传播媒介
+bailout|【常用】名词：（对企业、国家的）财政救助，纾困||名词：跳伞逃生
+ion|【常用】名词：离子
+hacker|【常用】名词：黑客||名词：电脑高手，编程迷
+curricular|【常用】形容词：课程的
+anthology|【常用】名词：（文学作品）选集
+vacancy|【常用】名词：（职位）空缺||【常用】名词：（旅馆）空房||名词：空虚，茫然
+imprint|【常用】名词：印记，痕迹；深远影响||【常用】动词：压印；使铭刻（be imprinted on/in）||名词：出版品牌，（书上的）出版信息
+supplemental|【常用】形容词：补充的，追加的
+audition|【常用】名词：试镜，试演，试唱||【常用】动词：（让…）试镜，试演（audition for）
+receptionist|【常用】名词：接待员，前台
+addictive|【常用】形容词：使人上瘾的||形容词：令人着迷、欲罢不能的
+unbearable|【常用】形容词：难以忍受的
+notoriously|【常用】副词：（因坏处）出了名地，众所周知地
+projector|【常用】名词：投影仪，放映机
+polymer|【常用】名词：聚合物，高分子化合物
+prehistoric|【常用】形容词：史前的||形容词：老掉牙的，过时的
+eloquent|【常用】形容词：雄辩的，有口才的；文辞动人的||形容词：意味深长的，很能说明问题的||副词：eloquently 雄辩地，动人地（加 -ly）
+nicotine|【常用】名词：尼古丁
+globally|【常用】副词：在全球范围内||副词：整体上，全局地
+regiment|【常用】名词：（军队的）团||动词：严格管制||名词：一大群
+apricot|【常用】名词：杏||形容词：杏黄色的||名词：杏树；杏黄色
+quaint|【常用】形容词：古雅别致的，古色古香的||形容词：老式得有趣的
+seedling|【常用】名词：幼苗，秧苗
+nigger|【常用】名词：黑鬼（对黑人极具侮辱性的禁忌语，切勿使用）
+tofu|【常用】名词：豆腐
+thirsty|【常用】形容词：口渴的||形容词：渴望的（thirsty for）||形容词：干旱的；耗水或耗油多的
+anecdotal|【常用】形容词：轶事的，基于个人见闻的（anecdotal evidence）
+tapestry|【常用】名词：挂毯，织锦||名词：丰富交织的整体（a rich tapestry of）
+skid|【常用】动词：打滑，侧滑||【常用】名词：打滑，侧滑||名词：垫木，滑板；（直升机的）滑橇||短语：on the skids 走下坡路
+hospice|【常用】名词：临终关怀医院；临终关怀服务
+adjective|【常用】名词：形容词
+oasis|【常用】名词：（沙漠中的）绿洲||名词：宁静的地方，避风港
+brilliance|【常用】名词：非凡的才华；卓越||名词：光辉，明亮
+scarlet|【常用】形容词：鲜红的，猩红色的||【常用】名词：鲜红色，猩红色
+aquarium|【常用】名词：水族馆||【常用】名词：鱼缸，水族箱
+misfortune|【常用】名词：不幸，厄运；不幸的事
+hostess|【常用】名词：（聚会的）女主人||【常用】名词：（餐厅）女迎宾，女领位||名词：（节目）女主持人||名词：（夜总会）陪酒女郎
+abuser|【常用】名词：虐待者||【常用】名词：滥用者（drug abuser）
+inception|【常用】名词：开端，创立（since its inception）
+reverence|【常用】名词：崇敬，敬畏（reverence for）||动词：崇敬，敬畏
+winery|【常用】名词：葡萄酒厂，酒庄
+monstrous|【常用】形容词：骇人听闻的，极其恶劣的||【常用】形容词：巨大的，庞大的||形容词：怪物似的，丑陋可怕的
+obese|【常用】形容词：（病态）肥胖的
+thoughtfully|【常用】副词：若有所思地||【常用】副词：体贴地，周到地||副词：经过深思地
+lecturer|【常用】名词：（大学）讲师||名词：演讲者，讲课人
+profess|【常用】动词：自称，声称（profess to do/be）||动词：公开表明||动词：信奉（宗教）
+unintended|【常用】形容词：非故意的，意外的（unintended consequences）
+jihad|【常用】名词：（伊斯兰教的）圣战
+moratorium|【常用】名词：暂停，中止（a moratorium on）||名词：延期偿付
+estimation|【常用】名词：判断，评价，看法（in sb's estimation）||【常用】名词：估计，估算
+pharmacist|【常用】名词：药剂师
+monologue|【常用】名词：独白；独角戏；（节目开场的）单口表演||名词：滔滔不绝的长篇大论
+clement|【常用】形容词：（天气）温和的||形容词：仁慈的，宽厚的
+feud|【常用】名词：宿怨，长期不和||【常用】动词：长期争斗，结怨（feud with/over）
+convertible|【常用】名词：敞篷车||【常用】形容词：可转换的，可兑换的
+embryonic|【常用】形容词：胚胎的||形容词：萌芽期的，初期的
+audible|【常用】形容词：听得见的||副词：audibly 听得见地（e 变 y）
+behaviour|【常用】名词：行为，举止（英式拼写，美式 behavior）
+disgrace|【常用】名词：耻辱，丢脸；丢脸的人或事（a disgrace to）||【常用】动词：使蒙羞，使丢脸||名词：失宠，失势（in disgrace）
+resurgence|【常用】名词：复苏，重新兴起
+squirm|【常用】动词：（因不适、紧张）扭动身体||【常用】动词：局促不安，尴尬||名词：扭动
+grad|【常用】名词：毕业生（graduate 的口语简称）||形容词：研究生的（grad school/student）
+pixel|【常用】名词：像素
+fledgling|【常用】形容词：刚起步的，新兴的||名词：刚会飞的幼鸟||名词：新手
+brilliantly|【常用】副词：出色地，精彩地||【常用】副词：明亮地，灿烂地
+pantry|【常用】名词：食品储藏室，食品柜
+anew|【常用】副词：重新，再
+fuse|【常用】名词：保险丝||【常用】名词：导火线，引信||【常用】动词：（使）融合，结合||动词：熔接，熔化||短语：have a short fuse 脾气急躁
+fabricate|【常用】动词：捏造，编造||【常用】动词：制造，加工组装||名词：fabrication 捏造；制造（去 e 加 -ion）
+sow|【常用】动词：播种（sow-sowed-sown/sowed）||【常用】动词：散布，引起（sow confusion/doubt）||名词：母猪
+modernize|【常用】动词：（使）现代化||名词：modernization 现代化（去 e 加 -ation）
+disapproval|【常用】名词：不赞成，反对
+tendon|【常用】名词：肌腱
+avocado|【常用】名词：牛油果，鳄梨
+getaway|【常用】名词：（犯罪后的）逃跑（make a getaway）||【常用】名词：短途度假；度假地
+plaid|【常用】名词：格子图案，格子布||【常用】形容词：格子花纹的||名词：（苏格兰）格子披肩
+wrench|【常用】名词：扳手||【常用】动词：猛拧，猛拉，挣脱||【常用】动词：扭伤||名词：离别之痛；猛扭||形容词：wrenching 令人痛心的（加 -ing）
+sublime|【常用】形容词：壮丽的，崇高的，绝妙的||名词：崇高、绝妙的事物（the sublime）
+collateral|【常用】名词：抵押品，担保物||【常用】形容词：附带的（collateral damage 附带伤害）||形容词：旁系的
+stoop|【常用】动词：弯腰，俯身||【常用】动词：堕落到，自贬身份做（stoop to）||【常用】名词：门前台阶，门廊||名词：驼背
+unused|【常用】形容词：未使用的，闲置的||形容词：不习惯的（unused to）
+ecstatic|【常用】形容词：狂喜的，欣喜若狂的
+waive|【常用】动词：放弃（权利、要求）||【常用】动词：免除，不执行（费用、规定）
+paramedic|【常用】名词：急救医护人员
+thaw|【常用】动词：融化，解冻||【常用】名词：融化，解冻期||动词：（态度、关系）缓和||名词：（关系）缓和
+aye|【常用】感叹词：是，好（苏格兰等方言；水手用语 aye aye）||【常用】名词：赞成票，投赞成票者
+disintegrate|【常用】动词：碎裂，分解||【常用】动词：瓦解，崩溃||名词：disintegration 瓦解，分裂（去 e 加 -ion）
+hardy|【常用】形容词：强健的，吃苦耐劳的||【常用】形容词：（植物）耐寒的
+infiltrate|【常用】动词：潜入，（使）渗透（组织、地区）||动词：渗入||名词：infiltration 渗透，潜入（去 e 加 -ion）
+decency|【常用】名词：正派，得体，体面（have the decency to do）||名词：（decencies）礼仪，行为准则
+brandy|【常用】名词：白兰地
+forestry|【常用】名词：林业，林学
+rover|【常用】名词：（行星）探测车||名词：流浪者，漫游者
+internship|【常用】名词：实习，实习期||名词：（医生）住院实习期
+enlightened|【常用】形容词：开明的，有见识的||形容词：（宗教）开悟的
+testosterone|【常用】名词：睾酮（雄性激素）
+chatter|【常用】动词：闲聊，喋喋不休||【常用】名词：闲聊，唠叨||【常用】动词：（牙齿）打颤||动词：（鸟、猴）吱吱叫||名词：吱吱声；咔嗒声
+cub|【常用】名词：（熊、狮、狼等的）幼崽||名词：（Cub Scout）幼童军||形容词：初出茅庐的（cub reporter）
+predictive|【常用】形容词：预测性的
+interrogate|【常用】动词：审问，盘问||动词：深入质疑，审视||名词：interrogation 审问（去 e 加 -ion）
+accessibility|【常用】名词：易到达，易获得，易使用||【常用】名词：无障碍（设计）||名词：易懂
+inflammatory|【常用】形容词：煽动性的||【常用】形容词：炎症性的，发炎的
+visitation|【常用】名词：（离婚父母的）探视权||名词：视察，探访||名词：（鬼神）显灵，出现||名词：（美）葬礼前的吊唁
+hypertension|【常用】名词：高血压
+conceivable|【常用】形容词：可以想象的，可能的||副词：conceivably 可以想象地，可能（e 变 y）
+zucchini|【常用】名词：西葫芦
+entrust|【常用】动词：委托，托付（entrust sb with sth / sth to sb）
+taut|【常用】形容词：拉紧的，绷紧的||【常用】形容词：（神情）紧张的||形容词：（身体）结实的；（作品）紧凑的
+exploratory|【常用】形容词：探索性的；勘探的；探查的
+incremental|【常用】形容词：渐进的，逐步增加的||副词：incrementally 逐步地（加 -ly）
+remedial|【常用】形容词：（教育）补习的，补差的||【常用】形容词：补救的；治疗的
+detach|【常用】动词：拆下，（使）分离（detach from）||动词：使自己超脱（detach oneself from）||动词：派遣（分队）
+biopsy|【常用】名词：活检，活组织检查||动词：对…做活检
+brew|【常用】动词：酿造（啤酒）||【常用】动词：沏（茶），煮（咖啡）||【常用】动词：（坏事）酝酿，即将来临||【常用】名词：啤酒；沏好的茶或咖啡||名词：混合物
+sacrament|【常用】名词：（基督教）圣礼，圣事||名词：（the Sacrament）圣餐
+gymnastics|【常用】名词：体操||名词：（复杂灵巧的）技巧（mental gymnastics）
+reorganization|【常用】名词：重组，改组，整顿
+clientele|【常用】名词：（总称）顾客，客户群
+endowment|【常用】名词：捐赠基金，捐款||【常用】名词：天赋，才能
+biomass|【常用】名词：生物量||【常用】名词：（作燃料的）生物质
+zipper|【常用】名词：拉链||动词：拉上拉链
+adrenaline|【常用】名词：肾上腺素
+mediocre|【常用】形容词：平庸的，中等偏下的
+stat|【常用】名词：统计数据（statistic 的口语简称，常用复数）||副词：立即，马上（医护用语）
+heartland|【常用】名词：中心地带，腹地||名词：（政党等的）大本营
+narrate|【常用】动词：叙述，讲述||【常用】动词：为…作旁白、解说||名词：narration 叙述，旁白（去 e 加 -ion）
+snore|【常用】动词：打鼾||【常用】名词：鼾声
+beacon|【常用】名词：灯塔，信号灯，烽火||【常用】名词：（希望等的）象征，指引（a beacon of hope）||名词：无线电信标
+speck|【常用】名词：小点，斑点，微粒；一点点
+zinc|【常用】名词：锌
+tattered|【常用】形容词：破烂的，破碎的；衣衫褴褛的
+cellphone|【常用】名词：手机
+rendition|【常用】名词：（作品的）演奏，演唱，演绎||名词：（未经法律程序的）移交，引渡||名词：译文
+saloon|【常用】名词：（美国西部旧时的）酒馆||【常用】名词：（英）轿车||名词：（船上的）大厅
+pleasantly|【常用】副词：令人愉快地（pleasantly surprised）||【常用】副词：和蔼地，友好地
+delta|【常用】名词：三角洲||【常用】名词：希腊字母 Δ/δ||名词：变化量，差值
+preseason|【常用】名词：季前赛期，赛季前||形容词：赛季前的
+unanimously|【常用】副词：全体一致地，一致同意地
+curfew|【常用】名词：宵禁||【常用】名词：（家长规定的）回家时限
+gritty|【常用】形容词：真实不加美化的（gritty realism）||【常用】形容词：坚毅的，顽强的||形容词：含沙砾的，沙砾般的
+extraction|【常用】名词：提取，开采，拔出||名词：血统，出身（of Chinese extraction）||名词：（人员）撤离
+courtship|【常用】名词：求爱，恋爱期||名词：（动物）求偶||名词：拉拢，争取
+victimization|【常用】名词：受害；迫害，欺凌
+yen|【常用】名词：日元||名词：渴望（a yen for/to do）
+rift|【常用】名词：裂痕，不和||【常用】名词：裂缝；断裂（rift valley 裂谷）||动词：裂开
+orgasm|【常用】名词：性高潮
+takeoff|【常用】名词：起飞；起跳||名词：（经济等的）腾飞||名词：滑稽模仿
+gracefully|【常用】副词：优雅地，优美地||副词：体面地，得体地
+admirable|【常用】形容词：令人钦佩的，值得赞赏的||副词：admirably 令人钦佩地，极好地（e 变 y）
+encyclopedia|【常用】名词：百科全书
+remorse|【常用】名词：懊悔，自责
+shortfall|【常用】名词：不足，差额，缺口
+cubicle|【常用】名词：（办公室）隔间，小隔间||名词：（公厕、更衣室的）隔间
+progressively|【常用】副词：逐渐地，日益
+principally|【常用】副词：主要地
+beforehand|【常用】副词：事先，预先
+undecided|【常用】形容词：未拿定主意的（undecided about）||【常用】形容词：未定的，未决的
+margarine|【常用】名词：人造黄油
+lookout|【常用】名词：警戒，留意（be on the lookout for）||【常用】名词：瞭望台，观景点||【常用】名词：放哨的人，望风者||名词：（英）自己的事（that's your lookout）
+scroll|【常用】动词：滚动（屏幕）（scroll down）||【常用】名词：卷轴，纸卷||名词：涡卷形装饰||名词：（屏幕）滚动
+objectivity|【常用】名词：客观，客观性
+neural|【常用】形容词：神经的（neural network 神经网络）
+dues|【常用】名词：会费，应缴款||短语：pay one's dues 付出努力、熬资历
+alternatively|【常用】副词：或者，要不然
+makeover|【常用】名词：形象改造，美容；翻新
+behold|【常用】动词：看，看到（behold-beheld-beheld）||名词：beholder 观看者（加 -er）
+pew|【常用】名词：（教堂的）长椅||感叹词：（表示难闻）呸，真臭
+wring|【常用】动词：拧干，绞（wring-wrung-wrung；wring out）||【常用】动词：费力得到，榨取（wring sth from/out of sb）||动词：扭绞（wring one's hands 搓手；wring sb's neck）
+tedious|【常用】形容词：冗长乏味的，令人厌烦的
+nostalgic|【常用】形容词：怀旧的，念旧的（nostalgic for）
+turbulence|【常用】名词：（飞行中的）气流颠簸；湍流||【常用】名词：动荡，骚乱
+differentiation|【常用】名词：区分，区别；差异化||名词：（细胞等的）分化||名词：（数学）微分
+xi|【常用】名词：希腊字母 Ξ/ξ||名词：（罗马数字）十一；（XI，板球、足球）十一人队
+parody|【常用】名词：戏仿作品，滑稽模仿||【常用】动词：滑稽地模仿||名词：拙劣的模仿，丑化
+caste|【常用】名词：（印度的）种姓（制度）||名词：社会等级，阶层
+humanities|【常用】名词：人文学科（the humanities）
+relentlessly|【常用】副词：不断地，不懈地；无情地
+neutralize|【常用】动词：使无效，抵消||【常用】动词：（化学）中和||动词：使中立；（委婉）消灭
+proportional|【常用】形容词：成比例的，相称的（proportional to）
+rebate|【常用】名词：（部分）退款，返还||动词：返还（部分款项）
+pedestal|【常用】名词：底座，基座||短语：put sb on a pedestal 把某人捧上神坛
+biographer|【常用】名词：传记作者
+abdominal|【常用】形容词：腹部的||名词：（abdominals）腹肌
+diarrhea|【常用】名词：腹泻
+spew|【常用】动词：（使）喷出，涌出||动词：大放（厥词）||动词：呕吐
+omission|【常用】名词：省略，遗漏；遗漏的内容||名词：（法律）不作为
+annoyance|【常用】名词：恼怒，烦恼||【常用】名词：烦人的事
+paranoia|【常用】名词：多疑，疑神疑鬼||【常用】名词：偏执狂，妄想症
+emeritus|【常用】形容词：荣休的，退休后保留头衔的（professor emeritus）
+reptile|【常用】名词：爬行动物||名词：卑鄙的人
+foreclosure|【常用】名词：（银行）取消抵押品赎回权，止赎
+insecure|【常用】形容词：缺乏自信的，没有安全感的||【常用】形容词：不稳固的，不安全的，无保障的
+majestic|【常用】形容词：雄伟的，壮丽的，庄严的||副词：majestically 雄伟地，庄严地（加 -ally）
+hippy|【常用】名词：嬉皮士（同 hippie）||形容词：臀部大的
+mathematician|【常用】名词：数学家
+surreal|【常用】形容词：超现实的，离奇如梦的
+cleanse|【常用】动词：清洁（皮肤、伤口）||【常用】动词：净化，清除（cleanse sb of）||名词：（排毒）净化饮食||名词：cleanser 清洁剂，洁面乳（加 -r）
+relocation|【常用】名词：搬迁，迁移，重新安置

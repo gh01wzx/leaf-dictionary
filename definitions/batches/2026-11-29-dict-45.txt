@@ -1,0 +1,250 @@
+# Batch 2026-11-29-dict-45: dictionary core definitions, frequency ranks (chunk dict-d-17).
+nexus|【常用】名词：联系，关联（nexus between A and B）||名词：中心，枢纽
+ghastly|【常用】形容词：恐怖的，骇人的||【常用】形容词：糟透的，极差的||形容词：（脸色）惨白的，难看的
+incredulous|【常用】形容词：不敢相信的，表示怀疑的
+cranky|【常用】形容词：烦躁的，脾气坏的||形容词：古怪的||形容词：（机器）运转不良的
+linguist|【常用】名词：语言学家||名词：通晓数门语言的人
+overdo|【常用】动词：做得过头，过度使用（overdid-overdone；overdo it 过于劳累）||动词：把（食物）煮过头
+commune|【常用】名词：公社，群居团体||【常用】动词：（与自然等）心灵交流（commune with）||名词：（法国等的）市镇
+diligent|【常用】形容词：勤奋的，尽职的||副词：diligently 勤奋地（加 -ly）
+taxonomy|【常用】名词：分类学；分类体系
+sawdust|【常用】名词：锯末，木屑
+jasmine|【常用】名词：茉莉，茉莉花
+unfounded|【常用】形容词：没有根据的，毫无事实依据的
+apostle|【常用】名词：（耶稣的）使徒||名词：倡导者，鼓吹者（apostle of）
+northward|【常用】副词：向北||【常用】形容词：向北的
+snapper|【常用】名词：鲷鱼，笛鲷||名词：（橄榄球）发球中锋||名词：鳄龟，咬龟||名词：（英）摄影师
+compositional|【常用】形容词：构成的，组成上的||【常用】形容词：构图的；作曲的；写作的
+domino|【常用】名词：多米诺骨牌（复数 dominoes）||【常用】名词：连锁反应中的一环（domino effect 多米诺效应）
+goddamned|【常用】形容词：该死的，讨厌的（粗俗）||副词：非常，极其（粗俗）
+boar|【常用】名词：野猪（wild boar）||名词：公猪
+baritone|【常用】名词：男中音；男中音歌手||形容词：男中音的
+toothpaste|【常用】名词：牙膏
+disconcerting|【常用】形容词：令人不安的，使人困窘的
+carcinoma|【常用】名词：癌，上皮癌
+agile|【常用】形容词：（动作）敏捷的，灵活的||【常用】形容词：（头脑）机敏的||形容词：（软件开发、管理）敏捷式的
+transcription|【常用】名词：（录音等的）文字转写，抄录；誊本||名词：（生物）转录||名词：（音乐）改编，记谱
+prank|【常用】名词：恶作剧（play a prank on sb）||动词：对…恶作剧，捉弄
+pail|【常用】名词：提桶，桶；一桶的量
+sustenance|【常用】名词：食物，营养||【常用】名词：维持，支撑（生活或精神）
+indebted|【常用】形容词：感激的，受惠的（be indebted to sb for sth）||【常用】形容词：负债的
+psychoanalysis|【常用】名词：精神分析（学），精神分析疗法
+instantaneous|【常用】形容词：瞬间的，即刻发生的||副词：instantaneously 瞬间地（加 -ly）
+hapless|【常用】形容词：倒霉的，不幸的||形容词：无能的，窝囊的
+compensatory|【常用】形容词：补偿性的，赔偿的||形容词：弥补性的，代偿的
+caviar|【常用】名词：鱼子酱
+amplitude|【常用】名词：振幅||名词：广阔，幅度大
+unlawful|【常用】形容词：非法的，违法的||副词：unlawfully 非法地（加 -ly）
+unqualified|【常用】形容词：不合格的，没有资格的||【常用】形容词：完全的，无条件的（an unqualified success）
+wayward|【常用】形容词：任性的，难管教的||形容词：偏离方向的，打偏的
+retro|【常用】形容词：复古的，怀旧风格的||名词：复古风格
+chirp|【常用】动词：（鸟、虫）啾啾叫，唧唧叫||【常用】名词：啾啾声，唧唧声||动词：欢快地说
+entrepreneurship|【常用】名词：创业；企业家精神
+blob|【常用】名词：一团，一滴（黏稠物）||【常用】名词：模糊不清的一团
+nameless|【常用】形容词：无名的，没有名字的||【常用】形容词：不具名的，匿名的||形容词：难以名状的
+prune|【常用】动词：修剪（树木）||【常用】动词：删减，削减||【常用】名词：西梅干，梅干
+pandemic|【常用】名词：（疾病的）大流行||形容词：大流行的，普遍蔓延的
+vertigo|【常用】名词：眩晕；恐高性头晕
+elasticity|【常用】名词：弹性||【常用】名词：灵活性，伸缩性||名词：（经济）弹性（price elasticity）
+symptomatic|【常用】形容词：作为症状的，有…征兆的（symptomatic of）||【常用】形容词：有症状的
+eastward|【常用】副词：向东||【常用】形容词：向东的
+springtime|【常用】名词：春季，春天
+anemia|【常用】名词：贫血（症）
+surveyor|【常用】名词：测量员，勘测员||【常用】名词：（英）房屋鉴定人||名词：检查员
+loin|【常用】名词：腰肉，里脊||【常用】名词：（复数）腰部，下身
+prodigy|【常用】名词：神童，天才（child prodigy）||名词：奇才；奇迹
+enigma|【常用】名词：谜，费解的人或事物
+cessation|【常用】名词：停止，中止
+cocoon|【常用】名词：茧||【常用】动词：（像茧一样）包裹，保护||名词：保护层，舒适的小天地
+outpouring|【常用】名词：（感情的）迸发，流露（outpouring of grief）||名词：涌出，大量涌现
+boardroom|【常用】名词：董事会会议室；公司决策层
+firepower|【常用】名词：火力||名词：（财力、智力等的）实力
+rosary|【常用】名词：（天主教的）念珠||名词：玫瑰经
+resentful|【常用】形容词：怨恨的，愤愤不平的（resentful of/at）
+derby|【常用】名词：德比赛马，大赛马||【常用】名词：同城德比，同地区球队比赛||【常用】名词：（人人可参加的）比赛||名词：（美）圆顶礼帽
+stylized|【常用】形容词：风格化的，程式化的
+democratically|【常用】副词：民主地，以民主方式
+embroidery|【常用】名词：刺绣；刺绣品||名词：（故事的）添油加醋
+terminally|【常用】副词：（疾病）晚期地，致死地（terminally ill）||副词：（非正式）极其，无可救药地
+outfield|【常用】名词：（棒球、板球）外场；外场手
+lunatic|【常用】名词：疯子，狂人||【常用】形容词：疯狂的，愚蠢至极的（lunatic fringe 极端分子）
+irritable|【常用】形容词：易怒的，烦躁的||形容词：（器官等）过敏的（irritable bowel syndrome）
+duly|【常用】副词：适当地，按规定地（duly noted）||【常用】副词：如期地，果然
+allotment|【常用】名词：分配；分配的份额||名词：（英）租用的小块菜地
+fang|【常用】名词：尖牙，犬牙；（蛇的）毒牙
+biosphere|【常用】名词：生物圈
+phosphorus|【常用】名词：磷
+searing|【常用】形容词：灼热的；灼痛的||【常用】形容词：猛烈的，尖锐的（searing criticism）
+diaphragm|【常用】名词：横膈膜||名词：振动膜，隔膜||名词：（避孕）子宫帽||名词：（相机）光圈
+overreact|【常用】动词：反应过度（overreact to）
+conspicuously|【常用】副词：显眼地，明显地（conspicuously absent）
+superstitious|【常用】形容词：迷信的
+mystic|【常用】名词：神秘主义者||【常用】形容词：神秘的；神秘主义的
+detriment|【常用】名词：损害，不利（to the detriment of）
+mountainside|【常用】名词：山坡，山腰
+vertebra|【常用】名词：椎骨，脊椎骨（复数 vertebrae）
+renter|【常用】名词：租户，租用者
+pallet|【常用】名词：（货物）托盘，货板||名词：草垫，简陋的床铺
+heartbreak|【常用】名词：心碎，极度伤心
+cleverly|【常用】副词：聪明地；巧妙地
+biochemical|【常用】形容词：生物化学的||名词：生化物质
+gator|【常用】名词：短吻鳄（alligator 的非正式说法）
+exposition|【常用】名词：阐述，详细说明||【常用】名词：博览会，展览会||名词：（故事的）背景交代；（音乐）呈示部
+credence|【常用】名词：可信，相信（give/lend credence to）
+quarantine|【常用】名词：（防疫）隔离；隔离期（in quarantine）||【常用】动词：对…隔离
+playfully|【常用】副词：顽皮地，开玩笑地
+uninterrupted|【常用】形容词：不间断的，连续的||形容词：（视野）无遮挡的
+practicality|【常用】名词：实用性，可行性||【常用】名词：（复数）实际问题，具体事宜
+raven|【常用】名词：渡鸦||形容词：（头发）乌黑发亮的
+diabetic|【常用】形容词：糖尿病的；患糖尿病的||【常用】名词：糖尿病患者||形容词：适合糖尿病患者的
+gradient|【常用】名词：坡度，斜坡||【常用】名词：梯度，变化率||名词：（颜色）渐变
+nimble|【常用】形容词：（动作）灵活的，敏捷的||【常用】形容词：（头脑）机敏的
+acidic|【常用】形容词：酸性的；酸的
+diminutive|【常用】形容词：矮小的，极小的||名词：小称，昵称（如 Johnny 之于 John）
+monograph|【常用】名词：专著，专题论文
+sporty|【常用】形容词：爱好运动的，擅长运动的||【常用】形容词：（衣服）运动风格的||【常用】形容词：（汽车）有跑车感的
+sculptural|【常用】形容词：雕塑的；像雕塑的
+spank|【常用】动词：打（屁股）||名词：（打屁股的）一巴掌||动词：（非正式）轻松击败
+nerd|【常用】名词：书呆子，不善社交的人||【常用】名词：（某领域的）发烧友，迷（computer nerd）
+infrequently|【常用】副词：不经常地，很少（not infrequently 时常）
+contractual|【常用】形容词：合同的，契约规定的
+overload|【常用】名词：超负荷，过量（information overload）||【常用】动词：使超载，使负担过重||动词：使（电路）过载
+maiden|【常用】名词：少女，未婚女子（旧）||【常用】形容词：首次的（maiden voyage）||【常用】形容词：（姓）娘家的（maiden name）
+ecclesiastical|【常用】形容词：教会的，神职的
+stutter|【常用】动词：口吃，结结巴巴地说||【常用】名词：口吃||动词：（机器等）断断续续地运转
+idealized|【常用】形容词：理想化的
+rectify|【常用】动词：纠正，改正，矫正
+multiplicity|【常用】名词：多样性，众多（a multiplicity of）
+pussy|【常用】名词：猫咪||【常用】名词：女性阴部（粗俗）||【常用】名词：胆小鬼，懦夫（粗俗、冒犯）
+monolithic|【常用】形容词：庞大而单一的，铁板一块的||【常用】形容词：整块巨石的，庞然的
+payload|【常用】名词：有效载荷，（飞机、火箭的）装载量||【常用】名词：（炸弹、导弹的）载弹量，弹头||名词：（计算机）有效载荷；恶意代码
+crusader|【常用】名词：（为某事业）奋斗者，改革斗士||【常用】名词：十字军战士
+bushel|【常用】名词：蒲式耳（谷物容量单位，约 35 升）||名词：大量（bushels of）
+affectionately|【常用】副词：深情地，亲切地（affectionately known as 昵称为）
+husky|【常用】形容词：（嗓音）沙哑的||【常用】形容词：壮实的，魁梧的||【常用】名词：哈士奇，雪橇犬
+heresy|【常用】名词：（宗教）异端||【常用】名词：离经叛道的观点
+tenement|【常用】名词：（城市贫民区的）廉租公寓楼
+undeveloped|【常用】形容词：（土地、资源）未开发的||【常用】形容词：不发达的；发育不全的
+detract|【常用】动词：减损，贬低（detract from）
+midterm|【常用】形容词：期中的；（任期）中期的||【常用】名词：期中考试||【常用】名词：（美国）中期选举
+caramel|【常用】名词：焦糖；焦糖糖果||形容词：焦糖色的
+denominator|【常用】名词：分母||【常用】名词：共同点（common denominator）；最低水准（lowest common denominator）
+oscillation|【常用】名词：摆动，振荡||名词：（情绪、看法等的）波动，摇摆
+bandwagon|【常用】名词：潮流，风头（jump on the bandwagon 赶潮流）||名词：（游行的）乐队花车
+ovarian|【常用】形容词：卵巢的
+predisposition|【常用】名词：倾向；易患病的体质（predisposition to）
+sparsely|【常用】副词：稀疏地，稀少地（sparsely populated 人口稀少的）
+pleasurable|【常用】形容词：令人愉快的
+conundrum|【常用】名词：难题，两难问题||名词：谜语
+foresight|【常用】名词：远见，先见之明
+leakage|【常用】名词：泄漏，渗漏；泄漏量||名词：（信息、资金等的）外泄，流失
+fatally|【常用】副词：致命地（fatally wounded）||副词：毁灭性地，无可挽回地（fatally flawed）
+footwear|【常用】名词：鞋类（总称）
+shaggy|【常用】形容词：（毛发）蓬乱的，又长又密的||形容词：毛茸茸的，粗毛的
+dunk|【常用】动词：蘸，浸（dunk sth in）||【常用】动词：扣篮||【常用】名词：扣篮||动词：把（人）按入水中||动词：（网上）嘲讽（dunk on sb）
+pedigree|【常用】名词：（动物的）纯种血统，血统证书||【常用】名词：家世，背景，资历||形容词：纯种的
+snip|【常用】动词：（快速）剪，剪断||【常用】名词：剪；剪的动作||名词：（英）便宜货||名词：剪下的小片
+inaction|【常用】名词：不采取行动，无所作为
+tacky|【常用】形容词：俗气的，廉价的||【常用】形容词：没品味的，不得体的||形容词：发黏的，未干透的
+pang|【常用】名词：（情感上的）一阵剧痛（pang of guilt）||【常用】名词：一阵疼痛（hunger pangs）
+til|【常用】介词：直到（until 的非正式写法，也作 'til）||连词：直到…时（同 until）
+truthfully|【常用】副词：诚实地，如实地||副词：说实话
+frosty|【常用】形容词：严寒的；结霜的||【常用】形容词：冷淡的，不友好的
+inversion|【常用】名词：倒置，颠倒||名词：（语法）倒装||名词：（气象）逆温
+saline|【常用】形容词：含盐的，咸的||【常用】名词：生理盐水
+iconography|【常用】名词：图像体系，象征性图像||名词：图像学，圣像研究
+grocer|【常用】名词：食品杂货商（the grocer's 杂货店）
+philanthropist|【常用】名词：慈善家
+externally|【常用】副词：在外部，从外部
+shimmer|【常用】动词：闪烁微光，闪闪发光||【常用】名词：微光，闪光
+refreshment|【常用】名词：（复数）茶点，点心饮料||【常用】名词：饮食，饮料||名词：恢复精力，提神
+seniority|【常用】名词：资历，工龄；年长，级别高
+stubble|【常用】名词：胡茬||【常用】名词：（收割后的）庄稼茬
+vortex|【常用】名词：漩涡，旋风，涡流（复数 vortices/vortexes）||名词：（局势、情感的）漩涡
+mayoral|【常用】形容词：市长的
+concoction|【常用】名词：调制品，混合物||名词：编造的故事
+husk|【常用】名词：（谷物、种子的）外壳，外皮||名词：空壳，徒有其表的人或物||动词：剥去…的外壳
+cordial|【常用】形容词：热情友好的，诚挚的||名词：（英）浓缩果汁饮料||名词：（美）甜酒||副词：cordially 热诚地（加 -ly）
+shorthand|【常用】名词：速记（法）||【常用】名词：简略的表达，简称（shorthand for）
+leach|【常用】动词：（被水）滤出，渗出，流失（leach into/from）||动词：（水）把…滤出，使溶出
+sultan|【常用】名词：苏丹（某些伊斯兰国家的君主）
+crispy|【常用】形容词：酥脆的，松脆的
+insecticide|【常用】名词：杀虫剂
+integrative|【常用】形容词：整合的，综合的
+shaker|【常用】名词：（撒调料的）瓶子（salt shaker）；（鸡尾酒）摇酒壶||【常用】名词：有影响力的人（mover and shaker）||名词：沙锤||名词：（大写）震教徒
+peck|【常用】动词：（鸟）啄，啄食||【常用】名词：轻吻（a peck on the cheek）||动词：匆匆轻吻||名词：啄；啄痕||名词：配克（容量单位，1/4 蒲式耳）
+microcosm|【常用】名词：缩影，微观世界（microcosm of）
+quadruple|【常用】动词：（使）增至四倍||【常用】形容词：四倍的；四重的||名词：四倍
+nutty|【常用】形容词：有坚果味的，含坚果的||【常用】形容词：疯疯癫癫的，古怪的
+balm|【常用】名词：护肤膏，镇痛膏（lip balm 润唇膏）||【常用】名词：慰藉，安慰物
+dominion|【常用】名词：统治权，支配权（dominion over）||名词：领土，版图||名词：（旧时英联邦的）自治领
+instinctive|【常用】形容词：本能的，直觉的||副词：instinctively 本能地（加 -ly）
+chauffeur|【常用】名词：（私人）司机||动词：为…开车，开车接送
+venezuelan|【常用】形容词：委内瑞拉的；委内瑞拉人的||名词：委内瑞拉人
+painstaking|【常用】形容词：十分仔细的，煞费苦心的||副词：painstakingly 煞费苦心地（加 -ly）
+scribe|【常用】名词：（古时的）抄写员，文士||名词：（戏谑）作家，记者||动词：刻划，刻写
+jukebox|【常用】名词：（投币式）自动点唱机
+causality|【常用】名词：因果关系
+metamorphosis|【常用】名词：彻底转变，蜕变（复数 metamorphoses）||【常用】名词：（昆虫等的）变态发育
+parenthood|【常用】名词：为人父母（的身份）
+tad|【常用】名词：一点儿，少许（a tad）
+federalist|【常用】名词：联邦制拥护者；（美国历史上的）联邦党人||形容词：联邦制的，主张联邦制的
+flooring|【常用】名词：地板材料；地面
+neurotic|【常用】形容词：神经质的，过分焦虑的||名词：神经质的人，神经症患者||形容词：神经症的
+backlog|【常用】名词：积压的工作，积压的订单（backlog of）
+splatter|【常用】动词：（液体）飞溅，溅洒||【常用】名词：飞溅的污迹
+grandpa|【常用】名词：爷爷；外公
+brawl|【常用】名词：斗殴，打群架||【常用】动词：打架，斗殴
+complacent|【常用】形容词：自满的，安于现状的（complacent about）
+cryptic|【常用】形容词：隐晦的，令人费解的
+unskilled|【常用】形容词：无专门技能的||【常用】形容词：不需要技能的（unskilled labor）
+dung|【常用】名词：（牛马等的）粪便，粪肥
+somatic|【常用】形容词：身体的，躯体的
+smite|【常用】动词：（旧）重击，打；惩罚（smote-smitten）||动词：使迷恋（be smitten with/by）
+obedient|【常用】形容词：听话的，服从的（obedient to）||副词：obediently 顺从地（加 -ly）
+parched|【常用】形容词：干透的，干涸的||【常用】形容词：非常口渴的；干裂的
+cam|【常用】名词：摄像头，摄像机（camera 的简称）||名词：凸轮
+hospitable|【常用】形容词：好客的，热情款待的||【常用】形容词：（环境）适宜的（hospitable to）
+woody|【常用】形容词：木质的，像木头的||【常用】形容词：树木茂密的
+hateful|【常用】形容词：充满仇恨的||【常用】形容词：可恨的，讨厌的
+harmonic|【常用】形容词：和声的；和谐的||名词：泛音；谐波
+raider|【常用】名词：袭击者，劫掠者||名词：（企业的）恶意收购者（corporate raider）
+oar|【常用】名词：桨，船桨
+choreography|【常用】名词：编舞，舞蹈设计||名词：精心安排
+irrespective|【常用】副词：不考虑，不管，不论（irrespective of）
+anonymously|【常用】副词：匿名地
+infield|【常用】名词：（棒球）内场；内场手||名词：跑道内侧场地
+centrally|【常用】副词：在中心，位于中央（centrally located）||【常用】副词：集中地，由中央（控制、规划）
+sportsman|【常用】名词：运动员，爱好户外运动的人（复数 sportsmen）||名词：有体育精神的人
+hare|【常用】名词：野兔||动词：（英）飞跑
+subterranean|【常用】形容词：地下的||形容词：隐秘的
+adrift|【常用】形容词：漂流的，漂浮的||【常用】形容词：漫无目的的，无依无靠的||形容词：（比分等）落后的；出问题的
+virulent|【常用】形容词：致命的，毒性强的||【常用】形容词：恶毒的，充满敌意的
+yup|【常用】感叹词：是，对（yes 的非正式说法）
+brood|【常用】动词：忧思，闷闷不乐地想（brood over/on/about）||【常用】名词：一窝（幼鸟）；一大家孩子||动词：孵蛋
+mozzarella|【常用】名词：马苏里拉奶酪
+fatherhood|【常用】名词：为人父，父亲身份
+characteristically|【常用】副词：典型地，一如既往地
+forsake|【常用】动词：抛弃，离弃；放弃（forsook-forsaken）
+readership|【常用】名词：读者群，读者人数
+lawful|【常用】形容词：合法的，法律许可的||副词：lawfully 合法地（加 -ly）
+undisclosed|【常用】形容词：未公开的，未透露的
+groundbreaking|【常用】形容词：开创性的，突破性的||名词：破土动工，奠基（仪式）
+playmate|【常用】名词：玩伴
+dew|【常用】名词：露水
+unorthodox|【常用】形容词：非正统的，不合惯例的
+logistic|【常用】形容词：后勤的，物流的（同 logistical）||形容词：（数学、统计）逻辑斯蒂的（logistic regression）
+passer|【常用】名词：传球者，传球手||名词：过路人（通常作 passer-by）
+displeasure|【常用】名词：不满，不悦，生气
+contraption|【常用】名词：古怪的装置，奇特的机械
+swat|【常用】动词：用力拍打（swat a fly）||【常用】名词：（大写 SWAT）特警队||名词：拍打，重击
+unwise|【常用】形容词：不明智的，愚蠢的||副词：unwisely 不明智地（加 -ly）
+snout|【常用】名词：（猪、狗等的）口鼻部||名词：（戏谑）人的鼻子
+invalidate|【常用】动词：使（合同、选票等）无效，作废||【常用】动词：证明…错误，推翻（论点）||动词：否定（他人的感受）
+unforeseen|【常用】形容词：未预料到的，意外的（unforeseen circumstances）
+cuddle|【常用】动词：搂抱，依偎（cuddle up to）||【常用】名词：搂抱，拥抱
+nationalistic|【常用】形容词：民族主义的，国家主义的
+adequacy|【常用】名词：足够，充分；适当
+nomad|【常用】名词：游牧民||名词：居无定所的人，漂泊者
+zap|【常用】动词：（用电、激光等）击中，消灭||【常用】动词：用微波炉加热||动词：（用遥控器）快速换台||名词：电击，一击
+palatable|【常用】形容词：可口的，味道不错的||【常用】形容词：可接受的，合意的（palatable to）
