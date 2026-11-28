@@ -10,6 +10,8 @@ format described in definitions/README.md; this tool checks and applies them.
     python scripts/definitions.py apply FILE [--force]     # back up, write to the collection, update the ledger
     python scripts/definitions.py forms                    # inflected / derived words that could become base forms
     python scripts/definitions.py convert definitions/base-forms.json   # replace them in the collection
+    python scripts/definitions.py words --count 1000       # common dictionary words not curated yet -> inbox chunks
+    python scripts/definitions.py audit FILE               # 【常用】 lines that match no dictionary sense
 
 All commands that read the collection accept --data-dir (default: user_data).
 """
@@ -25,6 +27,7 @@ import sys
 ROOT = Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(ROOT))
 import app  # noqa: E402
+from learner_dictionary import POS as LEARNER_POS  # noqa: E402
 
 DEFS = ROOT / 'definitions'
 LEDGER = DEFS / 'core.json'
@@ -153,6 +156,95 @@ def cmd_pending(args):
     print(f'{len(pending)} 个词待整理，已写入 {out}')
 
 
+CHUNK_HEADER = '''# 词典核心释义：第 {part} 块，{count} 个词（按词频排序，越靠前越常用）。
+# 在每个“词|”后面写释义，规则见 definitions/README.md 的“释义写法”，要点：
+# - 一行一个意思：【常用】词性：释义；行之间用 || 分开。词性只用：名词 动词 形容词 副词 介词 连词 感叹词 代词 短语 限定词 数词 前缀 后缀
+# - 最常用的意思写第一行并标【常用】；其他也常用的也标【常用】；不常用的放后面不标。所有【常用】行在前。
+# - 简洁准确，每行一般 25 字以内（上限 70）；1–4 行为宜（上限 6）。生僻、专业、过时的义项不写。
+# - 关键搭配放括号：（prompt sb to do）（on the verge of）。不规则动词在最常用那行注明变化：（go-went-gone）。
+# - 意思没变的派生词在原形下加一行：副词：quickly 快地（加 -ly）。
+# - “# ”行只是参考：词典义项（词性:短释义）可能有窄义、错误，甚至缺了最基本的意思（如 the 的冠词用法），以你对英语的了解为准；
+#   ECDICT 释义也只作参考。中文自己组织，不确定的意思宁可不写。
+# 示例：
+# prompt|【常用】动词：促使，导致（prompt sb to do）||【常用】形容词：迅速的，及时的||【常用】名词：提示；（AI）提示词||动词：提示，提词
+'''
+POS_SHORT = {'noun':'名', 'verb':'动', 'adj':'形', 'adv':'副', 'conj':'连', 'prep':'介', 'pron':'代', 'det':'限',
+    'intj':'叹', 'phrase':'短', 'num':'数', 'prefix':'前缀', 'suffix':'后缀'}
+
+
+def dictionary_candidates(max_rank):
+    """Common dictionary lemmas without a curated definition, most frequent first.
+
+    Skips inflections (ECDICT exchange 0:) and words without a learner entry or with
+    only proper-name senses. Derived words (really, development) are common words in
+    their own right here and get their own definition."""
+    ledger = load_ledger()
+    db = app.lexicon()
+    rows = db.execute('SELECT word, exchange, translation, rank FROM words WHERE rank<=? ORDER BY rank, word', (max_rank,)).fetchall()
+    picked, skipped = [], {'no-entry':[], 'names':[]}
+    for word, exchange, translation, rank in rows:
+        if word in ledger or word != word.lower() or not re.fullmatch(r"[a-z][a-z'-]*[a-z]|[a-z]", word):
+            continue
+        lemma = next((g[2:] for g in (exchange or '').split('/') if g.startswith('0:')), '')
+        if lemma and lemma.lower() != word:
+            continue
+        doc = app.learner_entry(word)
+        if not doc or doc['word'] != word:
+            skipped['no-entry'].append(word)
+            continue
+        senses = [s for s in doc['senses'] if s['pos'] != 'name' and not s.get('proper')]
+        main = [s for s in senses if s['section'] == 'main'] or senses
+        if not main:
+            skipped['names'].append(word)
+            continue
+        picked.append((word, rank, main, ' '.join((translation or '').replace('\\n', ' ').split())))
+    return picked, skipped
+
+
+def cmd_words(args):
+    picked, skipped = dictionary_candidates(args.max_rank)
+    print(f'词频前 {args.max_rank}：待整理 {len(picked)}；跳过 '
+          f'主词典无词条 {len(skipped["no-entry"])}，只有专名义项 {len(skipped["names"])}')
+    chosen = picked[:args.count]
+    if not chosen:
+        return
+    INBOX.mkdir(parents=True, exist_ok=True)
+    parts = [chosen[i:i + args.chunk] for i in range(0, len(chosen), args.chunk)]
+    for number, part in enumerate(parts, 1):
+        lines = [CHUNK_HEADER.format(part=number, count=len(part))]
+        for word, rank, main, translation in part:
+            senses, seen = [], set()
+            for s in sorted(main, key=lambda s: s['priority'] != 'core')[:8]:
+                key = (s['pos'], s['gloss'])
+                if s['gloss'] and key not in seen:
+                    seen.add(key)
+                    senses.append(POS_SHORT.get(s['pos'], s['pos']) + ':' + s['gloss'])
+            lines.append(f"# {word} | 词典：{'；'.join(senses)[:160]} | ECDICT：{translation[:90]}")
+            lines.append(f'{word}|')
+        out = INBOX / f'{args.name}-{number}.txt'
+        out.write_text('\n'.join(lines) + '\n', encoding='utf-8', newline='\n')
+        print(f'{out.relative_to(ROOT)}：{len(part)} 个词（{part[0][0]} … {part[-1][0]}）')
+
+
+def cmd_audit(args):
+    """Flag 【常用】 lines that share no meaning with any dictionary sense of the word."""
+    entries, problems = parse_batch(args.file)
+    flagged = 0
+    for word, text in entries.items():
+        doc = app.learner_entry(word)
+        senses = [s for s in (doc['senses'] if doc else []) if s['section'] == 'main']
+        entry = app.lexicon().execute('SELECT translation FROM words WHERE word=?', (word,)).fetchone()
+        refs = [{'pos':LEARNER_POS.get(s['pos'], ''), 'gloss':s['gloss'] + '；' + s['definition'][:60]} for s in senses]
+        if entry:
+            refs.append({'gloss':entry[0] or ''})
+        lines = app.core_lines(text, [word])
+        weak = [line['text'] for line in lines if line['common'] and max((app.sense_score(line, ref) for ref in refs), default=0) < 3]
+        if weak:
+            flagged += 1
+            print(f'{word}：' + ' / '.join(weak))
+    print(f'{len(entries)} 条中 {flagged} 条有【常用】行和词典义项对不上，请核对（不一定是错）。')
+
+
 def cmd_check(args):
     entries, problems = parse_batch(args.file)
     print(f'{len(entries)} 条释义')
@@ -278,9 +370,12 @@ def main(argv=None):
     p = sub.add_parser('check'); p.add_argument('file')
     p = sub.add_parser('apply'); p.add_argument('file'); p.add_argument('--batch'); p.add_argument('--force', action='store_true'); p.add_argument('--data-dir')
     p = sub.add_parser('convert'); p.add_argument('file'); p.add_argument('--data-dir')
+    p = sub.add_parser('words'); p.add_argument('--count', type=int, default=0); p.add_argument('--max-rank', type=int, default=20000)
+    p.add_argument('--chunk', type=int, default=250); p.add_argument('--name', default=f'dictionary-{datetime.now():%Y-%m-%d}')
+    p = sub.add_parser('audit'); p.add_argument('file')
     args = parser.parse_args(argv)
     {'status':cmd_status, 'pending':cmd_pending, 'check':cmd_check, 'apply':cmd_apply,
-     'forms':cmd_forms, 'convert':cmd_convert}[args.command](args)
+     'forms':cmd_forms, 'convert':cmd_convert, 'words':cmd_words, 'audit':cmd_audit}[args.command](args)
 
 
 if __name__ == '__main__':

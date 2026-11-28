@@ -20,6 +20,8 @@ Curated core definitions are tracked in **`definitions/`** — read **`definitio
 
 Words the owner edited by hand in the app are kept unless `--force` is given.
 
+The ledger is bundled into the exe and shown for every word it covers, collected or not (personal edits win). Common dictionary words not yet curated: `python scripts/definitions.py words --count N` writes 250-word chunks with hints to `definitions/inbox/`; write the batch, `check`, `audit`, `apply`.
+
 ## Layout
 
 | Path | What |

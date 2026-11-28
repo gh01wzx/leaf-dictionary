@@ -52,6 +52,10 @@ APP_ID = 'leaf-offline-dictionary-v1'
 TOKEN = secrets.token_urlsafe(32)
 CURATED = json.loads(data_file('insights.json').read_text(encoding='utf-8'))
 MANIFEST = json.loads(data_file('manifest.json').read_text(encoding='utf-8'))
+# Curated core definitions (definitions/core.json): shown for every word they cover,
+# collected or not. A definition the learner wrote in the app still wins.
+CORE_LEDGER = BUNDLE / 'definitions' / 'core.json'
+CORE_DEFINITIONS = {word:entry['text'] for word, entry in json.loads(CORE_LEDGER.read_text(encoding='utf-8')).items()} if CORE_LEDGER.exists() else {}
 DATA_DIR = HOME / 'user_data'
 DICTIONARY_PATH = data_file('dictionary.sqlite3')
 
@@ -403,7 +407,7 @@ def dictionary_explain(data, with_base=True):
             result['newly_collected'] = created
             with connect() as db:
                 custom = db.execute('SELECT * FROM definition_overrides WHERE word=?', (query,)).fetchone()
-        apply_core_definition(result['explanation'], custom)
+        apply_core_definition(result['explanation'], custom, query, entry.get('word', ''))
         if result.get('saved_card') and custom:
             result['saved_card']['meaning'] = custom['meaning']
         result['base_form'] = base_form(query) if with_base else None
@@ -563,9 +567,20 @@ def compact_card(row):
     return card
 
 
-def apply_core_definition(explanation, custom):
-    """Overlay personal text at read time; keep the source and cards untouched."""
+def curated_definition(*words):
+    """The curated core definition of the first listed word that has one."""
+    return next((CORE_DEFINITIONS[w] for w in words if w and w in CORE_DEFINITIONS), '')
+
+
+def apply_core_definition(explanation, custom, *words):
+    """Overlay curated and personal text at read time; keep the source and cards untouched.
+
+    Personal text wins, then the curated core definition of the word (or of the
+    lemma it resolved to), then the dictionary's own overview."""
     original = explanation.get('dictionary_core_meaning', explanation.get('core_meaning', ''))
+    curated = curated_definition(*words, explanation.get('lemma', ''))
+    if curated:
+        original = curated
     explanation.update(dictionary_core_meaning=original,
         core_meaning=custom['meaning'] if custom else original,
         custom_definition=bool(custom), custom_updated=custom['updated'] if custom else '')
@@ -999,10 +1014,10 @@ def review_payload(row, repeat=False):
         pass
     if explanation is None and stored:
         explanation = stored
-        apply_core_definition(explanation, custom)
+        apply_core_definition(explanation, custom, card['word'])
     if explanation is None:
         explanation = {'core_meaning':card['meaning'], 'core_label':'当时记录的词义'}
-        apply_core_definition(explanation, custom)
+        apply_core_definition(explanation, custom, card['word'])
     if not phonetic:
         found = lexicon().execute('SELECT phonetic FROM words WHERE word=?', (card['word'],)).fetchone()
         phonetic = found[0] if found else ''

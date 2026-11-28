@@ -14,10 +14,29 @@ class DefinitionTests(unittest.TestCase):
         self.original=app.DATA_DIR
         app.DATA_DIR=Path(self.temp.name)
         app.initialize()
+        # These tests are about the dictionary text and personal edits, not the curated ledger.
+        self.ledger=patch.dict(app.CORE_DEFINITIONS, clear=True)
+        self.ledger.start()
 
     def tearDown(self):
+        self.ledger.stop()
         app.DATA_DIR=self.original
         self.temp.cleanup()
+
+    def test_curated_definition_shows_for_uncollected_words_and_personal_text_wins(self):
+        original=app.dictionary_explain({'query':'canonical'})['explanation']['core_meaning']
+        app.CORE_DEFINITIONS['canonical']='【常用】形容词：公认的，权威的'
+        result=app.dictionary_explain({'query':'canonical'})['explanation']
+        self.assertEqual(result['core_meaning'],'【常用】形容词：公认的，权威的')
+        self.assertFalse(result['custom_definition'])
+        self.assertNotEqual(original,result['core_meaning'])
+        # Inflections show the curated text of their lemma.
+        app.CORE_DEFINITIONS['run']='【常用】动词：跑（run-ran-run）'
+        self.assertEqual(app.dictionary_explain({'query':'ran'})['explanation']['core_meaning'],'【常用】动词：跑（run-ran-run）')
+        self.edit()
+        result=app.dictionary_explain({'query':'canonical'})['explanation']
+        self.assertEqual(result['core_meaning'],'某个领域公认、正式采用的标准。')
+        self.assertEqual(result['dictionary_core_meaning'],'【常用】形容词：公认的，权威的')
 
     def edit(self, word='canonical', meaning='某个领域公认、正式采用的标准。', expected=''):
         return app.edit_definition({'word':word,'meaning':meaning,'expected':expected})

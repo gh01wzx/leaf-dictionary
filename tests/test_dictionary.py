@@ -6,8 +6,15 @@ import app
 from dictionary_engine import make_result
 
 class DictionaryTests(unittest.TestCase):
-    setUp=helpers.TempData.setUp
-    tearDown=helpers.TempData.tearDown
+    def setUp(self):
+        helpers.TempData.setUp(self)
+        # Presentation tests check the dictionary's own text, not the curated ledger.
+        self.ledger=patch.dict(app.CORE_DEFINITIONS, clear=True)
+        self.ledger.start()
+
+    def tearDown(self):
+        self.ledger.stop()
+        helpers.TempData.tearDown(self)
     def test_dictionary_has_no_model_path(self):
         self.assertFalse(hasattr(app,'MODEL'))
         self.assertFalse(hasattr(app,'ai_explain'))

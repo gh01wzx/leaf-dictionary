@@ -86,7 +86,8 @@ def main():
             total=api('stats')['total']
             demagogic=api('explain',{'query':'demagogic'})
             assert api('stats')['total']==total
-            assert '争取支持' in demagogic['explanation']['core_meaning']
+            # Curated (definitions/core.json) text is shown for every word it covers.
+            assert '煽动' in demagogic['explanation']['core_meaning']
             assert 'demagogue' not in demagogic['explanation']['core_meaning']
             assert '自行车' in api('explain',{'query':'bicycle'})['explanation']['core_meaning']
             added=api('explain',{'query':'demagogic','context':'First context.','save':True})['saved_card']
@@ -121,10 +122,10 @@ def main():
             assert api('card?id='+str(card['id']))['card']['card_json']==card['card_json']
             phrase=dict(api('card?id='+str(card['id']))['card'])
             state=json.loads(phrase['card_json']);state['card_id']+=100000
-            phrase.update(id=9876,word='with bearing of',sense_key='personal:import',meaning='带着某种仪态或风度。',
+            phrase.update(id=9876,word='with smoke test bearing',sense_key='personal:import',meaning='带着某种仪态或风度。',
                 explanation_json='',card_json=json.dumps(state),source='words.md')
             api('import',{'app':'leaf-offline-dictionary-v1','version':1,'cards':[phrase]})
-            imported=api('explain',{'query':'with bearing of'})
+            imported=api('explain',{'query':'with smoke test bearing'})
             assert imported['found'] and imported['can_save']
             assert imported['dictionary_source']=='我的整理词条'
             assert imported['explanation']['core_meaning']==phrase['meaning']

@@ -1,6 +1,8 @@
 # 核心释义：写法与流程（给 AI 和人看）
 
-生词本里每个词的“核心释义”由人工或 AI 逐条整理，写入 App 的“我的释义”。这个目录记录**整理过哪些词、用的什么写法**，下次只需要整理新增的词。
+“核心释义”由人工或 AI 逐条整理。这个目录记录**整理过哪些词、用的什么写法**，下次只需要整理新增的词。
+
+台账 `core.json` 会打包进 Leaf.exe：**查任何词**（收没收进生词本都一样）时，只要台账里有这个词（或它的原形），就显示整理过的释义；你在 App 里自己改写的释义仍然优先。所以整理分两种：生词本里的新词（下面的“四步”），和词典里还没整理的常用词（见“整理词典常用词”）。
 
 ## 文件
 
@@ -27,6 +29,14 @@ python scripts/definitions.py pending       # 生成 definitions/inbox/pending-�
    - 会先自动备份 `user_data/learning.sqlite3`，不改任何复习进度。
    - 已整理过、之后你在 App 里**手动改过**的词，默认保留你的版本（加 `--force` 才覆盖）。
    - 更新 `core.json` 和 `LOG.md`，把批次文件一起提交到 Git。
+
+## 整理词典常用词（不在生词本里的）
+
+```bash
+python scripts/definitions.py words --count 1000      # 按词频取下一批未整理的原形，每 250 个一块写到 inbox/
+```
+
+每块文件开头写好了规则，每个词上面有词典义项和 ECDICT 释义作参考（常用虚词的词典义项常缺基本意思，以对英语的了解为准）。把释义写成 `definitions/batches/日期-dict-N.txt`，然后 `check`、`audit`（列出和词典义项对不上的【常用】行，供核对，常有误报）、`apply`（这些词不在生词本，只记入台账）。重新打包后生效。
 
 如果新词里有变形或派生词（frenzies、ostentatiously…），先运行 `python scripts/definitions.py forms` 看建议，把确认要换的写进 `base-forms.json` 的 `convert`，运行 `python scripts/definitions.py convert definitions/base-forms.json`，再为这些原形写释义并 apply。
 
