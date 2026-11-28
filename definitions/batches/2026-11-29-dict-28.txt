@@ -1,0 +1,239 @@
+# Batch 2026-11-29-dict-28: dictionary core definitions, frequency ranks (chunk dict-c-12).
+arrogance|【常用】名词：傲慢，自大
+aquatic|【常用】形容词：水生的，水中的||形容词：水上的（aquatic sports 水上运动）
+disappoint|【常用】动词：使失望||动词：使（希望、计划）落空
+harden|【常用】动词：（使）变硬，（使）硬化||【常用】动词：（使）变得坚定或冷酷||动词：（使）态度变强硬
+colon|【常用】名词：冒号（:）||名词：结肠
+cassette|【常用】名词：盒式磁带||名词：盒式装置，暗盒
+directory|【常用】名词：通讯录，名录（phone directory 电话簿）||【常用】名词：（电脑）目录，文件夹
+vapor|【常用】名词：蒸汽，水汽||名词：（电子烟的）烟雾
+sage|【常用】名词：鼠尾草||名词：智者，圣贤||形容词：明智的，睿智的
+burner|【常用】名词：（炉灶的）炉头，燃烧器||名词：一次性手机，小号（burner phone）
+trooper|【常用】名词：（美国）州警||名词：骑兵，装甲兵||名词：能吃苦耐劳的人
+dominican|【常用】形容词：多米尼加（共和国）的||名词：多米尼加人||形容词：（天主教）多明我会的
+evacuation|【常用】名词：疏散，撤离
+decidedly|【常用】副词：明显地，确实地（decidedly better）||副词：坚决地，果断地
+frank|【常用】形容词：坦率的，直言的（to be frank 坦白说）||名词：法兰克福香肠，热狗肠
+hack|【常用】动词：（非法）侵入（电脑系统）（hack into）||【常用】名词：窍门，妙招（life hack）||【常用】动词：砍，劈（hack at）||动词：应付，忍受（can't hack it）||名词：雇佣文人，平庸写手
+clamp|【常用】名词：夹子，夹具||【常用】动词：夹住，夹紧||动词：严厉打击，取缔（clamp down on）
+hinder|【常用】动词：阻碍，妨碍
+algorithm|【常用】名词：算法||名词：（社交平台的）推荐算法
+irrational|【常用】形容词：不理智的，不合理的||名词：无理数
+pristine|【常用】形容词：崭新的，完好如初的||形容词：未受破坏的，原始的
+patiently|【常用】副词：耐心地
+paperback|【常用】名词：平装书，平装本||形容词：平装的
+boutique|【常用】名词：精品店，时装店||形容词：小而精的（boutique hotel 精品酒店）
+navigation|【常用】名词：导航||名词：航行，航海||名词：（网站、软件的）导航，浏览
+diver|【常用】名词：潜水员||名词：跳水运动员
+alpine|【常用】形容词：高山的||形容词：阿尔卑斯山的
+abnormal|【常用】形容词：不正常的，异常的
+redemption|【常用】名词：（宗教上的）救赎||【常用】名词：挽回，补救（beyond redemption 不可救药）||名词：赎回，兑换
+improper|【常用】形容词：不恰当的，不合适的||形容词：不正当的，违规的||形容词：不得体的，不道德的
+creditor|【常用】名词：债权人，债主
+bamboo|【常用】名词：竹子||形容词：竹制的
+prosper|【常用】动词：繁荣，兴旺||动词：成功，发达
+pianist|【常用】名词：钢琴家，钢琴演奏者
+heartbeat|【常用】名词：心跳||名词：一瞬间（in a heartbeat）||名词：核心，命脉
+interception|【常用】名词：拦截，截获||名词：（球赛）抢断，截球
+downward|【常用】形容词：向下的，下降的（a downward trend）||副词：向下（=downwards）
+adaptive|【常用】形容词：适应性的，自适应的||形容词：有助于适应的
+plasma|【常用】名词：血浆||名词：等离子体
+stainless|【常用】形容词：不锈的（stainless steel 不锈钢）
+tread|【常用】动词：踩，踏（tread-trod-trodden）（tread on）||【常用】名词：（轮胎的）胎面，花纹||动词：行事，处理（tread carefully 谨慎行事）||名词：脚步声，步态
+stifle|【常用】动词：抑制，压制（stifle creativity）||【常用】动词：忍住（哈欠、笑声等）||动词：使窒息，使透不过气
+sentimental|【常用】形容词：感伤的，多愁善感的||【常用】形容词：情感上的（sentimental value 纪念价值）
+insecurity|【常用】名词：不安全感，自卑||名词：不安全，无保障（food insecurity）
+synthesis|【常用】名词：综合，结合||名词：（化学）合成
+recognizable|【常用】形容词：容易认出的，可识别的
+inclination|【常用】名词：倾向，意愿（inclination to do）||名词：倾斜，斜度
+inclusive|【常用】形容词：包容的，兼容并包的||【常用】形容词：包括在内的，包含一切的（all-inclusive）||形容词：（数字、日期）包括首尾的
+pilgrimage|【常用】名词：朝圣||名词：（去重要地方的）专程拜访
+monumental|【常用】形容词：巨大的，非常重要的||形容词：纪念碑的，宏伟的
+memorize|【常用】动词：记住，背熟
+upscale|【常用】形容词：高档的，高端的
+thyme|【常用】名词：百里香
+ninety|【常用】数词：九十||名词：九十年代（the nineties）
+superficial|【常用】形容词：肤浅的，浅薄的||【常用】形容词：表面的，表层的（superficial wound 皮外伤）
+reviewer|【常用】名词：评论员，书评人||名词：审稿人，审查者
+puff|【常用】动词：抽（烟），吸（puff on）||【常用】动词：喘气||名词：（烟、气的）一缕，一股||动词：（使）鼓起，膨胀（puff up）
+snort|【常用】动词：（不屑或好笑地）哼鼻子||名词：哼声，鼻息||动词：用鼻子吸（毒品）
+rig|【常用】动词：操纵，作弊（rig an election）||【常用】名词：钻井平台（oil rig）||名词：成套设备||动词：临时搭建（rig up）
+henley|【常用】名词：亨利衫（无领半开襟针织衫）
+pecan|【常用】名词：碧根果，美洲山核桃
+misunderstand|【常用】动词：误解，误会（misunderstand-misunderstood-misunderstood）
+superpower|【常用】名词：超级大国||【常用】名词：超能力
+modernity|【常用】名词：现代性，现代感
+hallmark|【常用】名词：特征，标志||名词：（贵金属的）纯度印记
+vocational|【常用】形容词：职业的，职业技能的（vocational school 职业学校）
+cucumber|【常用】名词：黄瓜
+nightclub|【常用】名词：夜总会，夜店
+sharpen|【常用】动词：磨快，削尖||【常用】动词：提高，增强（技能、注意力）||动词：（使）变得清晰或尖锐
+turnaround|【常用】名词：好转，扭转（局面）||名词：（工作、订单的）周转时间
+satisfactory|【常用】形容词：令人满意的，合格的
+asphalt|【常用】名词：沥青，柏油||名词：柏油路面
+subscription|【常用】名词：订阅，订购||【常用】名词：订阅费，会费
+liable|【常用】形容词：（法律上）有责任的（liable for）||【常用】形容词：可能的，易于……的（be liable to do）
+demonstrator|【常用】名词：示威者||名词：演示者，示范者
+microscope|【常用】名词：显微镜（under the microscope 受到严格审视）
+spear|【常用】名词：矛，长枪||动词：用矛刺，叉住
+characterization|【常用】名词：（人物）刻画，塑造||名词：描述，描绘
+weekday|【常用】名词：工作日，平日
+bloc|【常用】名词：（国家、政党）集团
+dorm|【常用】名词：宿舍（=dormitory）
+ledge|【常用】名词：（墙、窗、悬崖上突出的）窄台，壁架（window ledge 窗台）
+overtime|【常用】名词：加班，加班时间||【常用】副词：加班地（work overtime）||名词：（比赛）加时||名词：加班费
+mediation|【常用】名词：调解，调停
+occupant|【常用】名词：居住者，住户||名词：（车辆、座位的）占用者，乘员
+bitterness|【常用】名词：怨恨，愤懑||名词：苦味
+chimney|【常用】名词：烟囱
+lateral|【常用】形容词：侧面的，横向的||形容词：（思维）另辟蹊径的（lateral thinking）
+aroma|【常用】名词：香气，香味
+groove|【常用】名词：凹槽，沟||名词：节奏，律动||名词：状态，惯例（get into the groove 进入状态）||动词：随音乐律动
+kgb|【常用】名词：克格勃（苏联国家安全委员会）
+relay|【常用】动词：传达，转告（relay a message）||【常用】名词：接力赛||动词：转播，中继
+buffet|【常用】名词：自助餐||动词：猛烈冲击，连续击打（buffeted by wind）
+stint|【常用】名词：（工作的）一段时间，任期||动词：吝惜，节省（stint on）
+ye|【常用】代词：你们（古语）||限定词：（仿古）the（Ye Olde Shop）
+fin|【常用】名词：鳍||名词：（飞机）尾翼，鳍状物||名词：（潜水）脚蹼
+dispense|【常用】动词：分发，提供||【常用】动词：配药，发药||短语：dispense with 免除，省去
+jog|【常用】动词：慢跑||【常用】名词：慢跑||动词：唤起（记忆）（jog sb's memory）||动词：轻推，轻碰
+awfully|【常用】副词：非常，极其（awfully sorry）||副词：糟糕地
+cruelty|【常用】名词：残忍，残酷||名词：虐待（cruelty to animals）
+cor|【常用】感叹词：哎呀，天哪（英，表示惊讶）
+lantern|【常用】名词：灯笼，提灯
+plateau|【常用】名词：高原||【常用】名词：停滞期，平台期||动词：进入平稳期，停滞不前
+slaughter|【常用】名词：屠杀，杀戮||【常用】动词：屠宰（牲畜）||动词：屠杀||动词：（比赛中）惨败对方
+cosmetic|【常用】形容词：美容的（cosmetic surgery 整容手术）||【常用】形容词：表面的，装点门面的||名词：化妆品（常用复数）
+retrospect|【常用】名词：回顾（in retrospect 回想起来）
+trot|【常用】动词：（马）小跑；（人）快步走||名词：小跑，快步||短语：on the trot 连续地（英）
+socialize|【常用】动词：交际，参加社交活动（socialize with）||动词：使社会化
+mingle|【常用】动词：（在聚会中）与人交往，应酬||【常用】动词：混合，交织（mingle with）
+clubhouse|【常用】名词：俱乐部会所||名词：（球队）更衣室
+pony|【常用】名词：小马，矮种马||短语：ponytail 马尾辫
+peripheral|【常用】形容词：次要的，不重要的||【常用】形容词：外围的，边缘的||名词：（电脑）外部设备||形容词：（视觉）周边的（peripheral vision 余光）
+grapple|【常用】动词：努力解决（grapple with a problem）||动词：扭打，搏斗
+hospitality|【常用】名词：好客，殷勤招待||名词：服务业，酒店业（hospitality industry）
+floral|【常用】形容词：花的，花卉的||【常用】形容词：印有花卉图案的（a floral dress）
+centerpiece|【常用】名词：核心，最重要的部分||名词：（餐桌）中央装饰品
+reed|【常用】名词：芦苇||名词：（乐器的）簧片
+congratulate|【常用】动词：祝贺（congratulate sb on sth）||动词：为……感到自豪（congratulate oneself）
+compression|【常用】名词：压缩||名词：压紧，压迫
+herr|【常用】名词：（德语）先生
+seriousness|【常用】名词：严重性||【常用】名词：严肃，认真
+grammar|【常用】名词：语法||名词：语法书
+indifferent|【常用】形容词：漠不关心的，冷淡的（indifferent to）||形容词：一般的，平庸的
+railway|【常用】名词：铁路（英）||名词：铁路公司，铁路系统
+citation|【常用】名词：引用，引文||名词：（交通）罚单，传票||名词：嘉奖，表彰
+dude|【常用】名词：家伙，哥们（俚）||感叹词：天哪，老兄
+respectful|【常用】形容词：尊重的，恭敬的（respectful of）
+humidity|【常用】名词：湿度||名词：潮湿
+eternity|【常用】名词：永恒，永远||【常用】名词：很长的时间（it felt like an eternity）
+martyr|【常用】名词：殉道者，烈士||名词：（故作）受苦的人（play the martyr 装可怜）
+howl|【常用】动词：（狼、狗）嚎叫||【常用】动词：（风）呼啸；（人）大哭，大笑||名词：嚎叫声；怒吼
+pod|【常用】名词：豆荚||名词：（鲸、海豚的）群||名词：舱，小隔间||名词：（电子烟）烟弹；（咖啡）胶囊
+cricket|【常用】名词：板球||【常用】名词：蟋蟀
+modernization|【常用】名词：现代化
+rotten|【常用】形容词：腐烂的，变质的||【常用】形容词：糟糕的，恶劣的||形容词：（人）坏透的，腐败的
+eligibility|【常用】名词：资格，合格
+deceive|【常用】动词：欺骗，蒙骗（deceive sb into doing）
+crane|【常用】名词：起重机，吊车||名词：鹤||动词：伸长脖子（看）（crane one's neck）
+ethanol|【常用】名词：乙醇，酒精||名词：乙醇燃料
+vodka|【常用】名词：伏特加酒
+farmhouse|【常用】名词：农舍
+relic|【常用】名词：遗物，遗迹||名词：过时的东西，旧时代的残余||名词：（宗教）圣物
+hype|【常用】名词：炒作，大肆宣传||【常用】动词：炒作，夸大宣传（hype up）||形容词：兴奋的，很棒的（俚）
+lightweight|【常用】形容词：轻便的，重量轻的||名词：无足轻重的人||名词：（拳击）轻量级
+jeopardy|【常用】名词：危险（in jeopardy 处于危险中）
+vie|【常用】动词：竞争，争夺（vie for sth / vie with sb）
+programmer|【常用】名词：程序员
+ssr|【常用】名词：苏维埃社会主义共和国（缩写）
+crow|【常用】名词：乌鸦||动词：（公鸡）啼叫||动词：得意洋洋，自夸（crow about）
+variability|【常用】名词：可变性，变化程度
+empowerment|【常用】名词：赋权，增强能力||名词：（自主）权利，自信
+footprint|【常用】名词：脚印，足迹||【常用】名词：（碳）足迹，影响（carbon footprint）||名词：占地面积
+materialize|【常用】动词：实现，成为现实||动词：突然出现
+unfinished|【常用】形容词：未完成的
+irregular|【常用】形容词：不规则的，不规律的||【常用】形容词：不正常的，违规的||形容词：（形状）不整齐的||形容词：（语法）不规则变化的
+abstraction|【常用】名词：抽象概念||名词：抽象化||名词：出神，心不在焉
+transitional|【常用】形容词：过渡的，过渡期的
+collaborator|【常用】名词：合作者||名词：通敌者，内奸
+downturn|【常用】名词：（经济）衰退，下滑
+indefinitely|【常用】副词：无限期地
+prominence|【常用】名词：突出，显著；声望（rise to prominence 声名鹊起）||名词：凸出部分
+butcher|【常用】名词：屠夫，肉贩||名词：肉店（butcher's）||动词：屠宰；残杀||动词：搞糟，弄坏
+lesion|【常用】名词：（组织的）损伤，病变
+thankful|【常用】形容词：感激的，欣慰的（thankful for / that）
+muster|【常用】动词：鼓起（勇气），聚集（力量）（muster up）||动词：召集，集合||短语：pass muster 达到要求
+democratization|【常用】名词：民主化||名词：普及化，大众化
+promoter|【常用】名词：（活动、演出的）主办人，推广人||名词：倡导者，推动者
+cannon|【常用】名词：大炮，加农炮||名词：（水、雪等的）喷射装置（water cannon 水炮）
+oblivious|【常用】形容词：毫无察觉的，没意识到的（oblivious to / of）
+narcotic|【常用】名词：毒品，麻醉品||形容词：麻醉的，催眠的
+bodily|【常用】形容词：身体的（bodily harm 人身伤害）||副词：整个地，连人带物地
+multitude|【常用】名词：大量，众多（a multitude of）||名词：群众，大众（the multitude）
+knit|【常用】动词：编织，针织（knit-knitted/knit-knitted/knit）||形容词：紧密的（close-knit 关系紧密的）||动词：皱（眉）（knit one's brows）||名词：针织衣物
+vault|【常用】名词：保险库，金库||名词：拱顶||动词：（撑物）跳跃，跳过||名词：地下室，墓穴
+chilly|【常用】形容词：寒冷的，冷飕飕的||形容词：冷淡的，不友好的
+degrade|【常用】动词：降低（质量），使退化||【常用】动词：贬低，侮辱||动词：（化学）降解
+cloak|【常用】名词：斗篷，披风||名词：掩饰，伪装（under the cloak of）||动词：笼罩，掩盖
+drummer|【常用】名词：鼓手
+vitality|【常用】名词：活力，生命力
+playful|【常用】形容词：爱玩的，顽皮的||【常用】形容词：开玩笑的，轻松的
+mildly|【常用】副词：轻微地，稍微（to put it mildly 说得客气点）||副词：温和地
+cumulative|【常用】形容词：累积的，渐增的
+lag|【常用】动词：落后（lag behind）||【常用】名词：延迟，滞后（time lag）||名词：（网络、游戏）卡顿
+nylon|【常用】名词：尼龙||名词：尼龙长袜（nylons）
+disruptive|【常用】形容词：扰乱的，破坏性的||形容词：颠覆性的（disruptive technology）
+flank|【常用】名词：侧面，侧翼||动词：位于……两侧（flanked by）||名词：（动物）腰窝肉
+diploma|【常用】名词：毕业文凭，证书
+unconstitutional|【常用】形容词：违反宪法的
+lash|【常用】名词：睫毛（=eyelash）||动词：鞭打，猛烈冲击||动词：猛烈抨击（lash out at）||动词：捆绑（lash together）
+outskirts|【常用】名词：郊区，市郊（on the outskirts of）
+abide|【常用】动词：遵守（abide by）||动词：忍受（can't abide）
+enclose|【常用】动词：随信附上||【常用】动词：围住，圈起
+accumulation|【常用】名词：积累，积聚||名词：堆积物
+insulation|【常用】名词：隔热（材料），保温||名词：绝缘（材料）||名词：隔离，隔绝
+fluctuation|【常用】名词：波动，起伏
+darken|【常用】动词：（使）变暗||动词：（使）变得阴郁
+imprison|【常用】动词：监禁，关押||动词：束缚，禁锢
+irritate|【常用】动词：激怒，使烦躁||动词：刺激（皮肤、眼睛等）
+momentarily|【常用】副词：短暂地，片刻||副词：马上，立刻（美）
+retaliation|【常用】名词：报复，反击（in retaliation for）
+tasty|【常用】形容词：美味的，可口的
+cape|【常用】名词：披风，斗篷||【常用】名词：海角，岬
+unpopular|【常用】形容词：不受欢迎的，不得人心的
+worsen|【常用】动词：（使）恶化，变得更糟
+haircut|【常用】名词：理发（get a haircut）||【常用】名词：发型||名词：（金融）资产折价
+archaeology|【常用】名词：考古学
+devour|【常用】动词：狼吞虎咽地吃||动词：如饥似渴地读||动词：吞没，毁灭
+hefty|【常用】形容词：（数额）巨大的，可观的（a hefty fine）||形容词：重的，结实的
+parasite|【常用】名词：寄生虫，寄生生物||名词：（喻）寄生虫，不劳而获者
+simplify|【常用】动词：简化，使简单
+cock|【常用】名词：公鸡（=rooster）||动词：竖起，翘起（cock one's head）||动词：扳起（枪的）击锤||名词：阴茎（粗俗）
+yep|【常用】感叹词：是，对（=yes）
+handkerchief|【常用】名词：手帕
+noticeable|【常用】形容词：明显的，显而易见的
+sensory|【常用】形容词：感觉的，感官的
+complementary|【常用】形容词：互补的，相辅相成的||形容词：（医学）补充的，替代的（complementary medicine）
+envy|【常用】名词：嫉妒，羡慕||【常用】动词：羡慕，嫉妒（envy sb sth）||名词：令人羡慕的人或物（the envy of）
+dictionary|【常用】名词：词典，字典
+rove|【常用】动词：漫游，流浪||动词：（目光）扫视
+curiously|【常用】副词：好奇地||副词：奇怪的是
+radiate|【常用】动词：散发，流露（情感、气质）||【常用】动词：发出（光、热）||动词：从中心向外延伸，辐射
+whereby|【常用】副词：借以，凭借（a system whereby…）
+pry|【常用】动词：打听，窥探（隐私）（pry into）||动词：撬开（pry open）
+dresser|【常用】名词：梳妆台，五斗柜（美）||名词：碗柜（英）||名词：穿着……的人（a smart dresser）
+denomination|【常用】名词：（宗教）教派||【常用】名词：（货币）面额
+consolidation|【常用】名词：巩固，加强||名词：合并，整合
+customary|【常用】形容词：习惯的，惯例的
+stigma|【常用】名词：耻辱，污名（the stigma of）
+bitterly|【常用】副词：痛苦地，怨恨地||【常用】副词：极其（bitterly cold 严寒）
+mystical|【常用】形容词：神秘的，玄妙的||形容词：神秘主义的
+humane|【常用】形容词：人道的，仁慈的
+grate|【常用】动词：（把食物）擦碎（grated cheese）||名词：（壁炉的）炉栅；格栅||动词：发出刺耳的摩擦声||动词：使烦躁（grate on）
+metallic|【常用】形容词：金属的，金属般的||形容词：有金属光泽的||形容词：（声音）刺耳的
+boycott|【常用】动词：抵制，拒绝参加||【常用】名词：抵制
+skim|【常用】动词：略读，浏览||动词：撇去（浮物）||动词：掠过，擦过||形容词：脱脂的（skim milk）
+referee|【常用】名词：裁判||动词：担任裁判||名词：推荐人（英）||名词：（学术）审稿人
+pudding|【常用】名词：布丁||名词：甜点（英）
+digit|【常用】名词：数字，数位（a six-digit number）||名词：手指，脚趾

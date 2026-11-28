@@ -1,0 +1,244 @@
+# Batch 2026-11-29-dict-19: dictionary core definitions, frequency ranks (chunk dict-c-3).
+desirable|【常用】形容词：令人向往的，值得拥有的||形容词：可取的，合意的
+apologise|【常用】动词：道歉（apologise to sb for sth；英式拼写，同 apologize）
+lobbyist|【常用】名词：（政治）游说者，说客
+alert|【常用】形容词：警觉的，警惕的；头脑清醒的||【常用】名词：警报；提醒，通知||【常用】动词：提醒，警告（alert sb to sth）||短语：on (the) alert 处于戒备状态
+allege|【常用】动词：（无证据地）声称，指控||形容词：alleged 被指称的，所谓的（加 -d）
+avenue|【常用】名词：大街，大道||【常用】名词：途径，办法（avenue for/of）
+countryside|【常用】名词：乡村，农村；乡间景色
+hut|【常用】名词：小屋，棚屋
+attain|【常用】动词：达到，获得（目标、水平等）||动词：到达（某高度、年龄等）
+sixteen|【常用】数词：十六
+dinosaur|【常用】名词：恐龙||名词：老古董，过时的人或物
+excite|【常用】动词：使兴奋，使激动||动词：激起，引起（兴趣、反应等）
+urgent|【常用】形容词：紧急的，急迫的||形容词：迫切的，急切的（语气、请求）
+choir|【常用】名词：合唱团，唱诗班
+pronounce|【常用】动词：发音，读（某词）||【常用】动词：宣布，宣告（pronounce sb dead）||动词：表态，发表意见（pronounce on sth）
+banner|【常用】名词：横幅，标语||名词：旗帜；旗号（under the banner of）||名词：（网页）横幅广告
+insider|【常用】名词：内部人士，知情人||短语：insider trading 内幕交易
+confine|【常用】动词：限制，使局限（confine sth to）||【常用】动词：关押，禁闭；使困在（be confined to bed）||名词：confines 范围，界限
+assertion|【常用】名词：断言，主张||名词：（权利等的）维护，坚持
+orthodox|【常用】形容词：传统的，正统的，公认的||形容词：（宗教）正统派的；（Orthodox）东正教的
+underground|【常用】形容词：地下的||【常用】副词：在地下，往地下||【常用】名词：（英）地铁||形容词：秘密的，地下组织的；非主流的
+outbreak|【常用】名词：（疾病、战争、暴力等的）爆发，突然发生
+strand|【常用】名词：（线、头发等的）一缕，一股||【常用】动词：使滞留，使困住（be stranded）||名词：（故事、思想的）组成部分，线索
+payroll|【常用】名词：工资名单（on the payroll）||名词：工资总额
+freshly|【常用】副词：刚刚，新近（freshly baked）
+orchestra|【常用】名词：管弦乐队
+bead|【常用】名词：珠子||名词：（汗、水等的）小滴（beads of sweat）
+profitable|【常用】形容词：有利可图的，赚钱的||形容词：有益的，有用的
+drought|【常用】名词：干旱，旱灾||名词：长期缺乏
+uphold|【常用】动词：维护，支持（法律、原则等）（uphold-upheld-upheld）||动词：（法院）维持（原判）
+commentator|【常用】名词：评论员；解说员
+hazardous|【常用】形容词：危险的，有害的（hazardous waste）
+confirmation|【常用】名词：确认，证实||名词：确认书，确认函||名词：（基督教）坚振礼
+believer|【常用】名词：信徒||【常用】名词：相信者，信奉者（a great believer in）
+wireless|【常用】形容词：无线的||名词：无线网络；（旧）无线电，收音机
+merge|【常用】动词：合并，融合（merge with/into）||动词：（车辆）汇入车道
+shaft|【常用】名词：竖井，井道（矿井、电梯井等）||名词：轴，杆；柄||名词：一束（光）
+theft|【常用】名词：盗窃，偷窃（罪）
+convenient|【常用】形容词：方便的，便利的（convenient for sb）||形容词：（地点）近便的||形容词：（贬）正好合适的，图省事的
+accommodation|【常用】名词：住处，住宿||名词：（各方之间的）和解，迁就
+bin|【常用】名词：垃圾桶||【常用】动词：（英口）扔掉||名词：（储物用的）箱，桶
+frog|【常用】名词：青蛙
+grind|【常用】动词：磨碎，碾碎（grind-ground-ground）||动词：磨（刀等），磨利||名词：苦差事，枯燥的工作||动词：咬（牙）；（机器）摩擦作响
+vanilla|【常用】名词：香草（香料），香草味||形容词：香草味的||形容词：普通的，最基础的（plain vanilla）
+prescribe|【常用】动词：开（药），开处方||动词：规定，指定
+lone|【常用】形容词：单独的，孤零零的||形容词：唯一的
+registration|【常用】名词：登记，注册，报名||名词：（车辆）牌照号码
+shotgun|【常用】名词：猎枪，霰弹枪||名词：（口）副驾驶座（ride shotgun）||形容词：仓促的，被迫的（shotgun wedding）
+courtesy|【常用】名词：礼貌，礼节||名词：（courtesy of）承蒙…提供；由于||形容词：免费提供的（courtesy bus）
+graphic|【常用】形容词：（描述）生动的，露骨的||【常用】名词：图形，图像；graphics 计算机图形，画面||形容词：图形的，图表的
+subway|【常用】名词：（美）地铁||名词：（英）地下通道
+circulation|【常用】名词：血液循环||【常用】名词：流通，传播（in circulation）||名词：（报刊）发行量
+transplant|【常用】名词：（器官）移植||【常用】动词：移植（器官、植物）||动词：使迁移，移居
+explosive|【常用】名词：炸药，爆炸物||【常用】形容词：爆炸的，易爆的||形容词：易引发冲突的；暴躁的||形容词：激增的，爆发式的
+illuminate|【常用】动词：照亮，照明||动词：阐明，说明
+venue|【常用】名词：（活动、比赛的）场地，会场
+congressman|【常用】名词：（美国）国会议员，众议员
+penetrate|【常用】动词：穿透，进入，渗入||动词：打入（市场、组织）||动词：看透，理解
+evolutionary|【常用】形容词：进化的||形容词：渐进的，逐步发展的
+canal|【常用】名词：运河，水渠||名词：（体内的）管，道
+grill|【常用】动词：烧烤，炙烤||【常用】名词：烤架；烤肉||动词：（口）盘问，审问||名词：格栅，铁格子
+unnecessary|【常用】形容词：不必要的，多余的
+innocence|【常用】名词：无罪，清白||【常用】名词：天真，单纯
+parameter|【常用】名词：参数||【常用】名词：（parameters）范围，界限
+flaw|【常用】名词：缺陷，缺点，瑕疵||名词：（论证、计划中的）漏洞
+champagne|【常用】名词：香槟酒||名词：香槟色
+optimism|【常用】名词：乐观，乐观主义
+skinny|【常用】形容词：极瘦的，皮包骨的||形容词：紧身的（skinny jeans）；低脂的||名词：（口）内幕消息
+regression|【常用】名词：倒退，退化||名词：（统计）回归
+posture|【常用】名词：姿势，体态||名词：态度，立场||动词：装腔作势
+demon|【常用】名词：恶魔，魔鬼||名词：心魔，困扰||名词：（某方面的）高手，狂人
+systematic|【常用】形容词：系统的，有条理的
+inclusion|【常用】名词：包括，纳入||名词：被包括的人或物||名词：包容，接纳（社会群体）
+viking|【常用】名词：维京人，北欧海盗
+reassure|【常用】动词：使放心，使安心（reassure sb that）
+pope|【常用】名词：（天主教）教皇，教宗
+rehearsal|【常用】名词：排练，彩排（dress rehearsal）||名词：演练，预演
+invoke|【常用】动词：援引，引用（法律、规则等）||动词：唤起，使联想到||动词：祈求（神灵）||动词：（计算机）调用
+correspond|【常用】动词：相符，一致（correspond with/to）||【常用】动词：相当于，对应（correspond to）||动词：通信（correspond with sb）
+discard|【常用】动词：丢弃，抛弃||名词：被丢弃的东西；弃牌
+revival|【常用】名词：复兴，复苏||名词：重新流行；（戏剧）重演||名词：恢复，苏醒
+tub|【常用】名词：浴缸||名词：桶，盆；一盒（的量）
+restraint|【常用】名词：克制，节制||【常用】名词：限制，约束措施||名词：约束带；（汽车）安全带
+prospective|【常用】形容词：潜在的，可能的（prospective buyers）||形容词：未来的，预期的
+theirs|【常用】代词：他们的，她们的，它们的（东西）
+murderer|【常用】名词：杀人犯，凶手
+tin|【常用】名词：锡||【常用】名词：（英）罐头；罐，听||名词：（烘焙用）烤盘
+abundance|【常用】名词：大量，丰富（in abundance）
+duration|【常用】名词：持续时间，期间（for the duration of）
+proposition|【常用】名词：主张，观点；命题||【常用】名词：提议，建议；（商业）方案||名词：（要做的）事，难题（a difficult proposition）||动词：（向某人）提出性要求
+lime|【常用】名词：青柠，酸橙||名词：石灰||名词：椴树||形容词：青柠绿色的
+attendant|【常用】名词：服务员，侍者（flight attendant）||形容词：伴随的，随之而来的
+fulfill|【常用】动词：履行，实现（承诺、梦想等）||【常用】动词：满足（要求、条件）||动词：使满足，使有成就感
+ethnicity|【常用】名词：种族，族裔；族群身份
+successor|【常用】名词：继任者，接班人（successor to sb）||名词：后继产品，替代者
+assassination|【常用】名词：暗杀，行刺
+geographic|【常用】形容词：地理的，地理学的
+strawberry|【常用】名词：草莓||形容词：草莓味的
+atomic|【常用】形容词：原子的||【常用】形容词：原子能的，核的（atomic bomb）
+holder|【常用】名词：持有者，拥有者（如账户、纪录、职位）||【常用】名词：托架，支架，夹子
+portable|【常用】形容词：便携的，手提式的||名词：便携式设备
+clarity|【常用】名词：清晰，清楚||名词：（思维的）清晰，明确
+environmentalist|【常用】名词：环保主义者，环境保护人士
+verse|【常用】名词：诗，韵文||【常用】名词：（歌曲的）段，节；（诗的）节||名词：（《圣经》的）节
+moisture|【常用】名词：水分，湿气
+trophy|【常用】名词：奖杯，奖品||名词：战利品；纪念品
+parenting|【常用】名词：养育孩子，育儿
+ironic|【常用】形容词：具有讽刺意味的，出人意料的||形容词：反语的，冷嘲的
+contradiction|【常用】名词：矛盾，不一致（in contradiction to）||名词：反驳，否认
+shatter|【常用】动词：打碎，粉碎；破碎||【常用】动词：破坏，摧毁（希望、信心等）||形容词：shattered 极度震惊的；（英口）筋疲力尽的
+descent|【常用】名词：下降，下坡||【常用】名词：血统，家世（of Irish descent）||名词：下坡路
+startle|【常用】动词：使吓一跳，使惊吓
+widen|【常用】动词：（使）变宽，拓宽||动词：扩大（范围、差距）
+gorgeous|【常用】形容词：非常漂亮的，极好的||形容词：华丽的，绚丽的
+tease|【常用】动词：取笑，逗弄||动词：挑逗，撩拨||名词：爱逗弄人的人；挑逗者
+waiter|【常用】名词：（男）服务员，侍者
+gospel|【常用】名词：（基督教）福音；福音书||名词：信条，准则||名词：福音音乐||名词：绝对真理（take sth as gospel）
+separately|【常用】副词：分别地，单独地
+vow|【常用】动词：发誓，郑重承诺（vow to do）||【常用】名词：誓言，誓约（take/make a vow）
+semester|【常用】名词：（美）学期
+precision|【常用】名词：精确，准确||形容词：精密的，精确的
+downstairs|【常用】副词：在楼下，往楼下||【常用】名词：楼下||形容词：楼下的
+jam|【常用】名词：果酱||【常用】名词：堵塞，拥挤（traffic jam）||【常用】动词：塞进，挤进；（使）卡住||名词：困境（in a jam）||名词：即兴演奏；（俚）喜欢的歌曲
+hometown|【常用】名词：家乡，故乡
+tumble|【常用】动词：跌倒，滚落||【常用】动词：（价格等）暴跌||名词：跌倒，摔跤；暴跌
+financially|【常用】副词：经济上，财务上
+statistically|【常用】副词：统计上，从统计数据来看
+backup|【常用】名词：备份；备用物||【常用】名词：支援，后援||形容词：备用的，后备的||短语：back up 支持；备份；倒车
+detector|【常用】名词：探测器，检测器（metal detector）
+psychiatric|【常用】形容词：精神病的，精神病学的
+grid|【常用】名词：网格，方格||【常用】名词：电网||名词：（赛车）起跑区
+eighteen|【常用】数词：十八
+rotate|【常用】动词：（使）旋转，转动||【常用】动词：轮流，轮换
+recount|【常用】动词：讲述，叙述||名词：重新计票
+spotlight|【常用】名词：聚光灯||【常用】名词：公众注意的中心（in the spotlight）||动词：使突出，聚焦（spotlight-spotlit/spotlighted）
+settler|【常用】名词：移居者，殖民者
+polite|【常用】形容词：有礼貌的，客气的||形容词：（社会）上流的，有教养的
+magnificent|【常用】形容词：壮丽的，宏伟的||【常用】形容词：极好的，出色的
+scrape|【常用】动词：刮，擦；刮掉||【常用】动词：擦伤，蹭破||名词：刮擦声||短语：scrape through/by 勉强通过；勉强度日
+contrary|【常用】短语：on the contrary 恰恰相反||【常用】形容词：相反的（contrary to）||名词：相反的事物（to the contrary）||形容词：爱唱反调的，执拗的
+superintendent|【常用】名词：主管，负责人||名词：（英）警司；（美）警察局长||名词：（美）大楼管理员
+optical|【常用】形容词：光学的||形容词：视觉的，视力的（optical illusion）
+fourteen|【常用】数词：十四
+ambulance|【常用】名词：救护车
+prey|【常用】名词：猎物||【常用】动词：捕食（prey on）||名词：受害者（fall prey to）||动词：欺负，坑害（prey on sb）
+audit|【常用】名词：审计，查账||【常用】动词：审计，查账||名词：（质量等的）检查，评估||动词：（美）旁听（课程）
+bump|【常用】动词：碰，撞（bump into）||【常用】名词：肿块，包||名词：碰撞；（路面的）隆起||短语：bump into 偶然遇见
+peculiar|【常用】形容词：奇怪的，异常的||形容词：特有的，独特的（peculiar to）
+sadness|【常用】名词：悲伤，难过
+enthusiastic|【常用】形容词：热情的，热心的（enthusiastic about）
+continually|【常用】副词：不断地，反复地
+firefighter|【常用】名词：消防员
+applicant|【常用】名词：申请人
+supper|【常用】名词：晚饭，晚餐
+absent|【常用】形容词：缺席的，不在场的（absent from）||形容词：缺乏的，不存在的||形容词：心不在焉的||动词：absent oneself 缺席，不参加
+modem|【常用】名词：调制解调器，“猫”
+salvation|【常用】名词：（宗教）救赎||名词：救星，解救办法
+conceptual|【常用】形容词：概念上的，观念的
+yo|【常用】感叹词：（口）喂，嘿，哟（打招呼或引起注意）
+modification|【常用】名词：修改，改进，调整
+namely|【常用】副词：即，也就是
+visa|【常用】名词：签证
+renew|【常用】动词：续签，续借，更新（合同、证件等）||【常用】动词：重新开始，恢复||动词：更换，更新（旧物）
+overhead|【常用】副词：在头顶上，在上空||【常用】形容词：头顶上的，高架的||名词：（overheads）经营费用，管理费用
+goose|【常用】名词：鹅；鹅肉（复数 geese）||短语：goose bumps 鸡皮疙瘩
+fireplace|【常用】名词：壁炉
+peach|【常用】名词：桃子；桃树||名词：桃色||名词：（口）极好的人或物
+summarize|【常用】动词：总结，概括
+nurture|【常用】动词：培养，培育；养育||名词：养育，培育；后天环境
+frighten|【常用】动词：使惊吓，使害怕||短语：frighten sb away/off 把…吓跑
+formally|【常用】副词：正式地，官方地||副词：拘谨地，庄重地
+vivid|【常用】形容词：生动的，逼真的||【常用】形容词：（颜色）鲜艳的，鲜明的
+keyboard|【常用】名词：键盘||名词：键盘乐器
+poison|【常用】名词：毒药，毒物||【常用】动词：毒害，下毒||动词：污染；破坏（关系、气氛）
+communist|【常用】名词：共产主义者，共产党员||【常用】形容词：共产主义的，共产党的
+tenant|【常用】名词：房客，租户，承租人
+furious|【常用】形容词：狂怒的，极其生气的（furious with sb）||形容词：猛烈的，激烈的
+undoubtedly|【常用】副词：毋庸置疑地，肯定地
+rocky|【常用】形容词：多岩石的||形容词：困难重重的，不稳定的
+omit|【常用】动词：省略，删去||动词：遗漏，忘记做（omit to do）
+ruler|【常用】名词：统治者||【常用】名词：直尺
+noble|【常用】形容词：高尚的，崇高的||【常用】形容词：贵族的||名词：贵族
+spider|【常用】名词：蜘蛛
+obsession|【常用】名词：着迷，痴迷（obsession with）||名词：执念，萦绕心头的事
+corpse|【常用】名词：尸体
+certainty|【常用】名词：确定，确信||名词：确定的事，必然的事
+problematic|【常用】形容词：有问题的，棘手的
+damp|【常用】形容词：潮湿的，湿气重的||名词：潮湿，湿气||短语：damp down 抑制，减弱
+nutrition|【常用】名词：营养||名词：营养学
+vocabulary|【常用】名词：词汇；词汇量||名词：词汇表
+melody|【常用】名词：旋律，曲调
+electron|【常用】名词：电子
+physicist|【常用】名词：物理学家
+wool|【常用】名词：羊毛；毛线；毛料
+maple|【常用】名词：枫树；枫木||短语：maple syrup 枫糖浆
+memoir|【常用】名词：回忆录；传记
+salesman|【常用】名词：推销员，售货员
+cultivate|【常用】动词：培养，建立（关系、技能等）||【常用】动词：种植，耕作
+luxury|【常用】名词：奢侈，奢华||【常用】名词：奢侈品||形容词：豪华的，奢侈的
+microphone|【常用】名词：麦克风，话筒
+goodbye|【常用】感叹词：再见||名词：告别（say goodbye to）
+realization|【常用】名词：认识到，领悟（come to the realization that）||名词：（目标等的）实现
+disposal|【常用】名词：处理，清除（waste disposal）||短语：at sb's disposal 供某人使用||名词：（美）厨房垃圾处理器
+meadow|【常用】名词：草地，牧场
+cherry|【常用】名词：樱桃；樱桃树||名词：樱桃红||形容词：樱桃味的
+defy|【常用】动词：违抗，蔑视||【常用】动词：无法（描述、解释等）（defy description）||动词：挑战，激（defy sb to do）
+magical|【常用】形容词：有魔力的，魔法的||【常用】形容词：神奇的，美妙迷人的
+plug|【常用】名词：插头||【常用】动词：堵塞，塞住||名词：塞子||名词：（口）宣传，推销||短语：plug in 插上电源
+wallet|【常用】名词：钱包，皮夹||名词：（电子）钱包
+accordingly|【常用】副词：相应地，照着||【常用】副词：因此，所以
+lamb|【常用】名词：羔羊，小羊||【常用】名词：羔羊肉||名词：温顺的人，乖孩子
+socialist|【常用】名词：社会主义者||【常用】形容词：社会主义的
+tempt|【常用】动词：引诱，诱惑（tempt sb to do / into doing）||【常用】动词：吸引，使想要（be tempted to do）||短语：tempt fate 冒险，玩命
+fundamentally|【常用】副词：根本上，从根本上说
+scrap|【常用】名词：碎片，小块；一点点||【常用】动词：废弃，取消（计划等）||名词：废料，废品（scrap metal）||名词：（口）打架，争吵
+declaration|【常用】名词：宣言，声明||名词：申报（单）
+wildly|【常用】副词：狂乱地，疯狂地||【常用】副词：极其，非常（wildly popular）
+inject|【常用】动词：注射||【常用】动词：注入，增添（inject sth into）
+axis|【常用】名词：轴，轴线（复数 axes）||名词：（国家间的）轴心，联盟
+applause|【常用】名词：掌声，鼓掌||名词：称赞，赞许
+suitcase|【常用】名词：手提箱，行李箱
+evenly|【常用】副词：均匀地，平均地||副词：平静地
+dual|【常用】形容词：双重的，两部分的（dual nationality）
+supervise|【常用】动词：监督，管理，指导
+precede|【常用】动词：在…之前发生，先于||动词：走在…前面||动词：（在讲话前）先说
+triangle|【常用】名词：三角形||名词：三角关系；三角恋||名词：三角铁（乐器）
+shield|【常用】名词：盾牌；防护物||【常用】动词：保护，遮挡（shield sb from sth）
+aspiration|【常用】名词：抱负，志向，渴望
+inclined|【常用】形容词：倾向于…的，想要…的（be inclined to do）||形容词：（天生）有…天赋的（musically inclined）||形容词：倾斜的
+newcomer|【常用】名词：新来者，新人
+substitute|【常用】名词：代替物，代替者（substitute for）||【常用】动词：代替，替换（substitute A for B）||名词：替补队员；代课老师
+supervision|【常用】名词：监督，管理（under supervision）
+calcium|【常用】名词：钙
+quantum|【常用】形容词：量子的（quantum physics）||名词：量子||短语：quantum leap 巨大飞跃
+con|【常用】名词：缺点，弊（pros and cons）||【常用】动词：（口）欺骗，诈骗||名词：骗局||名词：（口）囚犯（convict 的缩写）
+picnic|【常用】名词：野餐||【常用】动词：去野餐（picnic-picnicked-picnicked）||名词：（口）轻松的事（no picnic）
+gravel|【常用】名词：沙砾，碎石
+textile|【常用】名词：纺织品||名词：纺织业
+precedent|【常用】名词：先例，前例（set a precedent）||名词：（法律）判例
+nationalism|【常用】名词：民族主义；国家主义
+eternal|【常用】形容词：永恒的，永久的||形容词：没完没了的，不停的
+indictment|【常用】名词：起诉；起诉书||名词：（严厉的）谴责，控诉（an indictment of）
+interpreter|【常用】名词：口译员，翻译||名词：诠释者；（计算机）解释程序
