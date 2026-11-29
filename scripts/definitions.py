@@ -203,10 +203,33 @@ def dictionary_candidates(max_rank):
     return picked, skipped
 
 
+def listed_words(path):
+    """Words of a round list (definitions/rounds/) still without a definition.
+
+    Unlike dictionary_candidates this accepts words the learner dictionary lacks:
+    their hint is the ECDICT line alone."""
+    ledger, left_out = load_ledger(), set(json.loads((DEFS / 'skip.json').read_text(encoding='utf-8'))['words'])
+    picked = []
+    for word in Path(path).read_text(encoding='utf-8').splitlines():
+        word = word.strip()
+        if not word or word.startswith('#') or word in ledger or word in left_out:
+            continue
+        doc = app.learner_entry(word)
+        senses = [s for s in doc['senses'] if s['pos'] != 'name'] if doc and doc['word'] == word else []
+        row = app.lexicon().execute('SELECT translation, rank FROM words WHERE word=?', (word,)).fetchone()
+        picked.append((word, row[1] if row else 0, [s for s in senses if s['section'] == 'main'] or senses,
+                       ' '.join((row[0] if row else '').replace('\\n', ' ').split())))
+    return picked
+
+
 def cmd_words(args):
-    picked, skipped = dictionary_candidates(args.max_rank)
-    print(f'词频前 {args.max_rank}：待整理 {len(picked)}；跳过 '
-          f'主词典无词条 {len(skipped["no-entry"])}，只有专名义项 {len(skipped["names"])}')
+    if args.list:
+        picked = listed_words(args.list)
+        print(f'{args.list}：待整理 {len(picked)}')
+    else:
+        picked, skipped = dictionary_candidates(args.max_rank)
+        print(f'词频前 {args.max_rank}：待整理 {len(picked)}；跳过 '
+              f'主词典无词条 {len(skipped["no-entry"])}，只有专名义项 {len(skipped["names"])}')
     chosen = picked[:args.count]
     if not chosen:
         return
@@ -276,10 +299,13 @@ def cmd_apply(args):
                 ledger[word] = {'text':text, 'batch':batch}
                 absent.append(word)
                 continue
-            # A curated word whose text you later changed in the app keeps your version.
+            # Text you wrote in the app stays, whether or not the word was curated before.
+            # A first curated text still enters the ledger, as what 恢复词典释义 returns to.
             personal = words[word]['personal']
             curated = original.get(word, {}).get('text')
-            if curated and personal and personal not in (curated, text) and not args.force:
+            if personal and personal not in (curated, text) and not args.force:
+                if not curated:
+                    ledger[word] = {'text':text, 'batch':batch}
                 kept.append(word)
                 continue
             ledger[word] = {'text':text, 'batch':batch}
@@ -372,7 +398,7 @@ def main(argv=None):
     p = sub.add_parser('check'); p.add_argument('file')
     p = sub.add_parser('apply'); p.add_argument('file'); p.add_argument('--batch'); p.add_argument('--force', action='store_true'); p.add_argument('--data-dir')
     p = sub.add_parser('convert'); p.add_argument('file'); p.add_argument('--data-dir')
-    p = sub.add_parser('words'); p.add_argument('--count', type=int, default=0); p.add_argument('--max-rank', type=int, default=20000)
+    p = sub.add_parser('words'); p.add_argument('--count', type=int, default=0); p.add_argument('--max-rank', type=int, default=20000); p.add_argument('--list')
     p.add_argument('--chunk', type=int, default=250); p.add_argument('--name', default=f'dictionary-{datetime.now():%Y-%m-%d}')
     p = sub.add_parser('audit'); p.add_argument('file')
     args = parser.parse_args(argv)

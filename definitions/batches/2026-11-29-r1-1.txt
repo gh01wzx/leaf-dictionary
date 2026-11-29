@@ -1,0 +1,250 @@
+# Batch 2026-11-29-r1-1: round 1 (exam and Collins words), chunk 1.
+these|【常用】限定词：这些（this 的复数）||【常用】代词：这些（人或物）||代词：如今，近来（these days）
+those|【常用】限定词：那些（that 的复数）||【常用】代词：那些（人或物）||【常用】代词：（符合某条件的）人们（those who…）
+lord|【常用】名词：（英国）贵族；勋爵（Lord）||【常用】名词：（中世纪的）领主；主人||【常用】名词：上帝，主（the Lord）||感叹词：天哪（Good Lord!）||动词：对…作威作福（lord it over sb）||名词：（英国）上议院（the Lords）
+defence|【常用】名词：防御，保卫；防御物（美 defense）||【常用】名词：国防||【常用】名词：辩护；（法庭）辩方（the defence）||名词：（球队的）防守，后卫
+okay|【常用】感叹词：好，行；明白了||【常用】形容词：可以的，还不错的；没事的||副词：还行地，顺利地||动词：同意，批准||名词：许可，同意（give the okay）
+queen|【常用】名词：女王；王后||名词：（国际象棋的）后；（纸牌的）Q||名词：（某领域的）王后，出众的女性||名词：蜂王，蚁后
+august|【常用】名词：八月（August）||形容词：威严的，庄严的
+offence|【常用】名词：违法行为，罪行（美 offense）||【常用】名词：冒犯，得罪（take offence 生气）||名词：（体育、军事）进攻
+grey|【常用】形容词：灰色的（美 gray）||【常用】名词：灰色||【常用】形容词：（头发）花白的||形容词：（天气）阴沉的；沉闷乏味的||形容词：界限不清的（grey area）||动词：变灰；头发变白
+councillor|【常用】名词：（地方）议会议员（美 councilor）
+licence|【常用】名词：执照，许可证（美 license）||名词：许可；放纵的自由
+bay|【常用】名词：海湾||【常用】名词：隔间；（停车、装货等的）分隔区||短语：不让…靠近，遏制（keep/hold sth at bay）||动词：（猎犬）吠叫；（人群）叫嚷要求（bay for blood）||名词：月桂树（bay leaf 香叶）||形容词：（马）红棕色的
+honour|【常用】名词：荣誉，光荣；尊敬（美 honor）||【常用】名词：气节，道义；名誉||【常用】动词：尊敬，表彰||【常用】动词：信守，履行（承诺、协议）||短语：为纪念…（in honour of）||名词：（大学）优等成绩（honours）
+enquiry|【常用】名词：询问，打听（=inquiry）||【常用】名词：（正式的）调查（enquiry into）
+judgement|【常用】名词：判断；判断力（=judgment）||【常用】名词：看法，评价||名词：（法庭的）判决
+favourite|【常用】形容词：最喜欢的（美 favorite）||【常用】名词：最喜欢的人或事物||名词：（比赛中）最被看好者，热门||名词：宠儿，受偏爱者||名词：（浏览器）收藏夹（favourites）
+practise|【常用】动词：练习（美 practice）||【常用】动词：从事（医生、律师等职业）（practise law）||【常用】动词：实行，奉行（习俗、信仰等）
+cheque|【常用】名词：支票（美 check）
+favour|【常用】名词：帮忙，恩惠（do sb a favour）（美 favor）||【常用】名词：赞同，支持（in favour of）||【常用】动词：偏爱；赞成||动词：有利于||名词：偏袒；青睐（out of favour 失宠）
+bush|【常用】名词：灌木，灌木丛||名词：（澳洲、非洲的）荒野（the bush）||短语：拐弯抹角（beat around the bush）
+pacific|【常用】形容词：太平洋的（Pacific）||【常用】名词：太平洋（the Pacific）||形容词：爱好和平的；平静的
+traveller|【常用】名词：旅行者，旅客（美 traveler）||名词：（英国、爱尔兰）四处迁居的流动居民
+sophisticated|【常用】形容词：老练的，见多识广的||【常用】形容词：（机器、方法等）复杂精密的，先进的||形容词：有品位的，高雅的
+petrol|【常用】名词：（英）汽油（美 gas / gasoline）
+fibre|【常用】名词：（织物、肌肉等的）纤维（美 fiber）||【常用】名词：膳食纤维||名词：（道德）力量，品格（moral fibre）||名词：光纤
+ford|【常用】名词：可涉水而过的浅滩||动词：涉水过（河）||名词：福特汽车（Ford）
+unexpected|【常用】形容词：意想不到的，意外的||副词：unexpectedly 出乎意料地（加 -ly）
+lorry|【常用】名词：（英）卡车，货车（美 truck）
+harbour|【常用】名词：港口，海港（美 harbor）||【常用】动词：心怀，怀有（恶意、疑虑等）||【常用】动词：窝藏，包庇||动词：藏有，是…的栖息处
+pensioner|【常用】名词：领养老金的人，退休老人
+whisky|【常用】名词：威士忌酒（美、爱尔兰 whiskey）
+polytechnic|【常用】名词：理工学院||形容词：理工科的，多种技术的
+marvellous|【常用】形容词：极好的，绝妙的（美 marvelous）
+envisage|【常用】动词：设想，展望（美 envision）
+eagle|【常用】名词：鹰，雕||名词：（高尔夫）老鹰球（低于标准杆两杆）
+plc|【常用】名词：（英）股份有限公司，上市公司（public limited company）
+neighbourhood|【常用】名词：街区，社区（美 neighborhood）||名词：附近，邻近地区||短语：大约（in the neighbourhood of）
+firstly|【常用】副词：首先，第一
+organiser|【常用】名词：组织者，筹办者（美 organizer）||名词：记事簿；收纳用品
+carer|【常用】名词：（英）照料者，护理者（美 caregiver）
+afterward|【常用】副词：后来，以后（英 afterwards）
+bloke|【常用】名词：（英口语）家伙，男人
+utilize|【常用】动词：利用，运用（英 utilise）
+fortnight|【常用】名词：（英）两星期
+enquire|【常用】动词：询问，打听（enquire about）（=inquire）||动词：调查（enquire into）||短语：问候（enquire after sb）
+favourable|【常用】形容词：有利的，适宜的（美 favorable）||【常用】形容词：赞许的，肯定的||形容词：讨人喜欢的（favourable impression）
+loch|【常用】名词：（苏格兰的）湖；狭长海湾
+catalog|【常用】名词：目录，商品目录（英 catalogue）||动词：编入目录；逐一列出||名词：一连串（坏事）（a catalog of）
+onwards|【常用】副词：（从某时）起一直（from… onwards）||副词：向前，继续前进
+motorway|【常用】名词：（英）高速公路（美 freeway / expressway）
+graph|【常用】名词：曲线图，图表||动词：用图表表示
+wicket|【常用】名词：（板球）三柱门||名词：（板球）一次出局；球道||短语：处境不利（on a sticky wicket）||名词：小门；售票窗口
+jewellery|【常用】名词：珠宝，首饰（美 jewelry）
+neighboring|【常用】形容词：邻近的，相邻的（英 neighbouring）
+pence|【常用】名词：便士（penny 的复数）
+lordship|【常用】名词：（对贵族、法官的尊称）阁下，大人（his/your Lordship）||名词：贵族身份；统治权
+utterance|【常用】名词：话语，言辞||名词：说话，表达（give utterance to）
+telegraph|【常用】名词：电报；电报机||动词：发电报||动词：（无意中）流露，泄露（意图）
+knight|【常用】名词：（中世纪的）骑士||【常用】名词：（英国的）爵士||名词：（国际象棋的）马||动词：封…为爵士
+min|【常用】名词：分钟（minute 的缩写）||名词：最小值，最低限度（minimum 的缩写）
+colourful|【常用】形容词：色彩鲜艳的（美 colorful）||【常用】形容词：丰富多彩的，有趣的||形容词：（语言）粗俗的
+wounded|【常用】形容词：受伤的||【常用】名词：伤员（the wounded）||形容词：（感情）受伤害的
+lexical|【常用】形容词：词汇的
+labourer|【常用】名词：体力劳动者，工人（美 laborer）
+aluminium|【常用】名词：铝（美 aluminum）
+heath|【常用】名词：（长有石南等植物的）荒野，荒原
+mould|【常用】名词：模具，模子（美 mold）||【常用】名词：霉，霉菌||【常用】动词：塑造，使成形；影响（性格等）||名词：（人的）类型，气质||动词：发霉
+shilling|【常用】名词：先令（英国旧币，1 镑 = 20 先令）||名词：先令（肯尼亚等东非国家货币）
+carol|【常用】名词：颂歌，圣诞颂歌（Christmas carol）||动词：唱圣诞颂歌；欢快地唱
+maths|【常用】名词：（英）数学（美 math）
+behavioural|【常用】形容词：行为的（美 behavioral）
+postwar|【常用】形容词：战后的
+honourable|【常用】形容词：可敬的，高尚的（美 honorable）||形容词：光荣的；体面的||形容词：（对议员、法官等的尊称）尊敬的（the Honourable）
+armour|【常用】名词：盔甲（美 armor）||【常用】名词：装甲；装甲部队||名词：（动植物的）保护壳
+advert|【常用】名词：（英）广告（advertisement 的简称）
+consultancy|【常用】名词：咨询公司||名词：咨询，顾问工作
+inquest|【常用】名词：死因审讯，验尸调查||名词：（对失败等的）检讨，调查
+telly|【常用】名词：（英口语）电视，电视机
+odour|【常用】名词：气味（多指难闻的）（美 odor）
+goalkeeper|【常用】名词：守门员
+manoeuvre|【常用】名词：策略，手段（美 maneuver）||【常用】动词：（巧妙地）移动，操纵||【常用】名词：（熟练、谨慎的）动作，操作||名词：军事演习（manoeuvres）||动词：用计谋，耍手段||短语：回旋余地（room for manoeuvre）
+aeroplane|【常用】名词：（英）飞机（美 airplane）
+sceptical|【常用】形容词：怀疑的，持怀疑态度的（美 skeptical）（sceptical of/about）
+destine|【常用】动词：注定；预定（常用被动 be destined to/for）||动词：（货物等）运往（be destined for）
+pearl|【常用】名词：珍珠||名词：珍珠状物，（露水等的）圆珠||短语：金玉良言（pearls of wisdom）||名词：珍品，杰出的人或物
+exchequer|【常用】名词：（英国）财政部（the Exchequer）；国库||短语：（英国）财政大臣（Chancellor of the Exchequer）
+bookshop|【常用】名词：（英）书店（美 bookstore）
+barrister|【常用】名词：（英国等的）出庭律师，大律师
+artefact|【常用】名词：（有历史价值的）人工制品，文物（美 artifact）||名词：假象，（技术造成的）失真
+duchess|【常用】名词：公爵夫人；女公爵
+sulphur|【常用】名词：硫，硫磺（美 sulfur）
+accountancy|【常用】名词：会计工作，会计学
+tenancy|【常用】名词：（房屋、土地的）租用，租赁；租期
+indemnity|【常用】名词：（对损失的）保障||名词：赔偿金，赔款||名词：（法律责任的）豁免
+downwards|【常用】副词：向下；（数量、水平）下降（美 downward）
+speciality|【常用】名词：特色菜，特产（美 specialty）||【常用】名词：专业，专长
+plough|【常用】名词：犁（美 plow）||【常用】动词：犁地，耕地||动词：费力穿过（plough through）；猛撞（plough into）||动词：投入（资金）（plough sth into）||动词：坚持继续（plough on）
+cosy|【常用】形容词：温暖舒适的（美 cozy）||【常用】形容词：亲切友好的，融洽的||形容词：（关系）过于亲密、互相图利的||名词：（茶壶等的）保温罩||短语：讨好，套近乎（cosy up to sb）
+frost|【常用】名词：霜；霜冻，严寒天气||【常用】动词：结霜（frost over/up）||动词：（美）给（蛋糕）加糖霜
+acknowledgement|【常用】名词：承认（=acknowledgment）||【常用】名词：感谢，致谢；（书前的）致谢（acknowledgements）||名词：（信件等的）收讫通知，回执||名词：（对人的）招呼，示意
+endeavour|【常用】名词：努力，尝试；事业（美 endeavor）||【常用】动词：努力，尽力（endeavour to do）
+scepticism|【常用】名词：怀疑，怀疑态度（美 skepticism）
+polished|【常用】形容词：擦亮的，光亮的||【常用】形容词：（表演、作品等）精湛的，娴熟的||形容词：优雅的，有教养的
+halve|【常用】动词：减半||动词：把…平分成两半
+sunglasses|【常用】名词：太阳镜，墨镜
+footpath|【常用】名词：（乡间的）步行小路||名词：（澳、新）人行道
+daft|【常用】形容词：（英口语）傻的，荒唐的
+cozy|【常用】形容词：温暖舒适的（英 cosy）||【常用】形容词：亲切友好的，融洽的||形容词：（关系）过于亲密、互相图利的||名词：（茶壶等的）保温罩||短语：讨好，套近乎（cozy up to sb）
+exemplify|【常用】动词：是…的典型，体现||【常用】动词：举例说明
+construe|【常用】动词：理解，解释（为）（construe sth as）
+adjourn|【常用】动词：休会，休庭；延期||动词：（休息时）移步去（adjourn to）
+diarrhoea|【常用】名词：腹泻（美 diarrhea）
+piper|【常用】名词：吹笛手；风笛手||短语：承担后果（pay the piper）
+inspectorate|【常用】名词：检查机构，督察团
+daunting|【常用】形容词：令人生畏的，艰巨的
+tentacle|【常用】名词：（章鱼等的）触手，触须||名词：（难以摆脱的）影响，势力（tentacles）
+microcomputer|【常用】名词：微型计算机
+batsman|【常用】名词：（板球）击球手
+founding|【常用】名词：创立，建立||【常用】形容词：创立的，创始的（founding member）||短语：创始人；（美国）开国元勋（founding father）
+fume|【常用】名词：（难闻或有害的）烟气，气体（常用 fumes）||【常用】动词：（心中）发怒，生气||动词：冒烟，冒气
+phd|【常用】名词：博士学位；博士（PhD）
+payoff|【常用】名词：回报，（努力的）好结果||名词：贿赂；封口费||名词：遣散费||名词：（故事等的）结局，高潮
+recede|【常用】动词：后退，渐渐远去||【常用】动词：减弱，变淡||动词：（发际线）后移；（洪水）退去
+storey|【常用】名词：（建筑物的）楼层（美 story）
+uprising|【常用】名词：起义，暴动
+dealings|【常用】名词：（商业）往来，交易；交往（dealings with）
+fingernail|【常用】名词：手指甲
+roundabout|【常用】名词：（英）环岛，环形交叉路口||【常用】形容词：迂回的，绕弯的；拐弯抹角的||名词：（英）旋转木马；（儿童）转盘
+vale|【常用】名词：山谷（多用于地名、诗歌）||短语：尘世，苦难的人间（vale of tears）
+gilt|【常用】形容词：镀金的，金色的||【常用】名词：镀金层，金色涂层||名词：（英国）政府债券（gilts）
+practicable|【常用】形容词：可行的，行得通的
+lager|【常用】名词：拉格啤酒，淡啤酒
+plow|【常用】名词：犁（英 plough）||【常用】动词：犁地，耕地||动词：费力穿过（plow through）；猛撞（plow into）||动词：投入（资金）（plow sth into）||动词：坚持继续（plow on）||动词：铲（雪）
+garrison|【常用】名词：驻军，守备部队；驻地||动词：派兵驻守
+instalment|【常用】名词：分期付款的一期（美 installment）||【常用】名词：（连载、系列的）一集，一部分
+stratum|【常用】名词：（社会）阶层（复数 strata）||名词：岩层，地层
+footballer|【常用】名词：足球运动员
+underpin|【常用】动词：支撑，构成…的基础（underpinned）||动词：加固（墙基）
+arrears|【常用】名词：欠款，拖欠（be in arrears）||短语：（工资、租金等）事后支付，后付（in arrears）
+badger|【常用】名词：獾||【常用】动词：纠缠，反复催促（badger sb into doing）
+shortcoming|【常用】名词：缺点，短处（常用 shortcomings）
+churchyard|【常用】名词：教堂墓地，教堂院子
+occupier|【常用】名词：（房屋、土地的）占用者，居住者||名词：占领者，占领军
+armored|【常用】形容词：装甲的，有防弹装甲的（英 armoured）||形容词：披盔甲的
+elector|【常用】名词：选民，有选举权的人||名词：（美国）选举人团成员
+gran|【常用】名词：（英口语）奶奶，外婆
+clench|【常用】动词：握紧（拳头）；咬紧（牙关）||动词：（用手、牙）紧紧夹住
+savor|【常用】动词：细细品味，尽情享受（英 savour）||名词：滋味，味道
+impending|【常用】形容词：（坏事等）即将发生的，迫近的
+selector|【常用】名词：（英）选拔人，选拔委员||名词：选择器，换挡装置
+fen|【常用】名词：沼泽，湿地||名词：（人民币）分
+duchy|【常用】名词：公爵领地，公国
+tsar|【常用】名词：沙皇（=czar）||名词：（政府任命的）某事务总负责人（drugs tsar）
+subsection|【常用】名词：（文件、法规的）分项，小节，款
+ibid|【常用】副词：（注释中）出处同上
+winger|【常用】名词：（足球等的）边锋
+skilful|【常用】形容词：熟练的，技术好的（美 skillful）||副词：skilfully 熟练地（加 -ly）
+emanate|【常用】动词：（从…）发出，源自（emanate from）||动词：散发，流露出
+dissatisfied|【常用】形容词：不满意的（dissatisfied with）
+sizeable|【常用】形容词：相当大的，可观的（=sizable）
+thicken|【常用】动词：（使）变浓，变稠；变厚||短语：情节变得更复杂（the plot thickens）
+despatch|【常用】动词：派遣；发送（=dispatch）||名词：派遣；发送||名词：（官方）急件；（记者的）报道
+enrol|【常用】动词：注册，报名，入学（enrol in/on）（美 enroll）
+deceased|【常用】形容词：已故的||【常用】名词：死者（the deceased）
+refrigerate|【常用】动词：冷藏
+overhear|【常用】动词：无意中听到（overhear-overheard-overheard）
+outwards|【常用】副词：向外（美 outward）
+allude|【常用】动词：间接提到，暗指（allude to）
+furnishings|【常用】名词：家具陈设，室内布置
+woollen|【常用】形容词：羊毛的，毛料的（美 woolen）||名词：毛织品，毛衣（woollens）
+pretence|【常用】名词：假装，伪装（美 pretense）||短语：以欺诈手段（under false pretences）
+endow|【常用】动词：捐款资助（学校、机构等）||【常用】动词：赋予（be endowed with 天生具有）
+supersede|【常用】动词：取代，代替
+draught|【常用】名词：穿堂风，冷风（美 draft）||【常用】形容词：（啤酒）桶装散卖的||名词：一口（的量）||名词：（英）西洋跳棋（draughts）
+beckon|【常用】动词：招手示意，召唤||动词：吸引，诱惑||动词：（事情）即将来临
+wince|【常用】动词：（因疼痛、尴尬而）皱眉蹙脸，龇牙咧嘴||名词：皱眉蹙脸的表情
+hypothesize|【常用】动词：假设，提出假说（英 hypothesise）
+cliche|【常用】名词：陈词滥调；老套的事物（=cliché）
+rector|【常用】名词：（圣公会）教区牧师||名词：（某些大学、学校的）校长
+loo|【常用】名词：（英口语）厕所
+centimetre|【常用】名词：厘米（美 centimeter）
+quay|【常用】名词：码头
+jubilee|【常用】名词：（25、50、60 周年等）周年大庆（golden jubilee 五十周年）
+hooligan|【常用】名词：流氓，（尤指）闹事的球迷
+orchestrate|【常用】动词：精心策划，（暗中）组织||动词：把（乐曲）编成管弦乐
+edwardian|【常用】形容词：（英王）爱德华七世时代的（1901–1910）（Edwardian）||名词：爱德华时代的人
+wriggle|【常用】动词：扭动，蠕动||动词：扭动着行进||短语：设法逃避（wriggle out of）||名词：扭动
+infirmary|【常用】名词：医院（多用于院名）||名词：（学校、监狱等的）医务室
+cookery|【常用】名词：（英）烹饪，烹饪术
+windscreen|【常用】名词：（英）（汽车的）挡风玻璃（美 windshield）
+moorland|【常用】名词：（长满石南的）高地荒野
+glamor|【常用】名词：魅力，光彩，诱惑力（英 glamour）
+potter|【常用】名词：陶工，制陶艺人||动词：（英）悠闲地做些琐事；慢慢走动（美 putter）
+snooker|【常用】名词：斯诺克台球||动词：挫败，使陷入困境（常用被动）||动词：（斯诺克）给（对手）做障碍球
+leukaemia|【常用】名词：白血病（美 leukemia）
+stiffen|【常用】动词：（身体）变僵硬，绷紧||动词：（使）变硬，加固||动词：（态度、决心等）变坚定
+centenary|【常用】名词：一百周年纪念（美 centennial）||形容词：百年的
+liken|【常用】动词：把…比作（liken A to B）
+cricketer|【常用】名词：板球运动员
+colliery|【常用】名词：（英）煤矿（含地面建筑）
+punctuate|【常用】动词：不时打断，穿插于（be punctuated by/with）||动词：加标点符号
+inscribe|【常用】动词：题写，雕刻（文字）
+phoenix|【常用】名词：凤凰，（传说中的）不死鸟||短语：浴火重生（rise like a phoenix from the ashes）
+friar|【常用】名词：（天主教）托钵修会修士
+belongings|【常用】名词：个人财物，随身物品
+devolution|【常用】名词：（中央向地方的）权力下放
+cuckoo|【常用】名词：布谷鸟，杜鹃||形容词：（口语）疯狂的，傻的
+nought|【常用】名词：零（美 zero）||名词：无，没有（come to nought 落空，=naught）
+nan|【常用】名词：（英口语）奶奶，外婆||名词：印度烤饼，馕（=naan）
+rouge|【常用】名词：胭脂，腮红||动词：涂胭脂
+dinghy|【常用】名词：小船，小帆船；橡皮艇
+hector|【常用】动词：威吓，盛气凌人地训斥
+engender|【常用】动词：产生，引起（感情、局面等）
+fiver|【常用】名词：（英口语）五英镑（钞票）；（美）五美元
+peasantry|【常用】名词：（总称）农民，农民阶级
+insolvency|【常用】名词：无力偿债，破产
+unnoticed|【常用】形容词：未被注意到的（go unnoticed）
+remand|【常用】动词：将（被告）还押候审（be remanded in custody）||【常用】名词：还押候审（on remand）||动词：（上级法院将案件）发回重审
+reshuffle|【常用】名词：（内阁等的）改组，人事调整||【常用】动词：改组，调整职务||动词：重新洗牌
+scurry|【常用】动词：（小步）匆匆跑，疾走||名词：匆忙奔跑
+mam|【常用】名词：（英方言）妈妈
+rouble|【常用】名词：卢布（俄罗斯货币）（美 ruble）
+ferret|【常用】名词：雪貂||动词：翻找，搜寻||短语：查出，搜出（ferret out）
+dolly|【常用】名词：（儿语）洋娃娃||名词：（搬运重物的）小推车；移动摄影车
+paralyse|【常用】动词：使瘫痪，使麻痹（美 paralyze）||【常用】动词：使停顿；使（因恐惧等）不能动弹
+algae|【常用】名词：藻类，水藻（单数 alga）
+transcribe|【常用】动词：把（录音、讲话等）转写成文字；抄录||动词：改编（乐曲）||动词：音译，用音标标出
+calibre|【常用】名词：（人的）才干；水准，质量（美 caliber）||名词：（枪炮的）口径
+meagre|【常用】形容词：微薄的，贫乏的（美 meager）
+overshadow|【常用】动词：使蒙上阴影，使扫兴||【常用】动词：使黯然失色，使相形见绌||动词：（高大物体）遮蔽
+dignified|【常用】形容词：庄重的，有尊严的
+somber|【常用】形容词：忧郁的，严肃沉重的（英 sombre）||形容词：昏暗的，暗色的
+engulf|【常用】动词：吞没，淹没（engulfed in flames）||动词：（感情等）席卷，笼罩
+unsettle|【常用】动词：使不安，扰乱
+colonist|【常用】名词：殖民者，殖民地开拓者
+acquaint|【常用】动词：使了解，使熟悉（acquaint sb with sth）||短语：认识某人；了解某事（be acquainted with）
+pitfall|【常用】名词：隐患，易犯的错误（常用 pitfalls）
+dustbin|【常用】名词：（英）垃圾桶（美 garbage can / trash can）
+horrify|【常用】动词：使震惊，使惊骇
+permeate|【常用】动词：（思想、情绪等）弥漫，充满||【常用】动词：（液体、气味等）渗透，透入
+elapse|【常用】动词：（时间）流逝，过去
+afflict|【常用】动词：折磨，使痛苦（be afflicted with/by）
+irregularity|【常用】名词：违规行为，不正当做法||名词：不规则，不整齐；不规则之处||名词：（心跳等的）不正常
+pollster|【常用】名词：民意调查者，民调机构
+vigor|【常用】名词：精力，活力（英 vigour）
+recur|【常用】动词：再次发生，反复出现；（病）复发
+relegate|【常用】动词：使降级，把…置于次要地位（relegate sb/sth to）||动词：（英）使（球队）降级
+contrive|【常用】动词：设法做到（contrive to do）||【常用】动词：策划，（人为地）制造||动词：（巧妙地）设计，发明
+recurring|【常用】形容词：反复出现的，再次发生的
