@@ -399,6 +399,14 @@ def dictionary_explain(data, with_base=True):
         result.update(found=True, can_save=True, explanation=base, lemma=query,
             dictionary_source='我的整理词条', source_kind='personal',
             sense_key='personal:' + hashlib.sha256(query.encode()).hexdigest()[:24])
+    # A curated phrase neither dictionary lists is still a real entry.
+    variants = phrase_variants(query)
+    curated = '' if result['found'] else curated_definition(query, *variants)
+    if curated:
+        base = result['explanation']
+        base.update(valid_word=True, origin='curated', core_label='核心释义', core_meaning=curated, warning='', lemma=query)
+        result.update(found=True, can_save=True, lemma=query, dictionary_source='整理词条', source_kind='curated',
+            sense_key='curated:' + hashlib.sha256(query.encode()).hexdigest()[:24])
     if result['found']:
         result['saved_card'] = compact_card(existing) if existing else None
         if data.get('save') is True and result.get('can_save'):
@@ -407,7 +415,7 @@ def dictionary_explain(data, with_base=True):
             result['newly_collected'] = created
             with connect() as db:
                 custom = db.execute('SELECT * FROM definition_overrides WHERE word=?', (query,)).fetchone()
-        apply_core_definition(result['explanation'], custom, query, entry.get('word', ''))
+        apply_core_definition(result['explanation'], custom, query, entry.get('word', ''), *variants)
         if result.get('saved_card') and custom:
             result['saved_card']['meaning'] = custom['meaning']
         result['base_form'] = base_form(query) if with_base else None
@@ -565,6 +573,20 @@ def compact_card(row):
     card = dict(row)
     card.pop('explanation_json', None)
     return card
+
+
+def phrase_variants(query):
+    """Other spellings a phrase may be curated under: its base form (puts up with ->
+    put up with) and the same phrase with or without a leading a / the / be / to."""
+    if ' ' not in query:
+        return []
+    found = base_form(query)
+    variants = []
+    for phrase in [query] + ([found['word']] if found else []):
+        lead, rest = phrase.split(' ', 1)
+        bare = rest if lead in ('a', 'an', 'the', 'be', 'to') and ' ' in rest else phrase
+        variants += [phrase, bare, 'a ' + bare, 'an ' + bare, 'the ' + bare, 'be ' + bare]
+    return [v for v in dict.fromkeys(variants) if v != query]
 
 
 def curated_definition(*words):

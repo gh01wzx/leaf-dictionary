@@ -23,6 +23,21 @@ class DefinitionTests(unittest.TestCase):
         app.DATA_DIR=self.original
         self.temp.cleanup()
 
+    def test_curated_phrases_show_for_inflections_articles_and_phrases_outside_the_dictionaries(self):
+        core=lambda q: app.dictionary_explain({'query':q})['explanation']['core_meaning']
+        app.CORE_DEFINITIONS.update({'put up with':'【常用】动词：忍受','a piece of cake':'【常用】名词：小菜一碟','be fed up with':'【常用】形容词：受够了'})
+        for query in ('put up with','puts up with','putting up with'):
+            self.assertEqual(core(query),'【常用】动词：忍受')
+        self.assertEqual(core('piece of cake'),'【常用】名词：小菜一碟')
+        # Not in either dictionary: found through the ledger, and it can be collected.
+        result=app.dictionary_explain({'query':'fed up with','save':True})
+        self.assertTrue(result['found'])
+        self.assertEqual(result['explanation']['core_meaning'],'【常用】形容词：受够了')
+        card=app.review_next()['card']
+        self.assertEqual((card['word'],card['explanation']['core_meaning']),('fed up with','【常用】形容词：受够了'))
+        self.assertFalse(app.dictionary_explain({'query':'zzq up with'})['found'])
+        self.assertEqual(app.phrase_variants('cake'),[])
+
     def test_curated_definition_shows_for_uncollected_words_and_personal_text_wins(self):
         original=app.dictionary_explain({'query':'canonical'})['explanation']['core_meaning']
         app.CORE_DEFINITIONS['canonical']='【常用】形容词：公认的，权威的'

@@ -1,0 +1,736 @@
+# Batch 2026-11-29-ph-29: phrases and idioms missing from the source dictionaries, chunk 29.
+cinderella story|【常用】名词：灰姑娘式的故事，由默默无闻到一举成功的经历
+circle the drain|【常用】动词：（口）每况愈下，濒临垮掉或死亡
+circle the wagons|【常用】动词：（美）抱团自卫，一致对外
+circumstantial evidence|【常用】名词：间接证据，旁证
+citizen's arrest|【常用】名词：公民逮捕（普通人当场扣住嫌犯）
+civil disobedience|【常用】名词：公民抗命，非暴力不服从
+civil liberties|【常用】名词：公民自由权
+civil war|【常用】名词：内战
+claim to fame|【常用】名词：出名的原因，值得一提之处
+clam up|【常用】动词：（口）闭口不谈，突然不说话
+clamp down on|【常用】动词：严厉打击，严格限制
+clap eyes on|【常用】动词：（英口）看见，见到
+class action|【常用】名词：（美）集体诉讼
+class clown|【常用】名词：班里爱搞笑的活宝
+class struggle|【常用】名词：阶级斗争
+clean as a whistle|【常用】形容词：干干净净的||形容词：清白的，没有污点的
+clean-cut|【常用】形容词：干净整洁、看着正派的||形容词：轮廓分明的
+clean slate|【常用】名词：没有旧账的全新开始，清白的记录
+clean sweep|【常用】名词：大获全胜，包揽所有奖项||名词：彻底清除，大换血
+clean up one's act|【常用】动词：（口）改邪归正，改正不良行为
+clear-cut|【常用】形容词：明确的，一清二楚的
+clear-eyed|【常用】形容词：头脑清醒的，看得透彻的
+clear-headed|【常用】形容词：头脑清醒的
+clear one's head|【常用】动词：让头脑清醒一下
+clear one's name|【常用】动词：洗清罪名，证明清白
+clear one's throat|【常用】动词：清嗓子
+clear sailing|【常用】名词：（美）一帆风顺
+clear the decks|【常用】动词：清理杂务，准备行动
+cliff edge|【常用】名词：悬崖边缘；危急关头，骤变的临界点
+climb the ladder|【常用】动词：一步步往上爬，晋升
+climb the walls|【常用】动词：（口）烦躁得要发疯
+cling on to|【常用】动词：紧紧抓住，死守不放
+clip someone's wings|【常用】动词：限制某人的自由或权力
+cloak-and-dagger|【常用】形容词：神秘隐秘的，间谍式的
+the clock is ticking|【常用】短语：时间不多了，得抓紧
+clock watcher|【常用】名词：一心等下班的人
+close-knit|【常用】形容词：关系紧密的，团结的
+close-minded|【常用】形容词：思想封闭的，固执己见的
+close one's eyes to|【常用】动词：对…视而不见
+close quarters|【常用】名词：近距离；狭小拥挤的空间（at close quarters）
+close ranks|【常用】动词：团结起来一致对外
+close the barn door after the horse has bolted|【常用】动词：亡羊补牢，为时已晚
+close to the bone|【常用】形容词：（话）太露骨的，戳到痛处的
+close-up|【常用】名词：特写镜头
+clothes horse|【常用】名词：晾衣架||名词：（贬）讲究穿着、爱打扮的人
+cloud cuckoo land|【常用】名词：（英）脱离现实的幻想世界
+cloud nine|【常用】名词：极乐的状态（on cloud nine 高兴极了）
+cloud one's judgment|【常用】动词：影响判断力，使人看不清
+clutch at straws|【常用】动词：病急乱投医，抓救命稻草
+coat of arms|【常用】名词：盾形纹章，家徽
+cock a snook|【常用】动词：（英口）嗤之以鼻，表示蔑视
+cock and bull story|【常用】名词：荒唐的谎言，鬼话
+cock up|【常用】动词：（英口）搞砸，弄糟
+cock-up|【常用】名词：（英口）一团糟，搞砸的事
+code of silence|【常用】名词：缄默规矩，知情不报的默契
+code word|【常用】名词：暗语，暗号||名词：委婉的代称
+cog in the machine|【常用】名词：不起眼的小人物，机器上的一颗螺丝钉
+cognitive dissonance|【常用】名词：认知失调
+coin a phrase|【常用】动词：造新词（to coin a phrase 常在说套话时自嘲：套句老话）
+coin toss|【常用】名词：抛硬币；全凭运气、难以预料的事
+cold-blooded|【常用】形容词：冷酷无情的||形容词：（动物）冷血的
+cold comfort|【常用】名词：于事无补的安慰
+cold hard cash|【常用】名词：（口）现金，现钱
+cold-hearted|【常用】形容词：铁石心肠的，无情的
+the cold light of day|【常用】名词：冷静下来之后（in the cold light of day）
+cold shoulder|【常用】名词：冷落，冷淡对待||动词：冷落，不理睬
+cold snap|【常用】名词：寒潮，突然降温
+cold spell|【常用】名词：一段寒冷天气
+cold sweat|【常用】名词：冷汗（in a cold sweat 吓出冷汗）
+cold turkey|【常用】副词：突然彻底地（戒掉）（go / quit cold turkey）||名词：突然戒断及其痛苦反应
+collateral damage|【常用】名词：（军事行动的）附带平民伤亡和损失||名词：连带的损害
+collective bargaining|【常用】名词：（工会与资方的）集体谈判
+collective punishment|【常用】名词：集体惩罚，连坐
+collective unconscious|【常用】名词：集体无意识
+color blind|【常用】形容词：色盲的||形容词：不以种族肤色区别对待的
+color inside the lines|【常用】动词：循规蹈矩，按规矩办事
+come again|【常用】感叹词：（口）你说什么？再说一遍？
+come apart at the seams|【常用】动词：（计划、人）崩溃，散架
+come as a relief|【常用】动词：令人松一口气
+come as a shock|【常用】动词：令人震惊
+come full circle|【常用】动词：兜了一圈回到原点
+come-on|【常用】名词：（口）挑逗，勾引的举动||名词：招徕顾客的诱饵
+come on board|【常用】动词：加入（团队、项目）
+come out fighting|【常用】动词：积极应战，奋力反击
+come out of left field|【常用】动词：（美口）出人意料，突如其来
+come out of nowhere|【常用】动词：突然冒出来
+come out of the woodwork|【常用】动词：（贬）纷纷冒出来
+come out swinging|【常用】动词：（口）猛烈出击，强硬回应
+come rain or shine|【常用】副词：风雨无阻，无论如何
+come to grips with|【常用】动词：正视并设法应付，弄懂（难题）
+come to one's senses|【常用】动词：醒悟过来，恢复理智||动词：苏醒
+come to stay|【常用】动词：（常用完成时）长久存在，不会消失
+come to that|【常用】短语：（英口）说到这个，其实
+come under scrutiny|【常用】动词：受到严格审查
+come under the hammer|【常用】动词：被拍卖
+come unglued|【常用】动词：（美口）情绪失控；垮掉
+come unstuck|【常用】动词：（英口）失败，出岔子||动词：脱落
+come up empty|【常用】动词：（美）一无所获
+come up for air|【常用】动词：喘口气，歇一歇
+come up roses|【常用】动词：（事情）结果很好，顺利
+come up trumps|【常用】动词：（英）意外成功，表现出色
+come within an inch of|【常用】动词：差一点就，险些
+comfort food|【常用】名词：慰藉食物，家常暖心的吃食
+comfort zone|【常用】名词：舒适区
+comfortable in one's own skin|【常用】形容词：自在自信的，接纳自己的
+comic relief|【常用】名词：（严肃作品中）缓和气氛的笑料
+coming out|【常用】名词：出柜，公开性取向
+command a view of|【常用】动词：俯瞰，可眺望
+command performance|【常用】名词：御前演出；推不掉的应酬
+common decency|【常用】名词：起码的礼貌和良知
+common denominator|【常用】名词：公分母||名词：共同点，共同特征
+the common good|【常用】名词：公共利益
+common-or-garden|【常用】形容词：（英口）普普通通的，常见的
+community service|【常用】名词：社区服务（常作为轻罪惩罚）
+company town|【常用】名词：依赖一家公司的城镇
+compare apples and oranges|【常用】动词：把不能比的东西相比
+compare notes|【常用】动词：交换看法、意见
+compassion fatigue|【常用】名词：同情疲劳，爱心麻木
+compassionate leave|【常用】名词：（英）丧假，事假
+compound interest|【常用】名词：复利
+con artist|【常用】名词：骗子
+con man|【常用】名词：骗子
+confidence trick|【常用】名词：（英）骗局
+confirmation bias|【常用】名词：确认偏误，只信符合己见的证据
+confirmed bachelor|【常用】名词：铁了心不婚的男人
+consenting adult|【常用】名词：（法）自愿发生关系的成年人
+conspicuous by one's absence|【常用】形容词：因缺席反而惹人注目的
+conspicuous consumption|【常用】名词：炫耀性消费
+conspiracy theory|【常用】名词：阴谋论
+constructive criticism|【常用】名词：建设性的批评
+contempt of court|【常用】名词：藐视法庭罪
+contingency plan|【常用】名词：应急预案
+contradiction in terms|【常用】名词：自相矛盾的说法
+contrary to popular belief|【常用】副词：与普遍看法相反
+control freak|【常用】名词：（口）控制狂
+conventional wisdom|【常用】名词：普遍看法，传统观念
+cook someone's goose|【常用】动词：（口）毁掉某人的前途、计划
+cook with gas|【常用】动词：（美口）进展顺利，干得很好
+cookie-cutter|【常用】形容词：千篇一律的，一个模子刻出来的
+cool as a cucumber|【常用】形容词：十分冷静的，镇定自若的
+cool customer|【常用】名词：（口）沉得住气的人
+cool one's heels|【常用】动词：（口）干等，被晾着
+cooler heads prevail|【常用】短语：冷静的人占了上风
+cooling-off period|【常用】名词：冷静期
+cordon bleu|【常用】形容词：（厨师、菜肴）一流的
+cordon off|【常用】动词：封锁，用警戒线隔开
+core competency|【常用】名词：核心竞争力
+corporal punishment|【常用】名词：体罚
+corporate ladder|【常用】名词：公司晋升阶梯
+corporate raider|【常用】名词：企业狙击手，恶意收购者
+corporate welfare|【常用】名词：（贬）政府给企业的补贴优待
+cost-benefit analysis|【常用】名词：成本效益分析
+cost-effective|【常用】形容词：划算的，性价比高的
+cottage industry|【常用】名词：家庭手工业||名词：围绕某事兴起的小产业
+couch potato|【常用】名词：（口）整天窝在沙发上看电视的懒人
+could have fooled me|【常用】短语：（口）我可看不出来，鬼才信
+could use a hand|【常用】动词：（口）需要人帮忙
+couldn't agree more|【常用】短语：完全同意
+couldn't be better|【常用】短语：好得不能再好
+couldn't help but|【常用】动词：忍不住，不由得
+count me in|【常用】短语：（口）算我一个
+count on one hand|【常用】动词：屈指可数（can count on one hand）
+count one's blessings|【常用】动词：知足惜福
+count one's chickens before they hatch|【常用】动词：过早乐观，八字没一撇就高兴
+count sheep|【常用】动词：（失眠时）数羊
+count to ten|【常用】动词：数到十，先压住火气
+country bumpkin|【常用】名词：（贬）乡巴佬
+country cousin|【常用】名词：没见过世面的乡下亲戚
+coup d'etat|【常用】名词：政变
+coup de grace|【常用】名词：最后的致命一击
+the courage of one's convictions|【常用】名词：坚持己见的勇气（have the courage of one's convictions）
+court disaster|【常用】动词：自找灾祸
+court of public opinion|【常用】名词：舆论法庭，公众的评判
+court order|【常用】名词：法院命令
+cover all the bases|【常用】动词：考虑周全，面面俱到
+cover one's ass|【常用】动词：（粗）给自己留后路，免担责任
+cover one's back|【常用】动词：（口）给自己留后路，免担责任
+cozy up to|【常用】动词：（口）讨好，套近乎
+crack a book|【常用】动词：（美口）翻开书学习（常用否定）
+crack of dawn|【常用】名词：破晓，天刚亮
+crack the code|【常用】动词：破解密码||动词：找到诀窍
+cracked up to be|【常用】形容词：吹嘘的那么好（not all it's cracked up to be 名不副实）
+cradle-robber|【常用】名词：（美口）找比自己小很多的恋人的人
+cradle to grave|【常用】副词：从出生到死亡，一辈子
+cramp someone's style|【常用】动词：（口）使人放不开，妨碍施展
+crash and burn|【常用】动词：（口）一败涂地，惨败
+crash diet|【常用】名词：速效节食
+crazy like a fox|【常用】形容词：装疯卖傻、其实很精明的
+the cream of the crop|【常用】名词：精英，最优秀的
+creative accounting|【常用】名词：做假账（钻规则空子）
+creature comforts|【常用】名词：物质享受，舒适的生活条件
+creature of habit|【常用】名词：按习惯行事的人
+credibility gap|【常用】名词：信用差距，言行不一造成的不信任
+credit crunch|【常用】名词：信贷紧缩
+credit where credit is due|【常用】短语：该表扬的就得表扬
+creme de la creme|【常用】名词：精英，顶尖人物
+crime doesn't pay|【常用】短语：犯罪没有好下场
+crime of passion|【常用】名词：激情犯罪，情杀
+crime wave|【常用】名词：犯罪高峰
+crisis of confidence|【常用】名词：信任危机
+crisis of conscience|【常用】名词：良心不安，道德挣扎
+critical thinking|【常用】名词：批判性思维
+crocodile tears|【常用】名词：鳄鱼的眼泪，假慈悲
+cross one's fingers|【常用】动词：祈求好运
+cross-purposes|【常用】名词：互相误解、各说各的（at cross-purposes）
+cross-reference|【常用】名词：相互参照||动词：互相对照
+cross swords|【常用】动词：交锋，争论
+cross that bridge when one comes to it|【常用】动词：到时候再说，船到桥头自然直
+cross the aisle|【常用】动词：（美）跨党派合作或投票
+cross the floor|【常用】动词：（英）（议员）倒戈，改投他党
+cross the rubicon|【常用】动词：破釜沉舟，走上不归路
+crossed wires|【常用】名词：误会，沟通出错
+crowd control|【常用】名词：人群管控
+crowd-pleaser|【常用】名词：讨大众喜欢的人或物
+crown jewel|【常用】名词：最珍贵的部分，瑰宝||名词：（复数）御宝
+crowning glory|【常用】名词：最辉煌的成就||名词：（戏谑）一头秀发
+cruel and unusual punishment|【常用】名词：（法）残酷而不寻常的刑罚
+cruel to be kind|【常用】形容词：为了对方好而狠心的
+cruise control|【常用】名词：（汽车）定速巡航||名词：轻松应付的状态
+cruising for a bruising|【常用】形容词：（口）找打的，自讨苦吃的
+crunch numbers|【常用】动词：处理大量数据，算账
+crunch time|【常用】名词：（口）关键时刻
+crux of the matter|【常用】名词：问题的关键
+cry on someone's shoulder|【常用】动词：向某人哭诉
+cry one's eyes out|【常用】动词：哭得死去活来
+cry over spilt milk|【常用】动词：为无法挽回的事懊恼（常用否定）
+crying need|【常用】名词：迫切需要
+crying shame|【常用】名词：太可惜、太不像话的事
+cue someone in|【常用】动词：（美口）给某人提示、通报情况
+cul de sac|【常用】名词：死胡同||名词：绝境，僵局
+cult classic|【常用】名词：小众经典作品
+cult following|【常用】名词：一批狂热粉丝
+cult of personality|【常用】名词：个人崇拜
+culture shock|【常用】名词：文化冲击
+culture vulture|【常用】名词：（口）痴迷文化艺术的人
+curate's egg|【常用】名词：（英）好坏参半的东西
+curiosity killed the cat|【常用】短语：好奇害死猫
+curry favor|【常用】动词：拍马屁，讨好（curry favor with）
+curtain call|【常用】名词：谢幕
+curtain raiser|【常用】名词：开场小戏；序幕
+cut a fine figure|【常用】动词：显得仪表堂堂
+cut a long story short|【常用】动词：（英）长话短说（to cut a long story short）
+cut a swathe through|【常用】动词：大片摧毁，横扫
+cut class|【常用】动词：（美）逃课
+cut corners|【常用】动词：偷工减料，图省事走捷径
+cut from whole cloth|【常用】形容词：（美）纯属捏造的
+cut off one's nose to spite one's face|【常用】动词：为赌气而害了自己
+cut one's coat according to one's cloth|【常用】动词：量入为出，量力而行
+cut one's losses|【常用】动词：及时止损
+cut one's teeth|【常用】动词：初试身手，积累最初经验（cut one's teeth on）
+cut-price|【常用】形容词：（英）减价的，廉价的
+cut-rate|【常用】形容词：（美）减价的，廉价的
+cut someone some slack|【常用】动词：（口）对某人宽容点，放某人一马
+cut the cord|【常用】动词：断开联系，走向独立||动词：（口）停订有线电视
+cut the crap|【常用】动词：（粗）少废话，别胡扯
+cut the gordian knot|【常用】动词：快刀斩乱麻
+cut the ribbon|【常用】动词：剪彩
+cut-throat|【常用】形容词：（竞争）残酷激烈的
+cut ties|【常用】动词：断绝关系（cut ties with）
+cut to ribbons|【常用】动词：撕成碎片；痛击，痛批
+cut to the chase|【常用】动词：（口）开门见山，直奔主题
+cut up about|【常用】形容词：（英口）为…伤心难过的
+daddy's girl|【常用】名词：爸爸的宝贝女儿
+daily bread|【常用】名词：每日的食粮，生计
+daily grind|【常用】名词：日复一日的苦差
+damage limitation|【常用】名词：（英）把损害减到最小的补救
+damaged goods|【常用】名词：受损的货物||名词：（贬）有过创伤、名声受损的人
+damn with faint praise|【常用】动词：名褒实贬，明夸暗损
+damned if you do and damned if you don't|【常用】短语：做也不是，不做也不是
+damp squib|【常用】名词：（英）令人失望的事，哑炮
+damsel in distress|【常用】名词：（谐）落难的女子
+dance around|【常用】动词：绕圈子，回避（问题）
+dance on someone's grave|【常用】动词：为某人的死或倒霉而幸灾乐祸
+dance the night away|【常用】动词：彻夜跳舞
+dangle a carrot|【常用】动词：用好处引诱
+the dark ages|【常用】名词：黑暗时代；（谐）落后的旧时代
+dark side|【常用】名词：阴暗面
+darken someone's door|【常用】动词：登某人的门（常用否定，不受欢迎）
+the darkest hour is just before the dawn|【常用】短语：黎明前最黑暗
+dash someone's hopes|【常用】动词：使某人希望破灭
+date rape|【常用】名词：约会强奸
+david and goliath|【常用】形容词：以小对大的，强弱悬殊的
+day in and day out|【常用】副词：日复一日，天天如此
+day of reckoning|【常用】名词：算总账的日子，报应之日
+day of rest|【常用】名词：安息日，休息日
+day tripper|【常用】名词：一日游游客
+daylight robbery|【常用】名词：（英口）漫天要价，宰人
+days are numbered|【常用】短语：（某人）时日无多，快完蛋了
+days of yore|【常用】名词：（旧）往昔，从前
+de jure|【常用】形容词：（正式）法律上的||副词：（正式）依照法律
+de rigueur|【常用】形容词：（正式）礼节或时尚要求的，必需的
+de trop|【常用】形容词：（正式）多余的，碍事的
+dead and buried|【常用】形容词：早已了结的，彻底过去的
+dead and gone|【常用】形容词：死去的，早已不在的
+dead as a dodo|【常用】形容词：早已绝迹的，完全过时的
+dead as a doornail|【常用】形容词：死透了的；彻底没用的
+dead beat|【常用】形容词：（口）累垮的
+dead cat bounce|【常用】名词：（股价）暴跌中的短暂反弹
+dead cert|【常用】名词：（英口）十拿九稳的事
+dead duck|【常用】名词：（口）注定失败的人或事
+dead-end job|【常用】名词：没前途的工作
+dead giveaway|【常用】名词：（口）一看便知的破绽
+dead in one's tracks|【常用】副词：（stop dead in one's tracks）猛然停住
+dead loss|【常用】名词：（英口）没用的人或东西||名词：净亏损
+dead man's shoes|【常用】名词：要等前任死去或离职才能接替的职位
+dead of night|【常用】名词：深夜（in the dead of night）
+dead presidents|【常用】名词：（美俚）钞票
+dead reckoning|【常用】名词：（航海）航位推算
+dead ringer|【常用】名词：（口）长得一模一样的人（dead ringer for）
+dead silence|【常用】名词：一片死寂
+dead tired|【常用】形容词：累得要死的
+deadly sin|【常用】名词：（宗教）死罪，七宗罪之一
+deal breaker|【常用】名词：使交易告吹的事，不可接受的条件
+deal someone a blow|【常用】动词：给某人以打击
+dearth of|【常用】名词：（正式）…的缺乏
+death by a thousand cuts|【常用】名词：千刀万剐；一点点被拖垮
+death knell|【常用】名词：丧钟，终结的征兆（sound the death knell for）
+death rattle|【常用】名词：临终喉鸣
+death sentence|【常用】名词：死刑判决
+death spiral|【常用】名词：恶性循环，每况愈下
+death throes|【常用】名词：垂死挣扎
+death trap|【常用】名词：（口）危险的房屋或车辆
+death warrant|【常用】名词：死刑执行令（sign one's own death warrant 自取灭亡）
+death's door|【常用】名词：鬼门关（at death's door 奄奄一息）
+debt of gratitude|【常用】名词：人情债，恩情
+deep breath|【常用】名词：深呼吸（take a deep breath）
+deep cover|【常用】名词：深度卧底
+deep dive|【常用】名词：深入研究、剖析
+deep freeze|【常用】名词：冰柜||名词：搁置，冻结
+deep in thought|【常用】形容词：陷入沉思的
+deep pockets|【常用】名词：雄厚的财力
+deep-rooted|【常用】形容词：根深蒂固的
+deep-seated|【常用】形容词：根深蒂固的
+deep water|【常用】名词：困境（in deep water）
+deer in the headlights|【常用】名词：吓得呆住不知所措的人
+defining moment|【常用】名词：决定性时刻
+deja vu|【常用】名词：似曾相识的感觉
+delayed gratification|【常用】名词：延迟满足
+delusions of grandeur|【常用】名词：妄自尊大，自大妄想
+den of iniquity|【常用】名词：（常谐）罪恶的渊薮
+den of thieves|【常用】名词：贼窝
+designated driver|【常用】名词：不喝酒、负责开车的人
+desperate times call for desperate measures|【常用】短语：非常时期用非常手段
+deus ex machina|【常用】名词：（故事中）牵强的解围情节，天降救星
+the devil finds work for idle hands|【常用】短语：闲则生事
+the devil in disguise|【常用】名词：伪装的恶魔
+the devil incarnate|【常用】名词：恶魔的化身
+the devil is in the details|【常用】短语：难就难在细节上
+devil-may-care|【常用】形容词：满不在乎的，无所顾忌的
+devil take the hindmost|【常用】短语：各人自顾自，谁落后谁倒霉
+the devil you know|【常用】名词：熟悉的坏人坏事（总比未知的好）
+devil's advocate|【常用】名词：故意唱反调的人（play devil's advocate）
+dial back|【常用】动词：（美）降低，收敛
+dial down|【常用】动词：调低，缓和
+dial up|【常用】动词：拨打（电话）||动词：调高，加强
+diamond wedding|【常用】名词：钻石婚（结婚六十周年）
+die a death|【常用】动词：（英口）彻底失败，无疾而终
+die a natural death|【常用】动词：自然死亡；自然消失
+die by one's own hand|【常用】动词：（正式）自杀
+die-hard|【常用】形容词：顽固的，死忠的
+die laughing|【常用】动词：（口）笑死
+die like flies|【常用】动词：大批死去
+dig deep|【常用】动词：竭尽所能，深挖潜力||动词：慷慨解囊
+dig one's heels in|【常用】动词：固执己见，坚决不让步
+dig one's own grave|【常用】动词：自掘坟墓
+dig up dirt|【常用】动词：（口）挖黑料（dig up dirt on）
+digital divide|【常用】名词：数字鸿沟
+digital native|【常用】名词：数字原住民（从小用网络的人）
+diminishing returns|【常用】名词：收益递减
+din into|【常用】动词：反复灌输
+dint of|【常用】名词：（by dint of）凭借，靠
+dip one's toe in the water|【常用】动词：小心试水，初步尝试
+diplomatic immunity|【常用】名词：外交豁免权
+dire straits|【常用】名词：（尤指经济上的）困境（in dire straits）
+dirt cheap|【常用】形容词：（口）便宜极了的
+dirt poor|【常用】形容词：一贫如洗的
+dirty bomb|【常用】名词：脏弹（放射性炸弹）
+dirty laundry|【常用】名词：家丑，见不得人的私事（air one's dirty laundry）
+dirty linen|【常用】名词：家丑（wash one's dirty linen in public）
+dirty money|【常用】名词：黑钱，不义之财
+dirty one's hands|【常用】动词：干脏活；弄脏自己的手，做不光彩的事
+dirty word|【常用】名词：脏话||名词：招人反感的字眼
+disappear into thin air|【常用】动词：消失得无影无踪
+disappearing act|【常用】名词：（口）突然失踪，玩消失
+discretion is the better part of valor|【常用】短语：谨慎即大勇，好汉不吃眼前亏
+disposable income|【常用】名词：可支配收入
+disturb the peace|【常用】动词：（法）扰乱治安
+divide and conquer|【常用】名词：分而治之，各个击破||动词：分而治之
+divided loyalties|【常用】名词：两头为难的忠诚
+divine intervention|【常用】名词：神的干预，天助
+divine right|【常用】名词：君权神授；（谐）天生的特权
+do a disservice to|【常用】动词：对…造成损害，帮倒忙
+do a runner|【常用】动词：（英口）溜之大吉；吃霸王餐
+do as i say not as i do|【常用】短语：照我说的做，别学我的样
+do as you would be done by|【常用】短语：己所不欲，勿施于人
+do-gooder|【常用】名词：（贬）一厢情愿的行善者
+do in rome as the romans do|【常用】短语：入乡随俗
+do-it-yourself|【常用】形容词：自己动手的
+do one's damnedest|【常用】动词：（口）竭尽全力
+do someone's head in|【常用】动词：（英口）让人烦死，搞糊涂
+do one's homework|【常用】动词：做作业||动词：事先做足功课
+do one's own thing|【常用】动词：（口）做自己想做的事
+do right by|【常用】动词：善待，公正对待
+do someone a favor|【常用】动词：帮某人一个忙
+do someone a good turn|【常用】动词：做件好事帮某人
+do someone's dirty work|【常用】动词：替某人干见不得人的事
+do the dirty on|【常用】动词：（英口）暗算，坑害
+do the honors|【常用】动词：（谐）尽主人之谊（如斟酒、切蛋糕）
+do the math|【常用】动词：（美口）算一算就明白
+do the right thing|【常用】动词：做正确的事
+do the rounds|【常用】动词：（英）流传||动词：（医生）查房；巡回
+do the spadework|【常用】动词：做艰苦的准备工作
+do the talking|【常用】动词：负责发言、出面说话
+do unto others as you would have them do unto you|【常用】短语：你想人怎样待你，就怎样待人
+do wonders|【常用】动词：有奇效，大有好处（do wonders for）
+do's and don'ts|【常用】名词：注意事项，该做和不该做的事
+doctor's orders|【常用】名词：医嘱，必须照办的事
+dog and pony show|【常用】名词：（美）花哨的推销或宣传表演
+dog days|【常用】名词：三伏天，盛夏||名词：萧条期
+dog-eared|【常用】形容词：（书页）卷角的，翻旧的
+a dog in the manger|【常用】名词：占着茅坑不拉屎的人
+dog-tired|【常用】形容词：（口）累得要死的
+dog whistle|【常用】名词：狗哨||名词：（政治）只有特定人群能听懂的暗语
+dog's breakfast|【常用】名词：（英口）一团糟
+dog's dinner|【常用】名词：（英口）一团糟||名词：（like a dog's dinner）打扮得花里胡哨
+a dog's life|【常用】名词：悲惨的日子，猪狗不如的生活
+doggy bag|【常用】名词：打包袋
+dolled up|【常用】形容词：（口）打扮得漂漂亮亮的
+domestic violence|【常用】名词：家庭暴力
+domino effect|【常用】名词：多米诺效应，连锁反应
+don't be a stranger|【常用】短语：（口）常联系，常来玩
+don't bite the hand that feeds you|【常用】短语：别恩将仇报
+don't bother|【常用】短语：不必麻烦了
+don't change horses in midstream|【常用】短语：别中途换人或改变计划
+don't count your chickens before they hatch|【常用】短语：别高兴得太早，八字还没一撇
+don't do anything i wouldn't do|【常用】短语：（谐）悠着点，别太出格
+don't judge a book by its cover|【常用】短语：不要以貌取人
+don't knock it|【常用】短语：（口）别瞧不起，别急着贬低
+don't let the bedbugs bite|【常用】短语：（睡前语）好好睡
+don't let the door hit you on the way out|【常用】短语：（口）慢走不送
+don't look a gift horse in the mouth|【常用】短语：收礼别挑剔，白得的别嫌好歹
+don't mind if i do|【常用】短语：（口）那我就不客气了
+don't mind me|【常用】短语：别管我，你们继续
+don't push your luck|【常用】短语：别得寸进尺
+don't put all your eggs in one basket|【常用】短语：别孤注一掷，鸡蛋别放一个篮子里
+don't put the cart before the horse|【常用】短语：不要本末倒置
+don't quote me on that|【常用】短语：（口）我不敢打包票，别说是我说的
+don't rock the boat|【常用】短语：别惹是生非，别破坏现状
+don't shoot the messenger|【常用】短语：别迁怒于报信的人
+don't sweat it|【常用】短语：（口）别担心
+don't sweat the small stuff|【常用】短语：（口）别为小事烦恼
+don't teach your grandmother to suck eggs|【常用】短语：（英）别班门弄斧
+doom and gloom|【常用】名词：一片悲观，前景黯淡
+doom scrolling|【常用】名词：不停刷负面新闻
+doomed to failure|【常用】形容词：注定失败的
+the door is always open|【常用】短语：随时欢迎
+a dose of one's own medicine|【常用】名词：以其人之道还治其人之身
+dot the i's and cross the t's|【常用】动词：一丝不苟，做好最后的细节
+double back|【常用】动词：原路折返
+double bind|【常用】名词：两难处境
+double-blind|【常用】形容词：（试验）双盲的
+double bluff|【常用】名词：虚虚实实，故意说真话骗人
+double cross|【常用】动词：出卖，背叛（同伙）||名词：出卖，背叛
+double dealing|【常用】名词：两面派行为
+double dip|【常用】动词：（口）两头拿钱||名词：（经济）二次衰退
+double dutch|【常用】名词：（英口）听不懂的话||名词：（美）双绳跳绳
+double-edged sword|【常用】名词：双刃剑，有利有弊的事
+double entendre|【常用】名词：双关语（常带色情意味）
+double jeopardy|【常用】名词：（法）一罪二审
+double whammy|【常用】名词：（口）双重打击
+doubting thomas|【常用】名词：不见证据不信的人
+down-and-out|【常用】形容词：穷困潦倒的||名词：穷困潦倒的人
+down at heel|【常用】形容词：（英）衣衫破旧的，潦倒的
+down in the dumps|【常用】形容词：（口）情绪低落的，闷闷不乐的
+down-market|【常用】形容词：低档的，面向低端的
+down pat|【常用】副词：滚瓜烂熟（have sth down pat）
+down the hatch|【常用】感叹词：（口）干杯，一口喝下去
+down the rabbit hole|【常用】副词：越陷越深，钻进没完没了的探究
+down the road|【常用】副词：将来，日后||副词：沿路不远处
+down the toilet|【常用】副词：（口）白费，完蛋
+down the tubes|【常用】副词：（口）完蛋，泡汤
+down the years|【常用】副词：多年来
+down to a fine art|【常用】副词：熟练到家（have sth down to a fine art）
+down-to-earth|【常用】形容词：务实的，朴实的
+down tools|【常用】动词：（英）停工，罢工
+downward spiral|【常用】名词：恶性循环，每况愈下
+drag one's feet|【常用】动词：故意拖延，磨磨蹭蹭
+drag queen|【常用】名词：变装皇后（扮女装表演的男子）
+drag someone's name through the mud|【常用】动词：败坏某人名声
+dragged kicking and screaming|【常用】形容词：被硬逼着的，极不情愿的
+drain the swamp|【常用】动词：（政治）清除腐败
+drama queen|【常用】名词：（口）爱小题大做的人
+draw a line in the sand|【常用】动词：划定底线
+draw breath|【常用】动词：呼吸，活着||动词：喘口气
+draw fire|【常用】动词：招致批评（draw fire from）||动词：吸引火力
+draw first blood|【常用】动词：先得手，首先得分
+draw in one's horns|【常用】动词：收敛，节省开支
+draw lots|【常用】动词：抽签
+draw straws|【常用】动词：抽签决定
+draw the short straw|【常用】动词：抽到下下签，摊上苦差
+draw the teeth of|【常用】动词：使…失去威力
+dread to think|【常用】动词：不敢想象
+a dream come true|【常用】名词：梦想成真
+dream ticket|【常用】名词：最佳竞选搭档
+dress rehearsal|【常用】名词：彩排||名词：预演
+dress to impress|【常用】动词：盛装打扮给人留下好印象
+dressed to kill|【常用】形容词：（口）打扮得光彩照人的
+dressed to the nines|【常用】形容词：（口）盛装打扮的
+dressed up|【常用】形容词：盛装打扮的
+dribs and drabs|【常用】名词：零零星星（in dribs and drabs）
+drink and drive|【常用】动词：酒后驾车
+drink the kool-aid|【常用】动词：（美口）盲目相信，被洗脑
+drive a coach and horses through|【常用】动词：（英）轻易推翻，钻大空子
+drive someone bananas|【常用】动词：（口）把某人逼疯
+drive someone nuts|【常用】动词：（口）把某人逼疯，使人抓狂
+drive someone round the bend|【常用】动词：（英口）把某人逼疯
+driver's seat|【常用】名词：驾驶座；掌控地位（in the driver's seat）
+drop a bombshell|【常用】动词：宣布惊人的消息
+drop a clanger|【常用】动词：（英口）说错话，捅娄子
+drop a hint|【常用】动词：给出暗示
+drop-dead gorgeous|【常用】形容词：（口）美得惊人的
+drop everything|【常用】动词：放下手头一切事
+drop like flies|【常用】动词：（口）成批倒下、死去
+drop names|【常用】动词：提名人以自抬身价
+drop the act|【常用】动词：（口）别装了
+drop the charges|【常用】动词：撤销指控
+drop the hammer|【常用】动词：（美口）严厉处罚，下狠手
+drown one's sorrows|【常用】动词：借酒浇愁
+a drowning man will clutch at a straw|【常用】短语：人在绝境会抓住任何希望
+drug mule|【常用】名词：运毒者
+drum into|【常用】动词：反复灌输（drum sth into sb）
+drunk and disorderly|【常用】形容词：（法）醉酒闹事的
+drunk as a skunk|【常用】形容词：（口）烂醉如泥的
+dry eye|【常用】名词：（not a dry eye in the house）没有一个人不落泪
+dry one's eyes|【常用】动词：擦干眼泪，别哭了
+dry out|【常用】动词：变干||动词：戒酒
+dry rot|【常用】名词：（木材）干腐；内部腐败
+dry spell|【常用】名词：干旱期||名词：低谷期，一无所获的阶段
+duck and cover|【常用】动词：躲避掩护
+duck soup|【常用】名词：（美口）轻而易举的事
+due date|【常用】名词：到期日||名词：预产期
+due diligence|【常用】名词：尽职调查||名词：应尽的审慎
+dull as dishwater|【常用】形容词：乏味透顶的
+dumb luck|【常用】名词：（口）纯粹的运气，瞎猫碰上死耗子
+dust bowl|【常用】名词：风沙侵蚀区
+dust bunny|【常用】名词：（美口）床底等处的灰尘团
+the dust settles|【常用】短语：尘埃落定，事态平息
+dutch auction|【常用】名词：荷兰式拍卖（逐步降价）
+dutch courage|【常用】名词：（口）酒后之勇，借酒壮胆
+dutch treat|【常用】名词：各付各的，AA制
+dutch uncle|【常用】名词：严厉训诫的人
+duty-bound|【常用】形容词：有义务的
+duty calls|【常用】短语：职责所在，我得去了
+duty-free|【常用】形容词：免税的
+dyed-in-the-wool|【常用】形容词：彻头彻尾的，死硬的
+dying breed|【常用】名词：濒临消失的一类人
+dying day|【常用】名词：死的那天（to one's dying day 至死）
+dying wish|【常用】名词：临终遗愿
+each to their own|【常用】短语：各有所好，人各有志
+eager beaver|【常用】名词：（口）干劲十足的人
+eagle eye|【常用】名词：敏锐的目光，密切注视
+eagle-eyed|【常用】形容词：目光敏锐的
+ear-splitting|【常用】形容词：震耳欲聋的
+ear to the ground|【常用】名词：（have an ear to the ground）消息灵通，留意动向
+early adopter|【常用】名词：率先使用新产品的人
+the early bird catches the worm|【常用】短语：早起的鸟儿有虫吃
+early to bed and early to rise|【常用】短语：早睡早起（身体好）
+early warning system|【常用】名词：预警系统
+earn a living|【常用】动词：谋生
+earn one's spurs|【常用】动词：初获成功，证明自己的能力
+earn one's stripes|【常用】动词：凭努力赢得地位
+ears are burning|【常用】短语：耳朵发烫（感觉有人在议论自己）
+earth mother|【常用】名词：大地母亲；母性十足的女人
+earth-shattering|【常用】形容词：惊天动地的，极重大的
+ease into|【常用】动词：慢慢适应，逐步进入
+easy as abc|【常用】形容词：非常容易的
+easy as pie|【常用】形容词：（口）易如反掌的
+easy come easy go|【常用】短语：来得容易去得快
+easy-going|【常用】形容词：随和的，脾气好的
+easy mark|【常用】名词：容易上当的人
+easy on the eye|【常用】形容词：（英口）好看的，养眼的
+easy pickings|【常用】名词：容易得手的东西
+easy target|【常用】名词：容易受攻击的对象，软柿子
+easy way out|【常用】名词：省事的出路（take the easy way out）
+eat humble pie|【常用】动词：低头认错，赔礼道歉
+eat like a bird|【常用】动词：吃得很少
+eat one's hat|【常用】动词：（口）打赌某事不可能（不然我把帽子吃了）
+eat one's words|【常用】动词：收回前言，承认说错
+eat out of someone's hand|【常用】动词：对某人言听计从
+eat shit|【常用】动词：（粗）忍气吞声||感叹词：（粗）去死吧
+eat someone for breakfast|【常用】动词：轻易打败某人，吃定某人
+eat someone's lunch|【常用】动词：（美口）（商业上）击败某人，抢走其市场
+eating disorder|【常用】名词：饮食失调症
+ebb and flow|【常用】名词：涨落，起伏，盛衰||动词：时起时落
+ebb away|【常用】动词：逐渐消退
+echo chamber|【常用】名词：回音室，只听到相同观点的环境
+eco-friendly|【常用】形容词：环保的
+economical with the truth|【常用】形容词：（委婉）没有全说实话的
+economy of scale|【常用】名词：规模经济
+the edge of one's seat|【常用】名词：（on the edge of one's seat）紧张激动，全神贯注
+educated guess|【常用】名词：有根据的猜测
+egg on one's face|【常用】名词：（口）丢脸，出丑
+eggs in one basket|【常用】名词：（put all one's eggs in one basket）孤注一掷
+ego trip|【常用】名词：（口）自我陶醉的行为
+eke out|【常用】动词：勉强维持（生计）||动词：省着用
+elbow grease|【常用】名词：（口）（擦洗等的）力气活，苦干
+elbow room|【常用】名词：活动空间，施展余地
+elder abuse|【常用】名词：虐待老人
+elder statesman|【常用】名词：政界元老；德高望重的前辈
+elective surgery|【常用】名词：择期手术（非急需）
+electoral college|【常用】名词：（美）选举人团
+the elephant in the room|【常用】名词：大家心知肚明却避而不谈的问题
+elevator music|【常用】名词：（贬）乏味的背景音乐
+elevator pitch|【常用】名词：电梯演讲，极简短的推介
+the eleventh hour|【常用】名词：最后一刻
+elvis has left the building|【常用】短语：（谐）一切都结束了
+eminence grise|【常用】名词：（正式）幕后掌权者
+eminent domain|【常用】名词：（法）土地征用权
+emotional baggage|【常用】名词：情感包袱
+emotional blackmail|【常用】名词：情感勒索
+emotional intelligence|【常用】名词：情商
+emotional labor|【常用】名词：情绪劳动
+emotional rollercoaster|【常用】名词：情绪大起大落的经历
+the emperor's new clothes|【常用】名词：皇帝的新衣，众人不敢说破的假象
+empty calories|【常用】名词：空热量（无营养的热量）
+empty gesture|【常用】名词：空洞的姿态，做样子
+empty-handed|【常用】形容词：空手的，一无所获的
+empty nest|【常用】名词：空巢（子女离家后的家）
+empty nester|【常用】名词：空巢父母
+empty promise|【常用】名词：空头许诺
+empty suit|【常用】名词：（美口）徒有其表的主管
+empty threat|【常用】名词：虚张声势的威胁
+empty vessels make the most noise|【常用】短语：满瓶不响，半瓶晃荡
+en bloc|【常用】副词：（正式）全体，整体地
+en passant|【常用】副词：（正式）顺便
+en route|【常用】副词：在途中（en route to）
+en suite|【常用】形容词：（英）（浴室）与卧室相连的
+the end is nigh|【常用】短语：末日将至
+the end justifies the means|【常用】短语：只要目的正当，可以不择手段
+the end of an era|【常用】名词：一个时代的终结
+end of discussion|【常用】短语：（口）没得商量，到此为止
+the end of one's rope|【常用】名词：（美）山穷水尽（at the end of one's rope）
+the end of one's tether|【常用】名词：（英）忍无可忍，筋疲力尽（at the end of one's tether）
+the end of the rainbow|【常用】名词：遥不可及的美梦
+end on a high note|【常用】动词：圆满收场
+end one's days|【常用】动词：度过余生，终老
+end run|【常用】名词：（美）绕开规则或对手的手段
+ends meet|【常用】名词：（make ends meet）收支相抵，勉强维持生计
+the enemy of my enemy is my friend|【常用】短语：敌人的敌人就是朋友
+the enemy within|【常用】名词：内部的敌人
+enfant terrible|【常用】名词：言行惊世骇俗的人（常为年轻艺术家）
+english rose|【常用】名词：（英）白皙秀丽的英国女子
+enlightened self-interest|【常用】名词：利人利己的开明利己
+enough said|【常用】短语：不必多说了，明白了
+enough to go around|【常用】短语：足够分给每个人
+enough to wake the dead|【常用】短语：吵得要命
+entry-level|【常用】形容词：入门级的，初级的
+equal opportunity|【常用】名词：机会均等
+ere long|【常用】副词：（旧）不久
+err on the side of|【常用】动词：宁可偏于（err on the side of caution 宁可谨慎些）
+error of judgment|【常用】名词：判断失误
+the error of one's ways|【常用】名词：自己的过错（see the error of one's ways 痛改前非）
+escape clause|【常用】名词：免责条款，例外条款
+escape someone's notice|【常用】动词：没被某人注意到
+esprit de corps|【常用】名词：团队精神
+et al|【常用】副词：等人（列举作者等）
+et cetera|【常用】副词：等等
+eternal rest|【常用】名词：安息，长眠
+eternal triangle|【常用】名词：三角恋
+eureka moment|【常用】名词：灵光一现的时刻
+even break|【常用】名词：（口）公平的机会
+even-handed|【常用】形容词：公正的，不偏不倚的
+even keel|【常用】名词：平稳的状态（on an even keel）
+even money|【常用】名词：一赔一的赌注；对半的可能
+even stevens|【常用】形容词：（口）扯平的，平分的
+even-tempered|【常用】形容词：性情平和的
+even the playing field|【常用】动词：创造公平的竞争环境
+event horizon|【常用】名词：（黑洞的）事件视界
+every cloud has a silver lining|【常用】短语：黑暗中总有一线光明，祸中有福
+every man has his price|【常用】短语：人人都有价，没有收买不了的人
+every man jack|【常用】名词：（旧）人人，每一个人
+every minute counts|【常用】短语：分秒必争
+every nook and cranny|【常用】名词：每个角落
+every step of the way|【常用】副词：自始至终，每一步
+every tom dick and harry|【常用】名词：（口）张三李四，随便什么人
+every trick in the book|【常用】名词：一切手段，浑身解数
+every walk of life|【常用】名词：各行各业
+everybody and his brother|【常用】名词：（美口）几乎所有人
+everything but the kitchen sink|【常用】名词：（谐）几乎所有东西
+everything comes to him who waits|【常用】短语：耐心等待，自有所得
+everything happens for a reason|【常用】短语：凡事皆有因
+everything in moderation|【常用】短语：凡事适度
+evil genius|【常用】名词：邪恶天才，带坏别人的人
+the evil one|【常用】名词：魔鬼
+ex gratia|【常用】形容词：（正式）出于恩惠的，非义务的（付款）
+ex libris|【常用】名词：藏书票
+ex officio|【常用】副词：（正式）依据职权，当然地
+ex post facto|【常用】形容词：（法）事后的，追溯的
+exact revenge|【常用】动词：报复（exact revenge on）
+exception that proves the rule|【常用】名词：（因其例外而）反证规则的例子
+exception to the rule|【常用】名词：例外情况
+exchange words|【常用】动词：交谈||动词：争吵
+exclusion zone|【常用】名词：禁区
+excuse my french|【常用】短语：（口）请原谅我说粗话
+excuses excuses|【常用】感叹词：（口）借口，全是借口
+executive privilege|【常用】名词：（美）总统的行政特权
+executive summary|【常用】名词：（报告的）内容提要
+exercise in futility|【常用】名词：徒劳之举
+exit interview|【常用】名词：离职面谈
+exit poll|【常用】名词：（选举）出口民调
+exit stage left|【常用】动词：悄然退场
+exit strategy|【常用】名词：退出策略
+expectant mother|【常用】名词：孕妇
+expense account|【常用】名词：报销账户，公款开支
+expert witness|【常用】名词：（法）专家证人
+explain oneself|【常用】动词：为自己的行为作解释
+explode a myth|【常用】动词：戳穿谬论
+extenuating circumstances|【常用】名词：情有可原的情况
+the extra mile|【常用】名词：（go the extra mile）加倍努力，做得更多
+extraordinary rendition|【常用】名词：非常规引渡（秘密移送嫌犯）
+extreme unction|【常用】名词：（天主教）临终涂油礼
+eye candy|【常用】名词：（口）养眼但无内涵的人或物
+eye-catching|【常用】形容词：引人注目的
+an eye for|【常用】名词：对…的眼力（have an eye for）
+eye of the beholder|【常用】名词：（beauty is in the eye of the beholder）情人眼里出西施
+the eye of the needle|【常用】名词：针眼；极窄难过的关口
+eye-opener|【常用】名词：令人大开眼界的事
+eye-popping|【常用】形容词：（口）令人瞠目的
+eye-watering|【常用】形容词：（价格）高得惊人的
+eyeball to eyeball|【常用】副词：（口）面对面对峙
+one's eyes are bigger than one's stomach|【常用】短语：眼大肚小，点多吃不下
+eyes glaze over|【常用】短语：目光呆滞，听得走神
+eyes in the back of one's head|【常用】名词：（have eyes in the back of one's head）什么都瞒不过
+eyes on the prize|【常用】名词：（keep one's eyes on the prize）盯紧目标
+eyes wide open|【常用】副词：（with one's eyes wide open）完全清楚情况地
