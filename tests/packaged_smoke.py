@@ -36,6 +36,9 @@ def main():
             with urllib.request.urlopen(BASE) as response:
                 html = response.read().decode()
             token = re.search(r'name="leaf-token" content="([^"]+)"',html)[1]
+            # Bundled ledger and spelling variants: a missing file would only fail silently.
+            for word, meaning in (('globalisation','全球化'),('gotten','得到'),('scabies','疥疮')):
+                assert meaning in api('explain',{'query':word})['explanation']['core_meaning'], word
             info=api('info')
             assert info['version']=='1.3.0' and info['algorithm']=='FSRS-6'
             assert re.search(r'id="context-panel"[^>]*hidden', html)

@@ -37,6 +37,8 @@ class DefinitionTests(unittest.TestCase):
         self.assertEqual((card['word'],card['explanation']['core_meaning']),('fed up with','【常用】形容词：受够了'))
         self.assertFalse(app.dictionary_explain({'query':'zzq up with'})['found'])
         self.assertEqual(app.phrase_variants('cake'),[])
+        app.CORE_DEFINITIONS['globalization']='【常用】名词：全球化'
+        self.assertEqual(core('globalisation'),'【常用】名词：全球化')
 
     def test_curated_definition_shows_for_uncollected_words_and_personal_text_wins(self):
         original=app.dictionary_explain({'query':'canonical'})['explanation']['core_meaning']

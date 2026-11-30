@@ -56,6 +56,8 @@ MANIFEST = json.loads(data_file('manifest.json').read_text(encoding='utf-8'))
 # collected or not. A definition the learner wrote in the app still wins.
 CORE_LEDGER = BUNDLE / 'definitions' / 'core.json'
 CORE_DEFINITIONS = {word:entry['text'] for word, entry in json.loads(CORE_LEDGER.read_text(encoding='utf-8')).items()} if CORE_LEDGER.exists() else {}
+VARIANTS_FILE = BUNDLE / 'definitions' / 'variants.json'
+SPELLING_VARIANTS = json.loads(VARIANTS_FILE.read_text(encoding='utf-8'))['variants'] if VARIANTS_FILE.exists() else {}
 DATA_DIR = HOME / 'user_data'
 DICTIONARY_PATH = data_file('dictionary.sqlite3')
 
@@ -577,9 +579,10 @@ def compact_card(row):
 
 def phrase_variants(query):
     """Other spellings a phrase may be curated under: its base form (puts up with ->
-    put up with) and the same phrase with or without a leading a / the / be / to."""
+    put up with) and the same phrase with or without a leading a / the / be / to.
+    A single word gets its other spelling (globalisation -> globalization)."""
     if ' ' not in query:
-        return []
+        return [SPELLING_VARIANTS[query]] if query in SPELLING_VARIANTS else []
     found = base_form(query)
     variants = []
     for phrase in [query] + ([found['word']] if found else []):

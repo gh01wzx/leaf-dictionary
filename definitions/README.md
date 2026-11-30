@@ -12,6 +12,7 @@
 | `batches/*.txt` | 每一批写好的释义原文（可复用、可审阅）。文件名就是批次名，如 `2026-11-27-base-forms`。 |
 | `base-forms.json` | 生词本里“变形 / 派生词 → 原形”的处理清单：`convert` 已换成原形，`keep` 刻意保留原词并写明原因。 |
 | `skip.json` | 词典常用词里刻意不写的词（只有人名、地名意思的），`words` 命令会跳过。 |
+| `variants.json` | 拼写变体 → 台账里的词（globalisation → globalization）。变体没有自己的释义时，显示对应词的释义。 |
 | `LOG.md` | 每次应用批次自动追加一行记录。 |
 | `inbox/` | `pending` 命令生成的待整理清单（来自本机生词本，不提交到 Git）。 |
 
