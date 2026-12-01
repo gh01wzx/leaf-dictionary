@@ -50,11 +50,21 @@ test('hints reveal letters one at a time and keep spaces', () => {
 
 test('interval labels are readable', () => {
   const now = Date.parse('2026-11-18T10:00:00Z');
-  assert.equal(Study.intervalLabel('2026-11-18T10:00:30Z', now), '1 分钟后');
-  assert.equal(Study.intervalLabel('2026-11-18T10:10:00Z', now), '10 分钟后');
+  assert.equal(Study.intervalLabel('2026-11-18T10:00:30Z', now), '今天');
   assert.equal(Study.intervalLabel('2026-11-19T10:00:00Z', now), '明天');
   assert.equal(Study.intervalLabel('2026-11-25T10:00:00Z', now), '7 天后');
   assert.equal(Study.intervalLabel('2027-02-18T10:00:00Z', now), '3 个月后');
+});
+
+test('due dates are study days: a word due tomorrow afternoon is due 明天, not in 18 hours', () => {
+  const at = (day, hour, minute = 0) => new Date(2026, 10, day, hour, minute);
+  const until = (due, now) => Study.daysUntil(due.toISOString(), now.getTime());
+  assert.equal(until(at(19, 16), at(18, 22)), 1);
+  assert.equal(Study.intervalLabel(at(19, 16).toISOString(), at(18, 22).getTime()), '明天');
+  assert.equal(until(at(18, 23), at(18, 6)), 0, 'later today is today');
+  assert.equal(until(at(19, 3, 59), at(18, 22)), 0, 'before 04:00 still belongs to the day before');
+  assert.equal(until(at(19, 4), at(18, 22)), 1);
+  assert.equal(until(at(17, 22), at(18, 6)), -1);
 });
 
 test('goals never hide continuation; only the available word pool limits a batch', () => {

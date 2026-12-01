@@ -261,9 +261,14 @@ class StudyTests(helpers.TempData, unittest.TestCase):
     def test_leech_flag_after_repeated_forgetting(self):
         card_id = helpers.collect('bank')['id']
         with app.connect() as db:
-            for _ in range(app.LEECH_FAILURES):
-                db.execute('INSERT INTO reviews(card_id,rating,created,log_json) VALUES(?,?,?,?)', (card_id, 1, app.now().isoformat(), '{}'))
+            for i in range(app.LEECH_FAILURES):
+                db.execute('INSERT INTO reviews(card_id,rating,created,log_json) VALUES(?,?,?,?)', (card_id, 1, (app.now() - timedelta(days=i)).isoformat(), '{}'))
+        self.assertFalse(app.card_detail(card_id)['card']['progress']['leech'], 'not knowing a new word is not forgetting it')
+        with app.connect() as db:
+            db.execute('INSERT INTO reviews(card_id,rating,created,log_json) VALUES(?,?,?,?)', (card_id, 1, (app.now() - timedelta(days=9)).isoformat(), '{}'))
+            app.refresh_progress(db)
         self.assertTrue(app.card_detail(card_id)['card']['progress']['leech'])
+        self.assertEqual([r['failures'] for r in app.library(status='struggling')], [app.LEECH_FAILURES])
 
     def review_words(self, count, days_ago=0):
         """Record one review each for `count` distinct words on a past study day."""

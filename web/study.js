@@ -59,15 +59,19 @@ globalThis.LeafStudy = (() => {
     }).join('');
   }
 
+  // Words are due on study days (from 04:00), not at a clock time.
+  function studyDay(ms) {
+    const at = new Date(ms);
+    if (at.getHours() < 4) at.setDate(at.getDate() - 1);
+    return Date.UTC(at.getFullYear(), at.getMonth(), at.getDate()) / 86400000;
+  }
+  const daysUntil = (dueISO, nowMs = Date.now()) => studyDay(Date.parse(dueISO)) - studyDay(nowMs);
+
   function intervalLabel(dueISO, nowMs = Date.now()) {
-    const minutes = Math.max(0, (Date.parse(dueISO) - nowMs) / 60000);
-    if (minutes < 1.5) return '1 分钟后';
-    if (minutes < 60) return `${Math.round(minutes)} 分钟后`;
-    const hours = minutes / 60;
-    if (hours < 22) return `${Math.round(hours)} 小时后`;
-    const days = hours / 24;
-    if (days < 1.5) return '明天';
-    if (days < 31) return `${Math.round(days)} 天后`;
+    const days = daysUntil(dueISO, nowMs);
+    if (days <= 0) return '今天';
+    if (days === 1) return '明天';
+    if (days < 31) return `${days} 天后`;
     if (days < 365) return `${Math.round(days / 30)} 个月后`;
     return `${(days / 365).toFixed(1)} 年后`;
   }
@@ -118,5 +122,5 @@ globalThis.LeafStudy = (() => {
     return value.length > 120 || words >= 9 || (words > 1 && /[.!?;:。！？\n]/.test(value));
   }
 
-  return {clean, distance, checkAnswer, spellingOutcome, suggestedRating, hint, intervalLabel, reviewPlan, nextRefreshDelay, tokens, looksLikePassage};
+  return {clean, distance, checkAnswer, spellingOutcome, suggestedRating, hint, daysUntil, intervalLabel, reviewPlan, nextRefreshDelay, tokens, looksLikePassage};
 })();

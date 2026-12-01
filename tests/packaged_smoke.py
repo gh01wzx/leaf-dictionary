@@ -40,7 +40,7 @@ def main():
             for word, meaning in (('globalisation','全球化'),('gotten','得到'),('scabies','疥疮')):
                 assert meaning in api('explain',{'query':word})['explanation']['core_meaning'], word
             info=api('info')
-            assert info['version']=='1.4.0' and info['algorithm']=='FSRS-6'
+            assert info['version']=='1.4.1' and info['algorithm']=='FSRS-6'
             assert re.search(r'id="context-panel"[^>]*hidden', html)
             assert 'id="definition-dialog"' in html and 'id="card-sheet"' in html
             for asset, expected in (('requests.js','LatestRequest'),('speech.js','speakWord'),('study.js','checkAnswer'),('app.js','libraryPageSize'),('style.css','prefers-reduced-motion')):

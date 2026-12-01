@@ -58,7 +58,7 @@ const stateLabel = progress => progress.learned ? '学会' : STATE_LABEL[progres
 const STATE_LABEL = {new:'新词', learning:'学习中', relearning:'重新学习', review:'复习中'};
 
 let currentView = 'lookup', currentResult = null, statsData = null, settings = null;
-let review = {card:null, shown:false, busy:false, loading:false, startedAt:0, check:null, hintLevel:0, suggested:null};
+let review = {card:null, shown:false, busy:false, loading:false, startedAt:0, check:null, hintLevel:0, hintBase:0, suggested:null};
 let lastRated = null, waitTimer = null, undoBusy = false, extraBusy = false, extraRequest = null;
 let libraryFilter = 'all', libraryCursor = null, libraryBusy = false;
 const displayedWords = new Set();
@@ -756,13 +756,15 @@ async function submitRating(rating) {
   session.busy = true;
   $$('[data-rating]').forEach(el => { el.disabled = true; });
   try {
-    const data = await api('rate', {id:card.id, rating:Number(rating), version:card.card_json, mode:card.mode, result:session.check, duration_ms:Date.now() - session.startedAt, include_next:true});
+    const data = await api('rate', {id:card.id, rating:Number(rating), version:card.card_json, last_review_id:card.last_review_id, mode:card.mode, result:session.check, duration_ms:Date.now() - session.startedAt, include_next:true});
     const milestone = renderStats(data.stats);  // crossing the minimum or goal shows in the toast
     lastRated = {review_id:data.review_id, card_id:card.id, word:card.word, version:data.review_version};
     $('#undo-review').hidden = false;
-    $('#undo-review').title = `撤销对 “${card.word}” 的评分（Ctrl+Z）`;
-    const next = data.repeat ? (data.again_today ? `${card.word} · 稍后再练一次` : `${card.word} · 今天完成`)
-      : `${card.word} · ${Study.intervalLabel(data.due)}再复习${data.again_today ? '，本轮稍后再练' : ''}`;
+    // The last word left comes straight back: naming it here would give the spelling away.
+    const name = data.card?.id === card.id && data.card.mode === 'cloze' ? '刚才的词' : card.word;
+    $('#undo-review').title = `撤销对 “${name}” 的评分（Ctrl+Z）`;
+    const next = data.repeat ? (data.again_today ? `${name} · 稍后再练一次` : `${name} · 今天完成`)
+      : `${name} · ${Study.intervalLabel(data.due)}再复习${data.again_today ? '，本轮稍后再练' : ''}`;
     toast(milestone ? `${milestone}　${next}` : next, {action:undoLastRating, duration:milestone ? 8000 : undefined, celebrate:Boolean(milestone)});
     if (currentView === 'review' && review === session) {
       stopSpeech();
@@ -867,7 +869,7 @@ function strengthHTML(row) {
   if (row.paused) return '<span class="pill">已暂停</span>';
   if (row.state === 'new') return '<span class="pill accent">新词</span>';
   const r = Math.round((row.retrievability ?? 0) * 100);
-  const due = new Date(row.due) <= new Date();
+  const due = Study.daysUntil(row.due) <= 0;
   return `<span class="strength" title="模型估计的记忆强度 ${r}%，不代表实际测试成绩"><span class="meter"><span data-w="${r}"></span></span>${due ? '<span class="due-now">待复习</span>' : `<span class="muted">${Study.intervalLabel(row.due)}</span>`}</span>`;
 }
 function libraryRowHTML(row) {
@@ -901,7 +903,7 @@ function renderSheet(detail, result) {
   $('#sheet-title').innerHTML = wordHeaderHTML(card.word, result.phonetic, `<span class="pill">${card.paused ? '已暂停' : stateLabel(p)}</span>`);
   const facts = [
     p.is_new ? '还没开始复习' : `复习 ${p.reviews} 次 · 忘记 ${p.failures} 次`,
-    card.paused || p.is_new ? '' : (new Date(card.due) <= new Date() ? '现在待复习' : `下次 ${dateLabel(card.due)}（${Study.intervalLabel(card.due)}）`),
+    card.paused || p.is_new ? '' : (Study.daysUntil(card.due) <= 0 ? '今天待复习' : `下次 ${dateLabel(card.due)}（${Study.intervalLabel(card.due)}）`),
     p.is_new ? '' : p.learned ? '已学会' : `学会进度：连续 ${Math.min(p.streak, 3)} / 3 天想起${p.spelled ? '，已拼对' : settings && !settings.typing ? '' : '，还没拼对'}`,
     p.retrievability != null ? `模型估计记忆强度 ${Math.round(p.retrievability * 100)}%` : '',
     p.stability ? `记忆稳定性 ${p.stability} 天` : '',

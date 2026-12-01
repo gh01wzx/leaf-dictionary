@@ -1,12 +1,12 @@
 """User-facing review contracts: continuation, truthful counts and due-time scheduling."""
 from concurrent.futures import ThreadPoolExecutor
-from datetime import datetime, timedelta
+from datetime import datetime, timedelta, timezone
 import unittest
 from unittest.mock import patch
 
 import helpers
 import app
-from fsrs import Card, State
+from fsrs import Card, Rating, State
 
 
 class ReviewPlanTests(helpers.TempData, unittest.TestCase):
@@ -97,7 +97,7 @@ class ReviewPlanTests(helpers.TempData, unittest.TestCase):
         self.assertEqual(result['stats']['queue']['remaining'], 0)
         self.assertEqual(result['stats']['queue']['finished'], 4)
 
-    def test_delayed_recall_excludes_immediate_repeats_cloze_and_future_records(self):
+    def test_delayed_recall_excludes_immediate_repeats_and_future_records(self):
         first = helpers.collect('bank')['id']
         second = helpers.collect('exert')['id']
         prior = self.set_state(first, self.current).to_json()
@@ -116,8 +116,8 @@ class ReviewPlanTests(helpers.TempData, unittest.TestCase):
                            [(cid, rating, at.isoformat(), version, mode) for cid, rating, at, version, mode in rows])
         self.current += timedelta(seconds=2)
         result = app.stats()['retention']
-        self.assertEqual(result['reviews'], 1)
-        self.assertEqual(result['rate'], 0, 'later successful repetition must not erase the delayed failure')
+        self.assertEqual(result['reviews'], 2)
+        self.assertEqual(result['rate'], .5, 'later successful repetition must not erase the delayed failure')
 
     def test_imported_established_word_is_not_counted_as_a_new_word(self):
         card_id = helpers.collect('bank')['id']
@@ -223,10 +223,10 @@ class GradedCountTests(helpers.TempData, unittest.TestCase):
             self.assertTrue(repeat['repeat'])
             app.rate({'id':card_id, 'rating':1, 'version':repeat['card_json']})
         progress = app.card_detail(card_id)['card']['progress']
-        self.assertEqual((progress['reviews'], progress['failures'], progress['leech']), (1, 1, False))
+        self.assertEqual((progress['reviews'], progress['failures'], progress['leech']), (1, 0, False))
         self.assertEqual(app.library(status='struggling'), [], 'one forgotten day is not "常忘"')
         self.assertEqual([r['id'] for r in app.library(status='learning')], [card_id], '学习中 = started, not mastered')
-        self.assertEqual(app.library_page()['cards'][0]['failures'], 1)
+        self.assertEqual(app.library_page()['cards'][0]['failures'], 0)
 
 
 def sentence(text, pos='', gloss='', translation=''):
@@ -358,6 +358,87 @@ class StudyDayScheduleTests(Clock, unittest.TestCase):
         self.assertEqual(len(list((app.DATA_DIR / 'backups').glob('before-study-day-schedule-*.sqlite3'))), 1)
 
 
+    def test_daylight_saving_never_moves_a_word_to_a_neighbouring_day(self):
+        card = Card.from_json(helpers.collect('bank')['card_json'])
+        base, change = datetime(2027, 4, 1, tzinfo=timezone.utc), datetime(2027, 4, 4, tzinfo=timezone.utc)
+        for before, after in ((13, 12), (12, 13)):      # clocks go back, clocks go forward
+            offset = lambda t: timedelta(hours=before if t < change else after)
+            def study_day(t):
+                return (t + offset(t) - timedelta(hours=4)).date()
+            def day_start(day):
+                local = datetime(day.year, day.month, day.day, 4, tzinfo=timezone.utc)
+                return local - offset(local - timedelta(hours=before))
+            with patch('app.study_day', study_day), patch('app.day_start', day_start):
+                for minutes in range(0, 24 * 60, 15):
+                    moment = base + timedelta(minutes=minutes)
+                    updated, _ = app.graded_review(card, Rating.Easy, moment, .9)   # 8 days: across the change
+                    plain, _ = app.scheduler(.9).review_card(card, Rating.Easy, review_datetime=moment)
+                    days = (study_day(updated.due) - study_day(moment)).days
+                    self.assertIn(days, range(6, 12))
+                    if study_day(plain.due) == study_day(moment) + timedelta(days=(plain.due - moment).days):
+                        continue
+                    # Where the clock change matters, the due moment was moved inside the right day.
+                    self.assertEqual((updated.due - day_start(study_day(updated.due))), timedelta(hours=12))
+
+    def test_library_due_list_is_the_daily_task(self):
+        card_id = helpers.collect('bank')['id']
+        self.answer(card_id, 3)
+        self.next_due(card_id, hour=1)      # hours before the clock time of the last review
+        self.assertEqual(app.stats()['queue']['due_today'], 1)
+        self.assertEqual([c['id'] for c in app.library_page(status='due')['cards']], [card_id])
+
+    def test_a_merged_backup_keeps_statistics_and_orders_history_by_time(self):
+        card_id = helpers.collect('exert')['id']
+        for rating in (1, 3, 3, 3):
+            self.answer(card_id, rating)
+            if rating == 1:
+                self.answer(card_id, 3)
+            self.next_due(card_id)
+        before, payload = app.stats(), app.export_backup()
+        with app.connect() as db:
+            pace = app.pace(db, self.current)
+            db.execute('DELETE FROM reviews WHERE id IN (SELECT id FROM reviews ORDER BY id LIMIT 3)')
+        app.import_backup(payload)          # the three oldest reviews now have the newest ids
+        row = helpers.full_row(card_id)
+        self.assertEqual((row['streak'], row['spelled'], row['failures']), (3, 1, 0))
+        with app.connect() as db:
+            db.execute('DELETE FROM cards')
+        app.import_backup(payload)
+        after = app.stats()
+        for key in ('mastered', 'retention', 'spelling', 'forecast', 'week'):
+            self.assertEqual(after[key], before[key], key)
+        with app.connect() as db:
+            self.assertEqual(app.pace(db, self.current), pace)
+            self.assertEqual(db.execute('SELECT COUNT(*) FROM reviews WHERE prev_card_json IS NULL').fetchone()[0], 0)
+
+    def test_a_backup_from_before_study_days_is_rescheduled(self):
+        card_id = helpers.collect('bank')['id']
+        for rating in (3, 3):
+            self.answer(card_id, rating)
+            self.next_due(card_id)
+        payload = app.export_backup()
+        right = Card.from_json(payload['cards'][0]['card_json'])
+        weak = Card.from_json(payload['cards'][0]['card_json']); weak.stability = .2
+        payload['cards'][0]['card_json'] = weak.to_json()
+        for versioned, expected in ((True, .2), (False, right.stability)):
+            if not versioned:
+                del payload['schedule']
+            with app.connect() as db:
+                db.execute('DELETE FROM cards')
+            app.import_backup(payload)
+            self.assertAlmostEqual(Card.from_json(app.library()[0]['card_json']).stability, expected)
+
+    def test_the_same_question_cannot_be_answered_twice(self):
+        card_id = helpers.collect('bank')['id']
+        self.answer(card_id, 1)
+        shown = app.review_next()['card']   # the same-day repeat, open in two windows
+        answer = lambda: app.rate({'id':card_id, 'rating':1, 'version':shown['card_json'], 'mode':'recognize', 'last_review_id':shown['last_review_id']})
+        answer()
+        with self.assertRaises(app.ReviewConflict):
+            answer()
+        self.assertEqual(app.stats()['queue']['attempts_today'], 2)
+
+
 class SpellingTests(Clock, unittest.TestCase):
     def start(self, word='exert'):
         card_id = helpers.collect(word)['id']
@@ -464,6 +545,21 @@ class SpellingTests(Clock, unittest.TestCase):
         self.next_due(card_id)
         card = app.review_next(focus=card_id)['card']
         self.assertEqual((card['mode'], card['cloze']['alone']), ('cloze', True))
+
+    def test_the_meaning_above_a_sentence_does_not_give_the_word_away(self):
+        card_id = self.start()
+        self.answer(card_id, 3)
+        self.next_due(card_id)
+        app.edit_definition({'word':'exert', 'meaning':'【常用】动词：施加，运用（exert influence）\n名词：exertion 努力（加 -ion）', 'expected':''})
+        app.add_sentence({'id':card_id, 'text':'They exert pressure on prices.'})
+        hints = set()
+        for _ in range(12):
+            cloze = app.review_next(focus=card_id)['card']['cloze']
+            hints.add(cloze['hint'])
+            with app.connect() as db:       # move on to the next sentence in the rotation
+                db.execute("INSERT INTO reviews(card_id,rating,created,log_json,mode,result) VALUES(?,3,'2020-01-01T00:00:00+00:00','{}','cloze','wrong')", (card_id,))
+        self.assertTrue(any('努力' in hint for hint in hints), 'the own sentence was shown')
+        self.assertFalse(any('exert' in hint for hint in hints), hints)
 
     def test_british_and_american_spellings_are_both_accepted(self):
         with patch.dict(app.SPELLING_VARIANTS, {'exhert':'exert'}):
