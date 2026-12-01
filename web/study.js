@@ -32,12 +32,21 @@ globalThis.LeafStudy = (() => {
     return {result: 'wrong'};
   }
 
-  // Produce-the-word is harder than recognition, so a correct answer counts as
-  // "记得"; a hint or a slip counts as "费力想起"; failure is "忘了".
-  function suggestedRating(result, usedHint) {
-    if (result === 'correct') return usedHint ? 2 : 3;
-    if (result === 'form' || result === 'close') return 2;
-    return 1;
+  // What a spelling attempt is worth: correct and form (another inflection) are passes;
+  // a slip or a hint is not, and hints that gave most of the word away are a failure.
+  function spellingOutcome(result, hints, answer) {
+    if (result === 'correct' || result === 'form') {
+      if (!hints) return result;
+      return hints * 2 > String(answer).replace(/[^A-Za-z]/g, '').length ? 'wrong' : 'hint';
+    }
+    return result === 'close' ? 'close' : 'wrong';
+  }
+
+  // Misspelling a word is not forgetting it: 2 says it was recognised, 1 that it was not.
+  // Giving up suggests nothing, the learner has to say which it was.
+  function suggestedRating(outcome, gaveUp) {
+    if (outcome === 'correct' || outcome === 'form') return 3;
+    return gaveUp ? null : 2;
   }
 
   function hint(answer, level) {
@@ -109,5 +118,5 @@ globalThis.LeafStudy = (() => {
     return value.length > 120 || words >= 9 || (words > 1 && /[.!?;:。！？\n]/.test(value));
   }
 
-  return {clean, distance, checkAnswer, suggestedRating, hint, intervalLabel, reviewPlan, nextRefreshDelay, tokens, looksLikePassage};
+  return {clean, distance, checkAnswer, spellingOutcome, suggestedRating, hint, intervalLabel, reviewPlan, nextRefreshDelay, tokens, looksLikePassage};
 })();

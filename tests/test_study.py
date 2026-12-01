@@ -133,7 +133,7 @@ class StudyTests(helpers.TempData, unittest.TestCase):
         self.assertGreater(intervals[0.85], intervals[0.95])
 
     def test_settings_are_validated(self):
-        for bad in ({'new_per_day':-1}, {'new_per_day':101}, {'new_per_day':True}, {'retention':0.5}, {'typing':'yes'}):
+        for bad in ({'new_per_day':-1}, {'new_per_day':101}, {'new_per_day':True}, {'daily_minutes':-1}, {'daily_minutes':181}, {'daily_minutes':True}, {'retention':0.5}, {'typing':'yes'}):
             with self.assertRaises(ValueError):
                 app.update_settings(bad)
         self.assertEqual(app.get_settings(), app.DEFAULT_SETTINGS)
@@ -142,7 +142,14 @@ class StudyTests(helpers.TempData, unittest.TestCase):
         a = helpers.collect('bank')['id']
         b = helpers.collect('field')['id']
         self.mature(a, reviews=3, stability=30.0)
+        with app.connect() as db:
+            app.refresh_progress(db)
+        self.assertEqual(app.library(status='mastered'), [], 'never spelled')
+        with app.connect() as db:
+            db.execute("UPDATE reviews SET mode='cloze',result='correct' WHERE id=(SELECT MAX(id) FROM reviews WHERE card_id=?)", (a,))
+            app.refresh_progress(db, a)
         self.assertEqual([r['id'] for r in app.library(status='mastered')], [a])
+        self.assertEqual(app.stats()['mastered'], 1)
         self.assertEqual([r['id'] for r in app.library(status='new')], [b])
         self.assertEqual(app.library(q='%'), [])
         self.assertEqual(app.library(q='_'), [])

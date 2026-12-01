@@ -28,11 +28,19 @@ test('short words tolerate only one slip', () => {
 });
 
 test('suggested ratings follow how the recall went', () => {
-  assert.equal(Study.suggestedRating('correct', false), 3);
-  assert.equal(Study.suggestedRating('correct', true), 2);
-  assert.equal(Study.suggestedRating('form', false), 2);
-  assert.equal(Study.suggestedRating('close', false), 2);
-  assert.equal(Study.suggestedRating('wrong', false), 1);
+  assert.equal(Study.suggestedRating('correct'), 3);
+  assert.equal(Study.suggestedRating('form'), 3);
+  for (const missed of ['close', 'hint', 'wrong']) assert.equal(Study.suggestedRating(missed), 2, 'a misspelling is not forgetting');
+  assert.equal(Study.suggestedRating('wrong', true), null, 'giving up: the learner decides');
+});
+
+test('hints and slips are not passes; giving most of the word away is a failure', () => {
+  assert.equal(Study.spellingOutcome('correct', 0, 'exerted'), 'correct');
+  assert.equal(Study.spellingOutcome('form', 0, 'exerted'), 'form');
+  assert.equal(Study.spellingOutcome('correct', 2, 'exerted'), 'hint');
+  assert.equal(Study.spellingOutcome('correct', 5, 'exerted'), 'wrong');
+  assert.equal(Study.spellingOutcome('close', 1, 'exerted'), 'close');
+  assert.equal(Study.spellingOutcome('wrong', 0, 'exerted'), 'wrong');
 });
 
 test('hints reveal letters one at a time and keep spaces', () => {

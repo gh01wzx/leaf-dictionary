@@ -351,6 +351,8 @@ blockquote cite { display: block; margin-top: 4px; font: 12px var(--font); color
 .cloze-input.bad { border-color: var(--bad); color: var(--bad); text-decoration: line-through; }
 .blank { display: inline-block; min-width: 4ch; border-bottom: 2px solid var(--text-3); color: transparent; }
 .cloze-feedback { min-height: 26px; margin-top: 10px; }
+.copy-line { display: flex; flex-wrap: wrap; gap: 10px; align-items: center; margin-top: 12px; color: var(--text-2); font-size: 15px; }
+.rating-buttons.two { grid-template-columns: repeat(2, 1fr); }
 .verdict { display: inline-flex; align-items: center; gap: 6px; font-weight: 600; padding: 5px 12px; border-radius: 99px; }
 .verdict.ok { color: var(--ok); background: color-mix(in srgb, var(--ok) 13%, transparent); }
 .verdict.near { color: var(--warn); background: color-mix(in srgb, var(--warn) 13%, transparent); }

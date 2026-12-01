@@ -283,5 +283,279 @@ class ClozeSenseTests(unittest.TestCase):
         self.assertEqual(self.hints('', pool, ['squeal']), [('A squeal of brakes.', '尖锐的叫声')])
 
 
+class Clock(helpers.TempData):
+    """A movable clock; `answer` grades a word as the page does."""
+
+    def setUp(self):
+        super().setUp()
+        self.current = app.day_start(app.study_day(app.now())) + timedelta(hours=18)
+        clock = patch('app.now', side_effect=lambda: self.current)
+        clock.start()
+        self.addCleanup(clock.stop)
+
+    def answer(self, card_id, rating=3, result=None):
+        card = app.review_next(focus=card_id)['card']
+        self.assertEqual(card['id'], card_id)
+        outcome = app.rate({'id':card_id, 'rating':rating, 'version':card['card_json'], 'mode':card['mode'],
+            'result':(result or 'correct') if card['mode'] == 'cloze' else None})
+        self.current += timedelta(minutes=1)
+        return card['mode'], outcome
+
+    def next_due(self, card_id, hour=12):
+        day = app.study_day(datetime.fromisoformat(helpers.full_row(card_id)['due']))
+        self.current = app.day_start(day) + timedelta(hours=hour)
+
+    def progress(self, card_id):
+        return app.card_detail(card_id)['card']['progress']
+
+
+class StudyDayScheduleTests(Clock, unittest.TestCase):
+    def test_a_review_earlier_on_the_next_day_counts_as_a_whole_day(self):
+        early, late = helpers.collect('bank')['id'], helpers.collect('exert')['id']
+        for card_id in (early, late):
+            self.answer(card_id, 2)
+            self.answer(card_id, 3)       # the repeat that finishes the day
+        day = app.day_start(app.study_day(self.current) + timedelta(days=1))
+        stability = []
+        for card_id, hour in ((early, 6), (late, 23)):      # 12 and 29 hours later
+            with app.connect() as db:
+                db.execute('UPDATE cards SET due=? WHERE id=?', (day.isoformat(), card_id))
+            self.current = day + timedelta(hours=hour)
+            self.answer(card_id, 3)
+            stability.append(Card.from_json(helpers.full_row(card_id)['card_json']).stability)
+        self.assertAlmostEqual(*stability)
+        self.assertGreater(stability[0], 2, 'a delayed recall strengthens the word')
+
+    def test_last_review_and_due_stay_real_moments(self):
+        card_id = helpers.collect('bank')['id']
+        self.answer(card_id, 3)
+        card = Card.from_json(helpers.full_row(card_id)['card_json'])
+        self.assertEqual(card.last_review, self.current - timedelta(minutes=1))
+        self.assertEqual((card.due - card.last_review).seconds, 0)
+
+    def test_old_schedules_are_replayed_once_from_the_history(self):
+        card_id, untouched = helpers.collect('bank')['id'], helpers.collect('exert')['id']
+        before = helpers.full_row(untouched)
+        start = app.day_start(app.study_day(self.current)) - timedelta(days=5)
+        times = [start + timedelta(hours=18), start + timedelta(hours=18, minutes=5), start + timedelta(days=1, hours=8), start + timedelta(days=2, hours=2)]
+        with app.connect() as db:
+            for at, rating, mode in zip(times, (1, 3, 3, 3), ('recognize', 'practice', 'recognize', 'recognize')):
+                db.execute("INSERT INTO reviews(card_id,rating,created,log_json,mode) VALUES(?,?,?,'{}',?)", (card_id, rating, at.isoformat(), mode))
+            db.execute("DELETE FROM settings WHERE key='schedule_version'")
+        app.initialize()
+        self.assertEqual(len(list((app.DATA_DIR / 'backups').glob('before-study-day-schedule-*.sqlite3'))), 1)
+        row = helpers.full_row(card_id)
+        card = Card.from_json(row['card_json'])
+        self.assertEqual(card.last_review, times[-1])
+        self.assertEqual(row['due'], card.due.isoformat())
+        self.assertGreater(card.stability, 1)
+        self.assertEqual(row['streak'], 2)
+        self.assertEqual(helpers.full_row(untouched)['card_json'], before['card_json'])
+        with app.connect() as db:
+            self.assertEqual(db.execute('SELECT COUNT(*) FROM reviews').fetchone()[0], 4, 'the history itself is kept')
+        app.initialize()
+        self.assertEqual(helpers.full_row(card_id), row, 'only once')
+        self.assertEqual(len(list((app.DATA_DIR / 'backups').glob('before-study-day-schedule-*.sqlite3'))), 1)
+
+
+class SpellingTests(Clock, unittest.TestCase):
+    def start(self, word='exert'):
+        card_id = helpers.collect(word)['id']
+        self.answer(card_id, 1)
+        self.answer(card_id, 3)
+        self.next_due(card_id)
+        return card_id
+
+    def test_one_delayed_recall_then_spelling_until_it_is_spelled(self):
+        card_id = self.start()
+        self.assertEqual(self.answer(card_id, 3)[0], 'recognize')
+        for result in ('close', 'hint'):
+            self.next_due(card_id)
+            mode, outcome = self.answer(card_id, 2, result)
+            self.assertEqual(mode, 'cloze')
+            self.assertFalse(outcome['again_today'], 'a slip was copied out and is done for today')
+            self.assertEqual(outcome['stats']['queue']['remaining'], 0)
+        self.next_due(card_id)
+        self.assertEqual(self.answer(card_id, 3, 'form')[0], 'cloze', 'another inflection is a pass')
+        self.next_due(card_id)
+        self.assertEqual(self.answer(card_id, 3)[0], 'recognize')
+
+    def test_a_word_not_spelled_at_all_is_spelled_again_today_and_next_time(self):
+        card_id = self.start()
+        self.answer(card_id, 3)
+        self.next_due(card_id)
+        before = Card.from_json(helpers.full_row(card_id)['card_json']).stability
+        mode, outcome = self.answer(card_id, 3, 'wrong')
+        with app.connect() as db:
+            row = db.execute('SELECT rating,mode,result FROM reviews ORDER BY id DESC').fetchone()
+        self.assertEqual(tuple(row), (2, 'cloze', 'wrong'), 'a word that was not spelled cannot be 记得')
+        self.assertTrue(outcome['again_today'])
+        self.assertGreaterEqual(Card.from_json(helpers.full_row(card_id)['card_json']).stability, before, 'misspelling is not forgetting')
+        mode, outcome = self.answer(card_id, 3)
+        self.assertEqual((mode, outcome['repeat'], outcome['again_today']), ('cloze', True, False))
+        self.next_due(card_id)
+        self.assertEqual(self.answer(card_id, 3)[0], 'cloze', 'a same-day repeat does not settle the spelling')
+
+    def test_forgetting_the_word_in_a_spelling_question_still_asks_for_the_spelling(self):
+        card_id = self.start()
+        self.answer(card_id, 3)
+        self.next_due(card_id)
+        _, outcome = self.answer(card_id, 1, 'close')
+        self.assertTrue(outcome['again_today'])
+        self.assertEqual(self.progress(card_id)['streak'], 0)
+        self.answer(card_id, 3)
+        self.next_due(card_id)
+        self.assertEqual(self.answer(card_id, 3)[0], 'cloze')
+
+    def test_learned_needs_three_days_in_a_row_and_one_clean_spelling(self):
+        card_id = self.start()
+        modes = []
+        for expected in (1, 2, 3):
+            modes.append(self.answer(card_id, 3)[0])
+            progress = self.progress(card_id)
+            self.assertEqual((progress['streak'], progress['learned']), (expected, expected == 3))
+            self.next_due(card_id)
+        self.assertEqual(modes, ['recognize', 'cloze', 'recognize'])
+        self.assertEqual([r['id'] for r in app.library(status='mastered')], [card_id])
+        self.assertEqual(app.library(status='learning'), [])
+        self.assertTrue(app.library_page()['cards'][0]['learned'])
+        for _ in range(4):
+            modes.append(self.answer(card_id, 3)[0])
+            self.next_due(card_id)
+        self.assertEqual(modes[2:], ['recognize', 'recognize', 'recognize', 'cloze', 'recognize'], 'then every fourth review')
+        _, outcome = self.answer(card_id, 1)
+        self.assertEqual(outcome['stats']['mastered'], 0, 'forgetting the meaning returns it to 学习中')
+        app.undo_review({'review_id':outcome['review_id']})
+        self.assertEqual(app.stats()['mastered'], 1)
+
+    def test_misspelling_a_learned_word_keeps_it_learned_but_asks_again(self):
+        card_id = self.start()
+        for _ in range(5):
+            self.answer(card_id, 3)
+            self.next_due(card_id)
+        mode, _ = self.answer(card_id, 2, 'close')
+        self.assertEqual(mode, 'cloze')
+        progress = self.progress(card_id)
+        self.assertEqual((progress['learned'], progress['respell']), (True, True))
+
+    def test_never_spelled_words_are_learned_only_when_spelling_is_off(self):
+        app.update_settings({'typing':False})
+        card_id = self.start()
+        for _ in range(3):
+            self.assertEqual(self.answer(card_id, 3)[0], 'recognize')
+            self.next_due(card_id)
+        self.assertEqual(app.stats()['mastered'], 1)
+        app.update_settings({'typing':True})
+        self.assertEqual(app.stats()['mastered'], 0)
+        self.assertEqual(self.answer(card_id, 3)[0], 'cloze')
+
+    def test_a_word_without_a_fitting_sentence_is_spelled_from_its_meaning(self):
+        question = app.build_spelling('avid', ['avid'], '【常用】形容词：热衷的（an avid reader）\n副词：avidly 热切地（加 -ly）')
+        self.assertEqual(question['answer'], 'avid')
+        self.assertTrue(question['alone'])
+        self.assertNotIn('avid', question['hint'], 'the meaning must not give the word away')
+        self.assertIn('reader', question['hint'])
+        self.assertNotIn('chute', app.build_spelling('chute', ['chute'], '【常用】名词：滑道（parachute 的简称）')['hint'])
+        phrase = app.build_spelling('cobble together', ['cobble together'], '【常用】动词：拼凑（cobble sth together）')
+        self.assertNotRegex(phrase['hint'], 'cobble|together')
+        self.assertIsNone(app.build_spelling('avid', ['avid'], ''))
+        card_id = self.start('demagogue')
+        self.answer(card_id, 3)
+        self.next_due(card_id)
+        card = app.review_next(focus=card_id)['card']
+        self.assertEqual((card['mode'], card['cloze']['alone']), ('cloze', True))
+
+    def test_british_and_american_spellings_are_both_accepted(self):
+        with patch.dict(app.SPELLING_VARIANTS, {'exhert':'exert'}):
+            card_id = self.start()
+            self.answer(card_id, 3)
+            self.next_due(card_id)
+            self.assertIn('exhert', app.review_next(focus=card_id)['card']['cloze']['accept'])
+
+    def test_a_synonym_is_not_a_mistake(self):
+        card_id = helpers.collect('reluctant')['id']
+        ask = lambda typed, hint: app.same_meaning({'id':card_id, 'typed':typed, 'hint':hint})['synonym']
+        with patch.dict(app.CORE_DEFINITIONS, {'unwilling':'【常用】形容词：不愿意的，勉强的', 'hungry':'【常用】形容词：饥饿的'}):
+            self.assertTrue(ask('unwilling', '【常用】形容词：不愿意的，不情愿的'))
+            self.assertFalse(ask('hungry', '【常用】形容词：不愿意的，不情愿的'))
+            self.assertFalse(ask('unwilling', '【常用】名词：不愿意'), 'another part of speech')
+            self.assertFalse(ask('reluctant', '【常用】形容词：不愿意的'))
+            self.assertFalse(ask('zzqx', '【常用】形容词：不愿意的'))
+            self.assertFalse(ask('', '【常用】形容词：不愿意的'))
+
+    def test_spelling_results_survive_a_backup(self):
+        card_id = self.start()
+        self.answer(card_id, 3)
+        self.next_due(card_id)
+        self.answer(card_id, 3)
+        payload = app.export_backup()
+        self.assertEqual(app.stats()['spelling'], {'reviews':1, 'rate':1.0})
+        with app.connect() as db:
+            db.execute('DELETE FROM cards')
+        app.import_backup(payload)
+        row = helpers.full_row(app.library()[0]['id'])
+        self.assertEqual((row['streak'], row['spelled']), (2, 1))
+
+
+class DailyPlanTests(Clock, unittest.TestCase):
+    def test_new_words_fill_what_the_reviews_leave_of_the_time_budget(self):
+        settings = {'new_per_day':30, 'daily_minutes':20}
+        self.assertEqual(app.new_allowance(settings, 0, (8, 24)), 30, 'never above the cap')
+        self.assertEqual(app.new_allowance(settings, 90, (8, 24)), 20)
+        self.assertEqual(app.new_allowance(settings, 500, (8, 24)), app.NEW_FLOOR, 'a few new words even on a heavy day')
+        self.assertEqual(app.new_allowance({**settings, 'new_per_day':2}, 500, (8, 24)), 2)
+        self.assertEqual(app.new_allowance({**settings, 'daily_minutes':0}, 500, (8, 24)), 30, 'no time budget')
+
+    def test_the_plan_does_not_move_while_it_is_worked_through(self):
+        app.update_settings({'new_per_day':10, 'daily_minutes':2})
+        words = ('bank', 'field', 'exert', 'reluctant', 'subtle', 'whim', 'prompt', 'ubiquitous', 'frenzy', 'abrupt')
+        ids = [helpers.collect(w)['id'] for w in words]
+        for card_id in ids[:2]:
+            card = Card.from_json(helpers.full_row(card_id)['card_json'])
+            card.state, card.step, card.stability, card.difficulty = State.Review, None, 8, 5
+            card.last_review, card.due = self.current - timedelta(days=4), self.current
+            with app.connect() as db:
+                db.execute('UPDATE cards SET card_json=?,due=? WHERE id=?', (card.to_json(), card.due.isoformat(), card_id))
+        totals, card = [], app.review_next()['card']
+        while card:
+            queue = app.stats()['queue']
+            totals.append(queue['task_total'])
+            self.current += timedelta(seconds=5)
+            card = app.rate({'id':card['id'], 'rating':3, 'version':card['card_json'], 'mode':card['mode'], 'result':'correct', 'include_next':True})['card']
+        self.assertEqual(set(totals), {2 + app.NEW_FLOOR})
+        self.assertEqual(len(totals), 2 + app.NEW_FLOOR)
+
+    def test_pace_is_measured_on_earlier_days_and_includes_repeats(self):
+        with app.connect() as db:
+            self.assertEqual(app.pace(db, self.current), (app.REVIEW_SECONDS, app.NEW_SECONDS))
+        seed = helpers.collect('bank')
+        seen = '{"last_review":"2026-01-01T00:00:00+00:00"}'
+        yesterday = self.current - timedelta(days=1)
+        with app.connect() as db:
+            for i in range(app.PACE_WORDS):
+                card_id = db.execute("INSERT INTO cards(word,sense_key,meaning,card_json,due,created,updated) VALUES(?,'t','m',?,?,?,?)",
+                    (f'w{i}', seed['card_json'], seed['due'], seed['created'], seed['updated'])).lastrowid
+                for at, prev, mode, ms in ((yesterday, seen, 'recognize', 6000), (yesterday, seen, 'practice', 4000), (self.current, seen, 'recognize', 59000),
+                        (yesterday - timedelta(days=1), None, 'recognize', 900000), (yesterday - timedelta(days=1), seen, 'practice', 5000)):
+                    db.execute("INSERT INTO reviews(card_id,rating,created,log_json,prev_card_json,mode,duration_ms) VALUES(?,3,?,'{}',?,?,?)",
+                        (card_id, at.isoformat(), prev, mode, ms))
+            review, new = app.pace(db, self.current)
+        self.assertAlmostEqual(review, 10)
+        self.assertAlmostEqual(new, 65, msg='one answer counts for at most a minute')
+
+    def test_fresh_words_come_first_then_common_before_rare(self):
+        ids = {w:helpers.collect(w)['id'] for w in ('creel', 'bank', 'effervescence', 'whim', 'abrupt')}
+        old = (self.current - timedelta(days=30)).isoformat()
+        with app.connect() as db:
+            db.execute('UPDATE cards SET created=? WHERE word!=?', (old, 'whim'))
+        order, card = [], app.review_next()['card']
+        while card:
+            order.append(card['word'])
+            self.current += timedelta(seconds=5)
+            card = app.rate({'id':card['id'], 'rating':3, 'version':card['card_json'], 'include_next':True})['card']
+        self.assertEqual(order, ['whim', 'bank', 'abrupt', 'creel', 'effervescence'])
+        self.assertEqual(len(ids), 5)
+
+
 if __name__ == '__main__':
     unittest.main()

@@ -116,8 +116,8 @@
             <button role="tab" data-filter="all" aria-selected="true">全部</button>
             <button role="tab" data-filter="due">待复习</button>
             <button role="tab" data-filter="new">新词</button>
-            <button role="tab" data-filter="learning" title="学过、还没掌握的词">学习中</button>
-            <button role="tab" data-filter="mastered">已掌握</button>
+            <button role="tab" data-filter="learning" title="学过、还没学会的词">学习中</button>
+            <button role="tab" data-filter="mastered" title="连续三个复习日想起，其中至少一次自己拼对">已学会</button>
             <button role="tab" data-filter="struggling">常忘</button>
             <button role="tab" data-filter="paused">已暂停</button>
           </div>
@@ -141,7 +141,11 @@
               <div class="stepper"><button class="icon-button" data-adjust="daily_minimum" data-by="-1" aria-label="减少最低目标">−</button><input id="setting-minimum" data-setting="daily_minimum" type="number" min="1" max="500" step="1" aria-label="最低目标"><button class="icon-button" data-adjust="daily_minimum" data-by="1" aria-label="增加最低目标">＋</button></div>
             </div>
             <div class="setting">
-              <div><strong>每日新词计划</strong><p class="muted small">每天自动安排的新词数。完成后仍可一轮轮加学，不受每日目标限制。</p></div>
+              <div><strong>每天学习时间</strong><p class="muted small">单位是分钟。先排复习，剩下的时间排新词；复习多的日子新词自动减少。填 0 表示不按时间安排。</p></div>
+              <div class="stepper"><button class="icon-button" data-adjust="daily_minutes" data-by="-5" aria-label="减少每天学习时间">−</button><input id="setting-minutes" data-setting="daily_minutes" type="number" min="0" max="180" step="1" aria-label="每天学习时间（分钟）"><button class="icon-button" data-adjust="daily_minutes" data-by="5" aria-label="增加每天学习时间">＋</button></div>
+            </div>
+            <div class="setting">
+              <div><strong>每日新词上限</strong><p class="muted small">每天最多安排的新词数。完成后仍可一轮轮加学，不受每日目标限制。</p></div>
               <div class="stepper"><button class="icon-button" data-adjust="new_per_day" data-by="-5" aria-label="减少每天新词">−</button><input id="setting-new" data-setting="new_per_day" type="number" min="0" max="100" step="1" aria-label="每天新词数"><button class="icon-button" data-adjust="new_per_day" data-by="5" aria-label="增加每天新词">＋</button></div>
             </div>
             <div class="setting">
@@ -151,8 +155,8 @@
               </div>
             </div>
             <div class="setting">
-              <div><strong>拼写填空</strong><p class="muted small">熟悉的词会改成“看句子和中文，写出这个词”，练会用，不只是认得。</p></div>
-              <label class="switch"><input type="checkbox" id="setting-typing"><span></span><span class="sr-only">拼写填空</span></label>
+              <div><strong>拼写练习</strong><p class="muted small">隔天想起过一次的词，下次改成“写出这个词”，拼对为止。练会用，不只是认得。</p></div>
+              <label class="switch"><input type="checkbox" id="setting-typing"><span></span><span class="sr-only">拼写练习</span></label>
             </div>
           </article>
           <article class="glass panel">
@@ -172,9 +176,12 @@
             <h2>复习是怎样安排的</h2>
             <ul class="science">
               <li><strong>先想再看。</strong>主动回忆比反复阅读记得牢得多（检索练习效应，Roediger &amp; Karpicke 2006）。</li>
-              <li><strong>间隔重复。</strong>FSRS-6 按每天第一次的回答，把下次复习安排到合适的那一天。今天到期的词和新词组成今日任务，打开就能学完，不用等时间。</li>
+              <li><strong>间隔重复。</strong>FSRS-6 按每天第一次的回答，把下次复习安排到合适的那一天。间隔按学习日计算，昨晚学、今天下午复习也算隔了一天。今天到期的词和新词组成今日任务，打开就能学完，不用等时间。</li>
+              <li><strong>按时间安排新词。</strong>先排复习，再按你近两周的速度用新词补满每天的学习时间。最近 7 天收录的词先学，其余从常用到生僻。</li>
               <li><strong>当场再练。</strong>答“不记得”或“费力想起”的词，本轮隔几个词后再出现，答“记得”才算完成。再练只巩固，不改变下次复习时间。</li>
-              <li><strong>从认得到会用。</strong>新词先练“看词想意思”；记牢后交替练“看句子写出词”，产出型回忆更能迁移到使用（Nation 2013；Laufer &amp; Goldstein 2004）。</li>
+              <li><strong>从认得到会用。</strong>新词先练“看词想意思”，想起过一次后改练“写出这个词”，拼对为止；拼对以后约每四次复习考一次拼写。没有合适例句的词，按释义和首字母写。练产出的词，产出测试明显更好（Webb 2005；Yanagisawa 2016）。</li>
+              <li><strong>拼错不算忘。</strong>拼错后照着写一遍，认得这个词就选“费力想起”，下次到期还考拼写。完全没拼出来的，本轮稍后再拼一次。</li>
+              <li><strong>怎样算学会。</strong>连续三个复习日都想起来，其中至少一次不用提示自己拼对。隔几天重新回忆比当天多练更管用（Rawson &amp; Dunlosky 的连续重学研究）。</li>
               <li><strong>换着语境练。</strong>填空句子在你的原句、你的造句和词典例句之间轮换，帮助形成可迁移的理解。词典例句只选和常用释义同一个意思的句子。</li>
               <li><strong>自己造句。</strong>写出自己的句子是生成式学习，造的句子也会用于以后的填空。</li>
               <li><strong>三档诚实评分。</strong>不记得 / 费力想起 / 记得。看了答案才想起来，请选“不记得”，否则会高估记忆，间隔会拉得太长。评分只影响复习安排；每日进度按学过的不同词数计算。</li>
@@ -199,7 +206,7 @@
               <dt><kbd>R</kbd></dt><dd>开始复习</dd>
               <dt><kbd>空格</kbd></dt><dd>复习时翻开答案</dd>
               <dt><kbd>1</kbd>–<kbd>3</kbd></dt><dd>评分：不记得 / 费力想起 / 记得</dd>
-              <dt><kbd>↵</kbd></dt><dd>填空时检查；之后采用建议评分</dd>
+              <dt><kbd>↵</kbd></dt><dd>拼写时检查；之后采用建议评分</dd>
               <dt><kbd>P</kbd></dt><dd>朗读当前词</dd>
               <dt><kbd>Ctrl</kbd>+<kbd>Z</kbd></dt><dd>撤销刚才的评分</dd>
               <dt><kbd>Esc</kbd></dt><dd>关闭弹窗、停止读音</dd>

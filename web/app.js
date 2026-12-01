@@ -52,7 +52,9 @@ const sheetRequest = new LeafRequests.LatestRequest();
 const libraryPageSize = 40;
 // Recall grades determine intervals. Daily progress counts each practised word once.
 const RATINGS = [[1,'不记得','想不起来，或看了答案才想起'],[2,'费力想起','想了一会儿才想起，没有看答案'],[3,'记得','很快就想起意思']];
+const SPELLING_RATINGS = [[1,'不记得','看到这个词也想不起意思'],[2,'费力想起','认得这个词，没拼出来或拼得吃力'],[3,'记得','自己拼对了']];
 const RATING_NAMES = {1:'不记得', 2:'费力想起', 3:'记得', 4:'记得'};  // 4: Easy from older versions
+const stateLabel = progress => progress.learned ? '学会' : STATE_LABEL[progress.state] || '';
 const STATE_LABEL = {new:'新词', learning:'学习中', relearning:'重新学习', review:'复习中'};
 
 let currentView = 'lookup', currentResult = null, statsData = null, settings = null;
@@ -158,7 +160,7 @@ function renderStats(data) {
   $('#task-bar').setAttribute('aria-valuetext', `今日任务已完成 ${q.finished} 个，共 ${q.task_total} 个`);
   $('#task-label').innerHTML = q.task_total ? `今日任务 已完成 <strong>${q.finished}</strong> / ${q.task_total}` : '今日任务 0';
   $('#queue-pills').innerHTML = data.total ? `<span class="pill" title="今天到期、还没复习的词">复习 ${q.due_today}</span><span class="pill accent" title="今天安排的新词">新词 ${q.new_left}</span>${q.repeats ? `<span class="pill warn" title="今天答了“不记得”或“费力想起”，本轮还会再出现，答“记得”才算完成">再练 ${q.repeats}</span>` : ''}` : '';
-  $('#review-sub').textContent = q.remaining ? `今日任务还剩 ${q.remaining} 个 · 先回忆，再看答案` : (q.task_total ? '今日任务完成' : '先回忆，再看答案');
+  $('#review-sub').textContent = q.remaining ? `今日任务还剩 ${q.remaining} 个${q.minutes_left ? `，约 ${q.minutes_left} 分钟` : ''} · 先回忆，再看答案` : (q.task_total ? '今日任务完成' : '先回忆，再看答案');
   renderReviewOverview(data);
   // Week chart with the goal drawn as a dashed line.
   const goalChanged = !previous?.goal || previous.goal.target !== g.target || previous.goal.minimum !== g.minimum;
@@ -195,7 +197,7 @@ function renderReviewOverview(data) {
   }).join('');
   applySizes($('#review-forecast'));
   const r = data.retention;
-  $('#recall-note').textContent = r.reviews ? `近 30 天隔天回忆成功率 ${Math.round(r.rate * 100)}%（${r.reviews} 次，目标 ${Math.round(r.target * 100)}%）。` : '复习过隔天的词后，这里会显示回忆成功率。';
+  $('#recall-note').textContent = r.reviews ? `近 30 天隔天回忆成功率 ${Math.round(r.rate * 100)}%（${r.reviews} 次，目标 ${Math.round(r.target * 100)}%）。${data.spelling?.reviews ? `拼写一次拼对 ${Math.round(data.spelling.rate * 100)}%（${data.spelling.reviews} 次）。` : ''}` : '复习过隔天的词后，这里会显示回忆成功率。';
 }
 function refreshStats({force = false} = {}) {
   if (statsPending && !force) return statsPending;
@@ -537,7 +539,7 @@ async function persistDefinition(reset = false) {
 async function loadReview({focus = null, last = lastRated?.card_id ?? null} = {}) {
   stopSpeech(); clearTimeout(waitTimer);
   const request = reviewRequest.start();
-  review = {card:null, shown:false, busy:false, loading:true, startedAt:0, check:null, hintLevel:0, suggested:null};
+  review = {card:null, shown:false, busy:false, loading:true, startedAt:0, check:null, hintLevel:0, hintBase:0, suggested:null};
   const box = $('#review-content');
   if (!box.firstElementChild) box.innerHTML = '<div class="skeleton glass tall"><span></span><span></span><span></span></div>';
   try {
@@ -553,7 +555,7 @@ async function loadReview({focus = null, last = lastRated?.card_id ?? null} = {}
   } finally { if (request.current()) review.loading = false; }
 }
 function presentReview(card, stats, last) {
-  review = {card, shown:false, busy:false, loading:false, startedAt:0, check:null, hintLevel:0, suggested:null};
+  review = {card, shown:false, busy:false, loading:false, startedAt:0, check:null, hintLevel:0, hintBase:0, suggested:null};
   if (card) renderReviewCard(card);
   else renderReviewDone(stats, last);
 }
@@ -620,22 +622,24 @@ function renderReviewCard(card) {
   const cloze = card.mode === 'cloze' ? card.cloze : null;
   const progress = card.progress;
   const tag = cloze ? '<span class="mode-tag alt">写出这个词</span>' : '<span class="mode-tag">想一想意思</span>';
-  const state = card.repeat ? '<span class="pill warn">再练一次</span>' : `<span class="pill">${STATE_LABEL[progress.state] || ''}</span>`;
+  const state = card.repeat ? '<span class="pill warn">再练一次</span>' : `<span class="pill">${stateLabel(progress)}</span>`;
   const leech = progress.leech ? `<div class="leech">${icon('spark')}<span>这个词已经忘了 ${progress.failures} 次。翻开后试试<strong>用自己的话改写释义</strong>，或<strong>写一个自己的句子</strong>，比反复看更有效。</span></div>` : '';
   let prompt;
   if (cloze) {
     let inputPlaced = false;
     const sentence = cloze.segments.map(s => {
       if (!s.blank) return escapeHTML(s.text);
-      if (!card.typing || inputPlaced) return '<span class="blank">_____</span>';
+      if (inputPlaced) return '<span class="blank">_____</span>';
       inputPlaced = true;
-      return `<input class="cloze-input" id="cloze-input" autocomplete="off" spellcheck="false" autocapitalize="off" aria-label="填入单词" size="${Math.max(5, s.text.length + 2)}">`;
+      return `<input class="cloze-input" id="cloze-input" autocomplete="off" spellcheck="false" autocapitalize="off" aria-label="填入单词" size="${Math.max(5, s.text.length + 2)}"${cloze.alone ? ` placeholder="${escapeHTML(Study.hint(cloze.answer, 1))}"` : ''}>`;
     }).join('');
+    review.hintLevel = review.hintBase = cloze.alone ? 1 : 0;  // without a sentence the first letter is given
     prompt = `<p class="cloze-meaning"><span class="label">意思</span><span>${senseLinesHTML(cloze.hint)}</span></p>
       <p class="cloze-sentence" lang="en">${sentence}</p>
+      ${cloze.alone ? `<p class="muted small">按释义写出这个词 · ${cloze.answer.replace(/[^A-Za-z]/g, '').length} 个字母，首字母已给出</p>` : ''}
       ${cloze.own ? `<p class="muted small">来自${escapeHTML(cloze.source || '你的阅读')}</p>` : ''}
       <div id="cloze-feedback" class="cloze-feedback" aria-live="polite"></div>
-      <div class="button-row" id="cloze-actions">${card.typing ? `<button class="button primary" id="cloze-check">检查 <kbd>↵</kbd></button><button class="button ghost" id="cloze-hint">提示首字母</button>` : `<button class="button primary" id="reveal">翻开答案 <kbd>空格</kbd></button>`}<button class="link-button" id="cloze-giveup">想不起来</button></div>`;
+      <div class="button-row" id="cloze-actions"><button class="button primary" id="cloze-check">检查 <kbd>↵</kbd></button><button class="button ghost" id="cloze-hint">${cloze.alone ? '提示下一个字母' : '提示首字母'}</button><button class="link-button" id="cloze-giveup">想不起来</button></div>`;
   } else {
     prompt = `${wordHeaderHTML(card.word, card.phonetic, '')}<p class="prompt">它是什么意思？先在心里说出来，再翻开。</p>${reviewContextHTML(card)}<div class="button-row"><button class="button primary" id="reveal">翻开答案 <kbd>空格</kbd></button></div>`;
   }
@@ -646,18 +650,18 @@ function renderReviewCard(card) {
       <div id="review-answer" class="review-answer" hidden></div>
     </article>
     <div id="rating-dock" class="rating-dock glass strong" hidden>
-      <div class="rating-buttons">${RATINGS.map(([n, label, help]) => `<button class="rate r${n}" data-rating="${n}"><kbd>${n}</kbd><strong>${label}</strong><small>${help}</small></button>`).join('')}</div>
+      <div class="rating-buttons">${(cloze ? SPELLING_RATINGS : RATINGS).map(([n, label, help]) => `<button class="rate r${n}" data-rating="${n}"><kbd>${n}</kbd><strong>${label}</strong><small>${help}</small></button>`).join('')}</div>
       <p class="muted small rating-tip">${card.repeat ? '再练是为了巩固，不改变下次复习时间。答“记得”，这个词今天就完成了。' : '按真实回忆选。“不记得”“费力想起”的词本轮稍后会再出现，答“记得”才算完成。'}</p>
     </div>`;
   review.startedAt = Date.now();
-  if (currentView === 'review' && !anyDialogOpen()) (cloze && card.typing ? $('#cloze-input') : $('#reveal'))?.focus({preventScroll:true});
+  if (currentView === 'review' && !anyDialogOpen()) (cloze ? $('#cloze-input') : $('#reveal'))?.focus({preventScroll:true});
 }
 function answerHTML(card) {
   const parts = [];
   if (card.mode === 'cloze' && card.cloze) {
     const c = card.cloze;
     parts.push(wordHeaderHTML(card.word, card.phonetic, ''));
-    parts.push(`<div class="example solved"><p lang="en">${c.segments.map(s => s.blank ? `<mark>${escapeHTML(s.text)}</mark>` : escapeHTML(s.text)).join('')}</p>${c.translation ? `<p>${escapeHTML(c.translation)}</p>` : ''}</div>`);
+    if (!c.alone) parts.push(`<div class="example solved"><p lang="en">${c.segments.map(s => s.blank ? `<mark>${escapeHTML(s.text)}</mark>` : escapeHTML(s.text)).join('')}</p>${c.translation ? `<p>${escapeHTML(c.translation)}</p>` : ''}</div>`);
   }
   parts.push(coreHTML(card.explanation, 'review'));
   const m = card.explanation;
@@ -680,24 +684,61 @@ function revealAnswer() {
   $('#reveal')?.remove();
   $('#cloze-actions')?.remove();
   const prompt = $('.review-prompt .prompt'); if (prompt) prompt.hidden = true;
-  $('#rating-dock').hidden = false;
-  if (review.suggested) {
-    $(`.rate[data-rating="${review.suggested}"]`)?.classList.add('suggested');
-    $('.rating-tip').textContent = `按 ↵ 采用建议评分“${RATINGS[review.suggested - 1][1]}”，也可以自己选。`;
+  const spelled = !review.check || ['correct', 'form'].includes(review.check);
+  if (!spelled) $('.rate.r3')?.remove();
+  $('.rating-buttons').classList.toggle('two', !spelled);
+  if (review.suggested) $(`.rate[data-rating="${review.suggested}"]`)?.classList.add('suggested');
+  if (review.check) {
+    const name = review.suggested ? RATING_NAMES[review.suggested] : '';
+    $('.rating-tip').textContent = spelled ? `按 ↵ 采用建议评分“${name}”，也可以自己选。`
+      : `拼错不等于忘了：认得这个词就选“费力想起”${name ? '（按 ↵）' : ''}。下次到期还考拼写。`;
   }
   if (document.activeElement && document.activeElement.id === 'cloze-input') document.activeElement.blur();
+  if (spelled) $('#rating-dock').hidden = false;
+  else startCopy();
 }
-function checkCloze(giveUp = false) {
-  const card = review.card;
-  if (!card?.cloze || review.shown) return;
-  const input = $('#cloze-input');
-  const verdict = giveUp ? {result:'wrong'} : Study.checkAnswer(input?.value || '', card.cloze);
+// After a misspelling the word is written out once before it is rated.
+function startCopy() {
+  review.copying = true;
+  $('#cloze-feedback').insertAdjacentHTML('beforeend', `<div class="copy-line"><label for="copy-input">照着写一遍</label><input class="cloze-input" id="copy-input" autocomplete="off" spellcheck="false" autocapitalize="off" size="${Math.max(6, review.card.cloze.answer.length + 2)}"><button class="link-button" id="copy-skip">跳过</button></div>`);
+  if (currentView === 'review' && !anyDialogOpen()) $('#copy-input').focus({preventScroll:true});
+}
+function finishCopy() {
+  if (!review.copying) return;
+  review.copying = false;
+  const input = $('#copy-input');
+  if (input) { input.readOnly = true; input.classList.add('ok'); input.blur(); }
+  $('#copy-skip')?.remove();
+  $('#rating-dock').hidden = false;
+}
+async function checkCloze(giveUp = false) {
+  const session = review, card = session.card;
+  if (!card?.cloze || session.shown || session.checking) return;
+  const input = $('#cloze-input'), typed = input?.value || '';
+  const verdict = giveUp ? {result:'wrong'} : Study.checkAnswer(typed, card.cloze);
   if (verdict.result === 'empty') { input?.focus(); return; }
-  review.check = verdict.result;
-  review.suggested = Study.suggestedRating(verdict.result, review.hintLevel > 0);
+  if (verdict.result === 'wrong' && !giveUp) {
+    // Another word with the same meaning is not a failure: say so and let the learner try again.
+    session.checking = true;
+    let same = false;
+    try { same = (await api('same-meaning', {id:card.id, typed, hint:card.cloze.hint})).synonym; } catch {}
+    session.checking = false;
+    if (review !== session || session.shown) return;
+    if (same) {
+      $('#cloze-feedback').innerHTML = `<span class="verdict near">${escapeHTML(typed.trim())} 意思相近，但这里要的是另一个词（${escapeHTML([...card.cloze.answer][0])} 开头）</span>`;
+      input.value = '';
+      session.hintLevel = session.hintBase = Math.max(1, session.hintBase);
+      input.placeholder = Study.hint(card.cloze.answer, session.hintLevel);
+      input.focus();
+      return;
+    }
+  }
   const answer = card.cloze.answer;
-  const messages = {correct:['ok', '完全正确'], form:['near', `对了，这句里应写作 ${answer}`], close:['near', `差一点，正确拼写是 ${answer}`], wrong:['bad', giveUp ? `答案是 ${answer}` : `答案是 ${answer}`]};
-  const [kind, text] = messages[verdict.result];
+  session.check = Study.spellingOutcome(verdict.result, session.hintLevel - session.hintBase, answer);
+  session.suggested = Study.suggestedRating(session.check, giveUp);
+  const messages = {correct:['ok', '完全正确'], form:['near', `对了，这${card.cloze.alone ? '里' : '句里'}应写作 ${answer}`], close:['near', `差一点，正确拼写是 ${answer}`],
+    hint:['near', `用了提示，答案是 ${answer}`], wrong:['bad', `答案是 ${answer}`]};
+  const [kind, text] = messages[session.check];
   $('#cloze-feedback').innerHTML = `<span class="verdict ${kind}">${kind === 'ok' ? icon('check') : ''}${escapeHTML(text)}</span>`;
   if (input) { input.readOnly = true; input.classList.add(kind); if (!input.value) input.value = answer; }
   revealAnswer();
@@ -711,11 +752,11 @@ function useHint() {
 }
 async function submitRating(rating) {
   const session = review, card = session.card;
-  if (!card || !session.shown || session.busy || undoBusy || anyDialogOpen()) return;
+  if (!card || !session.shown || session.copying || session.busy || undoBusy || anyDialogOpen()) return;
   session.busy = true;
   $$('[data-rating]').forEach(el => { el.disabled = true; });
   try {
-    const data = await api('rate', {id:card.id, rating:Number(rating), version:card.card_json, mode:card.mode, duration_ms:Date.now() - session.startedAt, include_next:true});
+    const data = await api('rate', {id:card.id, rating:Number(rating), version:card.card_json, mode:card.mode, result:session.check, duration_ms:Date.now() - session.startedAt, include_next:true});
     const milestone = renderStats(data.stats);  // crossing the minimum or goal shows in the toast
     lastRated = {review_id:data.review_id, card_id:card.id, word:card.word, version:data.review_version};
     $('#undo-review').hidden = false;
@@ -857,10 +898,11 @@ function encountersHTML(encounters, word) {
 }
 function renderSheet(detail, result) {
   const card = detail.card, p = card.progress;
-  $('#sheet-title').innerHTML = wordHeaderHTML(card.word, result.phonetic, `<span class="pill">${card.paused ? '已暂停' : STATE_LABEL[p.state]}</span>`);
+  $('#sheet-title').innerHTML = wordHeaderHTML(card.word, result.phonetic, `<span class="pill">${card.paused ? '已暂停' : stateLabel(p)}</span>`);
   const facts = [
     p.is_new ? '还没开始复习' : `复习 ${p.reviews} 次 · 忘记 ${p.failures} 次`,
     card.paused || p.is_new ? '' : (new Date(card.due) <= new Date() ? '现在待复习' : `下次 ${dateLabel(card.due)}（${Study.intervalLabel(card.due)}）`),
+    p.is_new ? '' : p.learned ? '已学会' : `学会进度：连续 ${Math.min(p.streak, 3)} / 3 天想起${p.spelled ? '，已拼对' : settings && !settings.typing ? '' : '，还没拼对'}`,
     p.retrievability != null ? `模型估计记忆强度 ${Math.round(p.retrievability * 100)}%` : '',
     p.stability ? `记忆稳定性 ${p.stability} 天` : '',
     `${dateLabel(card.created, {year:'numeric'})} 收录`,
@@ -891,6 +933,7 @@ function renderSettings() {
   if (!settings) return;
   $('#study-settings').inert = false;
   $('#setting-new').value = settings.new_per_day;
+  $('#setting-minutes').value = settings.daily_minutes;
   $('#setting-goal').value = settings.daily_goal;
   $('#setting-minimum').value = settings.daily_minimum;
   $$('#setting-retention [data-retention]').forEach(b => b.setAttribute('aria-checked', String(Number(b.dataset.retention) === settings.retention)));
@@ -975,7 +1018,8 @@ document.addEventListener('click', async event => {
       case 'context-hint': $('#review-hint').hidden = !$('#review-hint').hidden; return;
       case 'cloze-check': return checkCloze();
       case 'cloze-hint': return useHint();
-      case 'cloze-giveup': return review.card?.typing ? checkCloze(true) : (review.suggested = 1, revealAnswer());
+      case 'cloze-giveup': return checkCloze(true);
+      case 'copy-skip': return finishCopy();
       case 'undo-review': return await undoLastRating();
       case 'retry-review': return loadReview();
       case 'retry-library': return loadLibrary();
@@ -1033,13 +1077,16 @@ $('#library-search').addEventListener('input', () => { libraryRequest.cancel(); 
 $('#library-sort').addEventListener('change', () => { clearTimeout(libraryTimer); loadLibrary(); });
 // Keep the minimum at or below the goal, whichever one is changed.
 function adjustedSetting(key, value) {
-  const limits = {new_per_day:[0, 100], daily_goal:[1, 500], daily_minimum:[1, 500]};
+  const limits = {new_per_day:[0, 100], daily_minutes:[0, 180], daily_goal:[1, 500], daily_minimum:[1, 500]};
   const [low, high] = limits[key];
   value = Math.max(low, Math.min(high, Math.round(Number(value) || 0)));
   if (key === 'daily_goal' && value < (settings?.daily_minimum ?? 1)) return {daily_goal:value, daily_minimum:value};
   if (key === 'daily_minimum' && value > (settings?.daily_goal ?? 500)) return {daily_minimum:value, daily_goal:value};
   return {[key]:value};
 }
+document.addEventListener('input', event => {
+  if (event.target.id === 'copy-input' && review.copying && Study.clean(event.target.value) === Study.clean(review.card.cloze.answer)) finishCopy();
+});
 $('.skip-link').addEventListener('click', event => { event.preventDefault(); $('#main').focus(); });
 $$('[data-setting]').forEach(input => input.addEventListener('change', event => changeSetting(adjustedSetting(event.target.dataset.setting, event.target.value))));
 $('#setting-typing').addEventListener('change', event => changeSetting({typing:event.target.checked}));
@@ -1067,8 +1114,9 @@ document.addEventListener('keydown', event => {
   if (currentView === 'review' && review.card) {
     if (document.activeElement?.id === 'cloze-input' && event.key === 'Enter') { event.preventDefault(); checkCloze(); return; }
     if (inField() || mod || event.altKey) return;
-    if (event.code === 'Space' && document.activeElement?.tagName !== 'BUTTON') { event.preventDefault(); if (review.card.mode === 'cloze' && review.card.typing) $('#cloze-input')?.focus(); else revealAnswer(); return; }
-    if (['1', '2', '3'].includes(event.key)) { submitRating(event.key); return; }
+    if (review.copying) { $('#copy-input')?.focus(); return; }
+    if (event.code === 'Space' && document.activeElement?.tagName !== 'BUTTON') { event.preventDefault(); if (review.card.mode === 'cloze') { if (!review.shown) $('#cloze-input')?.focus(); } else revealAnswer(); return; }
+    if (['1', '2', '3'].includes(event.key)) { if ($(`.rate[data-rating="${event.key}"]`)) submitRating(event.key); return; }
     if (event.key === 'Enter' && review.shown && review.suggested && document.activeElement?.tagName !== 'BUTTON') { event.preventDefault(); submitRating(review.suggested); return; }
     if (event.key.toLowerCase() === 'h') { useHint(); return; }
     if (event.key.toLowerCase() === 'p' && (review.card.mode !== 'cloze' || review.shown)) { $('#review-content [data-speak]')?.click(); return; }

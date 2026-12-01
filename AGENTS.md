@@ -39,10 +39,14 @@ The ledger is bundled into the exe and shown for every word it covers, collected
 ## Review model (keep consistent)
 
 - FSRS-6 with **no minute-level learning steps**; only the first answer of a word each study day updates FSRS. Same-day repeats (answers 不记得 / 费力想起 come back after 3 / 5 other words until 记得) are stored with `mode='practice'`.
+- **Elapsed time is counted in study days** (`in_study_days`), never raw 24-hour periods: py-fsrs truncates to whole days, so 22:00 → 16:00 next day would count as a same-day repeat and add almost no stability. Anything that calls `review_card` or `get_card_retrievability` must go through it.
 - Today's task = words due before the end of the study day (04:00 local) + today's new words + repeats. Nothing waits for a clock time.
 - Three answers: 1 不记得, 2 费力想起, 3 记得.
+- Spelling (`study_progress`, derived from the reviews): after one recall the next review is a spelling question (`mode='cloze'`), and stays one until it is spelled; then every fourth review. `reviews.result` stores the outcome: `correct` / `form` pass; `close` / `hint` (copied out, done for today) and `wrong` (spelled again today) do not. A misspelling is at most 费力想起, not forgetting. Words without a fitting sentence are spelled from meaning + first letter (`build_spelling`).
+- 学会 = recalled on 3 study days in a row with at least one clean spelling in that streak (`cards.streak`, `cards.spelled`; recomputed by `refresh_progress`, also at start-up). No stability threshold.
+- New words: `new_allowance` = what `daily_minutes` leaves after the day's reviews at the owner's measured pace (`pace`, earlier days only, so the plan stays fixed during the day), between 5 and the cap `new_per_day`. Order (`next_new_word`): collected in the last 7 days first, then by frequency.
 - Daily goal / minimum count distinct words practised today (not 记得 answers). Graded counts (reviews, failures, 常忘) skip `mode='practice'` rows.
-- Cloze (`cloze_pool`): a dictionary sentence is used only when its sense clearly matches a 【常用】 core line (shared Chinese words with the sense gloss / translation, same part of speech, best-fitting sense per line), and that line is the hint. Own sentences show the whole core definition. Never pair a hint with a sentence of another sense.
+- Cloze (`cloze_pool`): a dictionary sentence is used only when its sense clearly matches a 【常用】 core line (shared Chinese words with the sense gloss / translation, same part of speech, best-fitting sense per line), and that line is the hint. Own sentences and sentence-less spelling questions show the whole core definition. Never pair a hint with a sentence of another sense.
 - Versioned assets (`/app.js?v=<build>`) are cached as immutable; restart `app.py` after editing `web/` so the build id changes.
 
 ## Build and release

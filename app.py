@@ -4,13 +4,14 @@ Review design (see README "复习是怎样安排的"):
 * Retrieval practice: every review asks you to recall before showing anything.
 * Spacing: FSRS-6 schedules each word at the moment recall probability falls to
   the target retention (default 90%).
-* Receptive -> productive: new words are reviewed as "see the word, recall the
-  meaning". Once a word is stable, reviews alternate with "see a sentence and the
-  meaning, produce the word" (cloze), which trains use, not only recognition.
+* Receptive -> productive: a new word is first reviewed as "see the word, recall
+  the meaning". After one success it must be spelled (cloze, or from its meaning
+  when no sentence fits), and stays a spelling question until it is spelled.
+* Learned: recalled on three study days in a row, spelled without help in between.
 * Varied contexts: cloze sentences rotate through your own reading, your own
   sentences and dictionary examples.
-* Manageable load: a daily cap on new words; reviews are never capped so no
-  backlog builds up silently.
+* Manageable load: reviews come first and are never capped; new words only fill
+  the rest of the daily time budget, so no backlog builds up.
 """
 from __future__ import annotations
 
@@ -47,7 +48,7 @@ from learner_dictionary import info as learner_info  # noqa: E402
 from learner_dictionary import stored_explanation  # noqa: E402
 from offline_speech import SpeechUnavailable, pronounce, speech_status  # noqa: E402
 
-VERSION = '1.3.0'
+VERSION = '1.4.0'
 APP_ID = 'leaf-offline-dictionary-v1'
 TOKEN = secrets.token_urlsafe(32)
 CURATED = json.loads(data_file('insights.json').read_text(encoding='utf-8'))
@@ -71,12 +72,25 @@ DAY_START_HOUR = 4
 # updates FSRS; same-day repeats consolidate without changing the interval.
 DONE_RATING = 3                     # 记得 finishes a word for today
 REPEAT_GAP = {1:3, 2:5}             # other words shown before a repeat comes back
+# Outcome of a spelling question (reviews.result). A slip or a hint is not a pass, but
+# the word was recalled and has been copied out, so it does not come back the same day.
+SPELLED = ('correct', 'form')
+SPELLING_SLIP = ('close', 'hint')
+SPELLING_RESULTS = (*SPELLED, *SPELLING_SLIP, 'wrong')
+LEARNED_STREAK = 3                  # study days in a row recalled before a word is 学会
+RESPELL_EVERY = 4                   # once spelled, every fourth review asks for the spelling
 # daily_goal / daily_minimum: how many different words to review per study day
 # (a habit target and the smallest amount that still counts as a "kept" day).
-DEFAULT_SETTINGS = {'new_per_day':10, 'retention':0.9, 'typing':True, 'daily_goal':30, 'daily_minimum':8}
+# daily_minutes: reviews first, new words fill the rest (0: no time budget).
+# new_per_day: the most new words a day may bring.
+DEFAULT_SETTINGS = {'new_per_day':20, 'daily_minutes':20, 'retention':0.9, 'typing':True, 'daily_goal':30, 'daily_minimum':8}
+NEW_FLOOR = 5               # new words on a day whose reviews already fill the budget
+REVIEW_SECONDS, NEW_SECONDS = 9.0, 24.0   # per word, until enough answers are recorded
+PACE_DAYS, PACE_WORDS, PACE_CAP_MS = 14, 30, 60_000
+FRESH_DAYS = 7              # words collected this recently are introduced first
+SCHEDULE_VERSION = 2        # 2: intervals counted in study days
 GOAL_LIMIT = 500
 RETENTION_CHOICES = (0.85, 0.9, 0.95)
-MASTERED_DAYS = 21          # stability at which a word is counted as mastered
 # Three answers: 1 不记得, 2 费力想起, 3 记得 (FSRS Again / Hard / Good). FSRS's
 # fourth grade, Easy, is omitted to keep answers quick. Older Easy reviews
 # still count as successful recall.
@@ -87,10 +101,13 @@ OWN_SENTENCE = '我的造句'
 
 STATE_SQL = "json_extract(c.card_json,'$.state')"
 SEEN_SQL = "json_extract(c.card_json,'$.last_review') IS NOT NULL"
-STABILITY_SQL = "json_extract(c.card_json,'$.stability')"
 STATE_NAMES = {State.Learning:'learning', State.Review:'review', State.Relearning:'relearning'}
 # Same-day repeats are stored with mode='practice'; only graded answers count as reviews.
 GRADED_SQL = "(r.mode IS NULL OR r.mode!='practice')"
+# 学会. cards.streak / cards.spelled are derived from the reviews by refresh_progress().
+LEARNED_SQL = f'(c.streak>={LEARNED_STREAK} AND (c.spelled=1 OR :typing=0))'
+# The latest answer of the day still asks for another go this session.
+OPEN_SQL = f"(rating<{DONE_RATING} AND (rating=1 OR result IS NULL OR result NOT IN {SPELLING_SLIP}))"
 
 
 def now():
@@ -115,6 +132,23 @@ def scheduler(retention):
     # Fuzzing spreads words collected together over neighbouring days, which
     # avoids review spikes without changing the expected retention.
     return Scheduler(desired_retention=retention, learning_steps=(), relearning_steps=(), enable_fuzzing=True)
+
+
+def in_study_days(card, moment):
+    """The card as FSRS should see it at `moment`: elapsed time in whole study days.
+
+    py-fsrs counts completed 24-hour periods, so a word answered at 22:00 and again at
+    16:00 the next day would look like a same-day repeat and hardly gain any strength."""
+    if card.last_review is None:
+        return card
+    days = (study_day(moment) - study_day(card.last_review)).days
+    shifted = Card.from_json(card.to_json())
+    shifted.last_review = moment - timedelta(days=max(0, days))
+    return shifted
+
+
+def recall_chance(card, moment, retention):
+    return round(scheduler(retention).get_card_retrievability(in_study_days(card, moment), moment), 3)
 
 
 class ClosingConnection(sqlite3.Connection):
@@ -183,10 +217,16 @@ def initialize():
         if 'explanation_json' not in columns:
             db.execute("ALTER TABLE cards ADD COLUMN explanation_json TEXT NOT NULL DEFAULT ''")
         review_columns = {row[1] for row in db.execute('PRAGMA table_info(reviews)')}
-        for name, kind in (('prev_card_json', 'TEXT'), ('prev_due', 'TEXT'), ('mode', 'TEXT'), ('duration_ms', 'INTEGER')):
+        for name, kind in (('prev_card_json', 'TEXT'), ('prev_due', 'TEXT'), ('mode', 'TEXT'), ('duration_ms', 'INTEGER'), ('result', 'TEXT')):
             if name not in review_columns:
                 db.execute(f'ALTER TABLE reviews ADD COLUMN {name} {kind}')
+        for name in ('streak', 'spelled'):
+            if name not in columns:
+                db.execute(f'ALTER TABLE cards ADD COLUMN {name} INTEGER NOT NULL DEFAULT 0')
     deduplicate_cards()
+    replay_schedule()
+    with connect() as db:
+        refresh_progress(db)
     refresh_dictionary_cards()
 
 
@@ -200,6 +240,86 @@ def backup_learning_database(prefix):
             original.backup(snapshot)
         finally:
             snapshot.close()
+
+
+def first_answers(history):
+    """The first graded answer of each study day: the ones the schedule is built on."""
+    kept, seen = [], set()
+    for row in history:
+        day = study_day(datetime.fromisoformat(row['created']))
+        if row['mode'] != 'practice' and day not in seen:
+            seen.add(day)
+            kept.append(row)
+    return kept
+
+
+def replay_schedule():
+    """Rebuild schedules made before intervals were counted in study days (once).
+
+    The review history is replayed as it is; only each card's current state changes."""
+    with connect() as db:
+        row = db.execute("SELECT value FROM settings WHERE key='schedule_version'").fetchone()
+        reviewed = db.execute('SELECT 1 FROM reviews LIMIT 1').fetchone()
+    if row and json.loads(row[0]) >= SCHEDULE_VERSION:
+        return
+    if reviewed:
+        backup_learning_database('before-study-day-schedule')
+    with connect() as db:
+        db.execute('BEGIN IMMEDIATE')
+        plan = scheduler(get_settings(db)['retention'])
+        histories = {}
+        for review in db.execute('SELECT card_id,rating,created,mode,prev_card_json FROM reviews ORDER BY id'):
+            histories.setdefault(review['card_id'], []).append(dict(review))
+        for card_id, history in histories.items():
+            row = db.execute('SELECT card_json FROM cards WHERE id=?', (card_id,)).fetchone()
+            answers = first_answers(history)
+            if not row or not answers:
+                continue
+            start = answers[0]['prev_card_json']
+            card = Card.from_json(start) if start else Card()
+            card.card_id = Card.from_json(row['card_json']).card_id
+            for answer in answers:
+                moment = datetime.fromisoformat(answer['created']).astimezone(timezone.utc)
+                card, _ = plan.review_card(in_study_days(card, moment), Rating(answer['rating']), review_datetime=moment)
+            db.execute('UPDATE cards SET card_json=?,due=? WHERE id=?', (card.to_json(), card.due.isoformat(), card_id))
+        db.execute("INSERT INTO settings(key,value) VALUES('schedule_version',?) ON CONFLICT(key) DO UPDATE SET value=excluded.value",
+            (json.dumps(SCHEDULE_VERSION),))
+
+
+def study_progress(history):
+    """What the graded answers say about a word.
+
+    streak: study days in a row it was recalled. A misspelling still counts as recall
+    when it was answered 费力想起. spelled: spelled without help within that streak.
+    respell: the next review must ask for the spelling."""
+    streak, spelled, missed, since = 0, False, False, None
+    for row in first_answers(history):
+        asked = row['mode'] == 'cloze'
+        # Answers from before results were stored: 记得 is the only certain pass.
+        passed = asked and row['rating'] > 1 and (row['result'] in SPELLED if row['result'] else row['rating'] >= DONE_RATING)
+        streak = streak + 1 if row['rating'] >= REMEMBERED_RATING else 0
+        spelled = passed or (spelled and streak > 0)
+        missed = asked and not passed
+        since = 0 if passed else None if not spelled else since + (not asked)
+    respell = missed or (streak > 0 and (not spelled or since >= RESPELL_EVERY - 1))
+    return {'streak':streak, 'spelled':spelled, 'respell':respell}
+
+
+def is_learned(progress, typing):
+    return progress['streak'] >= LEARNED_STREAK and (progress['spelled'] or not typing)
+
+
+def refresh_progress(db, card_id=None):
+    """Recompute cards.streak / cards.spelled from the reviews, for one card or all."""
+    where, params = ('WHERE card_id=?', (card_id,)) if card_id is not None else ('', ())
+    histories = {card_id:[]} if card_id is not None else {}
+    for row in db.execute(f'SELECT card_id,rating,created,mode,result FROM reviews {where} ORDER BY id', params):
+        histories.setdefault(row['card_id'], []).append(row)
+    if card_id is None:
+        db.execute('UPDATE cards SET streak=0,spelled=0 WHERE streak!=0 OR spelled!=0')
+    for key, history in histories.items():
+        progress = study_progress(history)
+        db.execute('UPDATE cards SET streak=?,spelled=? WHERE id=?', (progress['streak'], int(progress['spelled']), key))
 
 
 # ----------------------------------------------------------------- settings
@@ -219,8 +339,13 @@ def update_settings(data):
     if 'new_per_day' in data:
         value = data['new_per_day']
         if not isinstance(value, int) or isinstance(value, bool) or not 0 <= value <= 100:
-            raise ValueError('每日新词数请填写 0 到 100 之间的整数。')
+            raise ValueError('每日新词上限请填写 0 到 100 之间的整数。')
         changes['new_per_day'] = value
+    if 'daily_minutes' in data:
+        value = data['daily_minutes']
+        if not isinstance(value, int) or isinstance(value, bool) or not 0 <= value <= 180:
+            raise ValueError('每天学习时间请填写 0 到 180 之间的整数分钟。')
+        changes['daily_minutes'] = value
     if 'retention' in data:
         value = data['retention']
         if not isinstance(value, (int, float)) or round(float(value), 2) not in RETENTION_CHOICES:
@@ -712,9 +837,9 @@ def undo_collection(data):
 
 # ------------------------------------------------------------------- review
 
-TODAY_SQL = '''today AS (SELECT id,card_id,rating,mode,prev_card_json FROM reviews
+TODAY_SQL = '''today AS (SELECT id,card_id,rating,mode,result,prev_card_json FROM reviews
         WHERE created>=:low AND created<:high AND julianday(created) BETWEEN julianday(:start) AND julianday(:now)),
-    latest AS (SELECT t.card_id,t.rating,t.id FROM today t WHERE t.id=(SELECT MAX(id) FROM today u WHERE u.card_id=t.card_id))'''
+    latest AS (SELECT t.card_id,t.rating,t.result,t.id FROM today t WHERE t.id=(SELECT MAX(id) FROM today u WHERE u.card_id=t.card_id))'''
 
 
 def today_params(current):
@@ -725,19 +850,51 @@ def today_params(current):
         'prior_high':(start + timedelta(days=1)).isoformat()}
 
 
+def pace(db, current):
+    """Average seconds a review word and a new word take over a day, repeats included.
+
+    Measured on the last two weeks before today, so that today's plan does not move
+    while it is being worked through."""
+    start = day_start(study_day(current))
+    totals = {}
+    for row in db.execute('''SELECT card_id,created,duration_ms,mode,
+        prev_card_json IS NULL OR json_extract(prev_card_json,'$.last_review') IS NULL AS first
+        FROM reviews WHERE created>=? AND created<? AND duration_ms>0''',
+        ((start - timedelta(days=PACE_DAYS)).isoformat(), start.isoformat())):
+        entry = totals.setdefault((row['card_id'], study_day(datetime.fromisoformat(row['created']))), [0, False, False])
+        entry[0] += min(row['duration_ms'], PACE_CAP_MS) / 1000
+        entry[1] |= bool(row['first'])
+        entry[2] |= row['mode'] != 'practice'
+    def mean(values, fallback):
+        return sum(values) / len(values) if len(values) >= PACE_WORDS else fallback
+    return (mean([t for t, new, graded in totals.values() if graded and not new], REVIEW_SECONDS),
+        mean([t for t, new, graded in totals.values() if graded and new], NEW_SECONDS))
+
+
+def new_allowance(settings, old_words, seconds):
+    """New words for today: the cap, or what the time budget leaves after the reviews."""
+    cap = settings['new_per_day']
+    if not settings['daily_minutes']:
+        return cap
+    review, new = seconds
+    room = int((settings['daily_minutes'] * 60 - old_words * review) / new)
+    return min(cap, max(NEW_FLOOR, room))
+
+
 def queue_counts(db, current, settings=None):
     """Today's task: due words not yet answered today, today's new words, and repeats."""
     settings = settings or get_settings(db)
-    params = {**today_params(current), 'mastered':MASTERED_DAYS, 'done':DONE_RATING}
+    params = {**today_params(current), 'typing':int(settings['typing'])}
     row = db.execute(f'''WITH {TODAY_SQL} SELECT COUNT(*) AS total, SUM(c.paused=0) AS active,
-        SUM(c.paused=0 AND {STATE_SQL}=2 AND {STABILITY_SQL}>=:mastered) AS mastered,
+        SUM(c.paused=0 AND {LEARNED_SQL}) AS mastered,
         SUM(c.paused=0 AND {SEEN_SQL} AND c.due<:end AND c.id NOT IN (SELECT card_id FROM today)) AS due_today,
         SUM(c.paused=0 AND NOT {SEEN_SQL}) AS new_total,
-        SUM(c.paused=0 AND c.id IN (SELECT card_id FROM latest WHERE rating<:done)) AS repeats,
+        SUM(c.paused=0 AND c.id IN (SELECT card_id FROM latest WHERE {OPEN_SQL})) AS repeats,
         MIN(CASE WHEN c.paused=0 AND {SEEN_SQL} AND c.due>=:end THEN c.due END) AS next_due
         FROM cards c''', params).fetchone()
     activity = db.execute(f'''WITH {TODAY_SQL} SELECT (SELECT COUNT(*) FROM today) AS attempts,
-        (SELECT COUNT(*) FROM latest l JOIN cards c ON c.id=l.card_id WHERE l.rating>=:done) AS finished,
+        (SELECT COUNT(*) FROM latest JOIN cards c ON c.id=latest.card_id WHERE NOT {OPEN_SQL}) AS finished,
+        (SELECT COUNT(*) FROM latest) AS answered,
         (SELECT COUNT(*) FROM (SELECT DISTINCT card_id FROM today
             WHERE prev_card_json IS NULL OR json_extract(prev_card_json,'$.last_review') IS NULL) AS t
             WHERE NOT EXISTS (SELECT 1 FROM reviews old WHERE old.card_id=t.card_id
@@ -746,13 +903,16 @@ def queue_counts(db, current, settings=None):
     new_today = activity['introduced']
     extra = extra_new_today(db, current)
     new_total = row['new_total'] or 0
-    new_left = min(new_total, max(0, settings['new_per_day'] + extra - new_today))
     due_today, repeats = row['due_today'] or 0, row['repeats'] or 0
+    seconds = pace(db, current)
+    allowance = new_allowance(settings, due_today + max(0, activity['answered'] - new_today), seconds)
+    new_left = min(new_total, max(0, allowance + extra - new_today))
     remaining = due_today + new_left + repeats
     finished = activity['finished']
     return {'total':row['total'], 'active':row['active'] or 0, 'mastered':row['mastered'] or 0,
         'due_today':due_today, 'repeats':repeats, 'new_left':new_left,
-        'new_total':new_total, 'new_today':new_today, 'new_per_day':settings['new_per_day'], 'extra_new':extra,
+        'new_total':new_total, 'new_today':new_today, 'new_per_day':allowance, 'extra_new':extra,
+        'minutes_left':round((due_today * seconds[0] + new_left * seconds[1] + repeats * 7) / 60),
         'attempts_today':activity['attempts'], 'finished':finished,
         # Today's task: words finished today plus everything still to do.
         'task_total':finished + remaining, 'remaining':remaining, 'due':remaining,
@@ -795,6 +955,26 @@ def add_new_today(data):
     return stats()
 
 
+@lru_cache(maxsize=None)
+def frequency_rank(word):
+    """Corpus rank; a phrase is as rare as its rarest word, and never among the most common."""
+    def rank(part):
+        row = lexicon().execute('SELECT rank FROM words WHERE word=?', (part,)).fetchone()
+        return row[0] if row and row[0] else 999999
+    return max(8000, *map(rank, word.split())) if ' ' in word else rank(word)
+
+
+def next_new_word(db, current):
+    """Words collected this week come first, newest first; the rest from common to rare."""
+    fresh = (current - timedelta(days=FRESH_DAYS)).isoformat()
+    rows = db.execute(f'''SELECT c.id,c.word,c.created>=? AS fresh FROM cards c WHERE c.paused=0 AND NOT {SEEN_SQL}
+        ORDER BY c.created DESC,c.id DESC''', (fresh,)).fetchall()
+    if not rows:
+        return None
+    chosen = rows[0] if rows[0]['fresh'] else min(rows, key=lambda r: frequency_rank(r['word']))
+    return db.execute('SELECT * FROM cards WHERE id=?', (chosen['id'],)).fetchone()
+
+
 def pick_next(db, current, last=None, focus=None, counts=None):
     """Next word of today's task. Returns (row, is_repeat).
 
@@ -803,10 +983,10 @@ def pick_next(db, current, last=None, focus=None, counts=None):
     nothing else is left, and never twice in a row while others remain.
     """
     counts = counts or queue_counts(db, current)
-    params = {**today_params(current), 'done':DONE_RATING, 'new_left':counts['new_left']}
+    params = {**today_params(current), 'new_left':counts['new_left']}
     repeats = [dict(r) for r in db.execute(f'''WITH {TODAY_SQL}
-        SELECT l.card_id,l.rating,l.id AS last_id,(SELECT COUNT(*) FROM today t WHERE t.id>l.id) AS since
-        FROM latest l JOIN cards c ON c.id=l.card_id WHERE c.paused=0 AND l.rating<:done ORDER BY l.id''', params)]
+        SELECT latest.card_id,rating,latest.id AS last_id,(SELECT COUNT(*) FROM today t WHERE t.id>latest.id) AS since
+        FROM latest JOIN cards c ON c.id=latest.card_id WHERE c.paused=0 AND {OPEN_SQL} ORDER BY latest.id''', params)]
     by_id = lambda card_id: db.execute('SELECT * FROM cards WHERE id=?', (card_id,)).fetchone()  # noqa: E731
     if focus:
         if any(r['card_id'] == focus for r in repeats):
@@ -825,8 +1005,7 @@ def pick_next(db, current, last=None, focus=None, counts=None):
     if row:
         return row, False
     if counts['new_left']:
-        row = db.execute(f'''SELECT c.* FROM cards c WHERE c.paused=0 AND NOT {SEEN_SQL}
-            ORDER BY c.created DESC,c.id DESC LIMIT 1''').fetchone()
+        row = next_new_word(db, current)
         if row:
             return row, False
     waiting = [r for r in repeats if r['card_id'] != last] or repeats
@@ -889,6 +1068,37 @@ def build_cloze(word, forms, pool, rotation):
     # Any attested form of the word counts as "right word, other form".
     choice['accept'] = list(dict.fromkeys([choice['answer'], word, *forms]))
     return choice
+
+
+def build_spelling(word, forms, core):
+    """Spell a word from its meaning alone, when no sentence fits it.
+
+    The first letter is given: synonyms make a meaning alone ambiguous."""
+    stems = tuple(part[:max(3, len(part) - 2)].lower() for part in word.split() if len(part) > 3) or (word.lower(),)
+    def hide(match):
+        token = match[0].lower()
+        hidden = token.startswith(stems) or any(part in token for part in word.lower().split() if len(part) > 3)
+        return '___' if hidden else match[0]
+    lines = [re.sub(r"[A-Za-z][A-Za-z'-]*", hide, line['text']) for line in core_lines(core, [word, *forms])]
+    if not lines:
+        return None
+    return {'segments':[{'text':word, 'blank':True}], 'answer':word, 'accept':list(dict.fromkeys([word, *forms])),
+        'hint':'\n'.join(lines), 'translation':'', 'source':'', 'own':False, 'alone':True}
+
+
+def same_meaning(data):
+    """Whether a wrong answer is a real word that fits the meaning shown (try again, no penalty)."""
+    with connect() as db:
+        row = db.execute('SELECT word FROM cards WHERE id=?', (int(data['id']),)).fetchone()
+    typed = normalize(text_field(data, 'typed', 120))
+    if not row or not typed or typed == row['word'] or not re.search('[a-z]', typed):
+        return {'synonym':False}
+    base = base_form(typed)
+    other = curated_definition(typed, *phrase_variants(typed), base['word'] if base else '')
+    shown = text_field(data, 'hint', 3000)
+    shared = set.union(set(), *(chinese_units(a['meaning'])[1] & chinese_units(b['meaning'])[1]
+        for a in core_lines(shown, []) for b in core_lines(other, []) if not a['pos'] or not b['pos'] or a['pos'] == b['pos']))
+    return {'synonym':bool(shared)}
 
 
 SENSE_POS = ('名词', '动词', '形容词', '副词', '介词', '连词', '感叹词', '代词', '短语', '限定词', '数词', '前缀', '后缀')
@@ -1005,22 +1215,23 @@ def example_pool(card, encounters, explanation):
     return pool
 
 
-def card_progress(fs, history, current, retention):
+def card_progress(fs, history, current, retention, typing=True):
     graded = [r for r in history if r.get('mode') != 'practice']
     failures = sum(1 for r in graded if r['rating'] == 1)
     seen = fs.last_review is not None
+    study = study_progress(history)
     return {'is_new':not seen, 'state':STATE_NAMES.get(fs.state, 'learning') if seen else 'new',
         'reviews':len(graded), 'failures':failures,
         'stability':round(fs.stability, 1) if fs.stability else None,
-        'retrievability':round(scheduler(retention).get_card_retrievability(fs, current), 3) if seen else None,
-        'leech':failures >= LEECH_FAILURES}
+        'retrievability':recall_chance(fs, current, retention) if seen else None,
+        'leech':failures >= LEECH_FAILURES, **study, 'learned':is_learned(study, typing)}
 
 
 def review_payload(row, repeat=False):
     current = now()
     card = dict(row)
     with connect() as db:
-        history = [dict(r) for r in db.execute('SELECT rating,created,mode FROM reviews WHERE card_id=? ORDER BY id', (card['id'],))]
+        history = [dict(r) for r in db.execute('SELECT rating,created,mode,result FROM reviews WHERE card_id=? ORDER BY id', (card['id'],))]
         encounters = [dict(r) for r in db.execute('SELECT context,source,created FROM encounters WHERE card_id=? ORDER BY created DESC,id DESC', (card['id'],))]
         custom = db.execute('SELECT * FROM definition_overrides WHERE word=?', (card['word'],)).fetchone()
         settings = get_settings(db)
@@ -1051,15 +1262,20 @@ def review_payload(row, repeat=False):
     card.update(explanation=explanation, phonetic=phonetic, encounters=[e for e in encounters if e['context']],
         repeat=repeat)
     fs = Card.from_json(card['card_json'])
-    card['progress'] = card_progress(fs, history, current, settings['retention'])
-    # Receptive first, productive once the word is established.
+    card['progress'] = card_progress(fs, history, current, settings['retention'], settings['typing'])
+    # Receptive first, then productive. A repeat asks the same kind of question again.
     mode, cloze = 'recognize', None
-    graded = card['progress']['reviews']  # alternate by graded reviews; same-day repeats do not count
-    if not repeat and settings['typing'] and fs.state == State.Review and (fs.stability or 0) >= 3 and graded % 2 == 1:
+    spelling = any(r['result'] for r in history[-1:]) if repeat else fs.last_review is not None and card['progress']['respell']
+    if settings['typing'] and spelling:
+        core = explanation.get('core_meaning', '')
         forms = word_forms(card['word'], explanation.get('lemma', ''))
-        pool = cloze_pool(explanation.get('core_meaning', ''), example_pool(card, encounters, explanation), forms)
-        cloze = build_cloze(card['word'], forms, pool, graded // 2)
+        pool = cloze_pool(core, example_pool(card, encounters, explanation), forms)
+        asked = sum(1 for r in history if r['mode'] == 'cloze')  # rotates the sentences
+        cloze = build_cloze(card['word'], forms, pool, asked) or build_spelling(card['word'], forms, core)
         if cloze:
+            variants = [SPELLING_VARIANTS.get(form) for form in (card['word'], cloze['answer'].lower())]
+            variants += [other for other, word in SPELLING_VARIANTS.items() if word == card['word']]
+            cloze['accept'] = list(dict.fromkeys([*cloze['accept'], *filter(None, variants)]))
             mode = 'cloze'
     card['mode'], card['cloze'], card['typing'] = mode, cloze, settings['typing']
     return card
@@ -1084,6 +1300,9 @@ def rate(data):
         raise ValueError('请选择：不记得、费力想起或记得。')
     rating = Rating(data['rating'])
     mode = data.get('mode') if data.get('mode') in ('recognize', 'cloze') else 'recognize'
+    result = data.get('result') if mode == 'cloze' and data.get('result') in SPELLING_RESULTS else None
+    if result and result not in SPELLED and rating == Rating.Good:
+        rating = Rating.Hard       # a word that was not spelled cannot be 记得
     repeat = False
     duration = data.get('duration_ms')
     duration = max(0, min(int(duration), 3_600_000)) if isinstance(duration, (int, float)) and not isinstance(duration, bool) else None
@@ -1098,11 +1317,11 @@ def rate(data):
         stamp = reviewed_at.isoformat()
         previous = Card.from_json(row['card_json'])
         params = today_params(reviewed_at)
-        answered_today = db.execute(f'''WITH {TODAY_SQL} SELECT rating FROM latest WHERE card_id=:card''',
+        answered_today = db.execute(f'''WITH {TODAY_SQL} SELECT {OPEN_SQL} AS open FROM latest WHERE card_id=:card''',
             {**params, 'card':card_id}).fetchone()
         if answered_today:
             # Same-day repeat: consolidates the word for today; FSRS is untouched.
-            if answered_today['rating'] >= DONE_RATING:
+            if not answered_today['open']:
                 raise ReviewConflict('这个词今天已经完成，已为你更新复习列表。')
             repeat, card, mode = True, previous, 'practice'
             log_json = json.dumps({'card_id':previous.card_id, 'rating':int(rating), 'review_datetime':stamp,
@@ -1113,18 +1332,21 @@ def rate(data):
             if previous.last_review is not None and row['due'] >= params['end']:
                 raise ReviewConflict('这个词还没到复习时间，系统会在到期后安排。')
             retention = get_settings(db)['retention']
-            card, log = scheduler(retention).review_card(previous, rating, review_datetime=reviewed_at, review_duration=duration)
+            card, log = scheduler(retention).review_card(in_study_days(previous, reviewed_at), rating,
+                review_datetime=reviewed_at, review_duration=duration)
             log_json = log.to_json()
             db.execute('UPDATE cards SET card_json=?,due=?,updated=? WHERE id=?', (card.to_json(), card.due.isoformat(), stamp, card_id))
-        review_id = db.execute('''INSERT INTO reviews(card_id,rating,created,log_json,prev_card_json,prev_due,mode,duration_ms)
-            VALUES(?,?,?,?,?,?,?,?)''', (card_id, int(rating), stamp, log_json, row['card_json'], row['due'], mode, duration)).lastrowid
-    result = {'due':card.due.isoformat(), 'review_id':review_id, 'card_id':card_id, 'review_version':card.to_json(),
-        'repeat':repeat, 'again_today':int(rating) < DONE_RATING}
+        review_id = db.execute('''INSERT INTO reviews(card_id,rating,created,log_json,prev_card_json,prev_due,mode,duration_ms,result)
+            VALUES(?,?,?,?,?,?,?,?,?)''', (card_id, int(rating), stamp, log_json, row['card_json'], row['due'], mode, duration, result)).lastrowid
+        refresh_progress(db, card_id)
+    slip = result in SPELLING_SLIP and rating != Rating.Again
+    answer = {'due':card.due.isoformat(), 'review_id':review_id, 'card_id':card_id, 'review_version':card.to_json(),
+        'repeat':repeat, 'again_today':int(rating) < DONE_RATING and not slip}
     if data.get('include_next') is True:
-        result.update(review_next(last=card_id))
+        answer.update(review_next(last=card_id))
     else:
-        result['stats'] = stats()
-    return result
+        answer['stats'] = stats()
+    return answer
 
 
 def undo_review(data):
@@ -1141,6 +1363,7 @@ def undo_review(data):
         db.execute('UPDATE cards SET card_json=?,due=?,updated=? WHERE id=?',
             (row['prev_card_json'], row['prev_due'], now().isoformat(), row['card_id']))
         db.execute('DELETE FROM reviews WHERE id=?', (review_id,))
+        refresh_progress(db, row['card_id'])
     return {'card_id':row['card_id'], 'stats':stats()}
 
 
@@ -1215,17 +1438,21 @@ def stats(db=None, current=None):
     # spelling exercises measure different things from delayed meaning recall.
     mature = {}
     since = current - timedelta(days=30)
-    rows = db.execute('''SELECT card_id,rating,created FROM reviews r
-        WHERE created>=? AND created<? AND (mode IS NULL OR mode='recognize')
-        AND json_extract(prev_card_json,'$.state')=2
-        AND julianday(created)-julianday(json_extract(prev_card_json,'$.last_review'))>=1 ORDER BY id''',
+    spelled = {}
+    rows = db.execute('''SELECT card_id,rating,created,mode,result,json_extract(prev_card_json,'$.last_review') AS before FROM reviews r
+        WHERE created>=? AND created<? AND (mode IS NULL OR mode!='practice')
+        AND json_extract(prev_card_json,'$.state')=2 ORDER BY id''',
         ((since - timedelta(days=1)).isoformat(), (current + timedelta(days=1)).isoformat()))
     for r in rows:
         moment = datetime.fromisoformat(r['created'])
         if not since <= moment <= current:
             continue
         key = (r['card_id'], study_day(moment))
-        if key not in mature or moment < mature[key][0]:
+        if not r['before'] or study_day(datetime.fromisoformat(r['before'])) >= key[1]:
+            continue
+        if r['mode'] == 'cloze':
+            spelled.setdefault(key, r['result'] in SPELLED if r['result'] else r['rating'] >= DONE_RATING)
+        elif key not in mature or moment < mature[key][0]:
             mature[key] = (moment, r['rating'])
     forecast_rows = [r[0] for r in db.execute(f'''SELECT c.due FROM cards c WHERE c.paused=0 AND {SEEN_SQL}
         AND c.due>? AND c.due<?''', (stamp, day_start(today + timedelta(days=8)).isoformat()))]
@@ -1267,7 +1494,8 @@ def stats(db=None, current=None):
         'review_attempts_today':week_attempts[str(today)], 'week':week, 'week_attempts':week_attempts, 'week_recalled':week_recalled, 'today':str(today), 'as_of':stamp, 'recent':recent,
         'day_ends_at':day_start(today + timedelta(days=1)).isoformat(),
         'next_due':counts['next_due'], 'streak':streak, 'forecast':forecast,
-        'retention':{'target':settings['retention'], 'reviews':len(mature), 'rate':round(sum(rating > 1 for _, rating in mature.values()) / len(mature), 3) if mature else None}}
+        'retention':{'target':settings['retention'], 'reviews':len(mature), 'rate':round(sum(rating > 1 for _, rating in mature.values()) / len(mature), 3) if mature else None},
+        'spelling':{'reviews':len(spelled), 'rate':round(sum(spelled.values()) / len(spelled), 3) if spelled else None}}
 
 
 # ------------------------------------------------------------------ library
@@ -1276,9 +1504,9 @@ LIBRARY_FILTERS = {
     'all':'1',
     'due':f'c.paused=0 AND {SEEN_SQL} AND c.due<=:now',
     'new':f'c.paused=0 AND NOT {SEEN_SQL}',
-    # 学习中: started but not yet mastered.
-    'learning':f'c.paused=0 AND {SEEN_SQL} AND NOT ({STATE_SQL}=2 AND {STABILITY_SQL}>={MASTERED_DAYS})',
-    'mastered':f'c.paused=0 AND {STATE_SQL}=2 AND {STABILITY_SQL}>={MASTERED_DAYS}',
+    # 学习中: started but not yet learned.
+    'learning':f'c.paused=0 AND {SEEN_SQL} AND NOT {LEARNED_SQL}',
+    'mastered':f'c.paused=0 AND {LEARNED_SQL}',
     'struggling':f'(SELECT COUNT(*) FROM reviews r WHERE r.card_id=c.id AND r.rating=1 AND {GRADED_SQL})>=3',
     'paused':'c.paused=1',
     'active':'c.paused=0',
@@ -1301,7 +1529,10 @@ def library_page(q='', status='all', *, sort='recent', limit=40, cursor=''):
 
 def _read_library(q, status, brief, sort, limit, *, paged, cursor=''):
     current = now()
-    params = {'now':current.isoformat(), 'limit':limit + int(paged)}
+    with connect() as db:
+        settings = get_settings(db)
+    retention, typing = settings['retention'], settings['typing']
+    params = {'now':current.isoformat(), 'limit':limit + int(paged), 'typing':int(typing)}
     where = [LIBRARY_FILTERS.get(status, '1')]
     if q:
         params['q'] = '%' + q.replace('\\', '\\\\').replace('%', '\\%').replace('_', '\\_') + '%'
@@ -1325,9 +1556,9 @@ def _read_library(q, status, brief, sort, limit, *, paged, cursor=''):
         after = ','.join(':after_' + key for key in keys)
         where.append(f"({','.join(order)}) {'>' if direction == 'ASC' else '<'} ({after})")
     if paged:
-        fields = ['id', 'word', 'meaning', 'due', 'paused', 'card_json', *keys]
+        fields = ['id', 'word', 'meaning', 'due', 'paused', 'card_json', 'streak', 'spelled', *keys]
     else:
-        fields = ['id', 'word', 'meaning', 'context', 'source', 'due', 'paused', 'created', 'updated', 'lookups', 'card_json']
+        fields = ['id', 'word', 'meaning', 'context', 'source', 'due', 'paused', 'created', 'updated', 'lookups', 'card_json', 'streak', 'spelled']
     columns = ','.join('c.' + k for k in dict.fromkeys(fields)) if brief else 'c.*'
     counts = '' if paged else f', (SELECT COUNT(*) FROM reviews r WHERE r.card_id=c.id AND {GRADED_SQL}) AS reviews'
     sql = (f'''SELECT {columns}, d.meaning AS personal_meaning,
@@ -1338,7 +1569,6 @@ def _read_library(q, status, brief, sort, limit, *, paged, cursor=''):
         db.execute('BEGIN')
         total = db.execute(count_sql, params).fetchone()[0] if paged else None
         rows = [dict(r) for r in db.execute(sql, params)]
-        retention = get_settings(db)['retention']
     next_cursor = None
     if paged and len(rows) > limit:
         rows.pop()
@@ -1351,7 +1581,8 @@ def _read_library(q, status, brief, sort, limit, *, paged, cursor=''):
         seen = fs.last_review is not None
         row['state'] = STATE_NAMES.get(fs.state, 'learning') if seen else 'new'
         row['stability'] = round(fs.stability, 1) if fs.stability else None
-        row['retrievability'] = round(scheduler(retention).get_card_retrievability(fs, current), 3) if seen else None
+        row['retrievability'] = recall_chance(fs, current, retention) if seen else None
+        row['learned'] = is_learned(row, typing)
         if brief:
             del row['card_json']
     return {'cards':rows, 'total':total, 'next_cursor':next_cursor}
@@ -1363,10 +1594,10 @@ def card_detail(card_id, include_explanation=False):
         if not row:
             return {'card':None, 'encounters':[], 'history':[]}
         encounters = [dict(r) for r in db.execute('SELECT * FROM encounters WHERE card_id=? ORDER BY created DESC,id DESC', (card_id,))]
-        history = [dict(r) for r in db.execute('SELECT rating,created,mode FROM reviews WHERE card_id=? ORDER BY id', (card_id,))]
-        retention = get_settings(db)['retention']
+        history = [dict(r) for r in db.execute('SELECT rating,created,mode,result FROM reviews WHERE card_id=? ORDER BY id', (card_id,))]
+        settings = get_settings(db)
     card = compact_card(row)
-    card['progress'] = card_progress(Card.from_json(card['card_json']), history, now(), retention)
+    card['progress'] = card_progress(Card.from_json(card['card_json']), history, now(), settings['retention'], settings['typing'])
     detail = {'card':card, 'encounters':encounters, 'history':history}
     if include_explanation:
         detail['result'] = dictionary_explain({'query':card['word'], 'context':card['context'], 'source':card['source']}, with_base=False)
@@ -1423,9 +1654,11 @@ def import_backup(data):
                 json.loads(row['log_json'])
                 values = (mapping[row['card_id']], int(row['rating']), datetime.fromisoformat(row['created']).astimezone(timezone.utc).isoformat(), row['log_json'])
                 if not db.execute('SELECT 1 FROM reviews WHERE card_id=? AND rating=? AND created=? AND log_json=?', values).fetchone():
-                    db.execute('INSERT INTO reviews(card_id,rating,created,log_json,mode,duration_ms) VALUES(?,?,?,?,?,?)',
+                    db.execute('INSERT INTO reviews(card_id,rating,created,log_json,mode,duration_ms,result) VALUES(?,?,?,?,?,?,?)',
                         values + (row.get('mode') if row.get('mode') in ('recognize', 'cloze', 'practice') else None,
-                                  row.get('duration_ms') if isinstance(row.get('duration_ms'), int) else None))
+                                  row.get('duration_ms') if isinstance(row.get('duration_ms'), int) else None,
+                                  row.get('result') if row.get('result') in SPELLING_RESULTS else None))
+        refresh_progress(db)
         for row in definitions:
             word = normalize(text_field(row, 'word', 120))
             meaning = text_field(row, 'meaning', 3000)
@@ -1538,7 +1771,7 @@ class Handler(BaseHTTPRequestHandler):
             path = urlsplit(self.path).path
             routes = {
                 '/api/explain':dictionary_explain, '/api/definition':edit_definition, '/api/undo-collection':undo_collection,
-                '/api/rate':rate, '/api/undo':undo_review, '/api/sentence':add_sentence,
+                '/api/rate':rate, '/api/same-meaning':same_meaning, '/api/undo':undo_review, '/api/sentence':add_sentence,
                 '/api/settings':update_settings, '/api/import':import_backup, '/api/extra-new':add_new_today,
             }
             if path in routes:
