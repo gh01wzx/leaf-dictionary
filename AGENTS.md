@@ -28,7 +28,8 @@ The ledger is bundled into the exe and shown for every word it covers, collected
 |---|---|
 | `app.py` | Server: lookup, base forms (`base_form`), collection, daily review task (`queue_counts`, `pick_next`, `rate`), stats, backups, window presence / single instance |
 | `dictionary_engine.py`, `learner_dictionary.py`, `learner_corrections.py` | Dictionary presentation from Open Dictionary (learner) + ECDICT |
-| `web/` | `index.html`, `app.js` (UI), `study.js` and `requests.js` (pure helpers, tested in Node), `speech.js`, `style.css` |
+| `learning.py`, `study_backup.py` | Review protocol, queues, history, new-word plans, and portable review state |
+| `web/` | `index.html`, `app.js` (UI), `review.js` (study session), `study.js`, `requests.js`, `speech.js`, `style.css` |
 | `offline_speech.py`, `paths.py` | Windows speech; app / data / user-data locations (source and frozen) |
 | `definitions/` | Curated definitions: ledger `core.json`, `batches/`, `base-forms.json`, `LOG.md`, `history/` (text before the first rewrite) |
 | `scripts/definitions.py` | status / pending / check / apply / forms / convert |
@@ -38,16 +39,16 @@ The ledger is bundled into the exe and shown for every word it covers, collected
 
 ## Review model (keep consistent)
 
-- FSRS-6 with **no minute-level learning steps**; only the first answer of a word each study day updates FSRS. Same-day repeats (answers 不记得 / 费力想起 come back after 3 / 5 other words until 记得) are stored with `mode='practice'`.
-- **Elapsed time is counted in study days** (`in_study_days`), never raw 24-hour periods: py-fsrs truncates to whole days, so 22:00 → 16:00 next day would count as a same-day repeat and add almost no stability. Grade with `graded_review` and read recall with `recall_chance`; never call py-fsrs directly. Due dates are study days everywhere too, including the library filter and `Study.daysUntil` in the page.
-- Today's task = words due before the end of the study day (04:00 local) + today's new words + repeats. Nothing waits for a clock time.
-- Three answers: 1 不记得, 2 费力想起, 3 记得.
-- Spelling (`study_progress`, derived from the reviews): after one recall the next review is a spelling question (`mode='cloze'`), and stays one until it is spelled; then every fourth review. `reviews.result` stores the outcome: `correct` / `form` pass; `close` / `hint` (copied out, done for today) and `wrong` (spelled again today) do not. A misspelling is at most 费力想起, not forgetting. Words without a fitting sentence are spelled from meaning + first letter (`build_spelling`).
-- 学会 = recalled on 3 study days in a row with at least one clean spelling in that streak (`cards.streak`, `cards.spelled`; recomputed by `refresh_progress`, also at start-up). No stability threshold.
-- New words: `new_allowance` = what `daily_minutes` leaves after the day's reviews at the owner's measured pace (`pace`, earlier days only, so the plan stays fixed during the day), between 5 and the cap `new_per_day`. Order (`next_new_word`): collected in the last 7 days first, then by frequency.
-- Daily goal / minimum count distinct words practised today (not 记得 answers). Graded counts skip `mode='practice'` rows; 常忘 counts days a known word was forgotten, not the first time a new word is met. History is read in order of `created` (`first_answers`): merged backups give old reviews new ids.
-- Cloze (`cloze_pool`): a dictionary sentence is used only when its sense clearly matches a 【常用】 core line (shared Chinese words with the sense gloss / translation, same part of speech, best-fitting sense per line), and that line is the hint. Own sentences and sentence-less spelling questions show the whole core definition. Never pair a hint with a sentence of another sense.
-- Versioned assets (`/app.js?v=<build>`) are cached as immutable; restart `app.py` after editing `web/` so the build id changes.
+- The active UI uses the separated-v2 protocol in `learning.py` and keeps older mixed records in `reviews`. The old API serves compatibility tests and rejects scoring after adoption of separated-v2.
+- Only an accepted meaning_due event updates FSRS-6. Each word gets at most one per local study day (04:00 cutoff). Use `graded_review` and `recall_chance` to preserve study-day arithmetic. Meaning practice never changes FSRS.
+- Spelling uses its own due day and stages. Failed independent spelling is due the next study day. Same-day exposure makes spelling practice ineligible for stage advancement. Exact spelling and attested spelling variants pass. Alternate inflections are tracked separately.
+- The daily plan reserves time for old words first. Automatic new-word allowance can be zero and stays fixed for an existing daily plan. Older unstudied words get reserved positions. User-requested extra learning is idempotent.
+- Same-day practice allows at most 3 submissions per word. Wrong and hard recall wait for 3 and 5 distinct other words respectively, or the user can opt into another practice from the completion screen. Outstanding practice can resume the next study day.
+- Monthly observations are not FSRS targets. Stage completion is three consecutive successful formal recall sessions and a clean spelling in that run when spelling is enabled. Legacy milestone flags describe historical evidence only.
+- Validated explicit example binding is necessary for assessed sentence cloze. Otherwise use the selected core meaning (or default common meaning) and the initial-letter cue. Possible synonym matches never prove equivalence.
+- Question state lives on the server and expires on study-day rollover. Submitted event IDs and request IDs are persistent. Undo restores the previous FSRS and auxiliary state and marks the event reverted. Seeing an answer cannot be undone.
+- Migrations, backups and imports preserve the older rows and current scheduler state. Additional tables are described in `study_backup.py`. Exercise data changes only on disposable copies.
+- Versioned assets (/app.js?v=<build>) are cached as immutable. Restart app.py after edits.
 
 ## Build and release
 

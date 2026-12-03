@@ -187,7 +187,7 @@ class DefinitionTests(unittest.TestCase):
     def test_personal_only_backup_entry_can_be_queried_without_collecting(self):
         word='a newly imported phrase'
         with app.connect() as db:
-            db.execute('INSERT INTO definition_overrides VALUES(?,?,?)',(word,'这是一条个人整理的短语解释。',app.now().isoformat()))
+            db.execute('INSERT INTO definition_overrides(word,meaning,updated) VALUES(?,?,?)',(word,'这是一条个人整理的短语解释。',app.now().isoformat()))
         result=app.dictionary_explain({'query':word})
         self.assertTrue(result['found'])
         self.assertEqual(result['explanation']['core_meaning'],'这是一条个人整理的短语解释。')
@@ -196,7 +196,7 @@ class DefinitionTests(unittest.TestCase):
     def test_personal_entry_replaces_english_only_placeholder_without_warning(self):
         word='beakish'
         with app.connect() as db:
-            db.execute('INSERT INTO definition_overrides VALUES(?,?,?)',(word,'形状像鸟喙的，常用于鼻子。',app.now().isoformat()))
+            db.execute('INSERT INTO definition_overrides(word,meaning,updated) VALUES(?,?,?)',(word,'形状像鸟喙的，常用于鼻子。',app.now().isoformat()))
         entry={'found':True,'word':word,'phonetic':'','meanings':[{'pos':'adj','text':'resembling a beak'}]}
         with patch.object(app,'lookup',return_value=entry),patch.object(app,'learner_entry',return_value=None):
             result=app.dictionary_explain({'query':word})

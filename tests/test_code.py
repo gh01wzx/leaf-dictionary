@@ -11,7 +11,7 @@ import app
 ROOT = Path(__file__).resolve().parents[1]
 
 
-class CodeTests(unittest.TestCase):
+class CodeTests(helpers.TempData, unittest.TestCase):
     def test_no_name_is_defined_twice_in_one_scope(self):
         """A second definition replaces the first one for every caller, without an error."""
         for path in [*ROOT.glob('*.py'), *ROOT.glob('scripts/*.py'), *ROOT.glob('tests/*.py')]:

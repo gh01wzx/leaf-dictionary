@@ -52,9 +52,8 @@ const sheetRequest = new LeafRequests.LatestRequest();
 const libraryPageSize = 40;
 // Recall grades determine intervals. Daily progress counts each practised word once.
 const RATINGS = [[1,'不记得','想不起来，或看了答案才想起'],[2,'费力想起','想了一会儿才想起，没有看答案'],[3,'记得','很快就想起意思']];
-const SPELLING_RATINGS = [[1,'不记得','看到这个词也想不起意思'],[2,'费力想起','认得这个词，没拼出来或拼得吃力'],[3,'记得','自己拼对了']];
 const RATING_NAMES = {1:'不记得', 2:'费力想起', 3:'记得', 4:'记得'};  // 4: Easy from older versions
-const stateLabel = progress => progress.learned ? '学会' : STATE_LABEL[progress.state] || '';
+const stateLabel = progress => progress.learned ? '阶段达标' : STATE_LABEL[progress.state] || '';
 const STATE_LABEL = {new:'新词', learning:'学习中', relearning:'重新学习', review:'复习中'};
 
 let currentView = 'lookup', currentResult = null, statsData = null, settings = null;
@@ -159,14 +158,14 @@ function renderStats(data) {
   $('#task-bar').setAttribute('aria-valuenow', String(q.finished));
   $('#task-bar').setAttribute('aria-valuetext', `今日任务已完成 ${q.finished} 个，共 ${q.task_total} 个`);
   $('#task-label').innerHTML = q.task_total ? `今日任务 已完成 <strong>${q.finished}</strong> / ${q.task_total}` : '今日任务 0';
-  $('#queue-pills').innerHTML = data.total ? `<span class="pill" title="今天到期、还没复习的词">复习 ${q.due_today}</span><span class="pill accent" title="今天安排的新词">新词 ${q.new_left}</span>${q.repeats ? `<span class="pill warn" title="今天答了“不记得”或“费力想起”，本轮还会再出现，答“记得”才算完成">再练 ${q.repeats}</span>` : ''}` : '';
-  $('#review-sub').textContent = q.remaining ? `今日任务还剩 ${q.remaining} 个${q.minutes_left ? `，约 ${q.minutes_left} 分钟` : ''} · 先回忆，再看答案` : (q.task_total ? '今日任务完成' : '先回忆，再看答案');
+  $('#queue-pills').innerHTML = data.total ? `<span class="pill" title="今天到期、还没复习的词">复习 ${q.due_today}</span><span class="pill accent" title="今天安排的新词">新词 ${q.new_left}</span>${q.spelling_due ? `<span class="pill">拼写 ${q.spelling_due}</span>` : ''}${q.repeats ? `<span class="pill warn" title="今天可以继续巩固的词">再练 ${q.repeats}</span>` : ''}` : '';
+  $('#review-sub').textContent = q.remaining ? `今日任务还剩 ${q.remaining} 个${q.minutes_left ? `，约 ${q.minutes_left} 分钟` : ''} · 先回忆，再看答案` : ((q.deferred_words || q.blocked_spelling_words) ? '当前可做任务已结束，有词留下次巩固' : q.task_total ? '今日任务完成' : '先回忆，再看答案');
   renderReviewOverview(data);
   // Week chart with the goal drawn as a dashed line.
   const goalChanged = !previous?.goal || previous.goal.target !== g.target || previous.goal.minimum !== g.minimum;
   if (goalChanged || ['week', 'week_recalled', 'week_attempts'].some(key => JSON.stringify(previous?.[key]) !== JSON.stringify(data[key]))) {
     // Headroom above the goal keeps the dashed line visible when a day lands exactly on it.
-    const week = Object.entries(data.week), scale = Math.max(g.target * 1.15, ...week.map(([, n]) => n));
+    const week = Object.entries(data.week || {}), scale = Math.max(g.target * 1.15, ...week.map(([, n]) => n));
     const line = Math.round(g.target / scale * 100);
     $('#week-chart').innerHTML = week.map(([day, n], i) => {
       const reached = n >= g.target ? 'goal' : n >= g.minimum ? 'min' : 'below';
@@ -176,7 +175,7 @@ function renderStats(data) {
     applySizes($('#week-chart'));
   }
   if (JSON.stringify(previous?.recent) !== JSON.stringify(data.recent)) {
-    $('#recent-list').innerHTML = data.recent.length ? data.recent.map(row => `<button class="recent glass" data-open-card="${row.id}"><strong>${escapeHTML(row.word)}</strong><span>${escapeHTML(oneLine(row.meaning))}</span></button>`).join('')
+    $('#recent-list').innerHTML = data.recent?.length ? data.recent.map(row => `<button class="recent glass" data-open-card="${row.id}"><strong>${escapeHTML(row.word)}</strong><span>${escapeHTML(oneLine(row.meaning))}</span></button>`).join('')
       : '<div class="empty glass"><strong>生词本还是空的</strong><p class="muted">查一个词，点“加入生词本”，它就会出现在这里。</p></div>';
   }
   if (!previous?.goal || previous.today !== data.today) return '';
@@ -190,18 +189,23 @@ function renderReviewOverview(data) {
   $('#overview-summary').textContent = `今天 ${g.done} 个词 · ${data.review_attempts_today} 次练习`;
   $('#review-today-stats').innerHTML = `<div><strong>${g.new_today}</strong><span>首次学习</span></div><div><strong>${g.old_today}</strong><span>复习旧词</span></div><div><strong>${data.review_attempts_today}</strong><span>总练习次数</span></div>`;
   $('#review-count-note').textContent = `同一个词今天只计一次。最近一次回答：记得 ${g.good} · 费力想起 ${g.hard} · 不记得 ${g.forgot}。`;
-  const forecast = Object.entries(data.forecast), scale = Math.max(1, ...forecast.map(([, n]) => n));
+  const forecast = Object.entries(data.forecast || {}), scale = Math.max(1, ...forecast.map(([, n]) => n));
   $('#review-forecast').innerHTML = forecast.map(([day, n], i) => {
     const label = `${dateLabel(day + 'T12:00:00')}：${n} 个词到期`;
     return `<div class="forecast-day" aria-label="${label}" title="${label}"><strong>${n}</strong><div class="forecast-track"><span data-h="${n / scale * 100}"></span></div><span>${i === 0 ? '明天' : dateLabel(day + 'T12:00:00')}</span></div>`;
   }).join('');
   applySizes($('#review-forecast'));
-  const r = data.retention;
-  $('#recall-note').textContent = r.reviews ? `近 30 天隔天回忆成功率 ${Math.round(r.rate * 100)}%（${r.reviews} 次，目标 ${Math.round(r.target * 100)}%）。${data.spelling?.reviews ? `拼写一次拼对 ${Math.round(data.spelling.rate * 100)}%（${data.spelling.reviews} 次）。` : ''}` : '复习过隔天的词后，这里会显示回忆成功率。';
+  const r = data.retention || {};
+  const notes = [];
+  if (r.reviews) notes.push(`隔日词义回忆 ${Math.round(r.rate * 100)}%（${r.reviews} 次，模型目标 ${Math.round(r.target * 100)}%）`);
+  if (data.spelling?.reviews) notes.push(`独立拼写 ${Math.round(data.spelling.rate * 100)}%（${data.spelling.reviews} 次，词形待巩固 ${data.spelling.inflection || 0} 次）`);
+  if (data.invalid_tasks) notes.push(`题目已标记 ${data.invalid_tasks} 次`);
+  if (data.legacy_retention?.reviews) notes.push(`旧版混合回忆记录 ${data.legacy_retention.reviews} 次`);
+  $('#recall-note').textContent = notes.join(' · ') || '多做几次隔日复习后，这里会显示回忆和拼写记录。';
 }
 function refreshStats({force = false} = {}) {
   if (statsPending && !force) return statsPending;
-  const pending = api('stats').then(data => { renderStats(data); return data; }).finally(() => { if (statsPending === pending) statsPending = null; });
+  const pending = api('stats?protocol=2').then(data => { renderStats(data); return data; }).finally(() => { if (statsPending === pending) statsPending = null; });
   statsPending = pending;
   return pending;
 }
@@ -210,7 +214,7 @@ function refreshStats({force = false} = {}) {
 const VIEWS = ['lookup', 'review', 'library', 'settings'];
 async function navigate(view, {focus = null} = {}) {
   if (!VIEWS.includes(view)) view = 'lookup';
-  if (currentView !== view) stopSpeech();
+  if (currentView !== view) { stopSpeech(); review.clock?.pause(); }
   libraryRequest.cancel(); libraryBusy = false; reviewRequest.cancel(); review.loading = false;
   hideSuggestions();
   clearTimeout(waitTimer); clearTimeout(libraryTimer);
@@ -322,6 +326,7 @@ async function searchWord(word) {
       return;
     }
     currentResult = result;
+    api('study-exposure', {word:result.query}).catch(() => {});
     renderResult();
     if (currentView === 'lookup' && !anyDialogOpen()) $('#search-result .headword')?.focus({preventScroll:true});
   } catch (error) {
@@ -441,7 +446,8 @@ function senseHTML(sense, hideDefinition = false) {
   return `<div class="sense"><div class="sense-head"><span class="pos">${escapeHTML(sense.pos_label)}</span><strong>${escapeHTML(sense.gloss)}</strong>${sense.section_label ? `<small class="muted">${escapeHTML(sense.section_label)}</small>` : ''}</div>${hideDefinition ? '' : `<p>${escapeHTML(sense.definition)}</p>`}${sense.verified_usage && sense.usage ? `<p class="usage">${escapeHTML(sense.usage)}</p>` : ''}${example ? `<div class="example"><p lang="en">${escapeHTML(example.text)}</p><p>${escapeHTML(example.translation)}</p></div>` : ''}</div>`;
 }
 function coreHTML(meaning, scope) {
-  return `<section class="core"><div class="core-head"><span class="label">${escapeHTML(meaning.core_label || '核心释义')}${meaning.custom_definition ? '<span class="pill accent tiny">我的释义</span>' : ''}</span><button class="link-button" data-edit-definition="${scope}">${icon('edit')}用自己的话改写</button></div><p class="core-text">${senseLinesHTML(meaning.core_meaning)}</p></section>`;
+  const source = meaning.definition_origin === 'unknown_legacy' ? '旧版保存的释义' : '我的释义';
+  return `<section class="core"><div class="core-head"><span class="label">${escapeHTML(meaning.core_label || '核心释义')}${meaning.custom_definition ? `<span class="pill accent tiny">${source}</span>` : ''}</span><button class="link-button" data-edit-definition="${scope}">${icon('edit')}用自己的话改写</button></div><p class="core-text">${senseLinesHTML(meaning.core_meaning)}</p></section>`;
 }
 function explanationHTML(meaning, hasContext, scope, word, includeCore = true) {
   const parts = includeCore ? [coreHTML(meaning, scope)] : [];
@@ -536,267 +542,6 @@ async function persistDefinition(reset = false) {
 }
 
 // ------------------------------------------------------------------ review
-async function loadReview({focus = null, last = lastRated?.card_id ?? null} = {}) {
-  stopSpeech(); clearTimeout(waitTimer);
-  const request = reviewRequest.start();
-  review = {card:null, shown:false, busy:false, loading:true, startedAt:0, check:null, hintLevel:0, hintBase:0, suggested:null};
-  const box = $('#review-content');
-  if (!box.firstElementChild) box.innerHTML = '<div class="skeleton glass tall"><span></span><span></span><span></span></div>';
-  try {
-    const params = new URLSearchParams();
-    if (focus) params.set('focus', focus);
-    if (last) params.set('last', last);
-    const {card, stats} = await api('review?' + params, undefined, request.signal);
-    if (!request.current()) return;
-    renderStats(stats);
-    presentReview(card, stats, last);
-  } catch (error) {
-    if (request.current() && error.name !== 'AbortError') box.innerHTML = `<div class="notice glass"><p>${escapeHTML(error.message)}</p><button class="button secondary" id="retry-review">重新加载</button></div>`;
-  } finally { if (request.current()) review.loading = false; }
-}
-function presentReview(card, stats, last) {
-  review = {card, shown:false, busy:false, loading:false, startedAt:0, check:null, hintLevel:0, hintBase:0, suggested:null};
-  if (card) renderReviewCard(card);
-  else renderReviewDone(stats, last);
-}
-function scheduleIdleReview(stats) {
-  clearTimeout(waitTimer);
-  waitTimer = setTimeout(() => {
-    if (currentView !== 'review' || review.card || review.loading || review.busy) return;
-    if (document.hidden || anyDialogOpen() || extraBusy || undoBusy) { scheduleIdleReview(stats); return; }
-    loadReview();
-  }, Study.nextRefreshDelay(stats));
-}
-function renderReviewDone(stats) {
-  const q = stats.queue, g = stats.goal, plan = Study.reviewPlan(stats);
-  const ready = plan.ready > 0;
-  const action = !stats.total ? '<button class="button primary" data-view="lookup">去查词</button>'
-    : !stats.active ? '<button class="button primary" data-view="library">查看生词本</button>'
-    : ready ? '<button class="button primary" id="retry-review">继续学习</button>'
-    : plan.batch ? `<button class="button primary continue-learning" data-extra-new="${plan.batch}">${icon('plus')}再学 ${plan.batch} 个新词</button>`
-    : '<button class="button primary" data-view="lookup">继续阅读</button>';
-  const tomorrow = Object.values(stats.forecast || {})[0] || 0;
-  const next = !ready && stats.active ? (tomorrow ? `明天约有 ${tomorrow} 个词到期。` : q.next_due ? `下一次复习：${dateLabel(q.next_due)}。` : '') : '';
-  $('#review-content').innerHTML = `<div class="done glass strong">
-    <div class="done-icon ${g.met_goal ? 'ok' : ''}">${icon(g.met_goal ? 'check' : q.next_due ? 'clock' : 'leaf')}</div>
-    <h2>${plan.title}</h2><p class="muted done-description">${plan.description}</p>
-    ${stats.total ? `<div class="done-progress"><strong>${g.done}</strong><span>个词今天已学<span class="muted small">每日目标 ${g.target} 个 · 最低 ${g.minimum} 个</span></span>${g.met_goal ? '<span class="pill ok">目标达成</span>' : ''}</div>` : ''}
-    <div class="done-actions">${action}${stats.total && stats.active && (plan.batch || ready) ? '<button class="button ghost" data-view="lookup">回到阅读</button>' : ''}</div>
-    ${plan.batch && stats.active ? `<p class="muted small">还有 ${q.new_total} 个未学新词 · 每轮学完可继续添加</p>` : ''}
-    ${next ? `<div class="next-review">${icon('clock')}<span>${next}</span></div>` : ''}
-  </div>`;
-  scheduleIdleReview(stats);
-}
-async function continueLearning(count) {
-  if (extraBusy || review.busy || review.loading) return;
-  extraBusy = true;
-  const session = review;
-  clearTimeout(waitTimer);
-  if (!extraRequest || extraRequest.day !== statsData.today || extraRequest.count !== count) {
-    extraRequest = {count, day:statsData.today, request_id:crypto.randomUUID()};
-  }
-  $$('[data-extra-new]').forEach(button => { button.disabled = true; });
-  try {
-    const data = await api('extra-new', extraRequest);
-    extraRequest = null;
-    renderStats(data);
-    if (currentView === 'review' && review === session) await loadReview();
-  } catch (error) {
-    if (error.status === 409) {
-      extraRequest = null;
-      if (currentView === 'review' && review === session) await loadReview();
-    }
-    throw error;
-  } finally {
-    extraBusy = false;
-    $$('[data-extra-new]').forEach(button => { button.disabled = false; });
-    if (currentView === 'review' && !review.card && !review.loading) scheduleIdleReview(statsData);
-  }
-}
-function reviewContextHTML(card) {
-  const own = card.encounters?.find(e => e.context && e.source !== '我的造句') || (card.context ? {context:card.context, source:card.source} : null);
-  if (!own) return '';
-  return `<button class="link-button" id="context-hint">${icon('quote')}想不起来？看看当时的原句</button><blockquote id="review-hint" hidden>${highlightWord(own.context, card.word)}${own.source ? `<cite>${escapeHTML(own.source)}</cite>` : ''}</blockquote>`;
-}
-function renderReviewCard(card) {
-  const cloze = card.mode === 'cloze' ? card.cloze : null;
-  const progress = card.progress;
-  const tag = cloze ? '<span class="mode-tag alt">写出这个词</span>' : '<span class="mode-tag">想一想意思</span>';
-  const state = card.repeat ? '<span class="pill warn">再练一次</span>' : `<span class="pill">${stateLabel(progress)}</span>`;
-  const leech = progress.leech ? `<div class="leech">${icon('spark')}<span>这个词已经忘了 ${progress.failures} 次。翻开后试试<strong>用自己的话改写释义</strong>，或<strong>写一个自己的句子</strong>，比反复看更有效。</span></div>` : '';
-  let prompt;
-  if (cloze) {
-    let inputPlaced = false;
-    const sentence = cloze.segments.map(s => {
-      if (!s.blank) return escapeHTML(s.text);
-      if (inputPlaced) return '<span class="blank">_____</span>';
-      inputPlaced = true;
-      return `<input class="cloze-input" id="cloze-input" autocomplete="off" spellcheck="false" autocapitalize="off" aria-label="填入单词" size="${Math.max(5, s.text.length + 2)}"${cloze.alone ? ` placeholder="${escapeHTML(Study.hint(cloze.answer, 1))}"` : ''}>`;
-    }).join('');
-    review.hintLevel = review.hintBase = cloze.alone ? 1 : 0;  // without a sentence the first letter is given
-    prompt = `<p class="cloze-meaning"><span class="label">意思</span><span>${senseLinesHTML(cloze.hint)}</span></p>
-      <p class="cloze-sentence" lang="en">${sentence}</p>
-      ${cloze.alone ? `<p class="muted small">按释义写出这个词 · ${cloze.answer.replace(/[^A-Za-z]/g, '').length} 个字母，首字母已给出</p>` : ''}
-      ${cloze.own ? `<p class="muted small">来自${escapeHTML(cloze.source || '你的阅读')}</p>` : ''}
-      <div id="cloze-feedback" class="cloze-feedback" aria-live="polite"></div>
-      <div class="button-row" id="cloze-actions"><button class="button primary" id="cloze-check">检查 <kbd>↵</kbd></button><button class="button ghost" id="cloze-hint">${cloze.alone ? '提示下一个字母' : '提示首字母'}</button><button class="link-button" id="cloze-giveup">想不起来</button></div>`;
-  } else {
-    prompt = `${wordHeaderHTML(card.word, card.phonetic, '')}<p class="prompt">它是什么意思？先在心里说出来，再翻开。</p>${reviewContextHTML(card)}<div class="button-row"><button class="button primary" id="reveal">翻开答案 <kbd>空格</kbd></button></div>`;
-  }
-  $('#review-content').innerHTML = `<article class="review-card glass strong" data-mode="${card.mode}">
-      <div class="review-top">${tag}<span class="spacer"></span>${state}</div>
-      ${leech}
-      <div class="review-prompt">${prompt}</div>
-      <div id="review-answer" class="review-answer" hidden></div>
-    </article>
-    <div id="rating-dock" class="rating-dock glass strong" hidden>
-      <div class="rating-buttons">${(cloze ? SPELLING_RATINGS : RATINGS).map(([n, label, help]) => `<button class="rate r${n}" data-rating="${n}"><kbd>${n}</kbd><strong>${label}</strong><small>${help}</small></button>`).join('')}</div>
-      <p class="muted small rating-tip">${card.repeat ? '再练是为了巩固，不改变下次复习时间。答“记得”，这个词今天就完成了。' : '按真实回忆选。“不记得”“费力想起”的词本轮稍后会再出现，答“记得”才算完成。'}</p>
-    </div>`;
-  review.startedAt = Date.now();
-  if (currentView === 'review' && !anyDialogOpen()) (cloze ? $('#cloze-input') : $('#reveal'))?.focus({preventScroll:true});
-}
-function answerHTML(card) {
-  const parts = [];
-  if (card.mode === 'cloze' && card.cloze) {
-    const c = card.cloze;
-    parts.push(wordHeaderHTML(card.word, card.phonetic, ''));
-    if (!c.alone) parts.push(`<div class="example solved"><p lang="en">${c.segments.map(s => s.blank ? `<mark>${escapeHTML(s.text)}</mark>` : escapeHTML(s.text)).join('')}</p>${c.translation ? `<p>${escapeHTML(c.translation)}</p>` : ''}</div>`);
-  }
-  parts.push(coreHTML(card.explanation, 'review'));
-  const m = card.explanation;
-  if (m.learner_senses?.length || m.usage || m.example_en || m.source_note || m.explanation || m.word_family || m.warning || m.other_uses?.length || m.source_meanings?.length || m.english_definition) {
-    parts.push('<details class="fold" data-review-details><summary>用法与例句</summary><div class="fold-body"></div></details>');
-  }
-  const contexts = (card.encounters || []).filter(e => e.context);
-  if (contexts.length) parts.push(`<details class="fold" ${card.mode === 'recognize' ? 'open' : ''}><summary>你遇到它的地方<span class="muted">${contexts.length}</span></summary><div class="fold-body">${contexts.slice(0, 5).map(e => `<blockquote>${highlightWord(e.context, card.word)}${e.source ? `<cite>${escapeHTML(e.source)}</cite>` : ''}</blockquote>`).join('')}</div></details>`);
-  parts.push(`<form class="own-sentence" id="own-sentence"><label for="own-sentence-text">${icon('pen')}用它造个句子 <span class="muted small">选填 · 会用于以后的填空练习</span></label><div class="inline-field"><input id="own-sentence-text" maxlength="500" placeholder="Write your own sentence with “${escapeHTML(card.word)}”…" lang="en"><button class="button secondary" type="submit">保存</button></div></form>`);
-  return parts.join('');
-}
-function revealAnswer() {
-  const card = review.card;
-  if (!card || review.shown) return;
-  review.shown = true;
-  const answer = $('#review-answer');
-  answer.innerHTML = answerHTML(card);
-  bindFolds(answer);
-  answer.hidden = false;
-  $('#reveal')?.remove();
-  $('#cloze-actions')?.remove();
-  const prompt = $('.review-prompt .prompt'); if (prompt) prompt.hidden = true;
-  const spelled = !review.check || ['correct', 'form'].includes(review.check);
-  if (!spelled) $('.rate.r3')?.remove();
-  $('.rating-buttons').classList.toggle('two', !spelled);
-  if (review.suggested) $(`.rate[data-rating="${review.suggested}"]`)?.classList.add('suggested');
-  if (review.check) {
-    const name = review.suggested ? RATING_NAMES[review.suggested] : '';
-    $('.rating-tip').textContent = spelled ? `按 ↵ 采用建议评分“${name}”，也可以自己选。`
-      : `拼错不等于忘了：认得这个词就选“费力想起”${name ? '（按 ↵）' : ''}。下次到期还考拼写。`;
-  }
-  if (document.activeElement && document.activeElement.id === 'cloze-input') document.activeElement.blur();
-  if (spelled) $('#rating-dock').hidden = false;
-  else startCopy();
-}
-// After a misspelling the word is written out once before it is rated.
-function startCopy() {
-  review.copying = true;
-  $('#cloze-feedback').insertAdjacentHTML('beforeend', `<div class="copy-line"><label for="copy-input">照着写一遍</label><input class="cloze-input" id="copy-input" autocomplete="off" spellcheck="false" autocapitalize="off" size="${Math.max(6, review.card.cloze.answer.length + 2)}"><button class="link-button" id="copy-skip">跳过</button></div>`);
-  if (currentView === 'review' && !anyDialogOpen()) $('#copy-input').focus({preventScroll:true});
-}
-function finishCopy() {
-  if (!review.copying) return;
-  review.copying = false;
-  const input = $('#copy-input');
-  if (input) { input.readOnly = true; input.classList.add('ok'); input.blur(); }
-  $('#copy-skip')?.remove();
-  $('#rating-dock').hidden = false;
-}
-async function checkCloze(giveUp = false) {
-  const session = review, card = session.card;
-  if (!card?.cloze || session.shown || session.checking) return;
-  const input = $('#cloze-input'), typed = input?.value || '';
-  const verdict = giveUp ? {result:'wrong'} : Study.checkAnswer(typed, card.cloze);
-  if (verdict.result === 'empty') { input?.focus(); return; }
-  if (verdict.result === 'wrong' && !giveUp) {
-    // Another word with the same meaning is not a failure: say so and let the learner try again.
-    session.checking = true;
-    let same = false;
-    try { same = (await api('same-meaning', {id:card.id, typed, hint:card.cloze.hint})).synonym; } catch {}
-    session.checking = false;
-    if (review !== session || session.shown) return;
-    if (same) {
-      $('#cloze-feedback').innerHTML = `<span class="verdict near">${escapeHTML(typed.trim())} 意思相近，但这里要的是另一个词（${escapeHTML([...card.cloze.answer][0])} 开头）</span>`;
-      input.value = '';
-      session.hintLevel = session.hintBase = Math.max(1, session.hintBase);
-      input.placeholder = Study.hint(card.cloze.answer, session.hintLevel);
-      input.focus();
-      return;
-    }
-  }
-  const answer = card.cloze.answer;
-  session.check = Study.spellingOutcome(verdict.result, session.hintLevel - session.hintBase, answer);
-  session.suggested = Study.suggestedRating(session.check, giveUp);
-  const messages = {correct:['ok', '完全正确'], form:['near', `对了，这${card.cloze.alone ? '里' : '句里'}应写作 ${answer}`], close:['near', `差一点，正确拼写是 ${answer}`],
-    hint:['near', `用了提示，答案是 ${answer}`], wrong:['bad', `答案是 ${answer}`]};
-  const [kind, text] = messages[session.check];
-  $('#cloze-feedback').innerHTML = `<span class="verdict ${kind}">${kind === 'ok' ? icon('check') : ''}${escapeHTML(text)}</span>`;
-  if (input) { input.readOnly = true; input.classList.add(kind); if (!input.value) input.value = answer; }
-  revealAnswer();
-}
-function useHint() {
-  const card = review.card, input = $('#cloze-input');
-  if (!card?.cloze || !input || review.shown) return;
-  review.hintLevel = Math.min(review.hintLevel + 1, card.cloze.answer.length);
-  input.placeholder = Study.hint(card.cloze.answer, review.hintLevel);
-  input.focus();
-}
-async function submitRating(rating) {
-  const session = review, card = session.card;
-  if (!card || !session.shown || session.copying || session.busy || undoBusy || anyDialogOpen()) return;
-  session.busy = true;
-  $$('[data-rating]').forEach(el => { el.disabled = true; });
-  try {
-    const data = await api('rate', {id:card.id, rating:Number(rating), version:card.card_json, last_review_id:card.last_review_id, mode:card.mode, result:session.check, duration_ms:Date.now() - session.startedAt, include_next:true});
-    const milestone = renderStats(data.stats);  // crossing the minimum or goal shows in the toast
-    lastRated = {review_id:data.review_id, card_id:card.id, word:card.word, version:data.review_version};
-    $('#undo-review').hidden = false;
-    // The last word left comes straight back: naming it here would give the spelling away.
-    const name = data.card?.id === card.id && data.card.mode === 'cloze' ? '刚才的词' : card.word;
-    $('#undo-review').title = `撤销对 “${name}” 的评分（Ctrl+Z）`;
-    const next = data.repeat ? (data.again_today ? `${name} · 稍后再练一次` : `${name} · 今天完成`)
-      : `${name} · ${Study.intervalLabel(data.due)}再复习${data.again_today ? '，本轮稍后再练' : ''}`;
-    toast(milestone ? `${milestone}　${next}` : next, {action:undoLastRating, duration:milestone ? 8000 : undefined, celebrate:Boolean(milestone)});
-    if (currentView === 'review' && review === session) {
-      stopSpeech();
-      window.scrollTo({top:0, behavior:'instant'});
-      presentReview(data.card, data.stats, card.id);
-    }
-  } catch (error) {
-    if (error.name !== 'AbortError') toast(error.message, true);
-    if (error.status === 409 && currentView === 'review' && review === session) await loadReview();
-  } finally {
-    session.busy = false;
-    if (review === session) $$('[data-rating]').forEach(el => { el.disabled = false; });
-  }
-}
-async function undoLastRating() {
-  if (!lastRated || undoBusy || review.busy || review.loading || extraBusy || anyDialogOpen()) return;
-  undoBusy = true;
-  $('#undo-review').disabled = true;
-  const target = lastRated;
-  let data;
-  try {
-    data = await api('undo', {review_id:target.review_id, card_id:target.card_id, version:target.version});
-  } catch (error) {
-    if (error.status === 409 && lastRated === target) { lastRated = null; $('#undo-review').hidden = true; }
-    throw error;
-  } finally { undoBusy = false; $('#undo-review').disabled = false; }
-  if (lastRated === target) { lastRated = null; $('#undo-review').hidden = true; }
-  renderStats(data.stats);
-  if (currentView !== 'review') await navigate('review', {focus:target.card_id});
-  else await loadReview({focus:target.card_id});
-  toast(`已撤销 ${target.word} 的评分`);
-}
 async function saveOwnSentence(form) {
   const card = form.id === 'sheet-sentence' ? sheetCard : review.card;
   const field = form.querySelector('input'), button = form.querySelector('button');
@@ -873,7 +618,7 @@ function strengthHTML(row) {
   return `<span class="strength" title="模型估计的记忆强度 ${r}%，不代表实际测试成绩"><span class="meter"><span data-w="${r}"></span></span>${due ? '<span class="due-now">待复习</span>' : `<span class="muted">${Study.intervalLabel(row.due)}</span>`}</span>`;
 }
 function libraryRowHTML(row) {
-  return `<button class="word-row" data-open-card="${row.id}"><span class="row-main"><strong>${escapeHTML(row.word)}</strong><span class="row-meaning">${escapeHTML(oneLine(row.meaning))}</span></span><span class="row-side">${strengthHTML(row)}${row.failures >= 3 ? '<span class="pill warn">常忘</span>' : ''}</span></button>`;
+  return `<button class="word-row" data-open-card="${row.id}"><span class="row-main"><strong>${escapeHTML(row.word)}</strong><span class="row-meaning">${escapeHTML(oneLine(row.meaning))}</span></span><span class="row-side">${strengthHTML(row)}${row.deleted_at ? '<span class="pill">回收站</span>' : row.failures >= 3 ? '<span class="pill warn">常忘</span>' : ''}</span></button>`;
 }
 async function openCard(id) {
   const sheet = $('#card-sheet'), request = sheetRequest.start();
@@ -887,6 +632,7 @@ async function openCard(id) {
     if (!request.current() || !sheet.open) return;
     if (!detail.card) { sheet.close(); toast('这个词已被移除', true); return; }
     sheetCard = detail.card;
+    api('study-exposure', {word:detail.card.word}).catch(() => {});
     sheetResult = detail.result;
     renderSheet(detail, detail.result);
   } catch (error) {
@@ -898,33 +644,67 @@ function encountersHTML(encounters, word) {
   if (!contexts.length) return '';
   return `<details class="fold" open><summary>你遇到它的地方<span class="muted">${contexts.length}</span></summary><div class="fold-body">${contexts.map(e => `<blockquote>${highlightWord(e.context, word)}${e.source ? `<cite>${escapeHTML(e.source)}</cite>` : ''}</blockquote>`).join('')}</div></details>`;
 }
+function studyTargetHTML(study) {
+  if (!study?.options.length) return '';
+  return `<section class="study-target"><label for="study-target">复习时重点记的意思</label>
+    <select id="study-target" class="select"><option value="">回忆核心意思</option>
+      ${study.options.map(item => `<option value="${item.key}"${item.key === study.selected?.key ? ' selected' : ''}>${escapeHTML(oneLine(item.text))}</option>`).join('')}
+    </select>
+    ${study.needs_review ? '<p class="muted small">旧的目标义项已变化。请选择新的目标。</p>' : ''}
+    ${study.examples.length ? `<details><summary>绑定这个意思的例句</summary><label class="sr-only" for="study-example">用于填空的例句</label><select id="study-example" class="select"><option value="">只看释义拼写</option>
+      ${study.examples.map(item => `<option value="${item.key}"${item.key === study.example ? ' selected' : ''}>${escapeHTML(item.text)}</option>`).join('')}
+    </select><p class="muted small">选择例句即确认它使用了上面选定的意思。</p></details>` : ''}
+  </section>`;
+}
+
 function renderSheet(detail, result) {
   const card = detail.card, p = card.progress;
-  $('#sheet-title').innerHTML = wordHeaderHTML(card.word, result.phonetic, `<span class="pill">${card.paused ? '已暂停' : stateLabel(p)}</span>`);
+  $('#sheet-title').innerHTML = wordHeaderHTML(card.word, result.phonetic, `<span class="pill">${card.deleted_at ? '回收站' : card.paused ? '已暂停' : stateLabel(p)}</span>`);
   const facts = [
     p.is_new ? '还没开始复习' : `复习 ${p.reviews} 次 · 忘记 ${p.failures} 次`,
-    card.paused || p.is_new ? '' : (Study.daysUntil(card.due) <= 0 ? '今天待复习' : `下次 ${dateLabel(card.due)}（${Study.intervalLabel(card.due)}）`),
-    p.is_new ? '' : p.learned ? '已学会' : `学会进度：连续 ${Math.min(p.streak, 3)} / 3 天想起${p.spelled ? '，已拼对' : settings && !settings.typing ? '' : '，还没拼对'}`,
+    card.deleted_at || card.paused || p.is_new ? '' : (Study.daysUntil(card.due) <= 0 ? '今天待复习' : `下次 ${dateLabel(card.due)}（${Study.intervalLabel(card.due)}）`),
+    p.is_new ? '' : p.learned ? '阶段达标' : `阶段进度：连续 ${Math.min(p.streak, 3)} / 3 天想起${p.spelled ? '，已拼对' : settings && !settings.typing ? '' : '，还没拼对'}`,
     p.retrievability != null ? `模型估计记忆强度 ${Math.round(p.retrievability * 100)}%` : '',
     p.stability ? `记忆稳定性 ${p.stability} 天` : '',
     `${dateLabel(card.created, {year:'numeric'})} 收录`,
   ].filter(Boolean);
-  const history = detail.history.length ? `<div class="history" aria-label="复习记录">${detail.history.slice(-30).map(h => `<span class="dot-r r${Math.min(h.rating, 3)}" title="${dateLabel(h.created)} · ${RATING_NAMES[h.rating] || ''}"></span>`).join('')}</div>` : '';
+  if (detail.study?.spell_day && !card.paused) facts.push(`拼写检查 ${detail.study.spell_day}`);
+  if (p.legacy_learned) facts.push('旧版阶段达标');
+  const spellingLabels = {exact:'拼对',variant:'拼写变体',inflection:'词形待巩固',typo:'拼写差一点',wrong:'拼写未通过',hint:'使用了提示'};
+  const history = detail.history.length ? `<div class="history" aria-label="复习记录">${detail.history.slice(-30).map(h => `<span class="dot-r r${h.rating == null ? 2 : Math.min(h.rating, 3)}" title="${dateLabel(h.created)} · ${RATING_NAMES[h.rating] || spellingLabels[h.result] || ''}${h.archived ? ' · 合并历史' : ''}"></span>`).join('')}</div>` : '';
   $('#sheet-body').innerHTML = `<div class="facts">${facts.map(f => `<span>${escapeHTML(f)}</span>`).join('')}</div>${history}
     ${result.found ? explanationHTML(result.explanation, false, 'sheet', card.word) : `<p class="core-text">${senseLinesHTML(card.meaning)}</p>`}
+    ${studyTargetHTML(detail.study)}
     <div id="sheet-contexts">${encountersHTML(detail.encounters, card.word)}</div>
-    <form class="own-sentence" id="sheet-sentence"><label for="sheet-sentence-text">${icon('pen')}用它造个句子</label><div class="inline-field"><input id="sheet-sentence-text" maxlength="500" lang="en" placeholder="Write your own sentence…"><button class="button secondary" type="submit">保存</button></div></form>
-    <div class="sheet-actions"><button class="button secondary" data-sheet-toggle="${card.id}">${icon(card.paused ? 'play' : 'pause')}${card.paused ? '恢复复习' : '暂停复习'}</button><button class="button ghost danger" data-sheet-delete="${card.id}">${icon('trash')}移除</button></div>`;
+    ${card.deleted_at ? '' : `<form class="own-sentence" id="sheet-sentence"><label for="sheet-sentence-text">${icon('pen')}用它造个句子</label><div class="inline-field"><input id="sheet-sentence-text" maxlength="500" lang="en" placeholder="Write your own sentence…"><button class="button secondary" type="submit">保存</button></div></form>`}
+    <div class="sheet-actions">${card.deleted_at ? `<button class="button primary" data-sheet-restore="${card.id}">恢复到生词本</button>` : `<button class="button secondary" data-sheet-toggle="${card.id}">${icon(card.paused ? "play" : "pause")}${card.paused ? "恢复复习" : "暂停复习"}</button><button class="button ghost danger" data-sheet-delete="${card.id}">${icon("trash")}移到回收站</button>`}</div>`;
   bindFolds($('#sheet-body'));
 }
 
+document.addEventListener('change', async event => {
+  const field = event.target;
+  if (!sheetCard || !['study-target','study-example'].includes(field.id)) return;
+  const card = sheetCard;
+  field.disabled = true;
+  try {
+    await api('study-target', {id:card.id, state_version:card.state_version, collection_epoch:card.collection_epoch,
+      key:$('#study-target').value, example:field.id === 'study-example' ? field.value : null});
+    if (sheetCard === card) await openCard(card.id);
+  } catch (error) {
+    toast(error.message, true);
+    if (sheetCard === card) await openCard(card.id);
+  }
+});
+
 // ------------------------------------------------------------------ settings
+let backupFileLimit = null, restoreBackup = false, importingBackup = false;
 let settingsRevision = 0, settingsQueue = Promise.resolve();
 async function loadSettings() {
   const atEntry = settingsRevision;
   await settingsQueue;
   loadSpeechInfo().catch(() => { $('#speech-status').textContent = '本机语音暂时不可用。'; });
   const info = await api('info');
+  backupFileLimit = info.backup_file_limit;
   if (atEntry === settingsRevision) { settings = info.settings; renderSettings(); }
   $('#app-info').innerHTML = [
     ['词库', info.dictionary.current], ['中文学习词条', `${Number(info.dictionary.learner?.entries || 0).toLocaleString()} 条`],
@@ -983,7 +763,7 @@ document.addEventListener('click', async event => {
     if (el.dataset.speak) return speakWord(el.dataset.speak, el.dataset.slow === 'true', el);
     if (el.dataset.editDefinition) return openDefinitionEditor(el.dataset.editDefinition);
     if (el.dataset.openCard) return openCard(el.dataset.openCard);
-    if (el.dataset.rating) return submitRating(el.dataset.rating);
+    if (el.dataset.rating) return await submitRating(el.dataset.rating);
     if (el.dataset.close) return $('#' + el.dataset.close).close();
     if (el.dataset.filter) { clearTimeout(libraryTimer); libraryFilter = el.dataset.filter; $$('#library-filter [data-filter]').forEach(b => b.setAttribute('aria-selected', String(b === el))); return loadLibrary(); }
     if (el.dataset.adjust) return await changeSetting(adjustedSetting(el.dataset.adjust, (settings?.[el.dataset.adjust] ?? 0) + Number(el.dataset.by)));
@@ -995,17 +775,26 @@ document.addEventListener('click', async event => {
       const id = Number(el.dataset.sheetToggle);
       el.disabled = true;
       try {
-        const data = await api('toggle', {id});
-        renderStats(data.stats);
+        const data = await api('toggle', {id, collection_epoch:sheetCard?.collection_epoch});
+        refreshStats({force:true}).catch(() => {});
         if (currentResult?.saved_card?.id === id) { currentResult.saved_card.paused = data.paused; renderResult(); }
         if ($('#card-sheet').open && sheetCard?.id === id) await openCard(id);
         if (currentView === 'library') await loadLibrary();
       } finally { el.disabled = false; }
       return;
     }
+    if (el.dataset.sheetRestore) {
+      const data = await api('restore', {id:Number(el.dataset.sheetRestore), collection_epoch:sheetCard?.collection_epoch});
+      refreshStats({force:true}).catch(() => {});
+      $('#card-sheet').close();
+      toast('已恢复到生词本');
+      if (currentView === 'library') await loadLibrary();
+      return;
+    }
     if (el.dataset.sheetDelete) {
-      if (!await confirmAction('移除这个词？', '它的原句和复习记录也会一起移除，无法恢复。个人释义会保留。', '移除')) return;
-      const data = await api('delete', {id:Number(el.dataset.sheetDelete)}); renderStats(data.stats);
+      const epoch = sheetCard?.collection_epoch;
+      if (!await confirmAction('移到回收站？', '该词会退出复习队列。原句和学习记录可以一起恢复。', '移到回收站')) return;
+      const data = await api('delete', {id:Number(el.dataset.sheetDelete), collection_epoch:epoch}); refreshStats({force:true}).catch(() => {});
       $('#card-sheet').close(); toast('已移除'); if (currentView === 'library') loadLibrary();
       if (currentResult?.saved_card?.id === Number(el.dataset.sheetDelete)) { currentResult.saved_card = null; renderResult(); }
       return;
@@ -1017,11 +806,19 @@ document.addEventListener('click', async event => {
       case 'context-toggle': setContextOpen($('#context-panel').hidden); if (!$('#context-panel').hidden) $('#context').focus(); return;
       case 'retry-query': return searchWord($('#query').value);
       case 'reveal': return revealAnswer();
-      case 'context-hint': $('#review-hint').hidden = !$('#review-hint').hidden; return;
       case 'cloze-check': return checkCloze();
-      case 'cloze-hint': return useHint();
+      case 'cloze-hint': return await useHint();
       case 'cloze-giveup': return checkCloze(true);
-      case 'copy-skip': return finishCopy();
+      case 'study-defer': return studySubmit('defer');
+      case 'study-report': return studySubmit('report', {reason:'ambiguous'});
+      case 'study-report-feedback':
+        await api('study-report-feedback', lastRated);
+        lastRated = null;
+        $('#undo-review').hidden = true;
+        toast('已标记为题目有歧义');
+        return loadReview();
+      case 'study-next': return finishSpelling();
+      case 'practice-one': return loadReview({manual:true});
       case 'undo-review': return await undoLastRating();
       case 'retry-review': return loadReview();
       case 'retry-library': return loadLibrary();
@@ -1029,7 +826,11 @@ document.addEventListener('click', async event => {
       case 'library-more': return loadLibrary(true);
       case 'definition-cancel': if (!definitionBusy) $('#definition-dialog').close(); return;
       case 'definition-restore': return persistDefinition(true);
-      case 'import-button': return $('#import-file').click();
+      case 'import-button':
+      case 'restore-button':
+        if (importingBackup) return;
+        restoreBackup = el.id === 'restore-button';
+        return $('#import-file').click();
       case 'quit-button':
         if (await confirmAction('退出 Leaf？', '学习记录已自动保存。直接关闭窗口也会退出；下次双击 Leaf 即可重新打开。', '退出')) {
           await api('quit', {});
@@ -1086,24 +887,42 @@ function adjustedSetting(key, value) {
   if (key === 'daily_minimum' && value > (settings?.daily_goal ?? 500)) return {daily_minimum:value, daily_goal:value};
   return {[key]:value};
 }
-document.addEventListener('input', event => {
-  if (event.target.id === 'copy-input' && review.copying && Study.clean(event.target.value) === Study.clean(review.card.cloze.answer)) finishCopy();
-});
 $('.skip-link').addEventListener('click', event => { event.preventDefault(); $('#main').focus(); });
 $$('[data-setting]').forEach(input => input.addEventListener('change', event => changeSetting(adjustedSetting(event.target.dataset.setting, event.target.value))));
 $('#setting-typing').addEventListener('change', event => changeSetting({typing:event.target.checked}));
 $('#speech-accent').addEventListener('change', event => { stopSpeech(); speechAccent = event.target.value; try { localStorage.setItem('leaf-speech-accent', speechAccent); } catch {} });
 $('#import-file').addEventListener('change', async event => {
-  const file = event.target.files[0]; if (!file) return;
+  const file = event.target.files[0];
+  if (!file || importingBackup) return;
+  const restore = restoreBackup;
+  importingBackup = true;
+  const actions = [$('#import-button'), $('#restore-button')];
+  actions.forEach(button => { button.disabled = true; });
   try {
-    if (file.size > 15_000_000) throw new Error('备份文件过大。');
-    const data = JSON.parse(await file.text());
-    if (data.app !== 'leaf-offline-dictionary-v1') throw new Error('请选择 Leaf 导出的备份文件。');
-    if (await confirmAction('合并这份备份？', '同一个词只保留一条，原句和历史记录合并，本机已有的复习进度和个人释义优先。', '合并')) {
-      const result = await api('import', data); await refreshStats({force:true}); toast(`已导入 ${result.imported} 个词`);
-    }
-  } catch (error) { toast(error instanceof SyntaxError ? '文件不是有效的备份。' : error.message, true); }
-  finally { event.target.value = ''; }
+    if (backupFileLimit != null && file.size > backupFileLimit) throw new Error('备份文件超过大小限制。');
+    const response = await fetch('/api/import-file', {
+      method:'POST', headers:{'X-Leaf-Token':token, 'Content-Type':'application/octet-stream'}, body:file
+    });
+    const preview = await response.json();
+    if (!response.ok) throw new Error(preview.error || '无法打开备份。');
+    const counts = `备份有 ${preview.cards} 个词、${preview.reviews} 条学习记录。`;
+    const message = restore
+      ? `${counts} 完整恢复会替换当前词汇和学习记录，并还原 ${preview.changed_settings} 项不同的设置。Leaf 会先保存当前数据库。`
+      : `${counts} 新增 ${preview.new} 个词，${preview.existing} 个词已有记录，保留本机进度与设置。`;
+    if (!await confirmAction(restore ? '用备份完整恢复？' : '合并这份备份？', message, restore ? '完整恢复' : '合并')) return;
+    const result = await api('apply-backup', {token:preview.token, restore});
+    lastRated = null;
+    $('#undo-review').hidden = true;
+    clearLookup();
+    await loadSettings();
+    await refreshStats({force:true});
+    toast(restore ? `已恢复 ${result.imported} 个词及学习设置` : `已导入 ${result.imported} 个新词`);
+  } catch (error) { toast(error.message, true); }
+  finally {
+    event.target.value = '';
+    importingBackup = false;
+    actions.forEach(button => { button.disabled = false; });
+  }
 });
 window.addEventListener('pagehide', stopSpeech);
 window.addEventListener('hashchange', () => { const v = location.hash.slice(1); if (v !== currentView) navigate(v); });
@@ -1114,13 +933,12 @@ document.addEventListener('keydown', event => {
   const mod = event.ctrlKey || event.metaKey;
   if (mod && event.key.toLowerCase() === 'z' && lastRated && !inField()) { event.preventDefault(); undoLastRating().catch(e => toast(e.message, true)); return; }
   if (currentView === 'review' && review.card) {
+    if (review.saved && event.key === 'Enter' && !inField()) { event.preventDefault(); finishSpelling(); return; }
     if (document.activeElement?.id === 'cloze-input' && event.key === 'Enter') { event.preventDefault(); checkCloze(); return; }
     if (inField() || mod || event.altKey) return;
-    if (review.copying) { $('#copy-input')?.focus(); return; }
     if (event.code === 'Space' && document.activeElement?.tagName !== 'BUTTON') { event.preventDefault(); if (review.card.mode === 'cloze') { if (!review.shown) $('#cloze-input')?.focus(); } else revealAnswer(); return; }
     if (['1', '2', '3'].includes(event.key)) { if ($(`.rate[data-rating="${event.key}"]`)) submitRating(event.key); return; }
-    if (event.key === 'Enter' && review.shown && review.suggested && document.activeElement?.tagName !== 'BUTTON') { event.preventDefault(); submitRating(review.suggested); return; }
-    if (event.key.toLowerCase() === 'h') { useHint(); return; }
+    if (event.key.toLowerCase() === 'h') { useHint().catch(error => toast(error.message, true)); return; }
     if (event.key.toLowerCase() === 'p' && (review.card.mode !== 'cloze' || review.shown)) { $('#review-content [data-speak]')?.click(); return; }
   }
   if (inField() || mod || event.altKey) return;
@@ -1134,6 +952,9 @@ document.addEventListener('keydown', event => {
 decorate();
 navigate(location.hash.slice(1) || 'lookup');
 setInterval(() => { if (!document.hidden && !review.busy && !(currentView === 'review' && !review.card)) refreshStats().catch(() => {}); }, 60000);
+$('#review-overview').addEventListener('toggle', event => {
+  if (event.target.open) refreshStats().catch(() => {});
+});
 document.addEventListener('visibilitychange', () => {
   if (document.hidden) return;
   if (currentView === 'review' && !review.card && !review.loading && !extraBusy && !anyDialogOpen()) loadReview();

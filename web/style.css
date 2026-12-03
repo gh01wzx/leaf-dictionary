@@ -583,3 +583,15 @@ body:has(#view-review:not([hidden])) .toast { top: 12px; bottom: auto; left: aut
 .base-form-head strong { font: 650 20px/1.2 var(--font-en); }
 .base-form p { color: var(--text-2); font-size: 14px; }
 .base-form .button-row { margin-top: 4px; }
+.study-target {
+  display: grid;
+  gap: 0.6rem;
+  margin-block: 1rem;
+}
+.study-target .select {
+  width: 100%;
+  max-width: 100%;
+}
+.study-target details > .select {
+  margin-top: 0.6rem;
+}
