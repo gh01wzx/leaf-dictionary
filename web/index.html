@@ -11,6 +11,7 @@
   <script src="/requests.js?v=__BUILD__" defer></script>
   <script src="/study.js?v=__BUILD__" defer></script>
   <script src="/speech.js?v=__BUILD__" defer></script>
+  <script src="/review.js?v=__BUILD__" defer></script>
   <script src="/app.js?v=__BUILD__" defer></script>
 </head>
 <body>
@@ -29,7 +30,7 @@
         <button class="nav-item" data-view="settings"><span data-icon="settings"></span><span class="nav-label">设置</span></button>
       </nav>
       <div class="sidebar-today" id="sidebar-today" aria-live="polite">
-        <div class="ring" id="today-ring" role="img" aria-label="今日目标进度"><svg viewBox="0 0 36 36"><circle class="ring-track" cx="18" cy="18" r="15.5"/><circle class="ring-value" id="ring-value" cx="18" cy="18" r="15.5"/></svg><span id="ring-text">0</span></div>
+        <div class="ring" id="today-ring" role="img" aria-label="今天练过的词"><svg viewBox="0 0 36 36"><circle class="ring-track" cx="18" cy="18" r="15.5"/><circle class="ring-value" id="ring-value" cx="18" cy="18" r="15.5"/></svg><span id="ring-text">0</span></div>
         <div><strong id="today-summary">今天</strong><span id="today-detail" class="muted">正在加载</span></div>
       </div>
       <div class="sidebar-foot muted"><span class="dot"></span>完全离线 · v__VERSION__</div>
@@ -67,7 +68,7 @@
             <article class="glass today-card">
               <div class="card-top"><div class="eyebrow">今日目标</div><span class="pill" id="goal-state" hidden></span></div>
               <div class="today-big"><span id="goal-done">0</span><span class="goal-of">/ <span id="goal-target">30</span> 个已学</span></div>
-              <div class="goal-bar" id="home-goal-bar" role="progressbar" aria-label="今日目标进度" aria-valuemin="0"><span class="goal-fill"></span><span class="goal-min" title="最低目标"></span></div>
+              <div class="goal-bar" id="home-goal-bar" role="progressbar" aria-label="今天练过的词" aria-valuemin="0"><span class="goal-fill"></span><span class="goal-min" title="最低目标"></span></div>
               <p class="goal-mix" id="goal-mix"></p>
               <p class="goal-text" id="goal-text"></p>
               <div class="today-actions"><button class="button primary" data-view="review">开始复习 <kbd>R</kbd></button><span class="muted small" id="home-breakdown"></span></div>
@@ -117,9 +118,10 @@
             <button role="tab" data-filter="due">待复习</button>
             <button role="tab" data-filter="new">新词</button>
             <button role="tab" data-filter="learning" title="学过、还没学会的词">学习中</button>
-            <button role="tab" data-filter="mastered" title="连续三个复习日想起，其中至少一次自己拼对">已学会</button>
+            <button role="tab" data-filter="mastered" title="连续三个复习日想起，其中至少一次自己拼对">阶段达标</button>
             <button role="tab" data-filter="struggling">常忘</button>
             <button role="tab" data-filter="paused">已暂停</button>
+            <button role="tab" data-filter="trash">回收站</button>
           </div>
         </div>
         <div id="library-list" class="library-list glass"></div>
@@ -141,7 +143,7 @@
               <div class="stepper"><button class="icon-button" data-adjust="daily_minimum" data-by="-1" aria-label="减少最低目标">−</button><input id="setting-minimum" data-setting="daily_minimum" type="number" min="1" max="500" step="1" aria-label="最低目标"><button class="icon-button" data-adjust="daily_minimum" data-by="1" aria-label="增加最低目标">＋</button></div>
             </div>
             <div class="setting">
-              <div><strong>每天学习时间</strong><p class="muted small">单位是分钟。先排复习，剩下的时间排新词；复习多的日子新词自动减少。填 0 表示不按时间安排。</p></div>
+              <div><strong>每天学习时间</strong><p class="muted small">单位是分钟。先排复习，剩下的时间排新词；复习多的日子新词自动减少。填 0 表示不按时间安排。自动计划的设置从下一学习日生效。</p></div>
               <div class="stepper"><button class="icon-button" data-adjust="daily_minutes" data-by="-5" aria-label="减少每天学习时间">−</button><input id="setting-minutes" data-setting="daily_minutes" type="number" min="0" max="180" step="1" aria-label="每天学习时间（分钟）"><button class="icon-button" data-adjust="daily_minutes" data-by="5" aria-label="增加每天学习时间">＋</button></div>
             </div>
             <div class="setting">
@@ -155,7 +157,7 @@
               </div>
             </div>
             <div class="setting">
-              <div><strong>拼写练习</strong><p class="muted small">隔天想起过一次的词，下次改成“写出这个词”，拼对为止。练会用，不只是认得。</p></div>
+              <div><strong>拼写练习</strong><p class="muted small">独立检查能否写出单词，会增加练习时间。拼写结果用于安排下一次拼写。</p></div>
               <label class="switch"><input type="checkbox" id="setting-typing"><span></span><span class="sr-only">拼写练习</span></label>
             </div>
           </article>
@@ -178,12 +180,12 @@
               <li><strong>先想再看。</strong>主动回忆比反复阅读记得牢得多（检索练习效应，Roediger &amp; Karpicke 2006）。</li>
               <li><strong>间隔重复。</strong>FSRS-6 按每天第一次的回答，把下次复习安排到合适的那一天。间隔按学习日计算，昨晚学、今天下午复习也算隔了一天。今天到期的词和新词组成今日任务，打开就能学完，不用等时间。</li>
               <li><strong>按时间安排新词。</strong>先排复习，再按你近两周的速度用新词补满每天的学习时间。最近 7 天收录的词先学，其余从常用到生僻。</li>
-              <li><strong>当场再练。</strong>答“不记得”或“费力想起”的词，本轮隔几个词后再出现，答“记得”才算完成。再练只巩固，不改变下次复习时间。</li>
-              <li><strong>从认得到会用。</strong>新词先练“看词想意思”，想起过一次后改练“写出这个词”，拼对为止；拼对以后约每四次复习考一次拼写。没有合适例句的词，按释义和首字母写。练产出的词，产出测试明显更好（Webb 2005；Yanagisawa 2016）。</li>
-              <li><strong>拼错不算忘。</strong>拼错后照着写一遍，认得这个词就选“费力想起”，下次到期还考拼写。完全没拼出来的，本轮稍后再拼一次。</li>
-              <li><strong>怎样算学会。</strong>连续三个复习日都想起来，其中至少一次不用提示自己拼对。隔几天重新回忆比当天多练更管用（Rawson &amp; Dunlosky 的连续重学研究）。</li>
-              <li><strong>换着语境练。</strong>填空句子在你的原句、你的造句和词典例句之间轮换，帮助形成可迁移的理解。词典例句只选和常用释义同一个意思的句子。</li>
-              <li><strong>自己造句。</strong>写出自己的句子是生成式学习，造的句子也会用于以后的填空。</li>
+              <li><strong>当场再练。</strong>答“不记得”或“费力想起”的词，本轮隔几个词后再出现，同词当天最多提交三次。间隔不够或今天没练完，可以留待下一学习日。当天补练不改变 FSRS 到期日。</li>
+              <li><strong>从认得到会用。</strong>词义和拼写分别练习。绑定了目标义项和例句时可以填空，否则按释义和首字母写。产出练习对产出测试有帮助，收益与任务和时间投入有关（Webb 2005；Yanagisawa 2016）。</li>
+              <li><strong>拼错不算忘。</strong>查看正确形式，可以选抄写。拼写未通过时，下一学习日再检查。同一天看到答案后的练习单独记录。</li>
+              <li><strong>阶段达标。</strong>连续三个复习日想起词义，开启拼写时还需一次独立拼写成功。这是 Leaf 的阶段指标。</li>
+              <li><strong>换着语境练。</strong>在生词本确认例句和目标义项后，例句才会用于填空。题目不合适可以标记并延期。</li>
+              <li><strong>自己造句。</strong>写出自己的句子是生成式学习，造的句子可以在生词本选作填空例句。</li>
               <li><strong>三档诚实评分。</strong>不记得 / 费力想起 / 记得。看了答案才想起来，请选“不记得”，否则会高估记忆，间隔会拉得太长。评分只影响复习安排；每日进度按学过的不同词数计算。</li>
             </ul>
           </article>
@@ -191,9 +193,10 @@
             <h2>数据</h2>
             <div id="app-info" class="info-list"></div>
             <div class="button-row">
-              <a class="button secondary" href="/api/export" download>导出备份</a>
-              <button class="button secondary" id="import-button">导入备份</button>
-              <input type="file" id="import-file" accept=".json,application/json" hidden>
+              <a class="button secondary" href="/api/export?format=leafbackup" download>导出备份</a>
+              <button class="button secondary" id="import-button">合并备份</button>
+              <button class="button secondary" id="restore-button">完整恢复</button>
+              <input type="file" id="import-file" accept=".json,.leafbackup,application/json,application/gzip" hidden>
             </div>
             <div class="button-row"><button class="button ghost danger" id="quit-button">退出 Leaf</button></div>
             <p class="muted small">关闭 Leaf 窗口就会退出，下次双击打开的总是最新版本。“退出 Leaf”的作用相同。</p>
@@ -206,7 +209,7 @@
               <dt><kbd>R</kbd></dt><dd>开始复习</dd>
               <dt><kbd>空格</kbd></dt><dd>复习时翻开答案</dd>
               <dt><kbd>1</kbd>–<kbd>3</kbd></dt><dd>评分：不记得 / 费力想起 / 记得</dd>
-              <dt><kbd>↵</kbd></dt><dd>拼写时检查；之后采用建议评分</dd>
+              <dt><kbd>↵</kbd></dt><dd>拼写时检查、看完反馈后进入下一词</dd>
               <dt><kbd>P</kbd></dt><dd>朗读当前词</dd>
               <dt><kbd>Ctrl</kbd>+<kbd>Z</kbd></dt><dd>撤销刚才的评分</dd>
               <dt><kbd>Esc</kbd></dt><dd>关闭弹窗、停止读音</dd>

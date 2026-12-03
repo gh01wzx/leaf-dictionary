@@ -1,11 +1,15 @@
-"""Run the real executable against disposable local data; never touch the user's collection."""
+"""Exercise the normal HTTP routes against disposable local data."""
+import argparse
+import gzip
 import json
 from pathlib import Path
 import re
 import subprocess
+import sys
 import tempfile
 import time
 import urllib.request
+from uuid import uuid4
 import io
 import wave
 
@@ -13,8 +17,14 @@ ROOT = Path(__file__).resolve().parents[1]
 BASE = 'http://127.0.0.1:49186'
 
 def main():
+    parser = argparse.ArgumentParser(description=__doc__)
+    parser.add_argument('--source', action='store_true')
+    parser.add_argument('--allow-missing-voice', action='store_true')
+    args = parser.parse_args()
+    expected_version = re.search(r"^VERSION = '([^']+)'", (ROOT / 'app.py').read_text(encoding='utf-8'), re.M)[1]
     with tempfile.TemporaryDirectory(prefix='leaf-packaged-') as temp:
-        process = subprocess.Popen([str(ROOT / 'Leaf.exe'), '--no-browser', '--port', '49186', '--data-dir', temp])
+        program = [sys.executable, str(ROOT / 'app.py')] if args.source else [str(ROOT / 'Leaf.exe')]
+        process = subprocess.Popen([*program, '--no-browser', '--port', '49186', '--data-dir', temp])
         token = None
         def api(path, data=None):
             request = urllib.request.Request(BASE + '/api/' + path,
@@ -40,10 +50,10 @@ def main():
             for word, meaning in (('globalisation','全球化'),('gotten','得到'),('scabies','疥疮')):
                 assert meaning in api('explain',{'query':word})['explanation']['core_meaning'], word
             info=api('info')
-            assert info['version']=='1.4.1' and info['algorithm']=='FSRS-6'
+            assert info['version']==expected_version and info['algorithm']=='FSRS-6'
             assert re.search(r'id="context-panel"[^>]*hidden', html)
             assert 'id="definition-dialog"' in html and 'id="card-sheet"' in html
-            for asset, expected in (('requests.js','LatestRequest'),('speech.js','speakWord'),('study.js','checkAnswer'),('app.js','libraryPageSize'),('style.css','prefers-reduced-motion')):
+            for asset, expected in (('requests.js','LatestRequest'),('speech.js','speakWord'),('study.js','checkAnswer'),('app.js','libraryPageSize'),('review.js','study-answer'),('style.css','prefers-reduced-motion')):
                 with urllib.request.urlopen(BASE+'/'+asset) as response:
                     assert expected in response.read().decode('utf-8-sig')
             assert info['entries'] > 700000
@@ -134,15 +144,38 @@ def main():
             assert imported['explanation']['core_meaning']==phrase['meaning']
             assert not imported['explanation']['warning']
             speech=api('speech')
-            assert speech['available'] and speech['offline']
-            before_speech=api('stats')['total']
-            request=urllib.request.Request(BASE+'/api/speech',data=json.dumps({'word':'demagogic','accent':speech['default']}).encode(),headers={'Content-Type':'application/json','X-Leaf-Token':token})
-            with urllib.request.urlopen(request,timeout=30) as response:
-                assert response.headers['Content-Type']=='audio/wav'
-                with wave.open(io.BytesIO(response.read()),'rb') as audio:
-                    assert audio.getnframes()>1000
-            assert api('stats')['total']==before_speech
-            print('Packaged executable: lookup, suggestions, personal definitions, export, learner dictionary, offline audio, collection, and FSRS PASS')
+            assert speech['offline']
+            if speech['available']:
+                before_speech=api('stats')['total']
+                request=urllib.request.Request(BASE+'/api/speech',data=json.dumps({'word':'demagogic','accent':speech['default']}).encode(),headers={'Content-Type':'application/json','X-Leaf-Token':token})
+                with urllib.request.urlopen(request,timeout=30) as response:
+                    assert response.headers['Content-Type']=='audio/wav'
+                    with wave.open(io.BytesIO(response.read()),'rb') as audio:
+                        assert audio.getnframes()>1000
+                assert api('stats')['total']==before_speech
+            else:
+                assert args.allow_missing_voice, speech['message']
+                print('Local English voice unavailable: audio synthesis skipped')
+
+            api('settings', {'new_per_day':20, 'daily_minutes':0})
+            study_card = api('explain',{'query':'reluctant','save':True})['saved_card']
+            api('day-plan', {})
+            prompt = api(f"review?protocol=2&focus={study_card['id']}")['card']
+            assert prompt['id']==study_card['id'] and prompt['task_kind']=='meaning_due'
+            data = {key:prompt[key] for key in ('question_id','state_version','collection_epoch')}
+            grade = {**data,'request_uuid':str(uuid4()),'recall_rating':3}
+            receipt = api('study-answer', grade)
+            assert api('study-answer', grade)==receipt
+            with urllib.request.urlopen(BASE+'/api/export?format=leafbackup') as response:
+                raw = response.read()
+            archive = json.loads(gzip.decompress(raw))
+            assert len(archive['learning']['study_events'])==1
+            request = urllib.request.Request(BASE+'/api/import-file',data=raw,headers={'X-Leaf-Token':token})
+            with urllib.request.urlopen(request) as response:
+                preview = json.load(response)
+            api('apply-backup', {'token':preview['token'], 'restore':True})
+            assert api('stats?protocol=2')['goal']['done']>=1
+            print(f"{'Source' if args.source else 'Packaged executable'} HTTP smoke PASS")
         finally:
             if token:
                 try:

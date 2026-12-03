@@ -16,11 +16,19 @@ Review design (see README "复习是怎样安排的"):
 from __future__ import annotations
 
 import argparse
-from datetime import datetime, time, timedelta, timezone
+from contextlib import contextmanager
+from datetime import date, datetime, time, timedelta, timezone
 from functools import lru_cache
 import hashlib
+import gzip
+import io
 from http.server import BaseHTTPRequestHandler, ThreadingHTTPServer
 import json
+import logging
+from logging.handlers import RotatingFileHandler
+import learning
+import study_backup
+from math import isfinite
 import os
 from pathlib import Path
 import re
@@ -30,8 +38,10 @@ import socketserver
 import sqlite3
 import subprocess
 import sys
+import tempfile
 import threading
 from time import monotonic
+import traceback
 import urllib.request
 from urllib.parse import parse_qs, urlsplit
 import webbrowser
@@ -48,7 +58,7 @@ from learner_dictionary import info as learner_info  # noqa: E402
 from learner_dictionary import stored_explanation  # noqa: E402
 from offline_speech import SpeechUnavailable, pronounce, speech_status  # noqa: E402
 
-VERSION = '1.4.1'
+VERSION = '1.5.0'
 APP_ID = 'leaf-offline-dictionary-v1'
 TOKEN = secrets.token_urlsafe(32)
 CURATED = json.loads(data_file('insights.json').read_text(encoding='utf-8'))
@@ -104,6 +114,18 @@ SEEN_SQL = "json_extract(c.card_json,'$.last_review') IS NOT NULL"
 STATE_NAMES = {State.Learning:'learning', State.Review:'review', State.Relearning:'relearning'}
 # Same-day repeats are stored with mode='practice'; only graded answers count as reviews.
 GRADED_SQL = "(r.mode IS NULL OR r.mode!='practice')"
+SCHEMA_VERSION = 4
+BACKUP_FILE_LIMIT = 64 * 1024 * 1024
+BACKUP_JSON_LIMIT = 128 * 1024 * 1024
+BACKUP_TABLES = {'cards':100_000, 'encounters':500_000, 'reviews':500_000, 'definition_overrides':100_000}
+BACKUP_COLUMNS = {
+    'cards':('id','word','sense_key','meaning','context','source','card_json','due','paused','created',
+             'updated','lookups','explanation_json','streak','spelled','failures','deleted_at','state_version'),
+    'encounters':('id','card_id','context','source','created'),
+    'reviews':('id','card_id','rating','created','log_json','prev_card_json','prev_due','mode',
+               'duration_ms','result','archived'),
+    'definition_overrides':('word','meaning','updated','origin'),
+}
 # 学会. cards.streak / cards.spelled are derived from the reviews by refresh_progress().
 LEARNED_SQL = f'(c.streak>={LEARNED_STREAK} AND (c.spelled=1 OR :typing=0))'
 # The latest answer of the day still asks for another go this session.
@@ -147,9 +169,9 @@ def in_study_days(card, moment):
     return shifted
 
 
-def graded_review(card, rating, moment, retention, duration=None):
+def graded_review(card, rating, moment, retention, duration=None, *, model=None):
     """FSRS's answer to a review, counted and due in study days."""
-    updated, log = scheduler(retention).review_card(in_study_days(card, moment), rating, review_datetime=moment, review_duration=duration)
+    updated, log = (model or scheduler(retention)).review_card(in_study_days(card, moment), rating, review_datetime=moment, review_duration=duration)
     due_day = study_day(moment) + timedelta(days=(updated.due - moment).days)
     if study_day(updated.due) != due_day:
         # Close to 04:00 a daylight-saving change would move the word to a neighbouring day.
@@ -157,8 +179,9 @@ def graded_review(card, rating, moment, retention, duration=None):
     return updated, log
 
 
-def recall_chance(card, moment, retention):
-    return round(scheduler(retention).get_card_retrievability(in_study_days(card, moment), moment), 3)
+def recall_chance(card, moment, retention, *, model=None):
+    probability = (model or scheduler(retention)).get_card_retrievability(in_study_days(card, moment), moment)
+    return probability if model else round(probability, 3)
 
 
 class ClosingConnection(sqlite3.Connection):
@@ -191,16 +214,24 @@ def lexicon():
 
 def initialize():
     DATA_DIR.mkdir(parents=True, exist_ok=True)
+    with collection_lock():
+        initialize_locked()
+
+
+def initialize_locked():
     database = DATA_DIR / 'learning.sqlite3'
     if database.exists():
         with connect() as db:
-            upgrading = 'mode' not in {row[1] for row in db.execute('PRAGMA table_info(reviews)')}
-        if upgrading:
-            # First launch of 1.0: keep an untouched copy before adding columns.
-            backup_learning_database('before-1.0-upgrade')
+            version = db.execute('PRAGMA user_version').fetchone()[0]
+            existing = db.execute("SELECT 1 FROM sqlite_master WHERE type='table' AND name='cards'").fetchone()
+        if version > SCHEMA_VERSION:
+            raise RuntimeError('学习数据库由较新的 Leaf 创建，请使用新版打开。')
+        if existing and version < SCHEMA_VERSION:
+            backup_learning_database('before-schema-upgrade')
     with connect() as db:
         db.executescript('''
             PRAGMA journal_mode=WAL;
+            BEGIN IMMEDIATE;
             CREATE TABLE IF NOT EXISTS cards(
                 id INTEGER PRIMARY KEY, word TEXT NOT NULL, sense_key TEXT NOT NULL,
                 meaning TEXT NOT NULL, context TEXT NOT NULL DEFAULT '', source TEXT NOT NULL DEFAULT '',
@@ -230,9 +261,19 @@ def initialize():
         for name, kind in (('prev_card_json', 'TEXT'), ('prev_due', 'TEXT'), ('mode', 'TEXT'), ('duration_ms', 'INTEGER'), ('result', 'TEXT')):
             if name not in review_columns:
                 db.execute(f'ALTER TABLE reviews ADD COLUMN {name} {kind}')
+        if 'archived' not in review_columns:
+            db.execute('ALTER TABLE reviews ADD COLUMN archived INTEGER NOT NULL DEFAULT 0')
         for name in ('streak', 'spelled', 'failures'):
             if name not in columns:
                 db.execute(f'ALTER TABLE cards ADD COLUMN {name} INTEGER NOT NULL DEFAULT 0')
+        if 'deleted_at' not in columns:
+            db.execute('ALTER TABLE cards ADD COLUMN deleted_at TEXT')
+        if 'state_version' not in columns:
+            db.execute('ALTER TABLE cards ADD COLUMN state_version INTEGER NOT NULL DEFAULT 0')
+        if 'origin' not in {row[1] for row in db.execute('PRAGMA table_info(definition_overrides)')}:
+            db.execute("ALTER TABLE definition_overrides ADD COLUMN origin TEXT NOT NULL DEFAULT 'unknown_legacy'")
+        learning.initialize(db)
+        db.execute(f'PRAGMA user_version={SCHEMA_VERSION}')
     deduplicate_cards()
     replay_schedule()
     with connect() as db:
@@ -243,13 +284,69 @@ def initialize():
 def backup_learning_database(prefix):
     backup_dir = DATA_DIR / 'backups'
     backup_dir.mkdir(exist_ok=True)
-    backup_path = backup_dir / (prefix + '-' + now().strftime('%Y%m%dT%H%M%S%fZ') + '.sqlite3')
-    with connect() as original:
-        snapshot = sqlite3.connect(backup_path)
-        try:
+    stamp = datetime.now(timezone.utc).strftime('%Y%m%dT%H%M%S%fZ')
+    backup_path = backup_dir / f'{prefix}-{stamp}.sqlite3'
+    temporary = backup_path.with_suffix('.tmp')
+    try:
+        with connect() as original, sqlite3.connect(temporary, factory=ClosingConnection) as snapshot:
             original.backup(snapshot)
-        finally:
-            snapshot.close()
+            if snapshot.execute('PRAGMA integrity_check').fetchone()[0] != 'ok':
+                raise sqlite3.DatabaseError('Backup integrity check failed')
+            snapshot.execute('SELECT id FROM cards LIMIT 1')
+        temporary.replace(backup_path)
+    finally:
+        temporary.unlink(missing_ok=True)
+    return backup_path
+
+
+@contextmanager
+def collection_lock():
+    """Serialize snapshot and write across both Leaf and its maintenance scripts."""
+    with sqlite3.connect(DATA_DIR / 'write-lock.sqlite3', timeout=20, factory=ClosingConnection) as lock:
+        lock.execute('BEGIN IMMEDIATE')
+        yield
+
+
+class BackupFailure(Exception):
+    pass
+
+
+def daily_backup():
+    prefix = f'daily-{study_day(now())}'
+    folder = DATA_DIR / 'backups'
+    if next(folder.glob(prefix + '-*.sqlite3'), None):
+        return
+    with connect() as db:
+        if not any(db.execute(f'SELECT 1 FROM {table} LIMIT 1').fetchone()
+                   for table in ('cards', 'definition_overrides')) and not db.execute(
+                       "SELECT 1 FROM settings WHERE key!='schedule_version' LIMIT 1").fetchone():
+            return
+    try:
+        backup_learning_database(prefix)
+    except (OSError, sqlite3.Error) as error:
+        raise BackupFailure('无法保存本地备份，请检查磁盘空间和数据目录后重试。') from error
+    for old in sorted(folder.glob('daily-*.sqlite3'), reverse=True)[14:]:
+        try:
+            old.unlink()
+        except OSError:
+            continue  # A locked older backup can be removed on a later day.
+
+
+@contextmanager
+def collection_write(*, snapshot=None, backup=True):
+    with collection_lock():
+        if snapshot:
+            try:
+                backup_learning_database(snapshot)
+            except (OSError, sqlite3.Error) as error:
+                raise BackupFailure('无法保存操作前的备份，请检查磁盘空间和数据目录后重试。') from error
+        elif backup:
+            daily_backup()
+        with connect() as db:
+            db.execute('BEGIN IMMEDIATE')
+            yield db
+            db.execute("INSERT INTO settings VALUES('collection_revision','1') ON CONFLICT(key) "
+                       "DO UPDATE SET value=CAST(value AS INTEGER)+1")
 
 
 def first_answers(history):
@@ -268,7 +365,7 @@ def replay_cards(db, card_ids):
     """Recompute these cards' current state by replaying their own review history."""
     retention = get_settings(db)['retention']
     for card_id in card_ids:
-        answers = first_answers(db.execute('SELECT rating,created,mode,prev_card_json FROM reviews WHERE card_id=?', (card_id,)))
+        answers = first_answers(db.execute('SELECT rating,created,mode,prev_card_json FROM reviews WHERE card_id=? AND archived=0', (card_id,)))
         if not answers:
             continue
         start = answers[0]['prev_card_json']
@@ -326,7 +423,7 @@ def is_learned(progress, typing):
 
 def refresh_progress(db, card_id=None):
     """Recompute cards.streak / spelled / failures from the reviews, for one card or all."""
-    where, params = ('WHERE card_id=?', (card_id,)) if card_id is not None else ('', ())
+    where, params = ('WHERE archived=0 AND card_id=?', (card_id,)) if card_id is not None else ('WHERE archived=0', ())
     histories = {card_id:[]} if card_id is not None else {}
     for row in db.execute(f'SELECT card_id,rating,created,mode,result,prev_card_json FROM reviews {where} ORDER BY id', params):
         histories.setdefault(row['card_id'], []).append(row)
@@ -377,8 +474,7 @@ def update_settings(data):
             if not isinstance(value, int) or isinstance(value, bool) or not 1 <= value <= GOAL_LIMIT:
                 raise ValueError(f'{label}请填写 1 到 {GOAL_LIMIT} 之间的整数。')
             changes[key] = value
-    with connect() as db:
-        db.execute('BEGIN IMMEDIATE')
+    with collection_write() as db:
         merged = {**get_settings(db), **changes}
         if merged['daily_minimum'] > merged['daily_goal']:
             raise ValueError('最低目标不能高于每日目标。')
@@ -487,9 +583,11 @@ def suggest(prefix):
         return []
     upper = text + '\uffff'
     with connect() as db:
-        own = [dict(r) for r in db.execute('''SELECT c.word, COALESCE(d.meaning,c.meaning) AS gloss FROM cards c
+        register_definition_resolver(db)
+        own = [dict(r) for r in db.execute('''SELECT c.word, leaf_definition(c.word,d.meaning,c.meaning) AS gloss FROM cards c
             LEFT JOIN definition_overrides d ON d.word=c.word
-            WHERE c.word COLLATE NOCASE>=? AND c.word COLLATE NOCASE<? ORDER BY length(c.word), c.word LIMIT 4''', (text, upper))]
+            WHERE c.deleted_at IS NULL AND c.word COLLATE NOCASE>=? AND c.word COLLATE NOCASE<? ORDER BY length(c.word), c.word LIMIT 4''', (text, upper))]
+        custom = dict(db.execute('SELECT word, meaning FROM definition_overrides WHERE word>=? AND word<?', (text, upper)))
     seen = {row['word'] for row in own}
     rows = lexicon().execute('''SELECT word, translation FROM words WHERE word>=? AND word<?
         ORDER BY (word=?) DESC, rank LIMIT 12''', (text, upper, text)).fetchall() if len(text) >= 2 else \
@@ -499,7 +597,7 @@ def suggest(prefix):
         if row['word'] in seen or not re.fullmatch(r"[a-z][a-z' .-]*", row['word']):
             continue
         line = re.sub(r'^(?:[a-z]+\.\s*)', '', (row['translation'] or '').split('\n')[0].strip())
-        found.append({'word':row['word'], 'gloss':line, 'own':False})
+        found.append({'word':row['word'], 'gloss':effective_meaning(row['word'], custom.get(row['word']), line), 'own':False})
         seen.add(row['word'])
         if len(found) >= 8:
             break
@@ -551,20 +649,21 @@ def dictionary_explain(data, with_base=True):
         result.update(found=True, can_save=True, lemma=query, dictionary_source='整理词条', source_kind='curated',
             sense_key='curated:' + hashlib.sha256(query.encode()).hexdigest()[:24])
     if result['found']:
-        result['saved_card'] = compact_card(existing) if existing else None
+        result['saved_card'] = compact_card(existing) if existing and not existing['deleted_at'] else None
         if data.get('save') is True and result.get('can_save'):
-            saved, created = collect(result, with_status=True)
+            saved, created, restored = collect(result, with_status=True)
             result['saved_card'] = compact_card(saved)
             result['newly_collected'] = created
+            result['restored'] = restored
             with connect() as db:
                 custom = db.execute('SELECT * FROM definition_overrides WHERE word=?', (query,)).fetchone()
         apply_core_definition(result['explanation'], custom, query, entry.get('word', ''), *variants)
-        if result.get('saved_card') and custom:
-            result['saved_card']['meaning'] = custom['meaning']
+        if result.get('saved_card'):
+            result['saved_card']['meaning'] = result['explanation']['core_meaning']
         result['base_form'] = base_form(query) if with_base else None
         if result['base_form']:
             with connect() as db:
-                held = db.execute('SELECT id FROM cards WHERE word=? COLLATE NOCASE', (result['base_form']['word'],)).fetchone()
+                held = db.execute('SELECT id FROM cards WHERE deleted_at IS NULL AND word=? COLLATE NOCASE', (result['base_form']['word'],)).fetchone()
             result['base_form']['saved_id'] = held['id'] if held else None
     return result
 
@@ -738,18 +837,50 @@ def curated_definition(*words):
     return next((CORE_DEFINITIONS[w] for w in words if w and w in CORE_DEFINITIONS), '')
 
 
+def definition_candidates(word):
+    if word in CORE_DEFINITIONS:
+        return (word,)
+    entry = lookup(word)
+    lemma = entry.get('word', '')
+    variants = phrase_variants(word)
+    if curated_definition(lemma, *variants):
+        return (word, lemma, *variants)
+    learned = learner_entry(word, lemma)
+    return (word, lemma, *variants, learned['word'] if learned else '')
+
+
+def resolve_definition(personal, fallback, *candidates):
+    if personal is not None:
+        return personal
+    return curated_definition(*candidates) or fallback
+
+
+def effective_meaning(word, personal, fallback):
+    if personal is not None:
+        return personal
+    try:
+        return resolve_definition(None, fallback, *definition_candidates(word))
+    except ValueError:
+        return fallback  # Preserve legacy cards with an unsupported headword.
+
+
+def register_definition_resolver(db):
+    # The list and its count use the same effective text within this connection.
+    db.create_function('leaf_definition', 3, lru_cache(maxsize=4096)(effective_meaning), deterministic=True)
+
+
 def apply_core_definition(explanation, custom, *words):
     """Overlay curated and personal text at read time; keep the source and cards untouched.
 
     Personal text wins, then the curated core definition of the word (or of the
     lemma it resolved to), then the dictionary's own overview."""
     original = explanation.get('dictionary_core_meaning', explanation.get('core_meaning', ''))
-    curated = curated_definition(*words, explanation.get('lemma', ''))
-    if curated:
-        original = curated
+    candidates = (*words, explanation.get('lemma', ''))
+    original = resolve_definition(None, original, *candidates)
     explanation.update(dictionary_core_meaning=original,
-        core_meaning=custom['meaning'] if custom else original,
-        custom_definition=bool(custom), custom_updated=custom['updated'] if custom else '')
+        core_meaning=resolve_definition(custom['meaning'] if custom else None, original),
+        custom_definition=bool(custom), custom_updated=custom['updated'] if custom else '',
+        definition_origin=custom['origin'] if custom else ('curated' if curated_definition(*candidates) else 'dictionary'))
 
 
 class DefinitionConflict(ValueError):
@@ -767,8 +898,7 @@ def edit_definition(data):
         raise ValueError('请先写下释义，再保存。')
     expected = text_field(data, 'expected', 100)
     result = dictionary_explain({'query':word}, with_base=False)
-    with connect() as db:
-        db.execute('BEGIN IMMEDIATE')
+    with collection_write() as db:
         if not result['found'] and not db.execute('SELECT 1 FROM cards WHERE word=?', (word,)).fetchone():
             raise ValueError('请先查询一个词，或从生词本中打开已有词汇。')
         previous = db.execute('SELECT * FROM definition_overrides WHERE word=?', (word,)).fetchone()
@@ -778,9 +908,20 @@ def edit_definition(data):
         if meaning is None:
             db.execute('DELETE FROM definition_overrides WHERE word=?', (word,))
         else:
-            db.execute('INSERT INTO definition_overrides(word,meaning,updated) VALUES(?,?,?) '
-                'ON CONFLICT(word) DO UPDATE SET meaning=excluded.meaning,updated=excluded.updated',
+            db.execute("INSERT INTO definition_overrides(word,meaning,updated,origin) VALUES(?,?,?,'personal') "
+                "ON CONFLICT(word) DO UPDATE SET meaning=excluded.meaning,updated=excluded.updated,origin='personal'",
                 (word, meaning, stamp))
+        if study_service.activated(db):
+            db.execute('UPDATE cards SET state_version=state_version+1 WHERE word=?',(word,))
+            selected = db.execute('''SELECT s.* FROM study_state s JOIN cards c ON c.id=s.card_id
+                                     WHERE c.word=? AND s.target_key IS NOT NULL''', (word,)).fetchone()
+            if selected:
+                original = result.get('explanation',{}).get('dictionary_core_meaning','')
+                options = dict(study_service.targets({'word':word,'meaning':meaning if meaning is not None else original}))
+                if selected['target_key'] not in options:
+                    state = dict(selected)
+                    state.update(recall_streak=0, clean_spelled=0, example=None, target_since=stamp)
+                    learning.put_state(db, selected['card_id'], state)
     return {'word':word, 'meaning':meaning, 'updated':stamp if meaning is not None else ''}
 
 
@@ -819,29 +960,29 @@ def collect(result, *, with_status=False):
     meaning = (explanation['context_meaning'] if result['context'] else '') or explanation['core_meaning']
     stamp = now().isoformat()
     rich_json = json.dumps(stored_explanation(explanation), ensure_ascii=False)
-    with connect() as db:
-        db.execute('BEGIN IMMEDIATE')
+    with collection_write() as db:
         existing = db.execute('SELECT * FROM cards WHERE word=? COLLATE NOCASE', (result['query'],)).fetchone()
+        restored = bool(existing and existing['deleted_at'])
         if existing:
             card_id = existing['id']
             remember_encounter(db, card_id, existing['context'], existing['source'], existing['created'])
-            db.execute('UPDATE cards SET sense_key=?,meaning=?,context=?,source=?,explanation_json=?,lookups=lookups+1,updated=? WHERE id=?',
-                (result['sense_key'], meaning, result['context'], result['source'], rich_json, stamp, card_id))
+            db.execute('UPDATE cards SET sense_key=?,meaning=?,context=?,source=?,explanation_json=?,lookups=lookups+1,updated=?,deleted_at=NULL,state_version=state_version+? WHERE id=?',
+                (result['sense_key'], meaning, result['context'], result['source'], rich_json, stamp, int(restored), card_id))
         else:
             card = Card()
             card_id = db.execute('INSERT INTO cards(word,sense_key,meaning,context,source,card_json,due,created,updated,explanation_json) VALUES(?,?,?,?,?,?,?,?,?,?)',
                 (result['query'], result['sense_key'], meaning, result['context'], result['source'], card.to_json(), card.due.isoformat(), stamp, stamp, rich_json)).lastrowid
+            learning.ensure_state(db, card_id)
         remember_encounter(db, card_id, result['context'], result['source'], stamp)
         saved = dict(db.execute('SELECT * FROM cards WHERE id=?', (card_id,)).fetchone())
-        return (saved, existing is None) if with_status else saved
+        return (saved, existing is None, restored) if with_status else saved
 
 
 def undo_collection(data):
     """Undo the original add only while the saved card is still untouched."""
-    with connect() as db:
-        db.execute('BEGIN IMMEDIATE')
+    with collection_write() as db:
         removed = db.execute('''DELETE FROM cards WHERE id=:id AND created=:stamp AND updated=:stamp
-            AND lookups=1 AND paused=0 AND card_json=:version
+            AND deleted_at IS NULL AND lookups=1 AND paused=0 AND card_json=:version
             AND NOT EXISTS(SELECT 1 FROM reviews WHERE card_id=cards.id)
             AND NOT EXISTS(SELECT 1 FROM encounters WHERE card_id=cards.id
                 AND (context!=cards.context OR source!=cards.source OR created!=cards.created))''',
@@ -854,7 +995,7 @@ def undo_collection(data):
 # ------------------------------------------------------------------- review
 
 TODAY_SQL = '''today AS (SELECT id,card_id,rating,mode,result,prev_card_json FROM reviews
-        WHERE created>=:low AND created<:high AND julianday(created) BETWEEN julianday(:start) AND julianday(:now)),
+        WHERE archived=0 AND created>=:low AND created<:high AND julianday(created) BETWEEN julianday(:start) AND julianday(:now)),
     latest AS (SELECT t.card_id,t.rating,t.result,t.id FROM today t WHERE t.id=(SELECT MAX(id) FROM today u WHERE u.card_id=t.card_id))'''
 
 
@@ -875,7 +1016,7 @@ def pace(db, current):
     totals = {}
     for row in db.execute('''SELECT card_id,created,duration_ms,mode,
         prev_card_json IS NULL OR json_extract(prev_card_json,'$.last_review') IS NULL AS first
-        FROM reviews WHERE created>=? AND created<? AND duration_ms>0''',
+        FROM reviews WHERE archived=0 AND created>=? AND created<? AND duration_ms>0''',
         ((start - timedelta(days=PACE_DAYS)).isoformat(), start.isoformat())):
         entry = totals.setdefault((row['card_id'], study_day(datetime.fromisoformat(row['created']))), [0, False, False])
         entry[0] += min(row['duration_ms'], PACE_CAP_MS) / 1000
@@ -907,13 +1048,13 @@ def queue_counts(db, current, settings=None):
         SUM(c.paused=0 AND NOT {SEEN_SQL}) AS new_total,
         SUM(c.paused=0 AND c.id IN (SELECT card_id FROM latest WHERE {OPEN_SQL})) AS repeats,
         MIN(CASE WHEN c.paused=0 AND {SEEN_SQL} AND c.due>=:end THEN c.due END) AS next_due
-        FROM cards c''', params).fetchone()
+        FROM cards c WHERE c.deleted_at IS NULL''', params).fetchone()
     activity = db.execute(f'''WITH {TODAY_SQL} SELECT (SELECT COUNT(*) FROM today) AS attempts,
-        (SELECT COUNT(*) FROM latest JOIN cards c ON c.id=latest.card_id WHERE NOT {OPEN_SQL}) AS finished,
+        (SELECT COUNT(*) FROM latest JOIN cards c ON c.id=latest.card_id WHERE c.deleted_at IS NULL AND NOT {OPEN_SQL}) AS finished,
         (SELECT COUNT(*) FROM latest) AS answered,
         (SELECT COUNT(*) FROM (SELECT DISTINCT card_id FROM today
             WHERE prev_card_json IS NULL OR json_extract(prev_card_json,'$.last_review') IS NULL) AS t
-            WHERE NOT EXISTS (SELECT 1 FROM reviews old WHERE old.card_id=t.card_id
+            WHERE NOT EXISTS (SELECT 1 FROM reviews old WHERE old.card_id=t.card_id AND old.archived=0
             AND old.created<:prior_high AND julianday(old.created)<julianday(:start))) AS introduced''',
         params).fetchone()
     new_today = activity['introduced']
@@ -950,8 +1091,7 @@ def add_new_today(data):
     if not isinstance(count, int) or isinstance(count, bool) or not 1 <= count <= GOAL_LIMIT:
         raise ValueError('请填写要加学的新词数量。')
     request_id = text_field(data, 'request_id', 100)
-    with connect() as db:
-        db.execute('BEGIN IMMEDIATE')
+    with collection_write() as db:
         current = now()
         day = str(study_day(current))
         if data.get('day', day) != day:
@@ -980,7 +1120,7 @@ def learning_rank(word):
 def next_new_word(db, current):
     """Words collected this week come first, newest first; the rest from common to rare."""
     fresh = (current - timedelta(days=FRESH_DAYS)).isoformat()
-    rows = db.execute(f'''SELECT c.id,c.word,c.created>=? AS fresh FROM cards c WHERE c.paused=0 AND NOT {SEEN_SQL}
+    rows = db.execute(f'''SELECT c.id,c.word,c.created>=? AS fresh FROM cards c WHERE c.deleted_at IS NULL AND c.paused=0 AND NOT {SEEN_SQL}
         ORDER BY c.created DESC,c.id DESC''', (fresh,)).fetchall()
     if not rows:
         return None
@@ -999,12 +1139,12 @@ def pick_next(db, current, last=None, focus=None, counts=None):
     params = {**today_params(current), 'new_left':counts['new_left']}
     repeats = [dict(r) for r in db.execute(f'''WITH {TODAY_SQL}
         SELECT latest.card_id,rating,latest.id AS last_id,(SELECT COUNT(*) FROM today t WHERE t.id>latest.id) AS since
-        FROM latest JOIN cards c ON c.id=latest.card_id WHERE c.paused=0 AND {OPEN_SQL} ORDER BY latest.id''', params)]
+        FROM latest JOIN cards c ON c.id=latest.card_id WHERE c.deleted_at IS NULL AND c.paused=0 AND {OPEN_SQL} ORDER BY latest.id''', params)]
     by_id = lambda card_id: db.execute('SELECT * FROM cards WHERE id=?', (card_id,)).fetchone()  # noqa: E731
     if focus:
         if any(r['card_id'] == focus for r in repeats):
             return by_id(focus), True
-        row = db.execute(f'''WITH {TODAY_SQL} SELECT c.* FROM cards c WHERE c.id=:focus AND c.paused=0
+        row = db.execute(f'''WITH {TODAY_SQL} SELECT c.* FROM cards c WHERE c.id=:focus AND c.deleted_at IS NULL AND c.paused=0
             AND c.id NOT IN (SELECT card_id FROM today)
             AND (({SEEN_SQL} AND c.due<:end) OR (NOT {SEEN_SQL} AND :new_left>0))''',
             {**params, 'focus':focus}).fetchone()
@@ -1013,7 +1153,7 @@ def pick_next(db, current, last=None, focus=None, counts=None):
     ready = [r for r in repeats if r['since'] >= REPEAT_GAP.get(r['rating'], 3)]
     if ready:
         return by_id(ready[0]['card_id']), True
-    row = db.execute(f'''WITH {TODAY_SQL} SELECT c.* FROM cards c WHERE c.paused=0 AND {SEEN_SQL}
+    row = db.execute(f'''WITH {TODAY_SQL} SELECT c.* FROM cards c WHERE c.deleted_at IS NULL AND c.paused=0 AND {SEEN_SQL}
         AND c.due<:end AND c.id NOT IN (SELECT card_id FROM today) ORDER BY c.due, c.id LIMIT 1''', params).fetchone()
     if row:
         return row, False
@@ -1107,7 +1247,7 @@ def build_spelling(word, forms, core):
 def same_meaning(data):
     """Whether a wrong answer is a real word that fits the meaning shown (try again, no penalty)."""
     with connect() as db:
-        row = db.execute('SELECT word FROM cards WHERE id=?', (int(data['id']),)).fetchone()
+        row = db.execute('SELECT word FROM cards WHERE id=? AND deleted_at IS NULL', (int(data['id']),)).fetchone()
     typed = normalize(text_field(data, 'typed', 120))
     if not row or not typed or typed == row['word'] or not re.search('[a-z]', typed):
         return {'synonym':False}
@@ -1244,11 +1384,11 @@ def card_progress(fs, history, current, retention, typing=True):
         'leech':study['failures'] >= LEECH_FAILURES, **study, 'learned':is_learned(study, typing)}
 
 
-def review_payload(row, repeat=False):
+def review_payload(row, repeat=False, *, include_legacy_spelling=True):
     current = now()
     card = dict(row)
     with connect() as db:
-        history = [dict(r) for r in db.execute('SELECT id,rating,created,mode,result,prev_card_json FROM reviews WHERE card_id=? ORDER BY id', (card['id'],))]
+        history = [dict(r) for r in db.execute('SELECT id,rating,created,mode,result,prev_card_json FROM reviews WHERE card_id=? AND archived=0 ORDER BY id', (card['id'],))]
         encounters = [dict(r) for r in db.execute('SELECT context,source,created FROM encounters WHERE card_id=? ORDER BY created DESC,id DESC', (card['id'],))]
         custom = db.execute('SELECT * FROM definition_overrides WHERE word=?', (card['word'],)).fetchone()
         settings = get_settings(db)
@@ -1283,7 +1423,7 @@ def review_payload(row, repeat=False):
     # Receptive first, then productive. A repeat asks the same kind of question again.
     mode, cloze = 'recognize', None
     spelling = any(r['result'] for r in history[-1:]) if repeat else fs.last_review is not None and card['progress']['respell']
-    if settings['typing'] and spelling:
+    if include_legacy_spelling and settings['typing'] and spelling:
         core = explanation.get('core_meaning', '')
         forms = word_forms(card['word'], explanation.get('lemma', ''))
         pool = cloze_pool(core, example_pool(card, encounters, explanation), forms)
@@ -1307,7 +1447,11 @@ def review_next(last=None, focus=None):
         current = now()
         summary = stats(db, current)
         row, repeat = pick_next(db, current, last, focus, summary['queue'])
-    return {'card':review_payload(row, repeat) if row else None, 'stats':summary}
+        epoch = collection_epoch(db)
+    card = review_payload(row, repeat) if row else None
+    if card:
+        card['collection_epoch'] = epoch
+    return {'card':card, 'stats':summary}
 
 
 class ReviewConflict(ValueError):
@@ -1326,14 +1470,17 @@ def rate(data):
     repeat = False
     duration = data.get('duration_ms')
     duration = max(0, min(int(duration), 3_600_000)) if isinstance(duration, (int, float)) and not isinstance(duration, bool) else None
-    with connect() as db:
-        db.execute('BEGIN IMMEDIATE')
-        row = db.execute('SELECT * FROM cards WHERE id=? AND paused=0', (card_id,)).fetchone()
+    with collection_write() as db:
+        epoch = check_collection_epoch(db, data)
+        if study_service.activated(db):
+            raise ReviewConflict('学习模式已更新，请刷新页面。')
+        row = db.execute('SELECT * FROM cards WHERE id=? AND deleted_at IS NULL AND paused=0', (card_id,)).fetchone()
         if not row:
             raise ReviewConflict('这个词已暂停或移除，已为你更新复习列表。')
-        if data.get('version') != row['card_json']:
+        if data.get('version') != row['card_json'] or (
+            'state_version' in data and data['state_version'] != row['state_version']):
             raise ReviewConflict('这个词已经记录过本次回答，已为你更新复习列表。')
-        answered = db.execute('SELECT MAX(id) FROM reviews WHERE card_id=?', (card_id,)).fetchone()[0]
+        answered = db.execute('SELECT MAX(id) FROM reviews WHERE card_id=? AND archived=0', (card_id,)).fetchone()[0]
         if 'last_review_id' in data and data['last_review_id'] != answered:
             raise ReviewConflict('这个词已经记录过本次回答，已为你更新复习列表。')
         reviewed_at = now()
@@ -1360,9 +1507,11 @@ def rate(data):
             db.execute('UPDATE cards SET card_json=?,due=?,updated=? WHERE id=?', (card.to_json(), card.due.isoformat(), stamp, card_id))
         review_id = db.execute('''INSERT INTO reviews(card_id,rating,created,log_json,prev_card_json,prev_due,mode,duration_ms,result)
             VALUES(?,?,?,?,?,?,?,?,?)''', (card_id, int(rating), stamp, log_json, row['card_json'], row['due'], mode, duration, result)).lastrowid
+        db.execute('UPDATE cards SET state_version=state_version+1 WHERE id=?', (card_id,))
         refresh_progress(db, card_id)
     slip = result in SPELLING_SLIP and rating != Rating.Again
     answer = {'due':card.due.isoformat(), 'review_id':review_id, 'card_id':card_id, 'review_version':card.to_json(),
+        'state_version':row['state_version'] + 1, 'collection_epoch':epoch,
         'repeat':repeat, 'again_today':int(rating) < DONE_RATING and not slip}
     if data.get('include_next') is True:
         answer.update(review_next(last=card_id))
@@ -1373,16 +1522,19 @@ def rate(data):
 
 def undo_review(data):
     review_id = int(data['review_id'])
-    with connect() as db:
-        db.execute('BEGIN IMMEDIATE')
-        row = db.execute('SELECT * FROM reviews WHERE id=(SELECT MAX(id) FROM reviews)').fetchone()
+    with collection_write() as db:
+        check_collection_epoch(db, data)
+        if study_service.activated(db):
+            raise ReviewConflict('学习模式已更新，请刷新页面。')
+        row = db.execute('SELECT * FROM reviews WHERE id=(SELECT MAX(id) FROM reviews WHERE archived=0)').fetchone()
         if not row or row['id'] != review_id or not row['prev_card_json']:
             raise ReviewConflict('只能撤销刚才的最后一次评分。')
-        current = db.execute('SELECT card_json FROM cards WHERE id=?', (row['card_id'],)).fetchone()
-        if ('card_id' in data and int(data['card_id']) != row['card_id']) or (
+        current = db.execute('SELECT card_json,state_version FROM cards WHERE id=? AND deleted_at IS NULL AND paused=0', (row['card_id'],)).fetchone()
+        if current is None or ('state_version' in data and data['state_version'] != current['state_version']) or (
+                'card_id' in data and int(data['card_id']) != row['card_id']) or (
                 'version' in data and data['version'] != current['card_json']):
             raise ReviewConflict('这次评分已发生变化，请刷新后查看当前记录。')
-        db.execute('UPDATE cards SET card_json=?,due=?,updated=? WHERE id=?',
+        db.execute('UPDATE cards SET card_json=?,due=?,updated=?,state_version=state_version+1 WHERE id=?',
             (row['prev_card_json'], row['prev_due'], now().isoformat(), row['card_id']))
         db.execute('DELETE FROM reviews WHERE id=?', (review_id,))
         refresh_progress(db, row['card_id'])
@@ -1395,9 +1547,8 @@ def add_sentence(data):
     text = text_field(data, 'text', 500)
     if len(text) < 3 or not re.search('[A-Za-z]', text):
         raise ValueError('请用英文写一个包含这个词的句子。')
-    with connect() as db:
-        db.execute('BEGIN IMMEDIATE')
-        card = db.execute('SELECT word FROM cards WHERE id=?', (card_id,)).fetchone()
+    with collection_write() as db:
+        card = db.execute('SELECT word FROM cards WHERE id=? AND deleted_at IS NULL', (card_id,)).fetchone()
         if not card:
             raise ReviewConflict('这个词已移除。')
         remember_encounter(db, card_id, text, OWN_SENTENCE)
@@ -1462,7 +1613,7 @@ def stats(db=None, current=None):
     since = current - timedelta(days=30)
     spelled = {}
     rows = db.execute('''SELECT card_id,rating,created,mode,result,json_extract(prev_card_json,'$.last_review') AS before FROM reviews r
-        WHERE created>=? AND created<? AND (mode IS NULL OR mode!='practice')
+        WHERE archived=0 AND created>=? AND created<? AND (mode IS NULL OR mode!='practice')
         AND json_extract(prev_card_json,'$.state')=2 ORDER BY id''',
         ((since - timedelta(days=1)).isoformat(), (current + timedelta(days=1)).isoformat()))
     for r in rows:
@@ -1476,11 +1627,12 @@ def stats(db=None, current=None):
             spelled.setdefault(key, r['result'] in SPELLED if r['result'] else r['rating'] >= DONE_RATING)
         if key not in mature or moment < mature[key][0]:
             mature[key] = (moment, r['rating'])
-    forecast_rows = [r[0] for r in db.execute(f'''SELECT c.due FROM cards c WHERE c.paused=0 AND {SEEN_SQL}
+    forecast_rows = [r[0] for r in db.execute(f'''SELECT c.due FROM cards c WHERE c.deleted_at IS NULL AND c.paused=0 AND {SEEN_SQL}
         AND c.due>? AND c.due<?''', (stamp, day_start(today + timedelta(days=8)).isoformat()))]
-    recent = [dict(r) for r in db.execute('''SELECT c.id,c.word,COALESCE(d.meaning,c.meaning) AS meaning,
+    register_definition_resolver(db)
+    recent = [dict(r) for r in db.execute('''SELECT c.id,c.word,leaf_definition(c.word,d.meaning,c.meaning) AS meaning,
         c.context,c.source,c.lookups,c.updated FROM cards c LEFT JOIN definition_overrides d ON d.word=c.word
-        ORDER BY c.created DESC,c.id DESC LIMIT 6''')]
+        WHERE c.deleted_at IS NULL ORDER BY c.created DESC,c.id DESC LIMIT 6''')]
     week = {day:len(latest.get(day, {})) for day in days}
     week_recalled = {day:remembered(latest.get(day, {})) for day in days}
     week_attempts = {day:attempts.get(day, 0) for day in days}
@@ -1553,13 +1705,24 @@ def _read_library(q, status, brief, sort, limit, *, paged, cursor=''):
     current = now()
     with connect() as db:
         settings = get_settings(db)
+        modern = study_service.activated(db)
     retention, typing = settings['retention'], settings['typing']
     params = {'end':today_params(current)['end'], 'limit':limit + int(paged), 'typing':int(typing)}
-    where = [LIBRARY_FILTERS.get(status, '1')]
+    filters = LIBRARY_FILTERS
+    learned = '(COALESCE(s.recall_streak,0)>=3 AND (COALESCE(s.clean_spelled,0)=1 OR :typing=0))'
+    if modern:
+        params['day'] = study_day(current).isoformat()
+        filters = {**filters, 'mastered':f'c.paused=0 AND {learned}',
+                   'learning':f'c.paused=0 AND {SEEN_SQL} AND NOT {learned}',
+                   'struggling':'MAX(c.failures,COALESCE(s.known_failures,0))>=3',
+                   'due':f'c.paused=0 AND {SEEN_SQL} AND (c.due<:end OR (:typing=1 AND s.spell_day<=:day))'}
+    where = ['c.deleted_at IS NOT NULL' if status == 'trash' else 'c.deleted_at IS NULL', filters.get(status, '1')]
     if q:
         params['q'] = '%' + q.replace('\\', '\\\\').replace('%', '\\%').replace('_', '\\_') + '%'
-        where.append("(c.word LIKE :q ESCAPE '\\' OR COALESCE(d.meaning,c.meaning) LIKE :q ESCAPE '\\' OR c.source LIKE :q ESCAPE '\\')")
+        where.append("(c.word LIKE :q ESCAPE '\\' OR leaf_definition(c.word,d.meaning,c.meaning) LIKE :q ESCAPE '\\' OR c.source LIKE :q ESCAPE '\\')")
     table = ' FROM cards c'
+    if modern:
+        table += ' LEFT JOIN study_state s ON s.card_id=c.id'
     joined = table + ' LEFT JOIN definition_overrides d ON d.word=c.word'
     count_sql = 'SELECT COUNT(*)' + (joined if q else table) + ' WHERE ' + ' AND '.join(where)
     keys, direction = LIBRARY_ORDERS.get(sort, LIBRARY_ORDERS['recent'])
@@ -1578,16 +1741,19 @@ def _read_library(q, status, brief, sort, limit, *, paged, cursor=''):
         after = ','.join(':after_' + key for key in keys)
         where.append(f"({','.join(order)}) {'>' if direction == 'ASC' else '<'} ({after})")
     if paged:
-        fields = ['id', 'word', 'meaning', 'due', 'paused', 'card_json', 'streak', 'spelled', 'failures', *keys]
+        fields = ['id', 'word', 'meaning', 'due', 'paused', 'card_json', 'streak', 'spelled', 'failures', 'deleted_at', *keys]
     else:
         fields = ['id', 'word', 'meaning', 'context', 'source', 'due', 'paused', 'created', 'updated', 'lookups', 'card_json', 'streak', 'spelled', 'failures']
     columns = ','.join('c.' + k for k in dict.fromkeys(fields)) if brief else 'c.*'
-    counts = '' if paged else f', (SELECT COUNT(*) FROM reviews r WHERE r.card_id=c.id AND {GRADED_SQL}) AS reviews'
-    sql = (f'''SELECT {columns}, d.meaning AS personal_meaning {counts}
+    counts = '' if paged else f', (SELECT COUNT(*) FROM reviews r WHERE r.card_id=c.id AND r.archived=0 AND {GRADED_SQL}) AS reviews'
+    if modern:
+        counts += f', {learned} AS modern_learned, s.spell_day, MAX(c.failures,COALESCE(s.known_failures,0)) AS shown_failures'
+    sql = (f'''SELECT {columns}, leaf_definition(c.word,d.meaning,c.meaning) AS effective_meaning {counts}
         {joined} WHERE {' AND '.join(where)}
         ORDER BY {', '.join(expr + ' ' + direction for expr in order)} LIMIT :limit''')
     with connect() as db:
         db.execute('BEGIN')
+        register_definition_resolver(db)
         total = db.execute(count_sql, params).fetchone()[0] if paged else None
         rows = [dict(r) for r in db.execute(sql, params)]
     next_cursor = None
@@ -1595,15 +1761,15 @@ def _read_library(q, status, brief, sort, limit, *, paged, cursor=''):
         rows.pop()
         next_cursor = json.dumps([rows[-1][k] for k in keys], ensure_ascii=False)
     for row in rows:
-        custom = row.pop('personal_meaning')
-        if custom is not None:
-            row['meaning'] = custom
+        row['meaning'] = row.pop('effective_meaning')
         fs = Card.from_json(row['card_json'])
         seen = fs.last_review is not None
         row['state'] = STATE_NAMES.get(fs.state, 'learning') if seen else 'new'
         row['stability'] = round(fs.stability, 1) if fs.stability else None
         row['retrievability'] = recall_chance(fs, current, retention) if seen else None
-        row['learned'] = is_learned(row, typing)
+        row['learned'] = bool(row.pop('modern_learned')) if modern else is_learned(row, typing)
+        if modern:
+            row['failures'] = row.pop('shown_failures')
         if brief:
             del row['card_json']
     return {'cards':rows, 'total':total, 'next_cursor':next_cursor}
@@ -1611,28 +1777,49 @@ def _read_library(q, status, brief, sort, limit, *, paged, cursor=''):
 
 def card_detail(card_id, include_explanation=False):
     with connect() as db:
+        db.execute('BEGIN')
         row = db.execute('SELECT * FROM cards WHERE id=?', (card_id,)).fetchone()
         if not row:
             return {'card':None, 'encounters':[], 'history':[]}
         encounters = [dict(r) for r in db.execute('SELECT * FROM encounters WHERE card_id=? ORDER BY created DESC,id DESC', (card_id,))]
-        history = [dict(r) for r in db.execute('SELECT rating,created,mode,result,prev_card_json FROM reviews WHERE card_id=? ORDER BY id', (card_id,))]
+        history = [dict(r) for r in db.execute('SELECT rating,created,mode,result,prev_card_json,archived FROM reviews WHERE card_id=? ORDER BY created,id', (card_id,))]
         settings = get_settings(db)
+        epoch = collection_epoch(db)
+        modern = study_service.activated(db)
+        progress = study_service.progress(db,card_id,settings['typing']) if modern else None
+        if modern:
+            history.extend(dict(event) for event in db.execute('''SELECT rating,created,kind AS mode,outcome AS result,
+                NULL AS prev_card_json,archived FROM study_events WHERE card_id=? AND reverted_at IS NULL
+                AND outcome IS NOT 'skipped' ''',(card_id,)))
     card = compact_card(row)
-    card['progress'] = card_progress(Card.from_json(card['card_json']), history, now(), settings['retention'], settings['typing'])
+    card['collection_epoch'] = epoch
+    legacy = [event for event in history if not event['archived'] and event['mode'] not in study_backup.KINDS]
+    card['progress'] = card_progress(Card.from_json(card['card_json']), legacy, now(), settings['retention'], settings['typing'])
+    if progress is not None:
+        # The older ledger may establish a historical milestone without fresh measurements.
+        card['progress'].update(progress, legacy_learned=card['progress']['learned'])
     for answer in history:
         del answer['prev_card_json']
-    detail = {'card':card, 'encounters':encounters, 'history':history}
+    detail = {'card':card, 'encounters':encounters, 'history':sorted(history,key=lambda event:event['created'])}
     if include_explanation:
         detail['result'] = dictionary_explain({'query':card['word'], 'context':card['context'], 'source':card['source']}, with_base=False)
+        if not row['deleted_at']:
+            detail['study'] = study_service.details(row)
     return detail
 
 
 # ------------------------------------------------------------------ backups
 
-def export_backup():
+def export_backup(version=1):
     with connect() as db:
-        payload = {'app':APP_ID, 'version':1, 'schedule':SCHEDULE_VERSION, 'exported':now().isoformat(), 'settings':get_settings(db)}
-        for table in ('cards', 'encounters', 'reviews', 'definition_overrides'):
+        db.execute('BEGIN')
+        payload = {'app':APP_ID, 'version':version, 'schedule':SCHEDULE_VERSION, 'exported':now().isoformat(), 'settings':get_settings(db)}
+        if version == 2:
+            payload['schema'] = SCHEMA_VERSION
+            payload['learning'] = study_backup.read(db)
+            row = db.execute("SELECT value FROM settings WHERE key='extra_new'").fetchone()
+            payload['extra_new'] = json.loads(row[0]) if row else None
+        for table in BACKUP_TABLES:
             payload[table] = [dict(r) for r in db.execute('SELECT * FROM ' + table)]
     return payload
 
@@ -1644,65 +1831,335 @@ def import_backup(data):
     definitions = data.get('definition_overrides', [])
     if not isinstance(cards, list) or len(cards) > 20000 or not isinstance(encounters, list) or not isinstance(reviews, list) or not isinstance(definitions, list) or len(definitions) > 20000:
         raise ValueError('备份格式不正确或卡片过多。')
+    with collection_write(snapshot='before-import') as db:
+        return merge_backup(db, data, cards, encounters, reviews, definitions)
+
+
+def merge_backup(db, data, cards, encounters, reviews, definitions, *, archive_conflicts=False):
     imported, mapping, added = 0, {}, []
-    with connect() as db:
-        db.execute('BEGIN IMMEDIATE')
-        for row in cards:
-            word, sense = normalize(text_field(row, 'word', 120)), text_field(row, 'sense_key', 60)
-            if not word:
-                raise ValueError('备份包含空单词。')
-            existing = db.execute('SELECT id FROM cards WHERE word=? COLLATE NOCASE', (word,)).fetchone()
-            # Merge without overwriting any local learning progress.
-            if existing:
-                mapping[row['id']] = existing['id']
-                remember_encounter(db, existing['id'], text_field(row, 'context', 6000), text_field(row, 'source', 200), row.get('created'))
-                continue
-            card = Card.from_json(row['card_json'])
-            created = datetime.fromisoformat(row['created']).astimezone(timezone.utc).isoformat()
-            updated = datetime.fromisoformat(row['updated']).astimezone(timezone.utc).isoformat()
-            rich = text_field(row, 'explanation_json', 30000)
-            if rich and not isinstance(json.loads(rich), dict):
-                raise ValueError('备份中的释义格式不正确。')
-            new_id = db.execute('INSERT INTO cards(word,sense_key,meaning,context,source,card_json,due,paused,created,updated,lookups,explanation_json) VALUES(?,?,?,?,?,?,?,?,?,?,?,?)',
-                (word, sense, text_field(row, 'meaning', 8000), text_field(row, 'context', 6000), text_field(row, 'source', 200), card.to_json(), card.due.isoformat(), int(bool(row.get('paused'))), created, updated, max(1, int(row.get('lookups', 1))), rich)).lastrowid
-            mapping[row['id']] = new_id
-            added.append(new_id)
-            remember_encounter(db, new_id, text_field(row, 'context', 6000), text_field(row, 'source', 200), created)
-            imported += 1
-        for row in encounters:
-            if row.get('card_id') in mapping:
-                remember_encounter(db, mapping[row['card_id']], text_field(row, 'context', 6000), text_field(row, 'source', 200), datetime.fromisoformat(row['created']).isoformat())
-        for row in reviews:
-            if row.get('card_id') in mapping:
-                Rating(int(row['rating']))
-                json.loads(row['log_json'])
-                values = (mapping[row['card_id']], int(row['rating']), datetime.fromisoformat(row['created']).astimezone(timezone.utc).isoformat(), row['log_json'])
-                if not db.execute('SELECT 1 FROM reviews WHERE card_id=? AND rating=? AND created=? AND log_json=?', values).fetchone():
-                    before = row.get('prev_card_json') or None
-                    if before is not None:
-                        before = Card.from_json(text_field(row, 'prev_card_json', 2000)).to_json()
-                    db.execute('INSERT INTO reviews(card_id,rating,created,log_json,mode,duration_ms,result,prev_card_json,prev_due) VALUES(?,?,?,?,?,?,?,?,?)',
-                        values + (row.get('mode') if row.get('mode') in ('recognize', 'cloze', 'practice') else None,
-                                  row.get('duration_ms') if isinstance(row.get('duration_ms'), int) else None,
-                                  row.get('result') if row.get('result') in SPELLING_RESULTS else None,
-                                  before, Card.from_json(before).due.isoformat() if before else None))
-        if data.get('schedule') != SCHEDULE_VERSION:
-            replay_cards(db, added)    # exported before intervals were counted in study days
-        refresh_progress(db)
-        for row in definitions:
-            word = normalize(text_field(row, 'word', 120))
-            meaning = text_field(row, 'meaning', 3000)
-            if not word or not re.search('[a-z]', word) or not meaning:
-                raise ValueError('备份包含无效的个人释义。')
-            stamp = datetime.fromisoformat(row['updated']).astimezone(timezone.utc).isoformat()
-            # Explicit local edits take precedence when merging a backup.
-            db.execute('INSERT OR IGNORE INTO definition_overrides(word,meaning,updated) VALUES(?,?,?)', (word, meaning, stamp))
+    for row in cards:
+        word, sense = normalize(text_field(row, 'word', 120)), text_field(row, 'sense_key', 180)
+        if not word:
+            raise ValueError('备份包含空单词。')
+        existing = db.execute('SELECT id FROM cards WHERE word=? COLLATE NOCASE', (word,)).fetchone()
+        # Merge without overwriting any local learning progress.
+        if existing:
+            mapping[row['id']] = existing['id']
+            remember_encounter(db, existing['id'], text_field(row, 'context', 6000), text_field(row, 'source', 200), row.get('created'))
+            continue
+        card = Card.from_json(row['card_json'])
+        created = datetime.fromisoformat(row['created']).astimezone(timezone.utc).isoformat()
+        updated = datetime.fromisoformat(row['updated']).astimezone(timezone.utc).isoformat()
+        rich = text_field(row, 'explanation_json', 30000)
+        if rich and not isinstance(json.loads(rich), dict):
+            raise ValueError('备份中的释义格式不正确。')
+        new_id = db.execute('INSERT INTO cards(word,sense_key,meaning,context,source,card_json,due,paused,created,updated,lookups,explanation_json,deleted_at,state_version) VALUES(?,?,?,?,?,?,?,?,?,?,?,?,?,?)',
+            (word, sense, text_field(row, 'meaning', 8000), text_field(row, 'context', 6000), text_field(row, 'source', 200), card.to_json(), card.due.isoformat(), int(bool(row.get('paused'))), created, updated, max(1, int(row.get('lookups', 1))), rich, row.get('deleted_at'), int(row.get('state_version', 0)))).lastrowid
+        mapping[row['id']] = new_id
+        added.append(new_id)
+        remember_encounter(db, new_id, text_field(row, 'context', 6000), text_field(row, 'source', 200), created)
+        imported += 1
+    new_ids = set(added)
+    for row in encounters:
+        if row.get('card_id') in mapping:
+            remember_encounter(db, mapping[row['card_id']], text_field(row, 'context', 6000), text_field(row, 'source', 200), datetime.fromisoformat(row['created']).isoformat())
+    for row in reviews:
+        if row.get('card_id') in mapping:
+            Rating(int(row['rating']))
+            json.loads(row['log_json'])
+            values = (mapping[row['card_id']], int(row['rating']), datetime.fromisoformat(row['created']).astimezone(timezone.utc).isoformat(), row['log_json'])
+            if not db.execute('SELECT 1 FROM reviews WHERE card_id=? AND rating=? AND created=? AND log_json=?', values).fetchone():
+                before = row.get('prev_card_json') or None
+                if before is not None:
+                    before = Card.from_json(text_field(row, 'prev_card_json', 2000)).to_json()
+                db.execute('INSERT INTO reviews(card_id,rating,created,log_json,mode,duration_ms,result,prev_card_json,prev_due,archived) VALUES(?,?,?,?,?,?,?,?,?,?)',
+                    values + (row.get('mode') if row.get('mode') in ('recognize', 'cloze', 'practice') else None,
+                              row.get('duration_ms') if isinstance(row.get('duration_ms'), int) else None,
+                              row.get('result') if row.get('result') in SPELLING_RESULTS else None,
+                              before, Card.from_json(before).due.isoformat() if before else None,
+                              int(bool(row.get('archived')) or (archive_conflicts and values[0] not in new_ids))))
+    if data.get('schedule') != SCHEDULE_VERSION:
+        replay_cards(db, added)    # exported before intervals were counted in study days
+    refresh_progress(db)
+    for row in definitions:
+        word = normalize(text_field(row, 'word', 120))
+        meaning = text_field(row, 'meaning', 3000)
+        if not word or not re.search('[a-z]', word) or not meaning:
+            raise ValueError('备份包含无效的个人释义。')
+        stamp = datetime.fromisoformat(row['updated']).astimezone(timezone.utc).isoformat()
+        # Explicit local edits take precedence when merging a backup.
+        db.execute('INSERT OR IGNORE INTO definition_overrides(word,meaning,updated,origin) VALUES(?,?,?,?)',
+                   (word, meaning, stamp, row.get('origin', 'unknown_legacy')))
+    study_backup.merge(db, data.get('learning'), mapping, new_ids)
+    if study_service.activated(db):
+        tomorrow = (study_day(now())+timedelta(days=1)).isoformat()
+        for ident in new_ids:
+            if not learning.state_for(db,ident):
+                row = db.execute('SELECT card_json,spelled FROM cards WHERE id=?',(ident,)).fetchone()
+                state = learning.ensure_state(db,ident)
+                if Card.from_json(row['card_json']).last_review:
+                    state.update(spell_day=tomorrow,spell_stage=int(bool(row['spelled'])))
+                    learning.put_state(db,ident,state)
     return {'imported':imported}
+
+
+def collection_revision(db):
+    row = db.execute("SELECT value FROM settings WHERE key='collection_revision'").fetchone()
+    return int(row[0]) if row else 0
+
+
+def collection_epoch(db):
+    row = db.execute("SELECT value FROM settings WHERE key='collection_epoch'").fetchone()
+    return json.loads(row[0]) if row else ''
+
+
+def check_collection_epoch(db, data):
+    epoch = collection_epoch(db)
+    if 'collection_epoch' in data and data['collection_epoch'] != epoch:
+        raise ReviewConflict('备份导入后学习数据已更新，请重新打开题目。')
+    return epoch
+
+
+def backup_date(value):
+    moment = datetime.fromisoformat(value)
+    if moment.tzinfo is None:
+        raise ValueError('备份的日期缺少时区。')
+    return moment
+
+
+def reject_json_constant(value):
+    raise ValueError('备份中有无效的数值。')
+
+
+def parse_backup_json(value):
+    return json.loads(value, parse_constant=reject_json_constant)
+
+
+def validated_backup_card(value):
+    raw = parse_backup_json(value)
+    if not isinstance(raw, dict):
+        raise ValueError('备份卡片格式无效。')
+    card = Card.from_dict(raw)
+    backup_date(raw['due'])
+    if raw['last_review'] is not None:
+        backup_date(raw['last_review'])
+    if any(number is not None and not isfinite(number) for number in (card.stability, card.difficulty)):
+        raise ValueError('备份卡片参数无效。')
+    return card
+
+
+def validate_backup(data):
+    if not isinstance(data, dict) or data.get('app') != APP_ID or type(data.get('version')) is not int or data['version'] not in (1, 2):
+        raise ValueError('请选择从 Leaf 导出的备份文件。')
+    schema = data.get('schema', 0)
+    if type(schema) is not int or not 0 <= schema <= SCHEMA_VERSION:
+        raise ValueError('这份备份需要更新版本的 Leaf。')
+    schedule = data.get('schedule', 0)
+    if (type(schedule) is not int or not 0 <= schedule <= SCHEDULE_VERSION or
+            (data['version'] == 2 and schedule != SCHEDULE_VERSION)):
+        raise ValueError('这份备份需要更新版本的 Leaf。')
+    for table, limit in BACKUP_TABLES.items():
+        rows = data.get(table, [] if table != 'cards' else None)
+        if not isinstance(rows, list) or len(rows) > limit or not all(isinstance(row, dict) for row in rows):
+            raise ValueError('备份格式不正确或记录过多。')
+        required_columns = set(BACKUP_COLUMNS[table])
+        if table == 'definition_overrides' and schema < 3:
+            required_columns.remove('origin')
+        if data['version'] == 2 and (table not in data or any(not required_columns.issubset(row) for row in rows)):
+            raise ValueError('完整备份缺少数据字段。')
+
+    settings = data.get('settings', {})
+    if not isinstance(settings, dict):
+        raise ValueError('备份设置格式不正确。')
+    settings = {**DEFAULT_SETTINGS, **{k:v for k, v in settings.items() if k in DEFAULT_SETTINGS}}
+    for key, low, high in (('new_per_day', 0, 100), ('daily_minutes', 0, 180),
+                           ('daily_goal', 1, GOAL_LIMIT), ('daily_minimum', 1, GOAL_LIMIT)):
+        if type(settings[key]) is not int or not low <= settings[key] <= high:
+            raise ValueError('备份设置超出范围。')
+    if (type(settings['typing']) is not bool or settings['retention'] not in RETENTION_CHOICES
+            or settings['daily_minimum'] > settings['daily_goal']):
+        raise ValueError('备份中的复习设置无效。')
+    extra = data.get('extra_new')
+    if extra is not None:
+        if not isinstance(extra, dict) or not isinstance(extra.get('day'), str) or type(extra.get('count')) is not int or extra['count'] < 0:
+            raise ValueError('备份中的加学记录无效。')
+        if date.fromisoformat(extra['day']).isoformat() != extra['day']:
+            raise ValueError('备份中的加学日期无效。')
+        if not isinstance(extra.get('requests', []), list) or not all(isinstance(item, str) for item in extra.get('requests', [])):
+            raise ValueError('备份中的加学请求无效。')
+
+    ids, words = set(), set()
+    for row in data['cards']:
+        ident = row['id']
+        word = normalize(text_field(row, 'word', 120))
+        if type(ident) is not int or not 0 < ident < 2**63 or ident in ids or not word or word in words:
+            raise ValueError('备份中有重复或无效的单词编号。')
+        ids.add(ident)
+        words.add(word)
+        card = validated_backup_card(row['card_json'])
+        backup_date(row['created'])
+        backup_date(row['updated'])
+        if data['version'] == 2 and backup_date(row['due']) != card.due:
+            raise ValueError('备份中的复习日期不一致。')
+        if row.get('deleted_at') is not None:
+            backup_date(row['deleted_at'])
+        text_field(row, 'sense_key', 180)
+        text_field(row, 'meaning', 8000)
+        text_field(row, 'context', 6000)
+        text_field(row, 'source', 200)
+        rich = text_field(row, 'explanation_json', 30000)
+        if rich and not isinstance(parse_backup_json(rich), dict):
+            raise ValueError('备份释义格式无效。')
+        for field, default, maximum in (('paused', 0, 1), ('state_version', 0, 2**63-2), ('lookups', 1, 2**63-2)):
+            value = row.get(field, default)
+            if type(value) is not int or not 0 <= value <= maximum:
+                raise ValueError('备份卡片状态无效。')
+        for field, maximum in (('streak', 2**63-1), ('spelled', 1), ('failures', 2**63-1)):
+            value = row.get(field, 0)
+            if type(value) is not int or not 0 <= value <= maximum:
+                raise ValueError('备份卡片进度无效。')
+    for table in ('encounters', 'reviews'):
+        seen = set()
+        for row in data.get(table, []):
+            ident = row.get('id')
+            if (ident is not None or data['version'] == 2) and (type(ident) is not int or not 0 < ident < 2**63 or ident in seen):
+                raise ValueError('备份中有重复或无效的记录编号。')
+            if ident is not None:
+                seen.add(ident)
+            if type(row.get('card_id')) is not int or row['card_id'] not in ids:
+                raise ValueError('备份记录找不到对应单词。')
+            backup_date(row['created'])
+            if table == 'encounters':
+                text_field(row, 'context', 6000)
+                text_field(row, 'source', 200)
+                continue
+            if type(row.get('rating')) is not int or row['rating'] not in (1,2,3,4):
+                raise ValueError('备份评分无效。')
+            if row.get('mode') not in (None,'recognize','cloze','practice') or row.get('result') not in (None,*SPELLING_RESULTS):
+                raise ValueError('备份练习类型无效。')
+            if type(row.get('archived', 0)) is not int or row.get('archived', 0) not in (0,1):
+                raise ValueError('备份历史来源无效。')
+            duration = row.get('duration_ms')
+            if duration is not None and (type(duration) is not int or not 0 <= duration < 2**63):
+                raise ValueError('备份练习耗时无效。')
+            if not isinstance(parse_backup_json(row['log_json']), dict):
+                raise ValueError('备份复习日志无效。')
+            if row.get('prev_card_json'):
+                validated_backup_card(row['prev_card_json'])
+            if row.get('prev_due') is not None:
+                backup_date(row['prev_due'])
+    words = set()
+    for row in data.get('definition_overrides', []):
+        word = normalize(text_field(row, 'word', 120))
+        if not re.search('[a-z]', word) or word in words or not text_field(row, 'meaning', 3000):
+            raise ValueError('备份中的个人释义无效或重复。')
+        if row.get('origin', 'unknown_legacy') not in ('unknown_legacy', 'personal'):
+            raise ValueError('备份中的释义来源无效。')
+        words.add(word)
+        backup_date(row['updated'])
+    study_backup.validate(data.get('learning'), ids, backup_date, validated_backup_card)
+    return settings
+
+
+def decode_backup(raw):
+    if len(raw) > BACKUP_FILE_LIMIT:
+        raise ValueError('备份文件超过 64 MiB。')
+    if raw.startswith(b'\x1f\x8b'):
+        try:
+            with gzip.GzipFile(fileobj=io.BytesIO(raw)) as stream:
+                raw = stream.read(BACKUP_JSON_LIMIT + 1)
+        except (OSError, EOFError) as error:
+            raise ValueError('压缩备份损坏或未传完。') from error
+    if len(raw) > BACKUP_JSON_LIMIT:
+        raise ValueError('备份解压后超过 128 MiB。')
+    data = parse_backup_json(raw.decode('utf-8-sig'))
+    settings = validate_backup(data)
+    return data, settings
+
+
+def restore_backup_rows(db, payload):
+    """Restore v2 snapshots exactly, including IDs and the original event order."""
+    for table, columns in BACKUP_COLUMNS.items():
+        db.executemany(f"INSERT INTO {table} ({','.join(columns)}) VALUES({','.join('?' for _ in columns)})",
+                       ([row.get(column, 'unknown_legacy') if column == 'origin' else row[column]
+                         for column in columns] for row in payload[table]))
+    return {'imported':len(payload['cards'])}
+
+
+_import_lock = threading.Lock()
+_pending_imports = {}
+
+
+def preview_backup(raw):
+    with _import_lock:
+        data, settings = decode_backup(raw)
+        words = {normalize(row['word']) for row in data['cards']}
+        with connect() as db:
+            db.execute('BEGIN')
+            revision = collection_revision(db)
+            existing = {row[0] for row in db.execute('SELECT word FROM cards')}
+            changes = {key:value for key, value in get_settings(db).items() if value != settings[key]}
+        pending = tempfile.TemporaryFile(dir=DATA_DIR)
+        try:
+            pending.write(raw)
+            pending.seek(0)
+        except OSError:
+            pending.close()
+            raise
+        token = secrets.token_urlsafe(24)
+        for entry in _pending_imports.values():
+            entry[3].close()
+        _pending_imports.clear()
+        _pending_imports[token] = (DATA_DIR, revision, monotonic() + 600, pending, hashlib.sha256(raw).digest())
+    return {'token':token, 'cards':len(words), 'reviews':len(data.get('reviews', [])), 'new':len(words-existing),
+            'existing':len(words & existing), 'changed_settings':len(changes), 'version':data['version']}
+
+
+def apply_backup(data):
+    restore = data.get('restore')
+    if type(restore) is not bool:
+        raise ValueError('请选择合并或完整恢复。')
+    with _import_lock:
+        entry = _pending_imports.pop(text_field(data, 'token', 100), None)
+        if entry is None:
+            raise ReviewConflict('备份预览已失效，请重新选择文件。')
+        directory, revision, expires, pending, checksum = entry
+        with pending:
+            if directory != DATA_DIR or monotonic() > expires:
+                raise ReviewConflict('备份预览已过期，请重新选择文件。')
+            raw = pending.read(BACKUP_FILE_LIMIT + 1)
+        if hashlib.sha256(raw).digest() != checksum:
+            raise ValueError('备份内容已改变，请重新选择文件。')
+        payload, settings = decode_backup(raw)
+        with collection_write(snapshot='before-restore' if restore else 'before-import') as db:
+            if revision != collection_revision(db):
+                raise ReviewConflict('预览后数据有新改动，请重新选择文件。')
+            if restore:
+                db.execute('DELETE FROM cards')
+                db.execute('DELETE FROM definition_overrides')
+                db.execute("DELETE FROM settings WHERE key NOT IN ('collection_revision','collection_epoch','schedule_version')")
+                db.executemany('INSERT INTO settings(key,value) VALUES(?,?)',
+                               [(key, json.dumps(value)) for key, value in settings.items()])
+                if payload.get('extra_new') is not None:
+                    db.execute("INSERT INTO settings VALUES('extra_new',?)", (json.dumps(payload['extra_new']),))
+            if restore and payload['version'] == 2:
+                result = restore_backup_rows(db, payload)
+            else:
+                result = merge_backup(db, payload, payload['cards'], payload.get('encounters', []), payload.get('reviews', []),
+                                      payload.get('definition_overrides', []), archive_conflicts=not restore)
+            if restore:
+                study_backup.restore(db,payload.get('learning'))
+            db.execute("INSERT INTO settings VALUES('collection_epoch',?) ON CONFLICT(key) DO UPDATE SET value=excluded.value",
+                       (json.dumps(secrets.token_hex(12)),))
+    return {**result, 'restored':restore, 'settings':settings if restore else get_settings()}
 
 
 # --------------------------------------------------------------------- HTTP
 
+study_service = learning.StudyService(sys.modules[__name__])
+
 ASSETS = {'/':('index.html', 'text/html; charset=utf-8'), '/app.js':('app.js', 'text/javascript; charset=utf-8'),
+    '/review.js':('review.js', 'text/javascript; charset=utf-8'),
     '/requests.js':('requests.js', 'text/javascript; charset=utf-8'), '/speech.js':('speech.js', 'text/javascript; charset=utf-8'),
     '/study.js':('study.js', 'text/javascript; charset=utf-8'), '/style.css':('style.css', 'text/css; charset=utf-8'),
     '/favicon.svg':('favicon.svg', 'image/svg+xml')}
@@ -1719,7 +2176,19 @@ def asset(name):
 def app_info():
     return {'entries':MANIFEST['entries'], 'data_dir':str(DATA_DIR), 'version':VERSION,
         'algorithm':'FSRS-6', 'offline':True, 'settings':get_settings(),
+        'backup_file_limit':BACKUP_FILE_LIMIT,
         'dictionary':{'current':'开放学习词库修订版 + ECDICT 中文补充', 'learner':learner_info()}}
+
+
+@lru_cache(maxsize=4)
+def request_logger(directory):
+    folder = directory / 'logs'
+    folder.mkdir(exist_ok=True)
+    logger = logging.Logger('leaf.requests')
+    handler = RotatingFileHandler(folder / 'requests.log', maxBytes=2_000_000, backupCount=3, encoding='utf-8', delay=True)
+    handler.setFormatter(logging.Formatter('%(asctime)s %(message)s'))
+    logger.addHandler(handler)
+    return logger
 
 
 class Handler(BaseHTTPRequestHandler):
@@ -1737,12 +2206,34 @@ class Handler(BaseHTTPRequestHandler):
         self.send_header('Content-Type', mime)
         self.send_header('Content-Length', str(len(raw)))
         if attachment:
-            self.send_header('Content-Disposition', 'attachment; filename="leaf-backup-%s.json"' % now().strftime('%Y%m%d'))
+            extension = 'leafbackup' if mime == 'application/gzip' else 'json'
+            self.send_header('Content-Disposition', f'attachment; filename="leaf-backup-{now():%Y%m%d}.{extension}"')
         self.end_headers()
         self.wfile.write(raw)
 
     def trusted_host(self):
         return self.headers.get('Host') in (f'127.0.0.1:{self.server.server_port}', f'localhost:{self.server.server_port}')
+
+    def error(self, message, status, code, cause=None):
+        request_id = secrets.token_hex(5)
+        if cause:
+            # Log frame locations, never exception messages, payloads or URL parameters.
+            frames = ' > '.join(f'{Path(frame.filename).name}:{frame.lineno}:{frame.name}'
+                                for frame in traceback.extract_tb(cause.__traceback__))
+            path = urlsplit(self.path).path
+            route = path if re.fullmatch(r'/api/[a-z-]{1,32}', path) else '/other'
+            if route not in {'/api/info', '/api/settings', '/api/stats', '/api/review', '/api/card',
+                             '/api/library', '/api/suggest', '/api/export', '/api/import', '/api/import-file', '/api/apply-backup',
+                             '/api/explain', '/api/rate', '/api/undo', '/api/undo-collection', '/api/sentence',
+                             '/api/same-meaning', '/api/definition', '/api/delete', '/api/restore', '/api/toggle',
+                             '/api/speech', '/api/presence', '/api/extra-new'}:
+                route = '/other'
+            try:
+                request_logger(DATA_DIR).error('%s %s %s %s %s', request_id, self.command, route, type(cause).__name__, frames)
+            except OSError:
+                pass
+            message += f'（编号 {request_id}）'
+        return self.send({'error':message, 'code':code, 'request_id':request_id}, status)
 
     def do_GET(self):
         if not self.trusted_host():
@@ -1765,14 +2256,30 @@ class Handler(BaseHTTPRequestHandler):
             if path == '/api/card':
                 return self.send(card_detail(int(arg('id', '0')), include_explanation=arg('explain') == '1'))
             if path == '/api/stats':
-                return self.send(stats())
+                return self.send(study_service.statistics() if arg('protocol') == '2' else stats())
             if path == '/api/library':
                 return self.send(library_page(arg('q')[:200], arg('status', 'all'), sort=arg('sort', 'recent'),
                     limit=int(arg('limit', '40')), cursor=arg('cursor')))
             if path == '/api/review':
                 last, focus = arg('last'), arg('focus')
+                if arg('protocol') == '2':
+                    return self.send(study_service.next(focus=int(focus) if focus.isdigit() else None, manual=arg('manual') == '1'))
                 return self.send(review_next(int(last) if last.isdigit() else None, int(focus) if focus.isdigit() else None))
             if path == '/api/export':
+                if arg('format') == 'leafbackup':
+                    try:
+                        data = export_backup(2)
+                        validate_backup(data)
+                        raw = json.dumps(data, ensure_ascii=False, allow_nan=False, separators=(',', ':')).encode('utf-8')
+                        if len(raw) > BACKUP_JSON_LIMIT:
+                            raise ValueError('备份内容超过可导入容量。')
+                        compressed = gzip.compress(raw, compresslevel=6)
+                        if len(compressed) > BACKUP_FILE_LIMIT:
+                            raise ValueError('压缩备份超过可导入容量。')
+                    except (ValueError, KeyError, TypeError):
+                        return self.error('无法生成可导入的备份。请保留数据目录下 backups 文件夹中的 SQLite 快照。',
+                                          422, 'backup_not_exportable')
+                    return self.send(compressed, mime='application/gzip', attachment=True)
                 return self.send(export_backup(), attachment=True)
             if path not in ASSETS:
                 return self.send({'error':'Not found'}, 404)
@@ -1781,9 +2288,9 @@ class Handler(BaseHTTPRequestHandler):
             cache = 'no-store' if name == 'index.html' else ('max-age=31536000, immutable' if 'v' in qs else 'no-cache')
             self.send(asset(name), mime=mime, cache=cache)
         except (ValueError, TypeError):
-            self.send({'error':'查询条件无效，请重新选择。'}, 400)
-        except Exception:
-            self.send({'error':'读取失败，请重新打开应用。'}, 500)
+            self.error('查询条件无效，请重新选择。', 400, 'invalid_input')
+        except Exception as error:
+            self.error('读取失败，请重试。', 500, 'internal_error', error)
 
     def do_POST(self):
         if not self.trusted_host() or self.headers.get('X-Leaf-Token') != TOKEN:
@@ -1793,31 +2300,50 @@ class Handler(BaseHTTPRequestHandler):
             return self.send({'error':'Invalid origin'}, 403)
         try:
             size = int(self.headers.get('Content-Length', '0'))
+            path = urlsplit(self.path).path
+            if path == '/api/import-file':
+                if not 0 < size <= BACKUP_FILE_LIMIT:
+                    raise ValueError('请选择不超过 64 MiB 的 Leaf 备份文件。')
+                self.connection.settimeout(30)
+                raw = self.rfile.read(size)
+                if len(raw) != size:
+                    raise ValueError('备份文件未传完，请重试。')
+                return self.send(preview_backup(raw))
             if size < 0 or size > 16_000_000:
                 raise ValueError('文件或输入内容过大。')
             data = json.loads(self.rfile.read(size))
             if not isinstance(data, dict):
                 raise ValueError('数据格式不正确。')
-            path = urlsplit(self.path).path
             routes = {
                 '/api/explain':dictionary_explain, '/api/definition':edit_definition, '/api/undo-collection':undo_collection,
                 '/api/rate':rate, '/api/same-meaning':same_meaning, '/api/undo':undo_review, '/api/sentence':add_sentence,
-                '/api/settings':update_settings, '/api/import':import_backup, '/api/extra-new':add_new_today,
+                '/api/settings':update_settings, '/api/import':import_backup, '/api/apply-backup':apply_backup, '/api/extra-new':add_new_today,
+                '/api/day-plan':study_service.plan, '/api/study-answer':study_service.submit, '/api/study-undo':study_service.undo,
+                '/api/study-hint':study_service.letter, '/api/study-exposure':study_service.expose,
+                '/api/study-target':study_service.set_target, '/api/study-extra-new':study_service.add_new,
+                '/api/study-timing':study_service.feedback, '/api/study-report-feedback':study_service.report_feedback,
             }
             if path in routes:
                 return self.send(routes[path](data))
             if path == '/api/speech':
                 return self.send(pronounce(data), mime='audio/wav')
             if path == '/api/toggle':
-                with connect() as db:
+                with collection_write() as db:
+                    check_collection_epoch(db, data)
                     card_id = int(data['id'])
-                    if not db.execute('UPDATE cards SET paused=1-paused WHERE id=?', (card_id,)).rowcount:
+                    if not db.execute('UPDATE cards SET paused=1-paused,state_version=state_version+1 WHERE id=? AND deleted_at IS NULL', (card_id,)).rowcount:
                         raise ReviewConflict('这个词已被移除。')
                     paused = bool(db.execute('SELECT paused FROM cards WHERE id=?', (card_id,)).fetchone()[0])
                 return self.send({'ok':True, 'paused':paused, 'stats':stats()})
-            if path == '/api/delete':
-                with connect() as db:
-                    db.execute('DELETE FROM cards WHERE id=?', (int(data['id']),))
+            if path in ('/api/delete', '/api/restore'):
+                deleting = path == '/api/delete'
+                with collection_write() as db:
+                    check_collection_epoch(db, data)
+                    changed = db.execute('''UPDATE cards SET deleted_at=?,state_version=state_version+1
+                        WHERE id=? AND (deleted_at IS NULL)=?''',
+                        (now().isoformat() if deleting else None, int(data['id']), deleting)).rowcount
+                    if not changed:
+                        raise ReviewConflict('这个词的状态已改变，请刷新后重试。')
                 return self.send({'ok':True, 'stats':stats()})
             if path == '/api/quit':
                 self.send({'ok':True})
@@ -1832,13 +2358,15 @@ class Handler(BaseHTTPRequestHandler):
                 return self.send({'ok':True, 'build':BUILD_ID})
             self.send({'error':'Not found'}, 404)
         except SpeechUnavailable as e:
-            self.send({'error':str(e)}, 503)
+            self.error(str(e), 503, 'speech_unavailable')
+        except BackupFailure as e:
+            self.error(str(e), 503, 'backup_failed', e)
         except (ReviewConflict, DefinitionConflict) as e:
-            self.send({'error':str(e)}, 409)
+            self.error(str(e), 409, 'conflict')
         except (ValueError, KeyError, TypeError, json.JSONDecodeError) as e:
-            self.send({'error':str(e) if str(e) else '输入格式不正确。'}, 400)
-        except Exception:
-            self.send({'error':'操作没有完成，数据已保留。请重试。'}, 500)
+            self.error(str(e) if str(e) else '输入格式不正确。', 400, 'invalid_input')
+        except Exception as error:
+            self.error('操作未能完成，请刷新后查看当前状态。', 500, 'internal_error', error)
 
 
 class Presence:
@@ -1901,7 +2429,9 @@ def compute_build_id():
         stat = Path(sys.executable).stat()
         return f'{VERSION}-{stat.st_size}-{int(stat.st_mtime)}'
     digest = hashlib.sha1()
-    for path in [Path(__file__), *sorted((BUNDLE / 'web').glob('*'))]:
+    sources = (*BUNDLE.glob('*.py'), *(BUNDLE / 'web').glob('*'), *(BUNDLE / 'vendor' / 'fsrs').glob('*.py'),
+               CORE_LEDGER, VARIANTS_FILE, data_file('insights.json'), data_file('manifest.json'))
+    for path in sorted(path for path in sources if path.is_file()):
         digest.update(path.read_bytes())
     return f'{VERSION}-{digest.hexdigest()[:10]}'
 

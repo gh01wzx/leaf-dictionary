@@ -1,0 +1,182 @@
+from datetime import timedelta
+import gzip
+import json
+import unittest
+from unittest.mock import patch
+from uuid import uuid4
+
+import app
+import helpers
+import learning
+
+
+class SeparatedStudyTests(helpers.TempData, unittest.TestCase):
+    def setUp(self):
+        super().setUp()
+        self.today = app.study_day(app.now())
+        self.moment = app.day_start(self.today) + timedelta(hours=10)
+        clock = patch('app.now', side_effect=lambda: self.moment)
+        clock.start()
+        self.addCleanup(clock.stop)
+        self.study = app.study_service
+
+    def next_day(self):
+        self.today += timedelta(days=1)
+        self.moment = app.day_start(self.today)+timedelta(hours=10)
+
+    def task(self, **kwargs):
+        self.study.plan({})
+        return self.study.next(**kwargs)['card']
+
+    def payload(self, question, **values):
+        return {name:question[name] for name in ('question_id','state_version','collection_epoch')} | {
+            'request_uuid':str(uuid4()), **values}
+
+    def test_independent_failure_schedules_next_day_without_touching_fsrs(self):
+        saved = helpers.collect('reluctant')
+        recall = self.task()
+        self.assertEqual(recall['task_kind'],'meaning_due')
+        self.study.submit(self.payload(recall,recall_rating=3))
+        self.next_day()
+        before = helpers.full_row(saved['id'])
+        q = self.task()
+        self.assertEqual(q['task_kind'],'spelling_check')
+        self.assertNotIn('word',q)
+        self.assertNotIn('answer',q['cloze'])
+        receipt = self.study.submit(self.payload(q,typed_answer='reluctanx'))
+        self.assertEqual((receipt['outcome'],receipt['rating'],receipt['eligible']),('typo',None,True))
+        self.assertEqual(receipt['spelling_due'],(self.today+timedelta(days=1)).isoformat())
+        after = helpers.full_row(saved['id'])
+        self.assertEqual((after['card_json'],after['due']),(before['card_json'],before['due']))
+        self.assertEqual(self.study.statistics()['spelling']['rate'],0)
+
+    def test_repeat_waits_for_distinct_words_and_survives_a_day(self):
+        helpers.collect('field')
+        q = self.task()
+        self.study.submit(self.payload(q,recall_rating=1))
+        self.assertIsNone(self.task())
+        self.assertEqual(self.study.statistics()['queue']['deferred_words'],1)
+        for _ in range(2):
+            retry = self.task(manual=True)
+            self.assertEqual(retry['task_kind'],'meaning_practice')
+            self.study.submit(self.payload(retry,recall_rating=1))
+        self.assertIsNone(self.task(manual=True))
+        self.next_day()
+        self.assertEqual(self.task()['task_kind'],'meaning_due')
+
+    def test_idempotency_two_windows_and_undo(self):
+        helpers.collect('field')
+        q1,q2 = self.task(),self.task()
+        payload = self.payload(q1,recall_rating=3)
+        receipt = self.study.submit(payload)
+        self.assertEqual(self.study.submit(payload),receipt)
+        with self.assertRaises(app.ReviewConflict):
+            self.study.submit(self.payload(q2,recall_rating=3))
+        self.study.undo(receipt)
+        with self.assertRaises(app.ReviewConflict):
+            self.study.submit(payload)
+        with app.connect() as db:
+            self.assertEqual(db.execute('SELECT COUNT(*) FROM study_exposure').fetchone()[0],1)
+        self.assertEqual(self.study.statistics()['goal']['done'],0)
+
+    def test_spelling_changed_to_practice_after_lookup(self):
+        saved = helpers.collect('exert')
+        self.study.submit(self.payload(self.task(),recall_rating=3))
+        self.next_day()
+        q = self.task()
+        self.study.expose({'word':'exert'})
+        result = self.study.submit(self.payload(q,typed_answer='exert'))
+        self.assertEqual((result['kind'],result['eligible']),('spelling_practice',False))
+        self.assertEqual(self.study.statistics()['spelling']['reviews'],0)
+        self.assertEqual(app.card_detail(saved['id'])['history'][-1]['result'],'exact')
+
+    def test_assisted_spelling_is_in_denominator_and_feedback_report_excludes_it(self):
+        helpers.collect('field')
+        self.study.submit(self.payload(self.task(),recall_rating=3))
+        self.next_day()
+        q = self.task()
+        self.study.letter(q)
+        receipt = self.study.submit(self.payload(q,typed_answer='field'))
+        self.assertEqual(receipt['outcome'],'hint')
+        self.assertEqual(self.study.statistics()['spelling']['reviews'],1)
+        self.study.report_feedback(receipt)
+        metrics = self.study.statistics()
+        self.assertEqual(metrics['spelling']['reviews'],0)
+        self.assertEqual(metrics['invalid_tasks'],1)
+        self.assertEqual(metrics['goal']['done'],0)
+
+    def test_cross_day_rejects_old_prompt_and_plan_has_zero_quota(self):
+        with app.connect() as db:
+            for number in range(200):
+                card = app.Card(due=self.moment, last_review=self.moment-timedelta(days=1), stability=10, difficulty=5)
+                db.execute("""INSERT INTO cards(word,sense_key,meaning,card_json,due,created,updated) VALUES(?,?,?,?,?,?,?)""",
+                           (f'auditword{number}',f'audit:{number}','测试',card.to_json(),self.moment.isoformat(),
+                            self.moment.isoformat(),self.moment.isoformat()))
+        helpers.collect('exert')
+        first = self.task()
+        self.assertEqual(self.study.statistics()['queue']['new_left'],0)
+        app.update_settings({'daily_minutes':0})
+        self.assertEqual(self.study.statistics()['queue']['new_left'],0)
+        self.next_day()
+        with self.assertRaises(app.ReviewConflict):
+            self.study.submit(self.payload(first,recall_rating=3))
+
+    def test_confirmed_example_and_edited_target(self):
+        saved = helpers.collect('run','She ran a large company.')
+        with patch.dict(app.CORE_DEFINITIONS,{'run':'【常用】动词：经营，管理\n【常用】动词：跑'}):
+            detail = app.card_detail(saved['id'],True)
+            target = next(item for item in detail['study']['options'] if '经营' in item['text'])
+            data = {name:detail['card'][name] for name in ('id','collection_epoch','state_version')}
+            self.study.set_target({**data,'key':target['key']})
+            detail = app.card_detail(saved['id'],True)
+            example = next(item for item in detail['study']['examples'] if item['text']=='She ran a large company.')
+            self.study.set_target({**data,'state_version':detail['card']['state_version'],'key':target['key'],'example':example['key']})
+            q = self.task()
+            self.assertEqual(q['target']['text'],target['text'])
+            self.study.submit(self.payload(q,recall_rating=3))
+            self.next_day()
+            q = self.task()
+            self.assertFalse(q['cloze']['alone'])
+            self.assertEqual(self.study.submit(self.payload(q,typed_answer='run'))['outcome'],'inflection')
+            app.edit_definition({'word':'run','meaning':'【常用】动词：跑','expected':''})
+            self.assertTrue(app.card_detail(saved['id'],True)['study']['needs_review'])
+
+    def test_backup_round_trip_keeps_new_protocol(self):
+        helpers.collect('field')
+        self.study.submit(self.payload(self.task(),recall_rating=3))
+        payload = app.export_backup(2)
+        preview = app.preview_backup(gzip.compress(json.dumps(payload).encode()))
+        app.apply_backup({'token':preview['token'],'restore':True})
+        restored = app.export_backup(2)
+        self.assertEqual(payload['learning'],restored['learning'])
+        self.assertEqual(self.study.statistics()['goal']['done'],1)
+
+    def test_backlog_gets_a_slot_and_live_recognition_does_not_test_spelling(self):
+        rows = [{'id':idx,'created':('2020-01-01' if idx<4 else '2024-01-01')} for idx in range(20)]
+        chosen = learning.choose_new(rows,8,'2023-01-01')
+        self.assertEqual([idx for idx in chosen if idx<4],[0,1])
+
+    def test_spelling_decision_table(self):
+        entries = {'bat','unwilling','immoral','colored','running','was','on edge'}
+        cases = (
+            ('cat','cat','cat',(),0,'exact'), ('cat','Cat','ＣＡＴ',(),0,'exact'),
+            ('cat','cat',' bat ',(),0,'wrong'), ('cat','cat','cxt',(),0,'typo'),
+            ('cat','cat','ca',(),0,'typo'), ('cat','cat','xyz',(),0,'wrong'),
+            ('cat','cat','',(),0,'wrong'), ('cat','cat','cat',(),1,'hint'),
+            ('cat','cat','',(),2,'hint'), ('color','color','colour',(),0,'variant'),
+            ('colour','colour','COLOR',(),0,'variant'), ('run','ran','run',('run',),0,'inflection'),
+            ('run','ran','running',('running',),0,'inflection'), ('run','ran','running',(),0,'wrong'),
+            ('be','were','was',('was',),0,'inflection'), ('be','were','were',('was',),0,'exact'),
+            ('reluctant','reluctant','unwilling',(),0,'wrong'), ('moral','moral','immoral',(),0,'wrong'),
+            ('longphrase','longphrase','longphrxxe',(),0,'typo'), ('some words','some words','some  words',(),0,'exact'),
+            ("can't","can't",'can’t',(),0,'exact'), ('edgy','edgy','on edge',(),0,'wrong'),
+        )
+        with patch('app.lookup',side_effect=lambda word:{'found':word in entries}), patch('app.learner_entry',return_value=None), \
+                patch('app.same_meaning',side_effect=lambda data:{'synonym':data['typed'].strip()=='unwilling'}), \
+                patch.dict(app.SPELLING_VARIANTS,{'colour':'color'}):
+            for word,answer,typed,forms,hints,expected in cases:
+                with self.subTest(word=word, typed=typed, hints=hints):
+                    question = {'id':1,'word':word,'hints':hints,'prompt':{'answer':answer,'accept':forms,'hint':'释义'}}
+                    outcome,relation = self.study.spelling_result(question,typed)
+                    self.assertEqual(outcome,expected)
+                    self.assertEqual(relation,'possible' if typed=='unwilling' else 'no_match')

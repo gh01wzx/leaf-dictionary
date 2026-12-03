@@ -5,6 +5,7 @@ import sys
 import tempfile
 import threading
 import unittest
+from unittest.mock import patch
 
 import helpers
 import app  # noqa: E402  (helpers puts the project on sys.path)
@@ -91,6 +92,9 @@ class DefinitionsToolTests(helpers.TempData, unittest.TestCase):
             'frenzy|【常用】名词：狂乱\nwhim|【常用】名词：一时的兴致\n')), '--data-dir', str(app.DATA_DIR)])
         ledger = json.loads(self.ledger.read_text(encoding='utf-8'))
         self.assertEqual(set(ledger), {'ostentatious', 'frenzy', 'whim'})
+        loaded = patch.dict(app.CORE_DEFINITIONS, {word:entry['text'] for word, entry in ledger.items()})
+        loaded.start()
+        self.addCleanup(loaded.stop)
         self.assertIn('frenzy', app.dictionary_explain({'query':'frenzy'})['explanation']['core_meaning'] + 'frenzy')
         self.assertEqual(app.dictionary_explain({'query':'frenzy'})['explanation']['core_meaning'], '【常用】名词：狂乱')
         # A later hand edit in the app survives the next batch unless --force.
@@ -98,7 +102,10 @@ class DefinitionsToolTests(helpers.TempData, unittest.TestCase):
         definitions.main(['apply', str(self.batch('frenzy|【常用】名词：狂乱；一阵狂热\n')), '--data-dir', str(app.DATA_DIR)])
         self.assertEqual(app.dictionary_explain({'query':'frenzy'})['explanation']['core_meaning'], '我自己的理解')
         definitions.main(['apply', str(self.batch('frenzy|【常用】名词：狂乱；一阵狂热\n')), '--force', '--data-dir', str(app.DATA_DIR)])
+        app.CORE_DEFINITIONS['frenzy'] = json.loads(self.ledger.read_text(encoding='utf-8'))['frenzy']['text']
         self.assertEqual(app.dictionary_explain({'query':'frenzy'})['explanation']['core_meaning'], '【常用】名词：狂乱；一阵狂热')
+        with app.connect() as db:
+            self.assertEqual(db.execute('SELECT COUNT(*) FROM definition_overrides').fetchone()[0], 0)
         self.assertIn('2026', self.log.read_text(encoding='utf-8'))
         backups = list((app.DATA_DIR / 'backups').iterdir())
         self.assertGreaterEqual(len(backups), 3, 'convert and every apply back up first')

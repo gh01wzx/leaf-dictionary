@@ -18,7 +18,7 @@ All commands that read the collection accept --data-dir (default: user_data).
 from __future__ import annotations
 
 import argparse
-from datetime import datetime, timezone
+from datetime import datetime
 import json
 from pathlib import Path
 import re
@@ -46,7 +46,13 @@ def load_ledger():
 
 
 def save_ledger(ledger):
-    LEDGER.write_text(json.dumps(dict(sorted(ledger.items())), ensure_ascii=False, indent=1) + '\n', encoding='utf-8', newline='\n')
+    temporary = LEDGER.with_suffix('.json.tmp')
+    try:
+        temporary.write_text(json.dumps(dict(sorted(ledger.items())), ensure_ascii=False, indent=1) + '\n',
+                             encoding='utf-8', newline='\n')
+        temporary.replace(LEDGER)
+    finally:
+        temporary.unlink(missing_ok=True)
 
 
 def parse_batch(path):
@@ -100,8 +106,9 @@ def use_data_dir(path):
 
 
 def collection(db):
-    return {row['word']:dict(row) for row in db.execute('''SELECT c.id, c.word, COALESCE(d.meaning, c.meaning) AS meaning,
-        d.meaning AS personal FROM cards c LEFT JOIN definition_overrides d ON d.word=c.word''')}
+    app.register_definition_resolver(db)
+    return {row['word']:dict(row) for row in db.execute('''SELECT c.id, c.word, leaf_definition(c.word,d.meaning,c.meaning) AS meaning,
+        d.meaning AS personal, d.origin FROM cards c LEFT JOIN definition_overrides d ON d.word=c.word WHERE c.deleted_at IS NULL''')}
 
 
 def log(line):
@@ -119,17 +126,17 @@ def cmd_status(args):
     with app.connect() as db:
         words = collection(db)
     curated = [w for w in words if w in ledger]
-    edited = [w for w in curated if words[w]['personal'] and words[w]['personal'] != ledger[w]['text']]
+    edited = [w for w in curated if words[w]['personal'] is not None]
     pending = sorted(w for w in words if w not in ledger)
     batches = {}
     for entry in ledger.values():
         batches[entry['batch']] = batches.get(entry['batch'], 0) + 1
-    print(f'生词本 {len(words)} 个词：已整理 {len(curated)}，待整理 {len(pending)}，整理后被你手动改过 {len(edited)}')
+    print(f'生词本 {len(words)} 个词：已整理 {len(curated)}，待整理 {len(pending)}，有本地释义覆盖 {len(edited)}')
     print('台账批次：' + '，'.join(f'{name} {count} 条' for name, count in sorted(batches.items())))
     if pending:
         print('待整理：' + ' '.join(pending[:40]) + (' …' if len(pending) > 40 else ''))
     if edited:
-        print('手动改过（apply 时会保留你的版本）：' + ' '.join(edited[:40]))
+        print('有本地释义覆盖（apply 时会保留）：' + ' '.join(edited[:40]))
 
 
 def cmd_pending(args):
@@ -288,33 +295,25 @@ def cmd_apply(args):
     batch = args.batch or Path(args.file).stem
     original = load_ledger()
     ledger = dict(original)
-    app.backup_learning_database('before-definitions-' + re.sub(r'[^A-Za-z0-9-]', '', batch)[:40])
-    stamp = datetime.now(timezone.utc).isoformat()
+    snapshot = 'before-definitions-' + re.sub(r'[^A-Za-z0-9-]', '', batch)[:40]
     applied, kept, absent = [], [], []
-    with app.connect() as db:
-        db.execute('BEGIN IMMEDIATE')
+    with app.collection_write(snapshot=snapshot) as db:
         words = collection(db)
+        overrides = {row[0] for row in db.execute('SELECT word FROM definition_overrides')}
         for word, text in entries.items():
-            if word not in words:
-                ledger[word] = {'text':text, 'batch':batch}
-                absent.append(word)
-                continue
-            # Text you wrote in the app stays, whether or not the word was curated before.
-            # A first curated text still enters the ledger, as what 恢复词典释义 returns to.
-            personal = words[word]['personal']
-            curated = original.get(word, {}).get('text')
-            if personal and personal not in (curated, text) and not args.force:
-                if not curated:
-                    ledger[word] = {'text':text, 'batch':batch}
-                kept.append(word)
-                continue
             ledger[word] = {'text':text, 'batch':batch}
-            db.execute('INSERT INTO definition_overrides(word,meaning,updated) VALUES(?,?,?) '
-                'ON CONFLICT(word) DO UPDATE SET meaning=excluded.meaning,updated=excluded.updated', (word, text, stamp))
-            applied.append(word)
-    save_ledger(ledger)
-    log(f'- {datetime.now():%Y-%m-%d} `{batch}`：{len(entries)} 条（写入生词本 {len(applied)}，保留手动修改 {len(kept)}，不在生词本 {len(absent)}）')
-    print(f'写入 {len(applied)} 条；保留你手动改过的 {len(kept)} 条 {kept[:20]}；不在生词本、只记入台账 {len(absent)} 条 {absent[:20]}')
+            if word in overrides:
+                if not args.force:
+                    kept.append(word)
+                    continue
+                db.execute('DELETE FROM definition_overrides WHERE word=?', (word,))
+            if word not in words:
+                absent.append(word)
+            else:
+                applied.append(word)
+        save_ledger(ledger)
+    log(f'- {datetime.now():%Y-%m-%d} `{batch}`：{len(entries)} 条（生词本 {len(applied)}，保留本地覆盖 {len(kept)}，不在生词本 {len(absent)}）')
+    print(f'台账更新 {len(entries)} 条，重启或重新打包后生效。保留本地覆盖 {len(kept)} 条 {kept[:20]}。')
 
 
 def cmd_forms(args):
@@ -335,7 +334,9 @@ def cmd_forms(args):
 
 def merge_card(db, surface, base):
     """Replace the card for `surface` by its base form, keeping schedule, history and contexts."""
-    rows = {r['word']:dict(r) for r in db.execute('''SELECT c.*, (SELECT COUNT(*) FROM reviews r WHERE r.card_id=c.id) AS review_count,
+    rows = {r['word']:dict(r) for r in db.execute('''SELECT c.*,
+        (SELECT COUNT(*) FROM reviews r WHERE r.card_id=c.id AND archived=0) +
+        (SELECT COUNT(*) FROM study_events e WHERE e.card_id=c.id AND scheduled=1 AND archived=0 AND reverted_at IS NULL) AS review_count,
         (SELECT MAX(created) FROM reviews r WHERE r.card_id=c.id) AS last_review
         FROM cards c WHERE c.word IN (?, ?)''', (surface, base))}
     old = rows.get(surface)
@@ -343,21 +344,24 @@ def merge_card(db, surface, base):
         return 'missing'
     held = rows.get(base)
     if held:
-        keeper = max((old, held), key=lambda r: (r['review_count'], r['last_review'] or '', r['word'] == base))
+        keeper = max((old, held), key=lambda r: (r['deleted_at'] is None, r['review_count'], r['last_review'] or '', r['word'] == base))
         other = held if keeper is old else old
         for e in db.execute('SELECT * FROM encounters WHERE card_id=?', (other['id'],)).fetchall():
             app.remember_encounter(db, keeper['id'], e['context'], e['source'], e['created'])
         app.remember_encounter(db, keeper['id'], other['context'], other['source'], other['created'])
         db.execute('UPDATE reviews SET card_id=? WHERE card_id=?', (keeper['id'], other['id']))
+        db.execute('UPDATE study_events SET card_id=?,archived=1 WHERE card_id=?',(keeper['id'],other['id']))
+        db.execute('INSERT OR IGNORE INTO study_exposure SELECT ?,day FROM study_exposure WHERE card_id=?',
+                   (keeper['id'],other['id']))
         db.execute('DELETE FROM cards WHERE id=?', (other['id'],))
-        db.execute('UPDATE cards SET word=?, lookups=?, created=?, explanation_json=? WHERE id=?',
+        db.execute('UPDATE cards SET word=?, lookups=?, created=?, explanation_json=?, state_version=state_version+1 WHERE id=?',
             (base, keeper['lookups'] + other['lookups'], min(keeper['created'], other['created']), '', keeper['id']))
         result = 'merged'
     else:
-        db.execute("UPDATE cards SET word=?, sense_key=?, explanation_json='' WHERE id=?",
+        db.execute("UPDATE cards SET word=?, sense_key=?, explanation_json='', state_version=state_version+1 WHERE id=?",
             (base, 'base:' + base, old['id']))
         result = 'renamed'
-    db.execute('DELETE FROM definition_overrides WHERE word=?', (surface,))
+    # Keep a personal definition under its original spelling, even after card conversion.
     return result
 
 
@@ -365,10 +369,8 @@ def cmd_convert(args):
     plan = json.loads(Path(args.file).read_text(encoding='utf-8'))
     convert = plan.get('convert', {})
     use_data_dir(args.data_dir)
-    app.backup_learning_database('before-base-forms')
     results = {}
-    with app.connect() as db:
-        db.execute('BEGIN IMMEDIATE')
+    with app.collection_write(snapshot='before-base-forms') as db:
         for surface, base in convert.items():
             results[surface] = merge_card(db, surface, base)
     # The converted forms are no longer study words; their base forms carry the definitions now.
