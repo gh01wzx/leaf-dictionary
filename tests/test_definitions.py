@@ -55,6 +55,17 @@ class DefinitionTests(unittest.TestCase):
         self.assertEqual(result['core_meaning'],'某个领域公认、正式采用的标准。')
         self.assertEqual(result['dictionary_core_meaning'],'【常用】形容词：公认的，权威的')
 
+    def test_gist_shows_for_words_lemmas_reviews_and_alongside_personal_text(self):
+        with patch.dict(app.GISTS, {'run':'双腿交替快速移动；由“持续运转”引申为经营、运行。'}, clear=True):
+            gist=lambda q: app.dictionary_explain({'query':q})['explanation']['gist']
+            self.assertEqual(gist('run'),'双腿交替快速移动；由“持续运转”引申为经营、运行。')
+            self.assertEqual(gist('ran'),gist('run'))
+            self.assertEqual(gist('canonical'),'')
+            app.dictionary_explain({'query':'run','save':True})
+            self.assertEqual(app.review_next()['card']['explanation']['gist'],gist('run'))
+            self.edit('run','跑。')
+            self.assertEqual(gist('run'),'双腿交替快速移动；由“持续运转”引申为经营、运行。')
+
     def edit(self, word='canonical', meaning='某个领域公认、正式采用的标准。', expected=''):
         return app.edit_definition({'word':word,'meaning':meaning,'expected':expected})
 

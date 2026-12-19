@@ -385,6 +385,111 @@ def cmd_convert(args):
     print('接着用 apply 写入这些原形的释义（例如 definitions/batches/2026-11-27-base-forms.txt）。')
 
 
+
+# ------------------------------------------------------------------ one-sentence gists (definitions/gist.json)
+
+GIST = DEFS / 'gist.json'
+GIST_INBOX = INBOX / 'gist'
+GIST_MAX = 90
+GIST_HEADER = """# 一句话释义：在每个“词|”后面写一句中文（30–60 字为宜，上限 90），让人真正理解、会用这个词。
+# 要讲清：核心画面（这个词到底在描绘什么）；和最常用的英文近义词的区别（比 X 更…／只说…用 X）；
+# 多义词各义项怎样从同一个核心引申出来（词根能一下讲通时点一句）；明显的语体和感情色彩（书面、贬义…）。
+# 各义项来源不同就直说是两个来源，不硬凑。不复述释义列表，不写例句和发音。拿不准写 ?。
+# “|”后面是现在的释义列表，只作参考。示例：
+# parching|热得把水分都烤干——重点在“干”：烈日、热风把土地晒裂，把人烤得口干舌燥；只说温度高用 hot。
+# oblige|词根意思是“捆住”：被法律、规矩或情理捆住，就是不得不（be obliged to）；你帮了别人，对方就欠你人情，所以也指帮忙、成全；I'm obliged 即“承您的情”。
+# peer|名词和动词来源不同：名词核心是“同一层级的人”——同龄人、同行，英国贵族原指彼此平级的上议院成员；动词是眯着眼、探着头费力地看，比 look 更吃力。
+"""
+
+
+def load_gists():
+    return json.loads(GIST.read_text(encoding='utf-8')) if GIST.exists() else {}
+
+
+def cmd_gist_pending(args):
+    """Words without a gist, as chunk files: the collection first, then the ledger by frequency."""
+    ledger, gists = load_ledger(), load_gists()
+    if args.scope == 'collection':
+        use_data_dir(args.data_dir)
+        with app.connect() as db:
+            words = sorted(collection(db))
+    else:
+        rank = lambda w: (' ' in w, app.frequency_rank(w), w)
+        words = sorted(ledger, key=rank)
+    todo = [w for w in words if w not in gists and w in ledger][:args.count or None]
+    GIST_INBOX.mkdir(parents=True, exist_ok=True)
+    name = args.name or f'{args.scope}-{datetime.now():%Y-%m-%d}'
+    for part, start in enumerate(range(0, len(todo), args.chunk), 1):
+        chunk = todo[start:start + args.chunk]
+        lines = [GIST_HEADER] + [f"{w}|{' ｜ '.join(l.replace(MARK, '') for l in ledger[w]['text'].splitlines())}" for w in chunk]
+        (GIST_INBOX / f'{name}-{part:02d}.txt').write_text('\n'.join(lines) + '\n', encoding='utf-8', newline='\n')
+    print(f'{len(todo)} 个词待写一句话释义，已写入 {GIST_INBOX}（每块 {args.chunk} 个）。')
+
+
+def parse_gists(path):
+    """word|sentence   (blank lines and lines starting with # are ignored)"""
+    ledger, entries, problems = load_ledger(), {}, []
+    for number, raw in enumerate(Path(path).read_text(encoding='utf-8').splitlines(), 1):
+        line = raw.strip()
+        if not line or line.startswith('#'):
+            continue
+        word, _, text = line.partition('|')
+        word, text = word.strip(), text.strip()
+        if '|' not in line or not text or text == '?':
+            problems.append(f'第 {number} 行：{word} 还没有写一句话释义')
+        elif word in entries:
+            problems.append(f'{word}：重复出现')
+        elif word not in ledger:
+            problems.append(f'{word}：不在核心释义台账里')
+        elif len(text) > GIST_MAX or not re.search(r'[\u4e00-\u9fff]', text) or '|' in text:
+            problems.append(f'{word}：应是一句中文，最多 {GIST_MAX} 字（现在 {len(text)} 字）')
+        else:
+            entries[word] = text
+    return entries, problems
+
+
+def unknown_english(text, word):
+    """English words in a gist that neither dictionary knows (catches invented synonyms)."""
+    found = []
+    for token in re.findall(r"[A-Za-z][A-Za-z'-]+", text):
+        token = token.lower()
+        if token in word.split() or token in ('sb', 'sth', 'do', 'doing'):
+            continue
+        if not app.lookup(token).get('found') and not app.learner_entry(token):
+            found.append(token)
+    return found
+
+
+def cmd_gist_check(args):
+    entries, problems = parse_gists(args.file)
+    for word, text in entries.items():
+        unknown = unknown_english(text, word)
+        if unknown:
+            print(f'提示 {word}：词库里没有 {unknown}，请核对')
+    print('\n'.join(problems) if problems else f'格式正确：{len(entries)} 条。')
+    if problems:
+        raise SystemExit(1)
+
+
+def cmd_gist_apply(args):
+    entries, problems = parse_gists(args.file)
+    if problems:
+        print('\n'.join(problems))
+        raise SystemExit('格式有问题，没有应用。')
+    batch = args.batch or Path(args.file).stem
+    gists = load_gists()
+    replaced = sum(word in gists for word in entries)
+    gists.update({word:{'text':text, 'batch':batch} for word, text in entries.items()})
+    temporary = GIST.with_suffix('.json.tmp')
+    try:
+        temporary.write_text(json.dumps(dict(sorted(gists.items())), ensure_ascii=False, indent=1) + '\n', encoding='utf-8', newline='\n')
+        temporary.replace(GIST)
+    finally:
+        temporary.unlink(missing_ok=True)
+    log(f'- {datetime.now():%Y-%m-%d} 一句话 `{batch}`：{len(entries)} 条（替换 {replaced}）')
+    print(f'一句话释义更新 {len(entries)} 条（替换 {replaced}），共 {len(gists)} 条。重启或重新打包后生效。')
+
+
 def main(argv=None):
     # Output is Chinese; a piped Windows console defaults to a code page that cannot print it.
     for stream in (sys.stdout, sys.stderr):
@@ -403,9 +508,14 @@ def main(argv=None):
     p = sub.add_parser('words'); p.add_argument('--count', type=int, default=0); p.add_argument('--max-rank', type=int, default=20000); p.add_argument('--list')
     p.add_argument('--chunk', type=int, default=250); p.add_argument('--name', default=f'dictionary-{datetime.now():%Y-%m-%d}')
     p = sub.add_parser('audit'); p.add_argument('file')
+    p = sub.add_parser('gist-pending'); p.add_argument('--scope', choices=('collection', 'ledger'), default='ledger')
+    p.add_argument('--count', type=int, default=3000); p.add_argument('--chunk', type=int, default=300); p.add_argument('--name'); p.add_argument('--data-dir')
+    p = sub.add_parser('gist-check'); p.add_argument('file')
+    p = sub.add_parser('gist-apply'); p.add_argument('file'); p.add_argument('--batch')
     args = parser.parse_args(argv)
     {'status':cmd_status, 'pending':cmd_pending, 'check':cmd_check, 'apply':cmd_apply,
-     'forms':cmd_forms, 'convert':cmd_convert, 'words':cmd_words, 'audit':cmd_audit}[args.command](args)
+     'forms':cmd_forms, 'convert':cmd_convert, 'words':cmd_words, 'audit':cmd_audit,
+     'gist-pending':cmd_gist_pending, 'gist-check':cmd_gist_check, 'gist-apply':cmd_gist_apply}[args.command](args)
 
 
 if __name__ == '__main__':

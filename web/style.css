@@ -260,6 +260,8 @@ textarea { width: 100%; resize: vertical; line-height: 1.55; }
 .core { padding: 16px 18px; border-radius: var(--radius-m); background: var(--accent-soft); margin-bottom: 14px; }
 .core-head { display: flex; justify-content: space-between; align-items: center; gap: 10px; margin-bottom: 6px; }
 .label { display: inline-flex; align-items: center; font-size: 12px; font-weight: 650; letter-spacing: .04em; color: var(--accent); }
+.gist { margin: 2px 0 10px; font-size: 15.5px; line-height: 1.7; color: var(--text); }
+.gist-tag { display: inline-block; vertical-align: 1px; margin-right: 8px; padding: 0 7px; border-radius: 6px; border: 1px solid var(--accent); color: var(--accent); font-size: 11px; font-weight: 650; line-height: 17px; letter-spacing: .04em; }
 .core-text { font-size: clamp(17px, 1.6vw, 20px); line-height: 1.78; color: var(--text); white-space: pre-line; overflow-wrap: anywhere; }
 .core .link-button { font-size: 13px; }
 .in-context { padding: 14px 18px; border-radius: var(--radius-m); border: 1px solid var(--hairline-strong); margin-bottom: 14px; display: grid; gap: 4px; }

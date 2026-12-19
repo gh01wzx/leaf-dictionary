@@ -13,6 +13,7 @@
 | `base-forms.json` | 生词本里“变形 / 派生词 → 原形”的处理清单：`convert` 已换成原形，`keep` 刻意保留原词并写明原因。 |
 | `skip.json` | 词典常用词里刻意不写的词（只有人名、地名意思的），`words` 命令会跳过。 |
 | `variants.json` | 拼写变体 → 台账里的词（globalisation → globalization）。变体没有自己的释义时，显示对应词的释义。 |
+| `gist.json`、`gist-batches/` | 一句话释义台账和每批原文，见“一句话释义”。 |
 | `LOG.md` | 每次应用批次自动追加一行记录。 |
 | `inbox/` | `pending` 命令生成的待整理清单（来自本机生词本，不提交到 Git）。 |
 
@@ -43,6 +44,30 @@ python scripts/definitions.py words --count 1000      # 按词频取下一批未
 按清单分轮补词：`rounds/` 里是各轮词表，`python scripts/definitions.py words --count N --list definitions/rounds/round-1-exam.txt` 取其中还没写的词（主词典没有词条的也能取）。
 
 如果新词里有变形或派生词（frenzies、ostentatiously…），先运行 `python scripts/definitions.py forms` 看建议，把确认要换的写进 `base-forms.json` 的 `convert`，运行 `python scripts/definitions.py convert definitions/base-forms.json`，再为这些原形写释义并 apply。
+
+## 一句话释义（gist）
+
+释义列表下面的义项告诉你“有哪些意思”，一句话释义告诉你“这个词到底在描绘什么、什么时候用它而不用近义词”。台账是 `gist.json`（`{词: {"text", "batch"}}`），打包进 Leaf.exe，查词和复习时显示在释义列表上方，标签“一句话释义”；它和个人改写的释义并存，不进数据库，拼写题不显示。
+
+写法（`gist-check` 会检查格式）：
+
+- 一句中文，30–60 字为宜，上限 90；不能含 `|`。
+- 讲**核心画面**；和最常用的英文近义词比（“比 X 更…”“只说温度高用 hot”）；多义词讲清各义项怎样从同一个核心引申出来，词根一下能讲通时点一句；明显的语体、褒贬色彩。
+- 义项来源不同就直说“两个来源”，不硬凑。不复述释义列表，不写例句和发音。
+- 示例：`parching|热得把水分都烤干——重点在“干”：烈日、热风把土地晒裂，把人烤得口干舌燥；只说温度高用 hot。`
+
+流程：
+
+```bash
+python scripts/definitions.py gist-pending --scope collection   # 生词本里还没有一句话的词
+python scripts/definitions.py gist-pending --count 3000         # 台账里按词频取下一轮 3000 个（短语排最后）
+python scripts/definitions.py gist-check definitions/gist-batches/日期-名称.txt
+python scripts/definitions.py gist-apply definitions/gist-batches/日期-名称.txt
+```
+
+`gist-pending` 把词写成 `inbox/gist/*.txt`（每块 300 个，`--chunk` 可改），每行 `词|现在的释义列表`，开头附规则。写好的句子存到 `gist-batches/日期-名称.txt`（每行 `词|句子`），`gist-check` 通过后 `gist-apply`，提交 `gist.json`、批次文件和 `LOG.md`，重新打包生效。词库里查不到的英文片段（多是词根）会出“提示”，核对即可，不算错误。
+
+分轮计划：第 1 轮是生词本的 914 个词（`2026-12-19-collection`）；之后每轮 3000 个，用 `gist-pending --count 3000` 按词频依次覆盖 `core.json` 里的全部词。以后新收的生词用 `--scope collection` 补上。
 
 ## 释义写法（必须遵守，`check` 会检查）
 

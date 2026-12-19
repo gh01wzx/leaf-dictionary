@@ -447,7 +447,7 @@ function senseHTML(sense, hideDefinition = false) {
 }
 function coreHTML(meaning, scope) {
   const source = meaning.definition_origin === 'unknown_legacy' ? '旧版保存的释义' : '我的释义';
-  return `<section class="core"><div class="core-head"><span class="label">${escapeHTML(meaning.core_label || '核心释义')}${meaning.custom_definition ? `<span class="pill accent tiny">${source}</span>` : ''}</span><button class="link-button" data-edit-definition="${scope}">${icon('edit')}用自己的话改写</button></div><p class="core-text">${senseLinesHTML(meaning.core_meaning)}</p></section>`;
+  return `<section class="core"><div class="core-head"><span class="label">${escapeHTML(meaning.core_label || '核心释义')}${meaning.custom_definition ? `<span class="pill accent tiny">${source}</span>` : ''}</span><button class="link-button" data-edit-definition="${scope}">${icon('edit')}用自己的话改写</button></div>${meaning.gist ? `<p class="gist"><span class="gist-tag">一句话释义</span>${escapeHTML(meaning.gist)}</p>` : ''}<p class="core-text">${senseLinesHTML(meaning.core_meaning)}</p></section>`;
 }
 function explanationHTML(meaning, hasContext, scope, word, includeCore = true) {
   const parts = includeCore ? [coreHTML(meaning, scope)] : [];

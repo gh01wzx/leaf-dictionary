@@ -67,6 +67,10 @@ MANIFEST = json.loads(data_file('manifest.json').read_text(encoding='utf-8'))
 # collected or not. A definition the learner wrote in the app still wins.
 CORE_LEDGER = BUNDLE / 'definitions' / 'core.json'
 CORE_DEFINITIONS = {word:entry['text'] for word, entry in json.loads(CORE_LEDGER.read_text(encoding='utf-8')).items()} if CORE_LEDGER.exists() else {}
+# One-sentence gists (definitions/gist.json): the core picture of a word, how it differs
+# from its everyday synonym and how its senses grow from that core. Shown above the senses.
+GIST_LEDGER = BUNDLE / 'definitions' / 'gist.json'
+GISTS = {word:entry['text'] for word, entry in json.loads(GIST_LEDGER.read_text(encoding='utf-8')).items()} if GIST_LEDGER.exists() else {}
 VARIANTS_FILE = BUNDLE / 'definitions' / 'variants.json'
 SPELLING_VARIANTS = json.loads(VARIANTS_FILE.read_text(encoding='utf-8'))['variants'] if VARIANTS_FILE.exists() else {}
 DATA_DIR = HOME / 'user_data'
@@ -880,7 +884,8 @@ def apply_core_definition(explanation, custom, *words):
     explanation.update(dictionary_core_meaning=original,
         core_meaning=resolve_definition(custom['meaning'] if custom else None, original),
         custom_definition=bool(custom), custom_updated=custom['updated'] if custom else '',
-        definition_origin=custom['origin'] if custom else ('curated' if curated_definition(*candidates) else 'dictionary'))
+        definition_origin=custom['origin'] if custom else ('curated' if curated_definition(*candidates) else 'dictionary'),
+        gist=next((GISTS[w] for w in candidates if w and w in GISTS), ''))
 
 
 class DefinitionConflict(ValueError):

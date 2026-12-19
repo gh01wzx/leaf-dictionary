@@ -1,0 +1,3658 @@
+{
+ "abet": {
+  "text": "在背后帮人干坏事、给他撑腰打气；和 help 不同，它几乎只用于犯罪或错事，法律套语 aid and abet 就是“同谋协助”。",
+  "batch": "2026-12-19-collection"
+ },
+ "abortive": {
+  "text": "事情刚开始就夭折、没能成功（同 abort“中止”）；比 failed 更强调“半途流产”，多说政变、尝试、计划。",
+  "batch": "2026-12-19-collection"
+ },
+ "abrupt": {
+  "text": "核心是“突然断开、没有过渡”：事情来得突然是意外的；说话不加铺垫、一刀切下去，就是唐突生硬。",
+  "batch": "2026-12-19-collection"
+ },
+ "accompaniment": {
+  "text": "陪在旁边、衬托主角的东西：音乐里给主旋律垫底的是伴奏，饭桌上配主菜的是配菜；重点在“陪衬”而非主角。",
+  "batch": "2026-12-19-collection"
+ },
+ "accreditation": {
+  "text": "由官方或权威机构正式“盖章”认可资格或水准，如学校、医院、记者的认证；比 approval 更正式、更有制度性。",
+  "batch": "2026-12-19-collection"
+ },
+ "acerbic": {
+  "text": "像未熟果子一样又酸又涩，引申为言语、幽默尖刻辛辣、带刺；比 sharp 更有“酸味”，常带一点机智。",
+  "batch": "2026-12-19-collection"
+ },
+ "acute": {
+  "text": "核心是“尖”：尖锐的角是锐角，感觉尖就是敏锐，病来得尖猛是急性，问题尖锐到眼前就是严重、剧烈；chronic（慢性）的反面。",
+  "batch": "2026-12-19-collection"
+ },
+ "administer": {
+  "text": "核心是“经手去执行、施加”：管理一件事务，把药施给病人，主持宣誓或考试；比 manage 更正式，强调按程序实施。",
+  "batch": "2026-12-19-collection"
+ },
+ "affidavit": {
+  "text": "当着公证人或官员发誓后签字的书面证词，法律上可作证据；比 statement 正式，重点在“宣誓过”。",
+  "batch": "2026-12-19-collection"
+ },
+ "affiliate": {
+  "text": "像子女挂靠在家族名下（词根 filius 儿子）：一个组织附属于更大的组织，名词是分支、附属机构；比 branch 更松散独立。",
+  "batch": "2026-12-19-collection"
+ },
+ "aftermath": {
+  "text": "灾难、战争、冲突过后留下的一连串后果和烂摊子；比 result 更沉重，强调“事后余波”。",
+  "batch": "2026-12-19-collection"
+ },
+ "agony": {
+  "text": "痛到极点、让人挣扎扭动的痛苦，身体或精神都可；比 pain 强烈得多，像在受煎熬。",
+  "batch": "2026-12-19-collection"
+ },
+ "aide": {
+  "text": "紧跟在要人身边打下手的助手，多指政要、官员的幕僚；比 assistant 更有政治、官场味。",
+  "batch": "2026-12-19-collection"
+ },
+ "alas": {
+  "text": "书面或略带文艺腔的叹息“唉”，表示遗憾惋惜；口语中常带一点自嘲或戏谑。",
+  "batch": "2026-12-19-collection"
+ },
+ "alimony": {
+  "text": "离婚后法院判一方定期付给前配偶的生活费；子女抚养费另叫 child support。",
+  "batch": "2026-12-19-collection"
+ },
+ "alluring": {
+  "text": "像诱饵一样勾人靠近（lure 诱饵）：吸引力里带着诱惑和神秘；比 attractive 更撩人、更有勾引意味。",
+  "batch": "2026-12-19-collection"
+ },
+ "allusion": {
+  "text": "不直说，只轻轻“碰”一下某人某事或典故，让对方自己联想；比 reference 更间接含蓄。",
+  "batch": "2026-12-19-collection"
+ },
+ "aloof": {
+  "text": "身体或心理上站得远远的，冷淡、不合群、好像高人一等；比 distant 更有“清高、不屑参与”的意味。",
+  "batch": "2026-12-19-collection"
+ },
+ "alter ego": {
+  "text": "拉丁语“另一个我”：一个人藏着的另一面人格或化名身份（如超人的克拉克），也指亲密得像自己分身的知己。",
+  "batch": "2026-12-19-collection"
+ },
+ "amber": {
+  "text": "琥珀是树脂凝成的宝石，由它的颜色引申出琥珀色、暖黄色，交通灯的黄灯在英式英语里也叫 amber。",
+  "batch": "2026-12-19-collection"
+ },
+ "ambivalent": {
+  "text": "对同一件事同时抱着两种相反的感情，拿不定主意（ambi- 两边）；不是没感觉，而是被两边拉扯。",
+  "batch": "2026-12-19-collection"
+ },
+ "amid": {
+  "text": "身处一片混乱、噪音或事件“之中”，后接不可数或抽象名词；比 among 更书面，among 多接可数的人或物。",
+  "batch": "2026-12-19-collection"
+ },
+ "amiss": {
+  "text": "偏离了应有的样子、有点不对劲（something is amiss）；take sth amiss 是把话想歪了而生气。",
+  "batch": "2026-12-19-collection"
+ },
+ "amorous": {
+  "text": "充满爱欲、表现出想谈情说爱的（amor 爱）；比 romantic 更直白，带情欲色彩，有时略显可笑。",
+  "batch": "2026-12-19-collection"
+ },
+ "amount to": {
+  "text": "一项项加起来“达到”：数量上总计为多少；意义上加起来等于什么，常带评价，如 amount to nothing 毫无意义。",
+  "batch": "2026-12-19-collection"
+ },
+ "amphibious": {
+  "text": "既能在水里又能在陆上（amphi- 两边 + bios 生命）：两栖动物、水陆两用车辆，军事上指从海上登陆的作战。",
+  "batch": "2026-12-19-collection"
+ },
+ "ample": {
+  "text": "足够还有富余，宽宽绰绰的；比 enough 更充裕，也可形容空间宽敞、身材丰满。",
+  "batch": "2026-12-19-collection"
+ },
+ "anarchism": {
+  "text": "主张取消国家和一切强制权威、让人自由自治的政治思想；anarchy 是无政府状态或混乱本身。",
+  "batch": "2026-12-19-collection"
+ },
+ "anecdote": {
+  "text": "讲给人听的真实小故事、趣闻；也常带贬义，指“个人经历的个例”，不能当可靠证据（anecdotal evidence）。",
+  "batch": "2026-12-19-collection"
+ },
+ "anesthesia": {
+  "text": "用药让人失去痛觉或意识，以便做手术（an- 无 + 感觉）；分全身麻醉和局部麻醉。",
+  "batch": "2026-12-19-collection"
+ },
+ "anguish": {
+  "text": "心里被揪紧般的极度痛苦，多指精神上的悲痛、焦虑；比 pain 更深，比 agony 更偏内心。",
+  "batch": "2026-12-19-collection"
+ },
+ "anonymity": {
+  "text": "名字不为人知的状态：匿名，或在人群中默默无闻；重点在“没人知道你是谁”。",
+  "batch": "2026-12-19-collection"
+ },
+ "anteroom": {
+  "text": "大房间前面的小间（ante- 前），供人等候；比 lobby 小，多见于办公室、会议厅外。",
+  "batch": "2026-12-19-collection"
+ },
+ "anticlimactic": {
+  "text": "一路铺垫到高潮，结果却平淡收场，让人扫兴；正是 climax（高潮）落空的感觉，近似“虎头蛇尾”。",
+  "batch": "2026-12-19-collection"
+ },
+ "apocryphal": {
+  "text": "流传很广、却很可能是编出来的（故事、轶事）；比 fake 委婉，强调“来源可疑、未必属实”。",
+  "batch": "2026-12-19-collection"
+ },
+ "appalled": {
+  "text": "看到恶劣、可怕的事而震惊到厌恶；比 shocked 更带道德上的愤慨和反感。",
+  "batch": "2026-12-19-collection"
+ },
+ "appendectomy": {
+  "text": "切除阑尾的手术（appendix 阑尾 + -ectomy 切除），俗称割阑尾。",
+  "batch": "2026-12-19-collection"
+ },
+ "apprehensive": {
+  "text": "担心将来要发生的事、心里发紧；比 worried 更偏“对未知的不安预感”，略书面。",
+  "batch": "2026-12-19-collection"
+ },
+ "ardent": {
+  "text": "热情像火一样烧着（ard- 燃烧）：热切、炽热地支持或热爱；比 enthusiastic 更强烈、更持久。",
+  "batch": "2026-12-19-collection"
+ },
+ "ardor": {
+  "text": "心中燃烧的热情和激情（与 ardent 同源）；书面，多说对事业、爱情、信仰的热忱。",
+  "batch": "2026-12-19-collection"
+ },
+ "arduous": {
+  "text": "像爬陡坡一样费力、要长期吃苦的；比 difficult 更强调体力和耐力的消耗，多说旅程、工作。",
+  "batch": "2026-12-19-collection"
+ },
+ "aristocratic": {
+  "text": "属于贵族阶层的，或举止透出贵族式的高贵、矜持，有时带高傲；比 noble 更偏阶层和派头。",
+  "batch": "2026-12-19-collection"
+ },
+ "armada": {
+  "text": "原指西班牙“无敌舰队”，泛指庞大的舰队，引申为浩浩荡荡的一大批船、车或人。",
+  "batch": "2026-12-19-collection"
+ },
+ "armistice": {
+  "text": "交战双方同意暂时停火的协定，不等于正式和约；一战停战日即 Armistice Day。",
+  "batch": "2026-12-19-collection"
+ },
+ "arsenal": {
+  "text": "存放武器的军火库，引申为一个人或组织手里可用的一整套手段、本事（an arsenal of tools）。",
+  "batch": "2026-12-19-collection"
+ },
+ "ascent": {
+  "text": "往上走的过程：爬山、上升；比喻地位一路往上爬就是崛起；descent（下降）的反面。",
+  "batch": "2026-12-19-collection"
+ },
+ "aspiring": {
+  "text": "心怀抱负、正努力想成为某种人的，放在身份名词前（aspiring writer）；强调“还在路上、尚未成功”。",
+  "batch": "2026-12-19-collection"
+ },
+ "assuage": {
+  "text": "让痛苦、焦虑、内疚、饥渴之类的感受缓和下来（同 sweet 词根）；比 ease 更书面。",
+  "batch": "2026-12-19-collection"
+ },
+ "assurance": {
+  "text": "核心是“让人放心”：对别人是保证、担保；对自己是心里有底的自信、把握。",
+  "batch": "2026-12-19-collection"
+ },
+ "astute": {
+  "text": "看得准、会盘算，能迅速看穿局面并为自己谋利；比 clever 更偏精明老练，多说商人、政客、观察。",
+  "batch": "2026-12-19-collection"
+ },
+ "atelier": {
+  "text": "法语词，艺术家、设计师、手工匠人的工作室；比 studio 更有法式、高级定制的味道。",
+  "batch": "2026-12-19-collection"
+ },
+ "atrocity": {
+  "text": "极其残暴、骇人听闻的行为，多指战争中的屠杀、虐待；比 cruelty 程度重得多。",
+  "batch": "2026-12-19-collection"
+ },
+ "atrophy": {
+  "text": "因缺少营养或长期不用而萎缩（a- 无 + 营养）：肌肉、器官萎缩，引申为能力、技能退化。",
+  "batch": "2026-12-19-collection"
+ },
+ "audacious": {
+  "text": "胆子大到敢做别人不敢的事：褒义是大胆、有魄力，贬义是放肆、胆大包天；比 bold 更冒险。",
+  "batch": "2026-12-19-collection"
+ },
+ "auspices": {
+  "text": "古罗马靠观察鸟来占卜，由“吉兆”引申为“在某机构庇护、主持下”，几乎只用 under the auspices of。",
+  "batch": "2026-12-19-collection"
+ },
+ "avail": {
+  "text": "核心是“有用”：to no avail 是白费力气；avail oneself of 是利用（机会、服务），很书面。",
+  "batch": "2026-12-19-collection"
+ },
+ "avert": {
+  "text": "把东西“转开”（a- 离开 + vert 转）：把目光转开；把即将到来的坏事转开，就是避免、防止。",
+  "batch": "2026-12-19-collection"
+ },
+ "avid": {
+  "text": "胃口很大、如饥似渴（avid reader 嗜书如命）；比 keen 更强烈，带“贪”的意味。",
+  "batch": "2026-12-19-collection"
+ },
+ "awe": {
+  "text": "面对宏大、神圣或强大事物时，又敬又怕、说不出话的感觉；比 admiration 多了一份畏惧和渺小感。",
+  "batch": "2026-12-19-collection"
+ },
+ "ballot": {
+  "text": "原指投票用的小球，引申为选票和不记名投票；强调“投票表决”这一程序，比 vote 更具体。",
+  "batch": "2026-12-19-collection"
+ },
+ "barb": {
+  "text": "鱼钩、箭头上反向的倒刺，扎进去拔不出来；引申为话里带刺、让人难受的挖苦话。",
+  "batch": "2026-12-19-collection"
+ },
+ "barge": {
+  "text": "平底驳船又大又笨，所以动词指像驳船撞过来一样莽撞地闯进去（barge in）。",
+  "batch": "2026-12-19-collection"
+ },
+ "barrage": {
+  "text": "原指密集的炮火拦阻，引申为问题、批评、投诉等铺天盖地、接连不断地涌来。",
+  "batch": "2026-12-19-collection"
+ },
+ "barter": {
+  "text": "不用钱，直接拿东西或服务换东西；比 trade 更强调“以物易物”。",
+  "batch": "2026-12-19-collection"
+ },
+ "bask": {
+  "text": "舒舒服服地晒着太阳或火取暖，引申为陶醉、沉浸在赞美、关注之中（bask in）。",
+  "batch": "2026-12-19-collection"
+ },
+ "beakish": {
+  "text": "形容鼻子又尖又弯、像鸟嘴一样，多用于描写人的相貌。",
+  "batch": "2026-12-19-collection"
+ },
+ "bedridden": {
+  "text": "因病或年老长期躺在床上起不来；强调“被床困住”的状态。",
+  "batch": "2026-12-19-collection"
+ },
+ "bedroll": {
+  "text": "露营或旅行时卷起来带着走的一卷铺盖、睡袋。",
+  "batch": "2026-12-19-collection"
+ },
+ "befall": {
+  "text": "（坏事）落到某人头上，带有命运、不由自主的意味；书面，主语是事件而非人。",
+  "batch": "2026-12-19-collection"
+ },
+ "belated": {
+  "text": "该来却来晚了的（道歉、祝福、认可）；比 late 更正式，常带“晚了但仍有心意”。",
+  "batch": "2026-12-19-collection"
+ },
+ "beleaguer": {
+  "text": "像被敌军团团围住，引申为被一堆麻烦、批评缠住，处境艰难。",
+  "batch": "2026-12-19-collection"
+ },
+ "beleaguered": {
+  "text": "被困难、批评重重围困、焦头烂额的，多说官员、公司、球队；本义是被敌军包围的。",
+  "batch": "2026-12-19-collection"
+ },
+ "berating": {
+  "text": "劈头盖脸、长时间地严厉斥责；比 scold 更凶更长，常是当面数落。",
+  "batch": "2026-12-19-collection"
+ },
+ "bereft": {
+  "text": "被夺走了重要的东西：缺乏某物（bereft of hope）；失去亲人后空落落的悲伤（同 bereaved）。",
+  "batch": "2026-12-19-collection"
+ },
+ "berserk": {
+  "text": "来自北欧传说中打仗时狂暴无比的战士，指人或机器突然发狂、失控（go berserk）。",
+  "batch": "2026-12-19-collection"
+ },
+ "besiege": {
+  "text": "带兵把城团团围住；引申为请求、记者、问题像围城一样纷纷涌向某人。",
+  "batch": "2026-12-19-collection"
+ },
+ "besmirch": {
+  "text": "往干净的名誉上抹黑泥（smirch 污迹）：玷污、诋毁名声；书面，比 damage 更有“弄脏”画面。",
+  "batch": "2026-12-19-collection"
+ },
+ "betroth": {
+  "text": "旧式说法，正式许婚、订婚（be betrothed to）；比 engaged 古雅。",
+  "batch": "2026-12-19-collection"
+ },
+ "blackwater fever": {
+  "text": "恶性疟疾的严重并发症，红细胞大量破坏使尿液变得像黑水一样，故名。",
+  "batch": "2026-12-19-collection"
+ },
+ "bleak": {
+  "text": "又冷又空、没有一点暖意和生机：风景荒凉阴冷，前景暗淡无望；比 gloomy 更荒芜冷寂。",
+  "batch": "2026-12-19-collection"
+ },
+ "blithe": {
+  "text": "轻轻松松、无忧无虑；褒义是快活，贬义是对该在意的事满不在乎、漫不经心。",
+  "batch": "2026-12-19-collection"
+ },
+ "blurt": {
+  "text": "没过脑子，话一下子冲出口（blurt out），常是秘密或不该说的话；比 say 突然、冲动。",
+  "batch": "2026-12-19-collection"
+ },
+ "boast": {
+  "text": "夸耀自己有什么：人说是吹嘘；地方、物品“拥有”值得骄傲的东西（The city boasts a museum）则是中性甚至褒义。",
+  "batch": "2026-12-19-collection"
+ },
+ "bohemian": {
+  "text": "源自流浪的波希米亚人，指艺术家式的随性生活：不守常规、不重钱财和体面。",
+  "batch": "2026-12-19-collection"
+ },
+ "boisterous": {
+  "text": "吵吵闹闹、精力旺盛、闹腾的，多说孩子、人群、聚会；比 noisy 多了欢快和活力。",
+  "batch": "2026-12-19-collection"
+ },
+ "bombard": {
+  "text": "用炮弹连续猛轰，引申为用问题、信息、广告等对人狂轰滥炸（bombard sb with）。",
+  "batch": "2026-12-19-collection"
+ },
+ "bombardier": {
+  "text": "轰炸机上负责瞄准投弹的人；英国炮兵里也指一种低级士官（炮兵下士）。",
+  "batch": "2026-12-19-collection"
+ },
+ "bore": {
+  "text": "几个来源不同：动词“钻孔”是往里钻，由“钻得人发闷”引申出使厌烦、无聊的人；另外它也是 bear 的过去式。",
+  "batch": "2026-12-19-collection"
+ },
+ "boulevardier": {
+  "text": "法语词，常在林荫大道、时髦场所闲逛社交的都市风流人物，衣着讲究、无所事事。",
+  "batch": "2026-12-19-collection"
+ },
+ "bouquet": {
+  "text": "一束扎好的花；引申为酒散发出的复合香气（尤其葡萄酒）。",
+  "batch": "2026-12-19-collection"
+ },
+ "bout": {
+  "text": "一阵、一回合：病痛或情绪的一次发作（a bout of flu），拳击、摔跤的一场比赛；重点是“一段集中发作”。",
+  "batch": "2026-12-19-collection"
+ },
+ "bow door": {
+  "text": "船头可以打开的门，供车辆或货物进出，如滚装渡轮的艏门。",
+  "batch": "2026-12-19-collection"
+ },
+ "brackish": {
+  "text": "淡水和海水混在一起、略带咸味的水，常见于河口、沼泽；比 salty 咸得淡。",
+  "batch": "2026-12-19-collection"
+ },
+ "braintrust": {
+  "text": "给领导或机构出主意的专家顾问小组，即智囊团；源自罗斯福新政时期的说法。",
+  "batch": "2026-12-19-collection"
+ },
+ "brandished": {
+  "text": "威胁或炫耀地把武器、东西举起来挥舞；比 wave 更带攻击性和炫示意味。",
+  "batch": "2026-12-19-collection"
+ },
+ "breed": {
+  "text": "核心是“繁衍生出”：动物繁殖、人工培育出品种；坏情绪、问题被“养出来”是滋生；同一类型的人叫 a new breed。",
+  "batch": "2026-12-19-collection"
+ },
+ "bristle": {
+  "text": "核心是“像硬毛一样竖起来”：毛发竖起，人怒气冲冲（bristle at），地方插满某物（bristle with）。",
+  "batch": "2026-12-19-collection"
+ },
+ "bronchitis": {
+  "text": "支气管发炎，主要症状是咳嗽带痰（bronchi 支气管 + -itis 炎）。",
+  "batch": "2026-12-19-collection"
+ },
+ "bulge": {
+  "text": "从表面鼓出一块圆包：口袋鼓起、凸出；引申为数量突然暴涨。",
+  "batch": "2026-12-19-collection"
+ },
+ "burgeon": {
+  "text": "像嫩芽蓬勃冒出（burgeon 原义幼芽）：迅速发展、激增；比 grow 更有“蓬勃”感，书面。",
+  "batch": "2026-12-19-collection"
+ },
+ "burly": {
+  "text": "块头大、肌肉结实，多形容男人；比 big 更强调壮实有力。",
+  "batch": "2026-12-19-collection"
+ },
+ "bustling": {
+  "text": "人来人往、忙忙碌碌、热闹非凡的，多说街道、市场、城市；比 busy 更有热闹喧腾的画面。",
+  "batch": "2026-12-19-collection"
+ },
+ "cactus": {
+  "text": "生长在干旱地区、叶子退化成刺、茎肉质储水的植物。",
+  "batch": "2026-12-19-collection"
+ },
+ "cagey": {
+  "text": "像关在笼里一样不肯透露，说话躲躲闪闪、讳莫如深；比 secretive 更口语，多指故意回避问题。",
+  "batch": "2026-12-19-collection"
+ },
+ "callous": {
+  "text": "心像长了老茧一样麻木（与 callus 同源），对别人的痛苦冷酷无情；比 unkind 严重得多。",
+  "batch": "2026-12-19-collection"
+ },
+ "callus": {
+  "text": "皮肤反复摩擦后长出的硬皮老茧，也指骨折愈合处的骨痂；形容词 callous 由此引申出“心肠硬”。",
+  "batch": "2026-12-19-collection"
+ },
+ "candid": {
+  "text": "洁白纯净（candid 原义“白”）：说话坦率、不掩饰；照片在对方不摆姿势时抓拍，也叫 candid。",
+  "batch": "2026-12-19-collection"
+ },
+ "canonical": {
+  "text": "核心是“被列入正典、作为标准的”：公认权威的作品，技术上的标准写法，作品世界里的官方设定（正典）。",
+  "batch": "2026-12-19-collection"
+ },
+ "careen": {
+  "text": "本义是船身歪向一侧，引申为车、人一路歪歪扭扭、失控地猛冲；重点是“快而失控”，比 rush 多了危险和失控感。",
+  "batch": "2026-12-19-collection"
+ },
+ "careening": {
+  "text": "正在歪歪扭扭、失控地冲过去的（careen 的分词），比如 a careening car 失控狂奔的车。",
+  "batch": "2026-12-19-collection"
+ },
+ "career": {
+  "text": "名词是一生的职业道路；动词来自“赛道”，指沿路失控地飞驰猛冲，和 careen 意思相近。",
+  "batch": "2026-12-19-collection"
+ },
+ "carnival": {
+  "text": "狂欢节原是大斋期前最后的纵情吃喝，引申为热闹的嘉年华和流动游乐场。",
+  "batch": "2026-12-19-collection"
+ },
+ "cash in": {
+  "text": "核心是“换成现金”：把筹码、债券兑成钱；引申为抓住机会捞一笔（cash in on），常带贬义。",
+  "batch": "2026-12-19-collection"
+ },
+ "casserole": {
+  "text": "放进烤箱慢慢焖烤的一锅菜，也指这种带盖的砂锅本身。",
+  "batch": "2026-12-19-collection"
+ },
+ "castrate": {
+  "text": "切除睾丸使失去生殖能力，引申为削弱某人某物的力量、使其失去锋芒。",
+  "batch": "2026-12-19-collection"
+ },
+ "catalyst": {
+  "text": "化学里加快反应自己却不变的物质，引申为促成变化的人或事（catalyst for change）；比 cause 强调“加速、引发”。",
+  "batch": "2026-12-19-collection"
+ },
+ "catapult": {
+  "text": "古代投石器、弹弓：把东西猛地弹射出去；引申为把人一下子推到某种地位（catapult sb to fame）。",
+  "batch": "2026-12-19-collection"
+ },
+ "catcall": {
+  "text": "对表演者喝倒彩的嘘声、口哨，也指街上冲女性吹口哨调戏。",
+  "batch": "2026-12-19-collection"
+ },
+ "catch wind of": {
+  "text": "像嗅到风里飘来的气味，提前听到风声，得知别人想保密的事；比 hear 更有“偶然得知内情”。",
+  "batch": "2026-12-19-collection"
+ },
+ "cede": {
+  "text": "正式地把领土、权利、控制权让给别人，常是被迫的（cede territory）；比 give up 更正式。",
+  "batch": "2026-12-19-collection"
+ },
+ "cellar": {
+  "text": "房子下面的地窖，常用来储藏东西，尤其是酒；a cellar 也可指一个人收藏的酒。",
+  "batch": "2026-12-19-collection"
+ },
+ "centimos": {
+  "text": "西班牙语国家的辅币“分”，1/100 个主币单位；céntimo 的复数。",
+  "batch": "2026-12-19-collection"
+ },
+ "chaise": {
+  "text": "法语“椅子”：chaise longue 是长躺椅；旧时也指轻便的两轮马车。",
+  "batch": "2026-12-19-collection"
+ },
+ "chant": {
+  "text": "一群人有节奏地反复喊同一句话（口号），或单调地吟唱诵经；重点在“反复、整齐”。",
+  "batch": "2026-12-19-collection"
+ },
+ "chic": {
+  "text": "法语词，时髦而高雅、有品位，带着不费力的优雅；比 fashionable 更讲格调。",
+  "batch": "2026-12-19-collection"
+ },
+ "choppy": {
+  "text": "水面被风切成一块块短促的小浪，颠簸起伏；引申为文章、讲话断断续续、不连贯。",
+  "batch": "2026-12-19-collection"
+ },
+ "chronological": {
+  "text": "按发生时间先后排列的（chrono- 时间）；比 in order 更明确指“时间顺序”。",
+  "batch": "2026-12-19-collection"
+ },
+ "chuckle": {
+  "text": "闭着嘴低声地笑，多是被逗乐或心里暗笑；比 laugh 轻，比 giggle 低沉。",
+  "batch": "2026-12-19-collection"
+ },
+ "chum": {
+  "text": "口语，老朋友、好哥们；比 friend 更亲热随意，略显老派。",
+  "batch": "2026-12-19-collection"
+ },
+ "chummy": {
+  "text": "口语，彼此亲密友好、很铁的；有时暗示关系近得有点过分或可疑。",
+  "batch": "2026-12-19-collection"
+ },
+ "churn": {
+  "text": "核心是“不停地搅动翻滚”：搅奶做黄油，水、胃翻腾；机器似的大量产出（churn out）；客户员工不断流进流出就是流失率。",
+  "batch": "2026-12-19-collection"
+ },
+ "chute": {
+  "text": "让东西顺势滑下去的斜槽、滑道；口语里也是 parachute（降落伞）的简称。",
+  "batch": "2026-12-19-collection"
+ },
+ "citadel": {
+  "text": "俯瞰城市、守护城市的堡垒要塞，引申为某种势力或思想的大本营（a citadel of power）。",
+  "batch": "2026-12-19-collection"
+ },
+ "clad": {
+  "text": "clothe 的古式过去分词：被衣服或某种材料包裹、覆盖着的（leather-clad、ivy-clad）；书面。",
+  "batch": "2026-12-19-collection"
+ },
+ "clamber": {
+  "text": "手脚并用、笨拙吃力地往上爬或爬过去；比 climb 更费劲、更狼狈。",
+  "batch": "2026-12-19-collection"
+ },
+ "clandestine": {
+  "text": "偷偷进行、不能见光的（多指非法或不被允许的事），如秘密会面、地下组织；比 secret 更正式、更带隐秘色彩。",
+  "batch": "2026-12-19-collection"
+ },
+ "clemency": {
+  "text": "掌握惩罚权的人手下留情、从宽处理，正式用于赦免、减刑；比 mercy 更偏法律和官方。",
+  "batch": "2026-12-19-collection"
+ },
+ "cling": {
+  "text": "紧紧抓住、贴住不放（cling to）：身体上的紧抓，引申为死守信念、希望、权力不肯放手。",
+  "batch": "2026-12-19-collection"
+ },
+ "clingy": {
+  "text": "总要粘着别人、离不开、过度依赖的（多说人）；衣服紧紧贴着身体也叫 clingy。",
+  "batch": "2026-12-19-collection"
+ },
+ "clucking": {
+  "text": "母鸡发出的咯咯声；人咂舌发出类似声音，表示担忧、不满或同情。",
+  "batch": "2026-12-19-collection"
+ },
+ "clutch": {
+  "text": "核心是“紧紧抓在手里”：攥紧，被人抓在掌心（in the clutches of），汽车里抓住动力的离合器，关键时刻抓得住（clutch player）；一窝蛋来自另一个词源。",
+  "batch": "2026-12-19-collection"
+ },
+ "coalition": {
+  "text": "几个党派、团体为共同目标暂时联合起来，如联合政府；比 alliance 更多用于政治和临时合作。",
+  "batch": "2026-12-19-collection"
+ },
+ "cobble": {
+  "text": "原指修鞋匠的粗活，引申为用手头材料匆忙拼凑（cobble together）；名词是铺路用的鹅卵石。",
+  "batch": "2026-12-19-collection"
+ },
+ "cobble together": {
+  "text": "用手边现有的东西仓促地拼凑出一个方案、团队或作品，暗示粗糙、临时。",
+  "batch": "2026-12-19-collection"
+ },
+ "cockpit": {
+  "text": "原指斗鸡场，引申为飞机驾驶舱、赛车驾驶座，以及冲突激烈的中心地带。",
+  "batch": "2026-12-19-collection"
+ },
+ "cocoa": {
+  "text": "可可豆磨成的粉，也指用它冲的热可可饮料；巧克力（chocolate）也由可可制成。",
+  "batch": "2026-12-19-collection"
+ },
+ "codeine": {
+  "text": "从鸦片中提取的止痛、止咳药，有成瘾性，属于阿片类药物。",
+  "batch": "2026-12-19-collection"
+ },
+ "cogwheel": {
+  "text": "边缘带齿、互相咬合转动的轮子；cog 是轮齿，a cog in the machine 指大机器里的小人物。",
+  "batch": "2026-12-19-collection"
+ },
+ "collectivize": {
+  "text": "把私人的土地、农场、企业归为集体所有和经营，多指苏联式农业集体化。",
+  "batch": "2026-12-19-collection"
+ },
+ "column": {
+  "text": "核心是“竖直的一长条”：柱子，表格的纵列，报纸上的竖栏和专栏，人、车排成的纵队。",
+  "batch": "2026-12-19-collection"
+ },
+ "columnist": {
+  "text": "定期在报刊某个固定栏目写文章、发表观点的作者。",
+  "batch": "2026-12-19-collection"
+ },
+ "comic": {
+  "text": "让人发笑的（来自 comedy）：滑稽的；名词指连环画或喜剧演员；comical 多指“可笑得滑稽”。",
+  "batch": "2026-12-19-collection"
+ },
+ "comintern": {
+  "text": "共产国际（Communist International）的缩写，1919–1943 年领导各国共产党的国际组织。",
+  "batch": "2026-12-19-collection"
+ },
+ "commando": {
+  "text": "专门执行突袭、敌后任务的精锐突击队或队员。",
+  "batch": "2026-12-19-collection"
+ },
+ "commemorative": {
+  "text": "为纪念某人某事而做的（commemorative stamp、coin）；比 memorial 更多修饰纪念品。",
+  "batch": "2026-12-19-collection"
+ },
+ "commodore": {
+  "text": "海军中介于上校和少将之间的军衔（准将），也指商船队、游艇俱乐部的队长。",
+  "batch": "2026-12-19-collection"
+ },
+ "commotion": {
+  "text": "突然的骚动、混乱和吵闹，让人注意到“出事了”；比 noise 更有慌乱、人群骚动的意味。",
+  "batch": "2026-12-19-collection"
+ },
+ "complexion": {
+  "text": "脸部皮肤的颜色和状态（白皙、红润）；引申为事情的面貌、性质，如 put a different complexion on 使局面改观。",
+  "batch": "2026-12-19-collection"
+ },
+ "compound": {
+  "text": "核心是“合在一起”：化合物、复合的；问题叠加在一起就是使加重；围起来的一片房子是大院。",
+  "batch": "2026-12-19-collection"
+ },
+ "conceive": {
+  "text": "核心是“在体内孕育出”：怀孕；在脑中孕育出想法就是构想、设想（名词 concept）。",
+  "batch": "2026-12-19-collection"
+ },
+ "concise": {
+  "text": "把多余的部分都剪掉（con- 加强 + cis 切），话少而意思全；比 short 更强调“精炼不丢信息”。",
+  "batch": "2026-12-19-collection"
+ },
+ "conducive": {
+  "text": "像引导水流一样，把事情往好结果“引过去”的（conducive to）；书面，比 helpful 更指环境、条件有利于某结果。",
+  "batch": "2026-12-19-collection"
+ },
+ "confer": {
+  "text": "核心是“凑到一起”（con- 一起 + fer 带）：几个人把意见带到一起是商讨；把荣誉、权利带给某人是授予。",
+  "batch": "2026-12-19-collection"
+ },
+ "confide": {
+  "text": "带着信任（同 confident）把秘密心事讲给某人听（confide in sb）；比 tell 多了“托付信任”的意味。",
+  "batch": "2026-12-19-collection"
+ },
+ "congenial": {
+  "text": "气质相投、相处起来很舒服的（con- 同 + genial 性情）：说人是意气相投、和善，说环境是宜人合意。",
+  "batch": "2026-12-19-collection"
+ },
+ "conjectural": {
+  "text": "建立在猜测上、没有确凿证据的；比 speculative 更书面，多用于学术推断。",
+  "batch": "2026-12-19-collection"
+ },
+ "conjecture": {
+  "text": "证据不全时把线索“拼在一起”做出的推测（con- 一起 + ject 投掷）；比 guess 更正式，常指有一定依据的推断。",
+  "batch": "2026-12-19-collection"
+ },
+ "connotation": {
+  "text": "词语字面意思之外带出的联想和感情色彩，比如 slim 和 skinny 都是“瘦”，前者是夸人，后者略带贬义；字面本义叫 denotation。",
+  "batch": "2026-12-19-collection"
+ },
+ "consort": {
+  "text": "核心是“结伴同行”：名词是君主的配偶；动词指与不三不四的人结伴来往（consort with），多含贬义。",
+  "batch": "2026-12-19-collection"
+ },
+ "consummate": {
+  "text": "核心是“做到圆满、完成到底”：技艺炉火纯青、完美的；交易最终完成，婚姻的圆房也是“最后完成”。",
+  "batch": "2026-12-19-collection"
+ },
+ "contend": {
+  "text": "核心是“和阻力较劲”：跟困难较劲是应对（with），跟对手较劲是争夺（for），跟反对意见较劲就是坚持主张（that）。",
+  "batch": "2026-12-19-collection"
+ },
+ "contest": {
+  "text": "核心是“争”：大家争名次是比赛；对结果不服、要争一争就是提出异议（contest a will）；名词也指激烈的争夺。",
+  "batch": "2026-12-19-collection"
+ },
+ "contingent": {
+  "text": "核心是“碰上、挨着”：取决于某个条件、它成立才成立（contingent on）；从大队伍里分出来接触各方的一小队就是代表团、分遣队。",
+  "batch": "2026-12-19-collection"
+ },
+ "contort": {
+  "text": "用力把身体、面孔或事实拧成不自然的形状（con- 加强 + tort 扭）；比 twist 更强烈、更扭曲变形。",
+  "batch": "2026-12-19-collection"
+ },
+ "convalescing": {
+  "text": "大病或手术后正在慢慢恢复、休养身体的阶段；比 recovering 更书面，强调卧床静养的过程。",
+  "batch": "2026-12-19-collection"
+ },
+ "convene": {
+  "text": "把人召集到一起开会（con- 一起 + vene 来），或人们为开会而聚集；比 call 正式，多用于委员会、议会。",
+  "batch": "2026-12-19-collection"
+ },
+ "convent": {
+  "text": "修女们共同生活修行的女修道院；男修道院一般叫 monastery。",
+  "batch": "2026-12-19-collection"
+ },
+ "convivial": {
+  "text": "像宴席上一起吃喝（con- 共同 + vivere 生活）那样欢乐融洽、热热闹闹的；比 friendly 多了推杯换盏的气氛。",
+  "batch": "2026-12-19-collection"
+ },
+ "conviviality": {
+  "text": "一群人吃喝谈笑时的欢乐融洽、热闹友好的气氛；书面。",
+  "batch": "2026-12-19-collection"
+ },
+ "convoy": {
+  "text": "一队车或船结伴而行，常有军队护送；动词就是护送、护航。重点在“成队、受保护”。",
+  "batch": "2026-12-19-collection"
+ },
+ "convulsive": {
+  "text": "像抽搐一样一阵阵猛烈、不受控制的（convulsive sobs、laughter）；比 violent 更强调突发的痉挛感。",
+  "batch": "2026-12-19-collection"
+ },
+ "coolie": {
+  "text": "旧时对亚洲（尤其华人、印度）体力劳工的称呼，带强烈殖民与种族贬义，今天属冒犯性用语。",
+  "batch": "2026-12-19-collection"
+ },
+ "cordon": {
+  "text": "一圈拉起来的人或绳子，围住某地不让进出：警戒线；动词 cordon off 就是封锁起来。",
+  "batch": "2026-12-19-collection"
+ },
+ "corkscrew": {
+  "text": "开红酒瓶塞的螺旋钻，形容词指像它一样螺旋扭转的（a corkscrew path）。",
+  "batch": "2026-12-19-collection"
+ },
+ "corollary": {
+  "text": "从前一个事实或命题自然推出来的结果；比 result 更强调“逻辑上必然随之而来”。",
+  "batch": "2026-12-19-collection"
+ },
+ "coronation": {
+  "text": "给新君主戴上王冠（crown）的仪式，即加冕礼。",
+  "batch": "2026-12-19-collection"
+ },
+ "corps": {
+  "text": "法语“身体”：一支有组织的部队或兵种（Marine Corps），引申为从事同一工作的一群人，如记者团（press corps）。",
+  "batch": "2026-12-19-collection"
+ },
+ "cortege": {
+  "text": "一列缓慢、庄重行进的队伍，尤其是送葬队伍；也指要人的随行人员。",
+  "batch": "2026-12-19-collection"
+ },
+ "cosmopolitan": {
+  "text": "世界公民式的（cosmos 世界 + polis 城市）：城市是多元国际化的，人是见多识广、不拘于一地的。",
+  "batch": "2026-12-19-collection"
+ },
+ "cot": {
+  "text": "一种小而简单的床：英式英语指带围栏的婴儿床，美式英语指可折叠的行军床。",
+  "batch": "2026-12-19-collection"
+ },
+ "counseled": {
+  "text": "以专业或长辈的身份给出郑重建议（counsel），也指心理辅导；比 advise 更正式、更有指导意味。",
+  "batch": "2026-12-19-collection"
+ },
+ "count": {
+  "text": "核心是“一个个数、算进去”：数数；被算进去就是重要（Every vote counts）；把自己算作幸运的人是认为；罪名一项项算是一项罪名；伯爵来自另一个词源。",
+  "batch": "2026-12-19-collection"
+ },
+ "countess": {
+  "text": "伯爵（count / earl）的妻子，或本人拥有伯爵爵位的女性。",
+  "batch": "2026-12-19-collection"
+ },
+ "court martial": {
+  "text": "审判军人违纪犯罪的军事法庭，作动词指把人送上军事法庭受审。",
+  "batch": "2026-12-19-collection"
+ },
+ "courteous": {
+  "text": "像宫廷（court）里那样有教养、彬彬有礼的；比 polite 更周到、更体贴他人。",
+  "batch": "2026-12-19-collection"
+ },
+ "cramped": {
+  "text": "空间小到伸不开手脚、挤得难受的；比 small 更强调“拥挤、局促”。",
+  "batch": "2026-12-19-collection"
+ },
+ "creel": {
+  "text": "钓鱼人挂在身上、用柳条编的鱼篓，用来装钓到的鱼。",
+  "batch": "2026-12-19-collection"
+ },
+ "crest": {
+  "text": "核心是“顶上那一撮”：鸟头上的冠，山、浪的顶峰，家族徽章顶部的饰纹；动词就是到达顶点。",
+  "batch": "2026-12-19-collection"
+ },
+ "crippling": {
+  "text": "严重到让人或事物瘫痪、动弹不得的（crippling debt、strike）；本义是使人残疾，比喻用法更常见。",
+  "batch": "2026-12-19-collection"
+ },
+ "croft": {
+  "text": "苏格兰高地上租种的小块农田和农舍，种田人叫 crofter。",
+  "batch": "2026-12-19-collection"
+ },
+ "cropped": {
+  "text": "被剪短、截掉一部分的：头发剪短，图片裁切，衣服做成短款露腰。",
+  "batch": "2026-12-19-collection"
+ },
+ "crusty": {
+  "text": "有硬硬外壳的（面包外皮酥脆）；人像带着硬壳，脾气暴躁难相处，常指老头。",
+  "batch": "2026-12-19-collection"
+ },
+ "crutch": {
+  "text": "腋下支撑身体的拐杖；比喻一个人过度依赖的东西或人，带“拄着才能走”的贬义。",
+  "batch": "2026-12-19-collection"
+ },
+ "crystalline": {
+  "text": "像水晶一样有规则结构的（晶体的），或清澈透明、闪亮的（crystalline water）；书面。",
+  "batch": "2026-12-19-collection"
+ },
+ "cufflink": {
+  "text": "衬衫法式袖口上用来扣住袖口的装饰扣。",
+  "batch": "2026-12-19-collection"
+ },
+ "culminate": {
+  "text": "像爬到山顶最高点（culmen 顶峰），事情一步步发展最终达到高潮或结局（culminate in）。",
+  "batch": "2026-12-19-collection"
+ },
+ "cunning": {
+  "text": "靠心计、骗术达到目的的狡猾；比 clever 带贬义，比 sly 更强调聪明的手段。",
+  "batch": "2026-12-19-collection"
+ },
+ "curtail": {
+  "text": "像把尾巴剪短（同 curt 短），削减、缩短原来的计划、开支、权利；比 reduce 更有“被迫砍掉”的意味。",
+  "batch": "2026-12-19-collection"
+ },
+ "dainty": {
+  "text": "小巧、精致、秀气的，动作轻盈优雅；常形容女性、小物件，有时暗含娇气、挑剔。",
+  "batch": "2026-12-19-collection"
+ },
+ "dapper": {
+  "text": "男子穿着整洁、利落、讲究，看起来精神；多形容身材小巧、衣冠楚楚的男人。",
+  "batch": "2026-12-19-collection"
+ },
+ "dart": {
+  "text": "像飞镖一样又快又突然：人猛地冲过去，目光迅速一瞥（dart a glance）；名词就是飞镖。",
+  "batch": "2026-12-19-collection"
+ },
+ "debilitate": {
+  "text": "让身体或机构变得虚弱无力（debilis 虚弱）；比 weaken 更严重，多说疾病、气候、制度。",
+  "batch": "2026-12-19-collection"
+ },
+ "debonair": {
+  "text": "男子风度翩翩、举止优雅又自信从容；比 charming 更有老派绅士的潇洒。",
+  "batch": "2026-12-19-collection"
+ },
+ "debut": {
+  "text": "法语“开始”：演员、球员、产品第一次公开亮相；比 first appearance 更有“正式登场”的仪式感。",
+  "batch": "2026-12-19-collection"
+ },
+ "decadence": {
+  "text": "道德和文化在奢靡享乐中走向衰败（de- 向下 + cad 落下）；比 luxury 多了腐朽、颓废的批评。",
+  "batch": "2026-12-19-collection"
+ },
+ "decree": {
+  "text": "权威者（君主、政府、法院）不经商量直接下达的命令或判决；比 order 更正式，带强制意味。",
+  "batch": "2026-12-19-collection"
+ },
+ "deem": {
+  "text": "正式地判断、视为某种性质（be deemed necessary）；比 consider 更书面、更带官方判定色彩。",
+  "batch": "2026-12-19-collection"
+ },
+ "deference": {
+  "text": "出于尊重而让步、顺从别人的意见或地位（in deference to）；比 respect 多了“退让、听从”。",
+  "batch": "2026-12-19-collection"
+ },
+ "defiance": {
+  "text": "公开对着干、毫不畏惧地违抗权威（in defiance of）；比 disobedience 更大胆、更有挑衅姿态。",
+  "batch": "2026-12-19-collection"
+ },
+ "delicacy": {
+  "text": "核心是“精细而娇贵”：精致纤弱的东西；需要小心处理的微妙局面；难得的精致美味就是佳肴。",
+  "batch": "2026-12-19-collection"
+ },
+ "delirious": {
+  "text": "高烧或药物引起神志不清、胡言乱语；引申为高兴得忘乎所以（delirious with joy）。",
+  "batch": "2026-12-19-collection"
+ },
+ "demagogic": {
+  "text": "像煽动家那样利用民众情绪、偏见来争取支持的；重点是“煽动情绪”而非讲道理，带强烈贬义。",
+  "batch": "2026-12-19-collection"
+ },
+ "demagogue": {
+  "text": "靠迎合、煽动大众情绪和偏见来争取权力的政客（demos 民众 + agogos 领导者）。",
+  "batch": "2026-12-19-collection"
+ },
+ "demeanor": {
+  "text": "一个人外在表现出来的样子：神态、举止和态度；比 behavior 更偏整体给人的印象。",
+  "batch": "2026-12-19-collection"
+ },
+ "denunciation": {
+  "text": "公开、强烈地谴责某人某事，或向当局告发他人；比 criticism 更激烈、更公开。",
+  "batch": "2026-12-19-collection"
+ },
+ "deprave": {
+  "text": "使人在道德上变坏、堕落（多用 depraved 堕落的）；比 corrupt 更强调邪恶下流。",
+  "batch": "2026-12-19-collection"
+ },
+ "deprivation": {
+  "text": "被剥夺、缺少本该有的东西（sleep deprivation），也指缺衣少食的贫困；比 lack 更严重。",
+  "batch": "2026-12-19-collection"
+ },
+ "derelict": {
+  "text": "被抛弃不管的：建筑荒废破败；人对职责撒手不管就是玩忽职守；名词指无家可归的流浪汉。",
+  "batch": "2026-12-19-collection"
+ },
+ "dereliction": {
+  "text": "该负的责任被撒手不管（dereliction of duty 失职），也指地方被荒废弃置。",
+  "batch": "2026-12-19-collection"
+ },
+ "dervish": {
+  "text": "伊斯兰苏菲派的苦行修士，以高速旋转的舞蹈修行而闻名，引申出 like a whirling dervish 旋转不停的样子。",
+  "batch": "2026-12-19-collection"
+ },
+ "desolation": {
+  "text": "空荡荒凉、毫无生气的景象；引申为人内心被掏空般的孤寂与悲凉。",
+  "batch": "2026-12-19-collection"
+ },
+ "despair": {
+  "text": "彻底不再抱希望（de- 失去 + spes 希望）；比 sadness 更深，强调“看不到出路”。",
+  "batch": "2026-12-19-collection"
+ },
+ "destitute": {
+  "text": "穷到连最基本的生活所需都没有；比 poor 严重得多，接近一无所有。",
+  "batch": "2026-12-19-collection"
+ },
+ "detonate": {
+  "text": "使炸弹、炸药突然引爆；比 explode 更强调人为触发爆炸。",
+  "batch": "2026-12-19-collection"
+ },
+ "devise": {
+  "text": "动脑筋精心设计出办法、计划或装置；比 think of 更强调构思和设计过程。",
+  "batch": "2026-12-19-collection"
+ },
+ "dictum": {
+  "text": "权威人士说的、被奉为准则的话；比 saying 更正式，带权威意味。",
+  "batch": "2026-12-19-collection"
+ },
+ "diehard": {
+  "text": "到死都不肯放弃立场的人：贬义是顽固派，褒义或中性是铁杆粉丝（a diehard fan）。",
+  "batch": "2026-12-19-collection"
+ },
+ "dike": {
+  "text": "用土石筑起来挡水的堤坝，也指排水沟渠；荷兰的拦海大堤就是 dike。",
+  "batch": "2026-12-19-collection"
+ },
+ "directive": {
+  "text": "上级或官方下达的正式指令，要求照办；比 instruction 更正式、更有权威。",
+  "batch": "2026-12-19-collection"
+ },
+ "disarming": {
+  "text": "让人放下“武装”的：一个笑容、一种坦率让人戒心和敌意一下子消失；带褒义。",
+  "batch": "2026-12-19-collection"
+ },
+ "disband": {
+  "text": "把一个队伍、组织拆散解散（dis- 拆 + band 一伙人）；比 dissolve 更常用于团体、军队。",
+  "batch": "2026-12-19-collection"
+ },
+ "discern": {
+  "text": "费点心思才看出、分辨出不明显的东西；比 see 更强调辨别力和细致观察。",
+  "batch": "2026-12-19-collection"
+ },
+ "disciple": {
+  "text": "追随某位导师、宗教领袖并传播其学说的门徒；比 follower 更忠诚、更有师承关系。",
+  "batch": "2026-12-19-collection"
+ },
+ "disdainful": {
+  "text": "觉得对方配不上自己、居高临下地轻视；比 contemptuous 稍轻，多一分傲慢冷淡。",
+  "batch": "2026-12-19-collection"
+ },
+ "disgorge": {
+  "text": "像从喉咙里大口吐出来：大量东西猛地涌出；车辆、建筑一下子吐出大批人群。",
+  "batch": "2026-12-19-collection"
+ },
+ "disheartening": {
+  "text": "让人心里一凉、泄了气的（dis- 去掉 + heart 心劲）；比 discouraging 更强调丧失信心。",
+  "batch": "2026-12-19-collection"
+ },
+ "disheveled": {
+  "text": "头发、衣服乱糟糟、没有整理的（原义头发散乱）；比 messy 更专指人的外表。",
+  "batch": "2026-12-19-collection"
+ },
+ "disillusioned": {
+  "text": "原本美好的幻想被现实戳破，变得失望、清醒（dis- 去掉 + illusion 幻想）；比 disappointed 更深，多指对理想、人、制度。",
+  "batch": "2026-12-19-collection"
+ },
+ "dismay": {
+  "text": "突然看到坏事时又震惊又沮丧，心里一沉；比 disappointment 多了惊慌。",
+  "batch": "2026-12-19-collection"
+ },
+ "dispel": {
+  "text": "把疑虑、恐惧、谣言像驱散雾气一样赶走（dis- 散开 + pel 推）；比 remove 更有“驱散”画面。",
+  "batch": "2026-12-19-collection"
+ },
+ "displace": {
+  "text": "核心是“把东西挪离原位”：移动位置；人被迫离开家园（displaced people）；新东西挤掉旧东西就是取代。",
+  "batch": "2026-12-19-collection"
+ },
+ "disposition": {
+  "text": "核心是“天然的安排倾向”：一个人通常的性情和处事态度；倾向于做某事；正式用语中指对财产、事务的处置安排。比 temperament 更偏后天的处事态度。",
+  "batch": "2026-12-19-collection"
+ },
+ "dissension": {
+  "text": "群体内部因意见不合产生的争吵和不和；比 disagreement 更严重，常指组织内讧。",
+  "batch": "2026-12-19-collection"
+ },
+ "dissipate": {
+  "text": "像雾一样四散消失：情绪、热量渐渐消散；把钱财、精力一点点散掉就是挥霍浪费。",
+  "batch": "2026-12-19-collection"
+ },
+ "diversion": {
+  "text": "核心是“转到另一条路上”：交通改道，转移注意力的事，把心思从正事上转开的消遣。",
+  "batch": "2026-12-19-collection"
+ },
+ "doddering": {
+  "text": "因年老而颤颤巍巍、行动迟缓、有些糊涂的；略带不敬。",
+  "batch": "2026-12-19-collection"
+ },
+ "doldrums": {
+  "text": "赤道附近无风区，帆船在那儿动弹不得，引申为停滞低迷、情绪消沉（in the doldrums）。",
+  "batch": "2026-12-19-collection"
+ },
+ "dossier": {
+  "text": "法语词，关于某人或某事收集整理的一整套档案材料，常带调查、情报意味。",
+  "batch": "2026-12-19-collection"
+ },
+ "draped": {
+  "text": "布料松松地披着、垂挂下来的样子；比 cover 更强调柔软自然的垂褶。",
+  "batch": "2026-12-19-collection"
+ },
+ "dreaded": {
+  "text": "让人从心底害怕、一想到就发怵的；比 feared 更口语化，常略带夸张（the dreaded exam）。",
+  "batch": "2026-12-19-collection"
+ },
+ "dreary": {
+  "text": "又闷又单调、提不起一点兴致的，天气阴沉灰暗也可用；比 boring 多了灰暗压抑。",
+  "batch": "2026-12-19-collection"
+ },
+ "drench": {
+  "text": "让人或物被水浇个透（drenched to the skin）；比 wet 程度重得多。",
+  "batch": "2026-12-19-collection"
+ },
+ "droll": {
+  "text": "一本正经地逗笑——不是大声搞笑，而是冷冷的、带点古怪的幽默，让人会心一笑；比 funny 含蓄，偏书面。",
+  "batch": "2026-12-19-collection"
+ },
+ "drolly": {
+  "text": "带着冷幽默、一本正经地说笑的方式；比 funnily 更含蓄。",
+  "batch": "2026-12-19-collection"
+ },
+ "drowsy": {
+  "text": "眼皮发沉、想睡又没睡着的半睡状态；也指让人犯困的（a drowsy afternoon）。比 sleepy 更书面柔和。",
+  "batch": "2026-12-19-collection"
+ },
+ "dubious": {
+  "text": "核心是“两头摇摆”（dubius 犹豫）：事物让人怀疑是可疑的，人心存怀疑是半信半疑（dubious about）。",
+  "batch": "2026-12-19-collection"
+ },
+ "dugout": {
+  "text": "往地下挖出的坑：战壕里的掩体、棒球场边下沉的球员席；整根树干挖空的独木舟也叫 dugout。",
+  "batch": "2026-12-19-collection"
+ },
+ "duress": {
+  "text": "被威胁、强迫着去做（under duress），法律上可让承诺无效；比 pressure 更严重。",
+  "batch": "2026-12-19-collection"
+ },
+ "dwelling": {
+  "text": "人居住的地方，正式或文学用语；比 home 更中性客观。",
+  "batch": "2026-12-19-collection"
+ },
+ "dwindle": {
+  "text": "一点一点变少、缩小，直到所剩无几；比 decrease 更强调逐渐萎缩的过程。",
+  "batch": "2026-12-19-collection"
+ },
+ "dysentery": {
+  "text": "一种肠道感染病，症状是腹泻、便中带血和黏液。",
+  "batch": "2026-12-19-collection"
+ },
+ "earmark": {
+  "text": "原指在牲口耳朵上打记号表明归属，引申为把钱款指定专门用途；名词指识别特征。",
+  "batch": "2026-12-19-collection"
+ },
+ "earnest": {
+  "text": "发自内心地认真、诚挚，有时显得过于严肃；in earnest 是真心认真地、正式地开始。",
+  "batch": "2026-12-19-collection"
+ },
+ "earshot": {
+  "text": "声音能被听到的距离（within / out of earshot）；常用于“说话被不被听见”。",
+  "batch": "2026-12-19-collection"
+ },
+ "easement": {
+  "text": "法律上允许在别人土地上通行、铺管线等的使用权，即地役权。",
+  "batch": "2026-12-19-collection"
+ },
+ "effervescence": {
+  "text": "气泡不断从液体里冒上来；引申为人活泼欢快、热情洋溢的劲头。",
+  "batch": "2026-12-19-collection"
+ },
+ "effrontery": {
+  "text": "厚着脸皮做出放肆、冒犯的事还理直气壮；比 rudeness 更强调“无耻的胆量”。",
+  "batch": "2026-12-19-collection"
+ },
+ "egalitarian": {
+  "text": "主张人人平等、待遇和机会相同的；比 equal 更指一种理念或社会制度。",
+  "batch": "2026-12-19-collection"
+ },
+ "egotistical": {
+  "text": "总是谈论自己、觉得自己最重要；比 selfish 更强调自我吹捧和自大。",
+  "batch": "2026-12-19-collection"
+ },
+ "elope": {
+  "text": "恋人偷偷跑走去结婚，通常是因为家里反对；比 run away 专指私奔结婚。",
+  "batch": "2026-12-19-collection"
+ },
+ "elusive": {
+  "text": "像会躲闪一样抓不住：人或物难找、难抓到；概念难以理解、难以说清。",
+  "batch": "2026-12-19-collection"
+ },
+ "emaciate": {
+  "text": "因饥饿或疾病瘦到皮包骨（emaciated）；比 thin 程度重得多，带病态。",
+  "batch": "2026-12-19-collection"
+ },
+ "emancipation": {
+  "text": "从奴役、压迫或束缚中被解放出来，如解放黑奴（Emancipation Proclamation）；比 freedom 更强调摆脱束缚的过程。",
+  "batch": "2026-12-19-collection"
+ },
+ "embellish": {
+  "text": "给东西加装饰使其更美；讲故事时添油加醋、夸大细节，常带贬义。",
+  "batch": "2026-12-19-collection"
+ },
+ "embody": {
+  "text": "让抽象的品质、理念有了具体的“身体”（em- 进入 + body）：体现、代表；也指包含在内。",
+  "batch": "2026-12-19-collection"
+ },
+ "emboss": {
+  "text": "在纸、皮革、金属上压出凸起的花纹或文字，摸起来有浮雕感。",
+  "batch": "2026-12-19-collection"
+ },
+ "emulsion": {
+  "text": "两种本不相溶的液体（如油和水）混成的乳状液；墙面用的乳胶漆也叫 emulsion。",
+  "batch": "2026-12-19-collection"
+ },
+ "encumbering": {
+  "text": "像背着沉重包袱一样拖累、妨碍行动或进展；比 hinder 更强调“负担重”。",
+  "batch": "2026-12-19-collection"
+ },
+ "engram": {
+  "text": "神经科学用语，指经验在大脑中留下的记忆痕迹。",
+  "batch": "2026-12-19-collection"
+ },
+ "engrossing": {
+  "text": "让人完全沉浸其中、忘了周围的（gross 原指“大写抄录”，引申为全部占据）；比 interesting 程度更深。",
+  "batch": "2026-12-19-collection"
+ },
+ "enlist": {
+  "text": "把名字列进名单（en- 进入 + list）：报名参军；拉人进来帮忙就是争取（enlist sb's help）。",
+  "batch": "2026-12-19-collection"
+ },
+ "ensuing": {
+  "text": "紧接着随之发生的（the ensuing chaos）；比 following 更强调前因引发的后续。",
+  "batch": "2026-12-19-collection"
+ },
+ "entangle": {
+  "text": "像被网、绳子缠住难以脱身；引申为卷入纠纷、困境或复杂关系。",
+  "batch": "2026-12-19-collection"
+ },
+ "entourage": {
+  "text": "法语词，围绕在名人或要人身边的一群随从人员；比 staff 更有排场感。",
+  "batch": "2026-12-19-collection"
+ },
+ "enviable": {
+  "text": "好到让人羡慕的；比 desirable 更强调“别人想要而没有”。",
+  "batch": "2026-12-19-collection"
+ },
+ "envoy": {
+  "text": "一国派往他国执行特殊外交任务的使节；比 ambassador 更临时、更有专门使命。",
+  "batch": "2026-12-19-collection"
+ },
+ "ephemeral": {
+  "text": "只存在一天（ephemera 蜉蝣）那样短暂、转瞬即逝的；比 short-lived 更书面诗意。",
+  "batch": "2026-12-19-collection"
+ },
+ "err": {
+  "text": "走偏、犯错（To err is human 人非圣贤）；err on the side of caution 是宁可偏向稳妥那边出错。",
+  "batch": "2026-12-19-collection"
+ },
+ "euphoric": {
+  "text": "一下子极度兴奋、飘飘然的强烈幸福感；比 happy 强烈得多，有时短暂、近乎失控。",
+  "batch": "2026-12-19-collection"
+ },
+ "evade": {
+  "text": "巧妙地躲开不想面对的东西：躲避追捕、逃避责任、回避问题；比 avoid 更带狡猾意味。",
+  "batch": "2026-12-19-collection"
+ },
+ "evocative": {
+  "text": "能唤起（evoke）回忆、画面或情感的（evocative of childhood）；多形容音乐、文字、气味。",
+  "batch": "2026-12-19-collection"
+ },
+ "exacerbate": {
+  "text": "让本来就糟的情况变得更糟（ex- 加强 + acerb 苦涩）；比 worsen 更正式，多说问题、病情、矛盾。",
+  "batch": "2026-12-19-collection"
+ },
+ "exasperate": {
+  "text": "一而再再而三地惹人，直到对方忍无可忍；比 annoy 更强烈，带“受够了”的无奈。",
+  "batch": "2026-12-19-collection"
+ },
+ "exclaim": {
+  "text": "因惊讶、激动、愤怒而突然大声喊出来；比 shout 更强调情绪的迸发。",
+  "batch": "2026-12-19-collection"
+ },
+ "excursion": {
+  "text": "离开平常路线出去一趟：短途旅行、远足；引申为暂时涉足某个陌生领域。",
+  "batch": "2026-12-19-collection"
+ },
+ "exert": {
+  "text": "把力量、影响往外施加出来：施加压力、影响，运用权力；exert oneself 是使出全力。",
+  "batch": "2026-12-19-collection"
+ },
+ "exhilaration": {
+  "text": "兴奋得精神振奋、浑身是劲的快感，多来自速度、冒险或成功；比 excitement 更痛快。",
+  "batch": "2026-12-19-collection"
+ },
+ "exodus": {
+  "text": "源自《出埃及记》，指大批人同时离开某地；比 departure 规模大得多。",
+  "batch": "2026-12-19-collection"
+ },
+ "expedient": {
+  "text": "只图眼前方便有利、不顾原则的；名词是权宜之计。比 convenient 带“为了目的牺牲原则”的贬义。",
+  "batch": "2026-12-19-collection"
+ },
+ "exquisite": {
+  "text": "精挑细选出来的：做工精美绝伦；感受到了极致，无论快乐还是痛苦（exquisite pain）。",
+  "batch": "2026-12-19-collection"
+ },
+ "extravagant": {
+  "text": "超出界限的（extra- 超出 + vagari 游荡）：花钱大手大脚、奢侈挥霍；言论夸张过分。",
+  "batch": "2026-12-19-collection"
+ },
+ "extricate": {
+  "text": "把人或物从缠绕的困境里一点点解脱出来（ex- 出 + tricae 纠缠）；比 free 更强调过程费劲。",
+  "batch": "2026-12-19-collection"
+ },
+ "fabulous": {
+  "text": "来自 fable（寓言）：本义像传说中才有的，引申为好得惊人；口语里就是“棒极了”。",
+  "batch": "2026-12-19-collection"
+ },
+ "famine": {
+  "text": "大范围严重缺粮导致大量饥饿甚至死亡的饥荒；比 hunger 是灾难级的。",
+  "batch": "2026-12-19-collection"
+ },
+ "fasces": {
+  "text": "古罗马官员的权力象征：一捆木棒中插着斧头；“法西斯”（fascism）一词由此而来。",
+  "batch": "2026-12-19-collection"
+ },
+ "fasten": {
+  "text": "把东西扣紧、系牢、固定住使不松动（fasten your seatbelt）；比 tie 更泛指各种固定方式。",
+  "batch": "2026-12-19-collection"
+ },
+ "feisty": {
+  "text": "个头小却劲头足，泼辣好斗、不服输；多带欣赏意味，常形容女性、老人或小动物。",
+  "batch": "2026-12-19-collection"
+ },
+ "felt hat": {
+  "text": "用羊毛压制成的毡子做成的帽子；felt 在这里是名词“毛毡”，不是 feel 的过去式。",
+  "batch": "2026-12-19-collection"
+ },
+ "femme fatale": {
+  "text": "法语“致命的女人”：用魅力诱惑男人并让他们陷入灾难的神秘女子。",
+  "batch": "2026-12-19-collection"
+ },
+ "ferocious": {
+  "text": "像猛兽一样凶狠的（ferox 野性）：动物凶猛残暴；引申为程度极其猛烈（ferocious competition）。",
+  "batch": "2026-12-19-collection"
+ },
+ "fervent": {
+  "text": "热得像在沸腾（ferv- 沸腾）：信念、希望、支持发自内心又强烈；比 enthusiastic 更深沉虔诚，常说 fervent prayer。",
+  "batch": "2026-12-19-collection"
+ },
+ "fiasco": {
+  "text": "意大利语“瓶子”，据说源自演出砸锅：指当众出丑、彻底失败的事；比 failure 更狼狈、更有闹剧感。",
+  "batch": "2026-12-19-collection"
+ },
+ "filch": {
+  "text": "趁人不注意顺手偷走不值钱的小东西；比 steal 更轻、更口语，常带点调侃。",
+  "batch": "2026-12-19-collection"
+ },
+ "filial": {
+  "text": "子女对父母应有的（filius 儿子）：filial piety 就是孝道；书面用语。",
+  "batch": "2026-12-19-collection"
+ },
+ "flare": {
+  "text": "核心是“火苗猛地一窜”：火焰突然烧起，情绪、冲突突然爆发（flare up）；名词是发出强光的信号弹，裤腿往外张开的喇叭裤。",
+  "batch": "2026-12-19-collection"
+ },
+ "fliers": {
+  "text": "flier 的复数：散发出去“飞”到人手里的传单；或在天上飞的人，即飞行员、乘飞机的人。",
+  "batch": "2026-12-19-collection"
+ },
+ "fling": {
+  "text": "核心是“随手猛地一甩”：用力扔、抛；一段说开始就开始、说完就完的短暂恋情或放纵也叫 fling。",
+  "batch": "2026-12-19-collection"
+ },
+ "flippant": {
+  "text": "该严肃的时候却轻飘飘地开玩笑、满不在乎；比 casual 更带不尊重的意味。",
+  "batch": "2026-12-19-collection"
+ },
+ "flurry": {
+  "text": "一阵突然的旋风：小阵雪或风；引申为一阵短暂的忙乱或一连串事情（a flurry of emails）。",
+  "batch": "2026-12-19-collection"
+ },
+ "folly": {
+  "text": "明知不对还去做的愚蠢行为，常显得荒唐可笑；比 foolishness 更书面，多指大的错误决策。",
+  "batch": "2026-12-19-collection"
+ },
+ "fomenting": {
+  "text": "像给伤口热敷那样慢慢“加热”，煽动挑起骚乱、不满、叛乱；比 cause 更强调蓄意挑拨。",
+  "batch": "2026-12-19-collection"
+ },
+ "for if": {
+  "text": "不是固定词组：for 是“因为”，if 是“如果”，合起来是“因为假如……”，常见于书面或古雅文体。",
+  "batch": "2026-12-19-collection"
+ },
+ "foray": {
+  "text": "原指突然冲入敌境抢掠，引申为第一次尝试涉足某个新领域（a foray into politics）。",
+  "batch": "2026-12-19-collection"
+ },
+ "forlorn": {
+  "text": "被抛下、孤零零的凄凉样子；希望渺茫到几乎不可能（a forlorn hope）。比 lonely 更有被遗弃的悲凉。",
+  "batch": "2026-12-19-collection"
+ },
+ "formidable": {
+  "text": "强大到让人敬畏甚至害怕的（formido 恐惧）：对手可畏，任务艰巨；常带敬意。",
+  "batch": "2026-12-19-collection"
+ },
+ "forthright": {
+  "text": "直来直去、有话就说，不绕弯也不怕得罪人；比 frank 更果断，常带褒义。",
+  "batch": "2026-12-19-collection"
+ },
+ "fortitude": {
+  "text": "fort 是“强”（同 fortress）：指长期面对痛苦、不幸时不崩溃、默默扛住的坚强；courage 是敢于冲上去，fortitude 是能熬得住，偏书面。",
+  "batch": "2026-12-19-collection"
+ },
+ "foster": {
+  "text": "核心是“给予养育”：照顾别人家的孩子是寄养；精心培养感情、能力、合作就是促进。比 promote 更有“悉心培育”的感觉。",
+  "batch": "2026-12-19-collection"
+ },
+ "foulard": {
+  "text": "一种轻薄柔软的丝绸或棉布，常用来做领带、围巾，也指这种丝巾本身。",
+  "batch": "2026-12-19-collection"
+ },
+ "fraternity": {
+  "text": "兄弟般的关系（frater 兄弟）：兄弟情谊；同一行业的人；美国大学里的男生联谊会（兄弟会）。",
+  "batch": "2026-12-19-collection"
+ },
+ "frenzy": {
+  "text": "一阵失控的疯狂状态：人激动狂乱（in a frenzy），一群人疯狂地忙乱（a feeding frenzy）；比 excitement 更狂野。",
+  "batch": "2026-12-19-collection"
+ },
+ "frivolous": {
+  "text": "轻飘飘、没分量的：人不严肃、贪玩轻浮；事情琐碎无聊，不值得认真对待（a frivolous lawsuit）。",
+  "batch": "2026-12-19-collection"
+ },
+ "frolic": {
+  "text": "像小孩、小动物那样欢蹦乱跳地玩耍嬉闹；比 play 更有活泼欢快的画面。",
+  "batch": "2026-12-19-collection"
+ },
+ "furor": {
+  "text": "一大群人突然激动起来：轰动、群情激愤，常围绕某个争议事件；比 uproar 更偏公众舆论。",
+  "batch": "2026-12-19-collection"
+ },
+ "fuselage": {
+  "text": "飞机的主体机身，即装乘客和货物的长筒部分，不包括机翼和尾翼。",
+  "batch": "2026-12-19-collection"
+ },
+ "fuzzy": {
+  "text": "像绒毛一样：表面毛茸茸的；边缘不清晰，图像、记忆、概念模糊不清。",
+  "batch": "2026-12-19-collection"
+ },
+ "gait": {
+  "text": "一个人走路的样子和节奏，如步态蹒跚、步伐轻快；比 walk 更强调走路的特征。",
+  "batch": "2026-12-19-collection"
+ },
+ "garment": {
+  "text": "一件衣服，较正式或商业用语（the garment industry 服装业）；比 clothes 更正式。",
+  "batch": "2026-12-19-collection"
+ },
+ "garrulous": {
+  "text": "喋喋不休，尤其爱说些琐碎无关的话；比 talkative 更带贬义，让人厌烦。",
+  "batch": "2026-12-19-collection"
+ },
+ "gauze": {
+  "text": "一种稀疏透气的薄纱，医用的纱布也是它。",
+  "batch": "2026-12-19-collection"
+ },
+ "genial": {
+  "text": "和蔼亲切、让人觉得温暖舒服的；比 friendly 多了一份暖意和开朗。",
+  "batch": "2026-12-19-collection"
+ },
+ "genteel": {
+  "text": "努力显得有教养、文雅的；常带讽刺，指故作高雅、装体面（genteel poverty 穷而装体面）。",
+  "batch": "2026-12-19-collection"
+ },
+ "glamorous": {
+  "text": "光鲜亮丽、带着令人向往的魅力和奢华感，如明星、时尚圈；比 attractive 更有“耀眼光环”。",
+  "batch": "2026-12-19-collection"
+ },
+ "glare": {
+  "text": "核心是“刺眼的强光”：阳光、灯光刺目；用愤怒的目光像强光一样瞪人就是怒视（glare at）。",
+  "batch": "2026-12-19-collection"
+ },
+ "glint": {
+  "text": "一下小而尖的闪光，如金属、眼睛反光；眼里一闪而过的神色（a glint of mischief）也叫 glint。",
+  "batch": "2026-12-19-collection"
+ },
+ "glittering": {
+  "text": "闪烁着很多小亮点的；引申为辉煌耀眼、众星云集的（a glittering career、ceremony）。",
+  "batch": "2026-12-19-collection"
+ },
+ "gondola": {
+  "text": "威尼斯运河上两头尖翘的平底小船；也指缆车、热气球下吊挂的舱。",
+  "batch": "2026-12-19-collection"
+ },
+ "goo": {
+  "text": "口语，黏糊糊、软塌塌的东西；也指甜腻煽情的话。",
+  "batch": "2026-12-19-collection"
+ },
+ "gown": {
+  "text": "长而垂地的衣服：女子晚礼服、毕业学位袍、法官袍，医院里病人穿的长罩衫。",
+  "batch": "2026-12-19-collection"
+ },
+ "grace": {
+  "text": "核心是“天赐的美好与宽容”：举止优雅，待人有风度、体面；上帝的恩典，宽限期；饭前感恩祷告；某人光临让场合增光。",
+  "batch": "2026-12-19-collection"
+ },
+ "granary": {
+  "text": "储存粮食的仓库；也比喻盛产粮食的地区（粮仓）。",
+  "batch": "2026-12-19-collection"
+ },
+ "grandiloquent": {
+  "text": "说话用词宏大、浮夸，听起来很了不起其实空洞（grand 宏大 + loqu 说）；比 pompous 更专指言辞。",
+  "batch": "2026-12-19-collection"
+ },
+ "gratifying": {
+  "text": "让人心满意足、觉得付出没白费的（努力得到回报）；比 pleasing 更有成就感。",
+  "batch": "2026-12-19-collection"
+ },
+ "gratis": {
+  "text": "拉丁语，免费地、不要钱；比 free 更正式、略带书面味。",
+  "batch": "2026-12-19-collection"
+ },
+ "gravitate": {
+  "text": "来自 gravity（引力）：像被无形的力量牵着，自然而然地向某人、某处或某种选择靠拢；比 move toward 多了“本能地被吸过去”的味道。",
+  "batch": "2026-12-19-collection"
+ },
+ "graze": {
+  "text": "两个画面：牛羊在草地上一路低头吃草；或者轻轻擦过表面，擦破皮（a grazed knee）。",
+  "batch": "2026-12-19-collection"
+ },
+ "gregarious": {
+  "text": "像羊群一样喜欢扎堆（greg 群）：人爱交际、合群，动物是群居的；比 sociable 更强调天性喜欢人群。",
+  "batch": "2026-12-19-collection"
+ },
+ "grim": {
+  "text": "面色铁青、毫无笑意：表情严肃阴沉，形势严峻令人担忧；比 serious 更沉重。",
+  "batch": "2026-12-19-collection"
+ },
+ "grippe": {
+  "text": "流感的旧称（法语“抓住”），现多用 flu。",
+  "batch": "2026-12-19-collection"
+ },
+ "grotesque": {
+  "text": "奇形怪状到让人既想笑又厌恶的；比 strange 更带丑陋、扭曲、荒诞的感觉。",
+  "batch": "2026-12-19-collection"
+ },
+ "grove": {
+  "text": "一小片树林，常指整齐种植的果树林（an olive grove）；比 forest 小得多。",
+  "batch": "2026-12-19-collection"
+ },
+ "grueling": {
+  "text": "累得让人精疲力尽、要长时间硬撑的（a grueling marathon）；比 tiring 程度深得多。",
+  "batch": "2026-12-19-collection"
+ },
+ "guerrilla": {
+  "text": "西班牙语“小战争”：不正面作战、靠突袭和机动的游击战或游击队员；也比喻低成本的非常规手段（guerrilla marketing）。",
+  "batch": "2026-12-19-collection"
+ },
+ "gulf": {
+  "text": "一大片深入陆地的海湾；比喻两方之间又深又宽、难以跨越的鸿沟（a gulf between rich and poor）。",
+  "batch": "2026-12-19-collection"
+ },
+ "gullible": {
+  "text": "好骗、别人说什么就信什么的（gull 原指傻鸟）；比 naive 更强调容易上当。",
+  "batch": "2026-12-19-collection"
+ },
+ "gully": {
+  "text": "雨水长期冲刷出来的深沟、小山谷。",
+  "batch": "2026-12-19-collection"
+ },
+ "gunk": {
+  "text": "口语，黏糊糊、油腻的脏东西，如管道、机器里的污垢。",
+  "batch": "2026-12-19-collection"
+ },
+ "gymnasium": {
+  "text": "体育馆、健身房，口语常缩写为 gym；源自古希腊锻炼的场所。",
+  "batch": "2026-12-19-collection"
+ },
+ "hacienda": {
+  "text": "西班牙语，拉丁美洲或西班牙的大庄园、庄园主宅。",
+  "batch": "2026-12-19-collection"
+ },
+ "haggard": {
+  "text": "因疲劳、焦虑、疾病而面容憔悴、眼窝深陷的；比 tired 更显得枯槁。",
+  "batch": "2026-12-19-collection"
+ },
+ "hail": {
+  "text": "几个来源：天上砸下来的冰雹，引申为一连串砸来的东西；另一个来源是“招呼”：招手叫车，热烈称颂（hail as），来自某地（hail from）。",
+  "batch": "2026-12-19-collection"
+ },
+ "hamper": {
+  "text": "像被缠住手脚一样妨碍进展、行动；名词是装野餐或脏衣服的带盖大篮子。",
+  "batch": "2026-12-19-collection"
+ },
+ "harmonica": {
+  "text": "放在嘴边吹吸发声的小型乐器，即口琴。",
+  "batch": "2026-12-19-collection"
+ },
+ "harrowing": {
+  "text": "像用耙子（harrow）一遍遍刮过心头，经历或故事让人痛苦、揪心；比 distressing 更强烈。",
+  "batch": "2026-12-19-collection"
+ },
+ "hasty": {
+  "text": "太快了、没来得及好好想：匆忙的，草率的（a hasty decision）；比 quick 带“欠考虑”的批评。",
+  "batch": "2026-12-19-collection"
+ },
+ "havoc": {
+  "text": "大规模的破坏与混乱（wreak havoc 造成浩劫），也可轻松地说孩子把房间搞得一团糟。",
+  "batch": "2026-12-19-collection"
+ },
+ "hayseed": {
+  "text": "美式口语，嘲笑乡下来的土包子、乡巴佬；带贬义。",
+  "batch": "2026-12-19-collection"
+ },
+ "haze": {
+  "text": "空气里一层朦胧的薄雾或烟霾；引申为头脑迷迷糊糊；美式校园里指捉弄、欺凌新生的入会仪式。",
+  "batch": "2026-12-19-collection"
+ },
+ "headscarf": {
+  "text": "包在头上的头巾，常见于宗教或防寒、时尚用途。",
+  "batch": "2026-12-19-collection"
+ },
+ "heady": {
+  "text": "让人一下子“上头”的：酒劲大，气氛、成功让人兴奋陶醉、有点飘飘然。",
+  "batch": "2026-12-19-collection"
+ },
+ "heap": {
+  "text": "乱糟糟堆起来的一大堆；口语 heaps of 就是很多；动词指堆积，或大量地给予（heap praise on）。比 pile 更杂乱。",
+  "batch": "2026-12-19-collection"
+ },
+ "hedgerow": {
+  "text": "英国乡间田地边由灌木和小树组成的一排树篱，常有野生动植物栖息。",
+  "batch": "2026-12-19-collection"
+ },
+ "heed": {
+  "text": "认真听进去并照着做（heed the warning）；比 notice 更强调听从。",
+  "batch": "2026-12-19-collection"
+ },
+ "helter-skelter": {
+  "text": "慌慌张张、乱七八糟、横冲直撞的；英国游乐场里的螺旋滑梯也叫 helter-skelter。",
+  "batch": "2026-12-19-collection"
+ },
+ "henceforth": {
+  "text": "从现在起、今后（正式用语），常见于法律、公告、宣言。",
+  "batch": "2026-12-19-collection"
+ },
+ "heroine": {
+  "text": "小说、电影里的女主角，或现实中值得敬佩的女英雄；别和 heroin（海洛因）混淆。",
+  "batch": "2026-12-19-collection"
+ },
+ "herring": {
+  "text": "一种小型海鱼，常腌制或熏制；a red herring 是转移注意力的幌子。",
+  "batch": "2026-12-19-collection"
+ },
+ "high-handed": {
+  "text": "居高临下、不征求意见就擅自做决定的专横霸道；比 bossy 更正式，多说官员、机构。",
+  "batch": "2026-12-19-collection"
+ },
+ "hilt": {
+  "text": "刀剑的柄；to the hilt 是“一直插到剑柄”，引申为完全、彻底地。",
+  "batch": "2026-12-19-collection"
+ },
+ "hinge": {
+  "text": "门上的合页：门围绕它转动，所以事情“围绕它转”就是取决于（hinge on），名词也指关键、转折点。",
+  "batch": "2026-12-19-collection"
+ },
+ "hitch": {
+  "text": "核心是“挂上、钩住”：把马、拖车挂上；伸手拦车搭便车；事情被卡住一下就是小故障（without a hitch）；get hitched 是口语结婚。",
+  "batch": "2026-12-19-collection"
+ },
+ "hobble": {
+  "text": "一瘸一拐、步履艰难地走；也指把马腿绑住防止走远，引申为束缚、妨碍发展。",
+  "batch": "2026-12-19-collection"
+ },
+ "horde": {
+  "text": "原指游牧部落大军，引申为一大群乱哄哄涌来的人或动物（hordes of tourists）；比 crowd 更有压倒性。",
+  "batch": "2026-12-19-collection"
+ },
+ "hothouse": {
+  "text": "种植物用的温室；引申为压力大、竞争激烈、让人被“催熟”的环境。",
+  "batch": "2026-12-19-collection"
+ },
+ "hound": {
+  "text": "猎犬穷追不舍，引申为不断纠缠、追逼某人（be hounded by the press）；比 chase 更有骚扰意味。",
+  "batch": "2026-12-19-collection"
+ },
+ "hulk": {
+  "text": "又大又笨重的东西或人；也指废弃船只的空船体。",
+  "batch": "2026-12-19-collection"
+ },
+ "hull": {
+  "text": "核心是“外面的壳”：船体是船的外壳；种子、果实的外壳也叫 hull。",
+  "batch": "2026-12-19-collection"
+ },
+ "hunch": {
+  "text": "一种说不清依据的直觉预感（I have a hunch）；动词是弓着背、缩着肩。",
+  "batch": "2026-12-19-collection"
+ },
+ "hurl": {
+  "text": "用全身力气猛地扔出去；引申为把辱骂、指责狠狠甩向别人（hurl insults）。比 throw 猛烈得多。",
+  "batch": "2026-12-19-collection"
+ },
+ "hyperbolic": {
+  "text": "夸张到远超事实的（hyper- 超过）；修辞上的“夸张”叫 hyperbole。",
+  "batch": "2026-12-19-collection"
+ },
+ "hysteria": {
+  "text": "情绪完全失控的激动状态：大哭、大笑或惊恐；也指一群人蔓延开的狂热恐慌（mass hysteria）。",
+  "batch": "2026-12-19-collection"
+ },
+ "hysterical": {
+  "text": "情绪失控到大哭大叫的；口语里也指好笑到让人笑得停不下来。",
+  "batch": "2026-12-19-collection"
+ },
+ "illicit": {
+  "text": "违反法律或道德规范、偷偷摸摸的（illicit drugs、affair）；比 illegal 更强调“不见光”。",
+  "batch": "2026-12-19-collection"
+ },
+ "imitative": {
+  "text": "只会模仿别人、缺乏原创性的（常带贬义）；也指模仿声音的（imitative words 拟声词）。",
+  "batch": "2026-12-19-collection"
+ },
+ "immense": {
+  "text": "大到无法衡量的（im- 不 + mensus 测量）；比 huge 更书面，常说抽象的东西（immense pressure）。",
+  "batch": "2026-12-19-collection"
+ },
+ "impart": {
+  "text": "把自己的一部分“分给”别人：传授知识、透露信息；给事物带来某种品质或味道。",
+  "batch": "2026-12-19-collection"
+ },
+ "impeachable": {
+  "text": "可以被弹劾的（官员违法），也指可以被质疑的；反义词 unimpeachable 是无可指摘的。",
+  "batch": "2026-12-19-collection"
+ },
+ "imperative": {
+  "text": "核心是“命令”：语法上的祈使语气，命令式的口吻；事情紧迫得像命令一样非做不可（it is imperative that）。",
+  "batch": "2026-12-19-collection"
+ },
+ "impermanence": {
+  "text": "一切都不能长久不变的状态，佛教里的“无常”也译作 impermanence。",
+  "batch": "2026-12-19-collection"
+ },
+ "impose": {
+  "text": "核心是“压到别人身上”：强制实施规定、税、负担；把意愿强加于人；麻烦别人就是 impose on sb。",
+  "batch": "2026-12-19-collection"
+ },
+ "impregnable": {
+  "text": "坚固到无法攻破的（in- 不 + prendre 拿下）：堡垒坚不可摧；地位、论点牢不可破。",
+  "batch": "2026-12-19-collection"
+ },
+ "improbability": {
+  "text": "不太可能、难以置信的程度或事情。",
+  "batch": "2026-12-19-collection"
+ },
+ "improbable": {
+  "text": "不大可能发生、让人难以相信的；比 unlikely 更书面，有时带“出人意料”。",
+  "batch": "2026-12-19-collection"
+ },
+ "in lieu": {
+  "text": "法语“在……的位置”：in lieu of 就是代替某物；比 instead of 正式，多用于合同、补偿。",
+  "batch": "2026-12-19-collection"
+ },
+ "in sympathy with": {
+  "text": "心意与某人某事相通：赞同、支持（罢工中支持他人叫 in sympathy），也表示同情。",
+  "batch": "2026-12-19-collection"
+ },
+ "inauspicious": {
+  "text": "不是好兆头、开头就不顺的（auspicious 吉利的）；书面。",
+  "batch": "2026-12-19-collection"
+ },
+ "incarcerate": {
+  "text": "把人关进监狱（carcer 监狱）；比 imprison 更正式，常见于法律、新闻。",
+  "batch": "2026-12-19-collection"
+ },
+ "incite": {
+  "text": "鼓动、刺激别人去做暴力或违法的事；比 encourage 带贬义，多用于暴力、骚乱。",
+  "batch": "2026-12-19-collection"
+ },
+ "incongruous": {
+  "text": "和周围格格不入、放在一起显得别扭奇怪的；比 inappropriate 更强调“不搭”。",
+  "batch": "2026-12-19-collection"
+ },
+ "indignant": {
+  "text": "因不公平或被冒犯而愤愤不平；比 angry 更有“理直气壮的不满”。",
+  "batch": "2026-12-19-collection"
+ },
+ "induce": {
+  "text": "核心是“引着它发生”：引起睡意、病症；劝诱某人去做；医学上用药物引发分娩就是催产。",
+  "batch": "2026-12-19-collection"
+ },
+ "inertia": {
+  "text": "物体保持原状的惯性；引申为人或组织不愿改变、懒得动的惰性。",
+  "batch": "2026-12-19-collection"
+ },
+ "inexplicable": {
+  "text": "怎么也解释不通、找不到原因的；比 mysterious 更强调“没有道理可讲”。",
+  "batch": "2026-12-19-collection"
+ },
+ "inflict": {
+  "text": "把伤害、痛苦、惩罚“打”在某人身上（inflict sth on sb）；主语是施害者，比 cause 更强调施加。",
+  "batch": "2026-12-19-collection"
+ },
+ "influx": {
+  "text": "大量的人、资金、物品像水流一样涌进来（an influx of refugees）；比 arrival 规模大。",
+  "batch": "2026-12-19-collection"
+ },
+ "infuse": {
+  "text": "核心是“倒进去、浸进去”：把茶叶泡在水里出味；把热情、活力注入人或事（infuse sb with）。",
+  "batch": "2026-12-19-collection"
+ },
+ "ingenuity": {
+  "text": "善于想出巧妙、新颖办法解决问题的聪明才智（同 ingenious）；比 creativity 更偏实用巧思。",
+  "batch": "2026-12-19-collection"
+ },
+ "insatiable": {
+  "text": "怎么也填不满的（in- 不 + sate 饱）：欲望、好奇心、胃口贪得无厌；比 greedy 更强调“永不满足”。",
+  "batch": "2026-12-19-collection"
+ },
+ "insouciance": {
+  "text": "法语词，对本该操心的事轻松自在、满不在乎的样子；比 carelessness 更优雅潇洒。",
+  "batch": "2026-12-19-collection"
+ },
+ "instigate": {
+  "text": "主动挑起、发动某事：煽动坏事（instigate violence），也可中性地指发起调查、改革。",
+  "batch": "2026-12-19-collection"
+ },
+ "insurgent": {
+  "text": "起来反抗政府或占领者的武装分子；比 rebel 更多用于现代冲突的新闻报道。",
+  "batch": "2026-12-19-collection"
+ },
+ "intensification": {
+  "text": "强度、程度不断加强、加剧的过程（冲突、竞争、努力）。",
+  "batch": "2026-12-19-collection"
+ },
+ "intercede": {
+  "text": "站到两方中间替人说情（inter- 中间 + cede 走）；比 mediate 更偏为弱者求情。",
+  "batch": "2026-12-19-collection"
+ },
+ "interment": {
+  "text": "把遗体放进坟墓的安葬（in- 进入 + terra 土地）；别和 internment（拘禁）混淆。",
+  "batch": "2026-12-19-collection"
+ },
+ "intermittent": {
+  "text": "断断续续、时有时无的（雨、疼痛、信号）；比 occasional 更强调中间有停顿。",
+  "batch": "2026-12-19-collection"
+ },
+ "internment": {
+  "text": "战时或紧急状态下未经审判把人拘押关起来（如敌侨），多含非正义色彩。",
+  "batch": "2026-12-19-collection"
+ },
+ "intoxicated": {
+  "text": "被酒精或药物“毒”得醉了；引申为被成功、爱情、权力冲昏头脑（intoxicated by）。",
+  "batch": "2026-12-19-collection"
+ },
+ "inundate": {
+  "text": "像洪水一样淹没：本义是淹没土地；比喻信件、请求多到应接不暇（be inundated with）。",
+  "batch": "2026-12-19-collection"
+ },
+ "jagged": {
+  "text": "边缘一凹一凸、像锯齿那样尖利不齐的（jagged rocks）；比 rough 更有锋利感。",
+  "batch": "2026-12-19-collection"
+ },
+ "jaundiced": {
+  "text": "本义是得黄疸病、皮肤发黄；引申为看什么都带着偏见和怀疑，愤世嫉俗（a jaundiced view）。",
+  "batch": "2026-12-19-collection"
+ },
+ "jaunt": {
+  "text": "轻松愉快的短途出游，玩一趟就回来；比 trip 更随意。",
+  "batch": "2026-12-19-collection"
+ },
+ "jeering": {
+  "text": "一群人冲着某人起哄、大声嘲笑；比 laughing at 更粗鲁、更有敌意。",
+  "batch": "2026-12-19-collection"
+ },
+ "jibe": {
+  "text": "一句带刺的嘲讽话；美式口语里 jibe with 意思完全不同，是“与……一致”。",
+  "batch": "2026-12-19-collection"
+ },
+ "jittery": {
+  "text": "紧张得坐立不安、一点小事就一惊一乍；比 nervous 更有发抖、不稳的感觉。",
+  "batch": "2026-12-19-collection"
+ },
+ "jockey": {
+  "text": "赛马骑手在场上挤来挤去抢位置，引申为为争夺有利地位而钩心斗角（jockey for position）。",
+  "batch": "2026-12-19-collection"
+ },
+ "jolt": {
+  "text": "突然猛地一震、一晃：车子颠簸；坏消息带来的震惊冲击（a jolt of reality）。",
+  "batch": "2026-12-19-collection"
+ },
+ "jovial": {
+  "text": "乐呵呵、开朗友好的，多形容人的性格和笑容；比 cheerful 更有豪爽温暖的感觉。",
+  "batch": "2026-12-19-collection"
+ },
+ "jubilant": {
+  "text": "因为胜利或成功而欢欣鼓舞、喜形于色；比 happy 更强烈，常是一群人庆祝。",
+  "batch": "2026-12-19-collection"
+ },
+ "juxtaposition": {
+  "text": "把两样东西并排放在一起，好让它们的反差或联系显出来；常用于艺术、写作手法。",
+  "batch": "2026-12-19-collection"
+ },
+ "knack": {
+  "text": "做某事的天生本领或窍门（a knack for languages）；比 skill 更强调天分和巧劲。",
+  "batch": "2026-12-19-collection"
+ },
+ "lacerated": {
+  "text": "皮肤被尖锐物划破撕裂、伤口参差不齐的；比 cut 更严重、更狰狞。",
+  "batch": "2026-12-19-collection"
+ },
+ "laconic": {
+  "text": "话很少、用最少的字表达（源自寡言的斯巴达人 Laconia）；比 concise 更指一个人说话风格。",
+  "batch": "2026-12-19-collection"
+ },
+ "laden": {
+  "text": "被重重装满的（laden with fruit）；也可指被某种情绪充满（laden with guilt），书面。",
+  "batch": "2026-12-19-collection"
+ },
+ "lance": {
+  "text": "中世纪骑士的长矛；动词是用尖刀刺破、切开（脓肿）。",
+  "batch": "2026-12-19-collection"
+ },
+ "lanky": {
+  "text": "又高又瘦、手脚细长显得有点笨拙的；比 tall and thin 更有“细竹竿”的画面。",
+  "batch": "2026-12-19-collection"
+ },
+ "lark": {
+  "text": "一种清晨鸣叫的云雀；另一个意思是闹着玩、找乐子（for a lark）。",
+  "batch": "2026-12-19-collection"
+ },
+ "lasso": {
+  "text": "牛仔套牲口用的、一端打活结的长绳套，动词就是用套索套住。",
+  "batch": "2026-12-19-collection"
+ },
+ "lavish": {
+  "text": "核心是“大手大脚地给”：宴会、装修铺张奢华；大方地把赞美、钱财倾注给别人（lavish sth on sb）。",
+  "batch": "2026-12-19-collection"
+ },
+ "liaison": {
+  "text": "核心是“把两边连起来”：联络、联络人；两个人之间秘密的私情也叫 liaison。",
+  "batch": "2026-12-19-collection"
+ },
+ "lie": {
+  "text": "两个不同的词：一个是“平放、躺着”，引申为位于某处、问题在于（lie in）；另一个是“说谎、谎言”。注意两者过去式不同。",
+  "batch": "2026-12-19-collection"
+ },
+ "lily": {
+  "text": "百合花，常象征纯洁；lily-white 是纯白无瑕。",
+  "batch": "2026-12-19-collection"
+ },
+ "lithe": {
+  "text": "身体柔软灵活、动作轻盈优美的，多形容舞者、运动员或动物；比 flexible 更有美感。",
+  "batch": "2026-12-19-collection"
+ },
+ "loath": {
+  "text": "心里不愿意去做（loath to do）；书面，比 unwilling 更强调抵触。别和动词 loathe（厌恶）混淆。",
+  "batch": "2026-12-19-collection"
+ },
+ "lob": {
+  "text": "把球高高地抛出去，弧线慢慢落下；网球、足球里的吊球就是 lob。",
+  "batch": "2026-12-19-collection"
+ },
+ "lucrative": {
+  "text": "能赚很多钱的（lucre 钱财）；比 profitable 更强调利润丰厚。",
+  "batch": "2026-12-19-collection"
+ },
+ "lull": {
+  "text": "核心是“让一切静下来”：风暴、战斗中的暂时平静；哄孩子入睡；让人放松警惕（lull sb into a false sense of security）。",
+  "batch": "2026-12-19-collection"
+ },
+ "lumber": {
+  "text": "笨重地拖着步子走；美式里的木材；英式 be lumbered with 是被迫接手麻烦事。",
+  "batch": "2026-12-19-collection"
+ },
+ "lump": {
+  "text": "核心是“一坨、一团”：一块东西，身上的肿块；把不同的东西捏成一团就是混为一谈（lump together）；一次性的一整笔叫 lump sum。",
+  "batch": "2026-12-19-collection"
+ },
+ "lurch": {
+  "text": "突然向一侧猛地一歪、摇摇晃晃；leave sb in the lurch 是在别人困难时甩手不管。",
+  "batch": "2026-12-19-collection"
+ },
+ "macabre": {
+  "text": "和死亡、尸体有关又让人毛骨悚然的（macabre humor）；比 horrible 更带阴森诡异的死亡气息。",
+  "batch": "2026-12-19-collection"
+ },
+ "macho": {
+  "text": "西班牙语“男性”：刻意表现强硬、好斗、不示弱的大男子气概；比 manly 带贬义，暗示逞强做作。",
+  "batch": "2026-12-19-collection"
+ },
+ "magnate": {
+  "text": "靠某个行业积累起巨大财富和权势的大亨（magnus 大），如 a shipping magnate 航运巨头；比 tycoon 更正式。",
+  "batch": "2026-12-19-collection"
+ },
+ "maimed": {
+  "text": "身体受到永久性严重伤害、肢体残缺的；比 injured 严重得多，强调致残。",
+  "batch": "2026-12-19-collection"
+ },
+ "mammoth": {
+  "text": "远古长毛巨象猛犸，引申为规模庞大到惊人的（a mammoth task）；比 huge 更有“庞然大物”的画面。",
+  "batch": "2026-12-19-collection"
+ },
+ "mandate": {
+  "text": "核心是“交到手上的授权”（man 手 + dare 给）：上级或选民授予的权力与使命；动词是用权威强制规定（mandate masks）。",
+  "batch": "2026-12-19-collection"
+ },
+ "manifest": {
+  "text": "核心是“明明白白摆在眼前”（像被手抓住一样清楚）：形容词是明显的；动词是显现出来；名词是一目了然列出货物、乘客的清单。",
+  "batch": "2026-12-19-collection"
+ },
+ "mannequin": {
+  "text": "商店橱窗里用来展示衣服的人体模特，也指服装设计用的人台。",
+  "batch": "2026-12-19-collection"
+ },
+ "manor": {
+  "text": "中世纪领主的庄园及其大宅，引申为气派的乡间宅第；lord of the manor 指庄园主。",
+  "batch": "2026-12-19-collection"
+ },
+ "manuscript": {
+  "text": "用手写的稿子（manu 手 + script 写），泛指作者交出版前的原稿、手稿。",
+  "batch": "2026-12-19-collection"
+ },
+ "martyrs": {
+  "text": "为信仰或理想而受迫害、献出生命的人；口语也讽刺爱摆出受苦受难样子的人（play the martyr）。",
+  "batch": "2026-12-19-collection"
+ },
+ "masonry": {
+  "text": "用砖块、石块和砂浆砌成的结构，也指砌石的手艺（mason 石匠）。",
+  "batch": "2026-12-19-collection"
+ },
+ "matricide": {
+  "text": "杀害自己母亲的罪行或凶手（matri- 母亲 + -cide 杀）；杀父是 patricide。",
+  "batch": "2026-12-19-collection"
+ },
+ "meager": {
+  "text": "少得可怜、不够用的（a meager salary）；比 small 更强调“寒酸、不足”。",
+  "batch": "2026-12-19-collection"
+ },
+ "meddle": {
+  "text": "插手不关自己的事，越帮越乱（meddle in）；比 interfere 更带惹人厌的意味。",
+  "batch": "2026-12-19-collection"
+ },
+ "mediocrity": {
+  "text": "不好也不坏、平平庸庸的状态，也指才能平庸的人；比 averageness 带明显贬义。",
+  "batch": "2026-12-19-collection"
+ },
+ "mercurial": {
+  "text": "像水银（mercury）一样流动不定，情绪、性情说变就变；比 moody 更有“快速、难以捉摸”的感觉。",
+  "batch": "2026-12-19-collection"
+ },
+ "meritorious": {
+  "text": "有功劳、值得表彰的（merit 功绩），多用于正式嘉奖（meritorious service）。",
+  "batch": "2026-12-19-collection"
+ },
+ "merry": {
+  "text": "欢欢喜喜、热闹快活的，多带节日气氛（Merry Christmas）；口语还指喝得微醺。",
+  "batch": "2026-12-19-collection"
+ },
+ "methodical": {
+  "text": "做事讲方法、一步一步按顺序来的；比 careful 更强调有系统、有条理。",
+  "batch": "2026-12-19-collection"
+ },
+ "meticulous": {
+  "text": "小心到连最细微处都不放过的（metus 害怕，怕出错）；比 careful 程度更深。",
+  "batch": "2026-12-19-collection"
+ },
+ "militia": {
+  "text": "平民组成、非职业的武装力量，紧急时才动员；也指民间私自组织的武装。",
+  "batch": "2026-12-19-collection"
+ },
+ "miniature": {
+  "text": "按比例缩得很小的复制品：缩微模型、微型画；形容词就是微型的、小型的。比 small 更强调“缩小版”。",
+  "batch": "2026-12-19-collection"
+ },
+ "ministration": {
+  "text": "对病人、需要的人细心的照料和帮助（多用复数），带关怀和服侍的意味，书面。",
+  "batch": "2026-12-19-collection"
+ },
+ "mischief": {
+  "text": "小打小闹、惹点小麻烦的淘气恶作剧；旧用法也指伤害、损害。",
+  "batch": "2026-12-19-collection"
+ },
+ "mischievous": {
+  "text": "爱搞小恶作剧、调皮捣蛋的（a mischievous grin）；有时也指存心制造麻烦、有害的。",
+  "batch": "2026-12-19-collection"
+ },
+ "mishap": {
+  "text": "不太严重的小意外、小倒霉事（without mishap 一路顺利）；比 accident 轻。",
+  "batch": "2026-12-19-collection"
+ },
+ "modest": {
+  "text": "核心是“守分寸、不过度”：对自己的成就不张扬是谦虚；数量规模不大是适度；衣着不暴露是端庄。",
+  "batch": "2026-12-19-collection"
+ },
+ "moldy": {
+  "text": "长了霉、发霉的（mold 霉菌），也引申为陈旧过时的。",
+  "batch": "2026-12-19-collection"
+ },
+ "monastery": {
+  "text": "僧侣、修士集体居住修行的地方；佛教寺院也可叫 monastery。",
+  "batch": "2026-12-19-collection"
+ },
+ "monocle": {
+  "text": "只戴在一只眼睛上的单片眼镜，常与老派绅士、贵族形象联系在一起。",
+  "batch": "2026-12-19-collection"
+ },
+ "morbid": {
+  "text": "对死亡、疾病等阴暗东西有不正常的兴趣（morbid curiosity）；医学上指病态的。比 gloomy 更“病态”。",
+  "batch": "2026-12-19-collection"
+ },
+ "mortar": {
+  "text": "几个用途：砌砖用的砂浆；捣药的研钵（mortar and pestle）；形似研钵、高角度发射炮弹的迫击炮。",
+  "batch": "2026-12-19-collection"
+ },
+ "motif": {
+  "text": "作品中反复出现、贯穿全篇的主题或意象；装饰上重复的图案花纹。比 theme 更具体、更强调“重复出现”。",
+  "batch": "2026-12-19-collection"
+ },
+ "motley": {
+  "text": "原指小丑穿的杂色衣服，引申为五花八门、不搭调地凑在一起的（a motley crew 杂七杂八的一伙人）。",
+  "batch": "2026-12-19-collection"
+ },
+ "mourn": {
+  "text": "为死去的人或失去的东西深深悲伤，常有外在的哀悼表现；比 grieve 更强调公开的哀悼。",
+  "batch": "2026-12-19-collection"
+ },
+ "mumps": {
+  "text": "由病毒引起的传染病，主要症状是耳下的腮腺肿大（腮腺炎）。",
+  "batch": "2026-12-19-collection"
+ },
+ "municipal": {
+  "text": "和城市或城镇政府有关的（municipal elections、services）；比 city 更正式。",
+  "batch": "2026-12-19-collection"
+ },
+ "munition": {
+  "text": "军需物资，尤指武器弹药（多用复数 munitions）。",
+  "batch": "2026-12-19-collection"
+ },
+ "muster": {
+  "text": "核心是“集合起来”：把士兵召集到一起；把勇气、力量从心里聚集起来（muster up）；pass muster 是集合检阅时过关，引申为达到要求。",
+  "batch": "2026-12-19-collection"
+ },
+ "mutilation": {
+  "text": "严重地毁坏、肢解身体或某物，使其残缺不全；比 damage 更残忍。",
+  "batch": "2026-12-19-collection"
+ },
+ "mutter": {
+  "text": "低着声音、不清不楚地嘟囔，常带抱怨或自言自语；比 murmur 更有不满情绪。",
+  "batch": "2026-12-19-collection"
+ },
+ "ménage": {
+  "text": "法语“家务、家庭”：一家人，一个家庭的成员；ménage à trois 指三人同居关系。",
+  "batch": "2026-12-19-collection"
+ },
+ "nape": {
+  "text": "脖子的后面，即后颈（the nape of the neck）。",
+  "batch": "2026-12-19-collection"
+ },
+ "naught": {
+  "text": "零、什么都没有（古雅用语）：come to naught 化为泡影，for naught 白费。",
+  "batch": "2026-12-19-collection"
+ },
+ "neat": {
+  "text": "核心是“干干净净、不掺杂”：整齐有序；办法干净利落、巧妙；口语里就是很棒；酒不加水不加冰是纯的。",
+  "batch": "2026-12-19-collection"
+ },
+ "nemesis": {
+  "text": "希腊复仇女神：指总能打败你的克星、宿敌，或命中注定的报应；比 enemy 更有“命中注定”的意味。",
+  "batch": "2026-12-19-collection"
+ },
+ "nifty": {
+  "text": "口语，又巧妙又好用的（a nifty gadget）；比 clever 更轻快俏皮。",
+  "batch": "2026-12-19-collection"
+ },
+ "nightmarish": {
+  "text": "像噩梦一样可怕、离奇、让人想逃的；比 terrible 多了荒诞失控感。",
+  "batch": "2026-12-19-collection"
+ },
+ "nonchalance": {
+  "text": "面对本该紧张的事却显得冷静淡定、若无其事的样子；比 calmness 多了点不在乎。",
+  "batch": "2026-12-19-collection"
+ },
+ "nonchalant": {
+  "text": "法语“不热心”：在别人会紧张激动的场合显得轻松淡定、满不在乎；比 calm 多了刻意的随意感。",
+  "batch": "2026-12-19-collection"
+ },
+ "notwithstanding": {
+  "text": "“即使有这个也挡不住”：尽管、虽然，正式用语，常放在名词后（these difficulties notwithstanding）；比 despite 更书面。",
+  "batch": "2026-12-19-collection"
+ },
+ "nucleus": {
+  "text": "核心中的核心：原子核、细胞核；引申为一个组织或事物中心起凝聚作用的部分。",
+  "batch": "2026-12-19-collection"
+ },
+ "nudge": {
+  "text": "用胳膊肘轻轻碰一下提醒别人；引申为温和地推动、劝人朝某方向走。比 push 轻而有意图。",
+  "batch": "2026-12-19-collection"
+ },
+ "nutter": {
+  "text": "英式口语，疯子、行为古怪的人；可调侃也可贬低。",
+  "batch": "2026-12-19-collection"
+ },
+ "oarsmen": {
+  "text": "划船的桨手，尤指赛艇运动员（oar 桨）。",
+  "batch": "2026-12-19-collection"
+ },
+ "obligatory": {
+  "text": "规定必须做的、强制性的；也讽刺地指照例必有、走过场的（the obligatory photo）。",
+  "batch": "2026-12-19-collection"
+ },
+ "oblige": {
+  "text": "词根意思是“捆住”：被法律、规矩或情理捆住，就是不得不（be obliged to）；你帮了别人，对方就欠你人情，所以也指帮忙、成全；I'm obliged 即“承您的情”。",
+  "batch": "2026-12-19-collection"
+ },
+ "obliterate": {
+  "text": "像把文字从纸上彻底抹掉（ob- 去 + littera 字母）：彻底摧毁、消灭，痕迹也不留；比 destroy 更彻底。",
+  "batch": "2026-12-19-collection"
+ },
+ "obscenity": {
+  "text": "令人反感的淫秽下流内容或脏话；也可夸张地指道德上让人愤慨的事（贫富悬殊是 an obscenity）。",
+  "batch": "2026-12-19-collection"
+ },
+ "observance": {
+  "text": "认真照着法律、规矩、宗教习俗去做（observance of the law）；也指宗教仪式或纪念活动。",
+  "batch": "2026-12-19-collection"
+ },
+ "offshore": {
+  "text": "离开海岸的：近海、海上的（offshore drilling）；引申为在本国之外、规避监管的（offshore account 离岸账户）。",
+  "batch": "2026-12-19-collection"
+ },
+ "ominous": {
+  "text": "看起来像有坏事要发生的（omen 预兆），如乌云、沉默；比 threatening 更强调“不祥预感”。",
+  "batch": "2026-12-19-collection"
+ },
+ "omnipresent": {
+  "text": "无处不在、到哪儿都能碰到的（omni- 全部）；比 everywhere 更书面，常带点被包围的感觉。",
+  "batch": "2026-12-19-collection"
+ },
+ "omniscient": {
+  "text": "什么都知道的（omni- 全 + scient 知道），原指上帝；文学里的“全知视角”叫 omniscient narrator。",
+  "batch": "2026-12-19-collection"
+ },
+ "ordeal": {
+  "text": "中世纪“神裁”考验，引申为一段让人身心备受折磨的痛苦经历；比 difficulty 更沉重持久。",
+  "batch": "2026-12-19-collection"
+ },
+ "ore": {
+  "text": "含有可提炼金属的矿石（iron ore 铁矿石）。",
+  "batch": "2026-12-19-collection"
+ },
+ "ornate": {
+  "text": "装饰繁复华丽、细节很多的；文风上指辞藻堆砌、华丽。比 decorative 更繁复。",
+  "batch": "2026-12-19-collection"
+ },
+ "orphanage": {
+  "text": "收养孤儿（orphan）的机构，即孤儿院。",
+  "batch": "2026-12-19-collection"
+ },
+ "orthopedic": {
+  "text": "和骨骼、关节、肌肉矫正治疗有关的（ortho- 正 + ped 儿童，原指矫正儿童骨骼）。",
+  "batch": "2026-12-19-collection"
+ },
+ "ostentatious": {
+  "text": "故意摆出来让人看见、显摆财富和品味的（ostentare 展示）；比 showy 更正式、更带批评。",
+  "batch": "2026-12-19-collection"
+ },
+ "outright": {
+  "text": "核心是“完全、不留余地”：彻底的（outright victory）；说话不拐弯，直截了当；当场一下子（killed outright）。",
+  "batch": "2026-12-19-collection"
+ },
+ "outtakes": {
+  "text": "拍摄时拍了却没用进成片的片段，常剪成 NG 花絮放出。",
+  "batch": "2026-12-19-collection"
+ },
+ "outward": {
+  "text": "核心是“朝外的那一面”：方向朝外就是向外的；别人能看到的外层就是表面的，常和“内心其实不然”形成对比，比如 outward calm 是表面镇定。",
+  "batch": "2026-12-19-collection"
+ },
+ "oversight": {
+  "text": "一个词两个方向：从上往下“看过头”漏掉了，是疏忽失察；从上往下看管着，是监督监管。",
+  "batch": "2026-12-19-collection"
+ },
+ "overtones": {
+  "text": "在主音之上同时响起的泛音；引申为话语、作品中隐隐透出来的弦外之音（racist overtones）。",
+  "batch": "2026-12-19-collection"
+ },
+ "overture": {
+  "text": "歌剧、音乐正式开始前的序曲；引申为向对方主动伸出的友好试探或提议（make overtures to）。",
+  "batch": "2026-12-19-collection"
+ },
+ "packard": {
+  "text": "美国 20 世纪上半叶著名的豪华汽车品牌，常出现在老电影、小说里象征富裕。",
+  "batch": "2026-12-19-collection"
+ },
+ "pandemonium": {
+  "text": "弥尔顿《失乐园》里众魔的都城（pan- 全 + demon 魔鬼），指一片吵闹混乱、群魔乱舞般的场面；比 chaos 更喧闹。",
+  "batch": "2026-12-19-collection"
+ },
+ "parade": {
+  "text": "核心是“排成队伍展示”：游行、阅兵；把东西摆出来炫耀；一连串人或事物鱼贯而过（a parade of visitors）。",
+  "batch": "2026-12-19-collection"
+ },
+ "parching": {
+  "text": "热得把水分都烤干——重点在“干”：烈日、热风把土地晒裂，把人烤得口干舌燥；只说温度高用 hot。",
+  "batch": "2026-12-19-collection"
+ },
+ "parlor": {
+  "text": "旧式住宅里接待客人的客厅；引申为提供某类服务的店铺（beauty parlor 美容院、ice-cream parlor）。",
+  "batch": "2026-12-19-collection"
+ },
+ "partisan": {
+  "text": "核心是“站一边的”（part 部分）：坚定支持某党派的人，偏袒一方的；为一方作战的游击队员。比 biased 更多用于政治。",
+  "batch": "2026-12-19-collection"
+ },
+ "pasty": {
+  "text": "脸色像面糊一样苍白没有血色的；名词是英国康沃尔的肉馅饼。",
+  "batch": "2026-12-19-collection"
+ },
+ "patronizing": {
+  "text": "摆出一副“我比你高、在照顾你”的姿态，对人居高临下；比 condescending 更口语常见。",
+  "batch": "2026-12-19-collection"
+ },
+ "patrons": {
+  "text": "核心是“出钱支持的人”：资助艺术、慈善的赞助人；经常光顾某家店的顾客、主顾。",
+  "batch": "2026-12-19-collection"
+ },
+ "peat": {
+  "text": "沼泽中植物残体长期堆积分解形成的泥炭，可作燃料或园艺土。",
+  "batch": "2026-12-19-collection"
+ },
+ "peculiarity": {
+  "text": "属于某人某物独有的特点（peculiar 独特的），也指让人觉得奇怪的怪癖。比 feature 更带“与众不同”。",
+  "batch": "2026-12-19-collection"
+ },
+ "peer": {
+  "text": "名词和动词是两个来源。名词的核心是“同一层级的人”：同龄人、同行，英国贵族原指彼此平级的上议院成员。动词是眯着眼、探着头费力地看，比 look 更吃力、更专注。",
+  "batch": "2026-12-19-collection"
+ },
+ "pelt": {
+  "text": "核心是“一下下连续砸”：用东西接连砸人（pelt sb with），大雨噼里啪啦地砸下来；名词是带毛的动物毛皮。",
+  "batch": "2026-12-19-collection"
+ },
+ "penitentiary": {
+  "text": "美式用语，关押重刑犯的大型监狱；源自 penitent（悔过的），原意是让人悔罪的地方。",
+  "batch": "2026-12-19-collection"
+ },
+ "pension": {
+  "text": "退休后定期领取的养老金；法语里也指供膳宿的小旅馆。",
+  "batch": "2026-12-19-collection"
+ },
+ "penthouse": {
+  "text": "高楼最顶层的豪华公寓，常带大露台，象征富贵。",
+  "batch": "2026-12-19-collection"
+ },
+ "peril": {
+  "text": "严重、迫在眉睫的危险（in peril 处于危险中）；比 danger 更书面、更严重。",
+  "batch": "2026-12-19-collection"
+ },
+ "perilous": {
+  "text": "不只是 dangerous，而是险象环生、一步不慎就出事的危险，像走在悬崖边；语气书面，多说旅程、处境、局势。",
+  "batch": "2026-12-19-collection"
+ },
+ "perpetual": {
+  "text": "一直延续下去、好像永远不会停的（perpetual motion 永动）；也抱怨地指没完没了、反复出现的。",
+  "batch": "2026-12-19-collection"
+ },
+ "personage": {
+  "text": "有地位、有名望的人物，正式或略带调侃；比 celebrity 更古雅。",
+  "batch": "2026-12-19-collection"
+ },
+ "pervade": {
+  "text": "像气味一样渗透、弥漫到每个角落（per- 穿过 + vade 走）；多说气氛、思想、感觉。",
+  "batch": "2026-12-19-collection"
+ },
+ "pessimistic": {
+  "text": "总往最坏处想、觉得事情不会好的；optimistic 的反义词。",
+  "batch": "2026-12-19-collection"
+ },
+ "petite": {
+  "text": "法语“小”：形容女子身材娇小玲珑，服装尺码里的小号也叫 petite。",
+  "batch": "2026-12-19-collection"
+ },
+ "petty": {
+  "text": "核心是“小”（同法语 petit）：事情琐碎不重要；人心眼小、斤斤计较；罪行轻微（petty theft）。",
+  "batch": "2026-12-19-collection"
+ },
+ "pheasant": {
+  "text": "一种尾巴很长、羽毛艳丽的野鸡，常是狩猎对象。",
+  "batch": "2026-12-19-collection"
+ },
+ "philandering": {
+  "text": "男人四处拈花惹草、玩弄感情，不认真对待关系；带贬义。",
+  "batch": "2026-12-19-collection"
+ },
+ "photogenic": {
+  "text": "拍照特别好看、上镜的（photo + -genic 产生）。",
+  "batch": "2026-12-19-collection"
+ },
+ "picaresque": {
+  "text": "西班牙语“流浪汉”：以聪明的流浪者、小骗子四处游历冒险为主线的小说体裁。",
+  "batch": "2026-12-19-collection"
+ },
+ "pictorialist": {
+  "text": "19 世纪末到 20 世纪初的“画意派”摄影师，追求让照片像绘画一样朦胧唯美。",
+  "batch": "2026-12-19-collection"
+ },
+ "pidgin": {
+  "text": "两种语言碰在一起，临时凑出来的简化混合交流语，没人以它为母语，如旧时的洋泾浜英语；比 dialect 更粗简。",
+  "batch": "2026-12-19-collection"
+ },
+ "pilgrim": {
+  "text": "为宗教信仰长途跋涉去圣地朝拜的人；泛指专程去某地朝圣式参观的人；Pilgrims 特指 1620 年坐五月花号到美洲的清教徒。",
+  "batch": "2026-12-19-collection"
+ },
+ "pillbox": {
+  "text": "核心是“小圆盒”：装药片的药盒；形状像它的混凝土小碉堡；无檐的圆筒形女帽。",
+  "batch": "2026-12-19-collection"
+ },
+ "pinochle": {
+  "text": "一种使用 48 张牌的美国纸牌游戏。",
+  "batch": "2026-12-19-collection"
+ },
+ "pittance": {
+  "text": "少得可怜、几乎不够活的钱（work for a pittance）；原指修道院施舍的微薄饭食。",
+  "batch": "2026-12-19-collection"
+ },
+ "placards": {
+  "text": "示威游行时举着的标语牌，或张贴的告示牌。",
+  "batch": "2026-12-19-collection"
+ },
+ "plaque": {
+  "text": "核心是“贴在表面的一块薄片”：墙上的纪念牌匾；牙齿表面的菌斑；血管壁上的斑块。",
+  "batch": "2026-12-19-collection"
+ },
+ "plaster": {
+  "text": "核心是“糊上一层”：墙上的灰泥、骨折用的石膏；动词指贴满、糊满（plaster with）；英式里创可贴也叫 plaster。",
+  "batch": "2026-12-19-collection"
+ },
+ "plausible": {
+  "text": "听上去似乎有道理、说得通的（plaud 鼓掌，值得称许）；常暗示“看似合理，未必真实”。",
+  "batch": "2026-12-19-collection"
+ },
+ "plebiscite": {
+  "text": "全体选民对某个重大问题直接投票决定（plebs 平民），如独立公投；比 referendum 更多用于主权问题。",
+  "batch": "2026-12-19-collection"
+ },
+ "plight": {
+  "text": "陷入的艰难、悲惨的处境（the plight of refugees）；比 difficulty 更引人同情。",
+  "batch": "2026-12-19-collection"
+ },
+ "plowshare": {
+  "text": "犁上用来切开、翻动土壤的金属刃片（犁铧）；成语 beat swords into plowshares 指化干戈为玉帛。",
+  "batch": "2026-12-19-collection"
+ },
+ "plucky": {
+  "text": "个子小或处境弱却敢于迎难而上、有胆量的；比 brave 更口语，带欣赏。",
+  "batch": "2026-12-19-collection"
+ },
+ "plummet": {
+  "text": "像铅锤（plumb）一样直直地往下掉：价格、数字暴跌，物体垂直坠落；比 fall 更快更猛。",
+  "batch": "2026-12-19-collection"
+ },
+ "plunge": {
+  "text": "核心是“猛地一头扎下去”：跳入水中，价格暴跌；一下子投入或陷入某种状态（plunge into darkness）；take the plunge 是下定决心冒险一试。",
+  "batch": "2026-12-19-collection"
+ },
+ "plurality": {
+  "text": "核心是“多”：选举中得票最多但未过半（相对多数）；也指多样性、多元。",
+  "batch": "2026-12-19-collection"
+ },
+ "pock": {
+  "text": "皮肤上痘疮留下的小坑（痘痕），或物体表面的小凹坑；pockmarked 是满是坑洼的。",
+  "batch": "2026-12-19-collection"
+ },
+ "poignant": {
+  "text": "像被尖东西轻轻刺到心里（poign 刺）：让人心酸、深深感动的；比 sad 更细腻，常夹杂温情和怀念。",
+  "batch": "2026-12-19-collection"
+ },
+ "pompous": {
+  "text": "自以为了不起，说话做事装模作样、摆架子的；比 arrogant 更强调浮夸和做作。",
+  "batch": "2026-12-19-collection"
+ },
+ "pontoon": {
+  "text": "漂浮在水面上的浮箱、浮筒，多个连起来可做浮桥或浮码头。",
+  "batch": "2026-12-19-collection"
+ },
+ "posterior": {
+  "text": "在后面的（post- 后）：解剖学上的后部；名词幽默地指屁股。",
+  "batch": "2026-12-19-collection"
+ },
+ "posterity": {
+  "text": "自己之后的子孙后代、后世的人（for posterity 留给后人）；比 descendants 更泛指未来的人们。",
+  "batch": "2026-12-19-collection"
+ },
+ "postscript": {
+  "text": "信写完以后补上的附言（P.S.）；引申为事情结束后的后续补记。",
+  "batch": "2026-12-19-collection"
+ },
+ "posturing": {
+  "text": "故意摆出某种姿态给人看，并非真心（political posturing）；比 pretending 更指公开的姿态表演。",
+  "batch": "2026-12-19-collection"
+ },
+ "potboiler": {
+  "text": "作者为了“让锅里有饭煮”、赚钱糊口而赶出来的粗制滥造的作品。",
+  "batch": "2026-12-19-collection"
+ },
+ "pounce": {
+  "text": "像猫一样突然扑上去（pounce on）；引申为一看到错误、机会就立刻抓住。",
+  "batch": "2026-12-19-collection"
+ },
+ "pounding": {
+  "text": "一下下重重地撞击：心脏怦怦狂跳、头疼欲裂；名词指猛烈的重击或惨重打击（take a pounding）。",
+  "batch": "2026-12-19-collection"
+ },
+ "pout": {
+  "text": "撅起嘴巴，表示不高兴、撒娇或卖萌；比 frown 更孩子气。",
+  "batch": "2026-12-19-collection"
+ },
+ "prance": {
+  "text": "像骏马那样抬腿腾跃；人神气活现、得意洋洋地走来走去，常带讥讽。",
+  "batch": "2026-12-19-collection"
+ },
+ "precarious": {
+  "text": "全靠别人或运气撑着、随时可能倒下的（precari- 祈求得来的）：不稳、岌岌可危；比 unstable 更有悬着的紧张感。",
+  "batch": "2026-12-19-collection"
+ },
+ "precipice": {
+  "text": "陡直的悬崖峭壁；比喻灾难、危机的边缘（on the precipice of war）。",
+  "batch": "2026-12-19-collection"
+ },
+ "precipitate": {
+  "text": "本义是“头朝下猛栽”：把事情一下子推到眼前是促成（危机）；做事不经考虑、一头冲进去是仓促鲁莽；溶液里的东西骤然“落”下来就是沉淀。和 cause 比，它强调“来得突然、提前爆发”。",
+  "batch": "2026-12-19-collection"
+ },
+ "preempted": {
+  "text": "抢在别人前面行动，先占先机或阻止对方（pre- 先）；电视节目被临时插播的节目顶替也叫 preempted。",
+  "batch": "2026-12-19-collection"
+ },
+ "prefiguration": {
+  "text": "事先显露出将来某事物的样子或征兆，像一个预演和雏形；书面，多用于历史、宗教、文学。",
+  "batch": "2026-12-19-collection"
+ },
+ "premier": {
+  "text": "“第一位的”：形容词是首要的、顶级的（Premier League）；名词是政府首脑总理；动词是首映（多拼作 premiere）。",
+  "batch": "2026-12-19-collection"
+ },
+ "premise": {
+  "text": "核心是“先摆在前面的”：推理所依据的前提；复数 premises 指一处房产及其场地，如 on the premises 在本场所内。",
+  "batch": "2026-12-19-collection"
+ },
+ "preoccupation": {
+  "text": "心思被某件事事先占满（pre- 先 + occupy 占据），一直放不下，眼前的事反而顾不上；既可以指这种出神的状态，也可以指让你放不下的那件事本身。",
+  "batch": "2026-12-19-collection"
+ },
+ "presume": {
+  "text": "核心是“提前就当作”：没有证据先认定是推测、假定；没被允许就先做了，就是冒昧（presume to do）。比 assume 更有把握。",
+  "batch": "2026-12-19-collection"
+ },
+ "pretension": {
+  "text": "核心是“要求得到超出实际的承认”：自命不凡、装模作样；自称拥有某种资格（pretensions to）。",
+  "batch": "2026-12-19-collection"
+ },
+ "pretext": {
+  "text": "摆在表面、掩盖真实目的的理由（on the pretext of）；比 excuse 更强调故意伪装。",
+  "batch": "2026-12-19-collection"
+ },
+ "prevalent": {
+  "text": "在某时某地很普遍、占上风的（prevail 盛行）；比 common 更书面，常说观念、疾病、现象。",
+  "batch": "2026-12-19-collection"
+ },
+ "price in": {
+  "text": "金融用语：市场已经把某个预期事件提前算进价格里了，所以事情发生时价格不会大动。",
+  "batch": "2026-12-19-collection"
+ },
+ "princely": {
+  "text": "像王子那样的：华贵气派；数额“可观的”，常带反讽，指其实很少（a princely sum of $5）。",
+  "batch": "2026-12-19-collection"
+ },
+ "prodigal": {
+  "text": "大手大脚地挥霍浪费的；《圣经》浪子回头的故事里 the prodigal son 指败家后悔改归来的儿子。",
+  "batch": "2026-12-19-collection"
+ },
+ "prodigious": {
+  "text": "大到或好到惊人的（prodigy 奇才同源）：数量、规模、才能令人惊叹；比 huge 更带赞叹。",
+  "batch": "2026-12-19-collection"
+ },
+ "profane": {
+  "text": "在神殿之外的（pro- 前 + fanum 神殿）：世俗的；对神圣事物不敬、亵渎；言语粗俗下流。",
+  "batch": "2026-12-19-collection"
+ },
+ "proffering": {
+  "text": "郑重地把东西伸手递出去，或主动提出建议、解释（proffer）；比 offer 更正式，书面。",
+  "batch": "2026-12-19-collection"
+ },
+ "profligate": {
+  "text": "毫无节制地挥霍金钱资源，或生活放荡；比 wasteful 程度更重、更带道德谴责。",
+  "batch": "2026-12-19-collection"
+ },
+ "proliferate": {
+  "text": "像细胞增殖一样迅速大量增加、扩散（proles 后代）；比 increase 更强调数量爆发式增长。",
+  "batch": "2026-12-19-collection"
+ },
+ "promenade": {
+  "text": "海边或公园里供人散步的宽阔步道；动词是悠闲地散步、闲逛（常带炫耀的意味）。",
+  "batch": "2026-12-19-collection"
+ },
+ "prompt": {
+  "text": "核心是“及时地推一下”：形容词是迅速及时的；动词是促使、导致；给忘词的人提一句是提词；名词是提示，AI 里就是提示词。",
+  "batch": "2026-12-19-collection"
+ },
+ "pronouncement": {
+  "text": "权威人士或机构正式、郑重宣布的声明或判断；比 statement 更有权威感。",
+  "batch": "2026-12-19-collection"
+ },
+ "prose": {
+  "text": "日常说话方式写成的文字，即散文、白话文，与诗歌（poetry）相对。",
+  "batch": "2026-12-19-collection"
+ },
+ "prospect": {
+  "text": "核心是“向前望去”：望见的前景、可能性（the prospect of）；有望成功的人选；向前探寻矿藏就是勘探。",
+  "batch": "2026-12-19-collection"
+ },
+ "protracted": {
+  "text": "被拉长、拖了很久的（pro- 向前 + tract 拉）：谈判、战争旷日持久；比 long 更强调“拖延得令人疲惫”。",
+  "batch": "2026-12-19-collection"
+ },
+ "protrude": {
+  "text": "从平面或边缘向外伸出、凸出来（pro- 向前 + trude 推）；比 stick out 更书面，常带“不该伸出来”的突兀感。",
+  "batch": "2026-12-19-collection"
+ },
+ "protégé": {
+  "text": "法语“被保护的人”：受前辈、权威人物提携栽培的年轻人；比 student 更强调被扶持、被带入圈子。",
+  "batch": "2026-12-19-collection"
+ },
+ "provision": {
+  "text": "核心是“预先看到并备好”（pro- 预先 + vision 看）：提供供应；为将来作安排（make provision for）；合同里预先写好的条款；备好的粮食。",
+  "batch": "2026-12-19-collection"
+ },
+ "prowl": {
+  "text": "像猛兽觅食那样悄悄地来回游荡、伺机而动；人 prowl 常暗示图谋不轨（on the prowl）。",
+  "batch": "2026-12-19-collection"
+ },
+ "prudish": {
+  "text": "对性、身体之类的话题过分拘谨、动辄觉得被冒犯；比 modest 带贬义，近似“假正经”。",
+  "batch": "2026-12-19-collection"
+ },
+ "pseudonym": {
+  "text": "作者、名人用来代替真名的假名字（pseudo- 假 + onym 名字），如笔名；比 nickname 更正式、更有隐藏身份的用途。",
+  "batch": "2026-12-19-collection"
+ },
+ "psyche": {
+  "text": "希腊神话中化身灵魂的普绪克：一个人内心深处的灵魂、精神和心理整体；比 mind 更深、更偏心理学。",
+  "batch": "2026-12-19-collection"
+ },
+ "puddle": {
+  "text": "雨后路面上积起的小水洼；比 pool 小而浅。",
+  "batch": "2026-12-19-collection"
+ },
+ "puny": {
+  "text": "又小又弱、不值一提的（puny arms、a puny excuse），常带轻蔑；比 small 更强调“弱”。",
+  "batch": "2026-12-19-collection"
+ },
+ "purport": {
+  "text": "自称、声称是某样东西，但真实性可疑（purport to be）；名词是言论、文件的大意要旨。比 claim 更暗含“未必属实”。",
+  "batch": "2026-12-19-collection"
+ },
+ "purr": {
+  "text": "猫被抚摸时满足地发出的呼噜声；引申为机器平稳低沉地运转，或人柔声细语地说话。",
+  "batch": "2026-12-19-collection"
+ },
+ "quintessential": {
+  "text": "“第五元素”（古人认为比四元素更纯的精华）：最纯粹、最典型的代表（the quintessential English gentleman）；比 typical 程度更高。",
+  "batch": "2026-12-19-collection"
+ },
+ "quirk": {
+  "text": "让人感到意外的一个小拐弯：一个人古怪的小习惯，或命运的偶然巧合（a quirk of fate）；比 habit 更强调“古怪但无害”。",
+  "batch": "2026-12-19-collection"
+ },
+ "rabid": {
+  "text": "本义是患狂犬病的，引申为疯狂偏激、狂热到失去理性的（a rabid fan、rabid nationalism）；比 enthusiastic 带强烈贬义。",
+  "batch": "2026-12-19-collection"
+ },
+ "rake": {
+  "text": "核心是“用耙子一路刮过去”：耙树叶；大把搂钱（rake in）；枪火、目光一路扫过去（扫射、扫视）。“浪荡子”是 rakehell 的缩写，另一个来源。",
+  "batch": "2026-12-19-collection"
+ },
+ "ramble": {
+  "text": "没有目标地随意走：在乡间漫步闲逛；说话、写文章东拉西扯、跑题。",
+  "batch": "2026-12-19-collection"
+ },
+ "rambunctious": {
+  "text": "吵吵闹闹、精力过剩、难以管束的，多说孩子、宠物；比 noisy 多了“管不住”的意味，美式口语。",
+  "batch": "2026-12-19-collection"
+ },
+ "rampart": {
+  "text": "城堡外围用土石筑起的宽厚防御墙；比喻起保护作用的屏障。",
+  "batch": "2026-12-19-collection"
+ },
+ "rash": {
+  "text": "两个来源：形容词是不假思索、冒冒失失的（a rash decision）；名词是皮肤上突然冒出的一片红疹。",
+  "batch": "2026-12-19-collection"
+ },
+ "rattle": {
+  "text": "核心是“一连串咔嗒咔嗒的响”：东西摇得咔嗒响，婴儿的拨浪鼓；把人摇得心慌意乱；像机关枪一样一口气说出（rattle off）。",
+  "batch": "2026-12-19-collection"
+ },
+ "rattling": {
+  "text": "一边震动一边发出咔嗒声的（a rattling window）；也指让人心神不宁的。",
+  "batch": "2026-12-19-collection"
+ },
+ "ravage": {
+  "text": "像劫掠者一样大规模地严重摧残、破坏（ravaged by war / disease）；比 damage 规模更大、更惨烈。",
+  "batch": "2026-12-19-collection"
+ },
+ "ravishing": {
+  "text": "美得让人神魂颠倒的（ravish 原义“抢走”，心被夺走）；比 beautiful 更强烈，多形容女子。",
+  "batch": "2026-12-19-collection"
+ },
+ "readily": {
+  "text": "核心是“早已准备好”：做起来毫不费力就是容易地；心里早愿意就是欣然、毫不犹豫地。",
+  "batch": "2026-12-19-collection"
+ },
+ "rebuffed": {
+  "text": "对别人的提议、示好、请求断然拒绝、碰一鼻子灰（rebuff）；比 refuse 更生硬、更伤人面子。",
+  "batch": "2026-12-19-collection"
+ },
+ "reconnaissance": {
+  "text": "军事上派人或飞机先去探察敌情、地形（简称 recon）；比 survey 更带军事和隐秘色彩。",
+  "batch": "2026-12-19-collection"
+ },
+ "recuperate": {
+  "text": "病后或劳累后慢慢恢复体力和健康；也指把损失的钱收回来。比 recover 更书面、更强调休养过程。",
+  "batch": "2026-12-19-collection"
+ },
+ "recuperative": {
+  "text": "有助于恢复体力、康复的（recuperative powers 恢复能力）。",
+  "batch": "2026-12-19-collection"
+ },
+ "reek": {
+  "text": "散发出强烈刺鼻的臭味；引申为浑身透着某种不好的味道（reek of corruption）。比 smell 强烈且负面。",
+  "batch": "2026-12-19-collection"
+ },
+ "reel": {
+  "text": "核心是“打转、摇晃”：线绕在打转的卷轴上；人被打击、震惊得踉跄、晕头转向；像转卷轴一样一口气报出（reel off）；社交媒体上的短视频也叫 reels。",
+  "batch": "2026-12-19-collection"
+ },
+ "referendum": {
+  "text": "就某一具体问题交给全体选民直接投票表决（refer 交付）；比 vote 更特指全民公决。",
+  "batch": "2026-12-19-collection"
+ },
+ "regale": {
+  "text": "像设宴款待一样，用故事、笑话、美食让别人开心（regale sb with stories）；常带一点“讲个没完”的调侃。",
+  "batch": "2026-12-19-collection"
+ },
+ "regime": {
+  "text": "核心是“一套统治、管理的方式”：政权（常带贬义，指不民主的政府）；也指饮食、锻炼的规定制度。",
+  "batch": "2026-12-19-collection"
+ },
+ "rejoice": {
+  "text": "由衷地欢欣、喜悦，常因好消息或胜利；比 be happy 更书面，带庆祝的意味。",
+  "batch": "2026-12-19-collection"
+ },
+ "relentless": {
+  "text": "毫不松劲、一点不减弱的（relent 是“心软、减弱”）：压力、雨持续不断；人不屈不挠、毫不留情。",
+  "batch": "2026-12-19-collection"
+ },
+ "relish": {
+  "text": "核心是“津津有味地品尝”：名词是开胃的调味酱；动词是尽情享受、乐在其中（relish the challenge）；比 enjoy 更带“回味”感。",
+  "batch": "2026-12-19-collection"
+ },
+ "remark": {
+  "text": "核心是“注意到并说出来”：随口发表的评论；动词指评论说起，或（书面）注意到。比 comment 更随意简短。",
+  "batch": "2026-12-19-collection"
+ },
+ "rendezvous": {
+  "text": "法语“到场报到”：事先约好的会面或会合地点，常带秘密、浪漫或军事意味。",
+  "batch": "2026-12-19-collection"
+ },
+ "repercussion": {
+  "text": "像敲击后的回弹回响（re- 回 + percuss 敲击）：一件事引发的、往往没预料到的连锁后果（多用复数）。",
+  "batch": "2026-12-19-collection"
+ },
+ "repulse": {
+  "text": "核心是“猛地推回去”：把进攻的敌人击退；把人推开拒绝；让人反感得想推开，就是使厌恶（repulsive）。",
+  "batch": "2026-12-19-collection"
+ },
+ "requiem": {
+  "text": "为死者灵魂安息而举行的弥撒及其音乐（安魂曲），如莫扎特《安魂曲》；也泛指悼念作品。",
+  "batch": "2026-12-19-collection"
+ },
+ "rescind": {
+  "text": "正式撤销、废除已经做出的决定、法律或合同（re- 回 + scind 切断）；比 cancel 更正式。",
+  "batch": "2026-12-19-collection"
+ },
+ "reserve": {
+  "text": "核心是“留着不动”：留出、保留；提前预订；留作后备的储备；把情感藏着不外露就是矜持寡言。",
+  "batch": "2026-12-19-collection"
+ },
+ "reservist": {
+  "text": "平时有自己的工作、需要时被征召入伍的后备军人。",
+  "batch": "2026-12-19-collection"
+ },
+ "resignation": {
+  "text": "核心是“交出去、放弃”：辞去职务；放弃抗争、无奈地接受现实（a sigh of resignation）。",
+  "batch": "2026-12-19-collection"
+ },
+ "resound": {
+  "text": "声音在空间里来回撞击、响彻四周；引申为影响巨大、反响热烈（a resounding success 巨大成功）。",
+  "batch": "2026-12-19-collection"
+ },
+ "respite": {
+  "text": "从压力、痛苦或劳累中暂时停下来喘口气（a brief respite）；比 rest 更强调“暂时的解脱”。",
+  "batch": "2026-12-19-collection"
+ },
+ "retainer": {
+  "text": "核心是“留住”：预付给律师、顾问以保留其服务的聘金；矫正后戴的牙齿保持器；旧时长期留在主人身边的家臣仆从。",
+  "batch": "2026-12-19-collection"
+ },
+ "retelling": {
+  "text": "把一个已有的故事重新讲一遍或改编成新版本（a modern retelling of a myth）。",
+  "batch": "2026-12-19-collection"
+ },
+ "retrace": {
+  "text": "沿着原来的路线再走一遍（retrace one's steps 原路返回）；在思维上把经过重新梳理就是追溯回顾。",
+  "batch": "2026-12-19-collection"
+ },
+ "retrofit": {
+  "text": "给已有的旧建筑、设备加装原来没有的新部件、新技术（retro- 向后 + fit 安装）。",
+  "batch": "2026-12-19-collection"
+ },
+ "reverberation": {
+  "text": "声音在空间里反复回荡的回响；比喻一件事引起的持续、扩散开来的影响（多用复数）。",
+  "batch": "2026-12-19-collection"
+ },
+ "revolt": {
+  "text": "核心是“翻转过来”（re- 回 + volve 转）：民众翻过来反抗统治就是起义；胃里翻腾就是使厌恶、恶心。",
+  "batch": "2026-12-19-collection"
+ },
+ "rheumatic": {
+  "text": "和风湿病有关的：关节、肌肉疼痛僵硬（rheumatic fever 风湿热）。",
+  "batch": "2026-12-19-collection"
+ },
+ "rigid": {
+  "text": "硬邦邦、弯不动的：材料僵硬刚性；规则、想法死板、不能变通。比 stiff 更强调“不可改变”。",
+  "batch": "2026-12-19-collection"
+ },
+ "ringmaster": {
+  "text": "马戏团里站在场中央主持节目、指挥表演的领班；比喻掌控全局的操纵者。",
+  "batch": "2026-12-19-collection"
+ },
+ "rink": {
+  "text": "用来溜冰或玩冰球的冰场，也指轮滑场。",
+  "batch": "2026-12-19-collection"
+ },
+ "rip up": {
+  "text": "用力把纸撕成碎片；比喻把协议、计划撕毁作废、推倒重来。",
+  "batch": "2026-12-19-collection"
+ },
+ "rivet": {
+  "text": "核心是“用铆钉钉牢”：铆钉把金属死死固定；把人的注意力、目光牢牢钉住（be riveted），让人目不转睛。",
+  "batch": "2026-12-19-collection"
+ },
+ "riveting": {
+  "text": "吸引得让人像被铆钉钉住一样移不开眼（a riveting story）；比 interesting 强烈得多。",
+  "batch": "2026-12-19-collection"
+ },
+ "rollicking": {
+  "text": "欢闹嬉戏、热热闹闹又无拘无束的（a rollicking adventure）；比 cheerful 更喧闹奔放。",
+  "batch": "2026-12-19-collection"
+ },
+ "rout": {
+  "text": "一方彻底溃败、四散奔逃（a rout）；动词就是击溃。比 defeat 更惨，强调“兵败如山倒”。",
+  "batch": "2026-12-19-collection"
+ },
+ "ruddy": {
+  "text": "脸色红润健康的，常因户外活动或酒；比 red 带“健康、气色好”的意味。",
+  "batch": "2026-12-19-collection"
+ },
+ "ruse": {
+  "text": "用来骗人、转移注意力的巧妙诡计；比 trick 更书面，常指有计划的骗局。",
+  "batch": "2026-12-19-collection"
+ },
+ "saber": {
+  "text": "骑兵用的弯刃军刀；saber-rattling 指“挥刀示威”，即武力威胁。",
+  "batch": "2026-12-19-collection"
+ },
+ "sangfroid": {
+  "text": "法语“冷血”：危险或紧张时依然沉着冷静；比 composure 更有“临危不乱”的潇洒。",
+  "batch": "2026-12-19-collection"
+ },
+ "satire": {
+  "text": "用夸张、讽刺、嘲弄来揭露社会或人性缺点的手法，也指这类作品；比 humor 更带批判。",
+  "batch": "2026-12-19-collection"
+ },
+ "satirical": {
+  "text": "用讽刺手法批评、嘲弄的（satirical cartoon）；比 sarcastic 更多指作品、文体。",
+  "batch": "2026-12-19-collection"
+ },
+ "scalp": {
+  "text": "头顶覆盖头发的皮肤（头皮）；历史上剥敌人头皮作战利品；美式口语倒卖高价门票也叫 scalp。",
+  "batch": "2026-12-19-collection"
+ },
+ "scarcely": {
+  "text": "“稀少到几乎没有”（同 scarce）：几乎不；scarcely…when 表示“刚一……就”。比 hardly 更书面。",
+  "batch": "2026-12-19-collection"
+ },
+ "scarcity": {
+  "text": "供不应求、东西稀少不够用的状态（water scarcity）；比 shortage 更偏长期的稀缺。",
+  "batch": "2026-12-19-collection"
+ },
+ "sciatic": {
+  "text": "和坐骨或坐骨神经有关的（sciatic nerve 坐骨神经）。",
+  "batch": "2026-12-19-collection"
+ },
+ "sciatica": {
+  "text": "坐骨神经受压引起的疼痛，从腰臀一直放射到腿部。",
+  "batch": "2026-12-19-collection"
+ },
+ "scold": {
+  "text": "对人（多是孩子）生气地数落、责备；比 criticize 更口语、更像家长训孩子。",
+  "batch": "2026-12-19-collection"
+ },
+ "scoop": {
+  "text": "核心是“一勺挖起来”：用勺子舀冰淇淋、一勺的量；抢在别人前面挖到新闻就是独家报道。",
+  "batch": "2026-12-19-collection"
+ },
+ "scornful": {
+  "text": "打心底瞧不起、带着嘲笑的轻蔑；比 disdainful 更外露、更尖刻。",
+  "batch": "2026-12-19-collection"
+ },
+ "scramble": {
+  "text": "核心是“手忙脚乱”：手脚并用地爬；一群人争先恐后地抢（scramble for）；把蛋搅乱炒，把信号搅乱。",
+  "batch": "2026-12-19-collection"
+ },
+ "scrawny": {
+  "text": "瘦得皮包骨、干瘪难看的（a scrawny neck）；比 thin 带贬义。",
+  "batch": "2026-12-19-collection"
+ },
+ "scrub brush": {
+  "text": "用来用力擦洗地板、锅具的硬毛刷子（scrub 用力擦洗）。",
+  "batch": "2026-12-19-collection"
+ },
+ "scruffy": {
+  "text": "衣着、外表邋邋遢遢、不修边幅的；比 messy 更专指人的外表，口语。",
+  "batch": "2026-12-19-collection"
+ },
+ "secrecy": {
+  "text": "刻意保持不让人知道的状态（shrouded in secrecy）；比 privacy 更强调隐瞒。",
+  "batch": "2026-12-19-collection"
+ },
+ "sentry": {
+  "text": "站岗放哨、守卫入口的士兵；sentry box 是岗亭。",
+  "batch": "2026-12-19-collection"
+ },
+ "sever": {
+  "text": "一刀干脆地切断（绳子、肢体）；比喻彻底断绝关系、联系（sever ties）。比 cut 更正式、更决绝。",
+  "batch": "2026-12-19-collection"
+ },
+ "shack": {
+  "text": "用木板、铁皮随便搭起来的简陋小屋；比 hut 更破旧寒酸。",
+  "batch": "2026-12-19-collection"
+ },
+ "shard": {
+  "text": "玻璃、陶瓷打碎后锋利的碎片；比 piece 更强调尖锐、破碎。",
+  "batch": "2026-12-19-collection"
+ },
+ "sheer": {
+  "text": "核心是“纯、不掺杂、直上直下”：完全纯粹的（sheer luck）；陡直的悬崖；织物薄得透光。",
+  "batch": "2026-12-19-collection"
+ },
+ "shell out": {
+  "text": "口语，不情愿地掏出一大笔钱（shell out for）；像剥壳一样把钱“剥”出来。",
+  "batch": "2026-12-19-collection"
+ },
+ "shinny up": {
+  "text": "手脚并用、抱着树干或杆子往上爬；比 climb 更有“抱着蹭上去”的画面。",
+  "batch": "2026-12-19-collection"
+ },
+ "shiver": {
+  "text": "因为冷、害怕或兴奋，身体一阵阵发抖；比 tremble 更多因寒冷。",
+  "batch": "2026-12-19-collection"
+ },
+ "shrapnel": {
+  "text": "炮弹、炸弹爆炸后四散飞溅的金属碎片；源自发明榴霰弹的英国军官 Shrapnel。",
+  "batch": "2026-12-19-collection"
+ },
+ "shrewd": {
+  "text": "精明、看人看事准，善于为自己判断利害；比 clever 更实际老练，比 cunning 少贬义。",
+  "batch": "2026-12-19-collection"
+ },
+ "shriek": {
+  "text": "因恐惧、痛苦或狂喜发出的尖厉刺耳的叫声；比 scream 更尖、更短促。",
+  "batch": "2026-12-19-collection"
+ },
+ "shrivel": {
+  "text": "因缺水、受热或衰老而皱缩、干瘪（a shriveled apple）；比 shrink 更有“干枯起皱”的画面。",
+  "batch": "2026-12-19-collection"
+ },
+ "shriveling": {
+  "text": "正在干枯皱缩的；比喻信心、影响力等正在萎缩减弱。",
+  "batch": "2026-12-19-collection"
+ },
+ "shroud": {
+  "text": "核心是“包裹遮盖”：包裹尸体的裹尸布；被神秘、迷雾、黑暗笼罩（shrouded in mystery）。",
+  "batch": "2026-12-19-collection"
+ },
+ "shudder": {
+  "text": "因恐惧、厌恶而突然一阵全身发抖（shudder at the thought）；机器、车辆剧烈震动。比 shiver 更强烈、更多因情绪。",
+  "batch": "2026-12-19-collection"
+ },
+ "sideswipe": {
+  "text": "车从侧面擦撞另一辆车；引申为说话时顺带挖苦一下别人、旁敲侧击。",
+  "batch": "2026-12-19-collection"
+ },
+ "siesta": {
+  "text": "西班牙语，炎热国家午饭后的午睡、午休。",
+  "batch": "2026-12-19-collection"
+ },
+ "sieve": {
+  "text": "有细孔、能让细小东西漏下去而留住粗的筛子；a memory like a sieve 形容记性很差。",
+  "batch": "2026-12-19-collection"
+ },
+ "silo": {
+  "text": "核心是“彼此封闭的高筒”：储存粮食的筒仓、导弹发射井；比喻部门之间各自为政、信息不互通的“孤岛”。",
+  "batch": "2026-12-19-collection"
+ },
+ "singe": {
+  "text": "轻轻烧焦表面，如头发、衣边、羽毛；比 burn 程度轻，只伤到表面。",
+  "batch": "2026-12-19-collection"
+ },
+ "sinusitis": {
+  "text": "鼻窦发炎，症状包括鼻塞、头面部胀痛（sinus 鼻窦 + -itis 炎）。",
+  "batch": "2026-12-19-collection"
+ },
+ "sketch": {
+  "text": "核心是“快速勾出大概”：素描、草图；用几句话概述；短小的喜剧小品。比 drawing 更随手、未完成。",
+  "batch": "2026-12-19-collection"
+ },
+ "skylight": {
+  "text": "开在屋顶或天花板上、让光线透进来的窗户（天窗）。",
+  "batch": "2026-12-19-collection"
+ },
+ "slander": {
+  "text": "口头散布不实之词损害他人名誉（诽谤）；书面的诽谤叫 libel。比 gossip 严重，涉及法律。",
+  "batch": "2026-12-19-collection"
+ },
+ "slangy": {
+  "text": "说话、写东西里俚语味很重，随意、带街头腔；比 casual 或 informal 更“土”，常暗示场合不对、不够得体。",
+  "batch": "2026-12-19-collection"
+ },
+ "slant": {
+  "text": "核心是“歪向一边”：倾斜、斜线；看问题、报道新闻时带着某种倾向和角度（a political slant）。",
+  "batch": "2026-12-19-collection"
+ },
+ "slate": {
+  "text": "核心是“石板”：板岩、写字的石板；在石板上写下名单和日程，所以有候选名单、预定安排（be slated for）；a clean slate 是擦干净重来。",
+  "batch": "2026-12-19-collection"
+ },
+ "slender": {
+  "text": "细长而优美的（slender fingers）；引申为数量、可能性微薄的（a slender chance）。比 thin 更带美感。",
+  "batch": "2026-12-19-collection"
+ },
+ "slide": {
+  "text": "核心是“顺着表面滑过去”：滑动、滑落；悄悄溜过去；滑梯、一张张推过去的幻灯片；价格、状况一路往下滑。",
+  "batch": "2026-12-19-collection"
+ },
+ "slit": {
+  "text": "又窄又长的切口或缝隙（a slit in the skirt）；动词是用刀划开一道口子。",
+  "batch": "2026-12-19-collection"
+ },
+ "slog": {
+  "text": "拖着沉重的步子艰难前进；埋头干又长又累的苦活（a long slog）；比 work hard 更强调枯燥和辛苦。",
+  "batch": "2026-12-19-collection"
+ },
+ "slur": {
+  "text": "话说得含糊、字连在一起（醉酒时）；也指侮辱性的诋毁言论，尤其针对种族、性别。",
+  "batch": "2026-12-19-collection"
+ },
+ "smack": {
+  "text": "几个来源：啪的一巴掌打下去，咂嘴的声音，口语“正好”（smack in the middle）；另一个来源是“味道”，smack of 带有某种（坏的）意味。",
+  "batch": "2026-12-19-collection"
+ },
+ "snob-appeal": {
+  "text": "吸引那些势利、爱显摆身份的人的魅力，常指奢侈品、名牌靠“高人一等”感卖钱。",
+  "batch": "2026-12-19-collection"
+ },
+ "socialite": {
+  "text": "活跃在上流社会社交场合、以出入派对闻名的富人（多指女性）。",
+  "batch": "2026-12-19-collection"
+ },
+ "sodden": {
+  "text": "彻底浸透、湿得沉甸甸的（sodden clothes、ground）；比 wet 更重，比 soaked 更书面。",
+  "batch": "2026-12-19-collection"
+ },
+ "soggy": {
+  "text": "湿透后变得软塌塌、不脆的（soggy bread、chips）；比 wet 更强调口感、质地变软。",
+  "batch": "2026-12-19-collection"
+ },
+ "sole": {
+  "text": "两个来源：形容词是唯一的、独有的（sole survivor）；名词是脚底、鞋底，以及形似鞋底的扁平鳎鱼。",
+  "batch": "2026-12-19-collection"
+ },
+ "soppy": {
+  "text": "英式口语，多愁善感、肉麻煽情的（a soppy film）；比 sentimental 更带嘲笑。",
+  "batch": "2026-12-19-collection"
+ },
+ "spaniel": {
+  "text": "一种耳朵长而下垂、性情温顺的猎犬；比喻对人卑躬屈膝的人。",
+  "batch": "2026-12-19-collection"
+ },
+ "sparse": {
+  "text": "稀稀拉拉、分布得很散的（sparse hair、vegetation）；比 few 更强调“分布稀疏”。",
+  "batch": "2026-12-19-collection"
+ },
+ "spectacular": {
+  "text": "壮观得让人看了惊叹的（spectacle 景象）：风景、表演、成功或失败都可以很 spectacular。",
+  "batch": "2026-12-19-collection"
+ },
+ "splay": {
+  "text": "把手指、双腿等向外张开、摊开；比 spread 更有“向外岔开”的形态。",
+  "batch": "2026-12-19-collection"
+ },
+ "spontaneity": {
+  "text": "不经安排、自然而然、随性而发的特质；比 impulsiveness 更褒义。",
+  "batch": "2026-12-19-collection"
+ },
+ "spree": {
+  "text": "一段时间里毫无节制地疯狂做某事（shopping spree 疯狂购物）；也可指一连串犯罪（killing spree）。",
+  "batch": "2026-12-19-collection"
+ },
+ "sprig": {
+  "text": "植物上剪下的一小枝嫩枝，常用于香草装饰（a sprig of parsley）。",
+  "batch": "2026-12-19-collection"
+ },
+ "spring": {
+  "text": "核心是“猛地弹起、冒出来”：跳起来，弹簧，泉水从地下冒出，突然出现（spring up），源自某处（spring from），突然抛出让人措手不及；万物冒芽的季节就是春天。",
+  "batch": "2026-12-19-collection"
+ },
+ "spur": {
+  "text": "骑马靴后跟上刺马前进的马刺：动词就是刺激、促进；on the spur of the moment 是一时冲动；从主干分出去的支脉、支线也像马刺一样伸出。",
+  "batch": "2026-12-19-collection"
+ },
+ "squabbles": {
+  "text": "为鸡毛蒜皮的小事吵来吵去；比 argument 更琐碎、更孩子气。",
+  "batch": "2026-12-19-collection"
+ },
+ "squat": {
+  "text": "核心是“缩成一团”：蹲下；矮胖敦实的；未经允许占住空房子居住（squatter）。",
+  "batch": "2026-12-19-collection"
+ },
+ "squeal": {
+  "text": "长而尖的叫声：猪、孩子尖叫，刹车尖响；俚语里“尖叫招供”就是告密。",
+  "batch": "2026-12-19-collection"
+ },
+ "squint": {
+  "text": "眯起眼睛看（因强光或看不清）；名词也指斜视。比 peer 更强调眯眼的动作。",
+  "batch": "2026-12-19-collection"
+ },
+ "stagger": {
+  "text": "走路摇摇晃晃、站不稳；消息让人震惊得要晃一下（staggering 惊人的）；把时间错开安排（staggered hours）。",
+  "batch": "2026-12-19-collection"
+ },
+ "stalwart": {
+  "text": "坚定可靠、长期忠实支持某组织的人（a party stalwart）；比 loyal 更有“中流砥柱”感。",
+  "batch": "2026-12-19-collection"
+ },
+ "standstill": {
+  "text": "完全停下来、一动不动的状态（traffic came to a standstill）；比 stop 更强调停滞的持续。",
+  "batch": "2026-12-19-collection"
+ },
+ "startling": {
+  "text": "让人吓一跳、出乎意料的（startling results）；比 surprising 更突然、更有冲击力。",
+  "batch": "2026-12-19-collection"
+ },
+ "status quo": {
+  "text": "拉丁语“现在的状况”：维持不变的现状（maintain the status quo）；常用于政治、社会。",
+  "batch": "2026-12-19-collection"
+ },
+ "stench": {
+  "text": "令人作呕的强烈恶臭；比喻腐败、丑闻的“臭味”（the stench of corruption）。比 smell 强烈且负面。",
+  "batch": "2026-12-19-collection"
+ },
+ "sterling": {
+  "text": "英国货币英镑；由“成色可靠的银币”引申为品质优秀、可靠的（sterling work），纯银标准叫 sterling silver。",
+  "batch": "2026-12-19-collection"
+ },
+ "stern": {
+  "text": "形容词是严厉、不苟言笑的（a stern look）；名词是船尾，与 bow（船头）相对，两个来源。",
+  "batch": "2026-12-19-collection"
+ },
+ "stethoscope": {
+  "text": "医生贴在胸口听心跳、呼吸声的听诊器（stetho- 胸 + scope 观察）。",
+  "batch": "2026-12-19-collection"
+ },
+ "stipulation": {
+  "text": "合同、协议中明确写下的规定或条件（stipulate 规定）；比 condition 更正式。",
+  "batch": "2026-12-19-collection"
+ },
+ "stoke": {
+  "text": "往火炉里添煤、拨火让火更旺；比喻煽动、激起情绪或矛盾（stoke fears）。",
+  "batch": "2026-12-19-collection"
+ },
+ "strafe": {
+  "text": "飞机低空飞行，用机枪对地面目标扫射。",
+  "batch": "2026-12-19-collection"
+ },
+ "straggler": {
+  "text": "走在队伍后面、跟不上大部队的人或动物（掉队者）。",
+  "batch": "2026-12-19-collection"
+ },
+ "strain": {
+  "text": "核心是“绷紧、拉紧”：把东西拉紧会拉伤，心理绷紧就是压力负担；竭力伸长耳朵听（strain to hear）；把液体挤过滤网就是过滤。品种、毒株和曲调来自另一词源。",
+  "batch": "2026-12-19-collection"
+ },
+ "strapping": {
+  "text": "高大魁梧、身强体壮的，多形容年轻人（a strapping young man）。",
+  "batch": "2026-12-19-collection"
+ },
+ "stratified": {
+  "text": "像岩层一样一层层分开的；社会阶层分明、等级森严的（stratified society）。",
+  "batch": "2026-12-19-collection"
+ },
+ "straw": {
+  "text": "干了的稻草麦秆，引申为吸管（中空像麦秆）；the last straw 是压垮骆驼的最后一根稻草。",
+  "batch": "2026-12-19-collection"
+ },
+ "streaked": {
+  "text": "带着一道一道条纹的（hair streaked with grey 头发夹杂几缕灰白）。",
+  "batch": "2026-12-19-collection"
+ },
+ "stream into": {
+  "text": "像水流一样源源不断地涌进来、鱼贯而入（people streamed into the hall）。",
+  "batch": "2026-12-19-collection"
+ },
+ "strenuous": {
+  "text": "需要使出全身力气的（strenuous exercise）；也形容努力坚持不懈、全力以赴（strenuous efforts）。比 hard 更强调耗费体力。",
+  "batch": "2026-12-19-collection"
+ },
+ "strewn": {
+  "text": "零零散散地撒满一地、到处都是的（strewn with toys）；比 scattered 更书面。",
+  "batch": "2026-12-19-collection"
+ },
+ "strike": {
+  "text": "核心是“猛地一击”：撞击、打击；想法突然击中你（It strikes me that）；停工一击是罢工；一下子敲定交易、平衡（strike a deal）；一笔划掉是删去。",
+  "batch": "2026-12-19-collection"
+ },
+ "striplight": {
+  "text": "长条形的荧光灯管，常装在办公室、厨房天花板上。",
+  "batch": "2026-12-19-collection"
+ },
+ "strobe": {
+  "text": "快速一闪一闪的频闪灯，常见于舞厅、摄影。",
+  "batch": "2026-12-19-collection"
+ },
+ "stumble": {
+  "text": "脚下一绊、踉跄：绊倒、跌跌撞撞；说话、做事磕磕绊绊出错；走着走着偶然撞见（stumble upon）。",
+  "batch": "2026-12-19-collection"
+ },
+ "suave": {
+  "text": "男子举止优雅、谈吐圆滑、待人周到（suavis 甜美）；比 charming 多了点世故，有时暗示不够真诚。",
+  "batch": "2026-12-19-collection"
+ },
+ "sublet": {
+  "text": "把自己租来的房子再转租给别人（sub- 次一级 + let 出租）。",
+  "batch": "2026-12-19-collection"
+ },
+ "subside": {
+  "text": "像隆起的东西慢慢沉回去（sub- 下 + sidere 坐）：风暴、疼痛、愤怒渐渐平息；洪水回落，地面下沉。比 decrease 更有“慢慢落回平静”的画面。",
+  "batch": "2026-12-19-collection"
+ },
+ "subsist": {
+  "text": "靠很少的东西勉强活下去（subsist on bread and water）；比 survive 更强调“只够维持最低生活”。",
+  "batch": "2026-12-19-collection"
+ },
+ "subversive": {
+  "text": "从下面翻转、悄悄动摇现有制度和权威的（sub- 下 + vert 翻转）；比 rebellious 更隐蔽、更有破坏性。",
+  "batch": "2026-12-19-collection"
+ },
+ "sullen": {
+  "text": "不高兴却不说出来，板着脸、闷声不吭地生闷气；天空阴沉也可用。比 sulky 更阴郁。",
+  "batch": "2026-12-19-collection"
+ },
+ "superfluous": {
+  "text": "多出来、溢出来的（super- 超 + flu 流），根本用不上的；比 unnecessary 更书面，带“多此一举”。",
+  "batch": "2026-12-19-collection"
+ },
+ "superstructure": {
+  "text": "建在基础之上的部分：船甲板以上、建筑地基以上的结构；马克思理论里的“上层建筑”。",
+  "batch": "2026-12-19-collection"
+ },
+ "swanky": {
+  "text": "口语，豪华阔气、显得很高档的（a swanky hotel），有时带点炫耀。",
+  "batch": "2026-12-19-collection"
+ },
+ "swastika": {
+  "text": "古老的吉祥符号卍，在印度教、佛教里象征好运；被纳粹采用后（卐）成了仇恨的标志。",
+  "batch": "2026-12-19-collection"
+ },
+ "sway": {
+  "text": "核心是“来回摆动”：树、身体左右摇摆；把别人的看法摆向自己一边，就是影响、左右；hold sway 是占据支配地位。",
+  "batch": "2026-12-19-collection"
+ },
+ "swerve": {
+  "text": "行进中为躲避东西突然急转方向（the car swerved）；比 turn 更突然、更带闪避意味。",
+  "batch": "2026-12-19-collection"
+ },
+ "swig": {
+  "text": "仰头大口地灌一口（多是酒）；比 sip 粗犷随意。",
+  "batch": "2026-12-19-collection"
+ },
+ "swindle": {
+  "text": "用花招骗取别人的钱财；比 cheat 更强调诈骗钱财，常是精心设计的骗局。",
+  "batch": "2026-12-19-collection"
+ },
+ "swirl": {
+  "text": "水、烟、裙摆等打着旋儿地转动；比 spin 更柔和流动，像旋涡。",
+  "batch": "2026-12-19-collection"
+ },
+ "swoop": {
+  "text": "像猛禽一样从高处俯冲扑下；警察突然出击搜捕也叫 swoop；in one fell swoop 是一下子全部搞定。",
+  "batch": "2026-12-19-collection"
+ },
+ "synagogue": {
+  "text": "犹太人聚会礼拜、学习经典的会堂。",
+  "batch": "2026-12-19-collection"
+ },
+ "syndicate": {
+  "text": "一群人或公司为共同生意联合起来的集团：财团、犯罪集团；文章、节目同时卖给多家媒体发表也叫 syndicate。",
+  "batch": "2026-12-19-collection"
+ },
+ "tableau": {
+  "text": "法语“画”：像一幅画一样静止、引人注目的场面；舞台上演员摆出不动的造型（活人画）。",
+  "batch": "2026-12-19-collection"
+ },
+ "tack": {
+  "text": "核心是“用小钉临时钉上”：图钉钉住；顺手加上一条（tack on）；帆船斜着迂回前进，引申为方针策略（change tack）。马具是 tackle 的缩写。",
+  "batch": "2026-12-19-collection"
+ },
+ "tamer": {
+  "text": "tame（驯服的）的比较级：更温顺、更平淡乏味的；名词是驯服猛兽的驯兽师（lion tamer）。",
+  "batch": "2026-12-19-collection"
+ },
+ "tantalizing": {
+  "text": "摆在眼前却够不着，让人心痒难耐的（来自希腊神话坦塔罗斯，水果和水总是够不到）；比 tempting 多了“可望不可即”。",
+  "batch": "2026-12-19-collection"
+ },
+ "tantamount": {
+  "text": "在效果上等于、差不多就是（tantamount to）；常用于说某行为实际上等同于坏事，比 equivalent 更带强调。",
+  "batch": "2026-12-19-collection"
+ },
+ "taper": {
+  "text": "像蜡烛一样一头粗一头细地慢慢变细；数量、活动逐渐减少（taper off）；名词是细长的蜡烛。",
+  "batch": "2026-12-19-collection"
+ },
+ "tarmac": {
+  "text": "柏油碎石路面（来自 tar 柏油 + macadam）；机场的停机坪、跑道也常叫 the tarmac。",
+  "batch": "2026-12-19-collection"
+ },
+ "tarot": {
+  "text": "用 78 张带图案的纸牌占卜的方法，即塔罗牌。",
+  "batch": "2026-12-19-collection"
+ },
+ "tart": {
+  "text": "几个来源：名词是敞口的水果挞；形容词是味道酸，引申为说话尖酸刻薄；英俚也指举止轻佻的女人（冒犯）。",
+  "batch": "2026-12-19-collection"
+ },
+ "tedium": {
+  "text": "长时间重复单调、让人厌烦的乏味感（tedious 乏味的）；比 boredom 更偏事物本身的沉闷。",
+  "batch": "2026-12-19-collection"
+ },
+ "teeter": {
+  "text": "摇摇晃晃、快要失去平衡倒下（teeter on high heels）；比喻濒临某种危险边缘（teeter on the brink of）。",
+  "batch": "2026-12-19-collection"
+ },
+ "temperament": {
+  "text": "一个人天生、稳定的“情绪底色”（急、慢、敏感、沉稳），比 personality 更偏天生和情绪反应；说某人有 temperament 则往往指脾气大、爱发作。",
+  "batch": "2026-12-19-collection"
+ },
+ "tenuous": {
+  "text": "细得像一根丝、随时会断的：联系、证据薄弱牵强（a tenuous link），地位不稳固。比 weak 更有“细若游丝”的感觉。",
+  "batch": "2026-12-19-collection"
+ },
+ "testament": {
+  "text": "核心是“作证”：证明某事的有力证据（a testament to）；临终时郑重留下的遗嘱；上帝与人立约的《旧约》《新约》。",
+  "batch": "2026-12-19-collection"
+ },
+ "thatch": {
+  "text": "用稻草、芦苇等铺成的茅草屋顶；比喻头上浓密蓬乱的头发。",
+  "batch": "2026-12-19-collection"
+ },
+ "thresh": {
+  "text": "用工具或机器把谷粒从稻麦秆上打下来（脱粒）；thrash（痛打）由它而来。",
+  "batch": "2026-12-19-collection"
+ },
+ "thwart": {
+  "text": "横着拦住别人的路，使计划、企图落空（thwart a plan）；比 prevent 更有“从中作梗”的意味。",
+  "batch": "2026-12-19-collection"
+ },
+ "tipple": {
+  "text": "经常小酌、爱喝两口；名词是口语里“喝的酒”（What's your tipple?）。",
+  "batch": "2026-12-19-collection"
+ },
+ "tit for tat": {
+  "text": "你打我一下我还你一下，以同样方式报复；多指小规模、来回的报复。",
+  "batch": "2026-12-19-collection"
+ },
+ "toehold": {
+  "text": "攀岩时刚好能放进脚尖的小凹处；比喻在新领域刚站稳的一个小立足点（gain a toehold）。",
+  "batch": "2026-12-19-collection"
+ },
+ "tomb": {
+  "text": "埋葬死者的坟墓，尤指有石碑、墓室的大墓；比 grave 更庄重宏大。",
+  "batch": "2026-12-19-collection"
+ },
+ "trample": {
+  "text": "用脚重重地踩来踩去，踩坏、踩伤；比喻粗暴地无视、践踏别人的权利和感情（trample on）。",
+  "batch": "2026-12-19-collection"
+ },
+ "treacherous": {
+  "text": "表面看不出却暗藏危险的：路、冰面、天气凶险；人表面友好却会背叛，就是奸诈。比 dangerous 多了“暗藏陷阱”。",
+  "batch": "2026-12-19-collection"
+ },
+ "treachery": {
+  "text": "辜负信任、在背后出卖朋友或国家；比 betrayal 更强调阴险狡诈。",
+  "batch": "2026-12-19-collection"
+ },
+ "trek": {
+  "text": "长途、艰苦、多半徒步的跋涉（源自南非布尔人迁徙）；比 journey 更强调累和远。",
+  "batch": "2026-12-19-collection"
+ },
+ "tributary": {
+  "text": "流入大河的小河（支流）；历史上向强国进贡的附属国也叫 tributary。",
+  "batch": "2026-12-19-collection"
+ },
+ "tribute": {
+  "text": "核心是“献上的东西”：古代向强国进贡的贡品；向人献上的敬意、颂词（pay tribute to）；成果本身就证明了某种品质（a tribute to his skill）。",
+  "batch": "2026-12-19-collection"
+ },
+ "triceratops": {
+  "text": "头上长着三只角、颈部有骨质褶边的大型植食恐龙（三角龙）。",
+  "batch": "2026-12-19-collection"
+ },
+ "triumvirate": {
+  "text": "古罗马的“三人执政”：三个人共同掌权的统治集团，泛指三巨头。",
+  "batch": "2026-12-19-collection"
+ },
+ "tryst": {
+  "text": "恋人之间秘密的幽会；比 date 更有偷偷摸摸、浪漫的味道。",
+  "batch": "2026-12-19-collection"
+ },
+ "tuberculosis": {
+  "text": "由结核杆菌引起的传染病，最常见的是肺结核，简称 TB。",
+  "batch": "2026-12-19-collection"
+ },
+ "tumultuous": {
+  "text": "像人群骚动一样喧闹混乱的（tumult 骚乱）：局势动荡；掌声、欢迎热烈喧腾。比 chaotic 多了热烈的声势。",
+  "batch": "2026-12-19-collection"
+ },
+ "turban": {
+  "text": "穆斯林、锡克教徒等男子用长布缠在头上的头巾。",
+  "batch": "2026-12-19-collection"
+ },
+ "turmoil": {
+  "text": "大规模的混乱动荡（political turmoil）；也指内心的慌乱不安（in turmoil）。比 confusion 更剧烈。",
+  "batch": "2026-12-19-collection"
+ },
+ "turnip": {
+  "text": "一种圆形的白色根茎蔬菜（芜菁），常做汤或炖菜。",
+  "batch": "2026-12-19-collection"
+ },
+ "turret": {
+  "text": "城堡角上的小塔楼；坦克、军舰上能转动的炮塔。",
+  "batch": "2026-12-19-collection"
+ },
+ "tycoonish": {
+  "text": "带着大亨那种财大气粗、作风强势的派头的（tycoon 大亨）。",
+  "batch": "2026-12-19-collection"
+ },
+ "ubiquitous": {
+  "text": "无论走到哪儿都能看到的（ubique 到处）；比 common 更强调“遍布每个角落”，常带点“多到烦”。",
+  "batch": "2026-12-19-collection"
+ },
+ "ulcer": {
+  "text": "皮肤或胃肠黏膜上溃烂的伤口，如胃溃疡（stomach ulcer）。",
+  "batch": "2026-12-19-collection"
+ },
+ "uncanny": {
+  "text": "怪得说不清道理、让人有点发毛的（an uncanny resemblance 像得出奇）；比 strange 多了神秘诡异。",
+  "batch": "2026-12-19-collection"
+ },
+ "undauntable": {
+  "text": "无论遇到什么困难都吓不倒、不退缩的（daunt 使胆怯）；常用 undaunted。",
+  "batch": "2026-12-19-collection"
+ },
+ "undebonair": {
+  "text": "不潇洒、缺乏风度的（debonair 的反义），较少见的生造用法。",
+  "batch": "2026-12-19-collection"
+ },
+ "undertaker": {
+  "text": "操办丧葬事务的人（殡仪员），美式更常说 funeral director。",
+  "batch": "2026-12-19-collection"
+ },
+ "unintelligible": {
+  "text": "说的、写的根本听不懂、看不明白的；比 unclear 程度更深，几乎无法辨认。",
+  "batch": "2026-12-19-collection"
+ },
+ "universality": {
+  "text": "普遍适用于一切人或情况的特性（the universality of human rights）。",
+  "batch": "2026-12-19-collection"
+ },
+ "unnerve": {
+  "text": "让人失去镇定和勇气、心里发毛（nerve 胆量）；比 frighten 更强调“乱了阵脚”。",
+  "batch": "2026-12-19-collection"
+ },
+ "unpretentious": {
+  "text": "不装腔作势、朴实不做作的（人、餐馆、房子）；带褒义，比 simple 更有“亲切实在”的感觉。",
+  "batch": "2026-12-19-collection"
+ },
+ "unruly": {
+  "text": "不受规矩管束、难以控制的（unruly crowd、children）；头发乱糟糟、不服帖也叫 unruly。",
+  "batch": "2026-12-19-collection"
+ },
+ "unscathed": {
+  "text": "经历危险后毫发无损的（escape unscathed）；比 unharmed 更有“幸免于难”的意味。",
+  "batch": "2026-12-19-collection"
+ },
+ "untrammeled": {
+  "text": "不受任何束缚、自由自在的（trammel 原指捕鸟网、马的绊绳）；书面。",
+  "batch": "2026-12-19-collection"
+ },
+ "unwitting": {
+  "text": "自己并不知道、无意中的（an unwitting accomplice 不知情的帮凶）；比 unaware 更强调“被卷入而不自知”。",
+  "batch": "2026-12-19-collection"
+ },
+ "upheaval": {
+  "text": "像大地被掀起来一样的剧烈变动（political upheaval）；比 change 更猛烈、更有破坏性。",
+  "batch": "2026-12-19-collection"
+ },
+ "uproar": {
+  "text": "一大群人突然吵闹骚动；公众对某事强烈抗议、一片哗然。比 noise 更有愤怒或激动的情绪。",
+  "batch": "2026-12-19-collection"
+ },
+ "uproarious": {
+  "text": "让人笑得前仰后合、闹哄哄的（uproarious laughter）；比 funny 程度强得多。",
+  "batch": "2026-12-19-collection"
+ },
+ "usher": {
+  "text": "核心是“领着人走进来”：剧院里领人入座的引座员；引领新时代、新事物到来（usher in a new era）。",
+  "batch": "2026-12-19-collection"
+ },
+ "utterly": {
+  "text": "彻底地、完全地，常修饰负面或极端的词（utterly ridiculous）；比 completely 更带感情色彩。",
+  "batch": "2026-12-19-collection"
+ },
+ "vacate": {
+  "text": "把地方空出来（同 vacant）：腾出房间、座位；辞去职位；法律上撤销判决。比 leave 更正式。",
+  "batch": "2026-12-19-collection"
+ },
+ "valise": {
+  "text": "旧式的小型手提旅行箱。",
+  "batch": "2026-12-19-collection"
+ },
+ "vandalism": {
+  "text": "故意破坏、毁坏公共或他人财物（如涂鸦、砸玻璃），源自洗劫罗马的汪达尔人。",
+  "batch": "2026-12-19-collection"
+ },
+ "vantage": {
+  "text": "居高临下、看得清楚的有利位置（vantage point 观察点）；也引申为看问题的角度。",
+  "batch": "2026-12-19-collection"
+ },
+ "veer": {
+  "text": "行进中突然改变方向（veer off the road）；观点、话题突然转向。比 turn 更突然，比 swerve 更偏方向渐变。",
+  "batch": "2026-12-19-collection"
+ },
+ "vegetation": {
+  "text": "某地区覆盖地面的所有植物的总称（植被）；比 plants 更宏观。",
+  "batch": "2026-12-19-collection"
+ },
+ "vehement": {
+  "text": "情绪、意见激烈强烈的（vehement opposition）；比 strong 更带激动的力度。",
+  "batch": "2026-12-19-collection"
+ },
+ "veneer": {
+  "text": "贴在普通木料表面的一层漂亮薄木板；比喻掩盖真实本质的表面伪装（a veneer of politeness）。",
+  "batch": "2026-12-19-collection"
+ },
+ "verge": {
+  "text": "边缘：路边的草带；在某事的边缘就是濒于（on the verge of tears）；动词 verge on 接近某种状态。",
+  "batch": "2026-12-19-collection"
+ },
+ "vicar": {
+  "text": "英国国教中负责一个教区的牧师。",
+  "batch": "2026-12-19-collection"
+ },
+ "villa": {
+  "text": "乡间或海边带花园的大别墅，多用于度假；古罗马指乡间庄园。",
+  "batch": "2026-12-19-collection"
+ },
+ "vivacious": {
+  "text": "活泼开朗、神采飞扬、富有感染力的（多形容女性）（viv- 生命）；比 lively 更有魅力。",
+  "batch": "2026-12-19-collection"
+ },
+ "voyeur": {
+  "text": "法语“看的人”：靠偷看别人隐私尤其是性行为获得满足的人；也泛指爱窥探他人私事的人。",
+  "batch": "2026-12-19-collection"
+ },
+ "wad": {
+  "text": "一团揉在一起的软东西（纸、棉花）；一厚沓钞票（a wad of cash）。",
+  "batch": "2026-12-19-collection"
+ },
+ "wade": {
+  "text": "在水里一步步蹚着走；比喻费力地处理一大堆枯燥的东西（wade through paperwork）。",
+  "batch": "2026-12-19-collection"
+ },
+ "wail": {
+  "text": "拖长声音的悲痛哀号；警笛、风声的长鸣也可用。比 cry 更凄厉。",
+  "batch": "2026-12-19-collection"
+ },
+ "wangle": {
+  "text": "口语，用巧妙手段或耍点小花招弄到想要的东西（wangle a free ticket）；比 get 更带“钻空子”的意味。",
+  "batch": "2026-12-19-collection"
+ },
+ "wanton": {
+  "text": "毫无理由、肆无忌惮的（wanton destruction）；旧用法指放荡的。比 deliberate 更带“毫无顾忌”的谴责。",
+  "batch": "2026-12-19-collection"
+ },
+ "warden": {
+  "text": "负责看管某地的人：监狱长、宿舍管理员、公园管理员。",
+  "batch": "2026-12-19-collection"
+ },
+ "wardrobe": {
+  "text": "放衣服的大衣柜；引申为一个人拥有的全部衣服。",
+  "batch": "2026-12-19-collection"
+ },
+ "wary": {
+  "text": "对可能的危险或欺骗心存戒备、小心提防（wary of strangers）；比 careful 更带怀疑。",
+  "batch": "2026-12-19-collection"
+ },
+ "watchful": {
+  "text": "一直睁大眼睛、留心观察以防出事的（under the watchful eye of）；比 alert 更强调持续关注。",
+  "batch": "2026-12-19-collection"
+ },
+ "weary": {
+  "text": "累到骨子里的疲倦；对一件事反复太多次而厌倦（weary of）。比 tired 更深、更持久。",
+  "batch": "2026-12-19-collection"
+ },
+ "wheedle": {
+  "text": "用好话、撒娇哄着别人给东西或做事（wheedle sb into doing）；比 persuade 更带讨好、耍赖。",
+  "batch": "2026-12-19-collection"
+ },
+ "whiff": {
+  "text": "轻轻飘来的一股气味；引申为一丝迹象（a whiff of scandal）；运动中挥杆、挥棒落空也叫 whiff。",
+  "batch": "2026-12-19-collection"
+ },
+ "whim": {
+  "text": "突然冒出来、没什么理由的念头（on a whim 一时兴起）；比 impulse 更轻飘随意。",
+  "batch": "2026-12-19-collection"
+ },
+ "whimsical": {
+  "text": "充满奇思妙想、古灵精怪的有趣（whimsical illustrations）；也指心思反复无常。比 fanciful 更俏皮可爱。",
+  "batch": "2026-12-19-collection"
+ },
+ "whiz": {
+  "text": "核心是“嗖的一声”：东西嗖地飞过；某方面反应快、本事大的高手（a computer whiz）。",
+  "batch": "2026-12-19-collection"
+ },
+ "wilt": {
+  "text": "花草缺水后蔫下来、耷拉着；人因热或累变得无精打采、泄气。比 wither 更暂时，浇水还能缓过来。",
+  "batch": "2026-12-19-collection"
+ },
+ "wily": {
+  "text": "老谋深算、善于用计骗人的（a wily fox）；比 cunning 更有“老狐狸”的感觉。",
+  "batch": "2026-12-19-collection"
+ },
+ "wispy": {
+  "text": "wisp 是“一小缕”：形容头发、云、烟细细的、稀稀的，一缕缕飘着，轻得好像一吹就散；比 thin 更有轻飘、柔弱的画面。",
+  "batch": "2026-12-19-collection"
+ },
+ "wistful": {
+  "text": "带着淡淡的惆怅，怀念过去或渴望得不到的东西（a wistful smile）；比 sad 更轻柔、更有怀旧感。",
+  "batch": "2026-12-19-collection"
+ },
+ "wit": {
+  "text": "核心是“脑子灵”：说话机智风趣，有这种本事的人；复数 wits 是头脑和理智（at one's wits' end 计穷智竭）。",
+  "batch": "2026-12-19-collection"
+ },
+ "with bearing of": {
+  "text": "不是固定短语：bearing 指举止仪态，with the bearing of 就是“带着……的风度、气派”（with the bearing of a soldier）。",
+  "batch": "2026-12-19-collection"
+ },
+ "withhold": {
+  "text": "该给的东西攥在手里不给（with- 往回 + hold）：扣留款项、拒绝给予；把信息藏着不说就是隐瞒。",
+  "batch": "2026-12-19-collection"
+ },
+ "wrenching": {
+  "text": "像被狠狠拧了一把般揪心的（gut-wrenching、heart-wrenching）；本义是用力猛拧。比 painful 更强烈。",
+  "batch": "2026-12-19-collection"
+ },
+ "writhe": {
+  "text": "因剧痛而身体扭来扭去、翻滚；也指因羞愧尴尬而浑身难受。比 twist 更痛苦。",
+  "batch": "2026-12-19-collection"
+ },
+ "wry": {
+  "text": "嘴角歪向一边：带着无奈或讽刺意味的苦笑、冷幽默（a wry smile）；比 ironic 更含蓄，多带自嘲。",
+  "batch": "2026-12-19-collection"
+ },
+ "yearning": {
+  "text": "长久而强烈的思念和渴望，常带一丝伤感（a yearning for home）；比 desire 更深情、更持久。",
+  "batch": "2026-12-19-collection"
+ },
+ "zest": {
+  "text": "核心是“橙皮屑”：给菜提味的柑橘外皮碎屑；引申为对生活、事物的热情与兴致（zest for life）。",
+  "batch": "2026-12-19-collection"
+ },
+ "zestful": {
+  "text": "充满热情和活力的，做事兴致勃勃（zest 热情）。",
+  "batch": "2026-12-19-collection"
+ },
+ "zinger": {
+  "text": "一句又快又准、让人拍案的俏皮话或犀利反击；美式口语。",
+  "batch": "2026-12-19-collection"
+ }
+}
