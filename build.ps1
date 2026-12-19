@@ -1,21 +1,82 @@
+# Builds Leaf.exe and checks it. One command does everything:
+#   .\pack            (or double-click pack.cmd)
+#   .\pack -Test      also run the unit and front-end tests first
+#   .\pack -NoSmoke   skip the packaged smoke test
+# A running Leaf.exe is renamed aside first (Windows allows renaming a running
+# exe); if the build or the smoke test fails, the previous Leaf.exe is restored.
+param([switch]$Test, [switch]$NoSmoke)
+
 $ErrorActionPreference = 'Stop'
 $taskRoot = $PSScriptRoot
 Set-Location -LiteralPath $taskRoot
-$env:PYTHONPATH = Join-Path $taskRoot 'vendor'
-# PyInstaller is not part of the repository: install it with `pip install pyinstaller`.
-# Small files travel inside Leaf.exe. The two large dictionaries (about 180 MB)
-# stay in the data folder next to Leaf.exe, so launching does not unpack them
-# to a temporary folder every time.
-$taskWeb = (Join-Path $taskRoot 'web') + ';web'
-$taskManifest = (Join-Path $taskRoot 'data\manifest.json') + ';data'
-$taskInsights = (Join-Path $taskRoot 'data\insights.json') + ';data'
-$taskLicenses = (Join-Path $taskRoot 'licenses') + ';licenses'
-$taskCore = (Join-Path $taskRoot 'definitions\core.json') + ';definitions'
-$taskVariants = (Join-Path $taskRoot 'definitions\variants.json') + ';definitions'
-$taskGist = (Join-Path $taskRoot 'definitions\gist.json') + ';definitions'
+$started = Get-Date
+function Write-Step($text) { Write-Host "==> $text" -ForegroundColor Cyan }
+function Invoke-Native($what, [scriptblock]$command) {
+  & $command
+  if ($LASTEXITCODE -ne 0) { throw "$what failed (exit code $LASTEXITCODE)." }
+}
+
 foreach ($required in 'data\dictionary.sqlite3', 'data\learner.sqlite3') {
   if (-not (Test-Path -LiteralPath (Join-Path $taskRoot $required))) { throw "Missing $required" }
 }
-python -m PyInstaller --noconfirm --windowed --onefile --name Leaf --distpath $taskRoot --workpath (Join-Path $taskRoot 'build') --specpath (Join-Path $taskRoot 'build') --paths (Join-Path $taskRoot 'vendor') --hidden-import fsrs --exclude-module fsrs.optimizer --exclude-module torch --exclude-module pandas --exclude-module numpy --add-data $taskWeb --add-data $taskManifest --add-data $taskInsights --add-data $taskLicenses --add-data $taskCore --add-data $taskVariants --add-data $taskGist (Join-Path $taskRoot 'app.py')
-if ($LASTEXITCODE -ne 0) { throw 'Packaging failed.' }
-Write-Host 'Built Leaf.exe. Keep it next to the data and user_data folders.'
+
+python -c "import importlib.util, sys; sys.exit(0 if importlib.util.find_spec('PyInstaller') else 1)"
+if ($LASTEXITCODE -ne 0) {
+  Write-Step 'Installing PyInstaller'
+  Invoke-Native 'Installing PyInstaller' { python -m pip install pyinstaller }
+}
+
+if ($Test) {
+  Write-Step 'Running unit tests'
+  Invoke-Native 'Unit tests' { python -m unittest discover -s tests }
+  Write-Step 'Running front-end tests'
+  Invoke-Native 'Front-end tests' { node --test tests/test_requests.cjs tests/test_study.cjs }
+}
+
+$exe = Join-Path $taskRoot 'Leaf.exe'
+$previous = $null
+if (Test-Path -LiteralPath $exe) {
+  $previous = Join-Path $taskRoot ('Leaf.old-{0:yyyyMMdd-HHmmss}.exe' -f (Get-Date))
+  Move-Item -LiteralPath $exe -Destination $previous
+}
+function Restore-Previous {
+  if ($previous -and (Test-Path -LiteralPath $previous)) {
+    if (Test-Path -LiteralPath $exe) { Move-Item -LiteralPath $exe -Destination (Join-Path $taskRoot 'Leaf.failed.exe') -Force }
+    Move-Item -LiteralPath $previous -Destination $exe
+    Write-Host 'Restored the previous Leaf.exe.' -ForegroundColor Yellow
+  }
+}
+
+try {
+  Write-Step 'Packaging Leaf.exe'
+  $env:PYTHONPATH = Join-Path $taskRoot 'vendor'
+  # Small files travel inside Leaf.exe. The two large dictionaries (about 180 MB)
+  # stay in the data folder next to Leaf.exe, so launching does not unpack them
+  # to a temporary folder every time.
+  $addData = foreach ($item in 'web;web', 'data\manifest.json;data', 'data\insights.json;data', 'licenses;licenses',
+                               'definitions\core.json;definitions', 'definitions\variants.json;definitions', 'definitions\gist.json;definitions') {
+    $source, $target = $item -split ';'
+    '--add-data'; ((Join-Path $taskRoot $source) + ';' + $target)
+  }
+  Invoke-Native 'Packaging' {
+    python -m PyInstaller --noconfirm --log-level WARN --windowed --onefile --name Leaf --distpath $taskRoot `
+      --workpath (Join-Path $taskRoot 'build') --specpath (Join-Path $taskRoot 'build') --paths (Join-Path $taskRoot 'vendor') `
+      --hidden-import fsrs --exclude-module fsrs.optimizer --exclude-module torch --exclude-module pandas --exclude-module numpy `
+      @addData (Join-Path $taskRoot 'app.py')
+  }
+  if (-not $NoSmoke) {
+    Write-Step 'Smoke-testing the packaged Leaf.exe on disposable data'
+    Invoke-Native 'Smoke test' { python tests/packaged_smoke.py }
+  }
+} catch {
+  Restore-Previous
+  Write-Host "FAILED: $($_.Exception.Message)" -ForegroundColor Red
+  exit 1
+}
+
+# Old copies that are still running stay locked; they are removed on a later build.
+Get-ChildItem -LiteralPath $taskRoot -Filter 'Leaf.old-*.exe' | ForEach-Object {
+  try { Remove-Item -LiteralPath $_.FullName -Force -ErrorAction Stop } catch {}
+}
+$seconds = [int]((Get-Date) - $started).TotalSeconds
+Write-Host "Built Leaf.exe in $seconds s. Keep it next to the data and user_data folders; close and reopen Leaf to use it." -ForegroundColor Green

@@ -34,16 +34,21 @@ Start an isolated test instance in PowerShell.
 python app.py --no-browser --port 49195 --data-dir "$env:TEMP\leaf-test-data"
 ```
 
-运行回归测试并验证打包。
+一条命令打包：生成 `Leaf.exe` 并在临时数据上做冒烟测试；正在运行的旧版会先改名让开，失败时自动恢复旧版。加 `-Test` 先跑全部回归测试，加 `-NoSmoke` 跳过冒烟测试。也可以直接双击 `pack.cmd`。
 
-Run the regression tests and verify the Windows build.
+Build with one command: it packages `Leaf.exe` and smoke-tests it on disposable data. A running copy is renamed aside first, and the previous build comes back if anything fails. Add `-Test` to run the regression tests first, or `-NoSmoke` to skip the smoke test. Double-clicking `pack.cmd` works too.
+
+```powershell
+.\pack
+```
+
+单独运行回归测试。
+
+Run the regression tests on their own.
 
 ```powershell
 python -m unittest discover -s tests
 node --test tests/test_requests.cjs tests/test_study.cjs
-python -m pip install pyinstaller
-powershell -ExecutionPolicy Bypass -File build.ps1
-python tests/packaged_smoke.py
 ```
 
 [代码结构与约定 · Project layout and conventions](AGENTS.md)

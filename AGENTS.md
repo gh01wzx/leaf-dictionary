@@ -52,11 +52,9 @@ The ledger is bundled into the exe and shown for every word it covers, collected
 
 ## Build and release
 
-```bash
-python -m unittest discover -s tests
-node --test tests/test_requests.cjs tests/test_study.cjs
-powershell -ExecutionPolicy Bypass -File build.ps1   # needs: pip install pyinstaller
-python tests/packaged_smoke.py
+```powershell
+.\pack          # build.ps1 via pack.cmd: installs PyInstaller if missing, builds Leaf.exe, runs tests/packaged_smoke.py
+.\pack -Test    # also runs the unit and node tests first; -NoSmoke skips the smoke test
 ```
 
-`Leaf.exe` stops when its last window closes, and a newer build replaces an older running one on launch, so the owner only needs to close and reopen the window after a rebuild. If `Leaf.exe` is locked during a build, rename it aside first (Windows allows renaming a running exe).
+`Leaf.exe` stops when its last window closes, and a newer build replaces an older running one on launch, so the owner only needs to close and reopen the window after a rebuild. `build.ps1` renames a running `Leaf.exe` aside (`Leaf.old-*.exe`, deleted on a later build once unlocked) and restores it if packaging or the smoke test fails. The onefile exe spawns a child process: stop test instances with `taskkill /T`, not just the parent.
