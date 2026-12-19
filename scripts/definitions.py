@@ -13,7 +13,7 @@ format described in definitions/README.md; this tool checks and applies them.
     python scripts/definitions.py words --count 1000       # common dictionary words not curated yet -> inbox chunks
     python scripts/definitions.py audit FILE               # 【常用】 lines that match no dictionary sense
 
-All commands that read the collection accept --data-dir (default: user_data).
+All commands that read the collection accept --data-dir (default: Documents/tools data/Leaf).
 """
 from __future__ import annotations
 

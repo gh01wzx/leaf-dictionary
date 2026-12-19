@@ -1,5 +1,8 @@
 * text=auto eol=lf
 *.ps1 text eol=crlf
+*.cmd text eol=crlf
+*.sh text eol=lf
+*.command text eol=lf
 *.sqlite3 binary
 *.gz binary
 *.exe binary

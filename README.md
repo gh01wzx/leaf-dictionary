@@ -4,23 +4,23 @@
 
 ## 中文
 
-Leaf 是一款 Windows 离线英汉阅读词典，支持 FSRS-6 生词复习。无需账号或网络。
+Leaf 是一款离线英汉阅读词典（Windows 和 macOS），支持 FSRS-6 生词复习。无需账号或网络。
 
-- 在仓库目录运行 `python app.py`（Python 3.11+）即可**启动**。也可以按下方命令打包，再双击 `Leaf.exe`，并将 `data/` 词库和它放在同一目录。
+- **启动**：Windows 双击 `Leaf.exe`（用 `.\pack` 生成），Mac 双击 `Leaf.app`（用 `./pack.sh` 生成）或 `Leaf.command`；也可以在仓库目录运行 `python app.py`。需要 Python 3.11+，`data/` 词库要和程序放在同一目录。
 - 输入单词或粘贴原文后点词**查询**。按 `S` 收录，可保存原句、编辑释义，也可以按建议收录原形。
 - 按 `R` 开始**复习**，空格翻看词义，按 `1`–`3` 评分，`Ctrl+Z` 撤销。词义和拼写分别排期，先复习到期词，再按每日预算安排新词。学习日从本机凌晨 4 点开始。
-- 生词本、复习记录、个人释义和设置保存在本机 `user_data/learning.sqlite3`。设置支持导出 `.leafbackup` **备份**和导入旧 JSON。合并保留本机已有词的排期、个人释义和设置。完整恢复用备份替换这些学习数据。
+- 生词本、复习记录、个人释义、设置和自动备份保存在 `文档/tools data/Leaf/`（Windows：`C:\Users\用户名\Documents\tools data\Leaf`，Mac：`~/Documents/tools data/Leaf`），第一次启动时自动创建，以后直接读取。1.6 之前保存在程序旁的 `user_data/`，新版第一次启动时会自动复制过去，旧文件夹原样保留作备份。设置支持导出 `.leafbackup` **备份**和导入旧 JSON。合并保留本机已有词的排期、个人释义和设置。完整恢复用备份替换这些学习数据。
 
 词库以 Open Dictionary 为主，由 ECDICT 补充。参见[数据许可](licenses/)、[词库审校](reviews/README.md)和[核心释义维护](definitions/README.md)。
 
 ## English
 
-Leaf is an offline English–Chinese reading dictionary for Windows with FSRS-6 vocabulary review. It works without an account or an internet connection.
+Leaf is an offline English–Chinese reading dictionary for Windows and macOS with FSRS-6 vocabulary review. It works without an account or an internet connection.
 
-- **Start Leaf** by running `python app.py` from the repository (Python 3.11+). You can also build `Leaf.exe` with the commands below, then open it with the `data/` dictionary folder alongside it.
+- **Start Leaf** with `Leaf.exe` on Windows (built by `.\pack`) or `Leaf.app` on a Mac (built by `./pack.sh`, or double-click `Leaf.command`), or run `python app.py` from the repository. Python 3.11+ is required, and the `data/` dictionary folder stays next to the program.
 - **Look up a word** by typing it or clicking it in a pasted passage. Press `S` to save it. You can keep the source sentence, edit the definition, or save the suggested base form.
 - **Review** with `R`, reveal the meaning with Space, rate recall with `1`–`3`, and undo with `Ctrl+Z`. Meaning recall and spelling have separate schedules. Due reviews come first, then new words based on the daily time budget. The study day starts at 4 a.m. local time.
-- Vocabulary, review history, custom definitions, and settings stay in `user_data/learning.sqlite3`. Use Settings to export a `.leafbackup` **backup** or import legacy JSON. Merging preserves local schedules, custom definitions, and settings. A full restore replaces the local learning data with the backup.
+- Vocabulary, review history, custom definitions, settings, and automatic backups stay in `Documents/tools data/Leaf/` (Windows: `C:\Users\<you>\Documents\tools data\Leaf`, Mac: `~/Documents/tools data/Leaf`), created on first launch. Builds before 1.6 kept them in `user_data/` next to the program; the first launch of 1.6 copies that folder over and leaves the original untouched as a backup. Use Settings to export a `.leafbackup` **backup** or import legacy JSON. Merging preserves local schedules, custom definitions, and settings. A full restore replaces the local learning data with the backup.
 
 Leaf uses Open Dictionary, with ECDICT as a fallback. See the [data licenses](licenses/), [dictionary audits](reviews/README.md), and [definition maintenance guide](definitions/README.md).
 
@@ -40,6 +40,14 @@ Build with one command: it packages `Leaf.exe` and smoke-tests it on disposable 
 
 ```powershell
 .\pack
+```
+
+Mac 上同样一条命令，生成 `Leaf.app`（PyInstaller 装在 `build/mac-venv`，不动系统 Python）。第一次打开时 macOS 会询问能否访问“文稿”文件夹，选择允许。
+
+On a Mac the same one command builds `Leaf.app` (PyInstaller goes into `build/mac-venv`, leaving the system Python alone). On first launch macOS asks whether Leaf may access the Documents folder; allow it.
+
+```bash
+./pack.sh
 ```
 
 单独运行回归测试。

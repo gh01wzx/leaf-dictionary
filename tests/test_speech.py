@@ -1,4 +1,5 @@
 import io
+from pathlib import Path
 import json
 import sys
 import threading
@@ -34,7 +35,34 @@ class SpeechTests(unittest.TestCase):
             self.assertTrue(status['offline'])
             with self.assertRaises(speech.SpeechUnavailable):speech.pronounce({'word':'field'})
 
-    @unittest.skipUnless(sys.platform=='win32','Windows speech engine required')
+    def test_mac_voice_list_skips_novelty_voices_and_puts_natural_ones_first(self):
+        listing='''Albert              en_US    # Hello! My name is Albert.
+Bubbles             en_US    # Pull the string.
+Alex                en_US    # Most people recognize me by my voice.
+Daniel              en_GB    # Hello, my name is Daniel.
+Eddy (English (US)) en_US    # Hello! My name is Eddy.
+Samantha            en_US    # Hello, my name is Samantha.
+Thomas              fr_FR    # Bonjour, je m'appelle Thomas.'''
+        self.assertEqual(speech.parse_mac_voices(listing),
+            (('Samantha','en-US'),('Alex','en-US'),('Daniel','en-GB'),('Eddy (English (US))','en-US')))
+
+    def test_mac_speech_reads_the_word_from_stdin_and_slows_the_rate(self):
+        calls=[]
+        def fake_say(arguments,text=None):
+            calls.append((arguments,text))
+            Path(arguments[arguments.index('-o')+1]).write_bytes(b'RIFF-wave')
+            return b''
+        with patch.object(speech,'run_say',side_effect=fake_say):
+            self.assertEqual(speech.mac_speak('-ish','Samantha',True),b'RIFF-wave')
+            speech.mac_speak('field','Daniel',False)
+        (slow,word),(normal,_)=calls
+        self.assertEqual(word,'-ish')
+        self.assertNotIn('-ish',slow)
+        self.assertEqual(slow[slow.index('-r')+1],'120')
+        self.assertNotIn('-r',normal)
+        self.assertEqual(slow[-2:],['-f','-'])
+
+    @unittest.skipUnless(sys.platform in ('win32','darwin'),'Windows or macOS speech engine required')
     def test_actual_local_english_audio_and_slow_rate(self):
         status=speech.speech_status()
         if not status['available']:self.skipTest(status['message'])

@@ -23,7 +23,8 @@ def main():
     args = parser.parse_args()
     expected_version = re.search(r"^VERSION = '([^']+)'", (ROOT / 'app.py').read_text(encoding='utf-8'), re.M)[1]
     with tempfile.TemporaryDirectory(prefix='leaf-packaged-') as temp:
-        program = [sys.executable, str(ROOT / 'app.py')] if args.source else [str(ROOT / 'Leaf.exe')]
+        packaged = ROOT / 'Leaf.app' / 'Contents' / 'MacOS' / 'Leaf' if sys.platform == 'darwin' else ROOT / 'Leaf.exe'
+        program = [sys.executable, str(ROOT / 'app.py')] if args.source else [str(packaged)]
         process = subprocess.Popen([*program, '--no-browser', '--port', '49186', '--data-dir', temp])
         token = None
         def api(path, data=None):

@@ -6,6 +6,11 @@ import tempfile
 sys.path.insert(0, str(Path(__file__).resolve().parents[1]))
 import app  # noqa: E402
 
+# No test may reach the owner's real data (Documents/tools data/Leaf) or migrate user_data.
+_SESSION = tempfile.TemporaryDirectory(prefix='leaf-tests-')
+app.DATA_DIR = app.DEFAULT_DATA_DIR = Path(_SESSION.name) / 'default'
+app.LEGACY_DATA_DIR = Path(_SESSION.name) / 'legacy'
+
 
 class TempData:
     def setUp(self):

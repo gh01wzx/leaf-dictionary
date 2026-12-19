@@ -79,4 +79,4 @@ Get-ChildItem -LiteralPath $taskRoot -Filter 'Leaf.old-*.exe' | ForEach-Object {
   try { Remove-Item -LiteralPath $_.FullName -Force -ErrorAction Stop } catch {}
 }
 $seconds = [int]((Get-Date) - $started).TotalSeconds
-Write-Host "Built Leaf.exe in $seconds s. Keep it next to the data and user_data folders; close and reopen Leaf to use it." -ForegroundColor Green
+Write-Host "Built Leaf.exe in $seconds s. Keep it next to the data folder; close and reopen Leaf to use it." -ForegroundColor Green

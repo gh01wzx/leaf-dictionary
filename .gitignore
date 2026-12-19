@@ -4,6 +4,8 @@ dist/
 *.spec
 Leaf.exe
 Leaf.*.exe
+Leaf.app/
+Leaf.old-*.app/
 
 # Vendored packages: keep only what Leaf needs at runtime (FSRS scheduler)
 vendor/*
@@ -12,7 +14,8 @@ vendor/*
 !vendor/typing_extensions.py
 !vendor/typing_extensions-4.16.0.dist-info/
 
-# Personal learning data stays on this computer
+# Personal learning data stays on this computer (Documents/tools data/Leaf;
+# user_data/ is where builds before 1.6 kept it)
 user_data/
 reviews/words-import-2026-11-02/after-import-backup.json
 reviews/words-import-2026-11-02/rehearsal/

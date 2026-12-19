@@ -29,7 +29,7 @@ python scripts/definitions.py pending       # 生成 definitions/inbox/pending-�
 1. 把 `inbox/pending-日期.txt` 交给 AI，让它按下面的规则在每个 `词|` 后面写释义，并另存为 `definitions/batches/日期-简短说明.txt`（例如 `2026-12-10-new-words.txt`）。每个词上面的 `#` 注释行给出了现在的释义、词典义项和原形建议，可作参考。
 2. 检查格式：`python scripts/definitions.py check definitions/batches/文件名.txt`
 3. 应用：`python scripts/definitions.py apply definitions/batches/文件名.txt`
-   - 会先自动备份 `user_data/learning.sqlite3`。台账更新后，重启源码版或重新打包 `Leaf.exe` 即可使用新释义。
+   - 会先自动备份学习数据 `文档/tools data/Leaf/learning.sqlite3`。台账更新后，重启源码版或重新打包 `Leaf.exe` 即可使用新释义。
    - App 里的个人释义和来源不明的旧版释义默认保留。`--force` 会移除对应的本地覆盖，让词条使用新台账。
    - 更新 `core.json` 和 `LOG.md`，把批次文件一起提交到 Git。
 

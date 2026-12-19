@@ -1,12 +1,12 @@
 # Leaf — notes for AI agents
 
-Leaf is an offline English → Chinese reading dictionary with FSRS vocabulary review, used by one person on Windows. Python standard-library HTTP server (`app.py`) + vanilla JS front end (`web/`), packaged into `Leaf.exe` with PyInstaller. Replies and UI text are in Chinese.
+Leaf is an offline English → Chinese reading dictionary with FSRS vocabulary review, used by one person on Windows and macOS. Python standard-library HTTP server (`app.py`) + vanilla JS front end (`web/`), packaged into `Leaf.exe` (Windows) or `Leaf.app` (macOS) with PyInstaller. Replies and UI text are in Chinese.
 
 ## Ground rules
 
-- **Never commit `user_data/`** (the personal word list, review history and backups) or anything generated from it except through the definitions workflow below. It is git-ignored.
-- **Test against a copy of the data**, never the real collection: `python app.py --no-browser --port 49195 --data-dir <temp copy>`. Scripts that change the collection (`scripts/definitions.py apply / convert`) back it up first to `user_data/backups/`.
-- Big read-only dictionaries live in `data/` beside `Leaf.exe`; they are not bundled into the exe.
+- **The personal data** (word list, review history, settings, backups) lives in `Documents/tools data/Leaf` (`paths.DEFAULT_DATA_DIR`), outside the repository. Builds before 1.6 kept it in `user_data/` beside the program; the first launch copies that folder over once (`migrate_legacy_data`) and leaves it as a backup. Never commit either, or anything generated from them except through the definitions workflow below; `user_data/` is git-ignored.
+- **Test against a copy of the data**, never the real collection: `python app.py --no-browser --port 49195 --data-dir <temp copy>`. Scripts that change the collection (`scripts/definitions.py apply / convert`) back it up first to `backups/` in the data folder.
+- Big read-only dictionaries live in `data/` beside `Leaf.exe` / `Leaf.app`; they are not bundled into the program.
 - Work on `main`; push when the owner asks. Commit messages in English.
 
 ## Updating core definitions (the most common request)
@@ -30,7 +30,7 @@ The ledger is bundled into the exe and shown for every word it covers, collected
 | `dictionary_engine.py`, `learner_dictionary.py`, `learner_corrections.py` | Dictionary presentation from Open Dictionary (learner) + ECDICT |
 | `learning.py`, `study_backup.py` | Review protocol, queues, history, new-word plans, and portable review state |
 | `web/` | `index.html`, `app.js` (UI), `review.js` (study session), `study.js`, `requests.js`, `speech.js`, `style.css` |
-| `offline_speech.py`, `paths.py` | Windows speech; app / data / user-data locations (source and frozen) |
+| `offline_speech.py`, `paths.py` | Offline speech (Windows System.Speech, macOS `say`); program / dictionary / personal-data locations (source and frozen) |
 | `definitions/` | Curated definitions: ledger `core.json`, `batches/`, `base-forms.json`, `LOG.md`, `history/` (text before the first rewrite) |
 | `scripts/definitions.py` | status / pending / check / apply / forms / convert |
 | `scripts/build_learner.py`, `build_dictionary.py` | Rebuild `data/learner.sqlite3` / `data/dictionary.sqlite3` (not needed to run) |
@@ -56,5 +56,7 @@ The ledger is bundled into the exe and shown for every word it covers, collected
 .\pack          # build.ps1 via pack.cmd: installs PyInstaller if missing, builds Leaf.exe, runs tests/packaged_smoke.py
 .\pack -Test    # also runs the unit and node tests first; -NoSmoke skips the smoke test
 ```
+
+On macOS `./pack.sh` (`--test`, `--no-smoke`) does the same for `Leaf.app`, with PyInstaller in `build/mac-venv`; `Leaf.command` starts the source version. This Windows machine cannot run them: the `macos` job in `.github/workflows/leaf-checks.yml` (pull requests, or run it by hand with `gh workflow run leaf-checks.yml`) runs the tests and builds and smoke-tests `Leaf.app`.
 
 `Leaf.exe` stops when its last window closes, and a newer build replaces an older running one on launch, so the owner only needs to close and reopen the window after a rebuild. `build.ps1` renames a running `Leaf.exe` aside (`Leaf.old-*.exe`, deleted on a later build once unlocked) and restores it if packaging or the smoke test fails. The onefile exe spawns a child process: stop test instances with `taskkill /T`, not just the parent.

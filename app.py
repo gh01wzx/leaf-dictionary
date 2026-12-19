@@ -33,6 +33,7 @@ import os
 from pathlib import Path
 import re
 import secrets
+import shutil
 import socket
 import socketserver
 import sqlite3
@@ -46,7 +47,7 @@ import urllib.request
 from urllib.parse import parse_qs, urlsplit
 import webbrowser
 
-from paths import BUNDLE, FROZEN, HOME, data_file
+from paths import BUNDLE, DEFAULT_DATA_DIR, FROZEN, HOME, LEGACY_DATA_DIR, data_file
 
 sys.path.insert(0, str(BUNDLE / 'vendor'))
 from fsrs import Card, Rating, Scheduler, State  # noqa: E402
@@ -58,7 +59,7 @@ from learner_dictionary import info as learner_info  # noqa: E402
 from learner_dictionary import stored_explanation  # noqa: E402
 from offline_speech import SpeechUnavailable, pronounce, speech_status  # noqa: E402
 
-VERSION = '1.5.0'
+VERSION = '1.6.0'
 APP_ID = 'leaf-offline-dictionary-v1'
 TOKEN = secrets.token_urlsafe(32)
 CURATED = json.loads(data_file('insights.json').read_text(encoding='utf-8'))
@@ -73,7 +74,7 @@ GIST_LEDGER = BUNDLE / 'definitions' / 'gist.json'
 GISTS = {word:entry['text'] for word, entry in json.loads(GIST_LEDGER.read_text(encoding='utf-8')).items()} if GIST_LEDGER.exists() else {}
 VARIANTS_FILE = BUNDLE / 'definitions' / 'variants.json'
 SPELLING_VARIANTS = json.loads(VARIANTS_FILE.read_text(encoding='utf-8'))['variants'] if VARIANTS_FILE.exists() else {}
-DATA_DIR = HOME / 'user_data'
+DATA_DIR = DEFAULT_DATA_DIR   # Documents/tools data/Leaf unless --data-dir says otherwise
 DICTIONARY_PATH = data_file('dictionary.sqlite3')
 
 # A study day starts at 04:00 local time, so late-night reading counts toward
@@ -216,7 +217,53 @@ def lexicon():
     return db
 
 
+MOVED_NOTE = '已迁移到 tools data.txt'
+
+
+def migrate_legacy_data(legacy, target):
+    """Copy the pre-1.6 data folder (user_data beside the program) to the new location once.
+
+    The old folder is left exactly as it was, as a backup. The collection is copied last,
+    through SQLite's backup API (consistent even with a WAL file); its arrival marks the move
+    as complete, so an interrupted copy is simply redone on the next launch."""
+    source = legacy / 'learning.sqlite3'
+    if not source.is_file() or (target / 'learning.sqlite3').exists():
+        return False
+    if legacy.resolve() == target.resolve():
+        return False
+    target.mkdir(parents=True, exist_ok=True)
+    transient = {'learning.sqlite3', 'learning.sqlite3-wal', 'learning.sqlite3-shm', 'instance.json',
+                 'write-lock.sqlite3', MOVED_NOTE}
+    for item in legacy.iterdir():
+        if item.name in transient:
+            continue
+        if item.is_dir():
+            shutil.copytree(item, target / item.name, dirs_exist_ok=True)
+        else:
+            shutil.copy2(item, target / item.name)
+    temporary = target / 'learning.sqlite3.migrating'
+    try:
+        with sqlite3.connect(source, timeout=20, factory=ClosingConnection) as original, \
+                sqlite3.connect(temporary, factory=ClosingConnection) as copy:
+            original.backup(copy)
+            if copy.execute('PRAGMA integrity_check').fetchone()[0] != 'ok':
+                raise sqlite3.DatabaseError('The copied collection failed its integrity check')
+        temporary.replace(target / 'learning.sqlite3')
+    finally:
+        temporary.unlink(missing_ok=True)
+    try:
+        (legacy / MOVED_NOTE).write_text(
+            f'Leaf 1.6 起，生词本、复习记录、设置和备份保存在：\n{target}\n\n'
+            '这个文件夹是迁移前的原样备份，新版 Leaf 不再读写它；确认新位置一切正常后可以自行删除。\n',
+            encoding='utf-8')
+    except OSError:
+        pass
+    return True
+
+
 def initialize():
+    if DATA_DIR == DEFAULT_DATA_DIR:
+        migrate_legacy_data(LEGACY_DATA_DIR, DATA_DIR)
     DATA_DIR.mkdir(parents=True, exist_ok=True)
     with collection_lock():
         initialize_locked()
@@ -2448,6 +2495,11 @@ def instance_file():
     return DATA_DIR / 'instance.json'
 
 
+def running_instances():
+    """Where a running Leaf may have recorded its port and token (pre-1.6 builds used user_data)."""
+    return (instance_file(), LEGACY_DATA_DIR / 'instance.json')
+
+
 def probe(url):
     try:
         with urllib.request.urlopen(url + '/api/health', timeout=2) as response:
@@ -2458,15 +2510,16 @@ def probe(url):
 
 def stop_running_instance(url, port):
     """Ask an older Leaf on this port to quit; fall back to ending that Leaf process."""
-    try:
-        info = json.loads(instance_file().read_text(encoding='utf-8'))
-        if info.get('port') == port and info.get('token'):
-            request = urllib.request.Request(url + '/api/quit', data=b'{}', headers={
-                'Content-Type':'application/json', 'X-Leaf-Token':info['token'], 'Host':f'127.0.0.1:{port}'})
-            urllib.request.urlopen(request, timeout=3).close()
-            return True
-    except Exception:
-        pass
+    for recorded in running_instances():
+        try:
+            info = json.loads(recorded.read_text(encoding='utf-8'))
+            if info.get('port') == port and info.get('token'):
+                request = urllib.request.Request(url + '/api/quit', data=b'{}', headers={
+                    'Content-Type':'application/json', 'X-Leaf-Token':info['token'], 'Host':f'127.0.0.1:{port}'})
+                urllib.request.urlopen(request, timeout=3).close()
+                return True
+        except Exception:
+            pass
     if sys.platform != 'win32':
         return False
     # Versions before 1.2 left no instance file. End only a process that is a
@@ -2503,18 +2556,48 @@ class Server(ThreadingHTTPServer):
     def server_bind(self):
         if hasattr(socket, 'SO_EXCLUSIVEADDRUSE'):
             self.socket.setsockopt(socket.SOL_SOCKET, socket.SO_EXCLUSIVEADDRUSE, 1)
+        elif os.name == 'posix':
+            # On macOS and Linux SO_REUSEADDR only lets a relaunch bind while old connections
+            # sit in TIME_WAIT; a second live server on the port still fails, as the handover needs.
+            self.socket.setsockopt(socket.SOL_SOCKET, socket.SO_REUSEADDR, 1)
         # Skip HTTPServer's reverse DNS lookup (socket.getfqdn), which can stall startup.
         socketserver.TCPServer.server_bind(self)
         self.server_name, self.server_port = self.server_address[:2]
 
 
 def open_app(url):
-    edges = [Path('C:/Program Files (x86)/Microsoft/Edge/Application/msedge.exe'), Path('C:/Program Files/Microsoft/Edge/Application/msedge.exe')]
-    for edge in edges:
-        if edge.exists():
-            subprocess.Popen([str(edge), '--app=' + url, '--window-size=1280,880', '--no-first-run'])
-            return
+    """Open Leaf in its own app window (Edge or Chrome app mode), else in the default browser."""
+    window = ['--app=' + url, '--window-size=1280,880', '--no-first-run']
+    if sys.platform == 'win32':
+        for edge in (Path('C:/Program Files (x86)/Microsoft/Edge/Application/msedge.exe'),
+                     Path('C:/Program Files/Microsoft/Edge/Application/msedge.exe')):
+            if edge.exists():
+                subprocess.Popen([str(edge), *window])
+                return
+    elif sys.platform == 'darwin':
+        for folder in (Path('/Applications'), Path.home() / 'Applications'):
+            for browser in ('Google Chrome.app', 'Microsoft Edge.app', 'Brave Browser.app', 'Chromium.app'):
+                if (folder / browser).exists():
+                    # -n: a running browser ignores --args otherwise; the new process hands the
+                    # window to the running one and exits.
+                    subprocess.Popen(['open', '-na', str(folder / browser), '--args', *window],
+                                     stdout=subprocess.DEVNULL, stderr=subprocess.DEVNULL)
+                    return
     webbrowser.open(url)
+
+
+def alert(message):
+    """A native error dialog, for the packaged program that has no console."""
+    try:
+        if sys.platform == 'win32':
+            import ctypes
+            ctypes.windll.user32.MessageBoxW(0, message, 'Leaf 词典', 0x10)
+        elif sys.platform == 'darwin':
+            subprocess.run(['osascript', '-e', 'on run argv', '-e',
+                            'display alert "Leaf 词典" message (item 1 of argv) as critical', '-e', 'end run', message],
+                           capture_output=True, timeout=300)
+    except (OSError, subprocess.TimeoutExpired):
+        pass
 
 
 def main():
@@ -2524,7 +2607,8 @@ def main():
     parser.add_argument('--no-browser', action='store_true')
     parser.add_argument('--data-dir')
     parser.add_argument('--exit-when-closed', action='store_true', help='with --no-browser: still stop when the last page closes (tests)')
-    args = parser.parse_args()
+    # Older macOS passes -psn_… to apps opened from Finder.
+    args = parser.parse_args([arg for arg in sys.argv[1:] if not arg.startswith('-psn_')])
     if args.data_dir:
         DATA_DIR = Path(args.data_dir).resolve()
     url = f'http://127.0.0.1:{args.port}'
@@ -2541,9 +2625,7 @@ def main():
                     open_app(url)
                 return
         if server is None:
-            if sys.platform == 'win32':
-                import ctypes
-                ctypes.windll.user32.MessageBoxW(0, f'本地端口被其他程序占用。请关闭占用 {args.port} 端口的程序后重试。', 'Leaf 词典', 0x10)
+            alert(f'本地端口被其他程序占用。请关闭占用 {args.port} 端口的程序后重试。')
             raise SystemExit(1)
     initialize()
     instance = {'pid':os.getpid(), 'port':args.port, 'build':BUILD_ID, 'token':TOKEN}
@@ -2574,13 +2656,17 @@ if __name__ == '__main__':
         main()
     except Exception:
         import traceback
-        error_path = HOME / 'leaf-error.log'
-        try:
-            error_path.write_text(traceback.format_exc(), encoding='utf-8')
-        except OSError:
-            pass
-        if FROZEN and sys.platform == 'win32':
-            import ctypes
-            ctypes.windll.user32.MessageBoxW(0, '启动失败。请确认程序所在文件夹可以写入。错误详情保存在 leaf-error.log。', 'Leaf 词典', 0x10)
+        error_path = None
+        for folder in (DATA_DIR, HOME):
+            try:
+                folder.mkdir(parents=True, exist_ok=True)
+                (folder / 'leaf-error.log').write_text(traceback.format_exc(), encoding='utf-8')
+                error_path = folder / 'leaf-error.log'
+                break
+            except OSError:
+                continue
+        if FROZEN and sys.platform in ('win32', 'darwin'):
+            alert('启动失败。请确认数据文件夹可以写入：\n' + str(DATA_DIR) +
+                  (f'\n错误详情保存在 {error_path}' if error_path else ''))
         else:
             raise

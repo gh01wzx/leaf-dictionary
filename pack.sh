@@ -1,0 +1,92 @@
+#!/bin/bash
+# Builds Leaf.app on a Mac and checks it. One command does everything:
+#   ./pack.sh              build Leaf.app next to data/ and smoke-test it on disposable data
+#   ./pack.sh --test       also run the unit and front-end tests first
+#   ./pack.sh --no-smoke   skip the packaged smoke test
+# PyInstaller goes into build/mac-venv, so the system Python stays untouched.
+# If packaging or the smoke test fails, the previous Leaf.app is restored.
+set -euo pipefail
+cd "$(dirname "$0")"
+root="$PWD"
+started=$SECONDS
+run_tests=0
+smoke=1
+for option in "$@"; do
+  case "$option" in
+    --test) run_tests=1 ;;
+    --no-smoke) smoke=0 ;;
+    *) echo "Unknown option: $option (use --test or --no-smoke)" >&2; exit 2 ;;
+  esac
+done
+step() { printf '\033[36m==> %s\033[0m\n' "$1"; }
+
+python=""
+for candidate in python3 python3.14 python3.13 python3.12 python3.11; do
+  if command -v "$candidate" >/dev/null 2>&1 && "$candidate" -c 'import sys; sys.exit(sys.version_info < (3, 11))' 2>/dev/null; then
+    python="$candidate"
+    break
+  fi
+done
+if [ -z "$python" ]; then
+  echo "Leaf needs Python 3.11 or newer: https://www.python.org/downloads/macos/" >&2
+  exit 1
+fi
+for required in data/dictionary.sqlite3 data/learner.sqlite3; do
+  [ -f "$required" ] || { echo "Missing $required" >&2; exit 1; }
+done
+
+venv="$root/build/mac-venv"
+if [ ! -x "$venv/bin/python" ]; then
+  step 'Creating the build environment (build/mac-venv)'
+  "$python" -m venv "$venv"
+fi
+if ! "$venv/bin/python" -c 'import PyInstaller' 2>/dev/null; then
+  step 'Installing PyInstaller'
+  "$venv/bin/python" -m pip install --quiet --upgrade pip pyinstaller
+fi
+
+if [ "$run_tests" = 1 ]; then
+  step 'Running unit tests'
+  "$python" -m unittest discover -s tests
+  step 'Running front-end tests'
+  node --test tests/test_requests.cjs tests/test_study.cjs
+fi
+
+app="$root/Leaf.app"
+previous=""
+if [ -d "$app" ]; then
+  previous="$root/Leaf.old-$(date +%Y%m%d-%H%M%S).app"
+  mv "$app" "$previous"
+fi
+fail() {
+  if [ -n "$previous" ] && [ -d "$previous" ]; then
+    rm -rf "$app"
+    mv "$previous" "$app"
+    echo 'Restored the previous Leaf.app.'
+  fi
+  printf '\033[31mFAILED: %s\033[0m\n' "$1" >&2
+  exit 1
+}
+
+step 'Packaging Leaf.app'
+# Small files travel inside Leaf.app. The two large dictionaries (about 180 MB) stay in
+# the data folder next to Leaf.app, the same layout as Leaf.exe on Windows.
+rm -rf "$root/build/mac-dist"
+PYTHONPATH="$root/vendor" "$venv/bin/python" -m PyInstaller --noconfirm --log-level WARN --windowed --name Leaf \
+  --osx-bundle-identifier local.leaf.dictionary \
+  --distpath "$root/build/mac-dist" --workpath "$root/build/mac-work" --specpath "$root/build/mac" \
+  --paths "$root/vendor" --hidden-import fsrs --exclude-module fsrs.optimizer \
+  --exclude-module torch --exclude-module pandas --exclude-module numpy \
+  --add-data "$root/web:web" --add-data "$root/data/manifest.json:data" --add-data "$root/data/insights.json:data" \
+  --add-data "$root/licenses:licenses" --add-data "$root/definitions/core.json:definitions" \
+  --add-data "$root/definitions/variants.json:definitions" --add-data "$root/definitions/gist.json:definitions" \
+  "$root/app.py" || fail 'Packaging failed.'
+mv "$root/build/mac-dist/Leaf.app" "$app" || fail 'Could not move Leaf.app into place.'
+
+if [ "$smoke" = 1 ]; then
+  step 'Smoke-testing the packaged Leaf.app on disposable data'
+  "$python" tests/packaged_smoke.py || fail 'Smoke test failed.'
+fi
+
+rm -rf "$root"/Leaf.old-*.app
+printf '\033[32mBuilt Leaf.app in %ss. Keep it next to the data folder; your data is in ~/Documents/tools data/Leaf.\033[0m\n' "$((SECONDS - started))"
