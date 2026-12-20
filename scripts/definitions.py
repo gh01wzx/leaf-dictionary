@@ -667,7 +667,10 @@ def cmd_gist_repair(args):
     todo = sorted((w for w in ledger if tier_of(w, tiers) in wanted and needs_repair(w, gists, ledger, tiers)),
                   key=lambda w: (tiers.get(w, {}).get('rank', 10 ** 7), w))
     total = len(todo)
-    todo = todo[:args.count or None]
+    if args.count == 0:   # --count 0: only report how many are left, leave the inbox alone
+        print(f'{args.tier} 层待修 {total} 条（只统计，没有写块文件）。')
+        return
+    todo = todo[:args.count]
     REPAIR_INBOX.mkdir(parents=True, exist_ok=True)
     for old in REPAIR_INBOX.glob(f'{args.tier.replace(",", "+")}-*.txt'):
         old.unlink()
@@ -745,7 +748,7 @@ def main(argv=None):
     p = sub.add_parser('gist-pending'); p.add_argument('--scope', choices=('collection', 'ledger'), default='ledger')
     p.add_argument('--count', type=int, default=3000); p.add_argument('--chunk', type=int, default=300); p.add_argument('--name'); p.add_argument('--data-dir')
     p = sub.add_parser('gist-check'); p.add_argument('file', nargs='?'); p.add_argument('--calibrate', action='store_true')
-    p = sub.add_parser('gist-repair'); p.add_argument('--tier', default='B'); p.add_argument('--count', type=int, default=0)
+    p = sub.add_parser('gist-repair'); p.add_argument('--tier', default='B'); p.add_argument('--count', type=int, default=None)
     p.add_argument('--chunk', type=int, default=100); p.add_argument('--rebuild-tiers', action='store_true'); p.add_argument('--cleanup', action='store_true')
     p = sub.add_parser('gist-apply'); p.add_argument('file'); p.add_argument('--batch')
     args = parser.parse_args(argv)

@@ -57,6 +57,7 @@ python scripts/definitions.py words --count 1000      # 按词频取下一批未
 
 ```bash
 python scripts/definitions.py gist-repair --tier B            # 本层没达标的词，按词频写成 inbox/gist-repair/B-NNN.txt（每块 100）
+python scripts/definitions.py gist-repair --tier B --count 0  # 只统计本层还剩多少，不写块文件
 python scripts/definitions.py gist-check definitions/gist-batches/repair-B-001.txt
 python scripts/definitions.py gist-apply definitions/gist-batches/repair-B-001.txt
 python scripts/definitions.py gist-check --calibrate          # 按轮次统计门槛通过率
