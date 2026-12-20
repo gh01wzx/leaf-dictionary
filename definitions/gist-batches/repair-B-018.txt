@@ -1,0 +1,100 @@
+exclude|ex 出 + clude 关：关在门外：不算在内（excluding tax 不含税）；不让人加入（be excluded from the group）；反义 include。
+suburban|suburb 的形容词：城郊住宅区的（suburban life）；带贬义时指郊区中产生活那种平淡、千篇一律。
+corridor|楼里两边有房间的走廊、过道；比喻两地之间的狭长地带、交通走廊（economic corridor 经济走廊）；比 hallway 更长。
+greet|见面时打招呼、迎接（greet guests at the door）；用某种态度对待消息（be greeted with silence 换来一片沉默）。
+interior|东西的里面、内部；房子的室内（interior design 室内设计）；国家远离海岸的内陆地区；反义 exterior。
+pitcher|棒球里站在中间投球的投手；带柄和嘴的大水罐（a pitcher of water），两个来源。
+retail|零散卖给消费者的零售（retail price 零售价）；动词以某价出售（retail at $20）；与 wholesale（批发）相对。
+snake|蛇；比喻阴险、背后捅刀的人（a snake in the grass 暗藏的敌人）；动词像蛇一样蜿蜒前进（the road snakes through the hills）。
+march|士兵迈着整齐步子行军；人群上街游行示威；伴随行进的进行曲；大写 March 三月，来自战神马尔斯，是另一来源。
+excuse|为过错找的借口、理由；动词原谅（Excuse me 劳驾、对不起）；准许离开或免于做某事；为别人的行为开脱。
+weakness|weak 的名词：身体的虚弱、性格的软弱；人的弱点、短处；have a weakness for 是对某物毫无抵抗力（a weakness for chocolate）。
+classical|与古希腊罗马有关的（classical languages）；音乐上的古典音乐；学科里传统经典的（classical physics）；注意 classic 是“经典的、一流的”。
+unemployment|un- 不 + employment：没有工作的失业状态；失业率（unemployment is rising）；英式 on the dole 是领失业救济。
+rumour|rumor 的英式拼写：没证实、到处传的谣言传闻（Rumour has it that... 据说）；be rumoured to do 是据传。
+rumor|口口相传、没证实的消息：谣言、传闻（spread rumors 传谣），英式拼 rumour；动词常用被动（be rumored to be 据传）。
+humanity|human 的名词：全人类（crimes against humanity 反人类罪）；人之为人的人性、仁慈；the humanities 是文史哲等人文学科。
+developer|develop 的人：写软件的开发者；买地盖楼的房地产开发商；冲洗胶卷用的显影剂。
+reliable|rely 的形容词：靠得住、信得过的（reliable source 可靠来源），强调长期稳定不出岔子；比 trustworthy 更偏表现而非品格。
+beef|牛肉（beef stew 炖牛肉）；美式口语里的不满、过节（What's your beef? 你有啥意见）；beef up 是像增肌一样加强。
+excitement|excite 的名词：心跳加快、按捺不住的兴奋（jump with excitement 高兴得直跳）；热闹刺激的事（the excitements of city life）。
+roman|罗马的、古罗马的（Roman Empire）；罗马人；印刷上直立的正体，与 italic 相对；Roman numerals 是罗马数字。
+architecture|architect 的名词：设计建造房子的建筑学；建筑风格（Gothic architecture）；比喻系统的整体结构、架构（computer architecture）。
+administrative|administer 的形容词：管理、行政方面的（administrative staff 行政人员），偏文书、事务性工作。
+occasional|隔一段时间才有一次的、偶尔的（an occasional visitor 偶尔来的客人）；为特定场合写的（occasional verse 应景诗）。
+elbow|胳膊肘；动词用胳膊肘挤开人（elbow one's way through the crowd）；elbow grease 是苦力、使劲擦；elbow room 是活动余地。
+allegation|allege 的名词：还没证实的指控、说法（allegations of corruption 腐败指控），比 accusation 更强调“尚未证实”。
+confuse|con 一起 + fuse 倒：倒在一起分不清：让人糊涂；把两样东西搞混（confuse A with B）；形容词 confused、confusing。
+airplane|美式的飞机（英式 aeroplane），日常多说 plane；比 aircraft 口语。
+monthly|一个月一次的（monthly rent 月租，monthly payment 月供）；副词按月；每月出一期的刊物。
+duck|鸭子及鸭肉；动词像鸭子钻水一样猛地低头躲；回避责任、问题（duck the question）；like water off a duck's back 是当耳旁风。
+dose|一次服用的药量、剂量（a high dose）；比喻一次承受的分量（a dose of reality 认清现实）；动词给人吃药。
+plead|苦苦恳求、哀求（plead with sb）；法庭上表态认罪与否（plead guilty 认罪）；拿某理由当借口（plead ignorance 推说不知道）。
+lecture|大学里老师对着很多学生讲的课、讲座；动词讲课；说教、训斥（stop lecturing me 别教训我），比 teach 更单向。
+sixth|序数第六；分数六分之一；sixth sense 是说不清道理的第六感、直觉；英国的 sixth form 是中学最后两年预科。
+mainstream|河的主流，比喻社会大多数人认可的主流（mainstream media 主流媒体），与 alternative、fringe 相对。
+sandwich|两片面包夹馅的三明治，以第四代三明治伯爵命名；动词夹在两者中间（sandwiched between two buildings）。
+implementation|implement 的名词：把计划、政策真正落地执行（the implementation of the plan），比 execution 更偏政策层面。
+suburb|sub 下 + urb 城：城市外围的郊区住宅区（live in the suburbs），比 countryside 离城近、仍算城市一部分。
+motivate|让人有动力、有干劲去做（motivate students to learn）；成为某行为背后的动机（politically motivated 出于政治目的）。
+swallow|把食物吞下、咽下；轻易相信别人的话（hard to swallow 难以置信）；忍下（swallow one's pride 放下面子）；燕子是另一来源。
+longtime|很多年一直如此的（a longtime friend 老朋友，longtime resident 老住户），美式常用。
+trap|捕兽的陷阱、骗人的圈套（fall into a trap 中计）；动词把人困住（trapped in the lift 困在电梯里）；俚语 shut your trap 是闭嘴。
+restrict|re 回 + strict 拉紧：往回拉紧：限制在一定范围（restrict access 限制进入），比 limit 更强调外加约束。
+cloth|织好的布料，不可数（a piece of cloth）；一块擦东西的布，可数（a cleaning cloth 抹布）；复数 clothes 是衣服。
+seemingly|看起来似乎如此、其实未必（a seemingly simple question 看似简单的问题）。
+legislative|legislate 的形容词：制定法律的、立法的（legislative body 立法机构），与 executive（行政）、judicial（司法）并列。
+effectiveness|effective 的名词：能不能真正起作用、管不管用（疫苗的保护效力），比 efficiency 重结果不重省力。
+lens|眼镜、相机里的透镜、镜头（camera lens）；隐形眼镜（contact lens）；比喻观察问题的视角（through the lens of history）。
+enforce|en- 使 + force 力：用强制力让法律规定真正执行（enforce the law）；强迫接受（enforce obedience），比 implement 更强调强制。
+lend|把自己的东西借出去（lend sb money，借入用 borrow）；银行放贷；给事物增添某种特质（lend charm to）；lend a hand 是帮把手。
+inspector|inspect 的人：做检查的检查员、督察（ticket inspector 查票员）；英国警察里的警督。
+fraud|骗钱骗利益的欺诈罪（credit card fraud 信用卡诈骗）；冒充别人、名不副实的骗子；比 scam 更正式、偏法律。
+strict|规矩定得严、不许违反的（strict rules）；对人管得严厉的（strict parents）；严格意义上、精确的（in the strict sense）。
+array|一大排、一系列让人眼花缭乱的东西（an array of options 种种选择）；整齐排列的阵列；编程里的数组。
+frankly|放句首是“说实话、坦白讲”（Frankly, I don't care），常带不客气的直白；也指说话坦率地。
+nail|钉子；指甲（nail polish 指甲油）；动词钉牢；口语里出色搞定（nail it）、抓住罪犯；hit the nail on the head 是说到点子上。
+assemble|as 向 + semble 一起：人集合、聚集（assemble in the hall）；把零件组装起来（assemble furniture）；名词 assembly。
+rat|比 mouse 大的老鼠；卑鄙小人、出卖朋友的告密者；动词告发（rat on sb）；smell a rat 是“觉得有猫腻”。
+hallway|进门处的门厅；房间之间的走廊（美式常用），比 corridor 短、多在住宅里。
+inevitable|in 不 + evitable 可避免：躲不开、注定要发生的（an inevitable result），比 unavoidable 更带“命中注定”的语气。
+cave|天然的洞穴（cave man 穴居人）；cave in 是像洞顶塌下来一样塌陷，引申为在压力下让步屈服。
+southwest|南与西之间的西南方；美国的 Southwest 指亚利桑那、新墨西哥一带的沙漠地区。
+monster|吓人的怪物；残忍的恶人；口语里巨大的（a monster truck）；也指无法控制的庞然大物（create a monster 养虎为患）。
+unexpected|没料到的、意外的（unexpected guests 不速之客）；比 surprising 更偏“事先没准备”。
+facilitate|facil 容易：让事情变得更容易、更顺利地进行（facilitate communication 促进沟通）；主持讨论的人叫 facilitator。
+obstacle|ob 对着 + sta 站：挡在路上的障碍（overcome obstacles 克服障碍）；obstacle course 是障碍赛场。
+rip|用力撕开、扯破（rip the letter open）；rip off 是扯下，口语里是宰客、敲竹杠（a rip-off 太贵了）；墓碑上 RIP 是“安息”。
+herb|叶子用来调味的香草（fresh herbs 如罗勒、薄荷）；用来治病的草药（herbal tea 花草茶），美式读音不发 h。
+crystal|透明的水晶；化学上的晶体（salt crystals）；像水晶一样清澈的（crystal clear 一清二楚）；水晶玻璃器皿。
+integration|integrate 的名词：把几部分整合成一体（system integration）；移民、少数群体融入社会（racial integration 种族融合）。
+recession|recede（后退）的名词：经济连续萎缩的衰退期，比 depression（大萧条）轻。
+motive|move 同源：推动人去做某事的动机（the motive for the murder 作案动机），比 reason 更偏内心驱动，常用于犯罪语境。
+flood|河水漫出来的洪水；动词淹没、泛滥；人或东西像洪水一样大量涌来（flood into the city）；a flood of 是潮水般的大量。
+pen|写字的钢笔、笔；动词写（pen a letter，正式）；圈牲畜的围栏是另一来源（pigpen 猪圈）；pen name 是笔名。
+ownership|owner 的名词：法律上的所有权（home ownership 拥有住房）；职场里把事情当成自己的事负责（take ownership of）。
+nightmare|睡觉时吓醒人的恶梦；醒着时遇到的糟心事也说是 nightmare（The trip was a nightmare 这趟旅行简直要命）；形容词 nightmarish。
+inspection|inspect 的名词：官方的检查、视察（safety inspection 安全检查），比 check 更正式、系统。
+supervisor|supervise 的人：在上面盯着工作的主管、监督人；研究生的导师（PhD supervisor）。
+arena|拉丁“沙子”：古罗马铺沙的角斗场：现代的体育馆、竞技场；比喻较量的领域、舞台（the political arena 政治舞台）。
+consult|向专业人士请教（consult a doctor 看医生）；查阅资料（consult a dictionary 查词典）；和人商量；给机构当顾问（consult for）。
+possession|possess 的名词：拥有、占有（in possession of drugs 持有毒品）；个人财物（personal possessions）；球赛里的控球权；鬼魂附身。
+diagnosis|dia 穿过 + gnosis 认识：看穿病情：医生的诊断（make a diagnosis），复数 diagnoses；也比喻对问题的判断。
+forgive|for 完全 + give：把怨恨彻底放下：原谅（forgive me for being late）；免掉别人欠的债（forgive a debt）；比 excuse 更深。
+consistently|一直保持同样水准、从不走样地（consistently high quality 质量一贯稳定），形容词 consistent。
+basement|楼房在地面以下的地下室（basement apartment 地下室公寓），比 cellar 更可住人。
+lords|lord 的复数：贵族、领主们；大写 the Lords 是英国上议院（House of Lords）；Good Lord! 是“天哪”。
+maximum|拉丁“最大”：能达到的最大、最高（maximum speed 最高速度）；名词最大值、上限，复数 maxima / maximums；反义 minimum。
+announcement|announce 的名词：正式宣布的消息；公开的通知、公告（make an announcement 发布公告）。
+prosecution|prosecute 的名词：检方对被告提起的刑事诉讼；the prosecution 是控方，与 the defence（辩方）相对。
+questionnaire|question 的名词：一套用来收集信息的调查问卷（fill in a questionnaire 填问卷），比 survey 更指问卷本身。
+warrior|在战场上久经沙场的武士、战士，带古风、英雄色彩（weekend warrior 周末才玩命运动的人）；比 soldier 更文学化。
+prediction|pre 预先 + dict 说：事先说出将来会怎样的预测、预言，比 forecast 更泛、可以凭直觉。
+graphics|graph（图）的复数：电脑上的图形图像（computer graphics）；平面设计、制图（graphic design）。
+hurry|动作加快、匆忙（hurry up 快点）；名词匆忙（in a hurry 急着）；催促别人；比 rush 程度轻。
+mud|湿软的泥、泥浆；sling mud at 是往人身上甩泥，即抹黑；clear as mud 是“一点也不清楚”（反话）。
+infrastructure|infra 下 + structure：撑在底下的结构：道路、电网、通信等基础设施（invest in infrastructure 投资基建）。
+outdoor|在屋子外面进行的（outdoor activities 户外活动，outdoor pool 露天泳池），放名词前；副词是 outdoors。
+temple|供奉神灵的寺庙、神殿；额头两侧的太阳穴是另一来源。
+broadcast|broad 广 + cast 撒：原指大面积撒种：电台电视的广播、播出；广播节目；把消息到处散布（broadcast to the world）。
+suck|用嘴吸、吮（suck a lollipop）；美式口语里差劲透了（This sucks 真烂）；被卷进去（get sucked into）；suck up to 是拍马屁。
