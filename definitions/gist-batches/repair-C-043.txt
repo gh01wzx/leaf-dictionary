@@ -1,0 +1,100 @@
+cheque|英式拼法：在上面写好金额、签名后交给对方去银行兑钱的支票；美式写 check。
+suffragist|二十世纪初争取妇女投票权的参政运动人士；激进派常叫 suffragette。
+glutinous|黏糊糊、像胶一样的（糯米 glutinous rice、年糕）。
+racecourse|英式：举办赛马比赛的跑马场（香港沙田马场）；美式说 racetrack。
+licentious|书面：纵情声色、不受道德约束的（放荡的宫廷生活）；比 immoral 更专指性方面。
+convalesce|大病或手术后慢慢调养、恢复体力（在海边疗养）；比 recover 更强调休养过程。
+obdurate|书面：铁了心不肯改变、不为所动的（顽固拒绝认错）；比 stubborn 更冷硬。
+gristle|肉里嚼不烂的软骨和筋（牛排里咬不动的筋头）。
+multicellular|由许多细胞组成的（多细胞生物，如植物、动物）；细菌是单细胞的。
+subsidiarity|欧盟等组织的辅助性原则：基层能办的事不交给上级办。
+dolt|口语：笨头笨脑的蠢人、傻瓜；比 fool 更强调迟钝。
+neonate|医学用语：出生不满四周的新生儿（新生儿重症监护室）。
+zealotry|宗教或政治上狂热到不容异见的极端行为。
+bonhomie|源自法语：亲切随和、让人如沐春风的友善气氛（老友聚会的融洽）。
+imperturbable|书面：泰山崩于前而色不变的（处变不惊的管家）；比 calm 更强调怎么也惊扰不了。
+neologism|新造出来的词或旧词新义（selfie、内卷这类新词）。
+sophistry|书面：表面合理、实则偷换概念的诡辩（白马非马式的诡辩）。
+regimentation|像军队一样严格管控、要求整齐划一（军事化管理的寄宿学校）。
+breezeway|连接住宅和车库、两侧通风的有顶过道。
+photoelectric|光照射使物质发出电子的光电的（爱因斯坦解释的光电效应、光电管）。
+oratorio|以宗教故事为题材、不用布景表演的大型清唱剧（亨德尔的《弥赛亚》）。
+eugenic|与优生学有关的，常让人联想到纳粹以“优生”为名的迫害。
+serfdom|中世纪欧洲和沙俄时期农民被束缚在土地上、依附领主的农奴制。
+adulterate|在食品、药品里掺入劣质或有害成分（往牛奶里掺水、掺三聚氰胺）。
+dilatory|书面：慢吞吞、故意拖延的（拖拉的回应、拖延战术）；比 slow 更带故意。
+disjunctive|表示分离、转折或选择关系的（or、but 这类连词；逻辑中的析取）。
+genealogist|查阅族谱档案、追溯家族世系的家谱研究者。
+supercilious|扬着眉毛、居高临下看不起人的（傲慢的店员）；比 arrogant 更强调轻蔑的神情。
+clairvoyance|据称能看到未来或远方事物的超感视觉、千里眼。
+ovulate|女性每个月卵巢里排出一颗成熟卵子，进入易受孕的排卵期。
+pedagogic|与教学方法有关的（教学法研究）；常写作 pedagogical。
+footballer|英式：在俱乐部踢球拿薪水的职业足球员（梅西、C 罗这样的球星）。
+porcine|书面：猪的、像猪一样肥胖的（猪流感、肥头大耳的面相）。
+petulance|像孩子一样闹脾气、耍性子（一言不合就摔门）。
+seismograph|记录地面震动波形的地震仪，中国东汉张衡造过候风地动仪。
+disquisition|书面：针对某个题目的冗长论述、长篇大论。
+deify|把人当作神来崇拜（古罗马把皇帝神化、明星被粉丝神化）。
+outfox|比狐狸还狡猾，用计谋胜过对手（智胜对手）。
+paunchy|人到中年发福、腰间挺着一圈啤酒肚的。
+abstinent|书面：克制欲望、戒酒或禁欲的（滴酒不沾的人）。
+slanderous|捏造事实、诋毁别人名誉的（诽谤性的谣言）。
+storey|英式：一栋楼的一层（十层高的楼 a ten-storey building）；美式写 story。
+pram|英式：婴儿可以平躺的大婴儿车；美式说 baby carriage，坐式的是 stroller。
+vim|口语：浑身使不完的劲头、冲劲（干劲十足 vim and vigour）。
+colloquialism|日常口语里用、不适合正式文章的说法（gonna、wanna）。
+iridescence|肥皂泡、孔雀羽毛那样随角度变色的彩虹光泽。
+fruitlessly|白白花了力气却一无所获地（翻遍整个屋子也没找到钥匙）。
+rhythmical|快慢有规律、像打拍子一样的（鼓点声声，海浪一下下拍打礁石）。
+rashly|没多想、凭一时冲动鲁莽地（一气之下贸然辞职）。
+pedagogue|书面：教师，常带贬义指迂腐爱说教的老学究。
+centripetal|指向圆心的（向心力让汽车转弯不甩出去）；离心的是 centrifugal。
+yachtsman|驾驶帆船或游艇出海的人、帆船运动员。
+numinous|书面：带着神圣神秘气息、令人敬畏的（古老神庙里的肃穆氛围）。
+refectory|修道院、寄宿学校里大家坐长桌一起吃饭的食堂。
+duchy|归公爵统治的一块领地（卢森堡大公国、英国王储名下的康沃尔领地）。
+rustler|美国西部偷牛偷马的贼（cattle rustler）。
+vivacity|活泼开朗、神采飞扬的劲头（她的灵动活泼）。
+honorarium|给演讲嘉宾、审稿专家的酬金、谢礼，金额通常象征性。
+ebullience|精力充沛、热情满溢的兴奋状态（掩饰不住的兴奋）。
+protuberance|书面：从表面凸出来的鼓包、隆起物（树干上的瘤节）。
+doggerel|写得蹩脚、韵律粗糙的打油诗；比 limerick 更强调质量差。
+peptic|与胃酸帮助消化食物有关的（胃和十二指肠的消化性溃疡 peptic ulcer）。
+hedonist|把追求快乐、享受当作人生目标的享乐主义者。
+obstreperous|书面：吵吵闹闹、不服管教的（撒酒疯的醉汉、调皮的学生）；比 noisy 多了难管。
+coalescence|书面：几部分合并、融合成一个整体（水滴汇合、党派合并）。
+diarrhoea|英式拼法：吃坏肚子后的拉肚子、腹泻。
+endotoxin|细菌死亡裂解后释放出的内毒素，可引起发热、休克。
+capitation|按人数逐个摊算的费用或经费（按注册病人数付给家庭医生的钱，旧时按丁收的人头税）。
+raffish|放荡不羁却带点迷人魅力的（玩世不恭的浪子气质）；比 disreputable 更带吸引力。
+investiture|正式授予职位、头衔或勋章的仪式（王储册封典礼）。
+birdcage|挂在屋檐下、养画眉八哥用的竹编或铁丝鸟笼。
+aluminium|英式拼法：轻而耐腐蚀的金属铝（易拉罐、锡箔纸）；美式写 aluminum。
+penury|书面：极度贫困、身无分文（晚年穷困潦倒）；比 poverty 更强调赤贫。
+atonal|二十世纪勋伯格等人的音乐里没有主调、听起来不和谐的无调性的。
+choreographic|与编排舞步、设计整场舞蹈动作有关的。
+clampdown|政府对犯罪、异见的严厉打击、取缔（严打酒驾）。
+labourer|英式拼法：在工地、农田干重活的体力劳动者、苦力。
+pasteurize|把牛奶加热到一定温度杀菌的巴氏消毒，以法国科学家巴斯德命名。
+sextant|航海时测量太阳或星星高度角来确定船只位置的六分仪。
+gainsay|书面：否认、反驳，多用于否定（无可否认 there is no gainsaying）。
+fumigate|用药物烟雾熏杀房间里的害虫、病菌（熏蒸灭蟑螂）。
+anode|电解时接电源正极的阳极；电池放电时的负极；阴极是 cathode。
+taciturn|天生不爱说话、沉默寡言的（寡言少语的农夫）；比 quiet 更强调性格。
+misanthrope|对人性失望透顶、宁愿离群索居的人（愤世嫉俗、闭门谢客的怪老头）。
+tapeworm|寄生在肠道里、身体扁长分节的绦虫，吃生肉可能感染。
+drizzly|飘着毛毛细雨、阴沉潮湿的（伦敦阴雨绵绵的天气）。
+coeducation|男女生在同一所学校一起上课的男女同校教育。
+inclement|书面：天气恶劣的（风雨交加的天气，航班因恶劣天气延误）；比 bad 更正式。
+enervate|书面：让人身心衰弱、萎靡不振（闷热让人浑身乏力）；常被误以为是“使振奋”。
+blackball|投反对票阻止某人加入俱乐部、组织，引申为排斥、封杀。
+sneaker|美式：橡胶底的运动鞋、球鞋，常用复数；英式叫 trainers。
+loth|不情愿、不愿意的（不愿离开 loth to leave），也写 loath；别和 loathe 憎恶混淆。
+insouciant|书面：满不在乎、无忧无虑的（漫不经心地耸耸肩）；比 carefree 更带潇洒。
+numerology|用出生日期、名字对应的数字推算性格命运的数字命理学。
+impolitic|书面：不明智、不合时宜的（在老板面前说这话很失策）。
+herpetologist|研究蛇、蜥蜴、青蛙等爬行和两栖动物的学者。
+phlegmatic|天性冷静、不易激动的（不动声色的英国人）；比 calm 更强调性情迟缓不慌。
+sidereal|以遥远恒星而非太阳为参照来计时的（恒星日比太阳日短约四分钟）。
+detestable|让人极其厌恶的（可恶的行径）；比 hateful 同义。
+mews|英国城市里由旧马厩改建成的小巷住宅，如今多是昂贵的小屋。
