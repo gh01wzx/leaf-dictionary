@@ -1,0 +1,100 @@
+chronicle|chron 时间：按年月顺序记事的编年史；动词一件件按时间记录下来（chronicle the war 记录战争始末）；报纸名常用它。
+interruption|interrupt 的名词：说话、工作被插进来打断（without interruption 一口气不停地）；电力、服务的中断（power interruption 停电）。
+soothe|轻声安慰、哄得平静下来（soothe a crying baby 哄哭闹的婴儿）；缓解疼痛（soothe a sore throat 润喉止痛），比 calm 更温柔。
+experimentation|experiment 的名词：反复做实验、试验（动物实验）；年轻时对新事物的尝试（drug experimentation 尝试吸毒）。
+clasp|紧紧握住、搂住（clasp her hands 双手紧握，clasp sb in one's arms）；项链、手提包上的搭扣、卡扣；动词扣上。
+obstruction|obstruct 的名词：挡路的障碍物（清除路障）；故意阻挠（obstruction of justice 妨碍司法）；医学上的堵塞梗阻。
+tow|用绳子、钩子拖走车、船（tow truck 拖车）；in tow 是像拖着一样把人带在身边（with three kids in tow 身后跟着三个孩子）。
+blush|害羞、尴尬时脸刷地一下红了（blush with embarrassment），比 flush 更偏害羞；美式里涂两颊的腮红；at first blush 是乍一看。
+mailbox|mail + box：美式里家门口的信箱或街边邮筒（英式 letterbox / postbox）；电子邮箱（my mailbox is full 邮箱满了）。
+alteration|alter 的名词：局部的改动、变更（make alterations to the plan 修改计划）；裁缝铺里改衣服（alterations 改衣服务）。
+venus|罗马神话中爱与美的女神维纳斯（希腊叫阿佛洛狄忒）；天上最亮的行星金星，清晨叫启明星、傍晚叫长庚星。
+fend|fend for oneself 是没人照顾、自己养活自己（被丢下自生自灭的孩子）；fend off 是挡开攻击、难题。
+shutter|窗外可以合上的木制百叶窗、防盗卷帘；相机按一下咔嚓开合的快门；动词商店关门歇业（shuttered shops 倒闭的店铺）。
+ivy|爬满墙壁的常春藤；the Ivy League 是哈佛、耶鲁等美国东北部八所名校，校舍外墙爬满常春藤。
+visionary|vision 的形容词：看得远、能想象未来的有远见的（a visionary leader 有远见的领袖，如乔布斯）；名词梦想家；带贬义时是不切实际的空想。
+symbolism|symbol 的名词：用具体事物代表抽象含义的象征手法（the symbolism of the dove 鸽子的象征意义）；文艺上的象征主义。
+doubtful|doubt 的形容词：心里打鼓、拿不准的（I'm doubtful about it）；结果不太可能的（他来不来很难说）。
+outgoing|out + going：性格外向、爱跟人打交道的（an outgoing person）；即将卸任的（the outgoing president）；发出去的；英式复数是开销。
+intruder|intrude 的人：未经允许闯进家里、领地的入侵者（an intruder alarm 防盗报警器）；不受欢迎的不速之客。
+duo|两个人一起出道、上台的二人组（a comedy duo 相声搭档，dynamic duo 黄金搭档如蝙蝠侠和罗宾）；一把小提琴一把钢琴的二重奏。
+clone|基因完全一样的克隆体（多莉羊就是）；比喻山寨、翻版（an iPhone clone）；复制代码库（git clone）。
+jelly|英式的果冻（美式叫 Jell-O）；美式里抹面包的果酱（花生酱果酱三明治）；胶状物；腿软（legs turned to jelly）。
+emulate|带着敬佩之心去效仿、力求赶上（emulate his success 效仿他的成功），比 imitate 更积极、想超越；电脑模拟其他系统（emulator 模拟器）。
+ceremonial|ceremony 的形容词：典礼仪式用的（ceremonial dress 礼服）；只走形式、没有实权的（a ceremonial role 象征性职位，如英国女王）。
+bladder|身体里储存尿液的膀胱（a full bladder 憋尿）；足球、篮球里充气的内胆。
+refrain|忍住不做某事（Please refrain from smoking 请勿吸烟），比 stop 正式、礼貌；歌曲里反复出现的副歌；老生常谈的话。
+untouched|un + touched：保持原样、没被破坏的（未受战火波及）；食物一口没动的（his dinner lay untouched）；心里没被触动的。
+ballroom|ball（舞会）+ room：酒店、宫殿里开舞会的大舞厅；ballroom dancing 是华尔兹、探戈这类交谊舞。
+knuckle|手指弯曲时凸起的指关节（crack one's knuckles 掰手指关节）；猪肘子；knuckle down 是开始埋头苦干，knuckle under 是屈服。
+retrospective|retro 回 + spect 看：回顾过去的（in retrospect 回想起来）；艺术家生平作品的回顾展；法律有追溯效力的。
+milestone|mile + stone：古代路边标明里程的石碑；比喻人生、历史上的里程碑事件（a major milestone 重要里程碑，比如宝宝第一次走路）。
+federation|federal 的名词：几个州、邦组成的联邦（the Russian Federation 俄罗斯联邦）；各团体组成的联合会（FIFA 国际足联）。
+beta|希腊字母第二个 β；软件正式发布前给用户试用的测试版（beta version 公测版），在 alpha 内测之后。
+herbal|herb 的形容词：用薄荷、甘菊、人参这类植物泡制的（herbal tea 不含咖啡因的花草茶，herbal remedies 草药偏方、中药）。
+vegetarian|vegetable 的人：不吃肉和鱼的素食者（简称 veggie），连蛋奶都不吃的是 vegan；形容词素的（a vegetarian restaurant 素餐厅）。
+banquet|隆重正式、菜品丰盛的宴会（a state banquet 国宴，wedding banquet 婚宴），比 dinner party 正式得多。
+phenomenal|phenomenon 的形容词：了不起、好得惊人的（巨大成功，惊人的记忆力），比 amazing 更强调罕见。
+gravy|烤肉滴下的油汁加面粉调成的肉汁酱（mashed potatoes with gravy 土豆泥浇肉汁）；口语里意外之财、外快（gravy train 轻松捞钱的美差）。
+equilibrium|equi 相等 + libra 天平：天平两端一样重的平衡状态（市场均衡）；心情的平静（recover one's equilibrium 恢复平静）。
+ratify|让条约、协议经过议会正式批准生效（ratify the treaty 批准条约），签署只是第一步、ratify 才算数。
+irresistible|ir + resist + ible：诱人得让人没法拒绝的（an irresistible offer 没法说不的条件）；冲动挡不住的（an irresistible urge）。
+peacefully|peaceful 的副词：坐下来谈、不动刀枪地（和平解决争端）；安安静静、没有痛苦地（die peacefully in his sleep 在睡梦中安详离世）。
+fireman|fire + man：灭火救人的消防员，现在多说中性的 firefighter；蒸汽火车上往锅炉添煤的司炉工。
+bourgeois|法语“城里人”：马克思主义里的资产阶级；贬义的中产阶级式的物质、保守、庸俗（bourgeois values 小资产阶级价值观）。
+ballpark|美式的棒球场；ballpark figure 是粗略估计的数字（Give me a ballpark figure 给个大概数）；in the ballpark 是八九不离十。
+murky|水浑浊得看不到底的（murky water 浑水）；天色昏暗阴沉的；比喻来龙去脉含糊、见不得光的（a murky past 不清不白的过去）。
+seasoning|season（调味）的名词：盐、胡椒、香料这类作料（add seasoning to taste 根据口味加调料）；木材的风干处理。
+fluorescent|会发出荧光的（fluorescent lights 日光灯管）；颜色像荧光笔一样鲜亮刺眼的（fluorescent yellow 荧光黄，骑行马甲常用）。
+mediator|mediate 的人：在争执双方之间劝和的调解人、调停者（act as a mediator 充当中间人）；生物学的介质。
+tutor|一对一或小班辅导功课的家教、辅导老师（a private tutor 私人家教）；英国大学里带学生的导师；动词辅导。
+chalk|在黑板上写字的粉笔；白色软石头白垩（the White Cliffs of Dover 多佛白崖）；chalk up 是取得胜利，chalk it up to 是归因于。
+crossroads|cross + roads：十字路口；比喻人生面临重大抉择的关头（at a crossroads 站在十字路口）；交通、文化的交汇中心。
+enclave|被别国领土整个包围的飞地；某个族群扎堆居住的聚居区（an ethnic enclave 少数族裔聚居区，如唐人街）。
+displacement|displace 的名词：战争、灾难让人背井离乡、流离失所（the displacement of refugees）；被取代；物理位移；船的排水量、发动机排量。
+leftist|left 的人：政治上偏左、主张平等和社会变革的左派人士，与 rightist 相对。
+furnace|炼钢、烧玻璃的熔炉、高炉；美式住宅地下室的暖气炉；比喻热得像火炉的地方（The room was a furnace 房间热得像蒸笼）。
+pigment|调颜料用的色粉、颜料；动植物身上决定颜色的色素（skin pigment 皮肤色素，叶绿素也是一种）。
+nuance|法语“色调深浅”：意思、语气、颜色上细微的差别（subtle nuances 微妙之处），形容词 nuanced 是考虑周全、不一刀切的。
+stunt|电影里飞车、跳楼的特技（stuntman 替身）；博眼球的噱头（a publicity stunt）；动词阻碍长高（stunted growth 发育不良）。
+intuitive|intuition 的形容词：凭直觉的、不用推理的；软件、界面一看就会用的（an intuitive interface 直观易用的界面）。
+eradicate|e 出 + radic 根：连根拔起、彻底根除（eradicate poverty 消除贫困，天花已被 eradicated），比 remove 更彻底。
+underwater|under + water：在水下的（underwater photography 水下摄影）；房产市值低于贷款余额、资不抵债的（underwater mortgage）。
+undercut|比对手卖得更便宜来抢生意（undercut competitors 压价竞争）；暗中削弱权威、努力；两侧剃短、顶部留长的发型。
+augment|aug 增加：在原有基础上再加大、增强（augment one's income 增加收入），比 increase 更书面；augmented reality 是增强现实（AR）。
+caption|照片、漫画下面的说明文字；电视、视频的字幕（closed captions 隐藏式字幕）；动词给图配文字。
+devastation|devastate 的名词：被战争、灾害摧毁后满目疮痍的惨状（the devastation caused by the earthquake）；失去亲人后的极度悲痛。
+racer|race 的人或物：赛车手、赛跑选手；用于比赛的赛车、赛艇、赛马。
+safeguard|safe + guard：保护措施（防诈骗措施）；动词保护权益、数据（safeguard personal data），比 protect 更正式、更偏预防。
+barber|barba 胡子：专给男士剪头、刮胡子的理发师（the barber's 理发店，门口有红白蓝转筒），给女士做头发的是 hairdresser。
+cartridge|枪里的弹壳、子弹；打印机的墨盒（ink cartridge），可替换的滤芯；老式游戏机的卡带。
+fallout|fall out 的名词：核爆后从天上落下的放射性尘埃；比喻事件引发的不良后果、余波（the political fallout 政治余波）。
+scam|骗局、诈骗（a phone scam 电话诈骗，scammer 骗子），比 fraud 口语，多指骗钱的小把戏；动词诈骗。
+scant|少得可怜、不够的（pay scant attention to 几乎不理会，scant evidence 证据不足），比 little 更书面、带批评意味。
+allergic|allergy 的形容词：对花生、花粉等过敏的（allergic to cats 对猫过敏，an allergic reaction 过敏反应）；口语里对某事特别反感的。
+gamble|拿钱赌博；冒险、孤注一掷（gamble on the weather 赌天气好），比 bet 更强调风险；名词冒险（take a gamble）。
+bounty|悬赏捉拿罪犯的赏金（bounty hunter 赏金猎人）；大自然、丰收的丰饶（the bounty of the harvest）；慷慨的馈赠。
+authoritative|authority 的形容词：资料来源权威可信的；说话带威严的；注意与 authoritarian（专制的）不同。
+rocker|rock 的人或物：摇滚歌手、摇滚乐迷；前后摇的摇椅（rocking chair）及其弧形底脚；off your rocker 是疯了。
+irritation|irritate 的名词：心烦、恼火（a look of irritation 一脸不耐烦）；让人烦的事；皮肤、眼睛受刺激发红发痒（skin irritation）。
+blindness|blind 的名词：眼睛失明（colour blindness 色盲）；比喻对问题视而不见的盲目（blindness to the risks 对风险视而不见）。
+flea|在猫狗身上跳来跳去吸血的跳蚤；flea market 是卖二手旧货的跳蚤市场。
+console|在别人伤心时安慰、宽慰（console a grieving friend），比 comfort 更正式；机器的控制台；PlayStation、Xbox 这类家用游戏机。
+fatty|fat 的形容词：脂肪多、油腻的（fatty foods 高脂食物，fatty liver 脂肪肝）；fatty acid 是脂肪酸；名词是侮辱性的胖子。
+hymn|教堂里大家一起唱的赞美诗、圣歌（sing a hymn）；比喻对某事的赞歌（a hymn to freedom 自由的颂歌）。
+gala|盛大的庆典、慈善晚会（the Met Gala 纽约大都会艺术博物馆慈善晚宴）；英式的游泳比赛；一种红黄色的嘎啦苹果。
+jumper|jump 的人：跳高、跳远运动员；英式的套头毛衣（美式 sweater）；美式里背心式连衣裙；jumper cables 是汽车搭电线。
+tolerant|tolerate 的形容词：容得下不同观点、习俗的宽容的（包容的社会）；植物、机器耐得住某种条件（drought-tolerant 耐旱的）。
+solemn|神情严肃、庄重不苟言笑的（a solemn face 一脸严肃）；场合隆重庄严的（a solemn ceremony）；承诺郑重的（a solemn promise 郑重承诺）。
+concur|con 一起 + cur 跑：正式场合表示同意、看法一致（I concur 我同意，法官、医生常用），比 agree 更正式；同时发生。
+disregard|dis + regard：明知有警告、规定，偏偏当没看见（把警告当耳旁风）；名词满不在乎（a total disregard for safety 拿安全当儿戏）。
+glaze|陶瓷表面亮晶晶的釉；甜甜圈表面的糖霜、烤肉上刷的亮汁；动词上釉；eyes glaze over 是听得两眼发直、走神。
+proxy|代人投票、办事的代理人（vote by proxy 委托别人投票）；拿来间接衡量的替代指标；翻墙用的代理服务器；大国在背后撑腰的代理人战争（proxy war）。
+crib|美式的婴儿床（英式 cot）；考试小抄；动词抄袭；美式俚语里自己的家、住处（MTV Cribs 明星豪宅秀）。
+dread|对将来要发生的事满心恐惧、怕得要命（I dread going to the dentist 一想到看牙就发怵），比 fear 更带预感与煎熬；dreads 是脏辫。
+chemist|chemistry 的人：在实验室里做试剂反应的化学家；英式里按处方抓药的药剂师，街角的 chemist's 就是药店（美式叫 pharmacy）。
+paddle|短而宽的船桨（独木舟、皮划艇用的单桨）；动词划桨；光脚在浅水里蹚水（paddle in the sea）；美式乒乓球拍；小狗狗刨式划水。
+pentagon|penta 五 + gon 角：五边形；大写 the Pentagon 是美国国防部所在的五角大楼，常代指美国军方。
+amused|amuse 的形容词：被逗得嘴角上扬、觉得好笑的（an amused smile 憋着笑）；keep sb amused 是给人找点乐子、别让人闲得发慌。
+expansive|expand 的形容词：一望无际、辽阔的（expansive views 开阔的视野）；范围广泛的；人谈兴正浓、热情健谈的（in an expansive mood 兴致勃勃）。
+punctuate|punct 点：给句子点上逗号句号；比喻不时被插进来打断（a speech punctuated by applause 讲几句就被掌声打断一次）。
