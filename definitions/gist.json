@@ -1196,8 +1196,8 @@
   "batch": "repair-C-001"
  },
  "abnormality": {
-  "text": "异常；畸形。",
-  "batch": "2026-12-20-round-05"
+  "text": "身体或数据里与正常不同的异常之处（基因异常、心电图异常）。",
+  "batch": "repair-C-010"
  },
  "abnormally": {
   "text": "-",
@@ -1520,8 +1520,8 @@
   "batch": "2026-12-20-round-10"
  },
  "abstinence": {
-  "text": "禁欲戒酒节制（abstinence from）。",
-  "batch": "2026-12-20-round-04"
+  "text": "主动戒除酒、性或某种享乐的节制（戒酒、禁欲）；比 restraint 更彻底。",
+  "batch": "repair-C-008"
  },
  "abstinent": {
   "text": "节制的。",
@@ -1600,8 +1600,8 @@
   "batch": "cleanup-2026-12-20"
  },
  "academia": {
-  "text": "学术界。",
-  "batch": "2026-12-20-round-05"
+  "text": "大学和研究机构组成的学术圈（离开学术界去业界）。",
+  "batch": "repair-C-010"
  },
  "academic": {
   "text": "和学校、学术研究有关的（academic year 学年）；大学里做研究的学者；只在理论上有意义、不实际的（a purely academic question）。",
@@ -2752,8 +2752,8 @@
   "batch": "cleanup-2026-12-20"
  },
  "admiral": {
-  "text": "海军上将。",
-  "batch": "2026-12-20-round-04"
+  "text": "海军里指挥整支舰队的最高级将领（纳尔逊、郑和这样的人物）；陆军将领是 general。",
+  "batch": "repair-C-008"
  },
  "admiralty": {
   "text": "海军部；海事法。",
@@ -2844,8 +2844,8 @@
   "batch": "repair-B-019"
  },
  "adoptive": {
-  "text": "收养的（adoptive parents）。",
-  "batch": "2026-12-20-round-04"
+  "text": "通过收养而成为家人的（养父母 adoptive parents）；亲生的是 biological。",
+  "batch": "repair-C-008"
  },
  "adorable": {
   "text": "可爱的。",
@@ -2924,8 +2924,8 @@
   "batch": "cleanup-2026-12-20"
  },
  "adultery": {
-  "text": "通奸。",
-  "batch": "2026-12-20-round-04"
+  "text": "已婚者与配偶以外的人发生性关系的通奸行为；比 affair 更正式、带道德法律意味。",
+  "batch": "repair-C-009"
  },
  "adulthood": {
   "text": "adult + hood：长大成人、自己承担责任的成年时期（reach adulthood 进入成年，early adulthood 二十出头），与 childhood 相对。",
@@ -3012,8 +3012,8 @@
   "batch": "2026-12-20-round-05"
  },
  "adversity": {
-  "text": "逆境（in the face of adversity）。",
-  "batch": "2026-12-20-round-05"
+  "text": "接连遭遇的困难和不幸（in the face of adversity 身处逆境）；比 difficulty 更沉重。",
+  "batch": "repair-C-010"
  },
  "advert": {
   "text": "广告（英口）。",
@@ -5116,8 +5116,8 @@
   "batch": "repair-B-046"
  },
  "alternately": {
-  "text": "交替地。alternatively 是或者。",
-  "batch": "2026-12-20-round-04"
+  "text": "你一下我一下、轮流交替地（交替使用两只手）；别和 alternatively 或者弄混。",
+  "batch": "repair-C-009"
  },
  "alternation": {
   "text": "交替。",
@@ -5668,8 +5668,8 @@
   "batch": "cleanup-2026-12-20"
  },
  "ana": {
-  "text": "轶事集。",
-  "batch": "2026-12-20-round-04"
+  "text": "一个人的轶事、言谈汇编（多作后缀 -ana，如 Shakespeariana 莎士比亚相关文献）。",
+  "batch": "repair-C-009"
  },
  "anabolic": {
   "text": "-",
@@ -5800,8 +5800,8 @@
   "batch": "cleanup-2026-12-20"
  },
  "anarchy": {
-  "text": "无政府状态；混乱。",
-  "batch": "2026-12-20-round-05"
+  "text": "没有政府、没有法律秩序的混乱状态（战乱中无政府的城市）；比 chaos 更偏政治层面。",
+  "batch": "repair-C-010"
  },
  "anathema": {
   "text": "希腊语“被诅咒之物”：教会把人逐出教门的诅咒；比喻某人极其厌恶、绝对不能接受的东西（Lying is anathema to him 他最痛恨说谎）。",
@@ -5832,8 +5832,8 @@
   "batch": "repair-C-003"
  },
  "ancestry": {
-  "text": "血统世系。",
-  "batch": "2026-12-20-round-04"
+  "text": "一个人祖上的来源、血统（爱尔兰血统、做基因检测查祖源）。",
+  "batch": "repair-C-008"
  },
  "anchor": {
   "text": "船抛下的锚（drop anchor 抛锚）；动词停泊、把东西固定；电视新闻的主播（news anchor）；比喻精神支柱、靠山。",
@@ -6476,8 +6476,8 @@
   "batch": "repair-B-104"
  },
  "antelope": {
-  "text": "羚羊。",
-  "batch": "2026-12-20-round-05"
+  "text": "腿细长、跑得飞快的羚羊（非洲草原上的羚羊群），与鹿不同，角不分叉、不脱落。",
+  "batch": "repair-C-010"
  },
  "antenatal": {
   "text": "产前的（英）。postnatal 是产后。",
@@ -6540,8 +6540,8 @@
   "batch": "repair-B-106"
  },
  "anthropological": {
-  "text": "人类学的。",
-  "batch": "2026-12-20-round-04"
+  "text": "研究人类社会、文化、体质演化的人类学的（人类学田野调查）。",
+  "batch": "repair-C-008"
  },
  "anthropologist": {
   "text": "anthropo 人 + logist：研究人类社会、文化、起源的人类学家，常到偏远部落做田野调查。",
@@ -7036,8 +7036,8 @@
   "batch": "cleanup-2026-12-20"
  },
  "appal": {
-  "text": "使惊骇（英式拼法，美式 appall）。",
-  "batch": "2026-12-20-round-05"
+  "text": "英式拼法：让人震惊、感到愤慨（对虐待动物深感震惊）；美式写 appall。",
+  "batch": "repair-C-010"
  },
  "appall": {
   "text": "美式拼写：让人震惊、愤慨（be appalled by the cruelty 被残忍行径震惊），比 shock 更带道德上的义愤，英式 appal。",
@@ -9428,8 +9428,8 @@
   "batch": "repair-B-072"
  },
  "astonished": {
-  "text": "十分惊讶的。比 surprised 强。",
-  "batch": "2026-12-20-round-04"
+  "text": "惊讶得说不出话的（对他的才华大吃一惊）；比 surprised 强，比 shocked 少负面。",
+  "batch": "repair-C-009"
  },
  "astonishing": {
   "text": "astonish 的形容词：让人惊得目瞪口呆的（an astonishing achievement 惊人的成就），比 surprising 强得多。",
@@ -9440,8 +9440,8 @@
   "batch": "cleanup-2026-12-20"
  },
  "astonishment": {
-  "text": "惊愕（to my astonishment）。",
-  "batch": "2026-12-20-round-05"
+  "text": "大吃一惊、目瞪口呆的惊讶（to my astonishment 令我大吃一惊的是）。",
+  "batch": "repair-C-010"
  },
  "astound": {
   "text": "让人惊得目瞪口呆（astounded by the news 听到消息惊呆了），比 astonish 更强烈；astounding 是令人震惊的。",
@@ -10660,8 +10660,8 @@
   "batch": "2026-12-20-round-08"
  },
  "attributable": {
-  "text": "可归因于（attributable to）。",
-  "batch": "2026-12-20-round-04"
+  "text": "可以归因于某个原因的（大部分事故可归因于疲劳驾驶）。",
+  "batch": "repair-C-008"
  },
  "attribute": {
   "text": "把结果的原因归到某处（attribute success to luck）；名词重音在前，是人或物身上的属性、特质；把作品认定为某人所作。",
@@ -10800,8 +10800,8 @@
   "batch": "repair-B-058"
  },
  "auditory": {
-  "text": "听觉的。",
-  "batch": "2026-12-20-round-04"
+  "text": "跟听觉、耳朵听有关的（听觉神经、听觉型学习者）；视觉的是 visual。",
+  "batch": "repair-C-009"
  },
  "augean stables": {
   "text": "-",
@@ -10988,8 +10988,8 @@
   "batch": "cleanup-2026-12-20"
  },
  "autobiographical": {
-  "text": "自传体的。",
-  "batch": "2026-12-20-round-05"
+  "text": "以作者自己的人生经历为素材的（带自传色彩的小说）。",
+  "batch": "repair-C-010"
  },
  "autobiography": {
   "text": "auto 自己 + bio 生命 + graphy 写：自己写自己一生经历的书，即自传；别人替你写的是 biography，只写某段经历的是 memoir。",
@@ -11844,8 +11844,8 @@
   "batch": "2026-12-20-round-07"
  },
  "backcountry": {
-  "text": "偏远荒野。",
-  "batch": "2026-12-20-round-04"
+  "text": "远离城镇、人迹罕至的荒野山区（野外露营、徒步的地方）。",
+  "batch": "repair-C-008"
  },
  "backcourt": {
   "text": "后场；后卫。",
@@ -12328,8 +12328,8 @@
   "batch": "cleanup-2026-12-20"
  },
  "baggy": {
-  "text": "宽松肥大的衣服。",
-  "batch": "2026-12-20-round-04"
+  "text": "衣服又宽又松、垂下来鼓鼓囊囊的（嘻哈风的肥裤子）；比 loose 更显松垮。",
+  "batch": "repair-C-009"
  },
  "bagman": {
   "text": "送钱人。",
@@ -13128,8 +13128,8 @@
   "batch": "cleanup-2026-12-20"
  },
  "barley": {
-  "text": "大麦。",
-  "batch": "2026-12-20-round-05"
+  "text": "做啤酒麦芽、大麦茶、麦片的大麦；比 wheat 小麦更常用于酿造和饲料。",
+  "batch": "repair-C-010"
  },
  "barmaid": {
   "text": "-",
@@ -16792,8 +16792,8 @@
   "batch": "2026-12-20-round-09"
  },
  "bewildered": {
-  "text": "困惑不知所措的（被搞得晕头转向）。confused 更泛。",
-  "batch": "2026-12-20-round-04"
+  "text": "被搞得晕头转向、完全摸不着头脑的（在陌生城市迷路一脸茫然）；比 confused 更强。",
+  "batch": "repair-C-008"
  },
  "bewildering": {
   "text": "令人眼花缭乱、困惑的。",
@@ -17068,8 +17068,8 @@
   "batch": "2026-12-20-round-10"
  },
  "bidder": {
-  "text": "出价人（the highest bidder）。",
-  "batch": "2026-12-20-round-05"
+  "text": "在拍卖或招标中出价的人（卖给出价最高者 the highest bidder）。",
+  "batch": "repair-C-010"
  },
  "biddy": {
   "text": "唠叨老太婆（old biddy，贬）。",
@@ -17808,8 +17808,8 @@
   "batch": "cleanup-2026-12-20"
  },
  "biotech": {
-  "text": "生物技术。",
-  "batch": "2026-12-20-round-04"
+  "text": "biotechnology 的简称：生物技术，也指做这行的公司（生物科技股）。",
+  "batch": "repair-C-009"
  },
  "biotechnology": {
   "text": "利用生物体或细胞来生产药物、改良作物的技术（基因工程、疫苗研发）。",
@@ -18024,8 +18024,8 @@
   "batch": "cleanup-2026-12-20"
  },
  "bison": {
-  "text": "野牛（美洲 buffalo）。",
-  "batch": "2026-12-20-round-04"
+  "text": "肩背隆起、毛发厚重的美洲野牛（也泛称 buffalo），曾成群奔跑在北美大草原。",
+  "batch": "repair-C-008"
  },
  "bisque": {
   "text": "奶油海鲜浓汤（lobster bisque）。",
@@ -19716,8 +19716,8 @@
   "batch": "2026-12-20-round-09"
  },
  "bogus": {
-  "text": "假的冒牌的（口语）。fake 同义。",
-  "batch": "2026-12-20-round-04"
+  "text": "口语：假冒的、骗人的（假证件、伪专家）；比 fake 更带“骗局”意味。",
+  "batch": "repair-C-010"
  },
  "bohemia": {
   "text": "放荡不羁的文化圈；波希米亚。",
@@ -19752,8 +19752,8 @@
   "batch": "cleanup-2026-12-20"
  },
  "boiler": {
-  "text": "锅炉。",
-  "batch": "2026-12-20-round-04"
+  "text": "烧水供暖、供热水的锅炉（家里的燃气热水锅炉、工厂大锅炉）。",
+  "batch": "repair-C-009"
  },
  "boiler room": {
   "text": "锅炉房；电话诈骗窝点。",
@@ -20120,8 +20120,8 @@
   "batch": "cleanup-2026-12-20"
  },
  "booklet": {
-  "text": "小册子。",
-  "batch": "2026-12-20-round-04"
+  "text": "几页纸订成的小本子（说明书、宣传手册）；比 pamphlet 稍厚一点。",
+  "batch": "repair-C-008"
  },
  "booklist": {
   "text": "书单。",
@@ -20152,8 +20152,8 @@
   "batch": "2026-12-20-round-06"
  },
  "bookshelf": {
-  "text": "书架。",
-  "batch": "2026-12-20-round-04"
+  "text": "放书的书架，一层层的；成排的书柜是 bookcase。",
+  "batch": "repair-C-009"
  },
  "bookshop": {
   "text": "英式书店。",
@@ -20196,8 +20196,8 @@
   "batch": "2026-12-20-round-07"
  },
  "boon": {
-  "text": "福音、大有帮助的事（a boon to / for）。",
-  "batch": "2026-12-20-round-05"
+  "text": "给人带来很大好处的东西、福音（高铁对旅游业是一大福音）；比 benefit 更带惊喜感。",
+  "batch": "repair-C-010"
  },
  "boondocks": {
   "text": "-",
@@ -23196,8 +23196,8 @@
   "batch": "2026-12-20-round-06"
  },
  "bulldozer": {
-  "text": "推土机。",
-  "batch": "2026-12-20-round-04"
+  "text": "前面带大铲板、推平土地、推倒建筑的推土机；比喻蛮横推进的人。",
+  "batch": "repair-C-009"
  },
  "bullet": {
   "text": "枪里射出的子弹；文档里列要点用的圆点符号（bullet points）；bite the bullet 是旧时手术咬子弹忍痛，引申为硬着头皮。",
@@ -23428,8 +23428,8 @@
   "batch": "2026-12-20-round-10"
  },
  "bungalow": {
-  "text": "平房。",
-  "batch": "2026-12-20-round-04"
+  "text": "只有一层的平房（英国郊区、海边度假小屋）；源自印度孟加拉式房屋。",
+  "batch": "repair-C-008"
  },
  "bungee": {
   "text": "弹力绳；蹦极。",
@@ -23564,8 +23564,8 @@
   "batch": "cleanup-2026-12-20"
  },
  "burglary": {
-  "text": "入室盗窃。robbery 是抢劫（有暴力）。",
-  "batch": "2026-12-20-round-04"
+  "text": "趁主人不在、撬门翻窗进屋偷东西的入室盗窃；当面抢的是 robbery。",
+  "batch": "repair-C-008"
  },
  "burgle": {
   "text": "-",
@@ -23992,8 +23992,8 @@
   "batch": "2026-12-20-round-09"
  },
  "butler": {
-  "text": "男管家。",
-  "batch": "2026-12-20-round-04"
+  "text": "大户人家里管家务、管仆人、负责酒窖和宴会的男管家（英剧《唐顿庄园》）。",
+  "batch": "repair-C-009"
  },
  "butt": {
   "text": "几个来源：屁股、烟头、枪托；笑柄（the butt of jokes）；用头顶撞，butt in 是插嘴。",
@@ -24720,8 +24720,8 @@
   "batch": "2026-12-20-round-05"
  },
  "byte": {
-  "text": "字节。bite 是咬（同音）。",
-  "batch": "2026-12-20-round-04"
+  "text": "计算机存储单位字节，八个比特 bit；KB、MB、GB 都以它为基础。",
+  "batch": "repair-C-009"
  },
  "byway": {
   "text": "小路（highways and byways）；冷门领域。",
@@ -25020,8 +25020,8 @@
   "batch": "cleanup-2026-12-20"
  },
  "calculator": {
-  "text": "计算器。",
-  "batch": "2026-12-20-round-05"
+  "text": "做加减乘除的计算器（考试用的科学计算器）。",
+  "batch": "repair-C-010"
  },
  "calculus": {
   "text": "拉丁语“小石子”（古人用石子计数）：牛顿、莱布尼茨发明的微积分；比喻利弊权衡、盘算（political calculus 政治算计）；牙结石、肾结石。",
@@ -25432,8 +25432,8 @@
   "batch": "cleanup-2026-12-20"
  },
  "cameraman": {
-  "text": "摄影师。",
-  "batch": "2026-12-20-round-04"
+  "text": "扛着摄像机拍电影、电视节目的摄影师；性别中立说 camera operator。",
+  "batch": "repair-C-009"
  },
  "camerawork": {
   "text": "-",
@@ -25484,8 +25484,8 @@
   "batch": "2026-12-20-round-06"
  },
  "campfire": {
-  "text": "篝火。",
-  "batch": "2026-12-20-round-04"
+  "text": "露营时在野外升起的篝火，围坐着烤棉花糖、讲故事。",
+  "batch": "repair-C-009"
  },
  "campground": {
   "text": "美式露营地。",
@@ -25496,8 +25496,8 @@
   "batch": "cleanup-2026-12-20"
  },
  "campsite": {
-  "text": "露营地。",
-  "batch": "2026-12-20-round-05"
+  "text": "搭帐篷露营的营地，常有水电和卫生间。",
+  "batch": "repair-C-010"
  },
  "campus": {
   "text": "大学围起来的那片地方，教学楼、宿舍、草坪都在里面（live on campus 住校）；拉丁原意“田野”，英式也说 grounds。",
@@ -26060,8 +26060,8 @@
   "batch": "2026-12-20-round-15"
  },
  "captivity": {
-  "text": "囚禁；圈养（in captivity）。",
-  "batch": "2026-12-20-round-04"
+  "text": "被关起来、失去自由（战俘被囚禁、动物园圈养 in captivity）。",
+  "batch": "repair-C-008"
  },
  "captor": {
   "text": "劫持者俘获者。captive 是俘虏。",
@@ -26448,8 +26448,8 @@
   "batch": "2026-12-20-round-09"
  },
  "carnage": {
-  "text": "大屠杀、大量伤亡的惨状。",
-  "batch": "2026-12-20-round-05"
+  "text": "战争、恐袭、车祸造成的血腥大量死伤的惨状；比 slaughter 更强调现场。",
+  "batch": "repair-C-010"
  },
  "carnal": {
   "text": "肉欲的（carnal desire）。",
@@ -27808,8 +27808,8 @@
   "batch": "cleanup-2026-12-20"
  },
  "caveat": {
-  "text": "附加说明、提醒（但书）。",
-  "batch": "2026-12-20-round-05"
+  "text": "书面：提醒对方要注意的附加条件、但书（“不过有个前提”）；源自拉丁语“让他当心”。",
+  "batch": "repair-C-010"
  },
  "caveat emptor": {
   "text": "-",
@@ -27820,8 +27820,8 @@
   "batch": "2026-12-20-round-07"
  },
  "cavern": {
-  "text": "大洞穴（比 cave 大）。",
-  "batch": "2026-12-20-round-04"
+  "text": "地下又大又深的天然洞穴（溶洞大厅）；比 cave 更大。",
+  "batch": "repair-C-009"
  },
  "cavernous": {
   "text": "大而空的（洞穴般）。",
@@ -28092,8 +28092,8 @@
   "batch": "repair-B-101"
  },
  "centimeter": {
-  "text": "厘米（美式拼法）。",
-  "batch": "2026-12-20-round-04"
+  "text": "美式拼法：厘米；英式写 centimetre。",
+  "batch": "repair-C-008"
  },
  "centimetre": {
   "text": "英式拼法：厘米，一米的百分之一，约一个指甲盖宽。",
@@ -29652,8 +29652,8 @@
   "batch": "cleanup-2026-12-20"
  },
  "chiefly": {
-  "text": "主要地。",
-  "batch": "2026-12-20-round-04"
+  "text": "书面：最大的那部分原因或成分（他的财富主要来自房地产）；比 mainly 更正式。",
+  "batch": "repair-C-009"
  },
  "chieftain": {
   "text": "-",
@@ -29692,8 +29692,8 @@
   "batch": "repair-B-080"
  },
  "childbirth": {
-  "text": "分娩。",
-  "batch": "2026-12-20-round-04"
+  "text": "孕妇分娩、生孩子的过程（顺产、剖腹产）；比 labour 更泛指整件事。",
+  "batch": "repair-C-009"
  },
  "childcare": {
   "text": "托儿服务。",
@@ -30152,8 +30152,8 @@
   "batch": "cleanup-2026-12-20"
  },
  "choral": {
-  "text": "合唱的。",
-  "batch": "2026-12-20-round-04"
+  "text": "许多人分声部一起唱的（教堂唱诗班、学校合唱比赛、贝多芬《合唱交响曲》）。",
+  "batch": "repair-C-008"
  },
  "chorale": {
   "text": "众赞歌；合唱团。",
@@ -31000,8 +31000,8 @@
   "batch": "repair-B-101"
  },
  "clarification": {
-  "text": "澄清说明。",
-  "batch": "2026-12-20-round-05"
+  "text": "把含糊不清的地方说清楚、解释明白（要求对方澄清）。",
+  "batch": "repair-C-010"
  },
  "clarifier": {
   "text": "澄清器。",
@@ -32432,8 +32432,8 @@
   "batch": "repair-B-104"
  },
  "cognition": {
-  "text": "认知。",
-  "batch": "2026-12-20-round-04"
+  "text": "大脑获取知识、思考、记忆、理解的认知过程（认知能力、认知科学）。",
+  "batch": "repair-C-009"
  },
  "cognitive": {
   "text": "cogn 知道：与思考、记忆、理解有关的认知的（cognitive skills 认知能力），心理学常用。",
@@ -32896,8 +32896,8 @@
   "batch": "repair-B-017"
  },
  "colonialism": {
-  "text": "殖民主义。",
-  "batch": "2026-12-20-round-04"
+  "text": "强国占领、统治并掠夺其他地区的殖民主义（大英帝国的殖民统治）。",
+  "batch": "repair-C-008"
  },
  "colonic": {
   "text": "结肠的；结肠灌洗。",
@@ -34796,8 +34796,8 @@
   "batch": "repair-B-011"
  },
  "concerted": {
-  "text": "齐心协力的（a concerted effort）。",
-  "batch": "2026-12-20-round-05"
+  "text": "多方齐心协力、集中力量的（a concerted effort 齐心协力的努力）。",
+  "batch": "repair-C-010"
  },
  "concertgoer": {
   "text": "-",
@@ -35040,8 +35040,8 @@
   "batch": "repair-B-060"
  },
  "condone": {
-  "text": "容忍纵容（对错误睁只眼闭只眼）。",
-  "batch": "2026-12-20-round-04"
+  "text": "对不对的行为睁一只眼闭一只眼、默许（纵容暴力）；常用于否定句“不能容忍”。",
+  "batch": "repair-C-009"
  },
  "condor": {
   "text": "神鹫。",
@@ -35196,8 +35196,8 @@
   "batch": "repair-C-003"
  },
  "confidently": {
-  "text": "自信地。",
-  "batch": "2026-12-20-round-04"
+  "text": "胸有成竹、底气十足地（面试时挺直腰板回答，笃定地说“没问题”）。",
+  "batch": "repair-C-009"
  },
  "config": {
   "text": "-",
@@ -36028,8 +36028,8 @@
   "batch": "2026-12-20-round-09"
  },
  "construe": {
-  "text": "理解解释为（construe as，正式）。",
-  "batch": "2026-12-20-round-04"
+  "text": "书面：把话或行为理解为某种意思（被理解为一种威胁 construed as a threat）；比 interpret 更正式。",
+  "batch": "repair-C-009"
  },
  "consul": {
   "text": "一国派驻别国城市、保护本国侨民、办签证的领事；古罗马每年选出两位的执政官（凯撒也当过）。",
@@ -36220,8 +36220,8 @@
   "batch": "2026-12-20-round-02"
  },
  "contextual": {
-  "text": "语境的。",
-  "batch": "2026-12-20-round-05"
+  "text": "要放回前后文、具体场合里才能看懂的（同一句话换个场合意思就变了）。",
+  "batch": "repair-C-010"
  },
  "contiguous": {
   "text": "相邻接壤的（the contiguous US 美国本土）。",
@@ -37160,8 +37160,8 @@
   "batch": "repair-A-001"
  },
  "coroner": {
-  "text": "验尸官。",
-  "batch": "2026-12-20-round-04"
+  "text": "调查非正常死亡原因的验尸官，常出现在侦探剧里。",
+  "batch": "repair-C-008"
  },
  "coronet": {
   "text": "小冠冕。",
@@ -37792,8 +37792,8 @@
   "batch": "repair-B-106"
  },
  "counterproductive": {
-  "text": "适得其反的。",
-  "batch": "2026-12-20-round-05"
+  "text": "本想帮忙结果反而起了反作用的（越催越慢）；比 useless 更强调帮倒忙。",
+  "batch": "repair-C-010"
  },
  "countertop": {
   "text": "美式厨房台面。",
@@ -39860,8 +39860,8 @@
   "batch": "repair-B-070"
  },
  "cumin": {
-  "text": "孜然。",
-  "batch": "2026-12-20-round-05"
+  "text": "带浓烈香气的孜然，新疆烤串、印度咖喱、墨西哥菜常用。",
+  "batch": "repair-C-010"
  },
  "cummerbund": {
   "text": "礼服宽腰带。",
@@ -40184,8 +40184,8 @@
   "batch": "repair-B-004"
  },
  "customize": {
-  "text": "定制。",
-  "batch": "2026-12-20-round-05"
+  "text": "按客户的需求和喜好定制、改装（定制西装、自定义设置）。",
+  "batch": "repair-C-010"
  },
  "cut": {
   "text": "核心是“用刀刃切开”：切、割、剪；伤口；把数量切掉一块就是削减；删节内容；插队（cut in）。",
@@ -40608,8 +40608,8 @@
   "batch": "2026-12-20-round-08"
  },
  "cypress": {
-  "text": "柏树。",
-  "batch": "2026-12-20-round-05"
+  "text": "常绿针叶的柏树，地中海和墓园常见，常象征哀悼与永恒。",
+  "batch": "repair-C-010"
  },
  "cyst": {
   "text": "cyst 囊：身体里长的一个装着液体的小囊肿（ovarian cyst 卵巢囊肿，多为良性）；寄生虫休眠时裹在外面的包囊。",
@@ -40740,8 +40740,8 @@
   "batch": "cleanup-2026-12-20"
  },
  "daisy": {
-  "text": "雏菊。",
-  "batch": "2026-12-20-round-04"
+  "text": "白色花瓣、黄色花心的小雏菊；as fresh as a daisy 是精神饱满。",
+  "batch": "repair-C-009"
  },
  "dal": {
   "text": "印度炖豆。",
@@ -41660,8 +41660,8 @@
   "batch": "2026-12-20-round-10"
  },
  "debacle": {
-  "text": "惨败（彻底失败又丢脸）。",
-  "batch": "2026-12-20-round-04"
+  "text": "一败涂地、闹得难堪收场的大失败（发布会搞砸了）；比 failure 更带狼狈感。",
+  "batch": "repair-C-008"
  },
  "debar": {
   "text": "取消资格（debar from）。",
@@ -42332,8 +42332,8 @@
   "batch": "repair-B-077"
  },
  "defective": {
-  "text": "有缺陷的（产品）。",
-  "batch": "2026-12-20-round-04"
+  "text": "有毛病、不能正常运作的（残次品、有缺陷的零件）；比 faulty 更正式。",
+  "batch": "repair-C-009"
  },
  "defector": {
   "text": "-",
@@ -42732,8 +42732,8 @@
   "batch": "2026-12-20-round-07"
  },
  "deli": {
-  "text": "熟食店。",
-  "batch": "2026-12-20-round-04"
+  "text": "美式熟食店，卖火腿、奶酪、三明治、沙拉，可以现点现做（delicatessen 的简称）。",
+  "batch": "repair-C-008"
  },
  "deliberate": {
   "text": "形容词是故意的（a deliberate lie 存心撒谎）；动作不慌不忙、慎重的；动词（尾音不同）陪审团等仔细商议。",
@@ -42948,8 +42948,8 @@
   "batch": "repair-B-089"
  },
  "dementia": {
-  "text": "痴呆症。",
-  "batch": "2026-12-20-round-04"
+  "text": "大脑功能衰退导致记忆、思维逐渐丧失的痴呆症（阿尔茨海默病是最常见的一种）。",
+  "batch": "repair-C-009"
  },
  "demerit": {
   "text": "缺点（merits and demerits）；扣分。",
@@ -43020,8 +43020,8 @@
   "batch": "repair-B-059"
  },
  "demolition": {
-  "text": "拆除。",
-  "batch": "2026-12-20-round-04"
+  "text": "用推土机、爆破拆除建筑（危楼拆除、拆迁）。",
+  "batch": "repair-C-008"
  },
  "demon": {
   "text": "恶魔、魔鬼，比 devil 更泛指邪灵；比喻心里纠缠不去的心魔（fight one's demons）；某方面拼劲十足的狂人（a demon at tennis 网球狂人）。",
@@ -43888,8 +43888,8 @@
   "batch": "repair-B-023"
  },
  "destabilize": {
-  "text": "使不稳定。",
-  "batch": "2026-12-20-round-05"
+  "text": "让政权、经济、局势失去平衡、动荡起来（动摇政府）。",
+  "batch": "repair-C-010"
  },
  "destination": {
   "text": "destine（注定）的名词：旅行、运输要去的目的地（final destination 终点）；热门的旅游胜地（a popular destination）。",
@@ -44120,8 +44120,8 @@
   "batch": "2026-12-20-round-05"
  },
  "detrimental": {
-  "text": "有害的（detrimental to，正式）。harmful 日常。",
-  "batch": "2026-12-20-round-04"
+  "text": "书面：对健康、利益有害的（吸烟有害健康 detrimental to health）；比 harmful 正式。",
+  "batch": "repair-C-008"
  },
  "detritus": {
   "text": "拉丁语“磨掉的”：岩石风化后的碎屑；比喻人群散去后留下的一地垃圾（the detritus of the party 派对后满地的空瓶、彩带）。",
@@ -44396,8 +44396,8 @@
   "batch": "2026-12-20-round-12"
  },
  "dialect": {
-  "text": "方言。",
-  "batch": "2026-12-20-round-04"
+  "text": "某个地区或群体说的方言（粤语、上海话），词汇语音都与标准语不同；口音是 accent。",
+  "batch": "repair-C-008"
  },
  "dialectic": {
   "text": "dia 通过 + lect 说：通过正反两方辩论求真理的辩证法（黑格尔的正题、反题、合题）；对立力量的此消彼长；辩证的。",
@@ -44468,8 +44468,8 @@
   "batch": "cleanup-2026-12-20"
  },
  "diarrhea": {
-  "text": "腹泻（美式，英式 diarrhoea）。",
-  "batch": "2026-12-20-round-04"
+  "text": "美式拼法：肚子咕噜咕噜、一天跑好几趟厕所的拉肚子；英式写 diarrhoea。",
+  "batch": "repair-C-008"
  },
  "diarrhoea": {
   "text": "腹泻（英式拼法）。",
@@ -44528,8 +44528,8 @@
   "batch": "cleanup-2026-12-20"
  },
  "dichotomy": {
-  "text": "二分、截然对立（a dichotomy between）。",
-  "batch": "2026-12-20-round-05"
+  "text": "把事物一刀切成截然对立的两半（理想与现实的对立）；比 division 更强调非此即彼。",
+  "batch": "repair-C-010"
  },
  "dick": {
   "text": "粗俗：男性生殖器；骂人的混蛋、讨厌鬼（Don't be a dick 别犯贱）；旧时俚语里的私家侦探（private dick）。",
@@ -45440,8 +45440,8 @@
   "batch": "repair-B-054"
  },
  "disarmament": {
-  "text": "裁军。",
-  "batch": "2026-12-20-round-05"
+  "text": "削减或销毁武器装备的裁军（核裁军谈判）。",
+  "batch": "repair-C-010"
  },
  "disarming": {
   "text": "让人放下“武装”的：一个笑容、一种坦率让人戒心和敌意一下子消失；带褒义。",
@@ -45760,8 +45760,8 @@
   "batch": "2026-12-20-round-09"
  },
  "discriminatory": {
-  "text": "歧视性的。",
-  "batch": "2026-12-20-round-05"
+  "text": "按种族、性别等不公平对待人的（歧视性政策、带歧视的招聘条件）。",
+  "batch": "repair-C-010"
  },
  "discursive": {
   "text": "discourse 的形容词：说话、写文章东拉西扯、跑题的（a discursive essay 随笔式散文）；学术上话语、论述的。",
@@ -48000,8 +48000,8 @@
   "batch": "2026-12-20-round-08"
  },
  "dormant": {
-  "text": "休眠潜伏的（dormant volcano）。",
-  "batch": "2026-12-20-round-05"
+  "text": "暂时不活动、处于休眠状态的（休眠火山、冬天休眠的种子、潜伏的病毒）。",
+  "batch": "repair-C-010"
  },
  "dormitory": {
   "text": "dorm 睡：大学里的学生宿舍楼，口语 dorm（live in a dorm 住宿舍）；多张床的集体寝室；英式 dormitory town 是“睡城”。",
@@ -50152,8 +50152,8 @@
   "batch": "cleanup-2026-12-20"
  },
  "dweller": {
-  "text": "居民（city dweller）。",
-  "batch": "2026-12-20-round-04"
+  "text": "住在某种地方的人（city dweller 城市居民，cave dweller 穴居人），多构成复合词。",
+  "batch": "repair-C-008"
  },
  "dwelling": {
   "text": "人居住的地方，正式或文学用语；比 home 更中性客观。",
@@ -51324,8 +51324,8 @@
   "batch": "cleanup-2026-12-20"
  },
  "eggplant": {
-  "text": "美式茄子（英式 aubergine）。",
-  "batch": "2026-12-20-round-04"
+  "text": "美式：紫色、油光发亮的茄子；英式叫 aubergine。",
+  "batch": "repair-C-008"
  },
  "eggs in one basket": {
   "text": "-",
@@ -51688,8 +51688,8 @@
   "batch": "2026-12-20-round-08"
  },
  "electrode": {
-  "text": "电极。",
-  "batch": "2026-12-20-round-04"
+  "text": "电流进出电池、电解槽、仪器的电极（正极、负极，心电图贴片）。",
+  "batch": "repair-C-008"
  },
  "electrolysis": {
   "text": "电解；电针脱毛。",
@@ -51712,8 +51712,8 @@
   "batch": "cleanup-2026-12-20"
  },
  "electromagnetic": {
-  "text": "电磁的。",
-  "batch": "2026-12-20-round-04"
+  "text": "电和磁相互作用的（电磁波、电磁炉、电磁辐射）。",
+  "batch": "repair-C-008"
  },
  "electromechanical": {
   "text": "-",
@@ -52120,8 +52120,8 @@
   "batch": "2026-12-20-round-05"
  },
  "embodiment": {
-  "text": "化身体现（the embodiment of）。",
-  "batch": "2026-12-20-round-04"
+  "text": "某种品质、理念在一个人或物身上的具体体现（他就是勇气的化身）。",
+  "batch": "repair-C-009"
  },
  "embody": {
   "text": "让抽象的品质、理念有了具体的“身体”（em- 进入 + body）：体现、代表；也指包含在内。",
@@ -52228,8 +52228,8 @@
   "batch": "repair-B-077"
  },
  "emeritus": {
-  "text": "荣休的（professor emeritus）。",
-  "batch": "2026-12-20-round-04"
+  "text": "教授、主教退休后仍保留原头衔的荣誉称号（professor emeritus 荣休教授），放在头衔后。",
+  "batch": "repair-C-008"
  },
  "emersion": {
   "text": "浮现。immersion 是沉浸。",
@@ -52244,8 +52244,8 @@
   "batch": "2026-12-20-round-06"
  },
  "emigrate": {
-  "text": "移居国外（从本国出去）。immigrate 是移入。",
-  "batch": "2026-12-20-round-04"
+  "text": "离开祖国移居国外（从中国移民到加拿大）；从迁入国角度说是 immigrate。",
+  "batch": "repair-C-008"
  },
  "emigration": {
   "text": "移民出境。",
@@ -52656,8 +52656,8 @@
   "batch": "2026-12-20-round-11"
  },
  "encircle": {
-  "text": "环绕包围。",
-  "batch": "2026-12-20-round-04"
+  "text": "从四面把东西围成一圈（城墙环绕古城、军队包围敌军）；比 surround 更强调成环形。",
+  "batch": "repair-C-008"
  },
  "encirclement": {
   "text": "-",
@@ -53352,8 +53352,8 @@
   "batch": "repair-B-039"
  },
  "enrolment": {
-  "text": "注册入学（英式拼法）。",
-  "batch": "2026-12-20-round-04"
+  "text": "英式拼法：报名入学、注册；也指注册人数（今年入学人数增加）。",
+  "batch": "repair-C-008"
  },
  "ensconce": {
   "text": "舒适安顿（ensconced in）。",
@@ -53672,8 +53672,8 @@
   "batch": "2026-12-20-round-08"
  },
  "envelop": {
-  "text": "包住笼罩（enveloped in fog，读 /ɪnˈveləp/）。envelope 是信封。",
-  "batch": "2026-12-20-round-04"
+  "text": "把东西整个包裹住、笼罩起来（浓雾笼罩小镇）；注意与 envelope 信封拼写不同。",
+  "batch": "repair-C-008"
  },
  "envelope": {
   "text": "装信的信封；push the envelope 来自航空术语“飞行包线”，引申为挑战极限。",
@@ -54332,8 +54332,8 @@
   "batch": "2026-12-20-round-02"
  },
  "espionage": {
-  "text": "间谍活动。",
-  "batch": "2026-12-20-round-04"
+  "text": "窃取别国、别家公司机密的间谍活动（工业间谍、冷战谍战）；从事者是 spy。",
+  "batch": "repair-C-010"
  },
  "esplanade": {
   "text": "海滨步道。",
@@ -54600,8 +54600,8 @@
   "batch": "cleanup-2026-12-20"
  },
  "ethos": {
-  "text": "精神特质、价值观风气（一个群体的核心信念）。",
-  "batch": "2026-12-20-round-05"
+  "text": "一个群体、机构内在的精神气质与价值观（公司的企业文化、学校的校风）。",
+  "batch": "repair-C-010"
  },
  "ethyl": {
   "text": "-",
@@ -55256,8 +55256,8 @@
   "batch": "repair-B-038"
  },
  "exaggeration": {
-  "text": "夸张。",
-  "batch": "2026-12-20-round-04"
+  "text": "把事情说得比实际更大、更严重（“饿死了”就是一种夸张）；比 overstatement 更口语。",
+  "batch": "repair-C-009"
  },
  "exalt": {
   "text": "ex + alt 高：把人捧上天、高度颂扬（exalt the hero 歌颂英雄）；提拔到高位；exalted 是地位崇高的。",
@@ -55320,8 +55320,8 @@
   "batch": "repair-B-016"
  },
  "exceedingly": {
-  "text": "极其（正式）。",
-  "batch": "2026-12-20-round-04"
+  "text": "书面：极其、非常（exceedingly rare 极为罕见）；比 extremely 更正式。",
+  "batch": "repair-C-008"
  },
  "excel": {
   "text": "ex + cel 高：比别人高出一截、特别擅长（excel at maths 数学特别好），比 be good at 程度高；Excel 是微软的电子表格软件。",
@@ -55972,8 +55972,8 @@
   "batch": "repair-B-043"
  },
  "expend": {
-  "text": "耗费（正式，expend energy）。spend 日常。",
-  "batch": "2026-12-20-round-04"
+  "text": "书面：大量投入、耗费时间精力金钱（expend energy 消耗体力）；比 spend 更正式。",
+  "batch": "repair-C-008"
  },
  "expendable": {
   "text": "可牺牲可有可无的；消耗性的。",
@@ -56180,8 +56180,8 @@
   "batch": "cleanup-2026-12-20"
  },
  "exporter": {
-  "text": "出口商。",
-  "batch": "2026-12-20-round-04"
+  "text": "把商品卖到国外的出口商或出口国（石油出口国）；进口方是 importer。",
+  "batch": "repair-C-009"
  },
  "expose": {
   "text": "核心是“放到外面”：使暴露、使接触（expose to）；揭露揭发；照片曝光。",
@@ -56700,8 +56700,8 @@
   "batch": "cleanup-2026-12-20"
  },
  "eyepiece": {
-  "text": "目镜。",
-  "batch": "2026-12-20-round-05"
+  "text": "望远镜、显微镜上眼睛贴着看的那一端镜片（目镜）。",
+  "batch": "repair-C-010"
  },
  "eyes glaze over": {
   "text": "-",
@@ -57000,8 +57000,8 @@
   "batch": "2026-12-20-round-02"
  },
  "fad": {
-  "text": "一时的风尚（很快就过气）。trend 偏趋势。",
-  "batch": "2026-12-20-round-04"
+  "text": "一窝蜂流行、很快又过去的短暂风潮（指尖陀螺热）；比 trend 更短命、更带贬义。",
+  "batch": "repair-C-009"
  },
  "faddish": {
   "text": "赶时髦的。",
@@ -58160,8 +58160,8 @@
   "batch": "2026-12-20-round-08"
  },
  "faucet": {
-  "text": "美式水龙头（英式 tap）。",
-  "batch": "2026-12-20-round-04"
+  "text": "美式：洗手池、厨房水槽上一拧就出水的水龙头；英式叫 tap。",
+  "batch": "repair-C-008"
  },
  "fault": {
   "text": "错误的责任（It's my fault）；缺点毛病；故障；地质断层；挑剔（can't fault it）。mistake 是错误本身。",
@@ -58672,8 +58672,8 @@
   "batch": "repair-B-057"
  },
  "felon": {
-  "text": "重罪犯。",
-  "batch": "2026-12-20-round-05"
+  "text": "犯有重罪（谋杀、抢劫等）的罪犯；美式法律用语，轻罪犯不叫 felon。",
+  "batch": "repair-C-010"
  },
  "felonious": {
   "text": "-",
@@ -58852,12 +58852,12 @@
   "batch": "2026-12-20-round-09"
  },
  "fervor": {
-  "text": "热情狂热（美式拼法，英式 fervour）。",
-  "batch": "2026-12-20-round-04"
+  "text": "美式拼法：强烈的热情、狂热（宗教狂热、爱国热情）；比 enthusiasm 更炽烈。",
+  "batch": "repair-C-009"
  },
  "fervour": {
-  "text": "热情狂热（英式拼法）。",
-  "batch": "2026-12-20-round-04"
+  "text": "英式拼法：炽热的激情、狂热（革命热情、宗教狂热）；美式写 fervor。",
+  "batch": "repair-C-010"
  },
  "fess": {
   "text": "-",
@@ -59120,16 +59120,16 @@
   "batch": "2026-12-20-round-12"
  },
  "fielder": {
-  "text": "守场员。",
-  "batch": "2026-12-20-round-04"
+  "text": "棒球、板球里在场上接球、防守的队员；板球里击球方以外的都是 fielder。",
+  "batch": "repair-C-009"
  },
  "fieldstone": {
   "text": "-",
   "batch": "cleanup-2026-12-20"
  },
  "fieldwork": {
-  "text": "田野调查。",
-  "batch": "2026-12-20-round-05"
+  "text": "研究人员走出实验室、到现场去调查收集资料（人类学田野调查、地质野外考察）。",
+  "batch": "repair-C-010"
  },
  "fiend": {
   "text": "古英语“敌人”：恶魔、魔鬼；恶魔般残忍的人；口语里对某样东西上瘾的狂热者（a fitness fiend 健身狂，a coffee fiend 咖啡控）。",
@@ -60624,8 +60624,8 @@
   "batch": "2026-12-20-round-08"
  },
  "flashy": {
-  "text": "花哨招摇的（为引人注意）。",
-  "batch": "2026-12-20-round-04"
+  "text": "花哨扎眼、故意炫耀的（金链子、亮片衣服、炫富跑车）；比 showy 更带俗气。",
+  "batch": "repair-C-008"
  },
  "flask": {
   "text": "实验室的玻璃烧瓶（锥形瓶）；揣在怀里偷喝威士忌的扁酒壶（hip flask）；英式保温瓶。",
@@ -61684,8 +61684,8 @@
   "batch": "cleanup-2026-12-20"
  },
  "folklore": {
-  "text": "民间传说民俗。",
-  "batch": "2026-12-20-round-05"
+  "text": "一个民族口口相传的民间传说、习俗和信仰（神话、童谣、节日禁忌）。",
+  "batch": "repair-C-010"
  },
  "folkloric": {
   "text": "-",
@@ -61968,8 +61968,8 @@
   "batch": "cleanup-2026-12-20"
  },
  "foothill": {
-  "text": "山麓小丘（foothills）。",
-  "batch": "2026-12-20-round-04"
+  "text": "大山脚下那些低矮的山丘（喜马拉雅山麓），常用复数 foothills。",
+  "batch": "repair-C-008"
  },
  "foothold": {
   "text": "foot + hold：攀岩时能踩稳的落脚点；比喻在新市场、新领域站稳脚跟的立足点（gain a foothold in China 在中国市场站稳脚跟）。",
@@ -62620,8 +62620,8 @@
   "batch": "repair-B-085"
  },
  "foreclosure": {
-  "text": "银行止赎（收走房产）。",
-  "batch": "2026-12-20-round-04"
+  "text": "房贷还不上时，银行收回并拍卖抵押房产（法拍房）；金融危机时大量出现。",
+  "batch": "repair-C-008"
  },
  "forecourt": {
   "text": "前院；前场。",
@@ -63444,8 +63444,8 @@
   "batch": "repair-B-018"
  },
  "franks": {
-  "text": "热狗肠。",
-  "batch": "2026-12-20-round-04"
+  "text": "美式口语：夹在热狗面包里的法兰克福香肠（=frankfurters），球场、烧烤常见。",
+  "batch": "repair-C-009"
  },
  "frantic": {
   "text": "frenetic 同源：慌乱得像发疯一样的（frantic with worry 急得发疯）；忙乱、手忙脚乱的（a frantic search 拼命寻找）。",
@@ -63488,8 +63488,8 @@
   "batch": "cleanup-2026-12-20"
  },
  "fraudulent": {
-  "text": "欺诈的。",
-  "batch": "2026-12-20-round-04"
+  "text": "以欺诈手段进行的（虚假广告、诈骗电话、伪造的签名）；比 fake 更偏法律层面。",
+  "batch": "repair-C-009"
  },
  "fraught": {
   "text": "be fraught with 是充满问题、危险的（危机四伏）；气氛紧张、让人焦虑的（a fraught relationship 剑拔弩张的关系）。",
@@ -65136,8 +65136,8 @@
   "batch": "2026-12-19-collection"
  },
  "gal": {
-  "text": "口语姑娘。",
-  "batch": "2026-12-20-round-04"
+  "text": "美式口语：姑娘、女孩（a nice gal 好姑娘），带点老派、随意；男的是 guy。",
+  "batch": "repair-C-008"
  },
  "gala": {
   "text": "盛大的庆典、慈善晚会（the Met Gala 纽约大都会艺术博物馆慈善晚宴）；英式的游泳比赛；一种红黄色的嘎啦苹果。",
@@ -66188,8 +66188,8 @@
   "batch": "repair-B-039"
  },
  "genus": {
-  "text": "属（复数 genera）。",
-  "batch": "2026-12-20-round-04"
+  "text": "生物分类里“属”，在科 family 之下、种 species 之上（猫属、人属 Homo）。",
+  "batch": "repair-C-008"
  },
  "geo": {
   "text": "-",
@@ -66296,8 +66296,8 @@
   "batch": "cleanup-2026-12-20"
  },
  "geopolitical": {
-  "text": "地缘政治的。",
-  "batch": "2026-12-20-round-05"
+  "text": "从地理位置影响国际政治的角度来看的（地缘政治博弈）。",
+  "batch": "repair-C-010"
  },
  "geopolitics": {
   "text": "-",
@@ -67700,8 +67700,8 @@
   "batch": "cleanup-2026-12-20"
  },
  "ghostly": {
-  "text": "幽灵般阴森的；朦胧苍白的。",
-  "batch": "2026-12-20-round-05"
+  "text": "像幽灵一样苍白、飘忽、让人发毛的（夜雾里若隐若现的人影）。",
+  "batch": "repair-C-010"
  },
  "ghostwriter": {
   "text": "-",
@@ -71316,8 +71316,8 @@
   "batch": "repair-B-018"
  },
  "graphite": {
-  "text": "石墨。",
-  "batch": "2026-12-20-round-05"
+  "text": "黑色、软滑、能导电的石墨，铅笔芯就是石墨加黏土做的。",
+  "batch": "repair-C-010"
  },
  "graphologist": {
   "text": "-",
@@ -72228,8 +72228,8 @@
   "batch": "2026-12-20-round-10"
  },
  "gruesome": {
-  "text": "血腥可怕的（与死伤有关）。",
-  "batch": "2026-12-20-round-05"
+  "text": "血腥恐怖、让人毛骨悚然的（凶案现场的惨状）；比 horrible 更强调血腥画面。",
+  "batch": "repair-C-010"
  },
  "gruff": {
   "text": "嗓音粗哑低沉的（a gruff voice 粗声粗气）；态度生硬、不客气但未必坏心的（a gruff but kind old man 刀子嘴豆腐心的老头）。",
@@ -73228,8 +73228,8 @@
   "batch": "cleanup-2026-12-20"
  },
  "halftime": {
-  "text": "中场休息。",
-  "batch": "2026-12-20-round-04"
+  "text": "足球、篮球等比赛上下半场之间的中场休息（超级碗中场秀）。",
+  "batch": "repair-C-008"
  },
  "halftone": {
   "text": "半色调。",
@@ -73664,8 +73664,8 @@
   "batch": "cleanup-2026-12-20"
  },
  "handshake": {
-  "text": "握手。",
-  "batch": "2026-12-20-round-04"
+  "text": "见面、成交时握一下手（a firm handshake 有力的握手）；网络里也指连接时的握手协议。",
+  "batch": "repair-C-008"
  },
  "handshaking": {
   "text": "握手；信号交换。",
@@ -75784,8 +75784,8 @@
   "batch": "repair-C-007"
  },
  "headphone": {
-  "text": "耳机（headphones）。",
-  "batch": "2026-12-20-round-05"
+  "text": "戴在头上、罩住耳朵的耳机（降噪耳机），常用复数；塞进耳朵的是 earphones。",
+  "batch": "repair-C-010"
  },
  "headpiece": {
   "text": "-",
@@ -75860,8 +75860,8 @@
   "batch": "2026-12-20-round-07"
  },
  "headteacher": {
-  "text": "英式中小学校长（美式 principal）。",
-  "batch": "2026-12-20-round-04"
+  "text": "英式：中小学校长；美式说 principal。",
+  "batch": "repair-C-008"
  },
  "headwaiter": {
   "text": "-",
@@ -76696,8 +76696,8 @@
   "batch": "cleanup-2026-12-20"
  },
  "hepatitis": {
-  "text": "肝炎。",
-  "batch": "2026-12-20-round-05"
+  "text": "肝脏发炎的肝炎（甲肝、乙肝），常由病毒或酗酒引起。",
+  "batch": "repair-C-010"
  },
  "heptagon": {
   "text": "-",
@@ -77616,8 +77616,8 @@
   "batch": "repair-B-091"
  },
  "hindsight": {
-  "text": "后见之明（in hindsight）。foresight 是远见。",
-  "batch": "2026-12-20-round-04"
+  "text": "事情过后才看明白的认识（事后诸葛亮 with hindsight）；与 foresight 先见之明相对。",
+  "batch": "repair-C-009"
  },
  "hinge": {
   "text": "门上的合页：门围绕它转动，所以事情“围绕它转”就是取决于（hinge on），名词也指关键、转折点。",
@@ -78708,8 +78708,8 @@
   "batch": "repair-B-017"
  },
  "homelessness": {
-  "text": "无家可归。",
-  "batch": "2026-12-20-round-05"
+  "text": "没有固定住所、流落街头的社会问题（城市流浪人口问题）。",
+  "batch": "repair-C-010"
  },
  "homely": {
   "text": "home + ly：英式里像家一样温馨舒适的（a homely atmosphere 家一般的氛围）；美式里相貌平平、不好看的（委婉说丑）；朴实亲切的。",
@@ -79272,8 +79272,8 @@
   "batch": "repair-C-005"
  },
  "horrifying": {
-  "text": "令人恐惧骇人的。",
-  "batch": "2026-12-20-round-05"
+  "text": "让人看了既震惊又害怕的（骇人听闻的暴行）；比 terrifying 更带道德上的震惊。",
+  "batch": "repair-C-010"
  },
  "horror": {
   "text": "恐惧（带厌恶感）；恐怖片；可怕的事、惨状。terror 偏极度恐惧本身。",
@@ -79424,8 +79424,8 @@
   "batch": "repair-B-052"
  },
  "hospitalization": {
-  "text": "住院。",
-  "batch": "2026-12-20-round-05"
+  "text": "住院治疗以及住院期间（住院费用、住院天数）。",
+  "batch": "repair-C-010"
  },
  "hospitalize": {
   "text": "把病人送进医院住院治疗（因肺炎住院）；常用被动 be hospitalized。",
@@ -80508,8 +80508,8 @@
   "batch": "2026-12-20-round-07"
  },
  "hydraulic": {
-  "text": "液压的。",
-  "batch": "2026-12-20-round-04"
+  "text": "靠液体压力传动的（液压千斤顶、挖掘机的液压臂）。",
+  "batch": "repair-C-008"
  },
  "hydraulics": {
   "text": "液压系统。",
@@ -80648,8 +80648,8 @@
   "batch": "cleanup-2026-12-20"
  },
  "hygiene": {
-  "text": "卫生（personal hygiene）。",
-  "batch": "2026-12-20-round-04"
+  "text": "保持身体、环境清洁以防病的卫生习惯（个人卫生、勤洗手）；公共设施是 sanitation。",
+  "batch": "repair-C-008"
  },
  "hygienic": {
   "text": "-",
@@ -81276,8 +81276,8 @@
   "batch": "repair-B-020"
  },
  "identifiable": {
-  "text": "可识别的。",
-  "batch": "2026-12-20-round-04"
+  "text": "能被认出、辨别出来的（衣服上有可辨认的标志）。",
+  "batch": "repair-C-008"
  },
  "identification": {
   "text": "identify 的名词：证明你是谁的身份证件（ID）；辨认、鉴定（identification of the body 尸体辨认）；心理上对某人的认同。",
@@ -81860,8 +81860,8 @@
   "batch": "repair-B-030"
  },
  "imaginable": {
-  "text": "想象得到的（every … imaginable）。",
-  "batch": "2026-12-20-round-05"
+  "text": "能想象得到的，常放在名词后加强语气（every color imaginable 想得到的颜色全都有）。",
+  "batch": "repair-C-010"
  },
  "imaginary": {
   "text": "imagine 的形容词：只在想象里、并不真实存在的（an imaginary friend 小孩假想的朋友）；数学上的虚数；有想象力是 imaginative。",
@@ -86524,8 +86524,8 @@
   "batch": "repair-B-045"
  },
  "incorrectly": {
-  "text": "错误地。",
-  "batch": "2026-12-20-round-04"
+  "text": "不正确地、出错地（填错表、念错名字）；比 wrongly 更正式。",
+  "batch": "repair-C-009"
  },
  "incorrigibility": {
   "text": "屡教不改。",
@@ -86940,8 +86940,8 @@
   "batch": "repair-B-082"
  },
  "individuality": {
-  "text": "个性。",
-  "batch": "2026-12-20-round-04"
+  "text": "让一个人与众不同的个性特征（穿衣打扮体现个性）；比 personality 更强调独特。",
+  "batch": "repair-C-008"
  },
  "individualized": {
   "text": "个性化的。",
@@ -87580,8 +87580,8 @@
   "batch": "2026-12-19-collection"
  },
  "info": {
-  "text": "信息。",
-  "batch": "2026-12-20-round-04"
+  "text": "information 的口语简称，网页、海报上常见（for more info 详情请看）；正式文件不用。",
+  "batch": "repair-C-008"
  },
  "infographic": {
   "text": "-",
@@ -87628,8 +87628,8 @@
   "batch": "2026-12-20-round-05"
  },
  "informative": {
-  "text": "信息丰富的。",
-  "batch": "2026-12-20-round-04"
+  "text": "内容充实、让人长知识的（一次很有收获的讲座）。",
+  "batch": "repair-C-008"
  },
  "informer": {
   "text": "告密者线人。",
@@ -88456,8 +88456,8 @@
   "batch": "repair-B-021"
  },
  "inspirational": {
-  "text": "鼓舞人心的。",
-  "batch": "2026-12-20-round-05"
+  "text": "让人受到鼓舞、产生灵感的（励志演讲、激励人心的故事）。",
+  "batch": "repair-C-010"
  },
  "inspiratory": {
   "text": "-",
@@ -90736,8 +90736,8 @@
   "batch": "repair-B-085"
  },
  "itinerary": {
-  "text": "行程安排（按日期的路线计划）。",
-  "batch": "2026-12-20-round-05"
+  "text": "旅行的具体日程和路线安排（第一天去哪、第二天去哪的行程单）。",
+  "batch": "repair-C-010"
  },
  "itinerate": {
   "text": "-",
@@ -90960,8 +90960,8 @@
   "batch": "repair-B-095"
  },
  "janitor": {
-  "text": "美式大楼清洁工（英式 caretaker）。",
-  "batch": "2026-12-20-round-05"
+  "text": "美式：负责学校、大楼打扫和日常维护的清洁工、看门人；英式说 caretaker。",
+  "batch": "repair-C-010"
  },
  "janitorial": {
   "text": "-",
@@ -90996,8 +90996,8 @@
   "batch": "2026-12-20-round-05"
  },
  "jasper": {
-  "text": "碧玉。",
-  "batch": "2026-12-20-round-04"
+  "text": "一种不透明、带红褐等斑纹的碧玉，常做雕刻和装饰石。",
+  "batch": "repair-C-008"
  },
  "jaundice": {
   "text": "法语“黄”：皮肤、眼白发黄的黄疸（新生儿黄疸、肝病）；旧时以为胆汁让人看什么都不顺眼，所以 jaundiced 是带着偏见、愤世嫉俗的。",
@@ -91452,8 +91452,8 @@
   "batch": "2026-12-20-round-16"
  },
  "joey": {
-  "text": "小袋鼠。",
-  "batch": "2026-12-20-round-04"
+  "text": "袋鼠妈妈育儿袋里的小袋鼠，也泛指考拉等有袋动物的幼崽。",
+  "batch": "repair-C-008"
  },
  "jog": {
   "text": "慢跑（go jogging 去慢跑），比 run 慢、用于锻炼；轻轻碰一下；jog sb's memory 是提醒一下、唤起记忆。",
@@ -92328,8 +92328,8 @@
   "batch": "repair-B-087"
  },
  "jut": {
-  "text": "突出伸出（jut out）。",
-  "batch": "2026-12-20-round-04"
+  "text": "一部分突然向外伸出、凸出来（悬崖伸进海里 jut out）；比 protrude 更口语。",
+  "batch": "repair-C-009"
  },
  "jut out": {
   "text": "-",
@@ -96848,8 +96848,8 @@
   "batch": "repair-B-076"
  },
  "legitimize": {
-  "text": "使合法化、正当化。",
-  "batch": "2026-12-20-round-05"
+  "text": "让原本不被承认的事变得合法、正当、被接受（使政权合法化）。",
+  "batch": "repair-C-010"
  },
  "lego": {
   "text": "-",
@@ -96900,8 +96900,8 @@
   "batch": "cleanup-2026-12-20"
  },
  "lemonade": {
-  "text": "美式柠檬水；英式柠檬汽水。",
-  "batch": "2026-12-20-round-05"
+  "text": "美式指柠檬汁加水和糖的柠檬水（孩子在路边摆摊卖），英式常指柠檬味汽水。",
+  "batch": "repair-C-010"
  },
  "lemongrass": {
   "text": "-",
@@ -96952,8 +96952,8 @@
   "batch": "2026-12-20-round-02"
  },
  "lengthen": {
-  "text": "延长。",
-  "batch": "2026-12-20-round-05"
+  "text": "让东西变长、时间延长（白天变长、加长裤腿）；比 extend 更常指物理长度。",
+  "batch": "repair-C-010"
  },
  "lengthways": {
   "text": "纵向地。",
@@ -97368,8 +97368,8 @@
   "batch": "2026-12-20-round-10"
  },
  "leukemia": {
-  "text": "白血病（英式 leukaemia）。",
-  "batch": "2026-12-20-round-04"
+  "text": "美式拼法：血液里白细胞异常增生的白血病，俗称血癌；英式写 leukaemia。",
+  "batch": "repair-C-009"
  },
  "levant": {
   "text": "-",
@@ -97912,8 +97912,8 @@
   "batch": "cleanup-2026-12-20"
  },
  "ligament": {
-  "text": "韧带。",
-  "batch": "2026-12-20-round-05"
+  "text": "连接骨头与骨头、稳住关节的韧带（膝盖韧带撕裂）；连接肌肉与骨头的是 tendon。",
+  "batch": "repair-C-010"
  },
  "ligand": {
   "text": "-",
@@ -98808,8 +98808,8 @@
   "batch": "repair-B-076"
  },
  "liter": {
-  "text": "升（美式拼法，英式 litre）。",
-  "batch": "2026-12-20-round-05"
+  "text": "美式拼法：升，一千毫升（一瓶大可乐约两升）；英式写 litre。",
+  "batch": "repair-C-010"
  },
  "literacy": {
   "text": "literate 的名词：能读会写的识字能力（adult literacy 成人扫盲）；某方面的基本素养（computer literacy 电脑技能）。",
@@ -98964,8 +98964,8 @@
   "batch": "2026-12-20-round-10"
  },
  "liturgy": {
-  "text": "礼拜仪式。",
-  "batch": "2026-12-20-round-05"
+  "text": "基督教会规定的礼拜仪式和祷文程序（弥撒的仪轨）。",
+  "batch": "repair-C-010"
  },
  "livable": {
   "text": "宜居的；过得去的。",
@@ -99308,8 +99308,8 @@
   "batch": "repair-B-059"
  },
  "locality": {
-  "text": "地区一带。",
-  "batch": "2026-12-20-round-04"
+  "text": "某人或某物所在的那一片地区（附近一带、当地）；比 area 更正式。",
+  "batch": "repair-C-009"
  },
  "localized": {
   "text": "localize 的形容词：局限在某个部位、某地的（localized pain 局部疼痛，localized flooding 局部积水）；软件翻译成当地语言的本地化的。",
@@ -99532,8 +99532,8 @@
   "batch": "repair-B-025"
  },
  "logically": {
-  "text": "合乎逻辑地。",
-  "batch": "2026-12-20-round-05"
+  "text": "按照逻辑、按道理来说（按理说他应该到了）。",
+  "batch": "repair-C-010"
  },
  "logician": {
   "text": "-",
@@ -100388,8 +100388,8 @@
   "batch": "2026-12-20-round-09"
  },
  "lotion": {
-  "text": "润肤露；药用洗剂。",
-  "batch": "2026-12-20-round-04"
+  "text": "往皮肤上抹的稀薄乳液（身体乳、防晒乳、药用洗剂）；比 cream 更稀。",
+  "batch": "repair-C-008"
  },
  "lottery": {
   "text": "lot（签）的名词：买号码靠运气中奖的彩票（win the lottery 中彩票）；比喻全凭运气的事（Life is a lottery）。",
@@ -100764,8 +100764,8 @@
   "batch": "2026-12-20-round-11"
  },
  "ludicrous": {
-  "text": "荒唐可笑的（荒谬到可笑）。absurd 同义。",
-  "batch": "2026-12-20-round-04"
+  "text": "荒唐到可笑的（荒谬的价格、离谱的借口）；比 ridiculous 更书面，语气更强。",
+  "batch": "repair-C-009"
  },
  "lug": {
   "text": "吃力地拖、扛重东西（lug the suitcase up the stairs 把行李箱拖上楼），比 carry 更费劲；车轮螺母（lug nut）；笨拙的大块头。",
@@ -100912,8 +100912,8 @@
   "batch": "cleanup-2026-12-20"
  },
  "lunchtime": {
-  "text": "午餐时间。",
-  "batch": "2026-12-20-round-05"
+  "text": "中午吃饭、午休的时间（午休时去健身）。",
+  "batch": "repair-C-010"
  },
  "lung": {
   "text": "胸腔里一对呼吸器官：肺（lung cancer 肺癌）；at the top of one's lungs 是扯着嗓子喊。",
@@ -101284,8 +101284,8 @@
   "batch": "2026-12-20-round-11"
  },
  "madeira": {
-  "text": "马德拉酒。",
-  "batch": "2026-12-20-round-04"
+  "text": "葡萄牙马德拉岛产的加强型葡萄酒，从干到甜都有；英式 Madeira cake 是一种黄油海绵蛋糕。",
+  "batch": "repair-C-009"
  },
  "madeleine": {
   "text": "法国贝壳形的小海绵蛋糕；因普鲁斯特在《追忆似水年华》里用它勾起回忆而出名。",
@@ -103004,8 +103004,8 @@
   "batch": "2026-12-20-round-13"
  },
  "manageable": {
-  "text": "应付得来的。",
-  "batch": "2026-12-20-round-04"
+  "text": "规模、难度在能应付范围内的（可控的工作量）；比 easy 更偏“能搞定”。",
+  "batch": "repair-C-008"
  },
  "managed care": {
   "text": "管理式医疗（美）。",
@@ -103252,8 +103252,8 @@
   "batch": "2026-12-19-collection"
  },
  "manpower": {
-  "text": "人力。",
-  "batch": "2026-12-20-round-05"
+  "text": "能投入工作的人力（缺人手、动用大量人力）；比 labour 更强调人数。",
+  "batch": "repair-C-010"
  },
  "manse": {
   "text": "牧师住宅。",
@@ -103428,8 +103428,8 @@
   "batch": "cleanup-2026-12-20"
  },
  "mare": {
-  "text": "母马。",
-  "batch": "2026-12-20-round-04"
+  "text": "成年的母马；公马是 stallion，小马驹是 foal。",
+  "batch": "repair-C-008"
  },
  "mare's nest": {
   "text": "-",
@@ -103464,8 +103464,8 @@
   "batch": "2026-12-20-round-07"
  },
  "marginalize": {
-  "text": "使边缘化。",
-  "batch": "2026-12-20-round-04"
+  "text": "把人、群体排挤到边缘、让他们没有话语权（被边缘化的少数群体）。",
+  "batch": "repair-C-009"
  },
  "marginally": {
   "text": "略微。",
@@ -103488,8 +103488,8 @@
   "batch": "repair-B-029"
  },
  "marina": {
-  "text": "游艇码头。",
-  "batch": "2026-12-20-round-05"
+  "text": "停泊游艇、帆船的小码头，周围常有餐厅、商店（海滨游艇码头）。",
+  "batch": "repair-C-010"
  },
  "marinade": {
   "text": "腌肉、腌鱼用的酱汁（soy sauce marinade 酱油腌料）；动词放进酱汁里腌（marinade the chicken overnight 鸡肉腌一晚）。",
@@ -103820,8 +103820,8 @@
   "batch": "repair-B-045"
  },
  "masculinity": {
-  "text": "男子气概。",
-  "batch": "2026-12-20-round-05"
+  "text": "被认为属于男性的气质特点（阳刚、强壮、果断）；女性气质是 femininity。",
+  "batch": "repair-C-010"
  },
  "mash": {
   "text": "把煮熟的土豆捣成泥（mash the potatoes）；名词英式土豆泥（sausage and mash 香肠配土豆泥）；酿酒的麦芽浆；mash-up 是混搭作品。",
@@ -104140,8 +104140,8 @@
   "batch": "cleanup-2026-12-20"
  },
  "mathematician": {
-  "text": "数学家。",
-  "batch": "2026-12-20-round-04"
+  "text": "研究数字、图形、证明定理的数学家（高斯、陈景润）。",
+  "batch": "repair-C-008"
  },
  "mathematics": {
   "text": "研究数量、结构、空间的数学，形式复数、当单数用；美式口语 math，英式 maths。",
@@ -104396,8 +104396,8 @@
   "batch": "repair-B-048"
  },
  "mba": {
-  "text": "工商管理硕士。",
-  "batch": "2026-12-20-round-04"
+  "text": "工商管理硕士学位，培养企业管理人才，哈佛、沃顿等商学院最有名。",
+  "batch": "repair-C-009"
  },
  "mbps": {
   "text": "兆比特每秒。MBps 是兆字节。",
@@ -104740,8 +104740,8 @@
   "batch": "cleanup-2026-12-20"
  },
  "medically": {
-  "text": "医学上。",
-  "batch": "2026-12-20-round-05"
+  "text": "从医生看病、治病的角度来说（身体检查一切正常 medically fit，医学上没有必要做手术）。",
+  "batch": "repair-C-010"
  },
  "medicare": {
   "text": "联邦老年医保。",
@@ -105096,8 +105096,8 @@
   "batch": "repair-B-033"
  },
  "memorabilia": {
-  "text": "纪念收藏品（名人或事件相关）。",
-  "batch": "2026-12-20-round-04"
+  "text": "跟名人、历史事件有关的纪念收藏品（球星签名球衣、披头士旧物），总用复数。",
+  "batch": "repair-C-008"
  },
  "memorable": {
   "text": "memory 的形容词：好得或特别得让人一直记得的（a memorable trip 一趟难忘的旅行，a memorable line 经典台词）。",
@@ -105200,8 +105200,8 @@
   "batch": "cleanup-2026-12-20"
  },
  "menopause": {
-  "text": "更年期。",
-  "batch": "2026-12-20-round-04"
+  "text": "女性四五十岁月经停止、进入更年期，常伴潮热、情绪波动。",
+  "batch": "repair-C-008"
  },
  "menorah": {
   "text": "犹太多枝烛台。",
@@ -105512,8 +105512,8 @@
   "batch": "2026-12-20-round-11"
  },
  "metabolic": {
-  "text": "代谢的。",
-  "batch": "2026-12-20-round-04"
+  "text": "跟身体把食物烧成能量这套化学过程有关的（基础代谢率，代谢综合征导致的肥胖和血糖高）。",
+  "batch": "repair-C-009"
  },
  "metabolism": {
   "text": "身体把食物转化为能量、维持生命的新陈代谢（代谢快的人吃不胖）。",
@@ -105696,8 +105696,8 @@
   "batch": "cleanup-2026-12-20"
  },
  "methane": {
-  "text": "甲烷。",
-  "batch": "2026-12-20-round-04"
+  "text": "无色无味、天然气和沼气的主要成分甲烷，也是牛打嗝排出的温室气体。",
+  "batch": "repair-C-009"
  },
  "methanol": {
   "text": "-",
@@ -105732,8 +105732,8 @@
   "batch": "repair-B-048"
  },
  "methodological": {
-  "text": "方法论的。",
-  "batch": "2026-12-20-round-04"
+  "text": "跟研究方法有关的（研究方法上的缺陷）；比 methodical 有条理的不同。",
+  "batch": "repair-C-009"
  },
  "methodology": {
   "text": "method + ology：做研究、做事所用的一整套方法（research methodology 研究方法），比 method 更系统；也指研究方法本身的方法论。",
@@ -105980,8 +105980,8 @@
   "batch": "cleanup-2026-12-20"
  },
  "microorganism": {
-  "text": "微生物。",
-  "batch": "2026-12-20-round-05"
+  "text": "肉眼看不见的微生物（细菌、真菌、病毒），比 microbe 更正式。",
+  "batch": "repair-C-010"
  },
  "micropayment": {
   "text": "-",
@@ -106352,8 +106352,8 @@
   "batch": "cleanup-2026-12-20"
  },
  "milieu": {
-  "text": "社会环境圈子（书面法语词）。",
-  "batch": "2026-12-20-round-05"
+  "text": "一个人生活所处的社会环境、圈子（他成长的知识分子圈）；比 environment 更偏社会文化。",
+  "batch": "repair-C-010"
  },
  "militancy": {
   "text": "-",
@@ -106364,8 +106364,8 @@
   "batch": "repair-B-045"
  },
  "militarily": {
-  "text": "军事上。",
-  "batch": "2026-12-20-round-04"
+  "text": "从打仗、动用军队的角度来说（军事上占上风，出兵干预）；与 diplomatically 外交上相对。",
+  "batch": "repair-C-009"
  },
  "militarism": {
   "text": "-",
@@ -107260,8 +107260,8 @@
   "batch": "cleanup-2026-12-20"
  },
  "mistakenly": {
-  "text": "错误地。",
-  "batch": "2026-12-20-round-04"
+  "text": "会错了意、认错了人地（错把陌生人当成老同学，误以为今天放假）。",
+  "batch": "repair-C-009"
  },
  "mister": {
   "text": "Mr. 的全拼：先生（叫陌生男人 Hey, mister! 喂，先生）；mist + er：给植物、脸喷水雾的喷雾瓶，夏天户外的喷雾风扇。",
@@ -109384,8 +109384,8 @@
   "batch": "repair-B-042"
  },
  "multiculturalism": {
-  "text": "多元文化主义。",
-  "batch": "2026-12-20-round-04"
+  "text": "不同民族文化在一个社会里平等共存的理念和政策（加拿大的多元文化政策）。",
+  "batch": "repair-C-009"
  },
  "multidimensional": {
   "text": "multi + dimensional：数学、物理上多维的（多维空间）；问题、人物多方面、多层次的（a multidimensional character 立体丰满的角色）。",
@@ -111392,8 +111392,8 @@
   "batch": "2026-12-20-round-08"
  },
  "neurological": {
-  "text": "神经系统的。",
-  "batch": "2026-12-20-round-04"
+  "text": "跟神经系统及其疾病有关的（神经科、帕金森这类神经系统疾病）。",
+  "batch": "repair-C-008"
  },
  "neurologist": {
   "text": "神经科医生。",
@@ -111408,8 +111408,8 @@
   "batch": "cleanup-2026-12-20"
  },
  "neuron": {
-  "text": "神经元。",
-  "batch": "2026-12-20-round-04"
+  "text": "传递神经信号的神经细胞，大脑里有几百亿个。",
+  "batch": "repair-C-008"
  },
  "neuronal": {
   "text": "-",
@@ -111528,8 +111528,8 @@
   "batch": "2026-12-20-round-04"
  },
  "neutrino": {
-  "text": "中微子。",
-  "batch": "2026-12-20-round-05"
+  "text": "质量极小、不带电、几乎能穿透一切物质的中微子，每秒有数万亿个穿过我们身体。",
+  "batch": "repair-C-010"
  },
  "neutron": {
   "text": "原子核里不带电的中子，与带正电的质子 proton 一起组成原子核。",
@@ -111740,8 +111740,8 @@
   "batch": "cleanup-2026-12-20"
  },
  "newsagent": {
-  "text": "英式报刊店。",
-  "batch": "2026-12-20-round-04"
+  "text": "英式：卖报纸、杂志、零食、彩票的街角报刊店。",
+  "batch": "repair-C-009"
  },
  "newsboy": {
   "text": "-",
@@ -111800,8 +111800,8 @@
   "batch": "2026-12-20-round-07"
  },
  "newsroom": {
-  "text": "新闻编辑室。",
-  "batch": "2026-12-20-round-04"
+  "text": "报社、电视台里记者编辑写稿、编新闻的工作大厅。",
+  "batch": "repair-C-009"
  },
  "newssheet": {
   "text": "-",
@@ -113060,8 +113060,8 @@
   "batch": "repair-C-003"
  },
  "nonfiction": {
-  "text": "非虚构作品。",
-  "batch": "2026-12-20-round-04"
+  "text": "基于真人真事写的非虚构作品（传记、纪实报道、历史书）；小说是 fiction。",
+  "batch": "repair-C-008"
  },
  "nonflammable": {
   "text": "不易燃的。inflammable 反而是易燃。",
@@ -114236,8 +114236,8 @@
   "batch": "repair-C-002"
  },
  "noticeably": {
-  "text": "明显地。",
-  "batch": "2026-12-20-round-05"
+  "text": "明显到能看得出来地（他明显瘦了）；比 visibly 更多用于比较。",
+  "batch": "repair-C-010"
  },
  "noticeboard": {
   "text": "英式布告栏。",
@@ -114952,8 +114952,8 @@
   "batch": "2026-12-20-round-10"
  },
  "obligate": {
-  "text": "使负有义务（be obligated to）。",
-  "batch": "2026-12-20-round-05"
+  "text": "美式、法律用语：在法律或道义上使人有义务去做（be obligated to 有义务）；比 oblige 更正式。",
+  "batch": "repair-C-010"
  },
  "obligated": {
   "text": "obligate 的形容词：觉得有义务、不得不做的（feel obligated to help 觉得有责任帮忙），比 obliged 更偏美式；欠了人情、心怀感激的。",
@@ -116020,8 +116020,8 @@
   "batch": "cleanup-2026-12-20"
  },
  "offeror": {
-  "text": "要约人。",
-  "batch": "2026-12-20-round-04"
+  "text": "法律、商务用语：发出要约、报价的一方；接受方是 offeree。",
+  "batch": "repair-C-009"
  },
  "offhand": {
   "text": "off + hand：随手一甩、不当回事的，说话爱搭不理（随口一句却伤了人）；副词不翻资料、脑子里一时（一下子说不上来）。",
@@ -119516,8 +119516,8 @@
   "batch": "repair-A-001"
  },
  "oregano": {
-  "text": "牛至。",
-  "batch": "2026-12-20-round-05"
+  "text": "地中海香草牛至，披萨、意面番茄酱里那股香味就是它。",
+  "batch": "repair-C-010"
  },
  "oreo": {
   "text": "奥利奥；对黑人的冒犯称呼（勿用）。",
@@ -120524,8 +120524,8 @@
   "batch": "2026-12-20-round-05"
  },
  "outfielder": {
-  "text": "外野手。",
-  "batch": "2026-12-20-round-04"
+  "text": "棒球里站在远处外场草坪上、奔跑接高飞球的外野手。",
+  "batch": "repair-C-008"
  },
  "outfit": {
   "text": "一整套搭配好的衣服（a new outfit 一身新行头）；为某事配齐的整套装备；口语里一个团队、公司（a small outfit）。",
@@ -120712,8 +120712,8 @@
   "batch": "2026-12-20-round-03"
  },
  "outstretched": {
-  "text": "伸开的手臂。",
-  "batch": "2026-12-20-round-04"
+  "text": "手臂、翅膀向外伸展开来的（张开双臂迎接）。",
+  "batch": "repair-C-009"
  },
  "outstrip": {
   "text": "out + strip 跑：跑得比别人快、把人甩在后面；比喻增长超过（demand outstrips supply 供不应求，抢购一空）。",
@@ -121128,16 +121128,16 @@
   "batch": "2026-12-20-round-06"
  },
  "oversized": {
-  "text": "特大的。",
-  "batch": "2026-12-20-round-04"
+  "text": "比正常尺寸大很多的（宽松的 oversize 卫衣、超大号行李）。",
+  "batch": "repair-C-008"
  },
  "oversold": {
   "text": "超卖的；吹过头的。",
   "batch": "2026-12-20-round-11"
  },
  "overstate": {
-  "text": "夸大。",
-  "batch": "2026-12-20-round-04"
+  "text": "把事情说得比实际更严重、更重要（夸大其词）；与 understate 相对。",
+  "batch": "repair-C-008"
  },
  "overstay one's welcome": {
   "text": "待太久惹人嫌。",
@@ -122288,8 +122288,8 @@
   "batch": "2026-12-20-round-05"
  },
  "paradoxically": {
-  "text": "矛盾的是。",
-  "batch": "2026-12-20-round-04"
+  "text": "说来矛盾地、出人意料地（越想睡越睡不着）；表示结果与常理相反。",
+  "batch": "repair-C-008"
  },
  "paraffin": {
   "text": "英式煤油；石蜡。",
@@ -123120,8 +123120,8 @@
   "batch": "repair-B-098"
  },
  "pastime": {
-  "text": "消遣（打发时间的爱好）。hobby 偏长期投入。",
-  "batch": "2026-12-20-round-04"
+  "text": "闲暇时用来消遣的爱好（钓鱼、打牌）；比 hobby 更随意，强调打发时间。",
+  "batch": "repair-C-009"
  },
  "pasting": {
   "text": "粘贴；惨败（take a pasting）。",
@@ -123340,8 +123340,8 @@
   "batch": "repair-B-096"
  },
  "patriot": {
-  "text": "爱国者。",
-  "batch": "2026-12-20-round-04"
+  "text": "热爱并愿意保卫祖国的爱国者；美国也有 Patriot 爱国者导弹。",
+  "batch": "repair-C-008"
  },
  "patriotic": {
   "text": "patriot 的形容词：热爱祖国、愿意为国付出的（patriotic songs 爱国歌曲，国庆时挂国旗），比 nationalistic 正面。",
@@ -123676,8 +123676,8 @@
   "batch": "repair-B-031"
  },
  "pcr": {
-  "text": "聚合酶链式反应、核酸检测。",
-  "batch": "2026-12-20-round-04"
+  "text": "实验室里把 DNA 片段大量复制、以便检测的技术；疫情期间的“核酸检测”就是 PCR test。",
+  "batch": "repair-C-009"
  },
  "pea": {
   "text": "圆圆的绿色豌豆（green peas）；like two peas in a pod 是像一个豆荚里的两颗豆，即长得一模一样。",
@@ -123728,8 +123728,8 @@
   "batch": "repair-B-056"
  },
  "peacekeeper": {
-  "text": "维和人员。",
-  "batch": "2026-12-20-round-04"
+  "text": "在冲突地区维持和平的维和人员（联合国蓝盔部队）。",
+  "batch": "repair-C-009"
  },
  "peacekeeping": {
   "text": "peace + keeping：联合国派部队去冲突地区维持和平的（peacekeeping force 维和部队，戴蓝盔）；维和行动。",
@@ -123836,8 +123836,8 @@
   "batch": "cleanup-2026-12-20"
  },
  "pebble": {
-  "text": "鹅卵石。",
-  "batch": "2026-12-20-round-04"
+  "text": "河边、海滩上被水冲刷得光滑圆润的小鹅卵石。",
+  "batch": "repair-C-009"
  },
  "pebbled": {
   "text": "铺鹅卵石的；颗粒纹的。",
@@ -123892,8 +123892,8 @@
   "batch": "2026-12-20-round-09"
  },
  "pedagogical": {
-  "text": "教学法的。",
-  "batch": "2026-12-20-round-04"
+  "text": "跟教学方法、教育学有关的（教学法上的考虑）。",
+  "batch": "repair-C-009"
  },
  "pedagogue": {
   "text": "学究式教师。",
@@ -124148,8 +124148,8 @@
   "batch": "repair-B-027"
  },
  "penchant": {
-  "text": "偏好嗜好（have a penchant for，书面）。",
-  "batch": "2026-12-20-round-05"
+  "text": "对某事物的特别偏好、嗜好（偏爱辣食 a penchant for）；比 liking 更书面。",
+  "batch": "repair-C-010"
  },
  "pencil": {
   "text": "铅笔；pencil in 是用铅笔写上，引申为暂定安排（擦掉就能改）；pencil case 是笔袋。",
@@ -124764,8 +124764,8 @@
   "batch": "2026-12-20-round-09"
  },
  "perjury": {
-  "text": "作伪证（commit perjury）。",
-  "batch": "2026-12-20-round-04"
+  "text": "在法庭上手按《圣经》宣誓后仍故意撒谎的伪证罪。",
+  "batch": "repair-C-009"
  },
  "perk": {
   "text": "perquisite 的缩写：工资外的福利、好处（免费午餐是这工作的福利）；perk up 是打起精神；狗竖起耳朵。",
@@ -126872,8 +126872,8 @@
   "batch": "cleanup-2026-12-20"
  },
  "pitfall": {
-  "text": "隐患陷阱（pitfalls，容易犯的错）。",
-  "batch": "2026-12-20-round-04"
+  "text": "不容易看出来、容易掉进去的陷阱和常见错误（创业的常见坑）；原指挖来捕兽的陷坑。",
+  "batch": "repair-C-009"
  },
  "pith": {
   "text": "橘子、柚子皮里面那层白色的、发苦的瓤（剥橘子时扯掉的白丝）；植物茎的髓；比喻事情的核心要点（the pith of the argument）；pithy 是言简意赅的。",
@@ -128028,8 +128028,8 @@
   "batch": "2026-12-19-collection"
  },
  "ploy": {
-  "text": "计策花招（为占便宜的手段）。trick 更泛。",
-  "batch": "2026-12-20-round-05"
+  "text": "为达到目的而耍的小计谋、手段（营销噱头、拖延战术）；比 trick 更偏策略性。",
+  "batch": "repair-C-010"
  },
  "pluck": {
   "text": "拔鸡毛、拔眉毛（pluck one's eyebrows）；摘花果；用手指拨琴弦；从危险中一把救出；名词胆量（have the pluck 有胆子）。",
@@ -128200,8 +128200,8 @@
   "batch": "2026-12-20-round-09"
  },
  "plutonium": {
-  "text": "钚。",
-  "batch": "2026-12-20-round-04"
+  "text": "人工制造的放射性元素钚，可用来做核弹和核燃料。",
+  "batch": "repair-C-009"
  },
  "ply": {
   "text": "不停给人塞吃塞喝、连珠炮追问（不停劝酒）；纸巾、毛线的层数（three-ply tissue 三层纸巾）；从事某行当（ply one's trade）。",
@@ -129032,8 +129032,8 @@
   "batch": "cleanup-2026-12-20"
  },
  "ponytail": {
-  "text": "马尾辫。",
-  "batch": "2026-12-20-round-04"
+  "text": "把头发在脑后扎成一束、像马尾巴一样的马尾辫。",
+  "batch": "repair-C-009"
  },
  "ponzi": {
   "text": "-",
@@ -129276,8 +129276,8 @@
   "batch": "2026-12-20-round-09"
  },
  "porn": {
-  "text": "色情内容。",
-  "batch": "2026-12-20-round-04"
+  "text": "pornography 的口语简称：色情作品、黄色内容。",
+  "batch": "repair-C-008"
  },
  "porno": {
   "text": "色情片。",
@@ -130488,8 +130488,8 @@
   "batch": "2026-12-20-round-14"
  },
  "preferable": {
-  "text": "更可取的（preferable to，不用 more）。",
-  "batch": "2026-12-20-round-04"
+  "text": "两相比较更好一点、更可取的（preferable to 比……更好）；本身就含比较，不加 more。",
+  "batch": "repair-C-008"
  },
  "preferably": {
   "text": "如果可以的话最好（最好是今天，preferably today）；比 ideally 更口语。",
@@ -130612,8 +130612,8 @@
   "batch": "2026-12-20-round-06"
  },
  "prenatal": {
-  "text": "产前的、孕期的。postnatal 是产后的。",
-  "batch": "2026-12-20-round-05"
+  "text": "婴儿出生前、孕期的（产前检查、孕期维生素）；产后的是 postnatal。",
+  "batch": "repair-C-010"
  },
  "prenuptial agreement": {
   "text": "-",
@@ -131172,8 +131172,8 @@
   "batch": "repair-B-071"
  },
  "pricey": {
-  "text": "口语昂贵的。",
-  "batch": "2026-12-20-round-04"
+  "text": "口语：有点贵、价格偏高的（那家餐厅挺贵的）；比 expensive 更随意。",
+  "batch": "repair-C-010"
  },
  "prick": {
   "text": "针尖、刺一扎（prick your finger 扎破手指）；被扎的刺痛感；prick up one's ears 是狗竖起耳朵、人留神听；粗俗里的混蛋。",
@@ -131520,8 +131520,8 @@
   "batch": "repair-B-041"
  },
  "privatize": {
-  "text": "私有化。",
-  "batch": "2026-12-20-round-04"
+  "text": "把国有企业、公共服务卖给私人经营（铁路私有化）；与 nationalize 相对。",
+  "batch": "repair-C-009"
  },
  "privet": {
   "text": "-",
@@ -131712,8 +131712,8 @@
   "batch": "repair-B-024"
  },
  "proclamation": {
-  "text": "公告宣言。",
-  "batch": "2026-12-20-round-04"
+  "text": "官方正式、公开的宣告（林肯的《解放黑奴宣言》）；比 announcement 更隆重。",
+  "batch": "repair-C-008"
  },
  "proclivity": {
   "text": "癖性倾向（proclivity for，常指不良）。",
@@ -131764,8 +131764,8 @@
   "batch": "repair-B-075"
  },
  "procurement": {
-  "text": "采购。",
-  "batch": "2026-12-20-round-05"
+  "text": "政府、企业按程序采购物资和服务（政府采购、采购部门）；比 purchase 更正式。",
+  "batch": "repair-C-010"
  },
  "prod": {
   "text": "用手指、棍子戳一下（戳他肋骨）；比喻反复催人去做（prod sb into action 督促某人行动），比 urge 更带推一把的动作感。",
@@ -131840,8 +131840,8 @@
   "batch": "repair-B-004"
  },
  "professionalism": {
-  "text": "专业素养。",
-  "batch": "2026-12-20-round-04"
+  "text": "专业人士该有的素质和态度（守时、可靠、专业水准）。",
+  "batch": "repair-C-009"
  },
  "professionalize": {
   "text": "-",
@@ -131896,8 +131896,8 @@
   "batch": "2026-12-20-round-14"
  },
  "profitability": {
-  "text": "盈利能力。",
-  "batch": "2026-12-20-round-04"
+  "text": "一家企业、一个项目赚钱的能力（盈利能力、利润率）。",
+  "batch": "repair-C-009"
  },
  "profitable": {
   "text": "profit 的形容词：生意能挣到钱、收入大于成本的（a profitable business 赚钱的买卖）；时间花得有收获的（a profitable afternoon）。",
@@ -132320,8 +132320,8 @@
   "batch": "2026-12-20-round-05"
  },
  "propensity": {
-  "text": "倾向习性（多指不好的，propensity for violence）。tendency 中性。",
-  "batch": "2026-12-20-round-04"
+  "text": "天生或习惯性的倾向，多指坏毛病（爱冒险的倾向）；比 tendency 更书面。",
+  "batch": "repair-C-009"
  },
  "proper": {
   "text": "核心是“本来就该是的”：恰当合适的；真正像样的（a proper meal）；放名词后是“严格意义上的”（the city proper）；规矩正派的。",
@@ -132444,8 +132444,8 @@
   "batch": "repair-B-060"
  },
  "proprietor": {
-  "text": "业主老板（正式）。",
-  "batch": "2026-12-20-round-04"
+  "text": "书面：店铺、旅馆、报社的所有者、老板；比 owner 更正式，多见于招牌和公文。",
+  "batch": "repair-C-009"
  },
  "proprietorship": {
   "text": "proprietor 的名词：店铺、企业的所有权、业主身份；sole proprietorship 是一个人出资、一个人承担债务的个体户、独资企业。",
@@ -132460,8 +132460,8 @@
   "batch": "repair-B-076"
  },
  "propulsion": {
-  "text": "推进力。",
-  "batch": "2026-12-20-round-04"
+  "text": "推动飞机、火箭、船前进的动力（喷气推进）。",
+  "batch": "repair-C-008"
  },
  "propulsive": {
   "text": "推进的；节奏强劲的。",
@@ -132568,8 +132568,8 @@
   "batch": "repair-B-046"
  },
  "prosthesis": {
-  "text": "假肢假体。",
-  "batch": "2026-12-20-round-05"
+  "text": "装在身上代替缺失部位的假肢、假体（义腿、人工关节、义眼）。",
+  "batch": "repair-C-010"
  },
  "prosthetic": {
   "text": "prosthesis 的形容词：装上去替代肢体、器官的假体的（a prosthetic leg 假腿，残奥会刀锋战士）；名词义肢、假体。",
@@ -132860,8 +132860,8 @@
   "batch": "2026-12-19-collection"
  },
  "provisional": {
-  "text": "临时暂定的（之后可能改）。temporary 更泛。",
-  "batch": "2026-12-20-round-04"
+  "text": "先临时定下、以后可能变动的（临时政府、暂定日期）；比 temporary 更强调待确认。",
+  "batch": "repair-C-008"
  },
  "proviso": {
   "text": "-",
@@ -133284,8 +133284,8 @@
   "batch": "repair-B-011"
  },
  "publicist": {
-  "text": "公关宣传人员。",
-  "batch": "2026-12-20-round-05"
+  "text": "替明星、公司做宣传、搞好媒体关系的公关、宣传人员。",
+  "batch": "repair-C-010"
  },
  "publicity": {
   "text": "public 的名词：让公众知道的宣传、广告（publicity campaign 宣传活动）；公众关注、曝光度（bad publicity 负面曝光）。",
@@ -135636,8 +135636,8 @@
   "batch": "2026-12-19-collection"
  },
  "quirky": {
-  "text": "古怪有趣的（带点个性的怪）。weird 偏怪异。",
-  "batch": "2026-12-20-round-04"
+  "text": "有点古怪但讨人喜欢的（独特的小咖啡馆、怪趣的幽默）；比 strange 更正面。",
+  "batch": "repair-C-009"
  },
  "quit": {
   "text": "放下不干了：辞职、离开；戒掉某个习惯（quit smoking）；关掉电脑程序；比 stop 更有“彻底不干”的意味。",
@@ -136040,8 +136040,8 @@
   "batch": "repair-B-046"
  },
  "rafter": {
-  "text": "椽子。",
-  "batch": "2026-12-20-round-04"
+  "text": "斜着架在屋顶下、撑起屋面的木椽子；from the rafters 指声音震动屋顶。",
+  "batch": "repair-C-008"
  },
  "rag": {
   "text": "擦东西的破布、抹布；rags 是破烂衣服（from rags to riches 从穷光蛋到大富翁）；口语里低级小报；ragtime 拉格泰姆音乐。",
@@ -136184,8 +136184,8 @@
   "batch": "repair-C-004"
  },
  "rainforest": {
-  "text": "雨林。",
-  "batch": "2026-12-20-round-05"
+  "text": "全年多雨、树木茂密高大的热带雨林（亚马孙雨林）。",
+  "batch": "repair-C-010"
  },
  "raining cats and dogs": {
   "text": "-",
@@ -136756,8 +136756,8 @@
   "batch": "cleanup-2026-12-20"
  },
  "rationality": {
-  "text": "理性。",
-  "batch": "2026-12-20-round-05"
+  "text": "按理性、逻辑思考和行事的能力（经济学里的“理性人”）。",
+  "batch": "repair-C-010"
  },
  "rationalize": {
   "text": "rational 的动词：给自己的行为找冠冕堂皇的理由、自圆其说（rationalize his laziness 为懒惰找借口）；精简企业、使更高效。",
@@ -136848,8 +136848,8 @@
   "batch": "2026-12-20-round-07"
  },
  "ravine": {
-  "text": "深谷沟壑。",
-  "batch": "2026-12-20-round-05"
+  "text": "两边陡峭、又深又窄的山谷沟壑；比 valley 窄而陡，比 canyon 小。",
+  "batch": "repair-C-010"
  },
  "ravioli": {
   "text": "-",
@@ -137296,8 +137296,8 @@
   "batch": "cleanup-2026-12-20"
  },
  "rearview": {
-  "text": "后视的（rearview mirror）。",
-  "batch": "2026-12-20-round-04"
+  "text": "向后看的，基本只用在 rearview mirror 后视镜里。",
+  "batch": "repair-C-009"
  },
  "reason": {
   "text": "核心是“道理”：原因、理由（reason for）；讲道理的能力就是理智；动词是推理、跟人讲道理（reason with）。cause 是客观起因，reason 是解释性理由。",
@@ -137816,8 +137816,8 @@
   "batch": "2026-12-20-round-02"
  },
  "recruiter": {
-  "text": "招聘人员。",
-  "batch": "2026-12-20-round-04"
+  "text": "替公司招人的招聘专员、猎头，或替军队征兵的人员。",
+  "batch": "repair-C-008"
  },
  "recruitment": {
   "text": "recruit 的名词：公司招聘员工、军队征兵、社团招新（recruitment agency 招聘中介）。",
@@ -137884,12 +137884,12 @@
   "batch": "2026-12-20-round-05"
  },
  "recurrence": {
-  "text": "复发。",
-  "batch": "2026-12-20-round-04"
+  "text": "同样的事、病再次出现（癌症复发、问题再次发生）。",
+  "batch": "repair-C-008"
  },
  "recurrent": {
-  "text": "反复出现的、复发的。",
-  "batch": "2026-12-20-round-05"
+  "text": "一再发作、反复出现的（反复发作的头痛）；比 recurring 更偏医学书面。",
+  "batch": "repair-C-010"
  },
  "recurring": {
   "text": "过一阵子又冒出来、一再重演的（老做同一个噩梦，循环小数 recurring decimal）。",
@@ -138076,8 +138076,8 @@
   "batch": "repair-B-067"
  },
  "rediscover": {
-  "text": "重新发现。",
-  "batch": "2026-12-20-round-04"
+  "text": "把曾经拥有、后来遗忘的东西重新找回来（重拾童年爱好）。",
+  "batch": "repair-C-008"
  },
  "redistribute": {
   "text": "再分配。",
@@ -139016,8 +139016,8 @@
   "batch": "2026-12-19-collection"
  },
  "relive": {
-  "text": "重温再体验。",
-  "batch": "2026-12-20-round-04"
+  "text": "在回忆里把过去的经历再过一遍（重温婚礼那一天）。",
+  "batch": "repair-C-008"
  },
  "reload": {
   "text": "重新装弹；重新加载。",
@@ -139028,8 +139028,8 @@
   "batch": "repair-B-043"
  },
  "relocation": {
-  "text": "搬迁。",
-  "batch": "2026-12-20-round-04"
+  "text": "把家、公司、工厂整体搬到新地方（工厂搬迁、员工异地调动）；比 move 更正式。",
+  "batch": "repair-C-008"
  },
  "reluctance": {
   "text": "reluctant 的名词：心里不情愿、勉勉强强（with reluctance 勉强地），表示犹豫而不是坚决拒绝。",
@@ -139092,8 +139092,8 @@
   "batch": "repair-B-030"
  },
  "remarry": {
-  "text": "再婚。",
-  "batch": "2026-12-20-round-04"
+  "text": "离婚或丧偶后再结婚，也指和原配复婚。",
+  "batch": "repair-C-009"
  },
  "rematch": {
   "text": "-",
@@ -139368,8 +139368,8 @@
   "batch": "repair-C-007"
  },
  "reorganize": {
-  "text": "改组整理。",
-  "batch": "2026-12-20-round-04"
+  "text": "把结构、顺序重新安排一遍（重新整理文件、公司改组）。",
+  "batch": "repair-C-009"
  },
  "reorient": {
   "text": "重新定向。",
@@ -140624,8 +140624,8 @@
   "batch": "cleanup-2026-12-20"
  },
  "reunification": {
-  "text": "重新统一。",
-  "batch": "2026-12-20-round-05"
+  "text": "分裂后重新统一（两德统一），也指失散家人团聚。",
+  "batch": "repair-C-010"
  },
  "reunion": {
   "text": "re + union：分开很久后的团聚（a family reunion 家庭团聚）；老同学、老战友的聚会（class reunion 同学会）。",
@@ -140712,8 +140712,8 @@
   "batch": "2026-12-19-collection"
  },
  "revere": {
-  "text": "尊敬崇敬（深深敬仰）。respect 更泛。",
-  "batch": "2026-12-20-round-04"
+  "text": "对伟人、圣人怀着深深的敬意（被奉若神明的领袖）；比 respect 更强、近乎崇拜。",
+  "batch": "repair-C-008"
  },
  "revered": {
   "text": "受崇敬的。",
@@ -140848,8 +140848,8 @@
   "batch": "repair-B-021"
  },
  "revolutionize": {
-  "text": "彻底改变（革命性地）。",
-  "batch": "2026-12-20-round-04"
+  "text": "从根本上彻底改变某个领域（智能手机彻底改变了生活方式）；比 change 强得多。",
+  "batch": "repair-C-009"
  },
  "revolve": {
   "text": "re + volve 滚：绕着中心不停转（地球绕太阳转）；比喻生活、话题以某事为中心（revolve around football 一切围着足球转）。",
@@ -140860,8 +140860,8 @@
   "batch": "2026-12-20-round-14"
  },
  "revolver": {
-  "text": "左轮手枪。",
-  "batch": "2026-12-20-round-04"
+  "text": "弹巢旋转、能连发六枪的左轮手枪（西部牛仔片的标配）。",
+  "batch": "repair-C-009"
  },
  "revolving door": {
   "text": "旋转门；政商旋转门。",
@@ -141876,8 +141876,8 @@
   "batch": "cleanup-2026-12-20"
  },
  "roadway": {
-  "text": "车行道。",
-  "batch": "2026-12-20-round-04"
+  "text": "马路上供车辆行驶的部分（车行道）；人走的是 sidewalk 或 pavement。",
+  "batch": "repair-C-008"
  },
  "roadwork": {
   "text": "道路施工；长跑训练。",
@@ -142396,8 +142396,8 @@
   "batch": "repair-B-085"
  },
  "rooster": {
-  "text": "美式公鸡（英式 cock）。",
-  "batch": "2026-12-20-round-05"
+  "text": "美式：天亮打鸣的公鸡；英式多说 cock，母鸡是 hen。",
+  "batch": "repair-C-010"
  },
  "root": {
   "text": "根；问题的根源；出身（roots）；扎根（be rooted in）；美式 root for 是为某人加油；翻找东西、猪拱土。",
@@ -144364,8 +144364,8 @@
   "batch": "cleanup-2026-12-20"
  },
  "saliva": {
-  "text": "唾液。",
-  "batch": "2026-12-20-round-05"
+  "text": "口腔里分泌的口水、唾液（帮助消化，看到美食流口水）；比 spit 更正式。",
+  "batch": "repair-C-010"
  },
  "salivary": {
   "text": "-",
@@ -144828,8 +144828,8 @@
   "batch": "2026-12-20-round-06"
  },
  "satan": {
-  "text": "撒旦。",
-  "batch": "2026-12-20-round-04"
+  "text": "基督教里与上帝为敌的魔鬼撒旦；比 devil 更像专名。",
+  "batch": "repair-C-008"
  },
  "satanic": {
   "text": "Satan 的形容词：跟魔鬼撒旦有关的（satanic rituals 点黑蜡烛、倒挂十字架的黑弥撒）；坏到骨子里、恶魔般残忍的（satanic cruelty）。",
@@ -145676,8 +145676,8 @@
   "batch": "2026-12-20-round-06"
  },
  "schoolchild": {
-  "text": "学童。",
-  "batch": "2026-12-20-round-04"
+  "text": "上中小学的孩子，新闻里常用复数 schoolchildren。",
+  "batch": "repair-C-009"
  },
  "schoolchildren": {
   "text": "上中小学的孩子们（schoolchild 的复数），常用于新闻报道。",
@@ -145712,8 +145712,8 @@
   "batch": "cleanup-2026-12-20"
  },
  "schoolteacher": {
-  "text": "中小学教师。",
-  "batch": "2026-12-20-round-04"
+  "text": "在中小学教书的老师；大学老师是 lecturer 或 professor。",
+  "batch": "repair-C-008"
  },
  "schoolwork": {
   "text": "-",
@@ -146916,8 +146916,8 @@
   "batch": "2026-12-20-round-06"
  },
  "secretive": {
-  "text": "遮遮掩掩、守口如瓶的（性格上爱保密）。secret 是秘密的。",
-  "batch": "2026-12-20-round-05"
+  "text": "习惯对事情遮遮掩掩、不愿透露的（对自己的私生活讳莫如深）；比 secret 是形容人的性格。",
+  "batch": "repair-C-010"
  },
  "secretly": {
   "text": "secret 的副词：偷偷地、不让人知道地（secretly recorded 偷录的）；暗自在心里（secretly hoped 暗暗希望）。",
@@ -148704,8 +148704,8 @@
   "batch": "cleanup-2026-12-20"
  },
  "settlor": {
-  "text": "信托设立人。",
-  "batch": "2026-12-20-round-04"
+  "text": "法律用语：把财产交给受托人、设立信托的人。",
+  "batch": "repair-C-009"
  },
  "setup": {
   "text": "set up 的名词：设备、软件的安装设置；房间、组织的布局安排；口语里设好的圈套（It was a setup 这是个陷阱）。",
@@ -149060,8 +149060,8 @@
   "batch": "2026-12-20-round-16"
  },
  "shallot": {
-  "text": "红葱头。",
-  "batch": "2026-12-20-round-04"
+  "text": "比洋葱小、味道更温和的红葱头，法餐和东南亚菜常用；炸成葱酥很香。",
+  "batch": "repair-C-009"
  },
  "shallow": {
   "text": "水不深的、浅的（shallow water）；比喻想法、感情肤浅（a shallow person）；the shallows 是浅滩。",
@@ -150208,8 +150208,8 @@
   "batch": "2026-12-20-round-09"
  },
  "shortstop": {
-  "text": "棒球游击手。",
-  "batch": "2026-12-20-round-04"
+  "text": "棒球里站在二垒和三垒之间的游击手，内野防守的核心位置。",
+  "batch": "repair-C-008"
  },
  "shortwave": {
   "text": "-",
@@ -150476,8 +150476,8 @@
   "batch": "2026-12-20-round-08"
  },
  "showroom": {
-  "text": "展厅。",
-  "batch": "2026-12-20-round-04"
+  "text": "展示汽车、家具、样品供顾客参观选购的展厅（4S 店展厅）。",
+  "batch": "repair-C-009"
  },
  "showstopper": {
   "text": "全场叫绝的表演；致命障碍。",
@@ -151384,8 +151384,8 @@
   "batch": "repair-C-002"
  },
  "simplistic": {
-  "text": "过于简单化的（贬义）。simple 中性。",
-  "batch": "2026-12-20-round-04"
+  "text": "把复杂问题想得过分简单、因而不对的；比 simple 带明显贬义。",
+  "batch": "repair-C-008"
  },
  "simply": {
   "text": "核心是“简单”：简单朴素地；只、仅仅（simply a mistake）；加强语气是“简直、完全”（simply amazing）。",
@@ -151456,8 +151456,8 @@
   "batch": "repair-B-061"
  },
  "sincerity": {
-  "text": "真诚。",
-  "batch": "2026-12-20-round-04"
+  "text": "说话做事真心实意、不虚伪（真诚的道歉）；比 honesty 更偏发自内心。",
+  "batch": "repair-C-009"
  },
  "sine": {
   "text": "-",
@@ -151624,8 +151624,8 @@
   "batch": "2026-12-20-round-14"
  },
  "sinner": {
-  "text": "罪人（宗教）。",
-  "batch": "2026-12-20-round-04"
+  "text": "在宗教意义上违背神的诫命、犯了罪孽的人；比 criminal 是宗教道德而非法律层面。",
+  "batch": "repair-C-009"
  },
  "sinuous": {
   "text": "sinus 弯：像蛇爬过沙地一样左扭右拐的（a sinuous river 九曲十八弯的河）；身段柔软、像水一样流动的（舞者的腰肢）。",
@@ -152300,8 +152300,8 @@
   "batch": "repair-B-071"
  },
  "skyscraper": {
-  "text": "摩天大楼。",
-  "batch": "2026-12-20-round-04"
+  "text": "高耸入云的摩天大楼（迪拜塔、上海中心），字面是“刮天的东西”。",
+  "batch": "repair-C-008"
  },
  "skywalk": {
   "text": "空中走廊；玻璃栈道。",
@@ -152452,8 +152452,8 @@
   "batch": "2026-12-19-collection"
  },
  "slater": {
-  "text": "铺石板瓦工人。",
-  "batch": "2026-12-20-round-04"
+  "text": "铺石板瓦片屋顶的工匠；澳洲、苏格兰口语里也指潮虫、鼠妇。",
+  "batch": "repair-C-008"
  },
  "slather": {
   "text": "-",
@@ -153632,8 +153632,8 @@
   "batch": "repair-B-054"
  },
  "smuggler": {
-  "text": "走私者。",
-  "batch": "2026-12-20-round-04"
+  "text": "偷偷把违禁品、货物运过国境以逃税或牟利的走私者。",
+  "batch": "repair-C-008"
  },
  "smurf": {
   "text": "蓝精灵；小号虐菜者。",
@@ -154452,8 +154452,8 @@
   "batch": "cleanup-2026-12-20"
  },
  "sociological": {
-  "text": "社会学的。",
-  "batch": "2026-12-20-round-04"
+  "text": "从社会群体、阶层、制度角度研究的（社会学调查、社会学视角）。",
+  "batch": "repair-C-010"
  },
  "sociologist": {
   "text": "研究社会群体、阶层、制度的社会学家；研究个人心理的是 psychologist。",
@@ -155032,8 +155032,8 @@
   "batch": "cleanup-2026-12-20"
  },
  "songwriter": {
-  "text": "词曲作者。",
-  "batch": "2026-12-20-round-05"
+  "text": "写歌词、谱曲的词曲作者（创作型歌手 singer-songwriter）。",
+  "batch": "repair-C-010"
  },
  "songwriting": {
   "text": "-",
@@ -156580,8 +156580,8 @@
   "batch": "repair-B-039"
  },
  "spiritually": {
-  "text": "精神上。",
-  "batch": "2026-12-20-round-04"
+  "text": "在精神、心灵层面上（精神上得到满足，宗教上的灵性修行）；与 physically 相对。",
+  "batch": "repair-C-009"
  },
  "spit": {
   "text": "吐口水、吐出东西（spit out the seeds）；口水；烤肉用的铁叉；伸进海里的狭长沙嘴；the spitting image 是长得一模一样。",
@@ -156704,8 +156704,8 @@
   "batch": "cleanup-2026-12-20"
  },
  "splendor": {
-  "text": "壮丽辉煌（美式拼法）。",
-  "batch": "2026-12-20-round-04"
+  "text": "美式拼法：宏伟壮丽、富丽堂皇（故宫的壮丽）。",
+  "batch": "repair-C-008"
  },
  "splendorous": {
   "text": "-",
@@ -156900,8 +156900,8 @@
   "batch": "repair-B-040"
  },
  "spontaneously": {
-  "text": "自发地。",
-  "batch": "2026-12-20-round-04"
+  "text": "没人安排、自然而然地（观众自发地鼓掌，突然想到就去做）。",
+  "batch": "repair-C-009"
  },
  "spoof": {
   "text": "恶搞、戏仿的作品（《惊声尖笑》那种恐怖片恶搞）；动词恶搞；网络诈骗里伪造网址、来电号码（伪装成银行来电）。",
@@ -156944,8 +156944,8 @@
   "batch": "2026-12-20-round-06"
  },
  "spore": {
-  "text": "孢子。",
-  "batch": "2026-12-20-round-05"
+  "text": "蘑菇、蕨类、霉菌用来繁殖的微小细胞孢子，随风传播。",
+  "batch": "repair-C-010"
  },
  "sport": {
   "text": "体育运动；动词是得意地穿戴、炫耀（sport a new hat）；a good sport 是输得起、大度的人。",
@@ -157560,8 +157560,8 @@
   "batch": "repair-B-014"
  },
  "stabilization": {
-  "text": "稳定化。",
-  "batch": "2026-12-20-round-04"
+  "text": "让动荡的物价、局势、身体状况稳定下来的过程（稳定物价、稳定病情）。",
+  "batch": "repair-C-009"
  },
  "stabilize": {
   "text": "stable 的动词：让晃动、恶化的东西稳住（稳定物价，病人情况稳定了）；英式拼 stabilise。",
@@ -157620,8 +157620,8 @@
   "batch": "repair-B-036"
  },
  "staffing": {
-  "text": "人员配备。",
-  "batch": "2026-12-20-round-04"
+  "text": "给一个部门、机构配备够用的人手（医院人手不足 understaffing）。",
+  "batch": "repair-C-009"
  },
  "staffroom": {
   "text": "-",
@@ -157740,8 +157740,8 @@
   "batch": "repair-C-006"
  },
  "stairwell": {
-  "text": "楼梯间。",
-  "batch": "2026-12-20-round-04"
+  "text": "楼房里楼梯盘旋上下的那个竖井空间（消防通道里的楼梯间）。",
+  "batch": "repair-C-009"
  },
  "stake": {
   "text": "核心是“插在地上的木桩”：桩；押上去的赌注（at stake 处于危险中）；利害关系、股份（have a stake in）；stake out 是蹲守。",
@@ -159328,8 +159328,8 @@
   "batch": "2026-12-20-round-06"
  },
  "stewardship": {
-  "text": "负责任的管理照管。",
-  "batch": "2026-12-20-round-05"
+  "text": "代人负责任地管理、照看资源或机构（对环境的守护、管家式的经营）。",
+  "batch": "repair-C-010"
  },
  "stewpot": {
   "text": "-",
@@ -159624,8 +159624,8 @@
   "batch": "2026-12-20-round-07"
  },
  "stillness": {
-  "text": "寂静静止。",
-  "batch": "2026-12-20-round-04"
+  "text": "没有声音、没有动静的宁静（深夜湖面的寂静）；比 silence 更强调静止不动。",
+  "batch": "repair-C-009"
  },
  "stilt": {
   "text": "踩着走路的高跷（walk on stilts 踩高跷，马戏团小丑）；把房子撑离地面的木桩、支柱（houses on stilts 傣族吊脚楼、海边高脚屋）。",
@@ -159720,8 +159720,8 @@
   "batch": "repair-B-103"
  },
  "stipulate": {
-  "text": "规定约定（合同法律明确写出）。",
-  "batch": "2026-12-20-round-04"
+  "text": "合同、法律白纸黑字地明确规定（合同规定须提前一个月通知）；比 specify 更带强制性。",
+  "batch": "repair-C-009"
  },
  "stipulation": {
   "text": "合同、协议中明确写下的规定或条件（stipulate 规定）；比 condition 更正式。",
@@ -160744,8 +160744,8 @@
   "batch": "repair-B-082"
  },
  "strife": {
-  "text": "冲突纷争（书面，常指群体间）。",
-  "batch": "2026-12-20-round-04"
+  "text": "书面：长期的冲突纷争（内乱、家庭不和）；比 conflict 更文雅，带痛苦意味。",
+  "batch": "repair-C-009"
  },
  "strike": {
   "text": "核心是“猛地一击”：撞击、打击；想法突然击中你（It strikes me that）；停工一击是罢工；一下子敲定交易、平衡（strike a deal）；一笔划掉是删去。",
@@ -160912,8 +160912,8 @@
   "batch": "cleanup-2026-12-20"
  },
  "strikingly": {
-  "text": "显著惊人地。",
-  "batch": "2026-12-20-round-04"
+  "text": "显眼得让人印象深刻地（strikingly beautiful 美得惊人）。",
+  "batch": "repair-C-009"
  },
  "string": {
   "text": "线、细绳；乐器的弦；一串、一系列；字符串；串起；no strings attached 是没有附加条件。",
@@ -161448,8 +161448,8 @@
   "batch": "repair-B-066"
  },
  "stylistic": {
-  "text": "风格上的。",
-  "batch": "2026-12-20-round-04"
+  "text": "跟写作、艺术风格有关的（文体特点、风格上的修改）。",
+  "batch": "repair-C-008"
  },
  "stylistics": {
   "text": "-",
@@ -161540,8 +161540,8 @@
   "batch": "cleanup-2026-12-20"
  },
  "subgroup": {
-  "text": "子群。",
-  "batch": "2026-12-20-round-04"
+  "text": "一个大群体里再细分出来的小组、子群。",
+  "batch": "repair-C-008"
  },
  "subheading": {
   "text": "-",
@@ -162140,8 +162140,8 @@
   "batch": "2026-12-20-round-09"
  },
  "sufferer": {
-  "text": "患者。",
-  "batch": "2026-12-20-round-05"
+  "text": "长期受某种病痛折磨的人（哮喘患者、过敏人群）。",
+  "batch": "repair-C-010"
  },
  "suffice": {
   "text": "书面：够了、足以应付（A simple yes will suffice 回答“是”就行）；比 be enough 更正式。",
@@ -162800,8 +162800,8 @@
   "batch": "repair-B-044"
  },
  "superstition": {
-  "text": "迷信。",
-  "batch": "2026-12-20-round-05"
+  "text": "没有科学依据的迷信观念（黑猫不吉利、十三号星期五）。",
+  "batch": "repair-C-010"
  },
  "superstitious": {
   "text": "迷信的。",
@@ -163124,8 +163124,8 @@
   "batch": "repair-B-017"
  },
  "surreal": {
-  "text": "超现实的、离奇如梦。",
-  "batch": "2026-12-20-round-04"
+  "text": "像梦境一样离奇、不真实的（中大奖那一刻感觉很不真实）；源自达利那类超现实主义绘画。",
+  "batch": "repair-C-008"
  },
  "surrealism": {
   "text": "超现实主义。",
@@ -163220,8 +163220,8 @@
   "batch": "repair-B-044"
  },
  "sushi": {
-  "text": "寿司。",
-  "batch": "2026-12-20-round-05"
+  "text": "醋饭配生鱼片、海苔等做成的日本寿司。",
+  "batch": "repair-C-010"
  },
  "suspect": {
   "text": "核心是“从下往上看”：怀疑（认为可能是，suspect that）；怀疑某人有罪；名词读 /ˈsʌspekt/ 是嫌疑人；形容词是可疑的。doubt 方向相反。",
@@ -163564,8 +163564,8 @@
   "batch": "repair-B-027"
  },
  "sweatshirt": {
-  "text": "卫衣。",
-  "batch": "2026-12-20-round-04"
+  "text": "厚棉质、长袖的卫衣（带帽的叫 hoodie）。",
+  "batch": "repair-C-009"
  },
  "sweatshop": {
   "text": "-",
@@ -164432,8 +164432,8 @@
   "batch": "2026-12-19-collection"
  },
  "tablecloth": {
-  "text": "桌布。",
-  "batch": "2026-12-20-round-05"
+  "text": "铺在餐桌上的桌布（格子桌布、婚宴上的白台布）。",
+  "batch": "repair-C-010"
  },
  "tableland": {
   "text": "台地。",
@@ -167180,8 +167180,8 @@
   "batch": "2026-12-20-round-07"
  },
  "teddy": {
-  "text": "泰迪熊。",
-  "batch": "2026-12-20-round-04"
+  "text": "毛绒玩具熊（teddy bear），因美国总统老罗斯福 Teddy 拒绝射杀小熊的故事而得名。",
+  "batch": "repair-C-008"
  },
  "tedious": {
   "text": "冗长又单调、让人烦透的（无聊的会议、重复的文书工作）；比 boring 更强调拖沓。",
@@ -168008,8 +168008,8 @@
   "batch": "cleanup-2026-12-20"
  },
  "terrorize": {
-  "text": "恐吓使恐惧。",
-  "batch": "2026-12-20-round-05"
+  "text": "用暴力和威胁让人长期生活在恐惧中（黑帮在街区作恶）；比 frighten 严重得多。",
+  "batch": "repair-C-010"
  },
  "terry": {
   "text": "两面都有线圈的毛圈布，做毛巾、浴袍用（terry towel 毛巾布）；Terry 也是常见人名。",
@@ -169288,8 +169288,8 @@
   "batch": "2026-12-20-round-07"
  },
  "thee": {
-  "text": "古语你（宾格）。",
-  "batch": "2026-12-20-round-04"
+  "text": "古英语、《圣经》和诗歌里的“你”（作宾语，thou 是主格）；现代只在仿古语境出现。",
+  "batch": "repair-C-008"
  },
  "theft": {
   "text": "thief 的名词：偷东西的盗窃（car theft 偷车，identity theft 身份盗用），比 robbery 不带暴力。",
@@ -169400,8 +169400,8 @@
   "batch": "repair-B-038"
  },
  "theorize": {
-  "text": "提出理论推测。",
-  "batch": "2026-12-20-round-04"
+  "text": "从理论上推测、构建一套解释（科学家推测……）；比 guess 更有理论依据。",
+  "batch": "repair-C-008"
  },
  "theory": {
   "text": "一套解释现象的理论、学说；个人的一个看法、推测也叫 theory；in theory 是“理论上”（暗示实际未必）。",
@@ -170452,8 +170452,8 @@
   "batch": "repair-B-054"
  },
  "thrilling": {
-  "text": "惊险刺激的。",
-  "batch": "2026-12-20-round-04"
+  "text": "惊险刺激、让人心跳加速的（扣人心弦的决赛、过山车）；比 exciting 更带紧张感。",
+  "batch": "repair-C-008"
  },
  "thrive": {
   "text": "长得茁壮（Plants thrive in sunlight）；生意、经济兴旺繁荣；在压力下反而更出色（thrive on challenges 越挑战越来劲）。",
@@ -171012,8 +171012,8 @@
   "batch": "cleanup-2026-12-20"
  },
  "thunderstorm": {
-  "text": "雷雨。",
-  "batch": "2026-12-20-round-04"
+  "text": "电闪雷鸣、伴着倾盆大雨的雷暴天气（夏天午后的雷阵雨）。",
+  "batch": "repair-C-008"
  },
  "thunderstruck": {
   "text": "-",
@@ -171908,8 +171908,8 @@
   "batch": "repair-B-090"
  },
  "titanium": {
-  "text": "钛。",
-  "batch": "2026-12-20-round-05"
+  "text": "轻而坚固、耐腐蚀的金属钛，用于飞机、人工关节、高端手表手机外壳。",
+  "batch": "repair-C-010"
  },
  "tithe": {
   "text": "什一税。",
@@ -174044,8 +174044,8 @@
   "batch": "2026-12-20-round-15"
  },
  "trafficker": {
-  "text": "非法贩卖者（drug trafficker）。",
-  "batch": "2026-12-20-round-04"
+  "text": "贩卖毒品、人口、武器的非法贩子（drug trafficker 毒贩）。",
+  "batch": "repair-C-009"
  },
  "trafficking": {
   "text": "非法买卖、贩运毒品、人口、武器（drug trafficking 贩毒）；比 trade 更专指非法。",
@@ -174116,8 +174116,8 @@
   "batch": "cleanup-2026-12-20"
  },
  "trainee": {
-  "text": "受训人员。",
-  "batch": "2026-12-20-round-04"
+  "text": "正在接受岗位培训的新人、学员（实习医生、培训期员工）；培训他的人是 trainer。",
+  "batch": "repair-C-009"
  },
  "trainer": {
   "text": "train 的人：训练运动员、宠物的教练、训练员（personal trainer 私人教练）；英式里的运动鞋（美式 sneakers）。",
@@ -174632,8 +174632,8 @@
   "batch": "2026-12-20-round-06"
  },
  "trappings": {
-  "text": "外在排场标志（the trappings of power）。",
-  "batch": "2026-12-20-round-04"
+  "text": "象征权力、财富的外在排场（豪车、保镖、大办公室），总用复数。",
+  "batch": "repair-C-009"
  },
  "trash": {
   "text": "美式的垃圾（take out the trash 倒垃圾）；没价值的东西、烂作品；动词砸坏、搞乱房间；口语里猛批、贬低（trash talk 嘴炮）。",
@@ -174796,8 +174796,8 @@
   "batch": "cleanup-2026-12-20"
  },
  "treasurer": {
-  "text": "财务主管。",
-  "batch": "2026-12-20-round-04"
+  "text": "社团、协会、公司里管账、掌管资金的财务主管、司库。",
+  "batch": "repair-C-009"
  },
  "treasury": {
   "text": "treasure 的地方：国家的国库；大写 the Treasury 是财政部（美国财政部、英国财政部）；美国国债（Treasuries）；诗文集锦、宝库。",
@@ -174824,8 +174824,8 @@
   "batch": "cleanup-2026-12-20"
  },
  "treatise": {
-  "text": "专著（a treatise on）。",
-  "batch": "2026-12-20-round-05"
+  "text": "对某个学科进行系统论述的专著（《人性论》这类学术巨著）；比 essay 正式得多。",
+  "batch": "repair-C-010"
  },
  "treatment": {
   "text": "医疗的“治疗”；对待人的方式、待遇；对材料的处理。",
@@ -175516,8 +175516,8 @@
   "batch": "cleanup-2026-12-20"
  },
  "troupe": {
-  "text": "剧团、舞团（巡回演出）。troop 是部队。",
-  "batch": "2026-12-20-round-05"
+  "text": "一起巡回演出的剧团、舞团、杂技团；比 company 更带流动演出的意味。",
+  "batch": "repair-C-010"
  },
  "trouser": {
   "text": "裤子的；把钱揣进腰包（英口）。",
@@ -175552,8 +175552,8 @@
   "batch": "repair-B-101"
  },
  "truce": {
-  "text": "休战（call a truce）。ceasefire 偏停火。",
-  "batch": "2026-12-20-round-04"
+  "text": "交战双方约定暂时停火的休战（圣诞节休战）；比 ceasefire 也可指争吵中的和解。",
+  "batch": "repair-C-009"
  },
  "truck": {
   "text": "两个来源：一是卡车、货车（美式，英式 lorry），动词是用卡车运；另一个是古义“交易”，have no truck with 是绝不与……打交道。",
@@ -177436,8 +177436,8 @@
   "batch": "repair-B-077"
  },
  "unauthorized": {
-  "text": "未经授权的。",
-  "batch": "2026-12-20-round-04"
+  "text": "没经过允许、私自进行的（未经授权的访问，闲人免进）。",
+  "batch": "repair-C-009"
  },
  "unavailable": {
   "text": "un + available：买不到、用不了的（暂时缺货）；人没空、联系不上的（He's unavailable for comment 他不予置评）。",
@@ -178948,8 +178948,8 @@
   "batch": "2026-12-20-round-05"
  },
  "uniformly": {
-  "text": "统一均匀地。",
-  "batch": "2026-12-20-round-04"
+  "text": "始终如一、处处相同地（涂得很均匀，一致好评）。",
+  "batch": "repair-C-009"
  },
  "unify": {
   "text": "把分散的几块拼合成一个整体（秦始皇统一六国）；比 unite 更强调变成单一的一体。",
@@ -179392,8 +179392,8 @@
   "batch": "2026-12-20-round-10"
  },
  "unprepared": {
-  "text": "没准备的（unprepared for）。",
-  "batch": "2026-12-20-round-04"
+  "text": "事先没准备、被打得措手不及的（考试毫无准备）。",
+  "batch": "repair-C-008"
  },
  "unprepossessing": {
   "text": "其貌不扬的。",
@@ -179440,8 +179440,8 @@
   "batch": "2026-12-20-round-08"
  },
  "unpublished": {
-  "text": "未发表的。",
-  "batch": "2026-12-20-round-05"
+  "text": "还锁在抽屉里、没印成书或登上期刊的（作家去世后才面世的遗稿，审稿中的论文）。",
+  "batch": "repair-C-010"
  },
  "unqualified": {
   "text": "un + qualified：没资质、不够格的（无证教师）；完完全全、毫无保留的（an unqualified success 彻头彻尾的成功）。",
@@ -179508,8 +179508,8 @@
   "batch": "repair-B-077"
  },
  "unreliable": {
-  "text": "不可靠的。",
-  "batch": "2026-12-20-round-04"
+  "text": "靠不住、说话不算数、时好时坏的（不靠谱的朋友、老出故障的车）。",
+  "batch": "repair-C-008"
  },
  "unremarkable": {
   "text": "平平无奇的。",
@@ -179728,8 +179728,8 @@
   "batch": "repair-B-093"
  },
  "unspoken": {
-  "text": "心照不宣的。",
-  "batch": "2026-12-20-round-04"
+  "text": "大家心里明白、却没说出口的（心照不宣的规矩、默契）。",
+  "batch": "repair-C-008"
  },
  "unspotted": {
   "text": "un + spotted：没有斑点的（干干净净的白桌布）；名声品行清白无瑕的（an unspotted reputation）；没被人发现的。",
@@ -179760,8 +179760,8 @@
   "batch": "repair-B-049"
  },
  "unsuccessfully": {
-  "text": "未成功地。",
-  "batch": "2026-12-20-round-05"
+  "text": "使出浑身解数、到头来还是落空地（三次冲击冠军都铩羽而归，申请签证被拒）。",
+  "batch": "repair-C-010"
  },
  "unsuitable": {
   "text": "不合适的。",
@@ -180724,8 +180724,8 @@
   "batch": "cleanup-2026-12-20"
  },
  "usable": {
-  "text": "可用的。",
-  "batch": "2026-12-20-round-04"
+  "text": "还能用、可以使用的（硬盘里还剩多少可用空间）；比 useful 偏“能不能用”。",
+  "batch": "repair-C-009"
  },
  "usage": {
   "text": "use 的名词：一个词在实际中的用法（common usage 常见用法）；水、电、数据的使用量（data usage 流量用量）；习惯惯例。",
@@ -180924,8 +180924,8 @@
   "batch": "2026-12-20-round-06"
  },
  "vaccination": {
-  "text": "接种疫苗。",
-  "batch": "2026-12-20-round-04"
+  "text": "给人或动物打疫苗、预防接种；inoculation 更偏旧式、技术性。",
+  "batch": "repair-C-009"
  },
  "vaccine": {
   "text": "来自拉丁“牛”，最早的牛痘疫苗：打进身体让人产生免疫的疫苗（flu vaccine 流感疫苗），动词 vaccinate。",
@@ -181728,8 +181728,8 @@
   "batch": "cleanup-2026-12-20"
  },
  "verification": {
-  "text": "核实验证。",
-  "batch": "2026-12-20-round-04"
+  "text": "通过核对证据确认是否属实（身份验证、事实核查）；比 check 更正式。",
+  "batch": "repair-C-009"
  },
  "verifier": {
   "text": "-",
@@ -181836,8 +181836,8 @@
   "batch": "cleanup-2026-12-20"
  },
  "vertically": {
-  "text": "垂直地。",
-  "batch": "2026-12-20-round-05"
+  "text": "竖直方向地、上下地（竖着排列）；横向的是 horizontally。",
+  "batch": "repair-C-010"
  },
  "vertigo": {
   "text": "眩晕（尤指高处天旋地转）。dizziness 更泛。",
@@ -181932,8 +181932,8 @@
   "batch": "repair-B-011"
  },
  "veterinarian": {
-  "text": "兽医（vet）。",
-  "batch": "2026-12-20-round-05"
+  "text": "美式：给动物看病的兽医；口语说 vet。",
+  "batch": "repair-C-010"
  },
  "veterinary": {
   "text": "兽医的。",
@@ -181984,8 +181984,8 @@
   "batch": "cleanup-2026-12-20"
  },
  "vial": {
-  "text": "小玻璃药瓶。",
-  "batch": "2026-12-20-round-04"
+  "text": "装药水、疫苗、香水的小玻璃瓶（一小瓶疫苗）。",
+  "batch": "repair-C-008"
  },
  "vibe": {
   "text": "vibration 的缩写：一个地方、一个人给人的感觉、氛围（good vibes 好氛围，The café has a cozy vibe 咖啡馆很温馨）；动词合得来。",
@@ -182100,16 +182100,16 @@
   "batch": "repair-C-007"
  },
  "victimize": {
-  "text": "欺负迫害（不公正地针对某人）。",
-  "batch": "2026-12-20-round-04"
+  "text": "专挑某人欺负、打击报复（因举报而被打压）；比 bully 更正式。",
+  "batch": "repair-C-008"
  },
  "victimized": {
   "text": "受欺负的。",
   "batch": "2026-12-20-round-08"
  },
  "victor": {
-  "text": "胜利者（书面）。winner 日常。",
-  "batch": "2026-12-20-round-04"
+  "text": "书面：比赛、战争中的胜利者（to the victor go the spoils 胜者为王）；比 winner 更庄重。",
+  "batch": "repair-C-009"
  },
  "victorian": {
   "text": "英国维多利亚女王在位时期（1837—1901）的，那时工业革命、蒸汽火车兴起；比喻道德上古板、拘谨守旧的（Victorian values）。",
@@ -184304,8 +184304,8 @@
   "batch": "2026-12-20-round-08"
  },
  "watermelon": {
-  "text": "西瓜。",
-  "batch": "2026-12-20-round-04"
+  "text": "绿皮红瓤、有黑籽、夏天解暑的大西瓜。",
+  "batch": "repair-C-009"
  },
  "watermill": {
   "text": "-",
@@ -186648,8 +186648,8 @@
   "batch": "repair-B-072"
  },
  "wildflower": {
-  "text": "野花。",
-  "batch": "2026-12-20-round-04"
+  "text": "野外自己生长、没人种的野花（山坡上的野花）。",
+  "batch": "repair-C-010"
  },
  "wildfowl": {
   "text": "-",
@@ -188244,8 +188244,8 @@
   "batch": "cleanup-2026-12-20"
  },
  "worcestershire": {
-  "text": "伍斯特酱。",
-  "batch": "2026-12-20-round-04"
+  "text": "英国伍斯特郡产的伍斯特酱，酸甜带辣，西餐调味、做血腥玛丽常用。",
+  "batch": "repair-C-008"
  },
  "word": {
   "text": "单词；说的话、消息；许下的话就是诺言（keep one's word）；动词是措辞。",
@@ -189124,8 +189124,8 @@
   "batch": "cleanup-2026-12-20"
  },
  "wrestler": {
-  "text": "摔跤手。",
-  "batch": "2026-12-20-round-05"
+  "text": "练摔跤、或在擂台上表演职业摔角的运动员。",
+  "batch": "repair-C-010"
  },
  "wretch": {
   "text": "可怜人；坏蛋。",
@@ -189756,8 +189756,8 @@
   "batch": "2026-12-20-round-09"
  },
  "yolk": {
-  "text": "蛋黄（l 不发音）。",
-  "batch": "2026-12-20-round-05"
+  "text": "鸡蛋里黄色的蛋黄；蛋白是 egg white。",
+  "batch": "repair-C-010"
  },
  "yolo": {
   "text": "-",
@@ -190164,8 +190164,8 @@
   "batch": "2026-12-20-round-11"
  },
  "yuan": {
-  "text": "元（人民币）。",
-  "batch": "2026-12-20-round-04"
+  "text": "人民币单位“元”，也指人民币本身（the yuan 人民币汇率）。",
+  "batch": "repair-C-009"
  },
  "yucca": {
   "text": "-",

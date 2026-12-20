@@ -1,0 +1,100 @@
+sociological|从社会群体、阶层、制度角度研究的（社会学调查、社会学视角）。
+pricey|口语：有点贵、价格偏高的（那家餐厅挺贵的）；比 expensive 更随意。
+fervour|英式拼法：炽热的激情、狂热（革命热情、宗教狂热）；美式写 fervor。
+espionage|窃取别国、别家公司机密的间谍活动（工业间谍、冷战谍战）；从事者是 spy。
+wildflower|野外自己生长、没人种的野花（山坡上的野花）。
+bogus|口语：假冒的、骗人的（假证件、伪专家）；比 fake 更带“骗局”意味。
+prenatal|婴儿出生前、孕期的（产前检查、孕期维生素）；产后的是 postnatal。
+titanium|轻而坚固、耐腐蚀的金属钛，用于飞机、人工关节、高端手表手机外壳。
+marina|停泊游艇、帆船的小码头，周围常有餐厅、商店（海滨游艇码头）。
+itinerary|旅行的具体日程和路线安排（第一天去哪、第二天去哪的行程单）。
+ethos|一个群体、机构内在的精神气质与价值观（公司的企业文化、学校的校风）。
+ghostly|像幽灵一样苍白、飘忽、让人发毛的（夜雾里若隐若现的人影）。
+cypress|常绿针叶的柏树，地中海和墓园常见，常象征哀悼与永恒。
+rationality|按理性、逻辑思考和行事的能力（经济学里的“理性人”）。
+graphite|黑色、软滑、能导电的石墨，铅笔芯就是石墨加黏土做的。
+imaginable|能想象得到的，常放在名词后加强语气（every color imaginable 想得到的颜色全都有）。
+unpublished|还锁在抽屉里、没印成书或登上期刊的（作家去世后才面世的遗稿，审稿中的论文）。
+hepatitis|肝脏发炎的肝炎（甲肝、乙肝），常由病毒或酗酒引起。
+dichotomy|把事物一刀切成截然对立的两半（理想与现实的对立）；比 division 更强调非此即彼。
+masculinity|被认为属于男性的气质特点（阳刚、强壮、果断）；女性气质是 femininity。
+academia|大学和研究机构组成的学术圈（离开学术界去业界）。
+concerted|多方齐心协力、集中力量的（a concerted effort 齐心协力的努力）。
+wrestler|练摔跤、或在擂台上表演职业摔角的运动员。
+fieldwork|研究人员走出实验室、到现场去调查收集资料（人类学田野调查、地质野外考察）。
+contextual|要放回前后文、具体场合里才能看懂的（同一句话换个场合意思就变了）。
+astonishment|大吃一惊、目瞪口呆的惊讶（to my astonishment 令我大吃一惊的是）。
+destabilize|让政权、经济、局势失去平衡、动荡起来（动摇政府）。
+felon|犯有重罪（谋杀、抢劫等）的罪犯；美式法律用语，轻罪犯不叫 felon。
+clarification|把含糊不清的地方说清楚、解释明白（要求对方澄清）。
+homelessness|没有固定住所、流落街头的社会问题（城市流浪人口问题）。
+neutrino|质量极小、不带电、几乎能穿透一切物质的中微子，每秒有数万亿个穿过我们身体。
+obligate|美式、法律用语：在法律或道义上使人有义务去做（be obligated to 有义务）；比 oblige 更正式。
+eyepiece|望远镜、显微镜上眼睛贴着看的那一端镜片（目镜）。
+discriminatory|按种族、性别等不公平对待人的（歧视性政策、带歧视的招聘条件）。
+janitor|美式：负责学校、大楼打扫和日常维护的清洁工、看门人；英式说 caretaker。
+medically|从医生看病、治病的角度来说（身体检查一切正常 medically fit，医学上没有必要做手术）。
+adversity|接连遭遇的困难和不幸（in the face of adversity 身处逆境）；比 difficulty 更沉重。
+yolk|鸡蛋里黄色的蛋黄；蛋白是 egg white。
+campsite|搭帐篷露营的营地，常有水电和卫生间。
+anarchy|没有政府、没有法律秩序的混乱状态（战乱中无政府的城市）；比 chaos 更偏政治层面。
+cumin|带浓烈香气的孜然，新疆烤串、印度咖喱、墨西哥菜常用。
+spore|蘑菇、蕨类、霉菌用来繁殖的微小细胞孢子，随风传播。
+customize|按客户的需求和喜好定制、改装（定制西装、自定义设置）。
+noticeably|明显到能看得出来地（他明显瘦了）；比 visibly 更多用于比较。
+terrorize|用暴力和威胁让人长期生活在恐惧中（黑帮在街区作恶）；比 frighten 严重得多。
+rainforest|全年多雨、树木茂密高大的热带雨林（亚马孙雨林）。
+recurrent|一再发作、反复出现的（反复发作的头痛）；比 recurring 更偏医学书面。
+gruesome|血腥恐怖、让人毛骨悚然的（凶案现场的惨状）；比 horrible 更强调血腥画面。
+bidder|在拍卖或招标中出价的人（卖给出价最高者 the highest bidder）。
+unsuccessfully|使出浑身解数、到头来还是落空地（三次冲击冠军都铩羽而归，申请签证被拒）。
+publicist|替明星、公司做宣传、搞好媒体关系的公关、宣传人员。
+liter|美式拼法：升，一千毫升（一瓶大可乐约两升）；英式写 litre。
+geopolitical|从地理位置影响国际政治的角度来看的（地缘政治博弈）。
+caveat|书面：提醒对方要注意的附加条件、但书（“不过有个前提”）；源自拉丁语“让他当心”。
+ravine|两边陡峭、又深又窄的山谷沟壑；比 valley 窄而陡，比 canyon 小。
+abnormality|身体或数据里与正常不同的异常之处（基因异常、心电图异常）。
+folklore|一个民族口口相传的民间传说、习俗和信仰（神话、童谣、节日禁忌）。
+songwriter|写歌词、谱曲的词曲作者（创作型歌手 singer-songwriter）。
+tablecloth|铺在餐桌上的桌布（格子桌布、婚宴上的白台布）。
+secretive|习惯对事情遮遮掩掩、不愿透露的（对自己的私生活讳莫如深）；比 secret 是形容人的性格。
+horrifying|让人看了既震惊又害怕的（骇人听闻的暴行）；比 terrifying 更带道德上的震惊。
+penchant|对某事物的特别偏好、嗜好（偏爱辣食 a penchant for）；比 liking 更书面。
+hospitalization|住院治疗以及住院期间（住院费用、住院天数）。
+boon|给人带来很大好处的东西、福音（高铁对旅游业是一大福音）；比 benefit 更带惊喜感。
+lengthen|让东西变长、时间延长（白天变长、加长裤腿）；比 extend 更常指物理长度。
+ploy|为达到目的而耍的小计谋、手段（营销噱头、拖延战术）；比 trick 更偏策略性。
+liturgy|基督教会规定的礼拜仪式和祷文程序（弥撒的仪轨）。
+logically|按照逻辑、按道理来说（按理说他应该到了）。
+barley|做啤酒麦芽、大麦茶、麦片的大麦；比 wheat 小麦更常用于酿造和饲料。
+microorganism|肉眼看不见的微生物（细菌、真菌、病毒），比 microbe 更正式。
+dormant|暂时不活动、处于休眠状态的（休眠火山、冬天休眠的种子、潜伏的病毒）。
+vertically|竖直方向地、上下地（竖着排列）；横向的是 horizontally。
+manpower|能投入工作的人力（缺人手、动用大量人力）；比 labour 更强调人数。
+carnage|战争、恐袭、车祸造成的血腥大量死伤的惨状；比 slaughter 更强调现场。
+treatise|对某个学科进行系统论述的专著（《人性论》这类学术巨著）；比 essay 正式得多。
+lunchtime|中午吃饭、午休的时间（午休时去健身）。
+legitimize|让原本不被承认的事变得合法、正当、被接受（使政权合法化）。
+antelope|腿细长、跑得飞快的羚羊（非洲草原上的羚羊群），与鹿不同，角不分叉、不脱落。
+calculator|做加减乘除的计算器（考试用的科学计算器）。
+appal|英式拼法：让人震惊、感到愤慨（对虐待动物深感震惊）；美式写 appall。
+inspirational|让人受到鼓舞、产生灵感的（励志演讲、激励人心的故事）。
+counterproductive|本想帮忙结果反而起了反作用的（越催越慢）；比 useless 更强调帮倒忙。
+saliva|口腔里分泌的口水、唾液（帮助消化，看到美食流口水）；比 spit 更正式。
+disarmament|削减或销毁武器装备的裁军（核裁军谈判）。
+autobiographical|以作者自己的人生经历为素材的（带自传色彩的小说）。
+sushi|醋饭配生鱼片、海苔等做成的日本寿司。
+headphone|戴在头上、罩住耳朵的耳机（降噪耳机），常用复数；塞进耳朵的是 earphones。
+sufferer|长期受某种病痛折磨的人（哮喘患者、过敏人群）。
+troupe|一起巡回演出的剧团、舞团、杂技团；比 company 更带流动演出的意味。
+veterinarian|美式：给动物看病的兽医；口语说 vet。
+oregano|地中海香草牛至，披萨、意面番茄酱里那股香味就是它。
+stewardship|代人负责任地管理、照看资源或机构（对环境的守护、管家式的经营）。
+prosthesis|装在身上代替缺失部位的假肢、假体（义腿、人工关节、义眼）。
+reunification|分裂后重新统一（两德统一），也指失散家人团聚。
+lemonade|美式指柠檬汁加水和糖的柠檬水（孩子在路边摆摊卖），英式常指柠檬味汽水。
+milieu|一个人生活所处的社会环境、圈子（他成长的知识分子圈）；比 environment 更偏社会文化。
+rooster|美式：天亮打鸣的公鸡；英式多说 cock，母鸡是 hen。
+procurement|政府、企业按程序采购物资和服务（政府采购、采购部门）；比 purchase 更正式。
+ligament|连接骨头与骨头、稳住关节的韧带（膝盖韧带撕裂）；连接肌肉与骨头的是 tendon。
+superstition|没有科学依据的迷信观念（黑猫不吉利、十三号星期五）。
