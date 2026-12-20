@@ -1,0 +1,100 @@
+gate|围墙、栅栏上能开关的大门（比 door 在室外）；机场里通往飞机的登机口；拦水的闸门；体育比赛“过门”的观众人数和门票收入。
+noise|声音，常指杂乱、让人不舒服的噪音（make a noise 吵）；信号里多余的干扰；比 sound 带贬义，sound 是中性的声音。
+typically|一般来说、通常（Typically, it takes a week）；典型地、正如所料（typically British 典型的英国作风），后者常带调侃。
+grass|地上长的草、草坪（keep off the grass 勿踏草坪）；俚语里指大麻；英式俚语里告密者也叫 grass，动词是向警方告发（grass on sb）。
+unfortunately|遗憾的是、不幸的是，用来引出坏消息，语气比 sadly 正式委婉；fortunately 的反义。
+celebrate|为好事举行活动：庆祝（celebrate a birthday）；公开赞美、颂扬（celebrated writer 著名作家）；举行宗教仪式。
+achievement|achieve 的名词：辛苦做成的成就、成绩（a great achievement）；完成、达到的过程；游戏里解锁的成就。
+useful|有用的、派得上用场的；比 helpful 更偏物和信息，helpful 更多说人乐于帮忙；come in useful 是“派上用场”。
+talent|天生的才能、天赋（a talent for music）；有才能的人是人才（young talent）；来自古代重量和货币单位“塔兰特”，经圣经寓言引申为天赋。
+taste|舌头尝到的味道；动词是尝、尝起来（taste good）；对美和格调的判断力是品味（good taste）；对某物的爱好（a taste for jazz）。
+characteristic|character（特性）的形容词：典型的、特有的（characteristic of him 是他的作风）；名词是特征、特点；比 feature 更强调本质特性。
+sentence|句子；法官“宣布的一句话”就是判决、刑罚（a life sentence 无期徒刑）；动词是判刑（sentence sb to）。
+unusual|不寻常的、少见的；与众不同、独特的（an unusual talent）；比 strange 中性，strange 带“怪”的意味。
+closely|靠得近、紧密地（closely related 密切相关）；看得近就是仔细地（look closely）；比 near 作副词更强调关系紧。
+height|高度、身高；高处、高地（afraid of heights 恐高）；事物发展到最高的时候是顶点（at the height of summer 盛夏）。
+physician|医生，美式里偏正式，尤指内科医生，与外科 surgeon 相对；比 doctor 正式。
+plenty|多得足够、绰绰有余（plenty of time），比 a lot of 更强调“足够”；富足、丰饶（a land of plenty）；口语副词“很”。
+virtually|和真的差不了多少——几乎（virtually impossible 基本不可能），比 almost 更书面；电脑里“像真的一样”就是虚拟地、线上（meet virtually）。
+addition|add 的名词：加上去的动作和东西（a new addition to the family 家里添丁）；数学的加法；in addition 是此外。
+creative|create 的形容词：有创造力的、有创意的；名词指广告、设计行业里出创意的人。
+approve|官方批准、通过（approve the plan）；approve of 是赞成、认可某人某事；比 agree 更有“上级认可”的意味。
+explanation|explain 的名词：解释、说明；为某事给出的理由；比 excuse 中性，excuse 是借口。
+campus|大学围起来的那片地方，教学楼、宿舍、草坪都在里面（live on campus 住校）；拉丁原意“田野”，英式也说 grounds。
+guilty|心里觉得做错了而内疚（feel guilty）；法律上有罪的（plead guilty 认罪）；比 ashamed 更强调对错，ashamed 强调丢脸。
+compete|com- 一起 + pete 追求：一起追求同一样东西：竞争（compete for）；参加比赛（compete in）。
+immigrant|im- 进入 + migrate 迁徙：从外国迁进来定居的移民；emigrant 是从本国移出去的人，视角相反。
+illegal|il- 不 + legal：违法的、非法的；名词口语指非法移民，带贬义，正式说 undocumented immigrant。
+hi|口语打招呼“嗨、你好”，比 hello 随便；Hi there 更亲切；别和 high 混。
+interaction|inter 相互 + action：人与人之间的互动、交流；事物之间的相互作用（drug interactions 药物相互作用）。
+personality|一个人整体的性格、个性；性格鲜明有吸引力就是个人魅力；广为人知的人是名人（TV personality 电视名人）。
+curriculum|学校开设的全部课程（the school curriculum），复数 curricula；单门课是 course；CV 是 curriculum vitae（简历）。
+passenger|乘坐交通工具的乘客、旅客（不包括司机和乘务员）；passenger seat 是副驾驶座。
+assistance|在旁边搭把手的帮助，比 help 正式，常见于服务和官方语境（Can I be of assistance? 需要帮忙吗；financial assistance 资助）。
+forever|永远；口语夸张地指很久很久（take forever 慢死了）；和进行时连用是“老是”（He's forever complaining）。
+twenty|二十；in one's twenties 是二十多岁，the twenties 指二十世纪二十年代；24/7 读作 twenty-four seven，意思是全天候。
+lab|两个缩写：一是 laboratory，实验室；另一个是 Labrador，拉布拉多犬（a black lab）。
+wrap|用纸、布包起来、裹起来；缠绕、围住（wrap around）；包装材料；卷饼；wrap up 是像包好礼物一样结束、收尾。
+criticism|指出毛病的批评（under criticism 受到指责），也可以是中性的作品评论（literary criticism 文学批评）；动词 criticize，人是 critic。
+asset|有价值、能带来好处的资产、财产；有价值的人或长处就是优势（She's an asset to the team 她是团队的宝贵财富）。
+depression|de- 下 + press 压：被压下去：心情被压低是抑郁、抑郁症；经济被压低是萧条（the Great Depression 大萧条）；地面压低是洼地；气压低是低气压。
+spiritual|spirit 的形容词：精神上的、心灵的，与物质相对；宗教的；美国黑人的宗教歌曲是灵歌。
+musical|音乐的；有音乐天赋的、悦耳的；以歌舞讲故事的戏剧是音乐剧（a Broadway musical）。
+prayer|pray 的名词：向神祈祷；祷词；心里的祈求、愿望；not have a prayer 是“毫无希望”。
+journalist|做新闻工作的人统称：记者、编辑、评论员都算；比 reporter 范围大。
+metre|英式拼法的米（美式 meter），长度单位；诗歌里的格律、节拍也叫 metre，两个意思都来自希腊“测量”。
+scholar|做学问的学者；拿到奖学金的学生（Rhodes scholar）；比 academic 更强调学识渊博。
+cheese|奶酪；拍照时说 Say cheese! 是让人咧嘴笑（像中文的“茄子”）；big cheese 是口语的“大人物”。
+observation|observe 的名词：观察、观测；观察后说出的看法、评论；观察力；医院里的留院观察（under observation）。
+payment|pay 的名词：把钱交出去这件事（make a payment 付款）；分期付的每一笔（monthly payments 月供）；比 fee 更泛，fee 是服务的收费。
+childhood|从出生到长大的整段童年时光（a happy childhood）；-hood 表示一段时期或状态，和 adulthood 成年、motherhood 母亲身份同类。
+sir|对男性的礼貌称呼“先生”，尤其服务业、学生对老师；英国受封爵士放在名字前（Sir Isaac Newton），不能只加姓。
+permit|重音在后是允许、准许，比 allow 正式；重音在前是许可证、执照（work permit 工作许可）；weather permitting 是天气允许的话。
+definition|define 的名词：给词或概念划定界限的定义；图像、声音的清晰度（high definition 高清）；by definition 是按定义就必然如此。
+cigarette|纸卷着烟丝的香烟（a pack of cigarettes 一包烟），-ette 表示“小”，即小号的雪茄 cigar；英式俚语叫 fag。
+priority|prior“在前的”的名词：排在前面先做的事（top priority 头等大事）；优先权（give priority to）。
+bread|面包；俚语里指钱、生计（breadwinner 养家糊口的人）；bread and butter 是“饭碗、主要收入来源”。
+creation|create 的名词：创造、创建；创造出来的作品；宗教里上帝创造的万物、世界。
+graduate|毕业生；动词是毕业（graduate from），美式中学毕业也用；作形容词是研究生的（graduate school）；逐步升级（graduate to）。
+request|正式、礼貌地请求（at sb's request 应某人要求）；比 ask 正式，常用于书面和服务场合。
+emotion|e- 出 + motion 动：从心里涌出来的情绪、情感；比 feeling 更强烈；激动（voice full of emotion）。
+universe|uni 一 + verse 转：转成一体的整个宇宙；某个领域的全部，像一个独立的世界（the Marvel universe 漫威宇宙）。
+deeply|深深地、非常（deeply moved 深受感动），多修饰感情；深入地；睡得沉、呼吸深。
+excellent|ex- 超出 + cel 高：高出一般的、极好的、优秀的；比 very good 更正式有力。
+prosecutor|代表国家起诉被告的检察官、公诉人；与辩护律师 defense attorney 相对。
+lucky|运气好的；带来好运的、吉利的（lucky number）；口语 Lucky you! 是“你真走运”，有时带羡慕或调侃。
+graham|全麦的，来自美国素食倡导者 Graham 的名字；graham cracker 是全麦饼干，美国甜点 s'mores 的底。
+airline|经营客货航班的航空公司（a budget airline 廉价航空）；注意 airliner 是大型客机，airway 是航线。
+factory|工厂；factory settings 是出厂设置；比 plant 更偏制造产品，plant 也指发电厂等。
+selection|select 的名词：挑选；可供挑选的东西（a wide selection 品种多）；被选出来的精选品；natural selection 是自然选择。
+primarily|首要地、主要是（primarily for students 主要面向学生），比 mainly 正式，常见于书面说明。
+roof|屋顶；嘴、车的顶部（the roof of the mouth 上颚）；hit the roof 是“暴跳如雷”，a roof over one's head 是有个住处。
+unable|不能的、无法的（be unable to do），比 can't 正式；只作表语，不放在名词前。
+expense|花掉的费用（at great expense 花了大钱）；expenses 是可报销的开支、经费；at the expense of 是以……为代价。
+initiative|一个人主动开始做事的主动性（take the initiative 采取主动）；为解决问题主动提出的新举措、倡议；主动权。
+therapy|治疗、疗法（physical therapy 物理治疗）；不加修饰常指心理治疗（in therapy 在看心理医生）；比 treatment 更偏长期疗程。
+wash|洗；水流冲刷、冲走（wash away）；wash up 英式是洗碗，美式是洗手洗脸；come out in the wash 是“终会水落石出”。
+schedule|按时间排好的日程安排、时间表（on schedule 按时）；动词是安排在某时（be scheduled for）；美式里车次时刻表。
+sad|悲伤的；令人难过的；口语里说人或事 sad 是“可悲、差劲、没劲”（That's so sad 真逊），带鄙视。
+brief|时间短的；说话写东西简短的（in brief 简言之）；动词是简要交代情况（brief sb on）；名词是任务指示、案情摘要。
+purchase|购买，比 buy 正式（make a purchase）；买到的东西；手脚抓得住的着力点（gain purchase）。
+unix|一种诞生于 1969 年贝尔实验室的多用户操作系统，Linux、macOS 都是它的后代或模仿者。
+steel|钢；动词 steel oneself 是像钢一样硬起心肠、做好心理准备；nerves of steel 是钢铁般的意志。
+shout|大声喊叫（shout at sb 冲某人吼，带怒气；shout to sb 喊话）；比 yell 稍弱；英式口语 my shout 是“这轮我请”。
+visual|和眼睛看到的东西有关（visual effects 视觉特效）；visuals 指演讲、影视里的图像画面；比 visible 不同——visible 是看得见的。
+fairly|程度中等偏上的“挺、相当”（fairly easy 还算容易），比 very 弱、比 rather 中性；也指公平公正地（treat everyone fairly）。
+violent|使用暴力的；力量猛烈的、剧烈的（violent storm）；感情强烈的（violent dislike）；比 aggressive 更出手伤人。
+suppose|心里猜想、认为（I suppose so 我想是吧），语气比 think 更不确定；be supposed to 是“应该、被认为”；suppose that 是假设。
+self|自我、自己（sense of self）；一个人本来的样子（back to his old self 恢复了老样子）；作前缀是“自己的”（self-control）。
+bike|bicycle 的口语，两个轮子靠脚蹬；也可指摩托车（motorbike）；on your bike 是英式口语“走开”。
+tea|茶；英式里的下午茶，北方方言里也指晚饭；俚语 spill the tea 是爆八卦。
+comparison|把两样东西放在一起看异同：比较（in comparison with 与……相比）；there's no comparison 是“根本没法比”，一方好得多。
+layer|一层叠在另一层上的东西（a layer of dust 一层灰）；抽象为层次、阶层；动词是分层叠放，穿衣服 layer up 是叠穿保暖。
+description|describe 的名词：用语言把样子、特点画出来的描述（beyond description 无法形容）；of every description 是“形形色色的”。
+widely|像撒网一样铺开：被很多人用、很多人知道（widely used、widely known 众所周知）；彼此相差很远（opinions vary widely 意见分歧大）。
+wedding|婚礼的仪式和庆典；比 marriage 具体——marriage 是婚姻关系本身；wedding anniversary 是结婚纪念日。
+portion|从整体分出的一部分；食物的一份（a large portion）；分到的份额；动词 portion out 是分配。
+territory|一国管辖的领土；动物守着的地盘；抽象为某个领域、范围（unfamiliar territory 陌生领域）。
+immediate|中间没有隔着东西的：时间上立即的；当前的（immediate concern）；关系最直接的（immediate family 直系亲属）。
+opponent|op- 对着：站在对面的对手、敌手；反对某事的人；比 enemy 中性，比 rival 更指一次对阵中的另一方。
+transform|trans 跨越 + form 形态：从一种形态彻底变成另一种：改造、变换（transform into）；比 change 程度大得多。
