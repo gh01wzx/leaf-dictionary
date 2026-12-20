@@ -71,7 +71,8 @@ CORE_DEFINITIONS = {word:entry['text'] for word, entry in json.loads(CORE_LEDGER
 # One-sentence gists (definitions/gist.json): the core picture of a word, how it differs
 # from its everyday synonym and how its senses grow from that core. Shown above the senses.
 GIST_LEDGER = BUNDLE / 'definitions' / 'gist.json'
-GISTS = {word:entry['text'] for word, entry in json.loads(GIST_LEDGER.read_text(encoding='utf-8')).items()} if GIST_LEDGER.exists() else {}
+# A gist of "-" means the word needs none (its sense list says it all): show nothing for it.
+GISTS = {word:entry['text'] for word, entry in json.loads(GIST_LEDGER.read_text(encoding='utf-8')).items() if entry['text'] != '-'} if GIST_LEDGER.exists() else {}
 VARIANTS_FILE = BUNDLE / 'definitions' / 'variants.json'
 SPELLING_VARIANTS = json.loads(VARIANTS_FILE.read_text(encoding='utf-8'))['variants'] if VARIANTS_FILE.exists() else {}
 DATA_DIR = DEFAULT_DATA_DIR   # Documents/tools data/Leaf unless --data-dir says otherwise

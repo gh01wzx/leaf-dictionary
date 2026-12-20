@@ -49,25 +49,21 @@ python scripts/definitions.py words --count 1000      # 按词频取下一批未
 
 释义列表下面的义项告诉你“有哪些意思”，一句话释义告诉你“这个词到底在描绘什么、什么时候用它而不用近义词”。台账是 `gist.json`（`{词: {"text", "batch"}}`），打包进 Leaf.exe，查词和复习时显示在释义列表上方，标签“一句话释义”；它和个人改写的释义并存，不进数据库，拼写题不显示。
 
-写法（`gist-check` 会检查格式）：
+**标准以 [GIST-REPAIR.md](GIST-REPAIR.md) §2 为准**（分层：常用词完整标准，低频单义词做词形拆解或隐藏，短语讲字面画面）。`gist-check` 除了格式还有质量门槛：一句话里要有足够多释义列表没有的新内容、不能大段复述释义、不能短于本层下限；完整标准的一块中位长度低于 35 字会报“漂移报警”。写成 `词|-` 表示这个词不需要一句话（只有低频层允许），App 里不显示。`!词 问题` 这样的行会收进 `inbox/core-flags.txt`，用来记释义列表本身的问题。
 
-- 一句中文，30–60 字为宜，上限 90；不能含 `|`。
-- 讲**核心画面**；和最常用的英文近义词比（“比 X 更…”“只说温度高用 hot”）；多义词讲清各义项怎样从同一个核心引申出来，词根一下能讲通时点一句；明显的语体、褒贬色彩。
-- 义项来源不同就直说“两个来源”，不硬凑。不复述释义列表，不写例句和发音。
-- 示例：`parching|热得把水分都烤干——重点在“干”：烈日、热风把土地晒裂，把人烤得口干舌燥；只说温度高用 hot。`
+各词的层级和“义项多源”标记在 `gist-tiers.json`（`gist-repair --rebuild-tiers` 重建）。
 
 流程：
 
 ```bash
-python scripts/definitions.py gist-pending --scope collection   # 生词本里还没有一句话的词
-python scripts/definitions.py gist-pending --count 3000         # 台账里按词频取下一轮 3000 个（短语排最后）
-python scripts/definitions.py gist-check definitions/gist-batches/日期-名称.txt
-python scripts/definitions.py gist-apply definitions/gist-batches/日期-名称.txt
+python scripts/definitions.py gist-repair --tier B            # 本层没达标的词，按词频写成 inbox/gist-repair/B-NNN.txt（每块 100）
+python scripts/definitions.py gist-check definitions/gist-batches/repair-B-001.txt
+python scripts/definitions.py gist-apply definitions/gist-batches/repair-B-001.txt
+python scripts/definitions.py gist-check --calibrate          # 按轮次统计门槛通过率
+python scripts/definitions.py gist-pending --scope collection # 生词本里新加、还没有一句话的词
 ```
 
-`gist-pending` 把词写成 `inbox/gist/*.txt`（每块 300 个，`--chunk` 可改），每行 `词|现在的释义列表`，开头附规则。写好的句子存到 `gist-batches/日期-名称.txt`（每行 `词|句子`），`gist-check` 通过后 `gist-apply`，提交 `gist.json`、批次文件和 `LOG.md`，重新打包生效。词库里查不到的英文片段（多是词根）会出“提示”，核对即可，不算错误。
-
-分轮计划：第 1 轮是生词本的 914 个词（`2026-12-19-collection`）；之后每轮 3000 个，用 `gist-pending --count 3000` 按词频依次覆盖 `core.json` 里的全部词。以后新收的生词用 `--scope collection` 补上。
+**读块文件要连文件头一起读**：文件头就是本层的标准卡和好坏示例。写好后 `gist-check` 通过再 `gist-apply`，提交 `gist.json`、批次文件和 `LOG.md`，重新打包生效。词库里查不到的英文片段（多是词根）会出“提示”，核对即可。
 
 ## 释义写法（必须遵守，`check` 会检查）
 

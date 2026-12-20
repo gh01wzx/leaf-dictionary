@@ -12,6 +12,8 @@ format described in definitions/README.md; this tool checks and applies them.
     python scripts/definitions.py convert definitions/base-forms.json   # replace them in the collection
     python scripts/definitions.py words --count 1000       # common dictionary words not curated yet -> inbox chunks
     python scripts/definitions.py audit FILE               # 【常用】 lines that match no dictionary sense
+    python scripts/definitions.py gist-repair --tier B     # gists below their tier's standard -> inbox/gist-repair chunks
+    python scripts/definitions.py gist-check FILE          # format, quality gates, stats, drift alarm (--calibrate: per round)
 
 All commands that read the collection accept --data-dir (default: Documents/tools data/Leaf).
 """
@@ -391,15 +393,7 @@ def cmd_convert(args):
 GIST = DEFS / 'gist.json'
 GIST_INBOX = INBOX / 'gist'
 GIST_MAX = 90
-GIST_HEADER = """# 一句话释义：在每个“词|”后面写一句中文（30–60 字为宜，上限 90），让人真正理解、会用这个词。
-# 要讲清：核心画面（这个词到底在描绘什么）；和最常用的英文近义词的区别（比 X 更…／只说…用 X）；
-# 多义词各义项怎样从同一个核心引申出来（词根能一下讲通时点一句）；明显的语体和感情色彩（书面、贬义…）。
-# 各义项来源不同就直说是两个来源，不硬凑。不复述释义列表，不写例句和发音。拿不准写 ?。
-# “|”后面是现在的释义列表，只作参考。示例：
-# parching|热得把水分都烤干——重点在“干”：烈日、热风把土地晒裂，把人烤得口干舌燥；只说温度高用 hot。
-# oblige|词根意思是“捆住”：被法律、规矩或情理捆住，就是不得不（be obliged to）；你帮了别人，对方就欠你人情，所以也指帮忙、成全；I'm obliged 即“承您的情”。
-# peer|名词和动词来源不同：名词核心是“同一层级的人”——同龄人、同行，英国贵族原指彼此平级的上议院成员；动词是眯着眼、探着头费力地看，比 look 更吃力。
-"""
+# The writing standard for each tier lives in TIER_CARDS below (full text: definitions/GIST-REPAIR.md §2).
 
 
 def load_gists():
@@ -421,17 +415,20 @@ def cmd_gist_pending(args):
     name = args.name or f'{args.scope}-{datetime.now():%Y-%m-%d}'
     for part, start in enumerate(range(0, len(todo), args.chunk), 1):
         chunk = todo[start:start + args.chunk]
-        lines = [GIST_HEADER] + [f"{w}|{' ｜ '.join(l.replace(MARK, '') for l in ledger[w]['text'].splitlines())}" for w in chunk]
+        lines = [tier_card('A' if args.scope == 'collection' else 'B')] + [f"{w}|{' ｜ '.join(l.replace(MARK, '') for l in ledger[w]['text'].splitlines())}" for w in chunk]
         (GIST_INBOX / f'{name}-{part:02d}.txt').write_text('\n'.join(lines) + '\n', encoding='utf-8', newline='\n')
     print(f'{len(todo)} 个词待写一句话释义，已写入 {GIST_INBOX}（每块 {args.chunk} 个）。')
 
 
 def parse_gists(path):
-    """word|sentence   (blank lines and lines starting with # are ignored)"""
-    ledger, entries, problems = load_ledger(), {}, []
+    """word|sentence or word|-   (blank lines and # lines are ignored; "!word note" flags the sense list)"""
+    ledger, tiers, entries, problems, warnings, flags = load_ledger(), load_tiers(), {}, [], [], []
     for number, raw in enumerate(Path(path).read_text(encoding='utf-8').splitlines(), 1):
         line = raw.strip()
         if not line or line.startswith('#'):
+            continue
+        if line.startswith('!'):
+            flags.append(line[1:].strip())
             continue
         word, _, text = line.partition('|')
         word, text = word.strip(), text.strip()
@@ -441,11 +438,18 @@ def parse_gists(path):
             problems.append(f'{word}：重复出现')
         elif word not in ledger:
             problems.append(f'{word}：不在核心释义台账里')
-        elif len(text) > GIST_MAX or not re.search(r'[\u4e00-\u9fff]', text) or '|' in text:
+        elif text != HIDE and (len(text) > GIST_MAX or not re.search(r'[\u4e00-\u9fff]', text) or '|' in text):
             problems.append(f'{word}：应是一句中文，最多 {GIST_MAX} 字（现在 {len(text)} 字）')
         else:
             entries[word] = text
-    return entries, problems
+            info = tiers.get(word, {})
+            for problem in gist_problems(word, text, ledger[word]['text'], tier_of(word, tiers), info.get('multi')):
+                (warnings if problem.startswith('提示') else problems).append(f'{word}：{problem}')
+    if flags:
+        REPAIR_INBOX.mkdir(parents=True, exist_ok=True)
+        with (INBOX / 'core-flags.txt').open('a', encoding='utf-8', newline='\n') as handle:
+            handle.write(''.join(f'{flag}\t（{Path(path).name}）\n' for flag in flags))
+    return entries, problems, warnings
 
 
 def unknown_english(text, word):
@@ -461,33 +465,263 @@ def unknown_english(text, word):
 
 
 def cmd_gist_check(args):
-    entries, problems = parse_gists(args.file)
+    if args.calibrate:
+        return gist_calibrate()
+    entries, problems, warnings = parse_gists(args.file)
     for word, text in entries.items():
-        unknown = unknown_english(text, word)
+        unknown = unknown_english(text, word) if text != HIDE else []
         if unknown:
             print(f'提示 {word}：词库里没有 {unknown}，请核对')
-    print('\n'.join(problems) if problems else f'格式正确：{len(entries)} 条。')
+    print('\n'.join(warnings))
+    problems += gist_stats(entries)
+    print('\n'.join(problems) if problems else f'通过：{len(entries)} 条。')
     if problems:
         raise SystemExit(1)
 
 
+def gist_stats(entries):
+    """Numbers for the report, five random lines to read against the rubric, and the drift alarm."""
+    import random, statistics
+    if not entries:
+        return []
+    tiers = load_tiers()
+    written = [t for t in entries.values() if t != HIDE]
+    hidden = len(entries) - len(written)
+    median = statistics.median(len(t) for t in written) if written else 0
+    print(f'统计：{len(entries)} 条，中位 {median:.0f} 字，隐藏 {hidden} 条（{hidden * 100 // len(entries)}%）')
+    for word in random.sample(sorted(entries), min(5, len(entries))):
+        print(f'  抽样 {word}|{entries[word]}')
+    found = []
+    full = [w for w in entries if tier_of(w, tiers) in FULL_TIERS]
+    if len(full) >= 20:
+        lengths = [len(entries[w]) for w in full if entries[w] != HIDE]
+        if lengths and statistics.median(lengths) < DRIFT_MEDIAN:
+            found.append(f'漂移报警：完整标准的词中位只有 {statistics.median(lengths):.0f} 字（基线 45，下限 {DRIFT_MEDIAN}）。重读 GIST-REPAIR.md §2 再写。')
+        if sum(entries[w] == HIDE for w in full if tier_of(w, tiers) == 'B') > 0.05 * len(full):
+            found.append('B 层隐藏超过 5%')
+    return found
+
+
 def cmd_gist_apply(args):
-    entries, problems = parse_gists(args.file)
+    entries, problems, _ = parse_gists(args.file)
     if problems:
         print('\n'.join(problems))
-        raise SystemExit('格式有问题，没有应用。')
+        raise SystemExit('没有通过检查，没有应用。')
     batch = args.batch or Path(args.file).stem
     gists = load_gists()
     replaced = sum(word in gists for word in entries)
     gists.update({word:{'text':text, 'batch':batch} for word, text in entries.items()})
+    save_gists(gists)
+    log(f'- {datetime.now():%Y-%m-%d} 一句话 `{batch}`：{len(entries)} 条（替换 {replaced}）')
+    print(f'一句话释义更新 {len(entries)} 条（替换 {replaced}），共 {len(gists)} 条。重启或重新打包后生效。')
+
+
+# ------------------------------------------------------------------ gist quality gates (definitions/GIST-REPAIR.md)
+# A gist must tell the reader something the sense list does not: its core picture, the
+# difference from the everyday synonym, how the senses grow from one core. These gates
+# measure that with Chinese character pairs (bigrams): how many of the gist's pairs are
+# new compared with the sense list, and what share of them merely repeat it. They were
+# calibrated on the first rounds of gists (round 1: 98% pass; round 4 onwards: about 0%).
+
+TIERS_FILE = DEFS / 'gist-tiers.json'
+REPAIR_INBOX = INBOX / 'gist-repair'
+HIDE = '-'   # a gist of "-" means: this word needs none, show nothing
+HAN = re.compile(r'[\u4e00-\u9fff]')
+TIER_RULES = {   # minimum length, minimum new bigrams, maximum repeated share, may hide with "-"
+    'A': (25, 10, 0.6, False), 'B': (25, 10, 0.6, False), 'C': (18, 6, 0.6, True),
+    'D': (22, 10, 0.6, True), 'E': (15, 5, 0.7, True), 'P1': (15, 5, 0.7, True), 'P2': (15, 5, 0.7, True),
+}
+FULL_TIERS = ('A', 'B', 'D')
+DRIFT_MEDIAN = 35          # median length below this in a full-standard chunk means the style is drifting
+MULTI_SOURCE = re.compile(r'来源|两个|几个|两种|三个|不同的词|各自')
+
+
+def bigrams(text):
+    plain = ''.join(HAN.findall(re.sub(r'（[^）]*）|\([^)]*\)', '', text)))
+    return {plain[i:i + 2] for i in range(len(plain) - 1)}
+
+
+def gist_measure(text, senses):
+    mine, theirs = bigrams(text), bigrams(senses.replace(MARK, ''))
+    return len(mine - theirs), (len(mine & theirs) / len(mine) if mine else 1.0)
+
+
+def load_tiers():
+    return json.loads(TIERS_FILE.read_text(encoding='utf-8')) if TIERS_FILE.exists() else {}
+
+
+def tier_of(word, tiers):
+    return tiers.get(word, {}).get('tier') or ('P1' if ' ' in word else 'B')
+
+
+def gist_problems(word, text, senses, tier, multi=False):
+    """Why this gist falls short of its tier's standard (empty list = it passes)."""
+    shortest, fresh, repeated, may_hide = TIER_RULES[tier]
+    if text == HIDE:
+        return [] if may_hide else [f'{tier} 层的词不能隐藏，要按完整标准写']
+    found = []
+    new, share = gist_measure(text, senses)
+    if len(text) < shortest:
+        found.append(f'太短（{len(text)} 字，{tier} 层至少 {shortest}）')
+    if new < fresh:
+        found.append(f'新内容太少（{new} 组新字，至少 {fresh}）——别复述释义列表')
+    if share > repeated:
+        found.append(f'和释义列表重合 {share:.0%}（最多 {repeated:.0%}）')
+    if multi and tier in FULL_TIERS and not MULTI_SOURCE.search(text):
+        found.append('提示：这个词的义项来源不止一个，要说明是几个来源')
+    return found
+
+
+def build_tiers():
+    """Tier and multi-etymology flag for every ledger word -> definitions/gist-tiers.json."""
+    import csv, sqlite3, zlib
+    ledger, gists, old = load_ledger(), load_gists(), load_tiers()
+    collected = {w for w, e in gists.items() if 'collection' in e['batch']} | {w for w, e in old.items() if e.get('tier') == 'A'}
+    tagged = set()
+    with (ROOT / 'data' / 'ecdict.csv').open(encoding='utf-8') as handle:
+        for row in csv.DictReader(handle):
+            if row['tag'].strip() or row['collins'] not in ('', '0') or row['oxford'] == '1':
+                tagged.add(row['word'].lower())
+    learner = sqlite3.connect(app.data_file('learner.sqlite3'))
+    in_learner, multi = set(), set()
+    for word, blob in learner.execute('SELECT word, document FROM entries'):
+        if word in ledger:
+            in_learner.add(word)
+            senses = json.loads(zlib.decompress(blob))['senses']
+            if len({s['etymology'] for s in senses if s.get('priority') in ('core', 'common') and s.get('etymology')}) > 1:
+                multi.add(word)
+    learner.close()
+    tiers = {}
+    for word, entry in ledger.items():
+        rank, senses = app.frequency_rank(word), len(entry['text'].splitlines())
+        if word in collected:
+            tier = 'A'
+        elif ' ' in word:
+            tier = 'P1' if word in in_learner or word in tagged else 'P2'
+        elif word in tagged or rank <= 15000:
+            tier = 'B' if senses > 1 or rank <= 8000 else 'C'
+        else:
+            tier = 'D' if senses > 1 else 'E'
+        tiers[word] = {'tier': tier, 'rank': rank} | ({'multi': 1} if word in multi else {})
+    TIERS_FILE.write_text(json.dumps(dict(sorted(tiers.items())), ensure_ascii=False, separators=(',', ':')).replace('},"', '},\n"') + '\n',
+                          encoding='utf-8', newline='\n')
+    return tiers
+
+
+TIER_CARDS = {
+'full': """# 一句话释义（{tier} 层，完整标准）。标准全文：definitions/GIST-REPAIR.md §2。每行写成“词|一句话”，25–70 字（上限 90）。
+# 四项至少做到两项：①核心画面（这个词到底在描绘什么）②和最常用近义词的区别（比 X 更…／只说…用 X）
+# ③多义词各义项怎样从同一个核心引申出来；带 ⚑多源 的必须说明是几个来源，不硬凑 ④明显的语体、感情色彩。
+# 不复述释义列表（门槛会拦）；词源没把握就写用法画面，不编词源、不编比喻；不写例句和发音。
+# 发现释义列表缺常用义或有错：另起一行“!词 问题”。
+# 好例 parching|热得把水分都烤干——重点在“干”：烈日、热风把土地晒裂，把人烤得口干舌燥；只说温度高用 hot。
+# 好例 oblige|词根意思是“捆住”：被法律、规矩或情理捆住，就是不得不（be obliged to）；你帮了别人，对方就欠你人情，所以也指帮忙、成全。
+# 坏例 befriend|与……交朋友。 →应写：主动去和人交朋友，尤其是向孤单、落难、陌生的人伸出手；比 make friends with 更有“我先示好”的意味。
+# 坏例 bunt|短打触击。 →应写：棒球里不挥大棒，只把球棒横着轻轻一碰，让球滚不远——掩护跑垒的牺牲打；也指用头、角轻顶。
+""",
+'C': """# 一句话释义（C 层，常用单义词，简版）。标准全文：definitions/GIST-REPAIR.md §2。每行“词|一句话”，18–50 字。
+# 至少做到一项：和最常用近义词的区别（比 X 更…／只说…用 X）、核心画面、易混词（X 是…）。不复述释义列表。
+# 常用词原则上不写 -。词源没把握不写。发现释义有错：另起一行“!词 问题”。
+# 好例 tryst|恋人之间秘密的幽会；比 date 更有偷偷摸摸、浪漫的味道。
+# 好例 grove|一小片树林，常指整齐种植的果树林（an olive grove）；比 forest 小得多。
+# 坏例 befriend|与……交朋友。（复述，门槛会拦）
+""",
+'E': """# 一句话释义（E 层，低频单义词）。标准全文：definitions/GIST-REPAIR.md §2。每行“词|一句话”，15–45 字，或“词|-”表示不需要。
+# 词根词缀能把意思讲通就做词形拆解；有鲜明画面就写画面；有常用近义词可比就比。都没有、写了只能复述释义的，写 -。
+# 拆解必须准确，没把握就写 -。发现释义有错：另起一行“!词 问题”。
+# 好例 endocrinologist|endo- 内 + crine 分泌 + -logist 专家：看激素、甲状腺、糖尿病这类“体内分泌”问题的医生。
+# 好例 appendectomy|appendix 阑尾 + -ectomy 切除：割阑尾的手术。
+# 坏例 bunt|短打触击。（复述，应写 - 或讲清画面）
+""",
+'P': """# 一句话释义（短语）。标准全文：definitions/GIST-REPAIR.md §2。每行“词|一句话”，15–50 字，或“词|-”表示不需要。
+# 习语：先讲字面画面，再讲怎么引申成现在的意思；短语动词：讲小品词带来的方向感（up 完成、off 离开…）或和单个动词的区别。
+# 字面就能看懂、写了只能复述释义的（a band of, a bit of），写 -。不复述释义列表。发现释义有错：另起一行“!词 问题”。
+# 好例 a blessing in disguise|字面是“乔装打扮的福气”：一开始看着是倒霉事，后来才发现反倒是好事。
+# 好例 pull through|像被一把拉过难关：重病、危机中挺过来；比 recover 更强调熬过最危险的时刻。
+# 坏例 a band of|一群。（应写 -）
+""",
+}
+
+
+def tier_card(tier):
+    return TIER_CARDS['full'].format(tier=tier) if tier in FULL_TIERS else TIER_CARDS['P' if tier.startswith('P') else tier]
+
+
+def needs_repair(word, gists, ledger, tiers):
+    entry = gists.get(word)
+    if not entry:
+        return True
+    if entry['text'] == HIDE:
+        return entry['batch'].startswith('cleanup')   # hidden by the script, not judged by a writer yet
+    info = tiers.get(word, {})
+    return bool([p for p in gist_problems(word, entry['text'], ledger[word]['text'], tier_of(word, tiers), info.get('multi')) if not p.startswith('提示')])
+
+
+def cmd_gist_repair(args):
+    """Chunk files of words whose gist misses its tier's standard, most frequent first."""
+    ledger, gists = load_ledger(), load_gists()
+    tiers = build_tiers() if args.rebuild_tiers or not TIERS_FILE.exists() else load_tiers()
+    if args.cleanup:
+        return gist_cleanup(ledger, gists, tiers)
+    wanted = [t for t in args.tier.split(',')]
+    todo = sorted((w for w in ledger if tier_of(w, tiers) in wanted and needs_repair(w, gists, ledger, tiers)),
+                  key=lambda w: (tiers.get(w, {}).get('rank', 10 ** 7), w))
+    total = len(todo)
+    todo = todo[:args.count or None]
+    REPAIR_INBOX.mkdir(parents=True, exist_ok=True)
+    for old in REPAIR_INBOX.glob(f'{args.tier.replace(",", "+")}-*.txt'):
+        old.unlink()
+    start = len(list((DEFS / 'gist-batches').glob(f'repair-{args.tier.replace(",", "+")}-*.txt'))) + 1
+    for part, first in enumerate(range(0, len(todo), args.chunk), start):
+        chunk = todo[first:first + args.chunk]
+        lines = [tier_card(tier_of(chunk[0], tiers))]
+        for w in chunk:
+            senses = ' ｜ '.join(l.replace(MARK, '') for l in ledger[w]['text'].splitlines())
+            senses = senses if len(senses) <= 80 else senses[:79] + '…'
+            lines.append(f"{w}|{senses}" + ('|⚑多源' if tiers.get(w, {}).get('multi') else ''))
+        (REPAIR_INBOX / f'{args.tier.replace(",", "+")}-{part:03d}.txt').write_text('\n'.join(lines) + '\n', encoding='utf-8', newline='\n')
+    print(f'{args.tier} 层待修 {total} 条；写出 {len(todo)} 条到 {REPAIR_INBOX}（每块 {args.chunk}，编号从 {start:03d} 起）。')
+    print('读块文件时连文件头一起读；写到 definitions/gist-batches/repair-<层>-<编号>.txt，再 gist-check、gist-apply。')
+
+
+def gist_cleanup(ledger, gists, tiers):
+    """Hide gists in tiers E and P2 that only repeat the sense list (no AI involved)."""
+    batch = f'cleanup-{datetime.now():%Y-%m-%d}'
+    hidden = 0
+    for word, entry in gists.items():
+        if tier_of(word, tiers) in ('E', 'P2') and entry['text'] != HIDE and word in ledger:
+            new, share = gist_measure(entry['text'], ledger[word]['text'])
+            if share >= 0.8 and new < 4:
+                gists[word] = {'text': HIDE, 'batch': batch}
+                hidden += 1
+    save_gists(gists)
+    log(f'- {datetime.now():%Y-%m-%d} 一句话清理 `{batch}`：E 层和 P2 层只复述释义的 {hidden} 条改为隐藏')
+    print(f'隐藏了 {hidden} 条只复述释义的一句话释义（E 层、P2 层）。')
+
+
+def save_gists(gists):
     temporary = GIST.with_suffix('.json.tmp')
     try:
         temporary.write_text(json.dumps(dict(sorted(gists.items())), ensure_ascii=False, indent=1) + '\n', encoding='utf-8', newline='\n')
         temporary.replace(GIST)
     finally:
         temporary.unlink(missing_ok=True)
-    log(f'- {datetime.now():%Y-%m-%d} 一句话 `{batch}`：{len(entries)} 条（替换 {replaced}）')
-    print(f'一句话释义更新 {len(entries)} 条（替换 {replaced}），共 {len(gists)} 条。重启或重新打包后生效。')
+
+
+def gist_calibrate():
+    ledger, gists, tiers = load_ledger(), load_gists(), load_tiers()
+    from collections import defaultdict
+    rounds = defaultdict(lambda: [0, 0])
+    for word, entry in gists.items():
+        if ' ' in word or entry['text'] == HIDE or word not in ledger:
+            continue
+        m = re.search(r'round-(\d+)', entry['batch'])
+        key = 'r1' if 'collection' in entry['batch'] else (f"r{min(int(m[1]), 9)}" if m else entry['batch'].rsplit('-', 1)[0])
+        ok = not [p for p in gist_problems(word, entry['text'], ledger[word]['text'], tier_of(word, tiers)) if not p.startswith('提示')]
+        rounds[key][0] += ok
+        rounds[key][1] += 1
+    for key, (ok, total) in sorted(rounds.items()):
+        print(f'{key}: {ok}/{total} 通过（{ok * 100 // total}%）')
 
 
 def main(argv=None):
@@ -510,12 +744,14 @@ def main(argv=None):
     p = sub.add_parser('audit'); p.add_argument('file')
     p = sub.add_parser('gist-pending'); p.add_argument('--scope', choices=('collection', 'ledger'), default='ledger')
     p.add_argument('--count', type=int, default=3000); p.add_argument('--chunk', type=int, default=300); p.add_argument('--name'); p.add_argument('--data-dir')
-    p = sub.add_parser('gist-check'); p.add_argument('file')
+    p = sub.add_parser('gist-check'); p.add_argument('file', nargs='?'); p.add_argument('--calibrate', action='store_true')
+    p = sub.add_parser('gist-repair'); p.add_argument('--tier', default='B'); p.add_argument('--count', type=int, default=0)
+    p.add_argument('--chunk', type=int, default=100); p.add_argument('--rebuild-tiers', action='store_true'); p.add_argument('--cleanup', action='store_true')
     p = sub.add_parser('gist-apply'); p.add_argument('file'); p.add_argument('--batch')
     args = parser.parse_args(argv)
     {'status':cmd_status, 'pending':cmd_pending, 'check':cmd_check, 'apply':cmd_apply,
      'forms':cmd_forms, 'convert':cmd_convert, 'words':cmd_words, 'audit':cmd_audit,
-     'gist-pending':cmd_gist_pending, 'gist-check':cmd_gist_check, 'gist-apply':cmd_gist_apply}[args.command](args)
+     'gist-pending':cmd_gist_pending, 'gist-check':cmd_gist_check, 'gist-apply':cmd_gist_apply, 'gist-repair':cmd_gist_repair}[args.command](args)
 
 
 if __name__ == '__main__':
