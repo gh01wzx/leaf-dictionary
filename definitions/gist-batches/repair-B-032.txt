@@ -1,0 +1,100 @@
+parameter|para 旁 + meter 量：数学、程序里可调的参数；复数比喻划定的框框（within the parameters of the budget 在预算框架内）。
+champagne|法国香槟地区产的起泡葡萄酒，庆祝时开瓶；只有产自那里的才能叫 champagne，其他的叫 sparkling wine；香槟色是淡金色。
+optimism|optimum（最好）的名词：凡事往好处想的乐观（cautious optimism 谨慎乐观），与 pessimism 相对，人是 optimist。
+skinny|瘦得皮包骨的（a skinny kid），比 slim、thin 更带贬义；紧身的（skinny jeans）；低脂的（skinny latte）；口语里内幕。
+regression|regress 的名词：往回退、退化（regression to childhood 退回孩子般的状态）；统计学的回归分析（linear regression 线性回归）。
+posture|身体站、坐的姿势体态（good posture 姿势端正）；对某事的态度、立场（defensive posture 防守姿态）；动词装腔作势、故作姿态。
+demon|恶魔、魔鬼，比 devil 更泛指邪灵；比喻心里纠缠不去的心魔（fight one's demons）；某方面拼劲十足的狂人（a demon at tennis 网球狂人）。
+systematic|system 的形容词：按一套方法、有步骤的（a systematic approach 系统的方法）；成体系、有组织的（systematic abuse 有系统的虐待）。
+inclusion|include 的名词：被纳入、算进去（入选球队）；对残障、少数群体的包容接纳（diversity and inclusion 多元与包容）。
+viking|8 至 11 世纪从北欧乘长船出海劫掠、贸易、殖民的维京人，常被称为北欧海盗。
+reassure|re 再 + assure 担保：再三保证，让担心的人放下心来（医生安慰她说问题不大），比 comfort 更针对具体的担忧。
+pope|天主教的最高领袖教皇、教宗，住在梵蒂冈（Pope Francis 教宗方济各）；Is the Pope Catholic? 是“这还用问”。
+rehearsal|rehearse 的名词：正式演出前的排练（dress rehearsal 带妆彩排，最后一次全真预演）；比喻事前的演练、预演。
+correspond|cor 一起 + respond：两样东西对得上、相符；相当于、对应（correspond to）；书信往来，名词 correspondence。
+discard|dis 去掉 + card 牌：原指打牌时扔掉不要的牌：丢弃、抛弃不要的东西（discard old clothes）；名词弃牌、被丢掉的东西。
+revival|revive 的名词：经济、传统的复兴复苏（economic revival）；过时风格重新流行、老剧重新上演；人苏醒过来。
+tub|洗澡的浴缸（bathtub，美式常用）；圆形的桶、盆；装冰淇淋、黄油的塑料小盒（a tub of ice cream）。
+restraint|restrain 的名词：管住自己、不冲动的克制（show restraint 保持克制）；限制措施（wage restraint 工资限制）；约束带、安全带。
+sunni|伊斯兰教两大教派中人数最多的逊尼派及其信徒，另一大派是 Shia（什叶派）。
+prospective|prospect（前景）的形容词：眼下还不是、但很快可能成为的（prospective buyers 看房的买家，prospective students 报考的学生）。
+theirs|他们的那个（东西），后面不接名词（The house is theirs 房子是他们的）；a friend of theirs 是他们的一个朋友。
+murderer|murder 的人：故意杀人的凶手、杀人犯（a convicted murderer 已定罪的杀人犯），比 killer 更强调蓄意。
+tin|金属锡（tin can 锡罐）；英式里的罐头、铁皮盒（a tin of beans，美式说 can）；烤蛋糕的烤盘（cake tin）。
+abundance|abundant 的名词：多得用不完的丰富、充裕（in abundance 大量地，an abundance of food 食物充足），比 plenty 正式。
+duration|dur 持续：一件事从开始到结束持续的时间（for the duration of the war 战争期间），比 length 正式。
+lime|绿色、比柠檬小而酸的青柠（lime juice 青柠汁）；建筑、农业用的石灰；椴树；三个来源各不相关；形容词青柠绿的。
+attendant|在旁边照看、伺候的工作人员（flight attendant 空乘，parking attendant 看车场的人）；形容词随之而来的（attendant risks）。
+fulfill|ful 满 + fill 填：把承诺、梦想填满、实现（兑现承诺）；满足条件；让人有成就感（a fulfilling job）；英式拼 fulfil。
+ethnicity|ethnic 的名词：按血统、文化、语言划分的族裔身份（people of different ethnicities 不同族裔的人），比 race 更强调文化。
+successor|succeed（接替）的人：接替职位的继任者、接班人（successor to the throne 王位继承人）；后继产品；反义 predecessor。
+assassination|assassinate 的名词：出于政治目的对名人的暗杀（the assassination of Kennedy 肯尼迪遇刺），比 murder 专指刺杀要人。
+geographic|geography 的形容词：跟山川、气候、位置分布有关的（geographic location 地理位置，National Geographic《国家地理》杂志）。
+strawberry|红色多汁、表面有籽的草莓；形容词草莓味的（strawberry jam 草莓酱）；strawberry blonde 是红金色头发。
+atomic|atom 的形容词：微观粒子层面的（atomic structure 原子结构）；跟核裂变武器有关的（atomic bomb 投在广岛的那种），现代多说 nuclear。
+holder|hold 的人或物：拿着、占着某样东西的人（passport holder 护照持有人，record holder 纪录保持者）；托架、夹子（cup holder 车上的杯架）。
+portable|port 拿 + able：小巧轻便、能拎着到处走的（portable charger 充电宝，portable speaker 便携音箱）。
+clarity|clear 的名词：清楚明白、一目了然（clarity of expression 表达清晰）；思维清醒明确（moment of clarity 清醒的一刻）；画面、声音的清晰度。
+environmentalist|environment 的人：关心并参与保护环境的环保人士，比 green 正式。
+verse|诗歌、韵文（written in verse 用韵文写的）；歌曲的主歌段落（verse 唱完接 chorus 副歌）；《圣经》的节（chapter and verse 出处详细）。
+moisture|moist 的名词：渗在空气、土壤、皮肤里的少量水分、湿气（absorb moisture 吸湿），moisturizer 是保湿霜。
+trophy|比赛赢得的奖杯（win the trophy 夺冠）；打猎、战争得来的战利品、纪念品；trophy wife 是有钱男人用来炫耀的年轻美貌妻子。
+parenting|parent 的动名词：当爹妈、把孩子拉扯大这件事（parenting skills 育儿技巧，helicopter parenting 像直升机一样时刻盯着孩子的教育方式）。
+ironic|irony 的形容词：结果跟预期正好相反、带讽刺意味的（消防站自己着火真讽刺）；说反话的、冷嘲的。
+contradiction|contradict 的名词：说法、事实之间互相矛盾（a contradiction in terms 自相矛盾的说法）；当面反驳、否认。
+descent|descend 的名词：往下走（飞机开始下降）；往上追溯的血统、家世（of Chinese descent 华裔）；状况变坏的下坡路。
+startle|突然吓人一跳（The noise startled me 那声音吓了我一跳），比 frighten 更短暂、只是一惊。
+widen|wide 的动词：把路、河拓宽（widen the road）；范围、差距扩大（the gap between rich and poor widened 贫富差距拉大）。
+gorgeous|美得让人惊叹的（a gorgeous dress 华丽的裙子），比 beautiful 更夸张、口语；天气、食物好极了的（gorgeous weather）。
+tease|开玩笑地取笑、逗人（Stop teasing your sister）；挑逗、撩拨；tease out 是一点点梳理、套出信息；节目、产品的预告吊胃口（teaser 预告片）。
+waiter|wait（侍候）的人：餐厅里点菜上菜的男服务员（女的是 waitress，中性说 server）。
+gospel|good + spell（消息）：基督教的福音、福音书；美国黑人教会的福音音乐；比喻绝对可信的真理（take sth as gospel 深信不疑）。
+separately|拆开来一个一个地、不放在一起（pay separately AA 制各付各的，wash separately 分开洗），与 together 相对。
+vow|郑重地发誓、立下决心（vow revenge 发誓报仇），比 promise 更庄重、像对神起誓；名词誓言（wedding vows 新郎新娘交换的誓词）。
+semester|美式里一学年分成两半的学期（spring semester 春季学期）；分三段的叫 term / trimester。
+precision|precise 的名词：分毫不差、连小数点后几位都对得上；做工精密的（precision instruments 精密仪器，如钟表、手术机器人）。
+downstairs|down + stairs：顺着楼梯往下、在下面一层（go downstairs 下楼，the neighbours downstairs 楼下邻居）；反义 upstairs。
+jam|果酱；堵塞（traffic jam 堵车）；硬塞进去、卡住（打印机卡纸）；陷入困境；乐手即兴合奏（jam session）。
+hometown|home + town：出生、从小长大的那座城镇（return to one's hometown 回老家），未必是现在住的地方。
+tumble|翻滚着跌倒、滚落（tumble down the stairs 从楼梯上滚下来）；股价、价格暴跌；翻跟头（tumble dryer 滚筒烘干机）。
+financially|只从钱、收支这个角度看，不谈感情和别的：自己挣钱养活自己是 financially independent，手头拮据是 financially struggling。
+statistically|不看个案、拿成千上万的样本来算（statistically significant 显著，即不太像巧合；按概率讲坐飞机比开车安全）。
+backup|备份文件（make a backup 备份）；后援、增援（call for backup 呼叫支援）；备用的（backup plan 备用方案）；车流、积压的堵塞。
+detector|detect 的东西：自动发现、发出警报的探测仪（smoke detector 烟雾报警器，lie detector 测谎仪）。
+psychiatric|psychiatry 的形容词：跟精神疾病诊治有关的（psychiatric hospital 精神病院，psychiatric ward 精神科病房）。
+grid|横竖交叉的网格、方格（grid paper 方格纸，street grid 棋盘式街道）；电网（off the grid 不接公共电网、与世隔绝）；赛车起跑格。
+eighteen|十八；许多国家的法定成年年龄（over eighteen 才能投票、喝酒）；英式电影分级 18 是限制级。
+rotate|rot 轮子：绕着中心轴转圈（The Earth rotates 地球自转）；排好顺序轮着来（rotate shifts 轮班），名词 rotation。
+recount|re + count：把经历一五一十地讲出来（recount one's adventures）；选票重新计算（demand a recount 要求重新计票）；两义同形不同来源。
+spotlight|spot + light：舞台上打在一个人身上的聚光灯；比喻公众注意的焦点（in the spotlight 成为焦点）；动词使突出。
+settler|settle 的人：到新地方开荒定居的移民、殖民者（early American settlers 早期美洲移民）。
+polite|对人有礼貌、客气的，比 courteous 口语；有时只是客套（polite applause 礼节性鼓掌）；上流社会的（polite society）。
+magnificent|magni 大 + fic 做：气势宏大、壮丽的（a magnificent palace 宏伟的宫殿），比 grand 更带赞叹；表现出色的。
+scrape|用硬东西刮、擦（scrape mud off boots 刮掉靴子上的泥）；擦伤皮肤；刮擦声；scrape through 是勉强通过，scrape by 是勉强度日。
+contrary|相反的（contrary to expectations 出乎意料）；on the contrary 是“恰恰相反”，用来否定对方说法；人爱唱反调、故意作对的。
+superintendent|super 在上 + intend 照管：主管、负责人；英式的警司、美式的警察局长；美式公寓楼的管理员（super）。
+optical|optic 的形容词：跟光线和眼睛看东西有关的（optical fibre 光纤，optical illusion 让人看走眼的视错觉图）。
+fourteen|十四；英式常用的 fortnight（两个星期、半个月）就来自 fourteen nights 的缩合。
+ambulance|拉警报送病人去医院的救护车（call an ambulance 叫救护车）；ambulance chaser 是专找事故受害者揽官司的律师。
+prey|被捕食的猎物（birds of prey 猛禽）；prey on 是捕食、欺负坑害弱者；fall prey to 是成为……的牺牲品。
+audit|会计师对账目的审计查账（tax audit 税务稽查）；对质量、安全的全面检查；美式里不拿学分去旁听课程。
+peculiar|奇怪、不对劲的（a peculiar smell 怪味），比 strange 更带“说不清哪里怪”；某人某地特有的（peculiar to China 中国特有的）。
+sadness|sad 的名词：心里难过、悲伤（a feeling of sadness），比 sorrow 口语，比 grief（丧亲之痛）轻得多。
+enthusiastic|enthusiasm 的形容词：对事情满腔热情、兴致勃勃的（enthusiastic about the project），比 eager 更外露。
+continually|一再地、反反复复（He continually complains 他老是抱怨），有间断；不间断的持续用 continuously。
+firefighter|fire + fighter：救火的消防员，中性说法，取代 fireman；消防站是 fire station。
+applicant|apply 的人：提交申请的申请人（job applicants 求职者），比 candidate（候选人）更早期。
+supper|晚饭，比 dinner 更随意、更简单；英式里也指睡前的宵夜；the Last Supper 是耶稣最后的晚餐。
+absent|该到却不在场的、缺席的（absent from school 缺课）；缺乏的；走神、心不在焉的（an absent look）；absent-minded 是健忘的。
+modem|modulator + demodulator 的合成：把电话线、光纤信号和电脑数据互相转换的调制解调器，俗称“猫”，常与路由器合一。
+salvation|save 的名词：宗教上的灵魂得救、救赎；把人从困境中救出来的救星（Music was my salvation 音乐救了我）；Salvation Army 是救世军。
+conceptual|concept 的形容词：概念上的、观念的（conceptual framework 概念框架）；conceptual art 是重想法而非技法的观念艺术。
+yo|美式口语打招呼、引起注意的“喂、嘿”（Yo, what's up? 嘿，咋样），源自街头和嘻哈文化。
+modification|modify 的名词：局部的修改、调整（minor modifications 小改动），比 change 更强调改一部分；genetic modification 是转基因。
+namely|也就是说、即（two countries, namely China and India 两个国家，即中国和印度），用来点名说明前面的东西，比 that is 更正式。
+visa|护照上允许入境停留的签证（apply for a visa 申请签证，student visa 学生签证）；也是信用卡品牌 Visa。
+renew|re 再 + new：让到期的东西重新生效、续签（renew a passport 换护照，renew a library book 续借）；重新开始；更换旧的。
+overhead|在头顶上方的（overhead lights 顶灯，overhead bin 飞机行李舱）；名词 overheads 是房租、水电等固定的经营开支。
+goose|鹅，复数 geese；goose bumps 是冷或怕时皮肤上像拔了毛的鹅皮一样的鸡皮疙瘩；wild goose chase 是白费力气的追寻。
+fireplace|fire + place：墙里砌出的烧柴取暖的壁炉，西方客厅的中心，圣诞袜挂在上面。
+peach|毛茸茸、汁多的桃子；粉橙色的桃色；口语里好得不得了的人或物（a peach of a goal 漂亮的进球）。
