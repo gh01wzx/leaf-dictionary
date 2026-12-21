@@ -673,7 +673,8 @@ def cmd_gist_repair(args):
                        and not gists.get(w, {}).get('batch', '').startswith('rework-')),
                       key=lambda w: (tiers.get(w, {}).get('rank', 10 ** 7), w))
     else:
-        todo = sorted((w for w in ledger if tier_of(w, tiers) in wanted and needs_repair(w, gists, ledger, tiers)),
+        hidden = lambda w: args.visible and gists.get(w, {}).get('text') == HIDE   # noqa: E731
+        todo = sorted((w for w in ledger if tier_of(w, tiers) in wanted and not hidden(w) and needs_repair(w, gists, ledger, tiers)),
                       key=lambda w: (tiers.get(w, {}).get('rank', 10 ** 7), w))
     total = len(todo)
     if args.count == 0:   # --count 0: only report how many are left, leave the inbox alone
@@ -760,6 +761,7 @@ def main(argv=None):
     p = sub.add_parser('gist-repair'); p.add_argument('--tier', default='B'); p.add_argument('--count', type=int, default=None)
     p.add_argument('--chunk', type=int, default=100); p.add_argument('--rebuild-tiers', action='store_true'); p.add_argument('--cleanup', action='store_true')
     p.add_argument('--list', help='rework only the words listed in this file (stage 7 acceptance)')
+    p.add_argument('--visible', action='store_true', help='skip entries the cleanup script hid; only fill shown but weak gists')
     p = sub.add_parser('gist-apply'); p.add_argument('file'); p.add_argument('--batch')
     args = parser.parse_args(argv)
     {'status':cmd_status, 'pending':cmd_pending, 'check':cmd_check, 'apply':cmd_apply,

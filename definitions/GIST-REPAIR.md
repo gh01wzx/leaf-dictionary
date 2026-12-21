@@ -95,7 +95,7 @@
 | 7 | 验收：词源核查、200 条抽样、遗留检查 | 词源 2,876 条；抽样 200 条 | 进行中：(a)(c)(d) 完成；(b) P1 不合格率约 20%，返工 921 条（definitions/rework/P1-senses.txt） |
 | 8 | 长期防线：文档、生词本新词自动补写 | — | 未开始 |
 
-当前块：无。owner 定的顺序（2026-12-22）：① D 层第一轮返工 ✅；② P2 冷门短语补写（`gist-repair --tier P2 --count 1000 --chunk 200`，写到 repair-P2-<编号>.txt；透明短语照规矩写“-”）；③ 最后统一检查：独立审查各层抽样，连同 P1 返工 921 条（`--list definitions/rework/P1-senses.txt`）一起按 1,000 条一轮返工。
+当前块：无。owner 定的顺序（2026-12-22）：① D 层第一轮返工 ✅；② P2 冷门短语补写（`gist-repair --tier P2 --visible --count 1000 --chunk 200`，只补显示着但没过门槛的条目，脚本隐藏的 8,801 条不动；写到 repair-P2-<编号>.txt；透明短语照规矩写“-”）——第一轮 ✅ repair-P2-001…005，剩 2,293 条；③ 最后统一检查：独立审查各层抽样，连同 P1 返工 921 条（`--list definitions/rework/P1-senses.txt`）一起按 1,000 条一轮返工。
 
 ### 执行记录
 
@@ -182,6 +182,7 @@
 - 2026-12-21 E 第八轮（收尾）：repair-E-036…037 共 373 条，门槛全部通过，E 层清零（`--count 0` 报 0 条）。末尾多是网络新词和缩写（yolo、nsfw、devops、fintech），写全称加用法场景；⚑多源词（viagra、bitcoin、covid、spidey 等）照旧写“同一个来源”；粗口（stfu、fuckery、shitload）只写提醒。E-037 初稿隐藏 68%，补写后降到 39%。阶段 1–6 到此全部完成。
 - 2026-12-21 阶段 7 验收：(a) 词源核查 2,876 条，19 条有错或没加“据说”（Phillips 螺丝、凯撒沙拉、sabotage 木鞋、沙文、salary 盐钱、pastiche 等），已改（audit-etym-001）。(b) 200 条抽样：B 1/62 不合格（excuse，已改），C、D、E 全部合格，P1 8/41 不合格——多义短语只把义项列一遍（put back、open up、bring home），超过 3% 门槛；按“义项 ≥2 且没有字面/原指/像/比/：等讲解标记”筛出 921 条返工。gist-repair 加了 `--list`。(c) 英美对照词 66 处都是词典能查到的普通词，保留；粗俗词补标签 3 条；同文释义 48 组是 P2 变体短语；英文拼写没发现错；core-flags 为空。(d) 统计写进 LOG.md。
 - 2026-12-22 D 层第一轮返工：rework-D-001…005 共 999 条（名单 definitions/rework/D-round1.txt，gist-repair 用 `--list`），中位从 43 字升到 61–67 字。逐条重写成“核心画面 + 各义项怎么引申”，⚑多源逐个写明来源关系（router、tor、lowering、homo、booby 是不同来源；corona、tory、ether、reeve 同源）。第一次被拦下的每块 3～14 条，多是超长和副词、国名复述释义。每块抽 5 条核对，改了三处：grande 的来源语言、albatross 的诗句情节、paradigmatic 太薄。
+- 2026-12-22 P2 第一轮：gist-repair 加 `--visible`（跳过脚本隐藏的“-”），P2 显示着而不合格的共 3,293 条。repair-P2-001…005 共 1,000 条，门槛全部通过，各块中位 37/28/26/25/25 字，写“-”的 9%–25%（后段 at/in/keep 开头的透明介词短语多）。每块抽 5 条共 25 条，4 条偏薄（bad mouth、blow the gaff、fork out、in one's way）；又把全部 26 字以下的条目过了一遍，共重写 7 条、改“-” 3 条。剩 2,293 条。
 - 写作要点（给下一轮的自己）：英文也算字数，长句很容易超过 90；派生词（-tion、-ment、-ship）要写出基础词和典型搭配、易混词，不能只写“X 的名词”。
 
 ## §4 阶段细节
