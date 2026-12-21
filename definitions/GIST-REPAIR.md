@@ -91,11 +91,11 @@
 | 3 | C 常用单义词 | 5,081 条待修（2026-12-21 实数） | ✅ 2026-12-21：5,081 条（repair-C-001…051） |
 | 4 | D 低频多义词 | 3,997 条（2026-12-21 实数） | ✅ 2026-12-21：3,997 条（repair-D-001…040） |
 | 5 | P1 常见短语 | 5,607 条（2026-12-21 实数） | 完成：六轮 5,607 条（repair-P1-001…039） |
-| 6 | E 低频单义词 | 7,420 条（预计 50% 写“-”） | 进行中：三轮 3,000 条（repair-E-001…015），剩 4,373 条 |
+| 6 | E 低频单义词 | 7,420 条（预计 50% 写“-”） | 进行中：四轮 4,000 条（repair-E-001…020），剩 3,373 条 |
 | 7 | 验收：词源核查、200 条抽样、遗留检查 | — | 未开始 |
 | 8 | 长期防线：文档、生词本新词自动补写 | — | 未开始 |
 
-当前块：无。E 层第三轮完成（repair-E-011…015），下一轮从 E-016 开始：先读 §4 阶段 6 和 §2 的 E 层好例，再用 `gist-repair --tier E --count 1000 --chunk 200` 生成块文件（编号接着已有的块往后排）。只看剩余数量用 `--count 0`。
+当前块：无。E 层第四轮完成（repair-E-016…020），下一轮从 E-021 开始：先读 §4 阶段 6 和 §2 的 E 层好例，再用 `gist-repair --tier E --count 1000 --chunk 200` 生成块文件（编号接着已有的块往后排）。只看剩余数量用 `--count 0`。
 
 ### 执行记录
 
@@ -175,6 +175,7 @@
 - 2026-12-21 E 第一轮：repair-E-001…005 共 1,000 条，门槛全部通过，E 层剩 6,373 条。中位 38–39 字，隐藏 26–42%（低于预计的 50%：医学、化学、外来词多半能做词形拆解或讲出处）。只有 caloric 一条因新内容太少被拦下，补了 calor 词源。⚑多源的词都写明“同一个来源”；不确定的来历（sundae、upshot、halibut、cantaloupe、glitz、ollie）一律加“据说”。抽样 10 条没有问题。
 - 2026-12-21 E 第二轮：repair-E-006…010 共 1,000 条，门槛全部通过，E 层剩 5,373 条。中位 37–40 字，隐藏 23–32%。被拦下的都是“X 的”形容词（salivary、ably、vertebral、ventricular、caloric 一类）：词源能讲出新东西就补词源，讲不出就写 `-`。生硬的民间词源点明是附会（sirloin 的“牛肉封爵”），来历不明的写“来历不明”或“据说”（hobo、bozo、gringo、nacho、romaine、sequoia）。抽样 10 条没有问题。
 - 2026-12-21 E 第三轮：repair-E-011…015 共 1,000 条，门槛全部通过，E 层剩 4,373 条。中位 34–38 字，隐藏 28–37%。这一轮医学词（-ectomy、-itis、-oma、-scopy）和以人名、地名命名的词特别多（wisteria、poinsettia、begonia、macadamia、leotard、masochistic、Lyme、seltzer），一律写出命名来源。被拦下的 hillock、nitric、maxillary、aortic、trilateral、encamp 都是“X 的”或纯复述，补词源或改 `-`。来历有争议的（McCoy、hobnob、filbert、skeet）写“众说纷纭”或“据说”；带种族或粗口色彩的词（uppity、schmuck、scumbag）写明要慎用。抽样 10 条没有问题。
+- 2026-12-21 E 第四轮：repair-E-016…020 共 1,000 条，门槛全部通过，E 层剩 3,373 条。中位 32–36 字，隐藏 36–48%，比前几轮高：这一批透明复合词多（woodpile、hayloft、tollbooth、cowhide），按标准写 `-`。被拦下的 abbess、screwy、androgyny、hellenic、smithy、thereupon、jerkin 补了词源或画面，讲不出的改 `-`。极粗的骂人话和种族蔑称（cocksucker、honky、blackface）只写“不要用”的提醒。易混词点明区别（typhus 与 typhoid、stalagmite 与 stalactite、biannual 与 biennial、antipasto 不是“反意面”）。抽样 10 条没有问题。
 - 写作要点（给下一轮的自己）：英文也算字数，长句很容易超过 90；派生词（-tion、-ment、-ship）要写出基础词和典型搭配、易混词，不能只写“X 的名词”。
 
 ## §4 阶段细节
