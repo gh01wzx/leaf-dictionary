@@ -2379,6 +2379,8 @@ class Handler(BaseHTTPRequestHandler):
             if path in routes:
                 return self.send(routes[path](data))
             if path == '/api/speech':
+                if data.get('question_id'):   # a spelling question's own form, never sent to the page
+                    data = {**data, 'word':study_service.spoken(data)}
                 return self.send(pronounce(data), mime='audio/wav')
             if path == '/api/toggle':
                 with collection_write() as db:

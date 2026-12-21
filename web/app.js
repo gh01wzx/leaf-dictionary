@@ -670,7 +670,7 @@ function renderSheet(detail, result) {
   ].filter(Boolean);
   if (detail.study?.spell_day && !card.paused) facts.push(`拼写检查 ${detail.study.spell_day}`);
   if (p.legacy_learned) facts.push('旧版阶段达标');
-  const spellingLabels = {exact:'拼对',variant:'拼写变体',inflection:'词形待巩固',typo:'拼写差一点',wrong:'拼写未通过',hint:'使用了提示'};
+  const spellingLabels = {exact:'拼对',variant:'拼写变体',corrected:'差一点后改对',inflection:'词形待巩固',typo:'拼写差一点',wrong:'拼写未通过',hint:'使用了提示'};
   const history = detail.history.length ? `<div class="history" aria-label="复习记录">${detail.history.slice(-30).map(h => `<span class="dot-r r${h.rating == null ? 2 : Math.min(h.rating, 3)}" title="${dateLabel(h.created)} · ${RATING_NAMES[h.rating] || spellingLabels[h.result] || ''}${h.archived ? ' · 合并历史' : ''}"></span>`).join('')}</div>` : '';
   $('#sheet-body').innerHTML = `<div class="facts">${facts.map(f => `<span>${escapeHTML(f)}</span>`).join('')}</div>${history}
     ${result.found ? explanationHTML(result.explanation, false, 'sheet', card.word) : `<p class="core-text">${senseLinesHTML(card.meaning)}</p>`}
@@ -760,6 +760,7 @@ document.addEventListener('click', async event => {
     if (el.dataset.suggest) return searchWord(el.dataset.suggest);
     if (el.dataset.search) return searchWord(el.dataset.search);
     if (el.dataset.token) { $('#query').value = el.dataset.token; return searchWord(el.dataset.token); }
+    if (el.dataset.speakQuestion) return speakQuestion(review.card, el.dataset.slow === 'true', el);
     if (el.dataset.speak) return speakWord(el.dataset.speak, el.dataset.slow === 'true', el);
     if (el.dataset.editDefinition) return openDefinitionEditor(el.dataset.editDefinition);
     if (el.dataset.openCard) return openCard(el.dataset.openCard);
@@ -933,13 +934,15 @@ document.addEventListener('keydown', event => {
   const mod = event.ctrlKey || event.metaKey;
   if (mod && event.key.toLowerCase() === 'z' && lastRated && !inField()) { event.preventDefault(); undoLastRating().catch(e => toast(e.message, true)); return; }
   if (currentView === 'review' && review.card) {
+    if (event.altKey && event.code === 'KeyP') { event.preventDefault(); playReviewAudio(); return; }
+    if (document.activeElement?.id === 'retype-input' && event.key === 'Enter') { event.preventDefault(); checkRetype(); return; }
     if (review.saved && event.key === 'Enter' && !inField()) { event.preventDefault(); finishSpelling(); return; }
     if (document.activeElement?.id === 'cloze-input' && event.key === 'Enter') { event.preventDefault(); checkCloze(); return; }
     if (inField() || mod || event.altKey) return;
     if (event.code === 'Space' && document.activeElement?.tagName !== 'BUTTON') { event.preventDefault(); if (review.card.mode === 'cloze') { if (!review.shown) $('#cloze-input')?.focus(); } else revealAnswer(); return; }
     if (['1', '2', '3'].includes(event.key)) { if ($(`.rate[data-rating="${event.key}"]`)) submitRating(event.key); return; }
     if (event.key.toLowerCase() === 'h') { useHint().catch(error => toast(error.message, true)); return; }
-    if (event.key.toLowerCase() === 'p' && (review.card.mode !== 'cloze' || review.shown)) { $('#review-content [data-speak]')?.click(); return; }
+    if (event.key.toLowerCase() === 'p') { playReviewAudio(); return; }
   }
   if (inField() || mod || event.altKey) return;
   if (event.key === '/') { event.preventDefault(); navigate('lookup').then(() => $('#query').focus()); }

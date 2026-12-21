@@ -6,6 +6,10 @@ try { speechAccent=localStorage.getItem('leaf-speech-accent') || 'en-US'; } catc
 function pronunciationControls(word, compact=false) {
   return `<span class="speech${compact?' compact':''}"><button type="button" class="speech-button" data-speak="${escapeHTML(word)}" aria-label="朗读 ${escapeHTML(word)}" title="朗读（P）">${icon('speaker')}</button><button type="button" class="speech-button speech-slow" data-speak="${escapeHTML(word)}" data-slow="true" aria-label="慢速朗读 ${escapeHTML(word)}" title="慢速朗读">慢</button></span>`;
 }
+// A spelling question asks the server for its own answer's sound, so the word never reaches the page first.
+function questionSpeechControls() {
+  return `<span class="speech"><button type="button" class="speech-button" data-speak-question="1" aria-label="听读音" title="听读音（P，输入时 Alt+P）">${icon('speaker')}</button><button type="button" class="speech-button speech-slow" data-speak-question="1" data-slow="true" aria-label="慢速听读音" title="慢速朗读">慢</button></span>`;
+}
 function stopSpeech() {
   speechRequest++;
   speechController?.abort(); speechController=null;
@@ -25,7 +29,15 @@ async function loadSpeechInfo() {
   status.textContent=info.message;
   return info;
 }
-async function speakWord(word,slow,button) {
+function speakWord(word,slow,button) {
+  return playSpeech(JSON.stringify([word,speechAccent,slow]),{word,accent:speechAccent,slow},button);
+}
+function speakQuestion(card,slow,button) {
+  if (!card) return;
+  const ask={question_id:card.question_id,state_version:card.state_version,collection_epoch:card.collection_epoch};
+  return playSpeech(JSON.stringify(['question',card.question_id,speechAccent,slow]),{...ask,accent:speechAccent,slow},button);
+}
+async function playSpeech(key,payload,button) {
   const isSame=speechButton===button;
   stopSpeech();
   if (isSame) return;
@@ -35,11 +47,10 @@ async function speakWord(word,slow,button) {
     const info=speechInfo || await loadSpeechInfo();
     if (request!==speechRequest) return;
     if (!info.available) throw new Error(info.message);
-    const key=JSON.stringify([word,speechAccent,slow]);
     let blob=speechCache.get(key);
     if (!blob) {
       speechController=new AbortController();
-      const response=await fetch('/api/speech',{method:'POST',headers:{'Content-Type':'application/json','X-Leaf-Token':token},body:JSON.stringify({word,accent:speechAccent,slow}),signal:speechController.signal});
+      const response=await fetch('/api/speech',{method:'POST',headers:{'Content-Type':'application/json','X-Leaf-Token':token},body:JSON.stringify(payload),signal:speechController.signal});
       if (!response.ok) { const data=await response.json(); throw new Error(data.error || '读音暂时无法播放。'); }
       blob=await response.blob();
       speechCache.set(key,blob);

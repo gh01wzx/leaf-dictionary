@@ -15,6 +15,8 @@ from uuid import UUID
 PROTOCOL = 'separated-v2'
 MAX_ATTEMPTS = 3
 GAPS = {1: 3, 2: 5}
+SPELL_GAP = 3   # a missed spelling comes back after this many other words
+PASS = ('exact','variant','corrected')   # corrected: fixed a near miss after "almost" with no other help
 INTERVALS = (3, 7, 14, 30, 60)
 PACE = {'new':24, 'meaning_due':9, 'spelling_check':20, 'meaning_practice':10}
 LIVE = 'archived=0 AND reverted_at IS NULL'
@@ -201,6 +203,8 @@ class StudyService:
             history = events.get(ident,[])
             answered = [event for event in history if event['outcome'] != 'skipped']
             meaning = next((event for event in reversed(answered) if event['rating'] is not None),None)
+            last = answered[-1] if answered else None
+            missed = bool(settings['typing'] and last and last['kind'].startswith('spelling') and last['outcome'] not in PASS)
             attempts = len(answered)+int(ident in legacy)
             due = row['seen'] and row['due'] < params['end'] and ident not in legacy and not any(e['scheduled'] for e in history)
             spelling = settings['typing'] and row['spell_day'] and row['spell_day']<=today
@@ -210,6 +214,10 @@ class StudyService:
                 deferred.add(ident)
             elif attempts>=MAX_ATTEMPTS:
                 (deferred if meaning and meaning['rating']<3 else finished).add(ident)
+            elif missed:
+                # Another go at the spelling once a few other words have passed; it is practice, not a check.
+                distinct = len(recent_attempts)-bisect_right(recent_attempts,last['id'])
+                (groups['repeat'] if distinct>=SPELL_GAP else waiting).append((ident,'spelling_practice'))
             elif meaning and meaning['rating'] in GAPS:
                 distinct = len(recent_attempts)-bisect_right(recent_attempts,meaning['id'])
                 distinct -= int(last_attempt[ident]>meaning['id'])
@@ -427,6 +435,13 @@ class StudyService:
                 db.execute('DELETE FROM study_exposure WHERE day<?',((date.fromisoformat(day)-timedelta(days=2)).isoformat(),))
         return {'ok':True}
 
+    def spoken(self, data):
+        """The form a spelling question asks for, for its pronunciation button, without sending it to the page."""
+        _,item = self.question(data)
+        with self.lock:
+            item['audio'] = True
+        return item['prompt']['answer'] if item['prompt'] else item['word']
+
     def letter(self, data):
         _,item = self.question(data)
         if not item['prompt']:
@@ -468,6 +483,16 @@ class StudyService:
             raise ValueError('请选择有效操作。')
         if action=='report' and data.get('reason') not in ('ambiguous','wrong_example','other'):
             raise ValueError('请选择题目问题。')
+        if action=='answer' and data.get('second_look') is True:
+            # A near miss on the first try gets one more look before it is graded; nothing is recorded yet.
+            _,item = self.question(data)
+            with self.lock:
+                look = item.get('second_look')
+            if item['prompt'] is not None and not item.get('answered') and look in (None,request):
+                if self.spelling_result(item,app.text_field(data,'typed_answer',160))[0]=='typo':
+                    with self.lock:
+                        item['second_look'] = request
+                    return {'retry':True}
         with app.collection_write() as db:
             epoch = app.check_collection_epoch(db,data)
             old = db.execute('SELECT * FROM study_events WHERE request_uuid=?',(request,)).fetchone()
@@ -525,12 +550,14 @@ class StudyService:
             elif spelling:
                 typed = app.text_field(data,'typed_answer',160)
                 outcome,synonym = self.spelling_result(item,typed)
+                if item.get('second_look') and outcome in ('exact','variant'):
+                    outcome = 'corrected'
                 eligible = kind=='spelling_check'
                 if eligible:
-                    stage = min(state['spell_stage']+1,len(INTERVALS)) if outcome in ('exact','variant') else 0
+                    stage = min(state['spell_stage']+1,len(INTERVALS)) if outcome in PASS else 0
                     delay = INTERVALS[stage-1] if stage else 1
                     state.update(spell_stage=stage,spell_day=(date.fromisoformat(day)+timedelta(days=delay)).isoformat())
-                    if stage:
+                    if stage and outcome!='corrected':   # a fixed near miss passes, but is not a clean spelling
                         state['clean_spelled'] = 1
                 else:
                     state['spell_day'] = max(tomorrow,state['spell_day'] or tomorrow)
@@ -564,9 +591,12 @@ class StudyService:
                        'due':fs.due.isoformat(),'eligible':eligible,'spelling_due':state['spell_day'],'synonym':synonym}
             if spelling and action=='answer':
                 receipt['answer'] = item['prompt']['answer']
+                receipt['again'] = outcome not in PASS and attempts+1<MAX_ATTEMPTS
             prompt = {'target':item['target'],'hint':item['prompt']['hint'] if spelling else '',
                       'format':('base' if item['prompt']['alone'] else 'sentence') if spelling else 'meaning',
                       'reason':data.get('reason') if action=='report' else None}
+            if spelling:
+                prompt.update(audio=bool(item.get('audio')),second_look=bool(item.get('second_look')))
             app_time = int((monotonic()-item['issued'])*1000)+1000
             timings = [duration(data.get(field)) for field in ('recall_ms','feedback_ms','copy_ms')]
             timings = [value if value is not None and value<=app_time else None for value in timings]
@@ -576,6 +606,8 @@ class StudyService:
                 (request,token,row['id'],day,moment.isoformat(),kind,rating,outcome,int(scheduled),int(eligible),
                  int(assisted),int(exposed),item['target']['key'] if item['target'] else None,
                  json.dumps(prompt,ensure_ascii=False),json.dumps(before),*timings,json.dumps(receipt,ensure_ascii=False)))
+        with self.lock:
+            item['answered'] = True
         return receipt
 
     def undo(self, data):
@@ -722,7 +754,7 @@ class StudyService:
             (app.day_start(date.fromisoformat(deadline)).isoformat(),moment.isoformat())).fetchone()
         base['legacy_retention'] = {'reviews':legacy_rows[0]}
         for name,kind,condition in (('retention','meaning_due','rating>=2'),
-                                    ('spelling','spelling_check',"outcome IN ('exact','variant')")):
+                                    ('spelling','spelling_check',f"outcome IN {PASS}")):
             result = db.execute(f"""SELECT COUNT(*),SUM({condition}) FROM study_events
                 WHERE kind=? AND day BETWEEN ? AND ? AND eligible=1 AND {LIVE}""",(kind,deadline,day)).fetchone()
             base[name] = {'reviews':result[0],'rate':round(result[1]/result[0],3) if result[0] else None}

@@ -21,6 +21,19 @@ test('another form of the right word is recognised separately from a spelling sl
   assert.equal(Study.checkAnswer('', cloze).result, 'empty');
 });
 
+test('letter comparison marks wrong, extra and missing letters', () => {
+  const show = items => items.map(item => item.ok ? item.char : `[${item.char}]`).join('');
+  let diff = Study.letterDiff('recieve', 'receive');
+  assert.equal(show(diff.typed), 'rec[i][e]ve');
+  assert.equal(show(diff.expected), 'rec[e][i]ve');
+  diff = Study.letterDiff('acomodate', 'accommodate');
+  assert.equal(show(diff.typed), 'acomodate');
+  assert.equal(diff.expected.filter(item => !item.ok).map(item => item.char).join(''), 'cm');
+  diff = Study.letterDiff('Field', 'field');
+  assert.ok(diff.typed.every(item => item.ok));
+  assert.equal(Study.letterDiff('', 'cat').expected.length, 3);
+});
+
 test('short words tolerate only one slip', () => {
   const short = {answer: 'aide', accept: ['aide']};
   assert.equal(Study.checkAnswer('aid', short).result, 'close');

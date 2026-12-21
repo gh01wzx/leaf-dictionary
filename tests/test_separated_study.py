@@ -50,6 +50,62 @@ class SeparatedStudyTests(helpers.TempData, unittest.TestCase):
         self.assertEqual((after['card_json'],after['due']),(before['card_json'],before['due']))
         self.assertEqual(self.study.statistics()['spelling']['rate'],0)
 
+    def spelling_day(self, *words):
+        saved = [helpers.collect(word) for word in words]
+        for _ in words:
+            self.study.submit(self.payload(self.task(),recall_rating=3))
+        self.next_day()
+        return saved
+
+    def test_near_miss_gets_one_more_look_before_it_counts(self):
+        saved, = self.spelling_day('reluctant')
+        q = self.task()
+        self.assertEqual(q['task_kind'],'spelling_check')
+        self.assertEqual(self.study.submit(self.payload(q,typed_answer='reluctanx',second_look=True)),{'retry':True})
+        self.assertEqual(self.study.statistics()['spelling']['reviews'],0)
+        receipt = self.study.submit(self.payload(q,typed_answer='reluctant'))
+        self.assertEqual((receipt['outcome'],receipt['eligible'],receipt['again']),('corrected',True,False))
+        self.assertEqual(receipt['spelling_due'],(self.today+timedelta(days=3)).isoformat())
+        self.assertEqual(self.study.statistics()['spelling']['rate'],1)
+        with app.connect() as db:
+            state = db.execute('SELECT spell_stage,clean_spelled FROM study_state WHERE card_id=?',(saved['id'],)).fetchone()
+        self.assertEqual(tuple(state),(1,0),'a fixed near miss passes but is not a clean spelling')
+
+    def test_second_look_is_offered_once_and_only_for_a_near_miss(self):
+        self.spelling_day('reluctant','field')
+        q = self.task()
+        answer = self.study.spoken(q)
+        first = self.payload(q,typed_answer=answer[:-1]+'x',second_look=True)
+        self.assertEqual(self.study.submit(first),{'retry':True})
+        self.assertEqual(self.study.submit(first),{'retry':True},'the same request stays idempotent')
+        receipt = self.study.submit(self.payload(q,typed_answer=answer[:-1]+'z',second_look=True))
+        self.assertEqual((receipt['outcome'],receipt['eligible']),('typo',True))
+        q = self.task()
+        self.assertEqual(q['task_kind'],'spelling_check')
+        receipt = self.study.submit(self.payload(q,typed_answer='',second_look=True))
+        self.assertEqual(receipt['outcome'],'wrong','an empty or distant answer is graded at once')
+
+    def test_missed_spelling_returns_as_practice_after_other_words(self):
+        self.spelling_day('field','exert','reluctant','contend')
+        first = self.task()
+        self.assertEqual(first['task_kind'],'spelling_check')
+        receipt = self.study.submit(self.payload(first,typed_answer=''))
+        self.assertTrue(receipt['again'])
+        due = receipt['spelling_due']
+        for _ in range(learning.SPELL_GAP):
+            other = self.task()
+            self.assertNotEqual(other['id'],first['id'])
+            self.assertEqual(other['task_kind'],'spelling_check')
+            self.study.submit(self.payload(other,typed_answer=''))
+        again = self.task()
+        self.assertEqual((again['id'],again['task_kind']),(first['id'],'spelling_practice'))
+        receipt = self.study.submit(self.payload(again,typed_answer=self.study.spoken(again)))
+        self.assertEqual((receipt['outcome'],receipt['eligible'],receipt['spelling_due']),('exact',False,due))
+        with app.connect() as db:
+            prompt = json.loads(db.execute('SELECT prompt FROM study_events ORDER BY id DESC LIMIT 1').fetchone()[0])
+        self.assertTrue(prompt['audio'])
+        self.assertNotEqual(self.task()['id'],first['id'],'a word spelled right is done for the day')
+
     def test_repeat_waits_for_distinct_words_and_survives_a_day(self):
         helpers.collect('field')
         q = self.task()

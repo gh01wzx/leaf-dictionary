@@ -116,11 +116,37 @@ globalThis.LeafStudy = (() => {
     return parts;
   }
 
+  // Letter-by-letter comparison for spelling feedback: which typed letters were right, and which
+  // letters of the answer were missed or different. Alignment is a minimal edit path (case-insensitive).
+  function letterDiff(input, answer) {
+    const a = Array.from(String(input ?? '').trim()), b = Array.from(String(answer ?? ''));
+    const same = (x, y) => x.toLowerCase() === y.toLowerCase();
+    const cost = Array.from({length: a.length + 1}, (_, i) => Array.from({length: b.length + 1}, (_, j) => i + j));
+    for (let i = 1; i <= a.length; i++) {
+      for (let j = 1; j <= b.length; j++) {
+        cost[i][j] = Math.min(cost[i - 1][j] + 1, cost[i][j - 1] + 1, cost[i - 1][j - 1] + (same(a[i - 1], b[j - 1]) ? 0 : 1));
+      }
+    }
+    const typed = [], expected = [];
+    let i = a.length, j = b.length;
+    while (i > 0 || j > 0) {
+      if (i > 0 && j > 0 && cost[i][j] === cost[i - 1][j - 1] + (same(a[i - 1], b[j - 1]) ? 0 : 1)) {
+        const ok = same(a[i - 1], b[j - 1]);
+        typed.unshift({char: a[i - 1], ok}); expected.unshift({char: b[j - 1], ok}); i--; j--;
+      } else if (i > 0 && cost[i][j] === cost[i - 1][j] + 1) {
+        typed.unshift({char: a[i - 1], ok: false}); i--;
+      } else {
+        expected.unshift({char: b[j - 1], ok: false}); j--;
+      }
+    }
+    return {typed, expected};
+  }
+
   function looksLikePassage(text) {
     const value = String(text).trim();
     const words = value.split(/\s+/).length;
     return value.length > 120 || words >= 9 || (words > 1 && /[.!?;:。！？\n]/.test(value));
   }
 
-  return {clean, distance, checkAnswer, spellingOutcome, suggestedRating, hint, daysUntil, intervalLabel, reviewPlan, nextRefreshDelay, tokens, looksLikePassage};
+  return {clean, distance, letterDiff, checkAnswer, spellingOutcome, suggestedRating, hint, daysUntil, intervalLabel, reviewPlan, nextRefreshDelay, tokens, looksLikePassage};
 })();

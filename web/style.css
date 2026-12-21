@@ -353,6 +353,20 @@ blockquote cite { display: block; margin-top: 4px; font: 12px var(--font); color
 .cloze-input.bad { border-color: var(--bad); color: var(--bad); text-decoration: line-through; }
 .blank { display: inline-block; min-width: 4ch; border-bottom: 2px solid var(--text-3); color: transparent; }
 .cloze-feedback { min-height: 26px; margin-top: 10px; }
+.cloze-tools { display: flex; align-items: center; gap: 10px; margin-top: 12px; }
+#cloze-feedback { display: grid; gap: 10px; justify-items: start; margin-top: 14px; }
+.spell-answer { display: flex; align-items: center; gap: 12px; }
+.spell-answer strong { font: 600 26px/1.2 var(--font-en); letter-spacing: .01em; transition: filter .15s; }
+.letter-diff { display: grid; gap: 4px; font: 500 19px/1.4 var(--font-en); }
+.letter-diff > div { display: flex; align-items: baseline; gap: 12px; }
+.letter-diff .label { width: 3.5em; font: 400 13px/1 var(--font); color: var(--text-3); }
+.letter-diff .letters { letter-spacing: .06em; }
+.letter-diff .ok { color: var(--ok); }
+.letter-diff .bad { color: var(--bad); text-decoration: line-through; }
+.letter-diff .miss { color: var(--warn); background: color-mix(in srgb, var(--warn) 16%, transparent); border-radius: 3px; }
+.retype { display: grid; gap: 6px; }
+.retype-input { min-width: 12ch; text-align: left; }
+#cloze-feedback.retyping .spell-answer strong, #cloze-feedback.retyping .letter-diff { filter: blur(7px); user-select: none; }
 .copy-line { display: flex; flex-wrap: wrap; gap: 10px; align-items: center; margin-top: 12px; color: var(--text-2); font-size: 15px; }
 .rating-buttons.two { grid-template-columns: repeat(2, 1fr); }
 .verdict { display: inline-flex; align-items: center; gap: 6px; font-weight: 600; padding: 5px 12px; border-radius: 99px; }

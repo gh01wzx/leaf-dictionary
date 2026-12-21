@@ -81,6 +81,7 @@ function renderReviewCard(card) {
         aria-label="填入单词" maxlength="160" size="${Math.min(20, Math.max(5, cloze.letters+2))}" placeholder="${escapeHTML(cloze.placeholder)}">`;
     }).join('');
     prompt = `<p class="cloze-meaning"><span class="label">意思</span> <span>${senseLinesHTML(cloze.hint)}</span></p>
+        <div class="cloze-tools">${questionSpeechControls()}<span class="muted small">可以先听读音 <kbd>Alt</kbd>+<kbd>P</kbd></span></div>
         <p class="cloze-sentence" lang="en">${sentence}</p>
         ${cloze.alone ? `<p class="muted small">${cloze.letters} 个字母 · 已给首字母</p>` : ''}
         <div id="cloze-feedback" aria-live="polite"></div>
@@ -132,6 +133,20 @@ async function studySubmit(action, values = {}) {
     // Finish recording the rendering event before a rating can commit.
     if (session.exposure) await session.exposure;
     const receipt = await api('study-answer', session.pending.body);
+    if (receipt.retry) {
+      // A near miss: one more look before it counts, nothing recorded yet.
+      session.secondLook = true;
+      session.pending = null;
+      session.clock.resume();
+      if (review === session) {
+        $('#cloze-feedback').innerHTML = '<p class="verdict near">差一点，有个字母不对，再看一眼</p>';
+        const input = $('#cloze-input');
+        input.classList.add('near');
+        input.focus({preventScroll:true});
+        input.setSelectionRange(input.value.length, input.value.length);
+      }
+      return;
+    }
     lastRated = {...receipt, word:card.word};
     $('#undo-review').hidden = false;
     session.saved = true;
@@ -139,16 +154,15 @@ async function studySubmit(action, values = {}) {
     if (card.mode === 'cloze' && action === 'answer') {
       const input = $('#cloze-input');
       input.readOnly = true;
+      input.classList.remove('near');
+      input.classList.add(spellingTone(receipt.outcome));
       $('#cloze-actions').hidden = true;
       $('#study-disposition').hidden = true;
-      const labels = {exact:'拼对了', variant:'正确拼写变体', inflection:'词是对的，检查这里需要的词形',
-        typo:'拼写差一点', hint:'使用了额外提示', wrong:'参考答案'};
-      const possible = receipt.synonym === 'possible' ? '<p class="muted small">你输入的词可能意思相近。</p>' : '';
-      $('#cloze-feedback').innerHTML = `<p class="verdict">${labels[receipt.outcome]} · <strong>${escapeHTML(receipt.answer)}</strong></p>${possible}
-        <details><summary>可选：照着写一遍</summary><input class="cloze-input" aria-label="抄写" spellcheck="false"></details>
-        <div class="button-row"><button class="button primary" id="study-next">下一词 <kbd>↵</kbd></button>
-        ${receipt.outcome === 'exact' ? '' : '<button class="link-button" id="study-report-feedback">答案也成立</button>'}</div>`;
-      $('#study-next').focus({preventScroll:true});
+      session.answer = receipt.answer;
+      $('#cloze-feedback').innerHTML = spellingFeedbackHTML(receipt, session.typed);
+      ($('#retype-input') || $('#study-next')).focus({preventScroll:true});
+      const speaker = $('#cloze-feedback .speech-button:not(.speech-slow)');
+      if (speaker) speakWord(receipt.answer, false, speaker);
       session.clock.resume('feedback_ms');
     } else {
       if (action !== 'answer') toast(action === 'report' ? '题目已标记，留待下次' : '已放到下一学习日');
@@ -174,12 +188,71 @@ function submitRating(rating) {
   return studySubmit('answer', {recall_rating:Number(rating)});
 }
 
+const SPELLING_PASS = ['exact', 'variant', 'corrected'];
+function spellingTone(outcome) {
+  return SPELLING_PASS.includes(outcome) ? 'ok' : ['typo', 'inflection'].includes(outcome) ? 'near' : 'bad';
+}
+
+function spellingFeedbackHTML(receipt, typed) {
+  const pass = SPELLING_PASS.includes(receipt.outcome);
+  const labels = {exact:'拼对了', variant:'正确的拼写变体', corrected:'改对了', inflection:'词是对的，这里要用另一个词形',
+    typo:'差一点', hint:'用了提示', wrong:typed ? '没拼对' : '答案是'};
+  let compare = '';
+  if (!pass && typed) {
+    const diff = Study.letterDiff(typed, receipt.answer);
+    const row = (items, miss) => items.map(item => `<span class="${item.ok ? 'ok' : miss}">${escapeHTML(item.char)}</span>`).join('');
+    compare = `<div class="letter-diff" lang="en"><div><span class="label">你写的</span><span class="letters">${row(diff.typed, 'bad')}</span></div>
+      <div><span class="label">正确</span><span class="letters">${row(diff.expected, 'miss')}</span></div></div>`;
+  }
+  const possible = receipt.synonym === 'possible' ? '<p class="muted small">你输入的词可能意思相近；如果也成立，点“答案也成立”。</p>' : '';
+  const again = receipt.again ? '<p class="muted small">过几个词之后会再拼一次。</p>' : '';
+  const retype = pass ? '' : `<label class="retype"><span class="muted small">盖住答案再写一遍（可跳过，回车继续）</span>
+      <input class="cloze-input retype-input" id="retype-input" autocomplete="off" spellcheck="false" autocapitalize="off" aria-label="再写一遍" maxlength="160"></label>`;
+  const report = ['exact', 'corrected'].includes(receipt.outcome) ? '' : '<button class="link-button" id="study-report-feedback">答案也成立</button>';
+  return `<p class="verdict ${spellingTone(receipt.outcome)}">${labels[receipt.outcome] || '参考答案'}</p>
+    <div class="spell-answer"><strong lang="en">${escapeHTML(receipt.answer)}</strong>${pronunciationControls(receipt.answer)}</div>
+    ${compare}${possible}${again}${retype}
+    <div class="button-row"><button class="button primary" id="study-next">下一词 <kbd>↵</kbd></button>${report}</div>`;
+}
+
 function checkCloze(giveUp = false) {
-  if (review.card?.mode !== 'cloze') return;
+  if (review.card?.mode !== 'cloze' || review.saved) return;
   const field = $('#cloze-input');
   if (!giveUp && !field.value.trim()) { field.focus(); return; }
-  return studySubmit('answer', {typed_answer:giveUp ? '' : field.value.trim()});
+  const typed = giveUp ? '' : field.value.trim();
+  review.typed = typed;
+  // The first try asks for one more look on a near miss; the second try is graded as it stands.
+  return studySubmit('answer', {typed_answer:typed, ...(giveUp || review.secondLook ? {} : {second_look:true})});
 }
+
+// Optional: write the word again with the answer covered. Right goes on, wrong shows the answer again.
+function checkRetype() {
+  const field = $('#retype-input'), box = $('#cloze-feedback');
+  if (!field || !review.saved) return;
+  if (!field.value.trim()) return finishSpelling();
+  box.classList.remove('retyping');
+  if (Study.clean(field.value) === Study.clean(review.answer)) {
+    field.classList.remove('bad');
+    field.classList.add('ok');
+    field.readOnly = true;
+    setTimeout(finishSpelling, 450);
+  } else {
+    field.classList.add('bad');
+    field.select();
+  }
+}
+
+function playReviewAudio() {
+  ($('#cloze-feedback .speech-button:not(.speech-slow)') || $('#review-content .speech-button:not(.speech-slow)'))?.click();
+}
+
+document.addEventListener('input', event => {
+  if (event.target.id === 'cloze-input') event.target.classList.remove('near');
+  if (event.target.id === 'retype-input') {
+    event.target.classList.remove('bad', 'ok');
+    $('#cloze-feedback')?.classList.toggle('retyping', Boolean(event.target.value));
+  }
+});
 
 async function useHint() {
   const session = review;
@@ -225,8 +298,7 @@ for (const event of ['keydown','pointerdown','focusin']) {
     const clock = review.clock;
     if (clock && currentView === 'review') {
       if (anyDialogOpen()) clock.pause();
-      else clock.resume(review.saved ? (input.target.matches?.('.cloze-feedback details input, #cloze-feedback details input')
-        ? 'copy_ms' : 'feedback_ms') : clock.stage);
+      else clock.resume(review.saved ? (input.target.id === 'retype-input' ? 'copy_ms' : 'feedback_ms') : clock.stage);
     }
   });
 }

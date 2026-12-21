@@ -6,7 +6,7 @@ from learning import INTERVALS, PROTOCOL, TABLES, ensure_state, put_state, state
 
 LIMITS = {'study_state':100_000,'study_events':500_000,'study_exposure':300_000,'study_plans':100_000}
 KINDS = {'meaning_due','meaning_practice','spelling_check','spelling_practice'}
-OUTCOMES = {None,'exact','variant','inflection','typo','wrong','hint','skipped'}
+OUTCOMES = {None,'exact','variant','corrected','inflection','typo','wrong','hint','skipped'}
 
 
 def read(db):
