@@ -95,7 +95,7 @@
 | 7 | 验收：词源核查、200 条抽样、遗留检查 | 词源 2,876 条；抽样 200 条 | 进行中：(a)(c)(d) 完成；(b) P1 不合格率约 20%，返工 921 条（definitions/rework/P1-senses.txt） |
 | 8 | 长期防线：文档、生词本新词自动补写 | — | 未开始 |
 
-当前块：无。owner 定的顺序（2026-12-22）：① D 层第一轮返工 ✅；② P2 冷门短语补写（`gist-repair --tier P2 --visible --count 1000 --chunk 200`，只补显示着但没过门槛的条目，脚本隐藏的 8,801 条不动；写到 repair-P2-<编号>.txt；透明短语照规矩写“-”）——第一轮 ✅ repair-P2-001…005；第二轮 ✅ repair-P2-006…010；剩 1,293 条；③ 最后统一检查：独立审查各层抽样，连同 P1 返工 921 条（`--list definitions/rework/P1-senses.txt`）一起按 1,000 条一轮返工。
+当前块：无。owner 定的顺序（2026-12-22）：① D 层第一轮返工 ✅；② P2 冷门短语补写（`gist-repair --tier P2 --visible --count 1000 --chunk 200`，只补显示着但没过门槛的条目，脚本隐藏的 8,801 条不动；写到 repair-P2-<编号>.txt；透明短语照规矩写“-”）——第一轮 ✅ repair-P2-001…005；第二轮 ✅ repair-P2-006…010；第三轮 ✅ repair-P2-011…017，P2 显示条目全部补完；③ 最后统一检查：独立审查各层抽样，连同 P1 返工 921 条（`--list definitions/rework/P1-senses.txt`）一起按 1,000 条一轮返工。
 
 ### 执行记录
 
@@ -184,6 +184,7 @@
 - 2026-12-22 D 层第一轮返工：rework-D-001…005 共 999 条（名单 definitions/rework/D-round1.txt，gist-repair 用 `--list`），中位从 43 字升到 61–67 字。逐条重写成“核心画面 + 各义项怎么引申”，⚑多源逐个写明来源关系（router、tor、lowering、homo、booby 是不同来源；corona、tory、ether、reeve 同源）。第一次被拦下的每块 3～14 条，多是超长和副词、国名复述释义。每块抽 5 条核对，改了三处：grande 的来源语言、albatross 的诗句情节、paradigmatic 太薄。
 - 2026-12-22 P2 第一轮：gist-repair 加 `--visible`（跳过脚本隐藏的“-”），P2 显示着而不合格的共 3,293 条。repair-P2-001…005 共 1,000 条，门槛全部通过，各块中位 37/28/26/25/25 字，写“-”的 9%–25%（后段 at/in/keep 开头的透明介词短语多）。每块抽 5 条共 25 条，4 条偏薄（bad mouth、blow the gaff、fork out、in one's way）；又把全部 26 字以下的条目过了一遍，共重写 7 条、改“-” 3 条。剩 2,293 条。
 - 2026-12-22 P2 第二轮：repair-P2-006…010 共 1,000 条，门槛全部通过，各块中位 27/27/26/25/26 字，写“-”的 4%–14%。写完把 22 字以下、没有画面或对比的短条过了一遍，重写 15 条、改“-” 7 条；之后每块抽 5 条共 25 条，又有 4 条偏薄（level the score、pull round、sign for、stand aside），已改。剩 1,293 条。
+- 2026-12-22 P2 第三轮（收尾）：repair-P2-011…017 共 1,293 条，门槛全部通过，各块中位 23–26 字，写“-”的 3%–8%。短条复看重写 2 条、改“-” 13 条；每块抽 5 条共 35 条，改了 2 条（the queen's english 偏薄，knock someone down a peg 的民间词源补“据说”）。`gist-repair --tier P2 --visible` 剩 0 条。
 - 写作要点（给下一轮的自己）：英文也算字数，长句很容易超过 90；派生词（-tion、-ment、-ship）要写出基础词和典型搭配、易混词，不能只写“X 的名词”。
 
 ## §4 阶段细节
