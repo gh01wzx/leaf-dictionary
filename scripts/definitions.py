@@ -22,6 +22,7 @@ from __future__ import annotations
 import argparse
 from datetime import datetime
 import json
+import random
 from pathlib import Path
 import re
 import sys
@@ -697,6 +698,41 @@ def cmd_gist_repair(args):
     print(f'读块文件时连文件头一起读；写到 definitions/gist-batches/{prefix}-<层>-<编号>.txt，再 gist-check、gist-apply。')
 
 
+REVIEW_CARD = """# 独立审查：一句话释义。你没有参与写作，只按下面的评分表判断，不按个人风格偏好改。标准全文：definitions/GIST-REPAIR.md §2。
+# 用户要的：读完这一句，能分清这个词什么时候用、各义项是怎么来的、记得住。释义列表本身不评。
+# 每行“层|词|一句话|释义列表”。每条按 5 项打 0/1：①不是复述释义列表 ②有核心画面或引申链 ③近义词、易混词对比恰当且正确
+# ④事实正确（词源、用法、语体；凭故事得名的说法没加“据说”算错，拿不准就判 0 并写明）⑤读完能判断什么时候该用。
+# 合格：A/B/D 层 ①④ 必须是 1，②③⑤ 至少两项是 1；C/E/P1/P2 层 ①④ 必须是 1，再加任意一项。
+# 多义词（释义列表里有 ｜ 分隔的几项）只把义项列一遍、不讲怎么引申的，② 判 0。
+# “-”表示隐藏：这个词其实有值得讲的画面、引申或易混点（如字面看不懂的习语），判不合格，理由写“不该隐藏”。
+# 输出：只列不合格的，每行“词|不合格的项目编号|一句话理由”；最后按层写“层 不合格 X / 共 Y”。
+"""
+
+
+def cmd_gist_sample(args):
+    """Review file for an independent reviewer: random gists per tier, or every entry of a written batch."""
+    ledger, gists, tiers = load_ledger(), load_gists(), load_tiers()
+    if args.batch_file:
+        words = [l.split('|')[0] for l in Path(args.batch_file).read_text(encoding='utf-8').splitlines() if '|' in l and not l.startswith(('#', '!'))]
+        rows = [w for w in words if w in gists and w in ledger]
+        name = Path(args.batch_file).stem
+    else:
+        rng, rows = random.Random(args.seed), []
+        for tier in args.tier.split(','):
+            pool = sorted(w for w, e in gists.items() if w in ledger and tier_of(w, tiers) == tier
+                          and (args.with_hidden or e['text'] != HIDE) and e['batch'].startswith(args.prefix))
+            rows += rng.sample(pool, min(args.count, len(pool)))
+        name = f'sample-{datetime.now():%Y-%m-%d}-s{args.seed}'
+    lines = [REVIEW_CARD]
+    for w in rows:
+        senses = ' ｜ '.join(l.replace(MARK, '') for l in ledger[w]['text'].splitlines())
+        lines.append(f"{tier_of(w, tiers)}|{w}|{gists[w]['text']}|{senses}")
+    out = INBOX / 'review' / f'{name}.txt'
+    out.parent.mkdir(parents=True, exist_ok=True)
+    out.write_text('\n'.join(lines) + '\n', encoding='utf-8', newline='\n')
+    print(f'写出 {len(rows)} 条到 {out}。交给独立审查者时只给这个文件，不给写作上下文。')
+
+
 def gist_cleanup(ledger, gists, tiers):
     """Hide gists in tiers E and P2 that only repeat the sense list (no AI involved)."""
     batch = f'cleanup-{datetime.now():%Y-%m-%d}'
@@ -763,10 +799,14 @@ def main(argv=None):
     p.add_argument('--list', help='rework only the words listed in this file (stage 7 acceptance)')
     p.add_argument('--visible', action='store_true', help='skip entries the cleanup script hid; only fill shown but weak gists')
     p = sub.add_parser('gist-apply'); p.add_argument('file'); p.add_argument('--batch')
+    p = sub.add_parser('gist-sample'); p.add_argument('--tier', default='A,B,C,D,E,P1,P2'); p.add_argument('--count', type=int, default=40)
+    p.add_argument('--seed', type=int, default=1); p.add_argument('--prefix', default='', help='only gists whose batch name starts with this, e.g. repair-P2')
+    p.add_argument('--with-hidden', action='store_true', help='also sample gists hidden with "-"')
+    p.add_argument('--batch-file', help='review every entry of this written batch file instead of a random sample')
     args = parser.parse_args(argv)
     {'status':cmd_status, 'pending':cmd_pending, 'check':cmd_check, 'apply':cmd_apply,
      'forms':cmd_forms, 'convert':cmd_convert, 'words':cmd_words, 'audit':cmd_audit,
-     'gist-pending':cmd_gist_pending, 'gist-check':cmd_gist_check, 'gist-apply':cmd_gist_apply, 'gist-repair':cmd_gist_repair}[args.command](args)
+     'gist-pending':cmd_gist_pending, 'gist-check':cmd_gist_check, 'gist-apply':cmd_gist_apply, 'gist-repair':cmd_gist_repair, 'gist-sample':cmd_gist_sample}[args.command](args)
 
 
 if __name__ == '__main__':

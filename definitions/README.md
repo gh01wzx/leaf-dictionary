@@ -61,6 +61,8 @@ python scripts/definitions.py gist-repair --tier B --count 0  # 只统计本层�
 python scripts/definitions.py gist-check definitions/gist-batches/repair-B-001.txt
 python scripts/definitions.py gist-apply definitions/gist-batches/repair-B-001.txt
 python scripts/definitions.py gist-check --calibrate          # 按轮次统计门槛通过率
+python scripts/definitions.py gist-sample --count 40 --seed 3  # 各层随机抽样，写成 inbox/review/ 下的审查文件（文件头是评分卡），交给独立审查者
+python scripts/definitions.py gist-sample --batch-file definitions/gist-batches/rework-P1-001.txt  # 把写好的一块整理成审查文件
 python scripts/definitions.py gist-pending --scope collection # 生词本里新加、还没有一句话的词
 ```
 
