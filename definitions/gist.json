@@ -6624,8 +6624,8 @@
   "batch": "repair-B-067"
  },
  "antifa": {
-  "text": "-",
-  "batch": "cleanup-2026-12-20"
+  "text": "同一个来源，anti-fascist 的缩写：松散的激进反法西斯运动。",
+  "batch": "repair-E-037"
  },
  "antigen": {
   "text": "anti(body) 抗体 + -gen 产生：能刺激身体产生抗体的物质，如病毒表面的蛋白。",
@@ -7689,7 +7689,7 @@
  },
  "argh": {
   "text": "-",
-  "batch": "cleanup-2026-12-20"
+  "batch": "repair-E-037"
  },
  "argon": {
   "text": "希腊语“懒惰的”：几乎不与任何物质反应的惰性气体氩，常充在灯泡里。",
@@ -15772,8 +15772,8 @@
   "batch": "cleanup-2026-12-20"
  },
  "beggar-thy-neighbor": {
-  "text": "-",
-  "batch": "cleanup-2026-12-20"
+  "text": "让邻国变穷：牺牲他国利益来保自己的经济政策，如竞相贬值。",
+  "batch": "repair-E-037"
  },
  "beggars can't be choosers": {
   "text": "-",
@@ -17588,8 +17588,8 @@
   "batch": "cleanup-2026-12-20"
  },
  "binge-watch": {
-  "text": "-",
-  "batch": "cleanup-2026-12-20"
+  "text": "binge 狂吃 + watch：像暴饮暴食一样一口气刷完整季剧。",
+  "batch": "repair-E-037"
  },
  "bingo": {
   "text": "大厅里老人们边听号码边在卡片上划格子的宾果游戏，连成一线就喊 Bingo!；口语里猜中了、成了（Bingo! 对啦！）。",
@@ -18072,8 +18072,8 @@
   "batch": "repair-D-024"
  },
  "bitcoin": {
-  "text": "-",
-  "batch": "cleanup-2026-12-20"
+  "text": "同一个来源，bit + coin：2009 年中本聪推出的第一种去中心化加密货币。",
+  "batch": "repair-E-037"
  },
  "bite": {
   "text": "“咬”；一口、咬伤叮咬；简单吃点（a bite to eat）；政策困境开始产生痛的影响。",
@@ -18828,8 +18828,8 @@
   "batch": "repair-B-055"
  },
  "blockchain": {
-  "text": "-",
-  "batch": "cleanup-2026-12-20"
+  "text": "block + chain：一个个数据块链在一起、难以篡改的分布式账本。",
+  "batch": "repair-E-037"
  },
  "blocker": {
   "text": "block 的东西：药物阻断剂（beta blocker β 受体阻滞剂）；拦广告的插件（ad blocker）；排球拦网手、橄榄球阻挡队员。",
@@ -22788,8 +22788,8 @@
   "batch": "repair-E-008"
  },
  "bruv": {
-  "text": "-",
-  "batch": "cleanup-2026-12-20"
+  "text": "brother 的伦敦口音：英国俚语里的兄弟、老哥。",
+  "batch": "repair-E-037"
  },
  "bryony": {
   "text": "欧洲篱笆上常见的攀缘植物泻根，浆果有毒。",
@@ -24092,8 +24092,8 @@
   "batch": "repair-D-038"
  },
  "butthurt": {
-  "text": "-",
-  "batch": "cleanup-2026-12-20"
+  "text": "俚语：被说了几句就玻璃心、耿耿于怀的，带嘲讽，略粗。",
+  "batch": "repair-E-037"
  },
  "buttock": {
   "text": "一侧屁股、臀部，常用复数 buttocks；比 bottom、butt 更正式、更医学化。",
@@ -35445,7 +35445,7 @@
  },
  "congregative": {
   "text": "-",
-  "batch": "cleanup-2026-12-20"
+  "batch": "repair-E-037"
  },
  "congress": {
   "text": "核心是“走到一起”：代表大会；美国国会（Congress）。",
@@ -36652,8 +36652,8 @@
   "batch": "2026-12-19-collection"
  },
  "convo": {
-  "text": "-",
-  "batch": "cleanup-2026-12-20"
+  "text": "conversation 的截短：口语里的聊天、对话。",
+  "batch": "repair-E-037"
  },
  "convocation": {
   "text": "召集人们正式聚集：教会、学术团体的大会；一些大学的学位授予典礼，比 meeting 庄重得多。",
@@ -38116,8 +38116,8 @@
   "batch": "repair-D-015"
  },
  "covid": {
-  "text": "-",
-  "batch": "cleanup-2026-12-20"
+  "text": "同一个来源，coronavirus disease 2019 的缩写：新冠肺炎。",
+  "batch": "repair-E-037"
  },
  "cow": {
   "text": "母牛、奶牛（泛指牛用 cattle）；动词是吓唬、威吓使人屈服（be cowed into silence 被吓得不敢出声）；holy cow 是“天哪”。",
@@ -39232,8 +39232,8 @@
   "batch": "repair-D-003"
  },
  "crossfit": {
-  "text": "-",
-  "batch": "cleanup-2026-12-20"
+  "text": "cross + fitness：高强度、多种动作混合的综合体能训练，原为品牌名。",
+  "batch": "repair-E-037"
  },
  "crosshair": {
   "text": "瞄准镜中央十字交叉的准线；be in one's crosshairs 比喻被人盯上、成为攻击目标。",
@@ -39336,12 +39336,12 @@
   "batch": "repair-E-032"
  },
  "crowdfunding": {
-  "text": "-",
-  "batch": "cleanup-2026-12-20"
+  "text": "crowd + funding：在网上向一大群人筹钱启动项目。",
+  "batch": "repair-E-037"
  },
  "crowdsourcing": {
-  "text": "-",
-  "batch": "cleanup-2026-12-20"
+  "text": "crowd + outsourcing：把工作外包给网上的一大群人，如维基百科。",
+  "batch": "repair-E-037"
  },
  "crown": {
   "text": "国王戴的王冠，the Crown 代表王权、国家；动词加冕；体育比赛的冠军头衔；头顶、牙冠；crowning glory 是最大的荣耀。",
@@ -39608,8 +39608,8 @@
   "batch": "repair-D-038"
  },
  "cryptocurrency": {
-  "text": "-",
-  "batch": "cleanup-2026-12-20"
+  "text": "crypto- 加密 + currency：靠密码学和区块链运行、不由央行发行的货币。",
+  "batch": "repair-E-037"
  },
  "cryptogenic": {
   "text": "-",
@@ -40525,7 +40525,7 @@
  },
  "cybersecurity": {
   "text": "-",
-  "batch": "cleanup-2026-12-20"
+  "batch": "repair-E-037"
  },
  "cyberspace": {
   "text": "电脑网络构成的虚拟空间，二十世纪九十年代流行的说法。",
@@ -40824,8 +40824,8 @@
   "batch": "2026-12-20-round-15"
  },
  "damnit": {
-  "text": "-",
-  "batch": "cleanup-2026-12-20"
+  "text": "damn it 的连写：该死、可恶，比更粗的脏话温和。",
+  "batch": "repair-E-037"
  },
  "damp": {
   "text": "带着讨厌的潮气、湿乎乎的（damp clothes 没干透的衣服），比 wet 轻、比 moist 更带负面；damp down 是像浇水压火一样压制、减弱。",
@@ -42349,7 +42349,7 @@
  },
  "defenceman": {
   "text": "-",
-  "batch": "cleanup-2026-12-20"
+  "batch": "repair-E-037"
  },
  "defend": {
   "text": "“保卫、防御”，抵挡攻击（defend against）；在辩论、法庭上为人辩护；体育防守、卫冕。",
@@ -44256,8 +44256,8 @@
   "batch": "repair-B-090"
  },
  "devops": {
-  "text": "-",
-  "batch": "cleanup-2026-12-20"
+  "text": "development + operations：开发和运维打通、频繁自动发布的软件工作方式。",
+  "batch": "repair-E-037"
  },
  "devote": {
   "text": "“献身、致力于”（devote oneself to）；把时间精力用于。比 dedicate 稍偏投入时间。",
@@ -49664,8 +49664,8 @@
   "batch": "repair-P1-007"
  },
  "drycleaner": {
-  "text": "-",
-  "batch": "cleanup-2026-12-20"
+  "text": "dry + cleaner：用溶剂代替水洗衣服的干洗店。",
+  "batch": "repair-E-037"
  },
  "dryer": {
   "text": "烘干衣服的烘干机；吹头发的是 hair dryer；也拼作 drier。",
@@ -53424,8 +53424,8 @@
   "batch": "repair-B-083"
  },
  "entendre": {
-  "text": "double entendre 是双关语（常带性暗示）。",
-  "batch": "2026-12-20-round-11"
+  "text": "法语“理解”：只用在 double entendre 里，一句话两种解读，常带性暗示。",
+  "batch": "repair-E-037"
  },
  "enter": {
   "text": "“进入”某处（直接接地点，不加 into）；输入数据；报名参加比赛；回车键。",
@@ -54340,8 +54340,8 @@
   "batch": "repair-E-012"
  },
  "esports": {
-  "text": "电竞。",
-  "batch": "2026-12-20-round-11"
+  "text": "electronic + sports：职业电子竞技，如英雄联盟比赛。",
+  "batch": "repair-E-037"
  },
  "espousal": {
   "text": "书面：公开支持、拥护某种主张或事业（拥护环保事业）。",
@@ -54516,8 +54516,8 @@
   "batch": "repair-C-022"
  },
  "ethereum": {
-  "text": "-",
-  "batch": "cleanup-2026-12-20"
+  "text": "ether 以太：能运行智能合约的区块链平台，其币叫以太币。",
+  "batch": "repair-E-037"
  },
  "ethernet": {
   "text": "ether 以太 + net：用网线连接电脑的局域网技术，以太网。",
@@ -55165,7 +55165,7 @@
  },
  "evocate": {
   "text": "-",
-  "batch": "cleanup-2026-12-20"
+  "batch": "repair-E-037"
  },
  "evocation": {
   "text": "把往事、情感、气氛重新唤到眼前（这首歌唤起了童年回忆）；原指用咒语召唤神灵鬼魂。",
@@ -57129,7 +57129,7 @@
  },
  "fairgoer": {
   "text": "-",
-  "batch": "cleanup-2026-12-20"
+  "batch": "repair-E-037"
  },
  "fairground": {
   "text": "搭着旋转木马、摩天轮和小吃摊的露天游乐场或集市场地。",
@@ -57664,8 +57664,8 @@
   "batch": "cleanup-2026-12-20"
  },
  "fanart": {
-  "text": "-",
-  "batch": "cleanup-2026-12-20"
+  "text": "fan + art：粉丝自己画的角色同人图。",
+  "batch": "repair-E-037"
  },
  "fanatic": {
   "text": "fan 的全称：对宗教、政治狂热到失去理智的人，比 fan 极端；口语里某爱好的发烧友（a fitness fanatic 健身狂）。",
@@ -57716,8 +57716,8 @@
   "batch": "repair-B-075"
  },
  "fanfic": {
-  "text": "-",
-  "batch": "cleanup-2026-12-20"
+  "text": "fan + fiction：粉丝借用原作角色写的同人小说。",
+  "batch": "repair-E-037"
  },
  "fang": {
   "text": "狼、蛇那种又长又尖的獠牙（毒蛇的毒牙、吸血鬼的尖牙）。",
@@ -59740,8 +59740,8 @@
   "batch": "repair-D-025"
  },
  "fintech": {
-  "text": "-",
-  "batch": "cleanup-2026-12-20"
+  "text": "同一个来源，financial technology 的缩写：移动支付、网络借贷等金融科技。",
+  "batch": "repair-E-037"
  },
  "fir": {
   "text": "常绿的冷杉，树形呈塔状，常用作圣诞树。",
@@ -64500,8 +64500,8 @@
   "batch": "repair-D-006"
  },
  "fuckery": {
-  "text": "-",
-  "batch": "cleanup-2026-12-20"
+  "text": "粗俗俚语：乱七八糟的混账事，别在正式场合用。",
+  "batch": "repair-E-037"
  },
  "fuckin": {
   "text": "fucking 的口语拼法，模仿口音省掉 g：粗口里加强语气的“他妈的”，极粗俗。",
@@ -64536,8 +64536,8 @@
   "batch": "2026-12-20-round-16"
  },
  "fudgy": {
-  "text": "浓稠软糯的。",
-  "batch": "2026-12-20-round-11"
+  "text": "fudge 软糖 + -y：像软糖一样浓密湿润的，常说布朗尼。",
+  "batch": "repair-E-037"
  },
  "fuel": {
   "text": "燃料；动词是给车、炉子加燃料；像添柴火一样让情绪、争论烧得更旺（fuel anger）。",
@@ -65308,8 +65308,8 @@
   "batch": "repair-P1-009"
  },
  "game-changing": {
-  "text": "-",
-  "batch": "cleanup-2026-12-20"
+  "text": "game + changing：彻底改变游戏规则、扭转格局的。",
+  "batch": "repair-E-037"
  },
  "game-time decision": {
   "text": "美国体育用语：伤员能否上场要到比赛开始前才定；泛指临场才做的决定。",
@@ -67661,7 +67661,7 @@
  },
  "gettin": {
   "text": "-",
-  "batch": "cleanup-2026-12-20"
+  "batch": "repair-E-037"
  },
  "getting on": {
   "text": "口语：年纪渐渐大了，He's getting on a bit；也指时间不早了。",
@@ -71765,7 +71765,7 @@
  },
  "griddlecakes": {
   "text": "-",
-  "batch": "cleanup-2026-12-20"
+  "batch": "repair-E-037"
  },
  "gridiron": {
   "text": "grid + iron：烤肉用的铁丝烤架；美式橄榄球场（场上画满一道道白线，像烤架），所以也指美式橄榄球运动。",
@@ -72844,8 +72844,8 @@
   "batch": "repair-B-027"
  },
  "habeas": {
-  "text": "-",
-  "batch": "cleanup-2026-12-20"
+  "text": "拉丁语“你应当拥有”：habeas corpus 人身保护令，要求把被拘押者带到法庭审查。",
+  "batch": "repair-E-037"
  },
  "habeas corpus": {
   "text": "-",
@@ -72997,7 +72997,7 @@
  },
  "hahaha": {
   "text": "-",
-  "batch": "cleanup-2026-12-20"
+  "batch": "repair-E-037"
  },
  "haiku": {
   "text": "日语：五、七、五共十七个音节的三行短诗，常写季节景物。",
@@ -76777,7 +76777,7 @@
  },
  "herdswoman": {
   "text": "-",
-  "batch": "cleanup-2026-12-20"
+  "batch": "repair-E-037"
  },
  "here": {
   "text": "核心是“说话人所在的这个点”：空间上这里；把东西递过去时 Here you are 是“给你”；讨论中则指“在这一点上、此时”。",
@@ -77172,8 +77172,8 @@
   "batch": "repair-E-033"
  },
  "hide-bound": {
-  "text": "-",
-  "batch": "cleanup-2026-12-20"
+  "text": "hide 皮 + bound 绑住：像牲口被紧皮绷住：死守成规、不肯变通的。",
+  "batch": "repair-E-037"
  },
  "hideaway": {
   "text": "hide + away：躲开人群、不受打扰的僻静去处，常指度假小屋。",
@@ -77388,8 +77388,8 @@
   "batch": "repair-E-033"
  },
  "high-falutin": {
-  "text": "-",
-  "batch": "cleanup-2026-12-20"
+  "text": "据说由 high 与 flute 戏谑拼合，来历不确：装腔作势、故作高深的。",
+  "batch": "repair-E-037"
  },
  "high-flown": {
   "text": "high + flown 飞起的：辞藻飞得太高，浮夸空洞的。",
@@ -78672,8 +78672,8 @@
   "batch": "2026-12-20-round-16"
  },
  "home-wrecker": {
-  "text": "-",
-  "batch": "cleanup-2026-12-20"
+  "text": "home + wrecker：介入别人婚姻、拆散家庭的人，带强烈谴责。",
+  "batch": "repair-E-037"
  },
  "homebody": {
   "text": "home + body：喜欢待在家里、不爱出门的人，宅人。",
@@ -79368,8 +79368,8 @@
   "batch": "repair-D-030"
  },
  "horsetrading": {
-  "text": "-",
-  "batch": "cleanup-2026-12-20"
+  "text": "horse + trading：像马贩子讨价还价：政治上精明的利益交换。",
+  "batch": "repair-E-037"
  },
  "horsewoman": {
   "text": "-",
@@ -80020,8 +80020,8 @@
   "batch": "2026-12-19-collection"
  },
  "hullaballoo": {
-  "text": "-",
-  "batch": "cleanup-2026-12-20"
+  "text": "hullabaloo 的另一拼法：吵吵嚷嚷的大骚动。",
+  "batch": "repair-E-037"
  },
  "hullabaloo": {
   "text": "叠韵拟声词：吵吵嚷嚷的大骚动，比 fuss 更夸张热闹。",
@@ -80345,7 +80345,7 @@
  },
  "huntswoman": {
   "text": "-",
-  "batch": "cleanup-2026-12-20"
+  "batch": "repair-E-037"
  },
  "hurdle": {
   "text": "跨栏比赛的栏架（110m hurdles 110 米栏）；比喻要越过的障碍、难关（overcome a hurdle 克服障碍）；动词跳过。",
@@ -81376,8 +81376,8 @@
   "batch": "cleanup-2026-12-20"
  },
  "idiot-proof": {
-  "text": "-",
-  "batch": "cleanup-2026-12-20"
+  "text": "idiot + proof 防：傻瓜都不会用错的，傻瓜式设计。",
+  "batch": "repair-E-037"
  },
  "idiotic": {
   "text": "蠢到极点的（愚蠢至极的主意）；比 stupid 语气更重、更带鄙视。",
@@ -87584,8 +87584,8 @@
   "batch": "repair-C-008"
  },
  "infographic": {
-  "text": "-",
-  "batch": "cleanup-2026-12-20"
+  "text": "information + graphic：用图标和图表一眼讲清数据的信息图。",
+  "batch": "repair-E-037"
  },
  "infomercial": {
   "text": "information + commercial：做成节目样子、长达半小时的电视购物广告。",
@@ -94608,8 +94608,8 @@
   "batch": "cleanup-2026-12-20"
  },
  "kpop": {
-  "text": "韩流音乐。",
-  "batch": "2026-12-20-round-11"
+  "text": "Korean pop：韩国偶像流行音乐，以团体、舞蹈和精致视觉著称。",
+  "batch": "repair-E-037"
  },
  "kraft": {
   "text": "同一个来源，德语 Kraft“力量”：用硫酸盐法制成、结实耐撕的牛皮纸。",
@@ -94629,7 +94629,7 @@
  },
  "krispies": {
   "text": "-",
-  "batch": "cleanup-2026-12-20"
+  "batch": "repair-E-037"
  },
  "krypton": {
   "text": "同一个来源，希腊语“隐藏的”：藏在空气里很难发现的稀有气体氪，用于照明灯；超人的故乡氪星借了这个名字，克星 kryptonite 由此而来。",
@@ -96865,7 +96865,7 @@
  },
  "legwarmer": {
   "text": "-",
-  "batch": "cleanup-2026-12-20"
+  "batch": "repair-E-037"
  },
  "legwork": {
   "text": "leg + work：需要四处奔走的跑腿活，如记者、侦探的实地调查。",
@@ -97488,12 +97488,12 @@
   "batch": "repair-D-020"
  },
  "lgbt": {
-  "text": "-",
-  "batch": "cleanup-2026-12-20"
+  "text": "女同、男同、双性恋、跨性别四个英文首字母：泛指性少数群体。",
+  "batch": "repair-E-037"
  },
  "lgbtq": {
-  "text": "-",
-  "batch": "cleanup-2026-12-20"
+  "text": "LGBT 加上 queer 酷儿或 questioning 疑问中的人：性少数群体的扩展说法。",
+  "batch": "repair-E-037"
  },
  "liability": {
   "text": "liable 的名词：法律上要承担的责任（limited liability 有限责任）；会计上的负债；拖后腿的累赘（He's a liability 他是个累赘）。",
@@ -98024,8 +98024,8 @@
   "batch": "repair-P1-033"
  },
  "lightsaber": {
-  "text": "-",
-  "batch": "cleanup-2026-12-20"
+  "text": "light + saber 军刀：《星球大战》里绝地武士的激光剑。",
+  "batch": "repair-E-037"
  },
  "lightweight": {
   "text": "light + weight：轻便、分量轻的（a lightweight jacket 轻薄夹克）；比喻没分量、不够格的人；拳击里的轻量级。",
@@ -98656,8 +98656,8 @@
   "batch": "repair-P1-015"
  },
  "lip-smacking": {
-  "text": "-",
-  "batch": "cleanup-2026-12-20"
+  "text": "lip + smacking 咂：好吃得直咂嘴的。",
+  "batch": "repair-E-037"
  },
  "lip-sync": {
   "text": "lip + synchronize 同步：嘴型对着录音假唱。",
@@ -100073,7 +100073,7 @@
  },
  "loose-knit": {
   "text": "-",
-  "batch": "cleanup-2026-12-20"
+  "batch": "repair-E-037"
  },
  "loosely": {
   "text": "loose 的副词：系得、绑得松；大致、不严格地（loosely based on a true story 大致改编自真事）；意译是 loosely translated。",
@@ -100640,8 +100640,8 @@
   "batch": "repair-D-026"
  },
  "lowerclassmen": {
-  "text": "低年级生。",
-  "batch": "2026-12-20-round-11"
+  "text": "lower + class + men：美国高中大学一二年级的学生。",
+  "batch": "repair-E-037"
  },
  "lowering": {
   "text": "两个来源：一是 lower（降低、放下），如降低利率；二是读 /ˈlaʊə/ 的“阴沉、皱眉”，形容乌云压顶、脸色阴郁。",
@@ -104893,7 +104893,7 @@
  },
  "meetup": {
   "text": "-",
-  "batch": "cleanup-2026-12-20"
+  "batch": "repair-E-037"
  },
  "mega": {
   "text": "同一个来源，希腊语“大”：前缀表示巨大或百万（兆字节 megabyte）；口语里单独用表示超级、极其（超级大片）。",
@@ -105756,8 +105756,8 @@
   "batch": "repair-C-012"
  },
  "metoo": {
-  "text": "-",
-  "batch": "cleanup-2026-12-20"
+  "text": "me + too：2017 年起女性在社交媒体讲述遭性骚扰经历的运动。",
+  "batch": "repair-E-037"
  },
  "metre": {
   "text": "英式拼法的米（美式 meter），长度单位；诗歌里的格律、节拍也叫 metre，两个意思都来自希腊“测量”。",
@@ -107416,8 +107416,8 @@
   "batch": "repair-B-055"
  },
  "mixtape": {
-  "text": "-",
-  "batch": "cleanup-2026-12-20"
+  "text": "mix + tape：把喜欢的歌录进一盘磁带送人，说唱歌手也用它免费发布作品。",
+  "batch": "repair-E-037"
  },
  "mixture": {
   "text": "mix 的名词：几种东西搅在一起的混合物；感情、成分夹杂的混合体（a mixture of joy and sadness 悲喜交加）。",
@@ -109429,7 +109429,7 @@
  },
  "multihued": {
   "text": "-",
-  "batch": "cleanup-2026-12-20"
+  "batch": "repair-E-037"
  },
  "multilateral": {
   "text": "多个国家共同参与的（多边贸易协定）；两国之间是 bilateral。",
@@ -109584,8 +109584,8 @@
   "batch": "repair-B-047"
  },
  "mumbo": {
-  "text": "mumbo jumbo 是胡言乱语。",
-  "batch": "2026-12-20-round-11"
+  "text": "mumbo jumbo 据说源自西非一种神灵的名字：听不懂的胡话、繁琐的仪式。",
+  "batch": "repair-E-037"
  },
  "mumbo jumbo": {
   "text": "莫名其妙的胡话。",
@@ -111877,7 +111877,7 @@
  },
  "next-gen": {
   "text": "-",
-  "batch": "cleanup-2026-12-20"
+  "batch": "repair-E-037"
  },
  "nexus": {
   "text": "拉丁语“捆绑”：把几样东西连在一起的关键联系（the nexus between poverty and crime 贫困与犯罪的关联）；网络、交通的中心枢纽。",
@@ -113177,7 +113177,7 @@
  },
  "nooo": {
   "text": "-",
-  "batch": "cleanup-2026-12-20"
+  "batch": "repair-E-037"
  },
  "noose": {
   "text": "一头打成活结、可以收紧的绳圈（绞刑索、套马的套索）。",
@@ -114428,8 +114428,8 @@
   "batch": "repair-C-017"
  },
  "nsfw": {
-  "text": "工作场合不宜的。",
-  "batch": "2026-12-20-round-11"
+  "text": "not safe for work 的缩写：链接含色情或血腥内容，上班别点开。",
+  "batch": "repair-E-037"
  },
  "nu": {
   "text": "两个来源：希腊字母 ν；把 new 故意拼成 nu，表示新潮的音乐风格（新金属 nu metal）。",
@@ -115936,8 +115936,8 @@
   "batch": "repair-C-050"
  },
  "off-kilter": {
-  "text": "失衡古怪的。",
-  "batch": "2026-12-20-round-11"
+  "text": "kilter 平衡：失去平衡、歪斜，也形容人有点古怪。",
+  "batch": "repair-E-037"
  },
  "off-licence": {
   "text": "英国：只许卖酒外带、不能在店里喝的酒铺，美国叫 liquor store。",
@@ -118737,11 +118737,11 @@
  },
  "oooh": {
   "text": "-",
-  "batch": "cleanup-2026-12-20"
+  "batch": "repair-E-037"
  },
  "ooooh": {
   "text": "-",
-  "batch": "cleanup-2026-12-20"
+  "batch": "repair-E-037"
  },
  "oops": {
   "text": "不小心碰倒东西、说错话时的“哎呀、糟糕”，用于小失误。",
@@ -125797,15 +125797,15 @@
  },
  "photoshoot": {
   "text": "-",
-  "batch": "cleanup-2026-12-20"
+  "batch": "repair-E-037"
  },
  "photoshop": {
   "text": "同一个来源，Adobe 公司的图像处理软件：用它修图，口语里泛指 P 图，photoshopped 常暗示照片造假。",
   "batch": "repair-D-039"
  },
  "photoshopped": {
-  "text": "-",
-  "batch": "cleanup-2026-12-20"
+  "text": "Photoshop 修图软件 + -ed：被 P 过、修过的照片。",
+  "batch": "repair-E-037"
  },
  "photosphere": {
   "text": "我们肉眼看到的太阳表面那层发光的光球层。",
@@ -128184,8 +128184,8 @@
   "batch": "2026-12-20-round-16"
  },
  "plus-size": {
-  "text": "-",
-  "batch": "cleanup-2026-12-20"
+  "text": "plus + size：比标准码大的大码服装。",
+  "batch": "repair-E-037"
  },
  "plush": {
   "text": "毛绒绒、软乎乎的（plush toy 抱在怀里的毛绒公仔）；豪华舒适、铺着厚地毯的（a plush hotel 豪华酒店）；名词长毛绒。",
@@ -129036,8 +129036,8 @@
   "batch": "repair-C-009"
  },
  "ponzi": {
-  "text": "-",
-  "batch": "cleanup-2026-12-20"
+  "text": "源自二十年代美国骗子庞兹：拿后来者的钱付先来者“收益”的骗局。",
+  "batch": "repair-E-037"
  },
  "ponzi scheme": {
   "text": "-",
@@ -129325,7 +129325,7 @@
  },
  "portabella": {
   "text": "-",
-  "batch": "cleanup-2026-12-20"
+  "batch": "repair-E-037"
  },
  "portable": {
   "text": "port 拿 + able：小巧轻便、能拎着到处走的（portable charger 充电宝，portable speaker 便携音箱）。",
@@ -129504,8 +129504,8 @@
   "batch": "cleanup-2026-12-20"
  },
  "post-truth": {
-  "text": "-",
-  "batch": "cleanup-2026-12-20"
+  "text": "post- 后 + truth：情绪和立场比事实更能左右舆论的，2016 年牛津年度词。",
+  "batch": "repair-E-037"
  },
  "postage": {
   "text": "寄信、寄包裹时贴邮票或付给邮局的钱。",
@@ -132097,7 +132097,7 @@
  },
  "prolly": {
   "text": "-",
-  "batch": "cleanup-2026-12-20"
+  "batch": "repair-E-037"
  },
  "prologue": {
   "text": "pro + logue 话：小说、戏剧、电影正片前的序幕、楔子；比喻大事件的前奏、开端（a prologue to war 战争的前奏）。",
@@ -138417,7 +138417,7 @@
  },
  "refried": {
   "text": "-",
-  "batch": "cleanup-2026-12-20"
+  "batch": "repair-E-037"
  },
  "refrigerant": {
   "text": "refrigerate 的东西：冰箱、空调管道里循环、吸热降温的制冷剂（氟利昂，破坏臭氧层）；制冷的。",
@@ -143169,7 +143169,7 @@
  },
  "rulemaking": {
   "text": "-",
-  "batch": "cleanup-2026-12-20"
+  "batch": "repair-E-037"
  },
  "ruler": {
   "text": "rule 的人或物：掌权的统治者、君主；量长度、画直线的直尺，两者都来自“规定、画线”。",
@@ -147828,8 +147828,8 @@
   "batch": "repair-E-035"
  },
  "senpai": {
-  "text": "-",
-  "batch": "cleanup-2026-12-20"
+  "text": "日语“先辈”：学长学姐、职场前辈，动漫里常听到。",
+  "batch": "repair-E-037"
  },
  "sensation": {
   "text": "sense 的名词：皮肤、身体上的感觉（a burning sensation 火辣辣的）；一下子引爆舆论的人或事（an overnight sensation 一夜爆红）。",
@@ -148641,7 +148641,7 @@
  },
  "setlist": {
   "text": "-",
-  "batch": "cleanup-2026-12-20"
+  "batch": "repair-E-037"
  },
  "settee": {
   "text": "英式：客厅里能坐两三个人的长沙发；美式多说 sofa、couch。",
@@ -149469,7 +149469,7 @@
  },
  "shhh": {
   "text": "-",
-  "batch": "cleanup-2026-12-20"
+  "batch": "repair-E-037"
  },
  "shiatsu": {
   "text": "日语“指压”：用手指按压穴位的日式按摩。",
@@ -149733,7 +149733,7 @@
  },
  "shitfaced": {
   "text": "-",
-  "batch": "cleanup-2026-12-20"
+  "batch": "repair-E-037"
  },
  "shithead": {
   "text": "粗俗骂人话，相当于“混蛋”，正式场合别用。",
@@ -149749,7 +149749,7 @@
  },
  "shitload": {
   "text": "-",
-  "batch": "cleanup-2026-12-20"
+  "batch": "repair-E-037"
  },
  "shitty": {
   "text": "粗俗口语，由 shit 来：东西烂、天气糟、自己心情差都说 shitty；说人对你 shitty 是做事缺德、不厚道。比 crappy 更冲。",
@@ -149860,8 +149860,8 @@
   "batch": "repair-D-011"
  },
  "shoo-in": {
-  "text": "-",
-  "batch": "cleanup-2026-12-20"
+  "text": "据说源自赛马中被“赶着”稳赢的马：板上钉钉的赢家。",
+  "batch": "repair-E-036"
  },
  "shoot": {
   "text": "核心是“快速射出”：开枪射击、射门投篮；拍摄照片影片；猛冲、猛增（shoot up）；植物冒出的嫩芽。",
@@ -150136,8 +150136,8 @@
   "batch": "repair-D-040"
  },
  "short-handed": {
-  "text": "-",
-  "batch": "cleanup-2026-12-20"
+  "text": "short + handed：少了几双手：人手不够的，冰球里也指少一人作战。",
+  "batch": "repair-E-036"
  },
  "short-lived": {
   "text": "存在时间很短的（昙花一现的流行、短命的政府）。",
@@ -150148,8 +150148,8 @@
   "batch": "repair-B-108"
  },
  "short-staffed": {
-  "text": "-",
-  "batch": "cleanup-2026-12-20"
+  "text": "short + staffed：员工配得不够的，常见于医院餐厅。",
+  "batch": "repair-E-036"
  },
  "shortage": {
   "text": "short 的名词：东西不够用的短缺（water shortage 缺水），比 lack 更偏供不应求。",
@@ -150185,7 +150185,7 @@
  },
  "shortie": {
   "text": "-",
-  "batch": "cleanup-2026-12-20"
+  "batch": "repair-E-036"
  },
  "shortlist": {
   "text": "short + list：从众多候选人里筛出来的最后几人的入围名单（shortlisted for the Booker Prize 入围布克奖短名单）；动词列入决选名单。",
@@ -150260,8 +150260,8 @@
   "batch": "cleanup-2026-12-20"
  },
  "shoulda": {
-  "text": "-",
-  "batch": "cleanup-2026-12-20"
+  "text": "should have 的口语连读：早该，shoulda known better。",
+  "batch": "repair-E-036"
  },
  "shoulder": {
   "text": "肩膀；用肩膀扛就是承担责任；公路的路肩；give sb the cold shoulder 是冷落某人。",
@@ -150516,8 +150516,8 @@
   "batch": "repair-E-029"
  },
  "shri": {
-  "text": "-",
-  "batch": "cleanup-2026-12-20"
+  "text": "梵语“吉祥、荣耀”：印度对男性的尊称，相当于“先生”，也冠在神名前。",
+  "batch": "repair-E-036"
  },
  "shriek": {
   "text": "因恐惧、痛苦或狂喜发出的尖厉刺耳的叫声；比 scream 更尖、更短促。",
@@ -150684,12 +150684,12 @@
   "batch": "repair-P1-022"
  },
  "shut-eye": {
-  "text": "小睡（get some shut-eye）。",
-  "batch": "2026-12-20-round-11"
+  "text": "shut + eye：合上眼小睡一会儿，get some shut-eye。",
+  "batch": "repair-E-036"
  },
  "shut-in": {
-  "text": "-",
-  "batch": "cleanup-2026-12-20"
+  "text": "shut + in：因病残长年闭门不出的人。",
+  "batch": "repair-E-036"
  },
  "shutdown": {
   "text": "shut down 的名词：工厂停产、政府关门（government shutdown 美国政府停摆）；电脑、设备关机。",
@@ -150876,8 +150876,8 @@
   "batch": "repair-P1-022"
  },
  "side-splitting": {
-  "text": "-",
-  "batch": "cleanup-2026-12-20"
+  "text": "side + splitting：笑得肚子两侧都要裂开，捧腹大笑的。",
+  "batch": "repair-E-036"
  },
  "sideband": {
   "text": "-",
@@ -151016,8 +151016,8 @@
   "batch": "2026-12-20-round-14"
  },
  "sight-read": {
-  "text": "-",
-  "batch": "cleanup-2026-12-20"
+  "text": "sight + read：拿到乐谱看一眼就直接演奏或唱出来。",
+  "batch": "repair-E-036"
  },
  "sightline": {
   "text": "-",
@@ -151288,8 +151288,8 @@
   "batch": "repair-P1-022"
  },
  "silver-tongued": {
-  "text": "-",
-  "batch": "cleanup-2026-12-20"
+  "text": "silver + tongued：舌头像银子一样：口若悬河、能说会道的。",
+  "batch": "repair-E-036"
  },
  "silverback": {
   "text": "silver + back：背上毛发变银白的成年雄性大猩猩，是一群的首领。",
@@ -151361,7 +151361,7 @@
  },
  "simpleminded": {
   "text": "-",
-  "batch": "cleanup-2026-12-20"
+  "batch": "repair-E-036"
  },
  "simpleton": {
   "text": "头脑简单、容易被骗的傻子（民间故事里的傻小子）；比 fool 更强调憨。",
@@ -151557,7 +151557,7 @@
  },
  "singlehandedly": {
   "text": "-",
-  "batch": "cleanup-2026-12-20"
+  "batch": "repair-E-037"
  },
  "singlet": {
   "text": "单层：运动员穿的无袖背心，田径服、摔跤连体服；英国也指男士贴身汗背心，美国叫 tank top。",
@@ -151824,8 +151824,8 @@
   "batch": "cleanup-2026-12-20"
  },
  "situ": {
-  "text": "in situ 是在原处。",
-  "batch": "2026-12-20-round-11"
+  "text": "同一个来源，拉丁语“位置”：只用在 in situ 里，就地、在原处。",
+  "batch": "repair-E-036"
  },
  "situate": {
   "text": "site（位置）的动词：多用被动 be situated in，表示建筑、城市坐落于（The hotel is situated by the lake）；把事放到某背景中看。",
@@ -151865,7 +151865,7 @@
  },
  "six-figure": {
   "text": "-",
-  "batch": "cleanup-2026-12-20"
+  "batch": "repair-E-036"
  },
  "six-pack": {
   "text": "六罐或六瓶装的一提啤酒、饮料；比喻腹部练出来的六块腹肌，像排列整齐的六罐啤酒。",
@@ -152176,8 +152176,8 @@
   "batch": "repair-B-032"
  },
  "skinny-dip": {
-  "text": "-",
-  "batch": "cleanup-2026-12-20"
+  "text": "skinny 光着皮肤 + dip：光着身子下水游泳。",
+  "batch": "repair-E-036"
  },
  "skintight": {
   "text": "skin + tight：紧得像第二层皮肤的。",
@@ -152320,8 +152320,8 @@
   "batch": "repair-D-027"
  },
  "skywriting": {
-  "text": "空中写字。",
-  "batch": "2026-12-20-round-11"
+  "text": "sky + writing：飞机喷烟在天上写字，多为广告或求婚。",
+  "batch": "repair-E-036"
  },
  "slab": {
   "text": "又宽又厚的一大块平板（a concrete slab 混凝土板，a slab of meat 一大块肉），比 slice 厚得多。",
@@ -152336,8 +152336,8 @@
   "batch": "2026-12-20-round-14"
  },
  "slack-jawed": {
-  "text": "-",
-  "batch": "cleanup-2026-12-20"
+  "text": "slack 松 + jawed：下巴松垮张着嘴，看呆了的。",
+  "batch": "repair-E-036"
  },
  "slacken": {
   "text": "slack 的动词：速度、劲头放慢、减弱（the rain slackened 雨势减弱，经济增速放缓）；把绳子放松（slacken the rope）。",
@@ -152424,12 +152424,12 @@
   "batch": "cleanup-2026-12-20"
  },
  "slap-bang": {
-  "text": "-",
-  "batch": "cleanup-2026-12-20"
+  "text": "slap + bang 啪嗒一声：英国口语，不偏不倚正好落在，slap-bang in the middle。",
+  "batch": "repair-E-036"
  },
  "slap-up": {
   "text": "-",
-  "batch": "cleanup-2026-12-20"
+  "batch": "repair-E-036"
  },
  "slapdash": {
   "text": "slap + dash：做事三下五除二、潦草马虎的（a slapdash job 粗制滥造的活儿，作业乱糊一气），比 careless 更强调匆忙敷衍；副词草率地。",
@@ -152701,7 +152701,7 @@
  },
  "slenderize": {
   "text": "-",
-  "batch": "cleanup-2026-12-20"
+  "batch": "repair-E-036"
  },
  "sleuth": {
   "text": "口语：侦探、擅长查案的人（业余侦探）；作动词指像侦探一样追查线索。",
@@ -152725,7 +152725,7 @@
  },
  "slicken": {
   "text": "-",
-  "batch": "cleanup-2026-12-20"
+  "batch": "repair-E-036"
  },
  "slide": {
   "text": "核心是“顺着表面滑过去”：滑动、滑落；悄悄溜过去；滑梯、一张张推过去的幻灯片；价格、状况一路往下滑。",
@@ -152864,8 +152864,8 @@
   "batch": "cleanup-2026-12-20"
  },
  "slip-up": {
-  "text": "-",
-  "batch": "cleanup-2026-12-20"
+  "text": "slip 滑 + up：一不小心出的小差错。",
+  "batch": "repair-E-036"
  },
  "slipcover": {
   "text": "美国说法：可以拆下来洗、套在沙发或椅子外面的布套，换个颜色就像换了家具；书外面的硬纸书套。",
@@ -152905,7 +152905,7 @@
  },
  "slipup": {
   "text": "-",
-  "batch": "cleanup-2026-12-20"
+  "batch": "repair-E-036"
  },
  "slipway": {
   "text": "slip 滑 + way：船厂里斜向水面、让新船滑下水的船台。",
@@ -153129,7 +153129,7 @@
  },
  "slummy": {
   "text": "-",
-  "batch": "cleanup-2026-12-20"
+  "batch": "repair-E-036"
  },
  "slump": {
   "text": "价格、销量一下子暴跌（Sales slumped 销量骤降）；经济不景气；累得一下瘫坐（slump into a chair）；球员、球队的低迷期。",
@@ -153172,8 +153172,8 @@
   "batch": "repair-D-001"
  },
  "sluttish": {
-  "text": "-",
-  "batch": "cleanup-2026-12-20"
+  "text": "旧时说女人邋遢或放荡，带贬损，慎用。",
+  "batch": "repair-E-036"
  },
  "slutty": {
   "text": "-",
@@ -153204,8 +153204,8 @@
   "batch": "2026-12-20-round-17"
  },
  "smackdown": {
-  "text": "-",
-  "batch": "cleanup-2026-12-20"
+  "text": "smack 拍打 + down：摔角里把对手狠狠摔倒：激烈的对决或痛斥。",
+  "batch": "repair-E-037"
  },
  "small": {
   "text": "“小的”：尺寸、数量、重要性都小；比 little 更客观，little 常带感情色彩。",
@@ -153268,12 +153268,12 @@
   "batch": "repair-P1-036"
  },
  "small-minded": {
-  "text": "小心眼的。",
-  "batch": "2026-12-20-round-11"
+  "text": "small + minded：心眼小、斤斤计较的，与 broad-minded 相对。",
+  "batch": "repair-E-036"
  },
  "small-time": {
-  "text": "-",
-  "batch": "cleanup-2026-12-20"
+  "text": "small + time：小打小闹、不入流的，small-time crook 是小毛贼。",
+  "batch": "repair-E-036"
  },
  "smallholder": {
   "text": "-",
@@ -153296,8 +153296,8 @@
   "batch": "repair-C-011"
  },
  "smalls": {
-  "text": "-",
-  "batch": "cleanup-2026-12-20"
+  "text": "small + s：英国口语里的贴身内衣裤，晾衣绳上的那些小件。",
+  "batch": "repair-E-036"
  },
  "smarmy": {
   "text": "英式口语：油腔滑调、虚情假意献殷勤的（油嘴滑舌的推销员）；比 oily 更口语。",
@@ -153337,11 +153337,11 @@
  },
  "smartphone": {
   "text": "-",
-  "batch": "cleanup-2026-12-20"
+  "batch": "repair-E-036"
  },
  "smartwatch": {
-  "text": "-",
-  "batch": "cleanup-2026-12-20"
+  "text": "smart + watch：能看消息、测心率的智能手表。",
+  "batch": "repair-E-037"
  },
  "smarty": {
   "text": "smart + -y：口语里自作聪明、爱卖弄的人，smarty-pants。",
@@ -153372,12 +153372,12 @@
   "batch": "cleanup-2026-12-20"
  },
  "smashup": {
-  "text": "严重撞车。",
-  "batch": "2026-12-20-round-11"
+  "text": "-",
+  "batch": "repair-E-036"
  },
  "smatter": {
   "text": "-",
-  "batch": "cleanup-2026-12-20"
+  "batch": "repair-E-036"
  },
  "smattering": {
   "text": "一点点、零星的（a smattering of applause 零星的掌声）；对一门语言、知识只懂点皮毛（a smattering of French 会几句法语）。",
@@ -153440,8 +153440,8 @@
   "batch": "repair-C-042"
  },
  "smidge": {
-  "text": "-",
-  "batch": "cleanup-2026-12-20"
+  "text": "smidgen 的截短：一丁点儿，a smidge more salt。",
+  "batch": "repair-E-036"
  },
  "smidgen": {
   "text": "口语：一丁点儿，a smidgen of salt，比 a bit 更小。",
@@ -153476,8 +153476,8 @@
   "batch": "repair-B-004"
  },
  "smithereens": {
-  "text": "-",
-  "batch": "cleanup-2026-12-20"
+  "text": "来自爱尔兰语 smidirín 碎片：炸得粉碎的碎片，blow to smithereens。",
+  "batch": "repair-E-036"
  },
  "smithy": {
   "text": "smith 铁匠 + -y 场所：炉火通红、叮当打铁的乡村铁匠铺。",
@@ -153588,8 +153588,8 @@
   "batch": "cleanup-2026-12-20"
  },
  "smooth-talking": {
-  "text": "-",
-  "batch": "cleanup-2026-12-20"
+  "text": "smooth + talking：说话圆滑动听、让人放下戒心的，常暗含不可信。",
+  "batch": "repair-E-036"
  },
  "smoothie": {
   "text": "用水果、酸奶、冰块打成的浓稠冷饮；也指说话圆滑、讨人喜欢的男人，带点不信任。",
@@ -153660,8 +153660,8 @@
   "batch": "repair-B-059"
  },
  "snaggletooth": {
-  "text": "-",
-  "batch": "cleanup-2026-12-20"
+  "text": "snag 尖角 + tooth：长歪了往外龇的牙。",
+  "batch": "repair-E-036"
  },
  "snail": {
   "text": "背着螺旋壳、爬过留下黏液痕的蜗牛；at a snail's pace 是慢得像蜗牛爬；没壳的是 slug。",
@@ -153988,8 +153988,8 @@
   "batch": "repair-D-013"
  },
  "snot-nosed": {
-  "text": "-",
-  "batch": "cleanup-2026-12-20"
+  "text": "snot 鼻涕 + nosed：还挂着鼻涕的：乳臭未干、毛头小子的。",
+  "batch": "repair-E-036"
  },
  "snotty": {
   "text": "字面流着鼻涕的；口语比喻态度傲慢、看不起人，像被宠坏的小孩，a snotty waiter。",
@@ -154436,8 +154436,8 @@
   "batch": "2026-12-20-round-02"
  },
  "socio": {
-  "text": "-",
-  "batch": "cleanup-2026-12-20"
+  "text": "拉丁语 socius 同伴：sociology 社会学、socioeconomic 社会经济的前缀。",
+  "batch": "repair-E-036"
  },
  "sociocultural": {
   "text": "同时涉及社会和文化两方面的（社会文化背景）。",
@@ -154604,20 +154604,20 @@
   "batch": "cleanup-2026-12-20"
  },
  "soft-boiled": {
-  "text": "-",
-  "batch": "cleanup-2026-12-20"
+  "text": "soft + boiled：蛋白凝固、蛋黄还流心的溏心蛋；hard-boiled 是全熟。",
+  "batch": "repair-E-036"
  },
  "soft-hearted": {
   "text": "-",
-  "batch": "cleanup-2026-12-20"
+  "batch": "repair-E-036"
  },
  "soft-pedal": {
-  "text": "-",
-  "batch": "cleanup-2026-12-20"
+  "text": "soft pedal 钢琴弱音踏板：把事情的严重性轻描淡写。",
+  "batch": "repair-E-036"
  },
  "soft-spoken": {
   "text": "-",
-  "batch": "cleanup-2026-12-20"
+  "batch": "repair-E-036"
  },
  "softball": {
   "text": "比棒球球大、投手下手投球的垒球；美式口语里送分题般好答的问题（a softball question），与刁钻的 hardball 相对。",
@@ -154641,7 +154641,7 @@
  },
  "softheaded": {
   "text": "-",
-  "batch": "cleanup-2026-12-20"
+  "batch": "repair-E-036"
  },
  "softie": {
   "text": "soft + -ie：心软、一见可怜就掉泪的人，常带亲昵。",
@@ -154652,8 +154652,8 @@
   "batch": "repair-B-021"
  },
  "softly-softly": {
-  "text": "-",
-  "batch": "cleanup-2026-12-20"
+  "text": "源自谚语 softly softly catchee monkey：英国说法，稳扎稳打、不急不躁的。",
+  "batch": "repair-E-036"
  },
  "softness": {
   "text": "soft 的名词：摸着软乎乎的柔嫩（婴儿皮肤、羊绒）；心太软、下不了狠手；市场需求疲软、价格往下走（softness in demand）。",
@@ -154797,11 +154797,11 @@
  },
  "soliloquist": {
   "text": "-",
-  "batch": "cleanup-2026-12-20"
+  "batch": "repair-E-036"
  },
  "soliloquize": {
   "text": "-",
-  "batch": "cleanup-2026-12-20"
+  "batch": "repair-E-036"
  },
  "soliloquy": {
   "text": "solus 独自 + loqui 说：剧中角色独自在台上自言自语，如哈姆雷特的“生存还是毁灭”。",
@@ -154956,8 +154956,8 @@
   "batch": "repair-P1-022"
  },
  "somethings": {
-  "text": "twenty-somethings 是二十几岁的人。",
-  "batch": "2026-12-20-round-11"
+  "text": "-",
+  "batch": "repair-E-036"
  },
  "sometime": {
   "text": "将来或过去某个说不准的时候（sometime next week 下周某天），注意和 sometimes（有时）区分；形容词以前的、前任的。",
@@ -155085,7 +155085,7 @@
  },
  "sooo": {
   "text": "-",
-  "batch": "cleanup-2026-12-20"
+  "batch": "repair-E-037"
  },
  "soot": {
   "text": "东西燃烧后留下的黑色细粉末（烟囱里的烟灰、厨房墙上的油烟）。",
@@ -155108,8 +155108,8 @@
   "batch": "repair-E-015"
  },
  "soothsaying": {
-  "text": "-",
-  "batch": "cleanup-2026-12-20"
+  "text": "sooth 真相 + saying：说出真相：预言未来、算命。",
+  "batch": "repair-E-036"
  },
  "sooty": {
   "text": "soot 煤烟 + -y：被烟熏得黑乎乎的，常形容烟囱、炉子、旧城墙。",
@@ -155273,11 +155273,11 @@
  },
  "soul-destroying": {
   "text": "-",
-  "batch": "cleanup-2026-12-20"
+  "batch": "repair-E-036"
  },
  "soul-searching": {
-  "text": "-",
-  "batch": "cleanup-2026-12-20"
+  "text": "soul + searching：在灵魂深处搜寻：深刻自省，反复问自己对不对。",
+  "batch": "repair-E-036"
  },
  "soulful": {
   "text": "soul + ful：饱含深情、打动人心的（soulful eyes 深情的眼睛，a soulful voice 有感染力的嗓音）；音乐带灵魂乐风格的（艾瑞莎·富兰克林）。",
@@ -155592,8 +155592,8 @@
   "batch": "repair-E-007"
  },
  "spacetime": {
-  "text": "-",
-  "batch": "cleanup-2026-12-20"
+  "text": "space + time：爱因斯坦相对论里，空间三维加时间合成的四维时空。",
+  "batch": "repair-E-036"
  },
  "spacious": {
   "text": "房间、车内宽敞、空间大的（宽敞的客厅）；比 large 更强调住着舒服。",
@@ -155624,8 +155624,8 @@
   "batch": "repair-E-011"
  },
  "spamming": {
-  "text": "-",
-  "batch": "cleanup-2026-12-20"
+  "text": "源自 Monty Python 小品里反复喊“午餐肉”：狂发垃圾邮件或刷屏。",
+  "batch": "repair-E-036"
  },
  "span": {
   "text": "一段时间的跨度（attention span 注意力持续时间，life span 寿命）；桥梁横跨两岸、跨越几十年；桥墩之间的跨度；原指张开手掌的宽度。",
@@ -156105,7 +156105,7 @@
  },
  "spectrogram": {
   "text": "-",
-  "batch": "cleanup-2026-12-20"
+  "batch": "repair-E-036"
  },
  "spectrograph": {
   "text": "-",
@@ -156260,8 +156260,8 @@
   "batch": "cleanup-2026-12-20"
  },
  "spelunking": {
-  "text": "-",
-  "batch": "cleanup-2026-12-20"
+  "text": "拉丁语 spelunca 洞穴：钻进地下洞穴探险，业余爱好者的说法。",
+  "batch": "repair-E-036"
  },
  "spend": {
   "text": "“花费”钱或时间（spend time doing）；把精力耗尽。比 cost 主语是人，cost 主语是物。",
@@ -156301,7 +156301,7 @@
  },
  "spermicidal": {
   "text": "-",
-  "batch": "cleanup-2026-12-20"
+  "batch": "repair-E-036"
  },
  "spew": {
   "text": "像火山、喷泉一样大量喷出（The volcano spewed lava 火山喷出岩浆）；比喻滔滔不绝地喷出脏话、仇恨言论；口语里呕吐。",
@@ -156360,16 +156360,16 @@
   "batch": "repair-D-018"
  },
  "spidey": {
-  "text": "-",
-  "batch": "cleanup-2026-12-20"
+  "text": "同一个来源，Spider-Man 的昵称：spidey sense 是蜘蛛侠式的危险直觉。",
+  "batch": "repair-E-037"
  },
  "spiel": {
   "text": "德语“戏”，经意第绪语：推销员背得滚瓜烂熟、滔滔不绝的说辞，带贬义。",
   "batch": "repair-E-007"
  },
  "spiffed": {
-  "text": "打扮漂亮（spiffed up）。",
-  "batch": "2026-12-20-round-11"
+  "text": "-",
+  "batch": "repair-E-036"
  },
  "spiffy": {
   "text": "美国口语：打扮得漂亮利落的，比 smart 更俏皮。",
@@ -156492,12 +156492,12 @@
   "batch": "repair-B-028"
  },
  "spine-chilling": {
-  "text": "-",
-  "batch": "cleanup-2026-12-20"
+  "text": "spine + chilling：吓得脊背发凉的。",
+  "batch": "repair-E-036"
  },
  "spine-tingling": {
-  "text": "-",
-  "batch": "cleanup-2026-12-20"
+  "text": "spine + tingling 刺麻：激动或紧张得背脊一阵发麻的。",
+  "batch": "repair-E-036"
  },
  "spined": {
   "text": "spine 的形容词：浑身扎手、长满尖刺的（刺猬、仙人掌、背鳍带刺的鱼）；长着一根脊梁骨的；精装书背上那条书脊的（leather-spined 皮面书脊）。",
@@ -156573,7 +156573,7 @@
  },
  "spiritualistic": {
   "text": "-",
-  "batch": "cleanup-2026-12-20"
+  "batch": "repair-E-036"
  },
  "spirituality": {
   "text": "spiritual 的名词：对灵魂、内心精神层面的关注和追求，可以与宗教无关（spirituality and meditation 灵性与冥想）。",
@@ -156700,8 +156700,8 @@
   "batch": "cleanup-2026-12-20"
  },
  "splendiferous": {
-  "text": "-",
-  "batch": "cleanup-2026-12-20"
+  "text": "splendid 的戏谑加长版：棒极了、华丽得不得了的。",
+  "batch": "repair-E-036"
  },
  "splendor": {
   "text": "美式拼法：宏伟壮丽、富丽堂皇（故宫的壮丽）。",
@@ -156709,7 +156709,7 @@
  },
  "splendorous": {
   "text": "-",
-  "batch": "cleanup-2026-12-20"
+  "batch": "repair-E-036"
  },
  "splendour": {
   "text": "英式拼法：宏伟壮丽、金碧辉煌（凡尔赛宫的富丽堂皇）；比 beauty 更强调气派。",
@@ -157260,8 +157260,8 @@
   "batch": "cleanup-2026-12-20"
  },
  "spur-of-the-moment": {
-  "text": "-",
-  "batch": "cleanup-2026-12-20"
+  "text": "spur 马刺：被一时冲动刺一下：心血来潮、临时起意的。",
+  "batch": "repair-E-036"
  },
  "spurious": {
   "text": "拉丁语“私生的”：看着像真的、其实是假的；推理似是而非的（spurious correlation 伪相关，冰淇淋销量和溺水人数）。",
@@ -157668,12 +157668,12 @@
   "batch": "cleanup-2026-12-20"
  },
  "stage-manage": {
-  "text": "-",
-  "batch": "cleanup-2026-12-20"
+  "text": "stage manager 舞台监督：在幕后精心安排，让事情看似自然发生。",
+  "batch": "repair-E-036"
  },
  "stage-struck": {
-  "text": "-",
-  "batch": "cleanup-2026-12-20"
+  "text": "stage + struck 着迷：迷上舞台、一心想当演员的。",
+  "batch": "repair-E-036"
  },
  "stagecoach": {
   "text": "西部片里几匹马拉、按固定路线分段换马载客的驿马车。",
@@ -158121,11 +158121,11 @@
  },
  "stand-alone": {
   "text": "-",
-  "batch": "cleanup-2026-12-20"
+  "batch": "repair-E-036"
  },
  "stand-in": {
-  "text": "-",
-  "batch": "cleanup-2026-12-20"
+  "text": "stand in 顶替：替主角站位打光的替身，也泛指临时代替的人。",
+  "batch": "repair-E-036"
  },
  "stand-off": {
   "text": "双方互不让步、相持不下的僵局、对峙（警匪对峙）。",
@@ -158133,7 +158133,7 @@
  },
  "stand-offish": {
   "text": "-",
-  "batch": "cleanup-2026-12-20"
+  "batch": "repair-E-036"
  },
  "stand-up comedy": {
   "text": "-",
@@ -158276,8 +158276,8 @@
   "batch": "repair-C-051"
  },
  "star-studded": {
-  "text": "-",
-  "batch": "cleanup-2026-12-20"
+  "text": "star + studded 镶满：像镶满星星一样，明星云集的。",
+  "batch": "repair-E-036"
  },
  "starboard": {
   "text": "steer + board：船头朝前站着时右手那一边的右舷（古代船舵装在右侧），与左舷 port 相对；飞机的右侧。",
@@ -158364,8 +158364,8 @@
   "batch": "repair-D-002"
  },
  "starry-eyed": {
-  "text": "-",
-  "batch": "cleanup-2026-12-20"
+  "text": "starry + eyed：眼里闪着星星：天真乐观、满脑子美好幻想的。",
+  "batch": "repair-E-036"
  },
  "stars in one's eyes": {
   "text": "成名憧憬。",
@@ -158376,8 +158376,8 @@
   "batch": "repair-E-001"
  },
  "starstruck": {
-  "text": "见名人激动的。",
-  "batch": "2026-12-20-round-11"
+  "text": "star + struck：见到偶像激动得手足无措的。",
+  "batch": "repair-E-036"
  },
  "start": {
   "text": "核心是“开始、启动”：开始做、发动机器（start the car）；起点；身体猛地一惊（start）。比 begin 更口语、更多用途。",
@@ -158804,8 +158804,8 @@
   "batch": "2026-12-20-round-14"
  },
  "stay-at-home": {
-  "text": "-",
-  "batch": "cleanup-2026-12-20"
+  "text": "stay + at + home：不出去工作、在家带孩子的，stay-at-home mom。",
+  "batch": "repair-E-036"
  },
  "staying power": {
   "text": "长跑选手坚持到终点的耐力；比喻产品、潮流经久不衰的生命力。",
@@ -158916,8 +158916,8 @@
   "batch": "repair-B-075"
  },
  "steampunk": {
-  "text": "-",
-  "batch": "cleanup-2026-12-20"
+  "text": "steam + punk：把维多利亚时代的蒸汽机械和科幻混搭的复古风格。",
+  "batch": "repair-E-037"
  },
  "steamroll": {
   "text": "用蒸汽压路机把路面碾平；比喻不顾反对、以压倒性力量硬推法案，或把对手打得毫无还手之力，比 defeat 更粗暴。",
@@ -159161,15 +159161,15 @@
  },
  "step-by-step": {
   "text": "-",
-  "batch": "cleanup-2026-12-20"
+  "batch": "repair-E-036"
  },
  "stepbrother": {
   "text": "-",
   "batch": "repair-E-015"
  },
  "stepdad": {
-  "text": "-",
-  "batch": "cleanup-2026-12-20"
+  "text": "step- 继 + dad：继父的口语叫法。",
+  "batch": "repair-E-036"
  },
  "stepdaughter": {
   "text": "-",
@@ -159245,7 +159245,7 @@
  },
  "stereoscopy": {
   "text": "-",
-  "batch": "cleanup-2026-12-20"
+  "batch": "repair-E-036"
  },
  "stereotype": {
   "text": "原指印刷用的铅版，一印出来都一样：对某类人一成不变的刻板印象（gender stereotypes 性别刻板印象）。",
@@ -159336,8 +159336,8 @@
   "batch": "repair-E-027"
  },
  "stfu": {
-  "text": "-",
-  "batch": "cleanup-2026-12-20"
+  "text": "粗俗网络缩写 shut the f*** up：闭嘴，很冲，别在正式场合用。",
+  "batch": "repair-E-036"
  },
  "stick": {
   "text": "两个来源：名词是棍、棒、枝条；动词是刺、戳、插入，粘住、卡住，坚持（stick to），英式口语 can't stick 是受不了。",
@@ -159484,12 +159484,12 @@
   "batch": "cleanup-2026-12-20"
  },
  "stick-in-the-mud": {
-  "text": "-",
-  "batch": "cleanup-2026-12-20"
+  "text": "陷在泥里不动的人：死守老规矩、不肯尝鲜的老古板。",
+  "batch": "repair-E-036"
  },
  "stick-up": {
-  "text": "-",
-  "batch": "cleanup-2026-12-20"
+  "text": "源自劫匪喊的 Stick 'em up! 举起手来：拿枪逼人交钱的抢劫。",
+  "batch": "repair-E-036"
  },
  "stickball": {
   "text": "stick + ball：纽约街头孩子用扫帚把和橡胶球打的简易棒球。",
@@ -159525,7 +159525,7 @@
  },
  "stickup": {
   "text": "-",
-  "batch": "cleanup-2026-12-20"
+  "batch": "repair-E-036"
  },
  "sticky": {
   "text": "黏糊糊、会粘手的（sticky rice 糯米）；天气湿热闷的；事情棘手难办的（a sticky situation）；sticky note 是便利贴。",
@@ -159560,8 +159560,8 @@
   "batch": "2026-12-20-round-14"
  },
  "stiff-necked": {
-  "text": "-",
-  "batch": "cleanup-2026-12-20"
+  "text": "stiff + necked：脖子硬不肯低头：固执傲慢的，圣经里形容桀骜的百姓。",
+  "batch": "repair-E-036"
  },
  "stiffen": {
   "text": "stiff 的动词：身体因害怕、寒冷而僵住（She stiffened at the sound 听到声音她身子一僵）；让东西变硬、加固；态度、决心变得更坚决。",
@@ -159812,8 +159812,8 @@
   "batch": "repair-P1-023"
  },
  "stock-still": {
-  "text": "-",
-  "batch": "cleanup-2026-12-20"
+  "text": "stock 树桩 + still：像树桩一样一动不动的。",
+  "batch": "repair-E-036"
  },
  "stockade": {
   "text": "用一根根削尖的木桩围成的防御栅栏、寨子（西部片里的木堡垒）；美式里的军事监狱。",
@@ -159845,7 +159845,7 @@
  },
  "stockings": {
   "text": "-",
-  "batch": "cleanup-2026-12-20"
+  "batch": "repair-E-036"
  },
  "stockist": {
   "text": "英式：进货、零售某品牌商品的经销店（官网列出的授权经销商）。",
@@ -159948,8 +159948,8 @@
   "batch": "cleanup-2026-12-20"
  },
  "stone-faced": {
-  "text": "-",
-  "batch": "cleanup-2026-12-20"
+  "text": "stone + faced：脸像石头一样毫无表情的。",
+  "batch": "repair-E-036"
  },
  "stonecutter": {
   "text": "手持锤凿开采、切割、雕刻石料的石匠；也指切割石材的机器。",
@@ -159989,7 +159989,7 @@
  },
  "stony-faced": {
   "text": "-",
-  "batch": "cleanup-2026-12-20"
+  "batch": "repair-E-036"
  },
  "stooge": {
   "text": "喜剧里专门挨打、被耍的配角，美国《三个臭皮匠》即 The Three Stooges；比喻被人利用、唯命是从的傀儡、走狗。",
@@ -160085,11 +160085,11 @@
  },
  "stop-and-go": {
   "text": "-",
-  "batch": "cleanup-2026-12-20"
+  "batch": "repair-E-036"
  },
  "stop-start": {
   "text": "-",
-  "batch": "cleanup-2026-12-20"
+  "batch": "repair-E-037"
  },
  "stopgap": {
   "text": "把缝隙先堵上：找不到正式方案前的临时措施、代课老师、过渡政府；比 temporary 更强调“只为应急”。",
@@ -160312,20 +160312,20 @@
   "batch": "repair-P1-023"
  },
  "straight-a": {
-  "text": "-",
-  "batch": "cleanup-2026-12-20"
+  "text": "全科都拿 A 的：品学兼优的尖子生。",
+  "batch": "repair-E-037"
  },
  "straight-faced": {
-  "text": "-",
-  "batch": "cleanup-2026-12-20"
+  "text": "straight + faced：脸绷得直直的：一本正经、憋住不笑的。",
+  "batch": "repair-E-036"
  },
  "straight-laced": {
-  "text": "古板拘谨的。",
-  "batch": "2026-12-20-round-11"
+  "text": "-",
+  "batch": "repair-E-036"
  },
  "straight-talking": {
   "text": "-",
-  "batch": "cleanup-2026-12-20"
+  "batch": "repair-E-037"
  },
  "straightaway": {
   "text": "二话不说、立刻马上（我马上就来，英式也写 straight away）；美式名词指赛车道、跑道上的直道。",
@@ -160376,8 +160376,8 @@
   "batch": "repair-B-070"
  },
  "strait-laced": {
-  "text": "古板拘谨的。",
-  "batch": "2026-12-20-round-11"
+  "text": "strait 紧 + laced：把紧身胸衣带子勒得紧紧的：拘谨古板、道德上过分严格的。",
+  "batch": "repair-E-036"
  },
  "straitened circumstances": {
   "text": "-",
@@ -160388,8 +160388,8 @@
   "batch": "repair-D-012"
  },
  "straitlaced": {
-  "text": "古板的。",
-  "batch": "2026-12-20-round-11"
+  "text": "-",
+  "batch": "repair-E-036"
  },
  "strand": {
   "text": "一根线、一缕头发（a strand of hair）；故事、论证里的一条线索；动词使搁浅、滞留（stranded at the airport 困在机场），原指船被困在岸边。",
@@ -160425,7 +160425,7 @@
  },
  "strangulate": {
   "text": "-",
-  "batch": "cleanup-2026-12-20"
+  "batch": "repair-E-036"
  },
  "strangulation": {
   "text": "strangle 的名词：用手、绳子勒住脖子致死（death by strangulation 被勒死）；医学上肠子、疝气绞窄、血流被掐断。",
@@ -161137,7 +161137,7 @@
  },
  "strummer": {
   "text": "-",
-  "batch": "cleanup-2026-12-20"
+  "batch": "repair-E-036"
  },
  "strumpet": {
   "text": "旧时贬称荡妇、妓女，有冒犯性，多见于古典文学。",
@@ -161216,8 +161216,8 @@
   "batch": "cleanup-2026-12-20"
  },
  "stuck-up": {
-  "text": "-",
-  "batch": "cleanup-2026-12-20"
+  "text": "stuck + up：鼻子翘到天上：傲慢自大、瞧不起人的。",
+  "batch": "repair-E-036"
  },
  "stud": {
   "text": "皮衣、皮带上的金属饰钉；耳钉（diamond studs 钻石耳钉）；配种用的种马、种马场；俚语里性感猛男；be studded with 是缀满了（星星、钻石）。",
@@ -161537,7 +161537,7 @@
  },
  "subfreezing": {
   "text": "-",
-  "batch": "cleanup-2026-12-20"
+  "batch": "repair-E-036"
  },
  "subgroup": {
   "text": "一个大群体里再细分出来的小组、子群。",
@@ -161625,7 +161625,7 @@
  },
  "submerse": {
   "text": "-",
-  "batch": "cleanup-2026-12-20"
+  "batch": "repair-E-036"
  },
  "submersed": {
   "text": "-",
@@ -161833,7 +161833,7 @@
  },
  "subterraneous": {
   "text": "-",
-  "batch": "cleanup-2026-12-20"
+  "batch": "repair-E-036"
  },
  "subtext": {
   "text": "sub- 下面 + text：话语表面之下没说出来的意思，潜台词。",
@@ -162092,8 +162092,8 @@
   "batch": "repair-B-003"
  },
  "sudoku": {
-  "text": "-",
-  "batch": "cleanup-2026-12-20"
+  "text": "日语“数字独身”的缩略：每行每列每宫都填 1 到 9 不重复的数独。",
+  "batch": "repair-E-036"
  },
  "suds": {
   "text": "洗碗、洗衣时满盆的肥皂泡沫；美国俚语里因为啤酒也冒泡，所以管啤酒叫 suds。",
@@ -162216,8 +162216,8 @@
   "batch": "cleanup-2026-12-20"
  },
  "sugar-coat": {
-  "text": "-",
-  "batch": "cleanup-2026-12-20"
+  "text": "sugar + coat：给药丸裹糖衣：把坏消息说得好听些。",
+  "batch": "repair-E-036"
  },
  "sugarcane": {
   "text": "-",
@@ -163009,7 +163009,7 @@
  },
  "sure-fire": {
   "text": "-",
-  "batch": "cleanup-2026-12-20"
+  "batch": "repair-E-036"
  },
  "sure-footed": {
   "text": "在山路、冰面上脚步稳当、不打滑，像山羊一样；比喻处事沉着有把握、不出差错，比 confident 更强调“稳”。",
@@ -163020,8 +163020,8 @@
   "batch": "repair-E-030"
  },
  "surefooted": {
-  "text": "-",
-  "batch": "cleanup-2026-12-20"
+  "text": "sure + footed：走山路脚下稳当不打滑，比喻处事稳妥。",
+  "batch": "repair-E-036"
  },
  "surely": {
   "text": "表示确信或惊讶“想必、肯定”（Surely you know?）；美式“当然”。不是 certainly 的完全同义。",
@@ -163633,7 +163633,7 @@
  },
  "sweepings": {
   "text": "-",
-  "batch": "cleanup-2026-12-20"
+  "batch": "repair-E-036"
  },
  "sweepstake": {
   "text": "sweep + stake 赌注：赢家把所有赌注“一扫而光”：抽奖赌博活动，美国多作 sweepstakes。",
@@ -163692,8 +163692,8 @@
   "batch": "2026-12-20-round-14"
  },
  "sweet-talk": {
-  "text": "-",
-  "batch": "cleanup-2026-12-20"
+  "text": "sweet + talk：嘴上抹蜜、说好话把人哄得心甘情愿。",
+  "batch": "repair-E-036"
  },
  "sweetcorn": {
   "text": "-",
@@ -164221,7 +164221,7 @@
  },
  "synchronism": {
   "text": "-",
-  "batch": "cleanup-2026-12-20"
+  "batch": "repair-E-036"
  },
  "synchronistic": {
   "text": "荣格提出的“共时性”：两件事没有因果关系却同时发生，且让人觉得别有深意，比如刚想到某人对方就来电话，比 coincidental 多了“意义”。",
@@ -164268,8 +164268,8 @@
   "batch": "repair-B-023"
  },
  "synergetic": {
-  "text": "协同的。",
-  "batch": "2026-12-20-round-11"
+  "text": "-",
+  "batch": "repair-E-036"
  },
  "synergic": {
   "text": "几方合作时产生一加一大于二效果的协同的。",
@@ -164284,8 +164284,8 @@
   "batch": "repair-E-009"
  },
  "synergize": {
-  "text": "协同增效。",
-  "batch": "2026-12-20-round-11"
+  "text": "-",
+  "batch": "repair-E-036"
  },
  "synergy": {
   "text": "几方合作后产生一加一大于二的协同效应（公司合并的协同效应）。",
@@ -164313,7 +164313,7 @@
  },
  "synopsize": {
   "text": "-",
-  "batch": "cleanup-2026-12-20"
+  "batch": "repair-E-036"
  },
  "synoptic": {
   "text": "syn + optic 看：一眼看全局、概括性的（a synoptic overview 概览）；天气学的（synoptic chart 天气图）；《圣经》里内容相近的对观福音书。",
@@ -164652,8 +164652,8 @@
   "batch": "repair-C-051"
  },
  "tailor-make": {
-  "text": "-",
-  "batch": "cleanup-2026-12-20"
+  "text": "tailor 裁缝 + make：像裁缝量体裁衣一样专门定制。",
+  "batch": "repair-E-036"
  },
  "tailoring": {
   "text": "裁缝按身材量体裁衣的手艺，西装好看全在剪裁做工；引申为按具体需要量身定制、调整，如课程、方案的 tailoring。",
@@ -166008,12 +166008,12 @@
   "batch": "repair-P1-024"
  },
  "take-it-or-leave-it": {
-  "text": "-",
-  "batch": "cleanup-2026-12-20"
+  "text": "要就拿走，不要拉倒：不容讨价还价的。",
+  "batch": "repair-E-037"
  },
  "take-no-prisoners": {
-  "text": "-",
-  "batch": "cleanup-2026-12-20"
+  "text": "不留俘虏：毫不留情、一路杀到底的。",
+  "batch": "repair-E-036"
  },
  "takeaway": {
   "text": "拿走带回去的东西：英国的外卖饭菜和外卖店；美式商务里指会议、讲座后值得记住的要点，key takeaway。",
@@ -166064,8 +166064,8 @@
   "batch": "cleanup-2026-12-20"
  },
  "takings": {
-  "text": "-",
-  "batch": "cleanup-2026-12-20"
+  "text": "take + -ings：商店、剧院一天收进来的营业款。",
+  "batch": "repair-E-036"
  },
  "talc": {
   "text": "最软的矿物滑石，磨成粉就是爽身粉。",
@@ -166352,8 +166352,8 @@
   "batch": "repair-B-068"
  },
  "tallyho": {
-  "text": "-",
-  "batch": "cleanup-2026-12-20"
+  "text": "猎人骑马望见狐狸时的喊声，据说来自法语 taïaut：嗬！冲啊！",
+  "batch": "repair-E-036"
  },
  "talon": {
   "text": "老鹰、猫头鹰等猛禽脚上钩状的锋利爪子，俯冲时用来抓牢猎物。",
@@ -166421,7 +166421,7 @@
  },
  "tangency": {
   "text": "-",
-  "batch": "cleanup-2026-12-20"
+  "batch": "repair-E-036"
  },
  "tangent": {
   "text": "拉丁语“接触”：几何里只碰圆周一点的切线；比喻说话从正题一点擦出去跑远了，go off on a tangent；三角函数里的正切。",
@@ -166528,8 +166528,8 @@
   "batch": "2026-12-20-round-15"
  },
  "tapas": {
-  "text": "西班牙小吃。",
-  "batch": "2026-12-20-round-11"
+  "text": "西班牙语 tapa 盖子，据说原是盖在酒杯上防虫的面包片：一小碟一小碟的下酒菜。",
+  "batch": "repair-E-036"
  },
  "tape": {
   "text": "窄长的带子：胶带、封条；录声音画面的磁带；动词是录音录像，也指用胶带粘；red tape 是繁文缛节。",
@@ -167040,8 +167040,8 @@
   "batch": "2026-12-20-round-15"
  },
  "tear-jerker": {
-  "text": "催泪片。",
-  "batch": "2026-12-20-round-11"
+  "text": "tear + jerker 拽的东西：硬把眼泪拽出来的催泪片。",
+  "batch": "repair-E-036"
  },
  "tearaway": {
   "text": "英国口语：横冲直撞、惹是生非的毛头小子；形容词指可以撕下的，如信封上的撕开条。",
@@ -167064,8 +167064,8 @@
   "batch": "repair-D-035"
  },
  "tearjerker": {
-  "text": "催泪作品。",
-  "batch": "2026-12-20-round-11"
+  "text": "-",
+  "batch": "repair-E-036"
  },
  "tearoom": {
   "text": "-",
@@ -167241,7 +167241,7 @@
  },
  "teeny-weeny": {
   "text": "-",
-  "batch": "cleanup-2026-12-20"
+  "batch": "repair-E-036"
  },
  "teenybopper": {
   "text": "teen + bopper 跳舞的人：六十年代追流行偶像、听流行乐的少女。",
@@ -167301,7 +167301,7 @@
  },
  "telefax": {
   "text": "-",
-  "batch": "cleanup-2026-12-20"
+  "batch": "repair-E-036"
  },
  "telegenic": {
   "text": "tele(vision) + -genic 适合…的：仿 photogenic 造：在电视上很上镜的。",
@@ -167384,12 +167384,12 @@
   "batch": "repair-D-014"
  },
  "teleport": {
-  "text": "瞬间传送。",
-  "batch": "2026-12-20-round-11"
+  "text": "tele- 远 + port 运送：科幻里一眨眼把人传送到远处。",
+  "batch": "repair-E-036"
  },
  "teleportation": {
-  "text": "瞬移。",
-  "batch": "2026-12-20-round-11"
+  "text": "-",
+  "batch": "repair-E-036"
  },
  "teleprompter": {
   "text": "tele- 远 + prompter 提词人：原为商标名，主持人、演讲者看着念稿的提词器。",
@@ -168089,7 +168089,7 @@
  },
  "testes": {
   "text": "-",
-  "batch": "cleanup-2026-12-20"
+  "batch": "repair-E-036"
  },
  "testicle": {
   "text": "男性和雄性动物阴囊里产生精子的睾丸。",
@@ -168132,8 +168132,8 @@
   "batch": "repair-E-008"
  },
  "tete-a-tete": {
-  "text": "两人私谈。",
-  "batch": "2026-12-20-round-11"
+  "text": "法语“头对头”：两个人凑近的私密谈话。",
+  "batch": "repair-E-036"
  },
  "tether": {
   "text": "用绳子把牛羊、气球拴在桩上；名词拴绳；at the end of one's tether 是忍耐到极限、崩溃边缘；手机开热点共享网络。",
@@ -168153,7 +168153,7 @@
  },
  "tetragon": {
   "text": "-",
-  "batch": "cleanup-2026-12-20"
+  "batch": "repair-E-036"
  },
  "tetrahedral": {
   "text": "-",
@@ -168188,8 +168188,8 @@
   "batch": "repair-B-033"
  },
  "texting": {
-  "text": "-",
-  "batch": "cleanup-2026-12-20"
+  "text": "text + -ing：用手机打字发短信。",
+  "batch": "repair-E-036"
  },
  "textual": {
   "text": "跟书面文字、文本本身有关的（文本分析、字面上的证据）。",
@@ -168216,8 +168216,8 @@
   "batch": "2026-12-20-round-02"
  },
  "thang": {
-  "text": "-",
-  "batch": "cleanup-2026-12-20"
+  "text": "同一个来源，thing 的美国南方及黑人英语读音：口语里“东西、那档子事”。",
+  "batch": "repair-E-036"
  },
  "thank": {
   "text": "感谢（thank you for…）；名词总用复数 thanks（Thanks a lot），thanks to 是“多亏了、由于”，可以是好事也可以是讽刺。",
@@ -169273,7 +169273,7 @@
  },
  "theatric": {
   "text": "-",
-  "batch": "cleanup-2026-12-20"
+  "batch": "repair-E-036"
  },
  "theatrical": {
   "text": "theatre 的形容词：戏剧、剧场的；举止做作、像演戏一样夸张的（夸张地叹气）；电影院线上映的。",
@@ -169661,11 +169661,11 @@
  },
  "thermic": {
   "text": "-",
-  "batch": "cleanup-2026-12-20"
+  "batch": "repair-E-036"
  },
  "thermo": {
-  "text": "-",
-  "batch": "cleanup-2026-12-20"
+  "text": "希腊语 thermē 热：thermometer 温度计、thermos 保温瓶的前缀。",
+  "batch": "repair-E-036"
  },
  "thermodynamic": {
   "text": "-",
@@ -169772,8 +169772,8 @@
   "batch": "2026-12-20-round-15"
  },
  "thick-skinned": {
-  "text": "-",
-  "batch": "cleanup-2026-12-20"
+  "text": "thick + skinned：脸皮厚、挨了批评也不在乎的。",
+  "batch": "repair-E-036"
  },
  "thicken": {
   "text": "thick 的动词：汤、酱汁变浓稠（thicken the sauce with flour 用面粉勾芡）；雾变浓；the plot thickens 是情节越来越复杂。",
@@ -169789,7 +169789,7 @@
  },
  "thickheaded": {
   "text": "-",
-  "batch": "cleanup-2026-12-20"
+  "batch": "repair-E-036"
  },
  "thickness": {
   "text": "thick 的名词：东西有多厚的厚度（2 cm in thickness 两厘米厚）；一层材料。",
@@ -169801,7 +169801,7 @@
  },
  "thickskulled": {
   "text": "-",
-  "batch": "cleanup-2026-12-20"
+  "batch": "repair-E-037"
  },
  "thief": {
   "text": "偷偷拿走别人东西的小偷（复数 thieves），偷窃行为是 theft；比 robber（抢劫犯）不用暴力。",
@@ -169868,8 +169868,8 @@
   "batch": "cleanup-2026-12-20"
  },
  "thin-skinned": {
-  "text": "脸皮薄、敏感的。",
-  "batch": "2026-12-20-round-11"
+  "text": "thin + skinned：脸皮薄、一点批评就受不了的，与 thick-skinned 相对。",
+  "batch": "repair-E-036"
  },
  "thine": {
   "text": "thou 的物主形式，古英语、《圣经》和莎士比亚里的“你的”，用在元音开头的名词前；现代只在仿古、宗教或开玩笑时用。",
@@ -169884,8 +169884,8 @@
   "batch": "repair-P1-038"
  },
  "thingamabob": {
-  "text": "那个啥东西。",
-  "batch": "2026-12-20-round-11"
+  "text": "-",
+  "batch": "repair-E-036"
  },
  "thingamajig": {
   "text": "thing + 无意义的后缀：口语里一时想不起名字的那个东西，同 doohickey。",
@@ -170117,11 +170117,11 @@
  },
  "third-party": {
   "text": "-",
-  "batch": "cleanup-2026-12-20"
+  "batch": "repair-E-036"
  },
  "third-rate": {
-  "text": "-",
-  "batch": "cleanup-2026-12-20"
+  "text": "third + rate：三等的：品质低劣、不入流的。",
+  "batch": "repair-E-036"
  },
  "thirdly": {
   "text": "一条条列举理由时说的“第三点”（firstly、secondly 之后）。",
@@ -170292,8 +170292,8 @@
   "batch": "repair-P1-025"
  },
  "thought-provoking": {
-  "text": "-",
-  "batch": "cleanup-2026-12-20"
+  "text": "thought + provoking 激起：让人看完忍不住想下去的。",
+  "batch": "repair-E-036"
  },
  "thoughtful": {
   "text": "thought + ful：想着别人、体贴周到的（a thoughtful gift 贴心的礼物）；若有所思、陷入沉思的（a thoughtful look）。",
@@ -171104,8 +171104,8 @@
   "batch": "cleanup-2026-12-20"
  },
  "tick-box": {
-  "text": "走形式打勾的（英）。",
-  "batch": "2026-12-20-round-11"
+  "text": "在方框里打勾：英国说法，走流程走形式、为打勾而做的。",
+  "batch": "repair-E-037"
  },
  "ticked off": {
   "text": "-",
@@ -171168,8 +171168,8 @@
   "batch": "repair-D-003"
  },
  "tiddlywinks": {
-  "text": "弹圆片游戏。",
-  "batch": "2026-12-20-round-11"
+  "text": "用大圆片压小圆片边缘、把它弹进杯里的老式游戏。",
+  "batch": "repair-E-036"
  },
  "tide": {
   "text": "海水一涨一落的潮汐（high tide 涨潮）；比喻舆论、事态的潮流（turn the tide 扭转局势）；tide sb over 是帮人熬过一段难关。",
@@ -171184,8 +171184,8 @@
   "batch": "repair-D-037"
  },
  "tidings": {
-  "text": "-",
-  "batch": "cleanup-2026-12-20"
+  "text": "古英语 tīdung 事件：古雅说法的消息，glad tidings 是喜讯。",
+  "batch": "repair-E-036"
  },
  "tidy": {
   "text": "房间整洁、东西摆放有序的（keep your room tidy 保持房间整洁）；人爱干净整齐的；动词收拾（tidy up）；口语 a tidy sum 是一大笔钱。",
@@ -171304,12 +171304,12 @@
   "batch": "2026-12-20-round-17"
  },
  "tight-fisted": {
-  "text": "-",
-  "batch": "cleanup-2026-12-20"
+  "text": "tight + fisted：拳头攥得紧紧的不撒钱：小气抠门的。",
+  "batch": "repair-E-036"
  },
  "tight-knit": {
-  "text": "紧密团结的。",
-  "batch": "2026-12-20-round-11"
+  "text": "-",
+  "batch": "repair-E-036"
  },
  "tight-lipped": {
   "text": "嘴唇抿得紧紧的：守口如瓶、不肯透露半点消息，常说官方对事件 remain tight-lipped，比 silent 更强调“故意不说”。",
@@ -171348,8 +171348,8 @@
   "batch": "repair-C-051"
  },
  "tightlipped": {
-  "text": "-",
-  "batch": "cleanup-2026-12-20"
+  "text": "tight + lipped：嘴唇抿紧：一言不发、守口如瓶的。",
+  "batch": "repair-E-036"
  },
  "tightly": {
   "text": "绷得紧、攥得紧、不留缝（hold on tightly 死死抓住，tightly packed 塞得满满的）；管控严密（tightly controlled）。",
@@ -171596,16 +171596,16 @@
   "batch": "repair-P1-025"
  },
  "time-honored": {
-  "text": "-",
-  "batch": "cleanup-2026-12-20"
+  "text": "time + honored：被时间尊崇的：沿袭已久、受人敬重的传统。",
+  "batch": "repair-E-036"
  },
  "time-honoured": {
   "text": "-",
-  "batch": "cleanup-2026-12-20"
+  "batch": "repair-E-036"
  },
  "time-poor": {
-  "text": "没空闲的。",
-  "batch": "2026-12-20-round-11"
+  "text": "time + poor：钱也许不缺，但时间紧巴巴的。",
+  "batch": "repair-E-037"
  },
  "timecard": {
   "text": "time + card：上下班打卡用的考勤卡。",
@@ -171808,8 +171808,8 @@
   "batch": "cleanup-2026-12-20"
  },
  "tip-top": {
-  "text": "-",
-  "batch": "cleanup-2026-12-20"
+  "text": "tip + top：尖端的尖端：顶呱呱、状态极佳的。",
+  "batch": "repair-E-036"
  },
  "tipper": {
   "text": "两个意思都源于 tip：英国把能把车斗翻起倒货的自卸卡车叫 tipper；另一头是付小费的人，a good tipper 指出手大方的客人。",
@@ -171896,8 +171896,8 @@
   "batch": "2026-12-19-collection"
  },
  "tit-for-tat": {
-  "text": "-",
-  "batch": "cleanup-2026-12-20"
+  "text": "你打我一下我还你一下：以牙还牙的报复。",
+  "batch": "repair-E-036"
  },
  "titan": {
   "text": "同一个来源：希腊神话中比奥林匹斯众神更早统治世界的巨神泰坦；引申为某行业里呼风唤雨的巨头。",
@@ -172640,8 +172640,8 @@
   "batch": "repair-B-026"
  },
  "toll-free": {
-  "text": "免费电话的（美）。",
-  "batch": "2026-12-20-round-11"
+  "text": "toll 通行费 + free：免费拨打的，美国以 800 开头的客服电话即此。",
+  "batch": "repair-E-036"
  },
  "tollbooth": {
   "text": "-",
@@ -172780,12 +172780,12 @@
   "batch": "cleanup-2026-12-20"
  },
  "tongue-in-cheek": {
-  "text": "-",
-  "batch": "cleanup-2026-12-20"
+  "text": "把舌头顶在腮帮里：话里藏着戏谑，半真半假的。",
+  "batch": "repair-E-036"
  },
  "tongue-tied": {
-  "text": "紧张得说不出话的。",
-  "batch": "2026-12-20-round-11"
+  "text": "tongue + tied：舌头像被绑住：紧张得说不出话的。",
+  "batch": "repair-E-036"
  },
  "tongued": {
   "text": "-",
@@ -173100,12 +173100,12 @@
   "batch": "repair-D-040"
  },
  "top-notch": {
-  "text": "-",
-  "batch": "cleanup-2026-12-20"
+  "text": "top + notch 刻痕：最高的刻度：一流的。",
+  "batch": "repair-E-036"
  },
  "top-tier": {
   "text": "-",
-  "batch": "cleanup-2026-12-20"
+  "batch": "repair-E-037"
  },
  "topaz": {
   "text": "透明、多呈金黄或蓝色的宝石黄玉，十一月生辰石。",
@@ -173412,8 +173412,8 @@
   "batch": "repair-D-024"
  },
  "totempole": {
-  "text": "图腾柱；等级秩序（low on the totem pole）。",
-  "batch": "2026-12-20-round-11"
+  "text": "-",
+  "batch": "repair-E-037"
  },
  "totter": {
   "text": "走路摇摇晃晃、像要摔倒（tottered on high heels 踩着高跟鞋摇摇晃晃，刚学走路的娃）；政权、公司摇摇欲坠、快垮了。",
@@ -173484,8 +173484,8 @@
   "batch": "repair-P1-025"
  },
  "touch-and-go": {
-  "text": "危险未定的。",
-  "batch": "2026-12-20-round-11"
+  "text": "一碰就走：危险不定、生死未卜的局面。",
+  "batch": "repair-E-036"
  },
  "touchable": {
   "text": "伸出手就能碰得到、摸得着的（博物馆里可以动手摸的展品）。",
@@ -173524,16 +173524,16 @@
   "batch": "repair-C-027"
  },
  "touchup": {
-  "text": "润色补妆。",
-  "batch": "2026-12-20-round-11"
+  "text": "touch + up：补妆、补漆、照片的小修饰。",
+  "batch": "repair-E-037"
  },
  "touchy": {
   "text": "touch 的形容词：一碰就炸毛、特别敏感易怒的（touchy about her age 一提年龄就不高兴）；话题敏感棘手、一碰就出事的（a touchy subject）。",
   "batch": "repair-B-085"
  },
  "touchy-feely": {
-  "text": "过分煽情的。",
-  "batch": "2026-12-20-round-11"
+  "text": "touch + feel：太爱表达情感、拥拥抱抱的，带调侃。",
+  "batch": "repair-E-036"
  },
  "tough": {
   "text": "核心是“硬、韧，不容易咬动”：肉老、材料结实；人坚强、强硬严厉；事情艰难（a tough decision）。比 hard 更有“扛得住、不好对付”的感觉。",
@@ -174221,7 +174221,7 @@
  },
  "tranquillize": {
   "text": "-",
-  "batch": "cleanup-2026-12-20"
+  "batch": "repair-E-036"
  },
  "transact": {
   "text": "书面：办理、进行业务往来（在网上办理银行业务）。",
@@ -174368,8 +174368,8 @@
   "batch": "repair-B-074"
  },
  "transgender": {
-  "text": "-",
-  "batch": "cleanup-2026-12-20"
+  "text": "trans- 跨越 + gender：性别认同与出生时指定性别不同的。",
+  "batch": "repair-E-036"
  },
  "transgendered": {
   "text": "-",
@@ -174452,8 +174452,8 @@
   "batch": "repair-B-042"
  },
  "transliterate": {
-  "text": "音译转写。translate 是翻译。",
-  "batch": "2026-12-20-round-11"
+  "text": "-",
+  "batch": "repair-E-036"
  },
  "transliteration": {
   "text": "trans- 跨 + littera 字母：把一种文字逐字转成另一种文字，如“北京”写成 Beijing。",
@@ -174477,7 +174477,7 @@
  },
  "transmigrate": {
   "text": "-",
-  "batch": "cleanup-2026-12-20"
+  "batch": "repair-E-036"
  },
  "transmigration": {
   "text": "trans（越过）+migrate（迁移）：灵魂在人死后进入另一个身体的转世轮回，佛教、印度教的观念；也指人口迁徙。",
@@ -174512,8 +174512,8 @@
   "batch": "repair-B-062"
  },
  "transmogrification": {
-  "text": "怪异地彻底变形（诙谐）。",
-  "batch": "2026-12-20-round-11"
+  "text": "戏谑造词，仿 transform：变得面目全非的怪异变形，漫画《凯文与虎伯》里有变形机。",
+  "batch": "repair-E-036"
  },
  "transmutation": {
   "text": "从一种东西彻底变成另一种：炼金术士梦想把铅点成金；物理里一种元素经核反应变成另一种的嬗变；比 transformation 更带神秘或本质变化。",
@@ -174589,7 +174589,7 @@
  },
  "transubstantiate": {
   "text": "-",
-  "batch": "cleanup-2026-12-20"
+  "batch": "repair-E-036"
  },
  "transubstantiation": {
   "text": "trans- 变 + substance：天主教认为圣餐的饼和酒在实体上变成了基督的身体和血。",
@@ -174661,7 +174661,7 @@
  },
  "traumatism": {
   "text": "-",
-  "batch": "cleanup-2026-12-20"
+  "batch": "repair-E-036"
  },
  "traumatize": {
   "text": "让人经历可怕的事而留下心理创伤（目睹车祸给孩子造成了阴影）。",
@@ -174929,15 +174929,15 @@
  },
  "trendsetting": {
   "text": "-",
-  "batch": "cleanup-2026-12-20"
+  "batch": "repair-E-036"
  },
  "trendy": {
   "text": "trend 的形容词：赶潮流、时髦新潮的（a trendy café 网红咖啡店），口语、略带调侃，比 fashionable 更随意；赶时髦的人。",
   "batch": "repair-B-058"
  },
  "trepid": {
-  "text": "胆怯的。intrepid 更常用。",
-  "batch": "2026-12-20-round-11"
+  "text": "拉丁语 trepidus 惊慌：胆怯的，远不如反义词 intrepid 常用。",
+  "batch": "repair-E-036"
  },
  "trepidation": {
   "text": "对即将发生的事心惊胆战、忐忑不安（怀着忐忑的心情走进考场）；比 fear 更书面。",
@@ -175017,7 +175017,7 @@
  },
  "triathlete": {
   "text": "-",
-  "batch": "cleanup-2026-12-20"
+  "batch": "repair-E-036"
  },
  "triathlon": {
   "text": "tri- 三 + athlon 比赛：游泳、骑车、跑步三项连续进行的耐力赛。",
@@ -175137,7 +175137,7 @@
  },
  "tridimensional": {
   "text": "-",
-  "batch": "cleanup-2026-12-20"
+  "batch": "repair-E-036"
  },
  "tried and tested": {
   "text": "久经考验（英）；美式 tried and true。",
@@ -175148,8 +175148,8 @@
   "batch": "repair-P1-025"
  },
  "tried-and-true": {
-  "text": "-",
-  "batch": "cleanup-2026-12-20"
+  "text": "tried 试过 + true：经过反复检验、确实靠谱的。",
+  "batch": "repair-E-036"
  },
  "trifle": {
   "text": "无关紧要的小事；trifle with 是玩弄、轻视（not a man to be trifled with 不好惹）；a trifle 是有点儿；英式水果奶油松糕。",
@@ -175157,11 +175157,11 @@
  },
  "trifocal": {
   "text": "-",
-  "batch": "cleanup-2026-12-20"
+  "batch": "repair-E-036"
  },
  "trifocals": {
   "text": "-",
-  "batch": "cleanup-2026-12-20"
+  "batch": "repair-E-037"
  },
  "trigger": {
   "text": "枪上的扳机；动词像扣扳机一样触发、引起一连串反应（trigger an alarm 触发警报）；诱发的原因（triggers of asthma）。",
@@ -175184,8 +175184,8 @@
   "batch": "2026-12-20-round-17"
  },
  "trigger-happy": {
-  "text": "-",
-  "batch": "cleanup-2026-12-20"
+  "text": "trigger + happy：手指一碰扳机就开心：动不动就开枪或动武的。",
+  "batch": "repair-E-036"
  },
  "triggerman": {
   "text": "trigger 扳机 + man：扣扳机的人，尤指黑帮里的职业杀手。",
@@ -175345,11 +175345,11 @@
  },
  "trisect": {
   "text": "-",
-  "batch": "cleanup-2026-12-20"
+  "batch": "repair-E-036"
  },
  "trisection": {
   "text": "-",
-  "batch": "cleanup-2026-12-20"
+  "batch": "repair-E-036"
  },
  "trite": {
   "text": "说滥了、毫无新意的（陈词滥调的情话）；比 banal 更强调用得太多。",
@@ -175629,7 +175629,7 @@
  },
  "trueborn": {
   "text": "-",
-  "batch": "cleanup-2026-12-20"
+  "batch": "repair-E-036"
  },
  "truffle": {
   "text": "长在橡树根下、要靠猪和狗闻着挖出来的黑白松露（贵过黄金的顶级食材）；外形像松露、裹可可粉的松露巧克力。",
@@ -175660,8 +175660,8 @@
   "batch": "repair-P1-026"
  },
  "trumped-up": {
-  "text": "-",
-  "batch": "cleanup-2026-12-20"
+  "text": "trump up 捏造：凭空编出来的罪名或借口。",
+  "batch": "repair-E-036"
  },
  "trumpery": {
   "text": "法语“欺骗”：看着花哨、其实一文不值的小玩意儿（地摊上的廉价首饰、闪亮的塑料饰品）；形容词华而不实、没价值的（trumpery excuses 站不住的借口）。",
@@ -175852,8 +175852,8 @@
   "batch": "cleanup-2026-12-20"
  },
  "tryna": {
-  "text": "-",
-  "batch": "cleanup-2026-12-20"
+  "text": "trying to 的口语连读：正想着要，I'm tryna sleep。",
+  "batch": "repair-E-037"
  },
  "tryout": {
   "text": "美式：运动队、剧团的选拔试训、试镜（参加校队选拔）；也指新产品、新方案的试用、试行。",
@@ -176501,19 +176501,19 @@
  },
  "turn-of-the-century": {
   "text": "-",
-  "batch": "cleanup-2026-12-20"
+  "batch": "repair-E-036"
  },
  "turn-off": {
   "text": "离开大路拐进去的岔路口；口语里让人兴致全无、心生反感的事，如约会对象很没礼貌，与 turn-on 相对。",
   "batch": "repair-D-040"
  },
  "turn-on": {
-  "text": "-",
-  "batch": "cleanup-2026-12-20"
+  "text": "turn on 打开：让人性兴奋或心动的东西，口语。",
+  "batch": "repair-E-036"
  },
  "turn-up": {
   "text": "-",
-  "batch": "cleanup-2026-12-20"
+  "batch": "repair-E-036"
  },
  "turnabout": {
   "text": "调头转向：态度、局势一百八十度大转弯；turnabout is fair play 是“你这么对我，我也可以这么对你”。",
@@ -176817,7 +176817,7 @@
  },
  "twins": {
   "text": "-",
-  "batch": "cleanup-2026-12-20"
+  "batch": "repair-E-036"
  },
  "twirl": {
   "text": "手指一拨、让东西快速转圈（twirl a baton 转指挥棒）；捻弄头发、胡须；跳舞时转一圈（twirl around）。",
@@ -176881,7 +176881,7 @@
  },
  "twixt": {
   "text": "-",
-  "batch": "cleanup-2026-12-20"
+  "batch": "repair-E-036"
  },
  "two": {
   "text": "数字二；比 pair 更客观——pair 指成对配套的两样（a pair of shoes），a couple of 口语里常是“两三个”的约数。",
@@ -176952,8 +176952,8 @@
   "batch": "cleanup-2026-12-20"
  },
  "two-bit": {
-  "text": "-",
-  "batch": "cleanup-2026-12-20"
+  "text": "美国旧称两角五分为 two bits：不值钱、不入流的。",
+  "batch": "repair-E-036"
  },
  "two-dimensional": {
   "text": "只有长和宽两个维度的平面；比喻小说、电影人物单薄扁平、没有深度，比 shallow 更像文学评论术语。",
@@ -176964,20 +176964,20 @@
   "batch": "cleanup-2026-12-20"
  },
  "two-faced": {
-  "text": "-",
-  "batch": "cleanup-2026-12-20"
+  "text": "two + faced：长着两张脸：当面一套背后一套的。",
+  "batch": "repair-E-036"
  },
  "two-horse race": {
   "text": "两强之争。",
   "batch": "2026-12-20-round-17"
  },
  "two-pronged": {
-  "text": "-",
-  "batch": "cleanup-2026-12-20"
+  "text": "two + pronged 带叉齿：像双齿叉一样，双管齐下的。",
+  "batch": "repair-E-036"
  },
  "two-tier": {
-  "text": "双层级的。",
-  "batch": "2026-12-20-round-11"
+  "text": "-",
+  "batch": "repair-E-036"
  },
  "two-time": {
   "text": "口语：同时和两个人谈恋爱、脚踏两条船，two-timer 是花心的人；作形容词指两届、两次的，two-time champion。",
@@ -176989,7 +176989,7 @@
  },
  "twofaced": {
   "text": "-",
-  "batch": "cleanup-2026-12-20"
+  "batch": "repair-E-036"
  },
  "twofold": {
   "text": "由两部分组成的、双重的（双重目的）；数量上增加到两倍的（翻了一番）。",
@@ -177016,8 +177016,8 @@
   "batch": "repair-D-019"
  },
  "tylenol": {
-  "text": "-",
-  "batch": "cleanup-2026-12-20"
+  "text": "同一个来源，强生旗下对乙酰氨基酚的商标名：常见退烧止痛药，英国叫 paracetamol。",
+  "batch": "repair-E-036"
  },
  "tympanic": {
   "text": "tympanum 鼓：鼓膜的，tympanic membrane 是鼓膜，正式医学说法。",
@@ -177245,7 +177245,7 @@
  },
  "ulcerous": {
   "text": "-",
-  "batch": "cleanup-2026-12-20"
+  "batch": "repair-E-036"
  },
  "ulterior": {
   "text": "藏在背后、不可告人的（ulterior motive 别有用心的动机）。",
@@ -177521,7 +177521,7 @@
  },
  "unblushing": {
   "text": "-",
-  "batch": "cleanup-2026-12-20"
+  "batch": "repair-E-036"
  },
  "unbolted": {
   "text": "-",
@@ -177532,8 +177532,8 @@
   "batch": "repair-B-067"
  },
  "unboxed": {
-  "text": "-",
-  "batch": "cleanup-2026-12-20"
+  "text": "un- + box：拆开新产品包装，网上的开箱视频叫 unboxing。",
+  "batch": "repair-E-037"
  },
  "unbridgeable": {
   "text": "分歧、差距大到无法弥合的（无法逾越的代沟）。",
@@ -177613,7 +177613,7 @@
  },
  "unchristian": {
   "text": "-",
-  "batch": "cleanup-2026-12-20"
+  "batch": "repair-E-036"
  },
  "unclasped": {
   "text": "-",
@@ -177732,8 +177732,8 @@
   "batch": "repair-C-035"
  },
  "uncool": {
-  "text": "-",
-  "batch": "cleanup-2026-12-20"
+  "text": "un- + cool：口语里土、不酷、让人尴尬的。",
+  "batch": "repair-E-036"
  },
  "uncooperative": {
   "text": "不配合、故意不帮忙的（拒不配合调查的证人）。",
@@ -177769,7 +177769,7 @@
  },
  "uncurled": {
   "text": "-",
-  "batch": "cleanup-2026-12-20"
+  "batch": "repair-E-036"
  },
  "uncut": {
   "text": "电影、书籍未经删减的（完整版）；草、头发没剪的；宝石没经切割打磨的；毒品没掺杂的纯货。",
@@ -177789,7 +177789,7 @@
  },
  "undeceived": {
   "text": "-",
-  "batch": "cleanup-2026-12-20"
+  "batch": "repair-E-036"
  },
  "undecided": {
   "text": "un + decided：还在犹豫、拿不定主意的（undecided voters 摇摆选民）；事情还没定下来的（日期待定）。",
@@ -178213,7 +178213,7 @@
  },
  "underbred": {
   "text": "-",
-  "batch": "cleanup-2026-12-20"
+  "batch": "repair-E-036"
  },
  "underclass": {
   "text": "长期失业、贫困、处在社会最底层的群体。",
@@ -178225,7 +178225,7 @@
  },
  "undercoating": {
   "text": "-",
-  "batch": "cleanup-2026-12-20"
+  "batch": "repair-E-036"
  },
  "undercover": {
   "text": "under + cover：警察、记者乔装潜入、秘密进行的（an undercover agent 卧底探员，go undercover 做卧底）；便衣的。",
@@ -178248,8 +178248,8 @@
   "batch": "repair-C-013"
  },
  "underdone": {
-  "text": "没熟的。overdone 是过头。",
-  "batch": "2026-12-20-round-11"
+  "text": "under- + done：火候不够、还没熟透的，牛排说 rare 更准确。",
+  "batch": "repair-E-036"
  },
  "underestimate": {
   "text": "under + estimate：把能力、难度估计得比实际低（永远别轻敌），反义 overestimate。",
@@ -178368,8 +178368,8 @@
   "batch": "repair-E-004"
  },
  "undersexed": {
-  "text": "性欲低的。",
-  "batch": "2026-12-20-round-11"
+  "text": "-",
+  "batch": "repair-E-036"
  },
  "undershot": {
   "text": "下颌比上颌突出、下牙在外的地包天，斗牛犬就是；靠水流冲击叶轮底部转动的下射式水车；飞机着陆时没飞到跑道。",
@@ -178448,8 +178448,8 @@
   "batch": "repair-B-040"
  },
  "underwhelmed": {
-  "text": "-",
-  "batch": "cleanup-2026-12-20"
+  "text": "仿 overwhelmed 反着造：本来期待很高，结果平平、提不起劲。",
+  "batch": "repair-E-036"
  },
  "underworld": {
   "text": "under + world：贩毒、走私、收保护费的黑道江湖（the criminal underworld）；希腊神话里冥王哈迪斯掌管、死人渡过冥河去的地下世界。",
@@ -178489,7 +178489,7 @@
  },
  "undeviating": {
   "text": "-",
-  "batch": "cleanup-2026-12-20"
+  "batch": "repair-E-036"
  },
  "undifferentiated": {
   "text": "看不出区别、没有分化的（未分化的干细胞、千篇一律的产品）。",
@@ -178812,8 +178812,8 @@
   "batch": "repair-B-087"
  },
  "unfulfilling": {
-  "text": "没满足感的。",
-  "batch": "2026-12-20-round-11"
+  "text": "-",
+  "batch": "repair-E-036"
  },
  "unfurl": {
   "text": "un + furl 卷起：把卷着的旗帜、船帆、雨伞展开（unfurl the flag 升旗时展开国旗）；比喻事件、故事一点点展开。",
@@ -178885,7 +178885,7 @@
  },
  "unhitched": {
   "text": "-",
-  "batch": "cleanup-2026-12-20"
+  "batch": "repair-E-036"
  },
  "unholy": {
   "text": "邪恶的、违背神意的；口语里强调糟透的、不像话的（一团糟 unholy mess）；unholy alliance 指本不该联手的怪异联盟。",
@@ -178904,8 +178904,8 @@
   "batch": "repair-E-024"
  },
  "unicode": {
-  "text": "-",
-  "batch": "cleanup-2026-12-20"
+  "text": "uni- 统一 + code：给世界上每个文字一个编号的字符编码标准，中文和表情都靠它显示。",
+  "batch": "repair-E-036"
  },
  "unicorn": {
   "text": "uni 一 + corn 角：额头长一只角的白色独角兽（苏格兰国兽，童话里纯洁的象征）；估值超过十亿美元的初创公司（独角兽企业）；极难遇到的人或物。",
@@ -179004,8 +179004,8 @@
   "batch": "repair-C-032"
  },
  "uninstall": {
-  "text": "-",
-  "batch": "cleanup-2026-12-20"
+  "text": "un- + install：把装好的软件从电脑上卸掉。",
+  "batch": "repair-E-036"
  },
  "uninsured": {
   "text": "出了事得自己掏腰包、没买保险的（没有医保的病人，不敢去急诊）。",
@@ -179188,8 +179188,8 @@
   "batch": "repair-B-098"
  },
  "unlearning": {
-  "text": "-",
-  "batch": "cleanup-2026-12-20"
+  "text": "un- + learning：有意忘掉旧习惯旧观念，好学新的。",
+  "batch": "repair-E-036"
  },
  "unleash": {
   "text": "核心是“解开狗绳”：释放激发力量、情绪（unleash anger）。",
@@ -179269,7 +179269,7 @@
  },
  "unmetered": {
   "text": "-",
-  "batch": "cleanup-2026-12-20"
+  "batch": "repair-E-036"
  },
  "unmistakable": {
   "text": "un + mistake + able：一眼、一听就能认出、绝不会弄错的（the unmistakable smell of coffee 一闻就知道是咖啡香）。",
@@ -179280,8 +179280,8 @@
   "batch": "repair-C-036"
  },
  "unmoored": {
-  "text": "-",
-  "batch": "cleanup-2026-12-20"
+  "text": "un- + moored 系泊：船缆解开、四处漂的，比喻失去依托、心里没着落。",
+  "batch": "repair-E-036"
  },
  "unmoved": {
   "text": "面对别人的哀求、感人场面无动于衷的（铁石心肠）。",
@@ -179369,7 +179369,7 @@
  },
  "unplugging": {
   "text": "-",
-  "batch": "cleanup-2026-12-20"
+  "batch": "repair-E-036"
  },
  "unpopular": {
   "text": "不受大多数人喜欢、不得人心的（加税政策、班上被孤立的同学）。",
@@ -179401,7 +179401,7 @@
  },
  "unpretending": {
   "text": "-",
-  "batch": "cleanup-2026-12-20"
+  "batch": "repair-E-036"
  },
  "unpretentious": {
   "text": "不装腔作势、朴实不做作的（人、餐馆、房子）；带褒义，比 simple 更有“亲切实在”的感觉。",
@@ -179489,7 +179489,7 @@
  },
  "unreeled": {
   "text": "-",
-  "batch": "cleanup-2026-12-20"
+  "batch": "repair-E-036"
  },
  "unregenerate": {
   "text": "书面：不思悔改、顽固守旧的（死不悔改的老顽固）。",
@@ -179597,7 +179597,7 @@
  },
  "unscrambled": {
   "text": "-",
-  "batch": "cleanup-2026-12-20"
+  "batch": "repair-E-036"
  },
  "unscrupulous": {
   "text": "为达目的不择手段、不讲道德的（黑心商人）；比 dishonest 更强调没有底线。",
@@ -179657,7 +179657,7 @@
  },
  "unsexed": {
   "text": "-",
-  "batch": "cleanup-2026-12-20"
+  "batch": "repair-E-036"
  },
  "unshakable": {
   "text": "-",
@@ -179748,8 +179748,8 @@
   "batch": "repair-E-005"
  },
  "unsubscribe": {
-  "text": "-",
-  "batch": "cleanup-2026-12-20"
+  "text": "un- + subscribe：退订邮件、频道或会员，邮件底部常有这个链接。",
+  "batch": "repair-E-036"
  },
  "unsubstantiated": {
   "text": "只是传言、拿不出证据来支撑的（网上流传的未经证实的说法）。",
@@ -179804,12 +179804,12 @@
   "batch": "repair-E-016"
  },
  "unsworn": {
-  "text": "未宣誓的。",
-  "batch": "2026-12-20-round-11"
+  "text": "-",
+  "batch": "repair-E-036"
  },
  "untagged": {
   "text": "-",
-  "batch": "cleanup-2026-12-20"
+  "batch": "repair-E-037"
  },
  "untamed": {
   "text": "un + tamed：没被驯服、野性未泯的（an untamed horse 野马）；土地未开发、原始荒凉的（the untamed wilderness 原始荒野，亚马逊雨林）。",
@@ -179824,8 +179824,8 @@
   "batch": "repair-C-027"
  },
  "untaught": {
-  "text": "未受教的；天生的。",
-  "batch": "2026-12-20-round-11"
+  "text": "-",
+  "batch": "repair-E-037"
  },
  "untenable": {
   "text": "论点站不住脚、处境维持不下去的（这种说法经不起推敲）。",
@@ -179944,8 +179944,8 @@
   "batch": "repair-B-041"
  },
  "unversed": {
-  "text": "-",
-  "batch": "cleanup-2026-12-20"
+  "text": "un- + versed 精通的：对某领域一窍不通的，书面用语。",
+  "batch": "repair-E-037"
  },
  "unwanted": {
   "text": "un + wanted：没人要、用不上的（unwanted gifts 送了也闲置的礼物，unwanted pregnancy 意外怀孕）；遭人嫌弃、被当成多余的。",
@@ -180280,12 +180280,12 @@
   "batch": "repair-P1-026"
  },
  "up-and-comer": {
-  "text": "-",
-  "batch": "cleanup-2026-12-20"
+  "text": "up and coming 正在上升：崭露头角、前途看好的新人。",
+  "batch": "repair-E-037"
  },
  "up-to-the-minute": {
-  "text": "-",
-  "batch": "cleanup-2026-12-20"
+  "text": "精确到这一分钟的：最新最即时的。",
+  "batch": "repair-E-037"
  },
  "upbeat": {
   "text": "up + beat：心态积极乐观的（an upbeat mood 心情好，upbeat forecast 乐观预测）；音乐节奏欢快的；音乐上的弱拍。",
@@ -180296,8 +180296,8 @@
   "batch": "repair-C-007"
  },
  "upchuck": {
-  "text": "-",
-  "batch": "cleanup-2026-12-20"
+  "text": "up + chuck 扔：美国俚语，把吃的吐出来。",
+  "batch": "repair-E-037"
  },
  "upcoming": {
   "text": "up + coming：日历上已经排好、过不了多久就到的（the upcoming election 下个月的大选，upcoming events 近期活动预告）。",
@@ -180385,7 +180385,7 @@
  },
  "upmost": {
   "text": "-",
-  "batch": "cleanup-2026-12-20"
+  "batch": "repair-E-037"
  },
  "upon": {
   "text": "on 的正式、书面版本（upon arrival 一到达就）；once upon a time 是童话开头“很久很久以前”。",
@@ -180496,8 +180496,8 @@
   "batch": "2026-12-20-round-15"
  },
  "upsize": {
-  "text": "扩大；换大号。",
-  "batch": "2026-12-20-round-11"
+  "text": "up + size：仿 downsize，扩大规模或换大一号，快餐里加大份。",
+  "batch": "repair-E-037"
  },
  "upstage": {
   "text": "up + stage：在舞台后部的；动词站到舞台后部逼对手背对观众，后来指抢别人的风头（the bridesmaid upstaged the bride 伴娘抢了新娘的风头）。",
@@ -180509,7 +180509,7 @@
  },
  "upstand": {
   "text": "-",
-  "batch": "cleanup-2026-12-20"
+  "batch": "repair-E-037"
  },
  "upstanding": {
   "text": "同一个来源，字面“站得直”：比喻为人正直、品行端正，an upstanding citizen；英国正式场合 be upstanding 是“请全体起立”。",
@@ -180548,8 +180548,8 @@
   "batch": "repair-D-005"
  },
  "uptempo": {
-  "text": "-",
-  "batch": "cleanup-2026-12-20"
+  "text": "up + tempo 节奏：快节奏、让人想动起来的音乐。",
+  "batch": "repair-E-037"
  },
  "uptick": {
   "text": "up + tick 刻度：指标往上跳了一小格：小幅上升，an uptick in sales。",
@@ -180565,7 +180565,7 @@
  },
  "uptrend": {
   "text": "-",
-  "batch": "cleanup-2026-12-20"
+  "batch": "repair-E-037"
  },
  "upturn": {
   "text": "经济、业绩开始好转回升（经济出现好转迹象）。",
@@ -180649,7 +180649,7 @@
  },
  "urethral": {
   "text": "-",
-  "batch": "cleanup-2026-12-20"
+  "batch": "repair-E-037"
  },
  "urge": {
   "text": "核心是“推着往前”：力劝、催促（urge sb to do）；极力主张；内心强烈的冲动（an urge to）。",
@@ -180965,7 +180965,7 @@
  },
  "vaginitis": {
   "text": "-",
-  "batch": "cleanup-2026-12-20"
+  "batch": "repair-E-037"
  },
  "vagrancy": {
   "text": "无家可归、四处流浪的状态，旧时本身就是罪名。",
@@ -181037,7 +181037,7 @@
  },
  "valiance": {
   "text": "-",
-  "batch": "cleanup-2026-12-20"
+  "batch": "repair-E-037"
  },
  "valiant": {
   "text": "面对困境仍英勇拼搏的（a valiant effort 虽败犹荣的努力）；比 brave 更显壮烈。",
@@ -181116,8 +181116,8 @@
   "batch": "repair-B-036"
  },
  "vamoose": {
-  "text": "快溜（俚）。",
-  "batch": "2026-12-20-round-11"
+  "text": "西班牙语 vamos“我们走吧”：美国西部俚语，赶紧溜。",
+  "batch": "repair-E-037"
  },
  "vamp": {
   "text": "二十年代电影里专门勾引男人、让人倾家荡产的妖艳女人，vampire 的缩写；动词 vamp up 是翻新改造；爵士里反复的即兴伴奏也叫它。",
@@ -181212,8 +181212,8 @@
   "batch": "repair-C-039"
  },
  "vaping": {
-  "text": "-",
-  "batch": "cleanup-2026-12-20"
+  "text": "vapor 蒸汽 + -ing：吸电子烟产生的烟雾。",
+  "batch": "repair-E-037"
  },
  "vapor": {
   "text": "水烧开后冒出的蒸气、水汽（water vapor 水蒸气），英式拼 vapour；电子烟吐出的雾（vaping 抽电子烟）。",
@@ -181412,8 +181412,8 @@
   "batch": "repair-B-091"
  },
  "vegemite": {
-  "text": "-",
-  "batch": "cleanup-2026-12-20"
+  "text": "澳大利亚国民涂酱，啤酒酵母提取物做成，咸鲜浓烈，外国人多吃不惯。",
+  "batch": "repair-E-037"
  },
  "vegetable": {
   "text": "可以吃的植物部分：叶、根、茎（菜）；口语简称 veg/veggies；说人 a vegetable 是植物人，带贬义要慎用。",
@@ -181980,8 +181980,8 @@
   "batch": "repair-C-040"
  },
  "viagra": {
-  "text": "-",
-  "batch": "cleanup-2026-12-20"
+  "text": "同一个来源，辉瑞西地那非的商标名，据说取 vigor 活力与 Niagara 瀑布拼合：伟哥。",
+  "batch": "repair-E-037"
  },
  "vial": {
   "text": "装药水、疫苗、香水的小玻璃瓶（一小瓶疫苗）。",
@@ -182180,8 +182180,8 @@
   "batch": "repair-B-011"
  },
  "viewership": {
-  "text": "收视观众。",
-  "batch": "2026-12-20-round-11"
+  "text": "-",
+  "batch": "repair-E-037"
  },
  "viewfinder": {
   "text": "相机上供眼睛对准、看取景范围的取景器。",
@@ -182445,7 +182445,7 @@
  },
  "virtualization": {
   "text": "-",
-  "batch": "cleanup-2026-12-20"
+  "batch": "repair-E-037"
  },
  "virtually": {
   "text": "和真的差不了多少——几乎（virtually impossible 基本不可能），比 almost 更书面；电脑里“像真的一样”就是虚拟地、线上（meet virtually）。",
@@ -182492,8 +182492,8 @@
   "batch": "repair-B-013"
  },
  "vis-a-vis": {
-  "text": "关于；相比。",
-  "batch": "2026-12-20-round-11"
+  "text": "法语“面对面”：书面用语，关于、相对于。",
+  "batch": "repair-E-037"
  },
  "visa": {
   "text": "护照上允许入境停留的签证（apply for a visa 申请签证，student visa 学生签证）；也是信用卡品牌 Visa。",
@@ -182664,8 +182664,8 @@
   "batch": "repair-C-038"
  },
  "vitro": {
-  "text": "in vitro 是体外。",
-  "batch": "2026-12-20-round-11"
+  "text": "拉丁语“玻璃”：只用在 in vitro 里，在试管中，试管婴儿即 IVF。",
+  "batch": "repair-E-037"
  },
  "vituperate": {
   "text": "书面：用尖酸恶毒的言语破口大骂、痛骂别人。",
@@ -182697,7 +182697,7 @@
  },
  "vivisect": {
   "text": "-",
-  "batch": "cleanup-2026-12-20"
+  "batch": "repair-E-037"
  },
  "vivisection": {
   "text": "vivus 活 + sectio 切割：对活体动物做解剖实验，动物保护者强烈反对。",
@@ -182824,8 +182824,8 @@
   "batch": "repair-C-005"
  },
  "volte-face": {
-  "text": "立场大转弯。",
-  "batch": "2026-12-20-round-11"
+  "text": "法语“转脸”：立场或政策一百八十度大转弯，书面用语。",
+  "batch": "repair-E-037"
  },
  "voluble": {
   "text": "书面：话多又快、滔滔不绝的（健谈的邻居）；比 talkative 更强调说个不停。",
@@ -182984,16 +182984,16 @@
   "batch": "repair-D-004"
  },
  "vulcanization": {
-  "text": "-",
-  "batch": "cleanup-2026-12-20"
+  "text": "源自罗马火神伏尔甘：生橡胶加硫加热变得结实耐用，固特异发明。",
+  "batch": "repair-E-037"
  },
  "vulcanize": {
   "text": "-",
-  "batch": "cleanup-2026-12-20"
+  "batch": "repair-E-037"
  },
  "vulcanized": {
   "text": "-",
-  "batch": "cleanup-2026-12-20"
+  "batch": "repair-E-037"
  },
  "vulgar": {
   "text": "vulg 平民：说话下流、满口脏话的（vulgar jokes 黄段子）；穿戴炫富、俗不可耐的（vulgar display of wealth 暴发户式显摆）。",
@@ -183009,7 +183009,7 @@
  },
  "vulgarize": {
   "text": "-",
-  "batch": "cleanup-2026-12-20"
+  "batch": "repair-E-037"
  },
  "vulnerability": {
   "text": "vulnerable 的名词：容易受伤、受攻击的脆弱（情感上的脆弱）；系统、软件的漏洞（security vulnerability 安全漏洞）。",
@@ -183252,8 +183252,8 @@
   "batch": "2026-12-20-round-15"
  },
  "wait-and-see": {
-  "text": "-",
-  "batch": "cleanup-2026-12-20"
+  "text": "先等等看：先观望、不急着出手的态度或策略。",
+  "batch": "repair-E-037"
  },
  "waiter": {
   "text": "wait（侍候）的人：餐厅里点菜上菜的男服务员（女的是 waitress，中性说 server）。",
@@ -183316,8 +183316,8 @@
   "batch": "repair-B-095"
  },
  "wakeup": {
-  "text": "-",
-  "batch": "cleanup-2026-12-20"
+  "text": "wake + up：wakeup call 原指酒店叫醒电话，比喻让人猛醒的警钟。",
+  "batch": "repair-E-037"
  },
  "walk": {
   "text": "“走、步行”，常速地走；散步；遛狗、陪人走；步行的距离；美式口语 walk 是被告无罪获释。walk of life 是行业阶层。",
@@ -183476,8 +183476,8 @@
   "batch": "repair-B-050"
  },
  "walkie": {
-  "text": "-",
-  "batch": "cleanup-2026-12-20"
+  "text": "walkie-talkie 的截短：边走边说的手持对讲机。",
+  "batch": "repair-E-037"
  },
  "walking dead": {
   "text": "看着还在走动，心已经死了：行尸走肉；也指丧尸题材里的活死人。",
@@ -183516,8 +183516,8 @@
   "batch": "repair-D-034"
  },
  "walkup": {
-  "text": "-",
-  "batch": "cleanup-2026-12-20"
+  "text": "walk + up 走上去：没有电梯、要爬楼梯的公寓。",
+  "batch": "repair-E-037"
  },
  "walkway": {
   "text": "专供行人走的通道（连接两栋楼的天桥廊道、机场的自动人行道）。",
@@ -183885,11 +183885,11 @@
  },
  "warrantee": {
   "text": "-",
-  "batch": "cleanup-2026-12-20"
+  "batch": "repair-E-037"
  },
  "warrantor": {
   "text": "-",
-  "batch": "cleanup-2026-12-20"
+  "batch": "repair-E-037"
  },
  "warranty": {
   "text": "厂家承诺在一定期限内免费维修的保修（两年保修）；比 guarantee 更偏书面合同。",
@@ -184321,7 +184321,7 @@
  },
  "waterscape": {
   "text": "-",
-  "batch": "cleanup-2026-12-20"
+  "batch": "repair-E-037"
  },
  "watershed": {
   "text": "山脊两边雨水分流到不同河流的分水岭、流域；比喻历史、人生里从此走向不同方向的转折点（a watershed moment 分水岭时刻）。",
@@ -184336,8 +184336,8 @@
   "batch": "repair-D-023"
  },
  "waterskiing": {
-  "text": "-",
-  "batch": "cleanup-2026-12-20"
+  "text": "water + skiing：被快艇拖着、踩着滑板在水面上滑行。",
+  "batch": "repair-E-037"
  },
  "waterspout": {
   "text": "海面、湖面上出现的龙卷风，把水吸成一根旋转的水柱；房檐、屋顶往下排雨水的落水口。",
@@ -184732,8 +184732,8 @@
   "batch": "repair-D-031"
  },
  "weatherworn": {
-  "text": "-",
-  "batch": "cleanup-2026-12-20"
+  "text": "weather + worn 磨损：被风吹雨打得斑驳褪色的。",
+  "batch": "repair-E-037"
  },
  "weave": {
   "text": "用线、藤条交叉编织（weave a basket 编篮子）；像穿梭一样在人群、车流中迂回穿行；把情节、细节编进故事里。",
@@ -184772,12 +184772,12 @@
   "batch": "repair-D-026"
  },
  "webcrawler": {
-  "text": "-",
-  "batch": "cleanup-2026-12-20"
+  "text": "web + crawler 爬行者：自动在网上一页页抓取内容的爬虫程序。",
+  "batch": "repair-E-037"
  },
  "webinar": {
-  "text": "-",
-  "batch": "cleanup-2026-12-20"
+  "text": "web + seminar：在网上开的研讨会。",
+  "batch": "repair-E-037"
  },
  "webmaster": {
   "text": "-",
@@ -184960,8 +184960,8 @@
   "batch": "repair-E-029"
  },
  "weightlifting": {
-  "text": "-",
-  "batch": "cleanup-2026-12-20"
+  "text": "同一个来源，weight + lifting：奥运举重项目，分抓举和挺举。",
+  "batch": "repair-E-037"
  },
  "weighty": {
   "text": "weight 的形容词：分量重、关系重大的（weighty matters 要事，a weighty decision 关乎全局的决定）；书、箱子沉甸甸的。",
@@ -185073,23 +185073,23 @@
  },
  "well-adjusted": {
   "text": "-",
-  "batch": "cleanup-2026-12-20"
+  "batch": "repair-E-037"
  },
  "well-appointed": {
-  "text": "-",
-  "batch": "cleanup-2026-12-20"
+  "text": "well + appointed 配备：家具设施配得齐全讲究的，酒店房间常用。",
+  "batch": "repair-E-037"
  },
  "well-connected": {
-  "text": "-",
-  "batch": "cleanup-2026-12-20"
+  "text": "well + connected：认识有权有势的人、门路很广的。",
+  "batch": "repair-E-037"
  },
  "well-heeled": {
-  "text": "-",
-  "batch": "cleanup-2026-12-20"
+  "text": "well + heeled 鞋跟好：鞋子讲究：有钱、富裕的，口语。",
+  "batch": "repair-E-037"
  },
  "well-intentioned": {
-  "text": "好心的（常帮倒忙）。",
-  "batch": "2026-12-20-round-11"
+  "text": "well + intentioned：出于好心，但常暗示帮了倒忙。",
+  "batch": "repair-E-037"
  },
  "well-oiled machine": {
   "text": "-",
@@ -185100,8 +185100,8 @@
   "batch": "repair-D-040"
  },
  "well-spoken": {
-  "text": "-",
-  "batch": "cleanup-2026-12-20"
+  "text": "well + spoken：谈吐得体、口音文雅的。",
+  "batch": "repair-E-037"
  },
  "well-to-do": {
   "text": "家境富裕、生活宽裕的（富裕人家）；比 rich 更委婉。",
@@ -185121,7 +185121,7 @@
  },
  "wellborn": {
   "text": "-",
-  "batch": "cleanup-2026-12-20"
+  "batch": "repair-E-037"
  },
  "wellhead": {
   "text": "油井、气井在地面上的出口，装着阀门；泉水涌出的源头，比喻事物的根源。",
@@ -185145,7 +185145,7 @@
  },
  "welp": {
   "text": "-",
-  "batch": "cleanup-2026-12-20"
+  "batch": "repair-E-037"
  },
  "welsh": {
   "text": "Wales 的形容词：威尔士的（Welsh rugby 威尔士橄榄球）；威尔士语、威尔士人；小写 welsh on 是赖账、说话不算话，有冒犯意。",
@@ -185504,8 +185504,8 @@
   "batch": "cleanup-2026-12-20"
  },
  "what-if": {
-  "text": "假设问题。",
-  "batch": "2026-12-20-round-11"
+  "text": "what + if：“要是……会怎样”的假设或后悔，常用复数 what-ifs。",
+  "batch": "repair-E-037"
  },
  "whatever": {
   "text": "“不管是什么”：无论什么（whatever happens）；任何的；单独说 Whatever. 是不耐烦的“随便、无所谓”，口气很冲。",
@@ -185769,7 +185769,7 @@
  },
  "whereto": {
   "text": "-",
-  "batch": "cleanup-2026-12-20"
+  "batch": "repair-E-037"
  },
  "whereupon": {
   "text": "书面：前一件事刚发生，紧接着就（他说完，于是全场起立鼓掌）。",
@@ -185908,12 +185908,12 @@
   "batch": "2026-12-20-round-15"
  },
  "whip-round": {
-  "text": "-",
-  "batch": "cleanup-2026-12-20"
+  "text": "whip 鞭子 + round：英国口语，大家凑份子给同事买礼物。",
+  "batch": "repair-E-037"
  },
  "whip-smart": {
-  "text": "极机敏的。",
-  "batch": "2026-12-20-round-11"
+  "text": "whip 鞭子 + smart：反应快得像鞭子抽一样的聪明。",
+  "batch": "repair-E-037"
  },
  "whiplash": {
   "text": "车子被追尾时脖子像鞭子一样猛甩前后造成的颈部扭伤；比喻局势急剧反转带来的冲击、晕头转向。",
@@ -185964,8 +185964,8 @@
   "batch": "2026-12-20-round-17"
  },
  "whirlybird": {
-  "text": "-",
-  "batch": "cleanup-2026-12-20"
+  "text": "whirly 旋转 + bird：美国口语里的直升机。",
+  "batch": "repair-E-037"
  },
  "whisk": {
   "text": "用打蛋器快速搅打鸡蛋、奶油（whisk the eggs）；打蛋器；迅速把人带走、送走（be whisked away 被迅速带走）。",
@@ -186024,8 +186024,8 @@
   "batch": "cleanup-2026-12-20"
  },
  "whistle-blower": {
-  "text": "-",
-  "batch": "cleanup-2026-12-20"
+  "text": "whistle + blower：像裁判吹哨叫停：揭发单位内部违法行为的举报人。",
+  "batch": "repair-E-037"
  },
  "whistle-stop tour": {
   "text": "-",
@@ -186164,8 +186164,8 @@
   "batch": "repair-D-040"
  },
  "white-knuckle": {
-  "text": "令人紧张的（white-knuckle ride）。",
-  "batch": "2026-12-20-round-11"
+  "text": "攥紧扶手攥得指节发白：吓得心惊肉跳的，常说过山车或颠簸航班。",
+  "batch": "repair-E-037"
  },
  "whiteboard": {
   "text": "用白板笔写、能擦干净的白色书写板，取代了粉笔黑板，开会讨论常用；动词是在白板上边画边讲。",
@@ -186369,7 +186369,7 @@
  },
  "whoo": {
   "text": "-",
-  "batch": "cleanup-2026-12-20"
+  "batch": "repair-E-037"
  },
  "whoop": {
   "text": "兴奋得高声欢呼、尖叫（whoop with joy 高兴得大叫，球进了）；百日咳的鸡鸣样喘咳声；whoop it up 是狂欢庆祝。",
@@ -186549,7 +186549,7 @@
  },
  "wifi": {
   "text": "-",
-  "batch": "cleanup-2026-12-20"
+  "batch": "repair-E-037"
  },
  "wig": {
   "text": "戴在头上的假发（英国法官、律师出庭戴白色假发）；口语 wig out 是吓坏了、抓狂失控。",
@@ -186584,8 +186584,8 @@
   "batch": "repair-E-005"
  },
  "wikipedia": {
-  "text": "-",
-  "batch": "cleanup-2026-12-20"
+  "text": "wiki 夏威夷语“快” + encyclopedia：人人可编辑的网络百科全书。",
+  "batch": "repair-E-037"
  },
  "wild": {
   "text": "“野生的”；荒凉未开发的；在野外（in the wild）；激动狂热、失控疯狂的；wild card 是变数、外卡。",
@@ -186837,7 +186837,7 @@
  },
  "win-win": {
   "text": "-",
-  "batch": "cleanup-2026-12-20"
+  "batch": "repair-E-037"
  },
  "wince": {
   "text": "疼得或尴尬得一下子皱眉咧嘴、脸部抽一下（wince in pain 疼得龇牙咧嘴，wince at the memory 想起来就尴尬），比 frown 更短促、更像本能反应。",
@@ -187009,7 +187009,7 @@
  },
  "winemaking": {
   "text": "-",
-  "batch": "cleanup-2026-12-20"
+  "batch": "repair-E-037"
  },
  "winery": {
   "text": "酿造葡萄酒的酒厂、酒庄，常附带葡萄园和品酒室。",
@@ -187297,7 +187297,7 @@
  },
  "wishlist": {
   "text": "-",
-  "batch": "cleanup-2026-12-20"
+  "batch": "repair-E-037"
  },
  "wishy-washy": {
   "text": "叠词：像水兑多了的汤一样：人优柔寡断、立场含糊，wishy-washy answer；颜色、饮料淡而无味。",
@@ -187905,7 +187905,7 @@
  },
  "witted": {
   "text": "-",
-  "batch": "cleanup-2026-12-20"
+  "batch": "repair-E-037"
  },
  "witticism": {
   "text": "聊天时脱口而出、让人会心一笑的机智俏皮话。",
@@ -188000,8 +188000,8 @@
   "batch": "repair-D-030"
  },
  "wolverine": {
-  "text": "-",
-  "batch": "cleanup-2026-12-20"
+  "text": "同一个来源，wolf + -erine：北美凶猛的狼獾；X 战警金刚狼即用此名。",
+  "batch": "repair-E-037"
  },
  "woman": {
   "text": "成年女性；比 lady 中性直接（lady 更礼貌或老派），比 female 更口语——female 偏生物学、统计用语，指人时略显冷淡。",
@@ -188025,7 +188025,7 @@
  },
  "womanize": {
   "text": "-",
-  "batch": "cleanup-2026-12-20"
+  "batch": "repair-E-037"
  },
  "womankind": {
   "text": "-",
@@ -188165,7 +188165,7 @@
  },
  "woodenheaded": {
   "text": "-",
-  "batch": "cleanup-2026-12-20"
+  "batch": "repair-E-037"
  },
  "woodland": {
   "text": "wood + land：一片片树木、林间小道和野花的林地（woodland walks 林间散步，松鼠、小鹿出没），比 forest 小、更开阔明亮。",
@@ -188221,7 +188221,7 @@
  },
  "woohoo": {
   "text": "-",
-  "batch": "cleanup-2026-12-20"
+  "batch": "repair-E-037"
  },
  "wool": {
   "text": "从羊身上剪下的毛及纺成的毛线、毛料（a wool sweater 羊毛衫）；pull the wool over sb's eyes 是蒙骗某人。",
@@ -188677,7 +188677,7 @@
  },
  "workup": {
   "text": "-",
-  "batch": "cleanup-2026-12-20"
+  "batch": "repair-E-037"
  },
  "workweek": {
   "text": "-",
@@ -188704,8 +188704,8 @@
   "batch": "repair-C-051"
  },
  "world-weary": {
-  "text": "-",
-  "batch": "cleanup-2026-12-20"
+  "text": "world + weary 厌倦：看透世事、对什么都提不起兴趣的。",
+  "batch": "repair-E-037"
  },
  "worldly": {
   "text": "world 的形容词：世俗、物质的（worldly goods 身外之物）；见过世面、懂人情世故的（a worldly man），与 naive 相对。",
@@ -189292,8 +189292,8 @@
   "batch": "cleanup-2026-12-20"
  },
  "wrong-foot": {
-  "text": "-",
-  "batch": "cleanup-2026-12-20"
+  "text": "wrong + foot：网球里让对手重心放错脚：让人措手不及。",
+  "batch": "repair-E-037"
  },
  "wrongdoer": {
   "text": "-",
@@ -189316,8 +189316,8 @@
   "batch": "2026-12-20-round-17"
  },
  "wrongheaded": {
-  "text": "判断错误还固执的。",
-  "batch": "2026-12-20-round-11"
+  "text": "wrong + headed：认死理却方向错了，固执又糊涂的。",
+  "batch": "repair-E-037"
  },
  "wrongly": {
   "text": "wrong 的副词：搞错了、判断失误地（想当然地以为）；rightly or wrongly 是不管对错；被冤枉的（wrongly convicted 坐了冤狱）。",
@@ -189348,16 +189348,16 @@
   "batch": "2026-12-20-round-17"
  },
  "x-rated": {
-  "text": "-",
-  "batch": "cleanup-2026-12-20"
+  "text": "电影分级里的 X 级：限制级、露骨色情的。",
+  "batch": "repair-E-037"
  },
  "xenon": {
   "text": "希腊语 xenos 陌生的：稀有气体氙，充入车灯发出明亮的白光。",
   "batch": "repair-E-018"
  },
  "xenophile": {
-  "text": "崇外者。",
-  "batch": "2026-12-20-round-11"
+  "text": "xeno- 外来 + -phile 爱好者：喜爱外国文化的人，反义词 xenophobe。",
+  "batch": "repair-E-037"
  },
  "xenophobe": {
   "text": "一看到外国人就害怕或敌视、极端排外的人。",
@@ -189612,8 +189612,8 @@
   "batch": "repair-E-004"
  },
  "yellowpages": {
-  "text": "-",
-  "batch": "cleanup-2026-12-20"
+  "text": "yellow + pages：按行业分类、印在黄色纸上的商家电话簿。",
+  "batch": "repair-E-037"
  },
  "yellowtail": {
   "text": "yellow + tail：尾鳍发黄的鰤鱼，日料里的 hamachi。",
@@ -189760,8 +189760,8 @@
   "batch": "repair-C-010"
  },
  "yolo": {
-  "text": "-",
-  "batch": "cleanup-2026-12-20"
+  "text": "同一个来源，you only live once 的缩写：网络口头禅，常为冒险或冲动消费找借口。",
+  "batch": "repair-E-037"
  },
  "yon": {
   "text": "同一个来源，古旧或诗歌用语：那边的、远处的（远处那座山）；hither and yon 指到处、四面八方。",
@@ -190149,11 +190149,11 @@
  },
  "youtube": {
   "text": "-",
-  "batch": "cleanup-2026-12-20"
+  "batch": "repair-E-037"
  },
  "youtuber": {
-  "text": "-",
-  "batch": "cleanup-2026-12-20"
+  "text": "YouTube + -er：在油管上发视频、靠流量赚钱的博主。",
+  "batch": "repair-E-037"
  },
  "yowl": {
   "text": "猫叫春、狗挨打时那种拖长的凄厉嚎叫，比 howl 更尖、更刺耳；人痛得大声哀号也可以说。",
