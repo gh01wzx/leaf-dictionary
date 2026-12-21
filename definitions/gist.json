@@ -137052,8 +137052,8 @@
   "batch": "cleanup-2026-12-20"
  },
  "read the room": {
-  "text": "察言观色。",
-  "batch": "2026-12-20-round-16"
+  "text": "像读一本书一样读懂现场气氛：察言观色，判断此刻说什么合适，不合时宜的笑话就是 not reading the room。",
+  "batch": "repair-P1-036"
  },
  "read the tea leaves": {
   "text": "凭迹象推测未来。",
@@ -137112,12 +137112,12 @@
   "batch": "repair-P1-019"
  },
  "ready or not": {
-  "text": "不管准备好没；藏好没我来了。",
-  "batch": "2026-12-20-round-16"
+  "text": "不管你准备好没有，事情都要来了；捉迷藏时喊“藏好没有，我来了”。",
+  "batch": "repair-P1-036"
  },
  "ready to roll": {
-  "text": "准备就绪。",
-  "batch": "2026-12-20-round-16"
+  "text": "口语：像车轮准备滚动：一切就绪、可以出发或开始，比 ready 更有冲劲。",
+  "batch": "repair-P1-036"
  },
  "ready-made": {
   "text": "现成的、买来就能用的（成衣、现成的借口）。",
@@ -137144,8 +137144,8 @@
   "batch": "2026-12-20-round-02"
  },
  "real deal": {
-  "text": "货真价实。",
-  "batch": "2026-12-20-round-16"
+  "text": "口语：不是冒牌货，而是货真价实、名副其实的人或物，This guy is the real deal。",
+  "batch": "repair-P1-036"
  },
  "real estate": {
   "text": "美国说法：房地产、不动产，英国多说 property。",
@@ -137156,8 +137156,8 @@
   "batch": "repair-P1-019"
  },
  "real talk": {
-  "text": "说真的（美口）。",
-  "batch": "2026-12-20-round-16"
+  "text": "美国口语：说句掏心窝的实在话，常放在句首，表示接下来不开玩笑。",
+  "batch": "repair-P1-036"
  },
  "real time": {
   "text": "事情发生的同时就处理、显示，没有延迟，real-time translation，与事后回放相对。",
@@ -137936,8 +137936,8 @@
   "batch": "repair-P1-019"
  },
  "red eye": {
-  "text": "红眼；红眼航班。",
-  "batch": "2026-12-20-round-16"
+  "text": "拍照时闪光灯让眼睛发红；夜里起飞、清晨到达的红眼航班，乘客熬得双眼通红。",
+  "batch": "repair-P1-036"
  },
  "red flag": {
   "text": "表示危险的红旗；比喻值得警惕的危险信号，比 warning 更形象。",
@@ -137948,8 +137948,8 @@
   "batch": "2026-12-20-round-14"
  },
  "red in the face": {
-  "text": "脸红。",
-  "batch": "2026-12-20-round-16"
+  "text": "因生气、尴尬或使劲而满脸涨红，argue until you're red in the face 是争到面红耳赤也没用。",
+  "batch": "repair-P1-036"
  },
  "red letter day": {
   "text": "旧时日历上用红字标出圣徒节日：值得纪念的大喜日子。",
@@ -137976,8 +137976,8 @@
   "batch": "2026-12-20-round-16"
  },
  "red state": {
-  "text": "红州（美）。",
-  "batch": "2026-12-20-round-16"
+  "text": "美国大选地图上共和党获胜的红色州，与民主党的 blue state 相对。",
+  "batch": "repair-P1-036"
  },
  "red tape": {
   "text": "旧时英国官方文件用红带子捆扎：繁琐的官僚手续，cut through red tape 是简化手续。",
@@ -141300,12 +141300,12 @@
   "batch": "cleanup-2026-12-20"
  },
  "right side up": {
-  "text": "正面朝上（美）。",
-  "batch": "2026-12-20-round-16"
+  "text": "美国说法：正面朝上、没有颠倒，与 upside down 相对。",
+  "batch": "repair-P1-036"
  },
  "right stuff": {
-  "text": "过硬素质。",
-  "batch": "2026-12-20-round-16"
+  "text": "胜任艰难任务所需的过硬素质，因汤姆·沃尔夫写早期宇航员的同名书而流行。",
+  "batch": "repair-P1-036"
  },
  "right to know": {
   "text": "-",
@@ -141460,8 +141460,8 @@
   "batch": "2026-12-20-round-14"
  },
  "ring of truth": {
-  "text": "听来可信。",
-  "batch": "2026-12-20-round-16"
+  "text": "话一敲就发出真金白银的声响：听起来真实可信，has the ring of truth。",
+  "batch": "repair-P1-036"
  },
  "ring off": {
   "text": "英国说法：打电话结束、挂断，美国说 hang up。",
@@ -141476,8 +141476,8 @@
   "batch": "repair-P1-020"
  },
  "ring the changes": {
-  "text": "变换花样（英）。",
-  "batch": "2026-12-20-round-16"
+  "text": "英国教堂敲钟人按各种顺序轮换敲钟：变换花样，不让事情单调。",
+  "batch": "repair-P1-036"
  },
  "ring true": {
   "text": "像真金币敲在桌上发出清脆声：听起来真实可信，与 ring hollow（听着空洞）相对。",
@@ -141648,8 +141648,8 @@
   "batch": "2026-12-20-round-02"
  },
  "rise above": {
-  "text": "超越不为所困；高出。",
-  "batch": "2026-12-20-round-16"
+  "text": "升到某物之上：不被困难、侮辱、琐事所左右，保持风度。",
+  "batch": "repair-P1-036"
  },
  "rise and shine": {
   "text": "-",
@@ -141996,8 +141996,8 @@
   "batch": "repair-P1-020"
  },
  "rock up": {
-  "text": "大摇大摆到场（英口）。",
-  "batch": "2026-12-20-round-16"
+  "text": "同一个来源，英澳口语里的 rock 指“晃荡着来”：随随便便、大摇大摆地到场，常是迟到或不请自来。",
+  "batch": "repair-P1-036"
  },
  "rock-bottom": {
   "text": "-",
@@ -142160,8 +142160,8 @@
   "batch": "cleanup-2026-12-20"
  },
  "roll on": {
-  "text": "时间推移；快点来吧（英口）。",
-  "batch": "2026-12-20-round-16"
+  "text": "时间、事情像车轮一样不停往前滚；英国口语里 Roll on Friday! 是“快点到周五吧”。",
+  "batch": "repair-P1-036"
  },
  "roll one's eyes": {
   "text": "-",
@@ -142204,8 +142204,8 @@
   "batch": "2026-12-20-round-14"
  },
  "roll with it": {
-  "text": "随机应变。",
-  "batch": "2026-12-20-round-16"
+  "text": "口语：像拳击手顺着拳势后仰卸力：遇到变化就顺势应对，不硬扛。",
+  "batch": "repair-P1-036"
  },
  "roll with the punches": {
   "text": "-",
@@ -142820,8 +142820,8 @@
   "batch": "2026-12-20-round-02"
  },
  "row back": {
-  "text": "收回前言（英）。",
-  "batch": "2026-12-20-round-16"
+  "text": "英国说法：船往回划：收回先前的说法或承诺，政界常用。",
+  "batch": "repair-P1-036"
  },
  "row house": {
   "text": "美国说法：一排墙挨墙连在一起的联排房屋，英国叫 terraced house。",
@@ -142860,16 +142860,16 @@
   "batch": "cleanup-2026-12-20"
  },
  "royal pain": {
-  "text": "大麻烦。",
-  "batch": "2026-12-20-round-16"
+  "text": "口语：皇家级别的痛：极其讨厌的人或麻烦事，a royal pain in the neck。",
+  "batch": "repair-P1-036"
  },
  "royal road": {
   "text": "国王专走的御道：轻松的捷径，据说欧几里得对国王说学几何没有御道，There is no royal road to learning。",
   "batch": "repair-P1-020"
  },
  "royal we": {
-  "text": "君主自称“我们”。",
-  "batch": "2026-12-20-round-16"
+  "text": "君主说话时用 we 代替 I；现在讽刺地指一个人装腔作势用“我们”称自己。",
+  "batch": "repair-P1-036"
  },
  "royalist": {
   "text": "royal 的人：拥护国王、主张保留君主制的保皇党人（英国内战中的骑士党，与议会派相对）；保皇的。",
@@ -143140,8 +143140,8 @@
   "batch": "cleanup-2026-12-20"
  },
  "rule on": {
-  "text": "作出裁决。",
-  "batch": "2026-12-20-round-16"
+  "text": "法官、委员会对某个问题正式作出裁决，rule on the case。",
+  "batch": "repair-P1-036"
  },
  "rule out": {
   "text": "像用尺子画线划掉：排除某种可能性或人选；让人无法参加，be ruled out by injury。",
@@ -143176,20 +143176,20 @@
   "batch": "repair-B-033"
  },
  "rules are made to be broken": {
-  "text": "规矩就是用来打破的。",
-  "batch": "2026-12-20-round-16"
+  "text": "规矩本来就是用来打破的，常用来为违规开脱或鼓励创新。",
+  "batch": "repair-P1-036"
  },
  "rules of engagement": {
   "text": "-",
   "batch": "cleanup-2026-12-20"
  },
  "rules of the game": {
-  "text": "游戏规则。",
-  "batch": "2026-12-20-round-16"
+  "text": "游戏规则：某个领域里明里暗里的做事准则。",
+  "batch": "repair-P1-036"
  },
  "rules of the road": {
-  "text": "交通规则；行为规范。",
-  "batch": "2026-12-20-round-16"
+  "text": "开车上路要遵守的交通规则；引申为某个行业、圈子里不成文的行为规范。",
+  "batch": "repair-P1-036"
  },
  "rum": {
   "text": "用甘蔗糖蜜酿的朗姆酒，海盗、加勒比的象征（rum punch 朗姆潘趣酒）；英式旧用法里古怪的。",
@@ -143268,16 +143268,16 @@
   "batch": "cleanup-2026-12-20"
  },
  "run a mile": {
-  "text": "避之唯恐不及（英口）。",
-  "batch": "2026-12-20-round-16"
+  "text": "英国口语：吓得拔腿跑出一英里：对某人某事避之唯恐不及。",
+  "batch": "repair-P1-036"
  },
  "run a mile from": {
   "text": "-",
   "batch": "cleanup-2026-12-20"
  },
  "run a red light": {
-  "text": "闯红灯。",
-  "batch": "2026-12-20-round-16"
+  "text": "不停车直接冲过红灯，同 run a red。",
+  "batch": "repair-P1-036"
  },
  "run a tab": {
   "text": "-",
@@ -143356,8 +143356,8 @@
   "batch": "cleanup-2026-12-20"
  },
  "run counter": {
-  "text": "背道而驰（run counter to）。",
-  "batch": "2026-12-20-round-16"
+  "text": "run counter to 是朝相反方向跑：与原则、趋势背道而驰。",
+  "batch": "repair-P1-036"
  },
  "run counter to": {
   "text": "-",
@@ -143384,8 +143384,8 @@
   "batch": "2026-12-20-round-14"
  },
  "run for cover": {
-  "text": "找掩护。",
-  "batch": "2026-12-20-round-16"
+  "text": "跑去找地方躲起来；比喻遇到批评时赶紧回避责任。",
+  "batch": "repair-P1-036"
  },
  "run for it": {
   "text": "口语：赶紧跑、逃命，常在危险或下雨时说。",
@@ -143444,8 +143444,8 @@
   "batch": "repair-P1-020"
  },
  "run late": {
-  "text": "迟到晚点。",
-  "batch": "2026-12-20-round-16"
+  "text": "比原定时间晚，I'm running late，常是迟到时的道歉开场。",
+  "batch": "repair-P1-036"
  },
  "run like clockwork": {
   "text": "-",
@@ -143480,16 +143480,16 @@
   "batch": "cleanup-2026-12-20"
  },
  "run off with": {
-  "text": "私奔；卷走。",
-  "batch": "2026-12-20-round-16"
+  "text": "和情人一起私奔，丢下原来的家庭；也指卷走公款、偷走东西逃之夭夭。",
+  "batch": "repair-P1-036"
  },
  "run on": {
   "text": "时间拖长、超时；机器靠某种能源运转，run on electricity；说个不停。",
   "batch": "repair-P1-020"
  },
  "run on empty": {
-  "text": "精疲力竭硬撑。",
-  "batch": "2026-12-20-round-16"
+  "text": "油表指向空了还在开：身心早已耗尽，仍在硬撑。",
+  "batch": "repair-P1-036"
  },
  "run on fumes": {
   "text": "快没油；硬撑（美口）。",
@@ -143508,8 +143508,8 @@
   "batch": "2026-12-20-round-14"
  },
  "run out of gas": {
-  "text": "没油；没劲了（美）。",
-  "batch": "2026-12-20-round-16"
+  "text": "美国说法：汽油用光；比喻人或运动后劲不足、没劲了。",
+  "batch": "repair-P1-036"
  },
  "run out of steam": {
   "text": "没劲了。",
@@ -143528,8 +143528,8 @@
   "batch": "cleanup-2026-12-20"
  },
  "run past": {
-  "text": "说给人听听意见。",
-  "batch": "2026-12-20-round-16"
+  "text": "口语：把想法拿去让某人过一眼，听听意见，run it past my boss。",
+  "batch": "repair-P1-036"
  },
  "run ragged": {
   "text": "累得筋疲力尽。",
@@ -143584,24 +143584,24 @@
   "batch": "cleanup-2026-12-20"
  },
  "run the risk": {
-  "text": "冒风险。",
-  "batch": "2026-12-20-round-16"
+  "text": "冒某种风险，run the risk of losing everything，比 risk 更强调后果可能发生。",
+  "batch": "repair-P1-036"
  },
  "run the risk of": {
   "text": "冒…的险（run the risk of doing）。",
   "batch": "2026-12-20-round-14"
  },
  "run the rule over": {
-  "text": "检查评估（英）。",
-  "batch": "2026-12-20-round-16"
+  "text": "英国说法：拿尺子量一量：仔细检查、评估。",
+  "batch": "repair-P1-036"
  },
  "run the show": {
   "text": "口语：掌控全局、说了算，比 be in charge 更随意。",
   "batch": "repair-P1-020"
  },
  "run the table": {
-  "text": "连胜到底（美口）。",
-  "batch": "2026-12-20-round-16"
+  "text": "美国台球用语：一杆把桌上的球全清光：连胜到底、大获全胜。",
+  "batch": "repair-P1-036"
  },
  "run through": {
   "text": "快速过一遍、简要说明；排练一遍；某种特点贯穿始终；很快把钱花光。",
@@ -143616,8 +143616,8 @@
   "batch": "repair-P1-020"
  },
  "run to ground": {
-  "text": "追查到。",
-  "batch": "2026-12-20-round-16"
+  "text": "猎狗把狐狸追进洞里：经过长时间追查，终于找到某人或某物。",
+  "batch": "repair-P1-036"
  },
  "run to seed": {
   "text": "衰败邋遢。",
@@ -143704,8 +143704,8 @@
   "batch": "repair-C-051"
  },
  "running battle": {
-  "text": "持久战。",
-  "batch": "2026-12-20-round-16"
+  "text": "边走边打的战斗；比喻持续很久、反反复复的争斗。",
+  "batch": "repair-P1-036"
  },
  "running board": {
   "text": "旧式汽车车门下方、方便上下车的踏板，老电影里常见人站在上面。",
@@ -143724,8 +143724,8 @@
   "batch": "2026-12-20-round-16"
  },
  "running joke": {
-  "text": "老梗。",
-  "batch": "2026-12-20-round-16"
+  "text": "在剧集或朋友圈里反复出现、越用越好笑的老梗。",
+  "batch": "repair-P1-036"
  },
  "running mate": {
   "text": "美国总统候选人挑选的副总统竞选搭档；原指赛马里给主力马带速度的陪跑马。",
@@ -144080,12 +144080,12 @@
   "batch": "repair-P1-020"
  },
  "safe as houses": {
-  "text": "非常安全（英）。",
-  "batch": "2026-12-20-round-16"
+  "text": "英国说法：像房子一样稳固：非常安全、十拿九稳。",
+  "batch": "repair-P1-036"
  },
  "safe bet": {
-  "text": "稳妥选择。",
-  "batch": "2026-12-20-round-16"
+  "text": "押注时几乎不会输的选择：十拿九稳的事或稳妥的选择。",
+  "batch": "repair-P1-036"
  },
  "safe conduct": {
   "text": "-",
@@ -144112,8 +144112,8 @@
   "batch": "repair-P1-020"
  },
  "safe space": {
-  "text": "安全空间。",
-  "batch": "2026-12-20-round-16"
+  "text": "让人可以放心表达、不怕被歧视或攻击的场所，常见于校园讨论。",
+  "batch": "repair-P1-036"
  },
  "safecracker": {
   "text": "撬保险箱贼。",
@@ -144140,8 +144140,8 @@
   "batch": "repair-P1-020"
  },
  "safety in numbers": {
-  "text": "人多保险。",
-  "batch": "2026-12-20-round-16"
+  "text": "人多就安全：群体中的个人不容易被单独攻击或追责。",
+  "batch": "repair-P1-036"
  },
  "safety net": {
   "text": "杂技表演下方接住失手者的安全网；比喻社会福利等兜底保障。",
@@ -144508,12 +144508,12 @@
   "batch": "repair-P1-020"
  },
  "same old same old": {
-  "text": "还是那一套。",
-  "batch": "2026-12-20-round-16"
+  "text": "口语：还是老样子，一成不变，回答“最近怎么样”时常用。",
+  "batch": "repair-P1-036"
  },
  "same old story": {
-  "text": "老一套。",
-  "batch": "2026-12-20-round-16"
+  "text": "又是那个老套的故事：同样的问题、借口反复出现，让人厌倦。",
+  "batch": "repair-P1-036"
  },
  "same to you": {
   "text": "对方祝你时回敬“你也一样”；对方骂你时也能回“彼此彼此”。",
@@ -144928,8 +144928,8 @@
   "batch": "repair-B-004"
  },
  "saturday-night special": {
-  "text": "廉价小手枪（美口）。",
-  "batch": "2026-12-20-round-16"
+  "text": "美国口语：廉价、质量差的小手枪，据说常被用在周末夜里的街头犯罪中。",
+  "batch": "repair-P1-036"
  },
  "saturdays": {
   "text": "每逢星期六，美国口语 I work Saturdays 是每周六都上班，比 on Saturdays 更省略。",
@@ -145016,16 +145016,16 @@
   "batch": "2026-12-20-round-02"
  },
  "save face": {
-  "text": "保全面子。",
-  "batch": "2026-12-20-round-16"
+  "text": "保住面子，避免当众丢脸，与 lose face 相对。",
+  "batch": "repair-P1-036"
  },
  "save for a rainy day": {
   "text": "-",
   "batch": "cleanup-2026-12-20"
  },
  "save it": {
-  "text": "省省吧。",
-  "batch": "2026-12-20-round-16"
+  "text": "口语：省省吧，别说了，我不想听你的借口。",
+  "batch": "repair-P1-036"
  },
  "save one's breath": {
   "text": "-",
@@ -145044,12 +145044,12 @@
   "batch": "2026-12-20-round-16"
  },
  "save the best for last": {
-  "text": "最好的留到最后。",
-  "batch": "2026-12-20-round-16"
+  "text": "把最精彩的部分留到最后，像压轴节目一样制造高潮。",
+  "batch": "repair-P1-036"
  },
  "save the date": {
-  "text": "预留日期通知。",
-  "batch": "2026-12-20-round-16"
+  "text": "婚礼等活动提前寄出的通知卡：请先把这一天空出来，正式请柬随后寄。",
+  "batch": "repair-P1-036"
  },
  "save the day": {
   "text": "在关键时刻挽救局面，让一场眼看要失败的事转败为胜。",
@@ -145192,12 +145192,12 @@
   "batch": "cleanup-2026-12-20"
  },
  "say it all": {
-  "text": "说明一切。",
-  "batch": "2026-12-20-round-16"
+  "text": "一个表情或细节就说明了一切，不需要再解释。",
+  "batch": "repair-P1-036"
  },
  "say no more": {
-  "text": "不用多说我懂。",
-  "batch": "2026-12-20-round-16"
+  "text": "口语：不用再说了，我明白了，常带心照不宣的默契。",
+  "batch": "repair-P1-036"
  },
  "say no to": {
   "text": "-",
@@ -145228,8 +145228,8 @@
   "batch": "cleanup-2026-12-20"
  },
  "say what": {
-  "text": "你说什么？",
-  "batch": "2026-12-20-round-16"
+  "text": "口语：你说什么？表示惊讶或没听清，带美国黑人口语色彩。",
+  "batch": "repair-P1-036"
  },
  "say when": {
   "text": "倒酒、盛菜时说“够了告诉我”，对方回答 When 就停。",
@@ -145240,12 +145240,12 @@
   "batch": "repair-B-108"
  },
  "says who": {
-  "text": "谁说的？",
-  "batch": "2026-12-20-round-16"
+  "text": "口语：谁说的？凭什么？用来挑战对方的权威。",
+  "batch": "repair-P1-036"
  },
  "says you": {
-  "text": "我才不信。",
-  "batch": "2026-12-20-round-16"
+  "text": "口语：那只是你的说法，我才不信，孩子气地顶嘴反驳。",
+  "batch": "repair-P1-036"
  },
  "sb's better half": {
   "text": "-",
@@ -145456,8 +145456,8 @@
   "batch": "cleanup-2026-12-20"
  },
  "scared to death": {
-  "text": "吓得要死。",
-  "batch": "2026-12-20-round-16"
+  "text": "吓得魂都快没了，夸张地表示极其害怕，同 scared stiff。",
+  "batch": "repair-P1-036"
  },
  "scaremonger": {
   "text": "scare（惊吓）+monger（贩子）：故意夸大危险、散布恐慌的人，比 alarmist 更带“故意、谋利”的贬义。",
@@ -145580,8 +145580,8 @@
   "batch": "repair-B-014"
  },
  "scheme of things": {
-  "text": "全局（in the grand scheme of things）。",
-  "batch": "2026-12-20-round-16"
+  "text": "事物的整体格局，in the grand scheme of things 是从大局来看，这事其实不重要。",
+  "batch": "repair-P1-036"
  },
  "schilling": {
   "text": "奥地利先令。",
@@ -146108,8 +146108,8 @@
   "batch": "2026-12-20-round-02"
  },
  "screen name": {
-  "text": "网名；艺名。",
-  "batch": "2026-12-20-round-16"
+  "text": "网络上使用的用户名；演员在银幕上用的艺名。",
+  "batch": "repair-P1-036"
  },
  "screen off": {
   "text": "-",
@@ -146660,8 +146660,8 @@
   "batch": "2026-12-20-round-02"
  },
  "seat at the table": {
-  "text": "一席之地。",
-  "batch": "2026-12-20-round-16"
+  "text": "在谈判桌、决策桌上有个座位：有参与决策的资格。",
+  "batch": "repair-P1-036"
  },
  "seatbelt": {
   "text": "-",
@@ -146728,8 +146728,8 @@
   "batch": "2026-12-20-round-02"
  },
  "second act": {
-  "text": "第二春；第二幕。",
-  "batch": "2026-12-20-round-16"
+  "text": "戏剧第二幕；比喻人生或事业转型后的第二春。",
+  "batch": "repair-P1-036"
  },
  "second banana": {
   "text": "-",
@@ -146768,8 +146768,8 @@
   "batch": "repair-P1-020"
  },
  "second helping": {
-  "text": "第二份饭。",
-  "batch": "2026-12-20-round-16"
+  "text": "第一盘吃完了再去盛一份：主人做的菜好吃，客人常被问 Would you like a second helping?",
+  "batch": "repair-P1-036"
  },
  "second home": {
   "text": "像家一样常待的地方，The library is my second home；度假用的第二套房子。",
@@ -146788,8 +146788,8 @@
   "batch": "repair-P1-021"
  },
  "second opinion": {
-  "text": "第二意见。",
-  "batch": "2026-12-20-round-16"
+  "text": "另找一位医生或专家再看一次、再给意见，确认诊断。",
+  "batch": "repair-P1-036"
  },
  "second sight": {
   "text": "肉眼之外的“第二种视力”：能预知未来、看到远方事情的超自然能力，带民间迷信色彩。",
@@ -146808,8 +146808,8 @@
   "batch": "repair-P1-021"
  },
  "second to last": {
-  "text": "倒数第二（美）；英式 last but one。",
-  "batch": "2026-12-20-round-16"
+  "text": "倒数第二个，英国也说 last but one。",
+  "batch": "repair-P1-036"
  },
  "second to none": {
   "text": "不屈居任何人之下：首屈一指、无人能及，比 the best 更带夸赞。",
@@ -146828,8 +146828,8 @@
   "batch": "repair-D-040"
  },
  "second-hand smoke": {
-  "text": "二手烟。",
-  "batch": "2026-12-20-round-16"
+  "text": "不吸烟的人被动吸入的别人吐出的烟，二手烟。",
+  "batch": "repair-P1-036"
  },
  "second-rate": {
   "text": "水平一般、二流平庸的（二流演员、档次不高的酒店）；比 mediocre 更口语。",
@@ -147064,8 +147064,8 @@
   "batch": "cleanup-2026-12-20"
  },
  "see coming": {
-  "text": "预料到；看出好骗（saw you coming）。",
-  "batch": "2026-12-20-round-16"
+  "text": "看到某事正朝自己来：预料到；saw you coming 是看出你好骗，宰了你一刀。",
+  "batch": "repair-P1-036"
  },
  "see daylight": {
   "text": "-",
@@ -147100,8 +147100,8 @@
   "batch": "cleanup-2026-12-20"
  },
  "see in": {
-  "text": "迎新年；领进来；看中（what she sees in him）。",
-  "batch": "2026-12-20-round-16"
+  "text": "迎接新年，see in the New Year；领客人进门；what she sees in him 是她看上他哪一点。",
+  "batch": "repair-P1-036"
  },
  "see life": {
   "text": "-",
@@ -147136,8 +147136,8 @@
   "batch": "repair-P1-021"
  },
  "see sense": {
-  "text": "醒悟（英）。",
-  "batch": "2026-12-20-round-16"
+  "text": "英国说法：终于看清道理、不再固执，醒悟过来。",
+  "batch": "repair-P1-036"
  },
  "see stars": {
   "text": "头被撞后眼前冒出亮点：眼冒金星，卡通里常画成头顶转圈的星星。",
@@ -147148,8 +147148,8 @@
   "batch": "cleanup-2026-12-20"
  },
  "see the back of": {
-  "text": "终于摆脱（英口）。",
-  "batch": "2026-12-20-round-16"
+  "text": "英国口语：终于看到某人离开的背影：再也不用见到他了，带解脱。",
+  "batch": "repair-P1-036"
  },
  "see the big picture": {
   "text": "-",
@@ -147216,8 +147216,8 @@
   "batch": "cleanup-2026-12-20"
  },
  "see you around": {
-  "text": "回头见。",
-  "batch": "2026-12-20-round-16"
+  "text": "口语：回头见，没有约定具体时间的随意告别。",
+  "batch": "repair-P1-036"
  },
  "see you later": {
   "text": "口语：回头见，不一定真的很快再见，比 goodbye 随意。",
@@ -147268,8 +147268,8 @@
   "batch": "cleanup-2026-12-20"
  },
  "seeing-eye dog": {
-  "text": "导盲犬（美）。",
-  "batch": "2026-12-20-round-16"
+  "text": "美国说法：导盲犬，源自一家著名导盲犬学校的名字，英国说 guide dog。",
+  "batch": "repair-P1-036"
  },
  "seek": {
   "text": "“寻找、寻求”，比 look for 正式，多指抽象的东西（seek help、advice）；seek to do 是试图。",
@@ -147504,8 +147504,8 @@
   "batch": "2026-12-20-round-02"
  },
  "sell down the river": {
-  "text": "出卖背叛。",
-  "batch": "2026-12-20-round-16"
+  "text": "历史上奴隶被卖到密西西比河下游条件更恶劣的种植园：出卖、背叛信任你的人。",
+  "batch": "repair-P1-036"
  },
  "sell like hot cakes": {
   "text": "-",
@@ -147540,8 +147540,8 @@
   "batch": "2026-12-20-round-16"
  },
  "sell the family silver": {
-  "text": "变卖家底（英）。",
-  "batch": "2026-12-20-round-16"
+  "text": "英国说法：卖掉家里的银器：变卖家底换取眼前利益，常批评政府私有化。",
+  "batch": "repair-P1-036"
  },
  "sell up": {
   "text": "英国说法：把房子、生意全部卖掉，常为了搬走或退休。",
@@ -147748,8 +147748,8 @@
   "batch": "repair-P1-021"
  },
  "send out for": {
-  "text": "叫外卖。",
-  "batch": "2026-12-20-round-16"
+  "text": "派人出去买或叫外卖，send out for pizza。",
+  "batch": "repair-P1-036"
  },
  "send packing": {
   "text": "-",
@@ -147984,16 +147984,16 @@
   "batch": "cleanup-2026-12-20"
  },
  "separate peace": {
-  "text": "单独媾和。",
-  "batch": "2026-12-20-round-16"
+  "text": "撇开盟友单独与敌人讲和；比喻个人退出集体斗争，自求安宁。",
+  "batch": "repair-P1-036"
  },
  "separate the grain from the chaff": {
   "text": "-",
   "batch": "cleanup-2026-12-20"
  },
  "separate the men from the boys": {
-  "text": "见真章。",
-  "batch": "2026-12-20-round-16"
+  "text": "困难任务能把真男人和小男孩分开：区分出真正的强者。",
+  "batch": "repair-P1-036"
  },
  "separate the sheep from the goats": {
   "text": "区分良莠。",
@@ -148244,12 +148244,12 @@
   "batch": "repair-P1-021"
  },
  "serve someone right": {
-  "text": "活该。",
-  "batch": "2026-12-20-round-16"
+  "text": "对某人来说正合适：活该，自作自受，It serves you right!",
+  "batch": "repair-P1-036"
  },
  "serve time": {
-  "text": "服刑。",
-  "batch": "2026-12-20-round-16"
+  "text": "在监狱里一天天把刑期“服”完，serve ten years for robbery，比 be in prison 更强调刑期。",
+  "batch": "repair-P1-036"
  },
  "serve two masters": {
   "text": "-",
@@ -148348,8 +148348,8 @@
   "batch": "cleanup-2026-12-20"
  },
  "set an example": {
-  "text": "以身作则。",
-  "batch": "2026-12-20-round-16"
+  "text": "自己先做到，让别人照着学，set a good example for the kids，常用于父母、领导。",
+  "batch": "repair-P1-036"
  },
  "set apart": {
   "text": "某个特点让人与众不同，What sets her apart is…；留出专门用途。",
@@ -148396,8 +148396,8 @@
   "batch": "cleanup-2026-12-20"
  },
  "set for life": {
-  "text": "一辈子不愁。",
-  "batch": "2026-12-20-round-16"
+  "text": "口语：一辈子吃喝不愁、经济上有保障了，比如中了大奖。",
+  "batch": "repair-P1-036"
  },
  "set forth": {
   "text": "阐述；启程（正式）。",
@@ -148524,8 +148524,8 @@
   "batch": "repair-P1-021"
  },
  "set straight": {
-  "text": "讲清纠正（set sb straight）。",
-  "batch": "2026-12-20-round-16"
+  "text": "把某人的错误看法纠正过来，Let me set you straight。",
+  "batch": "repair-P1-036"
  },
  "set text": {
   "text": "-",
@@ -148540,8 +148540,8 @@
   "batch": "cleanup-2026-12-20"
  },
  "set the bar": {
-  "text": "设定标准。",
-  "batch": "2026-12-20-round-16"
+  "text": "跳高时设定横杆高度：设定标准，set the bar high。",
+  "batch": "repair-P1-036"
  },
  "set the cat among the pigeons": {
   "text": "-",
@@ -148556,8 +148556,8 @@
   "batch": "cleanup-2026-12-20"
  },
  "set the record straight": {
-  "text": "以正视听。",
-  "batch": "2026-12-20-round-16"
+  "text": "把被歪曲的记录纠正过来：澄清事实，以正视听。",
+  "batch": "repair-P1-036"
  },
  "set the scene": {
   "text": "戏开演前布置场景：交代背景情况；为后面的事埋下伏笔。",
@@ -148568,8 +148568,8 @@
   "batch": "cleanup-2026-12-20"
  },
  "set the stage": {
-  "text": "铺平道路。",
-  "batch": "2026-12-20-round-16"
+  "text": "为演出搭好舞台：为某事的发生铺平道路、创造条件。",
+  "batch": "repair-P1-036"
  },
  "set the stage for": {
   "text": "-",
@@ -148596,8 +148596,8 @@
   "batch": "repair-P1-021"
  },
  "set the world to rights": {
-  "text": "高谈改造世界（英口）。",
-  "batch": "2026-12-20-round-16"
+  "text": "英国口语：几个人坐在酒吧里高谈阔论，好像能把全世界的问题都解决。",
+  "batch": "repair-P1-036"
  },
  "set to": {
   "text": "口语：开始起劲地干活或吃饭，They set to with enthusiasm。",
@@ -148616,8 +148616,8 @@
   "batch": "repair-P1-021"
  },
  "set up camp": {
-  "text": "扎营安顿。",
-  "batch": "2026-12-20-round-16"
+  "text": "搭起帐篷扎营；比喻在某处安顿下来，常带长期占据的意味。",
+  "batch": "repair-P1-036"
  },
  "set up house": {
   "text": "-",
@@ -149056,8 +149056,8 @@
   "batch": "2026-12-20-round-02"
  },
  "shall we say": {
-  "text": "姑且说。",
-  "batch": "2026-12-20-round-16"
+  "text": "比如说、姑且这么说吧，常用来委婉地提出数字或说法。",
+  "batch": "repair-P1-036"
  },
  "shallot": {
   "text": "比洋葱小、味道更温和的红葱头，法餐和东南亚菜常用；炸成葱酥很香。",
@@ -149100,8 +149100,8 @@
   "batch": "repair-B-019"
  },
  "shame on you": {
-  "text": "真丢脸。",
-  "batch": "2026-12-20-round-16"
+  "text": "指着对方说“你该羞愧”：严厉责备做错事的人，也可半开玩笑地数落朋友。",
+  "batch": "repair-P1-036"
  },
  "shamefaced": {
   "text": "-",
@@ -149160,8 +149160,8 @@
   "batch": "repair-P1-021"
  },
  "shape up or ship out": {
-  "text": "不好好干就走人。",
-  "batch": "2026-12-20-round-16"
+  "text": "口语：要么改好，要么走人，最后通牒式的警告。",
+  "batch": "repair-P1-036"
  },
  "shard": {
   "text": "玻璃、陶瓷打碎后锋利的碎片；比 piece 更强调尖锐、破碎。",
@@ -149596,8 +149596,8 @@
   "batch": "2026-12-20-round-02"
  },
  "ship of state": {
-  "text": "国家大局。",
-  "batch": "2026-12-20-round-16"
+  "text": "把国家比作一艘大船，领导人是掌舵的船长。",
+  "batch": "repair-P1-036"
  },
  "ship off": {
   "text": "-",
@@ -149708,20 +149708,20 @@
   "batch": "cleanup-2026-12-20"
  },
  "shit out of luck": {
-  "text": "倒霉透顶（美，粗俗）。",
-  "batch": "2026-12-20-round-16"
+  "text": "美国粗口：倒霉透顶、彻底没戏了，缩写 SOL。",
+  "batch": "repair-P1-036"
  },
  "shit show": {
-  "text": "一团糟（粗俗）。",
-  "batch": "2026-12-20-round-16"
+  "text": "粗口：一团糟、混乱不堪的局面，比 mess 粗俗得多。",
+  "batch": "repair-P1-036"
  },
  "shit talk": {
-  "text": "说坏话；垃圾话（粗俗）。",
-  "batch": "2026-12-20-round-16"
+  "text": "粗口：在背后说别人坏话，或比赛时喷垃圾话贬低对手。",
+  "batch": "repair-P1-036"
  },
  "shit the bed": {
-  "text": "搞砸（美，粗俗）。",
-  "batch": "2026-12-20-round-16"
+  "text": "美国粗口：把事情搞砸、关键时刻一败涂地，像尿了床一样丢人。",
+  "batch": "repair-P1-036"
  },
  "shit-faced": {
   "text": "-",
@@ -149868,8 +149868,8 @@
   "batch": "2026-12-20-round-02"
  },
  "shoot back": {
-  "text": "立刻回嘴。",
-  "batch": "2026-12-20-round-16"
+  "text": "像对方开了一枪你立刻回击：马上用尖锐的话反驳回去。",
+  "batch": "repair-P1-036"
  },
  "shoot daggers at": {
   "text": "-",
@@ -149940,8 +149940,8 @@
   "batch": "2026-12-20-round-16"
  },
  "shoot the shit": {
-  "text": "瞎侃（美，粗俗）。",
-  "batch": "2026-12-20-round-16"
+  "text": "美国粗口：东拉西扯地闲聊，同 shoot the breeze。",
+  "batch": "repair-P1-036"
  },
  "shoot to fame": {
   "text": "-",
@@ -150068,8 +150068,8 @@
   "batch": "repair-P1-021"
  },
  "short back and sides": {
-  "text": "两侧剃短发型（英）。",
-  "batch": "2026-12-20-round-16"
+  "text": "英国传统男士发型：脑后和两侧剃短，顶部稍长。",
+  "batch": "repair-P1-036"
  },
  "short change": {
   "text": "-",
@@ -150084,8 +150084,8 @@
   "batch": "repair-P1-021"
  },
  "short end of the stick": {
-  "text": "吃亏（美口）。",
-  "batch": "2026-12-20-round-16"
+  "text": "拿到棍子短的那一头：吃亏的一方，get the short end of the stick。",
+  "batch": "repair-P1-036"
  },
  "short for": {
   "text": "名字被“剪短”后的形式：是……的简称，Bob is short for Robert，常用来解释昵称和缩写。",
@@ -150220,20 +150220,20 @@
   "batch": "repair-D-029"
  },
  "shot in the arm": {
-  "text": "强心剂。",
-  "batch": "2026-12-20-round-16"
+  "text": "在胳膊上打一针：让人或经济重新振作的强心剂。",
+  "batch": "repair-P1-036"
  },
  "shot in the dark": {
-  "text": "瞎猜。",
-  "batch": "2026-12-20-round-16"
+  "text": "在漆黑中朝看不见的目标开枪：毫无根据地瞎猜，碰运气的尝试。",
+  "batch": "repair-P1-036"
  },
  "shot put": {
   "text": "田径项目推铅球，把沉重的金属球从肩上推出去。",
   "batch": "repair-P1-022"
  },
  "shot through with": {
-  "text": "充满。",
-  "batch": "2026-12-20-round-16"
+  "text": "像布料里穿插着另一种颜色的线：处处夹杂着某种特质，shot through with humour。",
+  "batch": "repair-P1-036"
  },
  "shot to pieces": {
   "text": "-",
@@ -150312,8 +150312,8 @@
   "batch": "cleanup-2026-12-20"
  },
  "show and tell": {
-  "text": "课堂展示讲述。",
-  "batch": "2026-12-20-round-17"
+  "text": "小学生把自己的东西带到课堂上展示并讲解的活动。",
+  "batch": "repair-P1-036"
  },
  "show around": {
   "text": "带新来的人四处看看、熟悉环境，show sb around the office。",
@@ -150328,16 +150328,16 @@
   "batch": "repair-P1-022"
  },
  "show of force": {
-  "text": "炫耀武力。",
-  "batch": "2026-12-20-round-17"
+  "text": "故意展示军事力量来威慑对方，不一定真打。",
+  "batch": "repair-P1-036"
  },
  "show of hands": {
   "text": "让大家举手、当场数票的简单表决方式。",
   "batch": "repair-P1-022"
  },
  "show of strength": {
-  "text": "显示实力。",
-  "batch": "2026-12-20-round-17"
+  "text": "故意展示自己的力量，如大规模集会、游行或军演，让对手知道不好惹。",
+  "batch": "repair-P1-036"
  },
  "show off": {
   "text": "当众炫耀、卖弄，show-off 是爱显摆的人；也指展示得意的东西，或衬托得更好看。",
@@ -150372,8 +150372,8 @@
   "batch": "cleanup-2026-12-20"
  },
  "show someone the door": {
-  "text": "下逐客令。",
-  "batch": "2026-12-20-round-17"
+  "text": "把门指给某人看：下逐客令、请某人离开或开除某人。",
+  "batch": "repair-P1-036"
  },
  "show someone the ropes": {
   "text": "带人入门。",
@@ -150384,8 +150384,8 @@
   "batch": "cleanup-2026-12-20"
  },
  "show the flag": {
-  "text": "公开表示支持。",
-  "batch": "2026-12-20-round-17"
+  "text": "海军军舰到外国港口亮出国旗；公开表明对国家或组织的支持、宣示存在。",
+  "batch": "repair-P1-036"
  },
  "show the way": {
   "text": "给人指路；比喻带头示范，为别人开辟道路。",
@@ -150668,8 +150668,8 @@
   "batch": "2026-12-20-round-17"
  },
  "shut the front door": {
-  "text": "不会吧（美口）。",
-  "batch": "2026-12-20-round-17"
+  "text": "美国口语：不会吧、真的假的，是一句更粗的惊叹的文雅替代说法。",
+  "batch": "repair-P1-036"
  },
  "shut the stable door after the horse has bolted": {
   "text": "-",
@@ -150780,8 +150780,8 @@
   "batch": "repair-P1-022"
  },
  "sick at heart": {
-  "text": "心里难过（书面）。",
-  "batch": "2026-12-20-round-17"
+  "text": "书面语：心里难受、痛苦，比 sad 更沉重。",
+  "batch": "repair-P1-036"
  },
  "sick bay": {
   "text": "船上、学校、军营里供病号休息看病的医务室。",
@@ -150864,8 +150864,8 @@
   "batch": "repair-P1-022"
  },
  "side note": {
-  "text": "顺带一提。",
-  "batch": "2026-12-20-round-17"
+  "text": "写在页边的旁注：顺便插一句题外话，On a side note…，与正题关系不大。",
+  "batch": "repair-P1-036"
  },
  "side order": {
   "text": "主菜之外另点的一份配菜，如薯条、沙拉。",
@@ -151056,16 +151056,16 @@
   "batch": "repair-P1-022"
  },
  "sign of life": {
-  "text": "生命迹象。",
-  "batch": "2026-12-20-round-17"
+  "text": "有活物的迹象；比喻低迷中重新出现的活力，the economy shows signs of life。",
+  "batch": "repair-P1-036"
  },
  "sign of the cross": {
   "text": "基督徒用手在额头、胸前、两肩画十字，表示祈祷或祝福。",
   "batch": "repair-P1-022"
  },
  "sign of the times": {
-  "text": "时代写照（多贬）。",
-  "batch": "2026-12-20-round-17"
+  "text": "一个小现象恰好反映出整个时代的风气，多带感叹世风日下。",
+  "batch": "repair-P1-036"
  },
  "sign of the zodiac": {
   "text": "-",
@@ -151356,8 +151356,8 @@
   "batch": "repair-P1-022"
  },
  "simple majority": {
-  "text": "简单多数。",
-  "batch": "2026-12-20-round-17"
+  "text": "票数超过一半即可的简单多数，与三分之二等特定多数相对。",
+  "batch": "repair-P1-036"
  },
  "simpleminded": {
   "text": "-",
@@ -151444,8 +151444,8 @@
   "batch": "cleanup-2026-12-20"
  },
  "since when": {
-  "text": "什么时候起的（惊讶不满）。",
-  "batch": "2026-12-20-round-17"
+  "text": "从什么时候起的？带惊讶或不满，Since when do you care?",
+  "batch": "repair-P1-036"
  },
  "sincere": {
   "text": "发自内心、不装假的真诚（sincere apologies 诚挚的歉意）；信尾的 Yours sincerely 是“谨上”，副词 sincerely。",
@@ -151692,8 +151692,8 @@
   "batch": "repair-B-003"
  },
  "sister city": {
-  "text": "姐妹城市（美）；英式 twin town。",
-  "batch": "2026-12-20-round-17"
+  "text": "美国说法：两国城市结成的友好城市，英国说 twin town。",
+  "batch": "repair-P1-036"
  },
  "sister in law": {
   "text": "-",
@@ -151728,8 +151728,8 @@
   "batch": "repair-P1-022"
  },
  "sit in for": {
-  "text": "临时顶替。",
-  "batch": "2026-12-20-round-17"
+  "text": "临时坐到某人的位置上：顶替他开会或工作。",
+  "batch": "repair-P1-036"
  },
  "sit in judgment on": {
   "text": "自以为是地评判。",
@@ -151760,8 +151760,8 @@
   "batch": "cleanup-2026-12-20"
  },
  "sit still": {
-  "text": "坐着不动；坐视。",
-  "batch": "2026-12-20-round-17"
+  "text": "安安静静坐着别乱动，常对孩子说；也指在问题面前袖手旁观，We won't sit still for this。",
+  "batch": "repair-P1-036"
  },
  "sit through": {
   "text": "耐着性子从头坐到尾，sit through a boring lecture，强调熬过去。",
@@ -151780,8 +151780,8 @@
   "batch": "repair-P1-022"
  },
  "sit well": {
-  "text": "合心意（多否定，with）。",
-  "batch": "2026-12-20-round-17"
+  "text": "让人坐得舒服：被人接受、合心意，多用否定 It didn't sit well with him。",
+  "batch": "repair-P1-036"
  },
  "sit with": {
   "text": "陪在某人身边，sit with a sick child；口语里某事让人觉得能否接受，It doesn't sit well with me。",
@@ -151852,12 +151852,12 @@
   "batch": "cleanup-2026-12-20"
  },
  "six feet under": {
-  "text": "入土了（谐）。",
-  "batch": "2026-12-20-round-17"
+  "text": "口语：埋在地下六英尺：已经死了入土，传统墓穴深度。",
+  "batch": "repair-P1-036"
  },
  "six figures": {
-  "text": "六位数。",
-  "batch": "2026-12-20-round-17"
+  "text": "六位数的收入或金额，即十万以上，a six-figure salary。",
+  "batch": "repair-P1-036"
  },
  "six of one and half a dozen of the other": {
   "text": "-",
@@ -152152,8 +152152,8 @@
   "batch": "cleanup-2026-12-20"
  },
  "skin in the game": {
-  "text": "切身利害。",
-  "batch": "2026-12-20-round-17"
+  "text": "自己也押了皮肉在游戏里：本人投入了资金或风险，所以有切身利害。",
+  "batch": "repair-P1-036"
  },
  "skincare": {
   "text": "-",
@@ -152552,16 +152552,16 @@
   "batch": "cleanup-2026-12-20"
  },
  "sleep easy": {
-  "text": "高枕无忧。",
-  "batch": "2026-12-20-round-17"
+  "text": "心里没有亏欠和担忧，晚上能睡得安稳：高枕无忧，You can sleep easy now。",
+  "batch": "repair-P1-036"
  },
  "sleep in": {
   "text": "早上比平时晚起、睡懒觉，比 oversleep（睡过头）更主动。",
   "batch": "repair-P1-022"
  },
  "sleep like a baby": {
-  "text": "睡得香。",
-  "batch": "2026-12-20-round-17"
+  "text": "像婴儿一样一觉睡得又香又沉、不受打扰，常说压力解除后的好眠。",
+  "batch": "repair-P1-036"
  },
  "sleep like a log": {
   "text": "睡得死沉。",
@@ -152572,8 +152572,8 @@
   "batch": "repair-P1-022"
  },
  "sleep of the just": {
-  "text": "问心无愧的安稳觉。",
-  "batch": "2026-12-20-round-17"
+  "text": "问心无愧的人睡的安稳觉，sleep the sleep of the just。",
+  "batch": "repair-P1-036"
  },
  "sleep off": {
   "text": "睡一觉把醉意、疲劳睡掉，sleep it off，off 有“甩掉”的意味。",
@@ -152612,8 +152612,8 @@
   "batch": "repair-P1-022"
  },
  "sleep with one eye open": {
-  "text": "时刻提防。",
-  "batch": "2026-12-20-round-17"
+  "text": "睡觉也睁着一只眼：时刻保持警惕，提防危险。",
+  "batch": "repair-P1-036"
  },
  "sleep with the fishes": {
   "text": "-",
@@ -153040,8 +153040,8 @@
   "batch": "repair-P1-022"
  },
  "slow news day": {
-  "text": "没大新闻的一天。",
-  "batch": "2026-12-20-round-17"
+  "text": "没什么大新闻的一天，报纸只好登些琐事凑版面。",
+  "batch": "repair-P1-036"
  },
  "slow off the mark": {
   "text": "起跑慢：反应慢、行动迟缓，与 quick off the mark 相对。",
@@ -153224,8 +153224,8 @@
   "batch": "repair-P1-022"
  },
  "small claims court": {
-  "text": "小额索赔法庭。",
-  "batch": "2026-12-20-round-17"
+  "text": "处理小额金钱纠纷的简易法庭，程序简单，不一定请律师。",
+  "batch": "repair-P1-036"
  },
  "small comfort": {
   "text": "聊胜于无的安慰。",
@@ -153264,8 +153264,8 @@
   "batch": "repair-P1-022"
  },
  "small world": {
-  "text": "世界真小。",
-  "batch": "2026-12-20-round-17"
+  "text": "it's a small world：在意外的地方遇到熟人时说“世界真小”。",
+  "batch": "repair-P1-036"
  },
  "small-minded": {
   "text": "小心眼的。",
@@ -153312,8 +153312,8 @@
   "batch": "cleanup-2026-12-20"
  },
  "smart ass": {
-  "text": "自作聪明的家伙（美，粗俗）。",
-  "batch": "2026-12-20-round-17"
+  "text": "美国粗口：自作聪明、爱抖机灵、说话带刺的人。",
+  "batch": "repair-P1-036"
  },
  "smart cookie": {
   "text": "-",
@@ -153516,8 +153516,8 @@
   "batch": "cleanup-2026-12-20"
  },
  "smoke test": {
-  "text": "冒烟测试。",
-  "batch": "2026-12-20-round-17"
+  "text": "电路通电后先看会不会冒烟：软件、设备的初步检验，看基本功能能不能跑。",
+  "batch": "repair-P1-036"
  },
  "smoke-filled room": {
   "text": "-",
@@ -154004,8 +154004,8 @@
   "batch": "repair-B-007"
  },
  "snow day": {
-  "text": "雪天停课日（美）。",
-  "batch": "2026-12-20-round-17"
+  "text": "美国说法：因大雪停课或停工的日子，学生最期待。",
+  "batch": "repair-P1-036"
  },
  "snow in": {
   "text": "大雪封门出不去，be snowed in。",
@@ -154172,8 +154172,8 @@
   "batch": "cleanup-2026-12-20"
  },
  "so far so good": {
-  "text": "目前一切顺利。",
-  "batch": "2026-12-20-round-17"
+  "text": "到目前为止一切顺利，暗含“后面还不好说”，常在事情进行到一半时说。",
+  "batch": "repair-P1-036"
  },
  "so help me": {
   "text": "-",
@@ -154184,8 +154184,8 @@
   "batch": "repair-P1-022"
  },
  "so it goes": {
-  "text": "事情就这样。",
-  "batch": "2026-12-20-round-17"
+  "text": "事情就是这样，无可奈何，冯内古特在《五号屠场》里每提到死亡都重复这句。",
+  "batch": "repair-P1-036"
  },
  "so long": {
   "text": "口语：再见，比 goodbye 更随意，旧式美国口吻。",
@@ -154236,8 +154236,8 @@
   "batch": "repair-P1-022"
  },
  "so there": {
-  "text": "哼就这样（孩子气）。",
-  "batch": "2026-12-20-round-17"
+  "text": "口语：孩子气地说“哼，就这样，你能怎样”。",
+  "batch": "repair-P1-036"
  },
  "so to say": {
   "text": "-",
@@ -154572,8 +154572,8 @@
   "batch": "cleanup-2026-12-20"
  },
  "soft power": {
-  "text": "软实力。",
-  "batch": "2026-12-20-round-17"
+  "text": "靠文化、价值观、吸引力而不是武力影响别国的软实力，与 hard power 相对。",
+  "batch": "repair-P1-036"
  },
  "soft sell": {
   "text": "用温和、低调方式劝人购买的推销，与咄咄逼人的 hard sell 相对。",
@@ -154772,8 +154772,8 @@
   "batch": "2026-12-20-round-02"
  },
  "solid as a rock": {
-  "text": "坚如磐石。",
-  "batch": "2026-12-20-round-17"
+  "text": "像岩石一样坚固不动：人可靠、关系稳固、建筑结实。",
+  "batch": "repair-P1-036"
  },
  "solidarity": {
   "text": "solid 的名词：为共同目标站在一起的团结、声援（in solidarity with 声援某人）；波兰团结工会就叫 Solidarity。",
@@ -154848,8 +154848,8 @@
   "batch": "2026-12-20-round-02"
  },
  "solution in search of a problem": {
-  "text": "硬找用途的方案。",
-  "batch": "2026-12-20-round-17"
+  "text": "拿着答案去找问题：一项发明或方案其实没有真实需求。",
+  "batch": "repair-P1-036"
  },
  "solvable": {
   "text": "有办法解决、有答案可求的（这道题有解、问题并非无解）。",
@@ -154888,8 +154888,8 @@
   "batch": "2026-12-20-round-02"
  },
  "some kind of": {
-  "text": "某种；了不起的（口）。",
-  "batch": "2026-12-20-round-17"
+  "text": "某种；口语里表示了不起，That was some kind of game!",
+  "batch": "repair-P1-036"
  },
  "some such": {
   "text": "-",
@@ -154936,16 +154936,16 @@
   "batch": "cleanup-2026-12-20"
  },
  "something is up": {
-  "text": "情况不对劲。",
-  "batch": "2026-12-20-round-17"
+  "text": "口语：有点不对劲、出事了，Something is up with him。",
+  "batch": "repair-P1-036"
  },
  "something of a": {
   "text": "-",
   "batch": "cleanup-2026-12-20"
  },
  "something or other": {
-  "text": "什么什么的。",
-  "batch": "2026-12-20-round-17"
+  "text": "口语：某个东西、什么什么的，记不清细节时说。",
+  "batch": "repair-P1-036"
  },
  "something tells me": {
   "text": "-",
@@ -154976,8 +154976,8 @@
   "batch": "repair-B-006"
  },
  "somewhere along the line": {
-  "text": "在某个阶段。",
-  "batch": "2026-12-20-round-17"
+  "text": "在事情发展的某个环节，不知道什么时候出了变化。",
+  "batch": "repair-P1-036"
  },
  "somewhere along the way": {
   "text": "不知何时途中。",
@@ -155000,8 +155000,8 @@
   "batch": "repair-P1-022"
  },
  "son of a gun": {
-  "text": "家伙；好家伙（美口）。",
-  "batch": "2026-12-20-round-17"
+  "text": "美国口语：老兄、你这家伙，亲昵或轻骂；也作惊叹“好家伙”。",
+  "batch": "repair-P1-036"
  },
  "sonar": {
   "text": "用声波探测水下物体的声呐（潜艇、渔船找鱼群），蝙蝠和海豚也有类似本领。",
@@ -155244,8 +155244,8 @@
   "batch": "repair-P1-022"
  },
  "sort through": {
-  "text": "逐一翻查。",
-  "batch": "2026-12-20-round-17"
+  "text": "一件件翻看整理，把需要的挑出来，sort through old photos。",
+  "batch": "repair-P1-036"
  },
  "sortie": {
   "text": "法语“出去”：被围困的部队冲出去突围；战斗机出动执行任务的架次（flew 50 sorties 出动 50 架次）；短途外出；初次尝试新领域。",
@@ -155356,8 +155356,8 @@
   "batch": "repair-B-102"
  },
  "sounds like a plan": {
-  "text": "就这么办。",
-  "batch": "2026-12-20-round-17"
+  "text": "口语：听起来是个好计划：好主意，就这么办。",
+  "batch": "repair-P1-036"
  },
  "soundtrack": {
   "text": "sound + track：电影原声音乐、原声大碟；影片的音轨；比喻伴随某段时光的背景音乐（青春的 BGM）。",
@@ -155796,8 +155796,8 @@
   "batch": "2026-12-20-round-02"
  },
  "speak down to": {
-  "text": "居高临下说话。",
-  "batch": "2026-12-20-round-17"
+  "text": "居高临下地对人说话，好像对方很蠢，同 talk down to。",
+  "batch": "repair-P1-036"
  },
  "speak for": {
   "text": "代表某人说话；Speak for yourself! 是“那是你自己的看法”；be spoken for 是已有主。",
@@ -155812,8 +155812,8 @@
   "batch": "cleanup-2026-12-20"
  },
  "speak highly": {
-  "text": "高度评价（of）。",
-  "batch": "2026-12-20-round-17"
+  "text": "对某人评价很高、称赞有加，speak highly of sb。",
+  "batch": "repair-P1-036"
  },
  "speak highly of": {
   "text": "-",
@@ -155868,12 +155868,12 @@
   "batch": "repair-P1-022"
  },
  "speak too soon": {
-  "text": "话说早了。",
-  "batch": "2026-12-20-round-17"
+  "text": "话刚说出口就被事实打脸，I spoke too soon。",
+  "batch": "repair-P1-036"
  },
  "speak truth to power": {
-  "text": "对权贵说真话。",
-  "batch": "2026-12-20-round-17"
+  "text": "源自五十年代贵格会的小册子：敢于向掌权者直言真相。",
+  "batch": "repair-P1-036"
  },
  "speak up": {
   "text": "大声点说；鼓起勇气说出来，speak up for sb 是为某人说话。",
@@ -155920,8 +155920,8 @@
   "batch": "repair-P1-022"
  },
  "speaking terms": {
-  "text": "说话关系（not on speaking terms）。",
-  "batch": "2026-12-20-round-17"
+  "text": "on speaking terms 是还说话的关系，not on speaking terms 是吵架后互不理睬。",
+  "batch": "repair-P1-036"
  },
  "spear": {
   "text": "古代打仗、捕鱼用的长矛；动词用矛刺、用叉子叉起（spear a piece of meat 叉起一块肉）；芦笋的嫩茎。",
@@ -155968,8 +155968,8 @@
   "batch": "repair-P1-022"
  },
  "special measures": {
-  "text": "特别整改监管（英）。",
-  "batch": "2026-12-20-round-17"
+  "text": "英国说法：对不合格学校、医院实施的特别整改监管。",
+  "batch": "repair-P1-036"
  },
  "special needs": {
   "text": "残障或学习困难的人在教育等方面的特殊需要，special needs children。",
@@ -156288,8 +156288,8 @@
   "batch": "repair-B-102"
  },
  "spent force": {
-  "text": "强弩之末。",
-  "batch": "2026-12-20-round-17"
+  "text": "已经用尽的力量：曾经强大、如今过气的人或组织。",
+  "batch": "repair-P1-036"
  },
  "sperm": {
   "text": "男性体内产生、能游动去和卵子结合的生殖细胞，即精子（sperm and egg）；sperm whale 是头里有鲸蜡的抹香鲸。",
@@ -156552,8 +156552,8 @@
   "batch": "2026-12-20-round-02"
  },
  "spirit animal": {
-  "text": "投契之物（谐）；灵兽。",
-  "batch": "2026-12-20-round-17"
+  "text": "口语里幽默地说“这就是我的本命”；原指北美原住民文化中引导人的灵兽，有人认为这种玩笑式用法不尊重。",
+  "batch": "repair-P1-036"
  },
  "spirit away": {
   "text": "像被鬼魂带走一样：悄悄神秘地把人或东西弄走。",
@@ -156564,8 +156564,8 @@
   "batch": "repair-P1-022"
  },
  "spirit of the law": {
-  "text": "法律本意。",
-  "batch": "2026-12-20-round-17"
+  "text": "法律的精神和本意，与死抠字面的 letter of the law 相对。",
+  "batch": "repair-P1-036"
  },
  "spiritual": {
   "text": "spirit 的形容词：精神上的、心灵的，与物质相对；宗教的；美国黑人的宗教歌曲是灵歌。",
@@ -157080,8 +157080,8 @@
   "batch": "2026-12-20-round-14"
  },
  "spread the word": {
-  "text": "广而告之。",
-  "batch": "2026-12-20-round-17"
+  "text": "像撒种子一样把消息传给更多人：广而告之，常用于呼吁大家帮忙宣传。",
+  "batch": "repair-P1-037"
  },
  "spreadsheet": {
   "text": "按行列排布、能自动计算的电子表格（Excel 表格）。",
@@ -157132,8 +157132,8 @@
   "batch": "cleanup-2026-12-20"
  },
  "spring for": {
-  "text": "请客付钱（美口）。",
-  "batch": "2026-12-20-round-17"
+  "text": "美国口语：主动掏钱买单、请客，I'll spring for dinner，带“大方一回”的意味。",
+  "batch": "repair-P1-037"
  },
  "spring from": {
   "text": "-",
@@ -157144,8 +157144,8 @@
   "batch": "2026-12-20-round-17"
  },
  "spring into action": {
-  "text": "迅速行动。",
-  "batch": "2026-12-20-round-17"
+  "text": "像弹簧一样一下子弹起来：立刻投入行动，比 start 更突然有力。",
+  "batch": "repair-P1-037"
  },
  "spring onion": {
   "text": "英国说法：细长的小葱，美国叫 scallion 或 green onion。",
@@ -157164,8 +157164,8 @@
   "batch": "cleanup-2026-12-20"
  },
  "spring to life": {
-  "text": "突然活跃。",
-  "batch": "2026-12-20-round-17"
+  "text": "像被弹醒一样：突然活跃起来，机器启动、城市热闹、人来了精神都能用。",
+  "batch": "repair-P1-037"
  },
  "spring to mind": {
   "text": "像弹簧一样一下子弹进脑子：立刻想到，The first word that springs to mind is…，比 think of 更突然。",
@@ -157612,8 +157612,8 @@
   "batch": "2026-12-20-round-02"
  },
  "staff up": {
-  "text": "增添人手。",
-  "batch": "2026-12-20-round-17"
+  "text": "给公司、项目增加人手，招聘员工，与 cut staff 相对。",
+  "batch": "repair-P1-037"
  },
  "staffer": {
   "text": "staff 的人：机构里的一名职员、工作人员，美式多用于政府、媒体（a White House staffer 白宫工作人员）。",
@@ -157660,8 +157660,8 @@
   "batch": "repair-P1-023"
  },
  "stage presence": {
-  "text": "台风。",
-  "batch": "2026-12-20-round-17"
+  "text": "站在台上一开口就能抓住观众的气场：台风、舞台魅力。",
+  "batch": "repair-P1-037"
  },
  "stage whisper": {
   "text": "-",
@@ -157892,8 +157892,8 @@
   "batch": "cleanup-2026-12-20"
  },
  "stand apart": {
-  "text": "与众不同；不参与。",
-  "batch": "2026-12-20-round-17"
+  "text": "站在人群之外：与众不同、独树一帜；也指置身事外不参与。",
+  "batch": "repair-P1-037"
  },
  "stand aside": {
   "text": "让开；旁观；让位。",
@@ -157984,8 +157984,8 @@
   "batch": "cleanup-2026-12-20"
  },
  "stand in the way": {
-  "text": "挡道。",
-  "batch": "2026-12-20-round-17"
+  "text": "站在路中间挡住去路：妨碍某人做某事，I won't stand in your way。",
+  "batch": "repair-P1-037"
  },
  "stand in the way of": {
   "text": "-",
@@ -158000,8 +158000,8 @@
   "batch": "cleanup-2026-12-20"
  },
  "stand on end": {
-  "text": "毛发竖起。",
-  "batch": "2026-12-20-round-17"
+  "text": "头发、汗毛一根根竖起来：害怕得毛骨悚然，make your hair stand on end。",
+  "batch": "repair-P1-037"
  },
  "stand on one's dignity": {
   "text": "-",
@@ -158084,8 +158084,8 @@
   "batch": "repair-P1-023"
  },
  "stand together": {
-  "text": "团结一致。",
-  "batch": "2026-12-20-round-17"
+  "text": "大家肩并肩站在一起：团结一致，共同面对困难。",
+  "batch": "repair-P1-037"
  },
  "stand trial": {
   "text": "作为被告站在法庭上受审，stand trial for murder。",
@@ -158140,8 +158140,8 @@
   "batch": "cleanup-2026-12-20"
  },
  "stand-up guy": {
-  "text": "靠得住的人（美口）。",
-  "batch": "2026-12-20-round-17"
+  "text": "美国口语：讲义气、靠得住、出事不出卖朋友的人，常带黑帮片语气。",
+  "batch": "repair-P1-037"
  },
  "standalone": {
   "text": "-",
@@ -158160,8 +158160,8 @@
   "batch": "cleanup-2026-12-20"
  },
  "standard issue": {
-  "text": "制式配发；千篇一律。",
-  "batch": "2026-12-20-round-17"
+  "text": "军队统一配发的制式装备；比喻很普通、千篇一律的东西。",
+  "batch": "repair-P1-037"
  },
  "standard lamp": {
   "text": "落地灯（英）；美式 floor lamp。",
@@ -158208,8 +158208,8 @@
   "batch": "repair-P1-023"
  },
  "standing room only": {
-  "text": "座无虚席。",
-  "batch": "2026-12-20-round-17"
+  "text": "座位全满，只剩站着的地方：场场爆满，缩写 SRO。",
+  "batch": "repair-P1-037"
  },
  "standoff": {
   "text": "双方相持不下、谁也不让步的对峙僵局（警匪对峙）；比 deadlock 更带对抗张力。",
@@ -158404,16 +158404,16 @@
   "batch": "cleanup-2026-12-20"
  },
  "start in on": {
-  "text": "开始数落；着手做（美口）。",
-  "batch": "2026-12-20-round-17"
+  "text": "美国口语：开始唠叨数落某人，Don't start in on me again；也指着手做某事。",
+  "batch": "repair-P1-037"
  },
  "start off": {
   "text": "事情从哪一步、用什么方式开头，start off with a joke，比 begin 更口语；也指上路出发。",
   "batch": "repair-P1-023"
  },
  "start off on the right foot": {
-  "text": "开个好头。",
-  "batch": "2026-12-20-round-17"
+  "text": "第一步迈对了脚：一开始就给人好印象、开个好头。",
+  "batch": "repair-P1-037"
  },
  "start off on the wrong foot": {
   "text": "一开始就迈错了脚：关系、事情开头就不顺、留下坏印象。",
@@ -158460,8 +158460,8 @@
   "batch": "repair-P1-023"
  },
  "starting gun": {
-  "text": "发令枪；开始信号。",
-  "batch": "2026-12-20-round-17"
+  "text": "赛跑时的发令枪；比喻某事正式开始的信号，fire the starting gun。",
+  "batch": "repair-P1-037"
  },
  "startle": {
   "text": "突然吓人一跳（The noise startled me 那声音吓了我一跳），比 frighten 更短暂、只是一惊。",
@@ -158716,8 +158716,8 @@
   "batch": "cleanup-2026-12-20"
  },
  "stay behind": {
-  "text": "留下来。",
-  "batch": "2026-12-20-round-17"
+  "text": "别人都走了，自己留下来，比如放学后留校、加班。",
+  "batch": "repair-P1-037"
  },
  "stay clear of": {
   "text": "-",
@@ -158780,12 +158780,12 @@
   "batch": "repair-P1-023"
  },
  "stay the distance": {
-  "text": "坚持到底（英）。",
-  "batch": "2026-12-20-round-17"
+  "text": "英国说法：像马跑完全程：坚持到底，不中途放弃。",
+  "batch": "repair-P1-037"
  },
  "stay the night": {
-  "text": "留宿。",
-  "batch": "2026-12-20-round-17"
+  "text": "在别人家住一晚，比 stay over 更正式。",
+  "batch": "repair-P1-037"
  },
  "stay true to": {
   "text": "-",
@@ -159088,8 +159088,8 @@
   "batch": "repair-P1-023"
  },
  "step foot": {
-  "text": "踏入（美）；英式 set foot。",
-  "batch": "2026-12-20-round-17"
+  "text": "美国说法：踏足某地，常用否定 never step foot in that place again，英国多说 set foot。",
+  "batch": "repair-P1-037"
  },
  "step forward": {
   "text": "从人群中向前跨一步：主动站出来提供帮助或线索，比 volunteer 更有画面。",
@@ -159384,12 +159384,12 @@
   "batch": "repair-P1-023"
  },
  "stick it to": {
-  "text": "狠狠整（美口）。",
-  "batch": "2026-12-20-round-17"
+  "text": "美国口语：狠狠整某人一下、让他吃亏，常带报复的快意。",
+  "batch": "repair-P1-037"
  },
  "stick it to the man": {
-  "text": "反抗权势。",
-  "batch": "2026-12-20-round-17"
+  "text": "口语：反抗权势、跟体制和老板对着干，the man 指当权者，源自六十年代反文化运动。",
+  "batch": "repair-P1-037"
  },
  "stick man": {
   "text": "-",
@@ -159792,8 +159792,8 @@
   "batch": "repair-P1-023"
  },
  "stock character": {
-  "text": "定型角色。",
-  "batch": "2026-12-20-round-17"
+  "text": "小说戏剧里反复出现、套路化的定型角色，如书呆子、恶继母。",
+  "batch": "repair-P1-037"
  },
  "stock exchange": {
   "text": "买卖股票的证券交易所，如纽约证券交易所。",
@@ -159924,8 +159924,8 @@
   "batch": "2026-12-20-round-02"
  },
  "stone broke": {
-  "text": "身无分文（美口）；英式 stony broke。",
-  "batch": "2026-12-20-round-17"
+  "text": "美国口语：穷得像石头一样一无所有：身无分文，英国说 stony broke。",
+  "batch": "repair-P1-037"
  },
  "stone cold": {
   "text": "像石头一样冰冷，The tea is stone cold；作副词加强，stone cold sober 是完全清醒。",
@@ -160164,8 +160164,8 @@
   "batch": "2026-12-20-round-14"
  },
  "storm off": {
-  "text": "气冲冲走开。",
-  "batch": "2026-12-20-round-17"
+  "text": "像一阵暴风一样走掉：气冲冲地离开，比 walk off 带更强怒气。",
+  "batch": "repair-P1-037"
  },
  "storm out": {
   "text": "像暴风一样冲出去：怒气冲冲地离开，摔门而去。",
@@ -160188,8 +160188,8 @@
   "batch": "2026-12-20-round-02"
  },
  "story of my life": {
-  "text": "我总这么倒霉。",
-  "batch": "2026-12-20-round-17"
+  "text": "口语：这就是我一辈子的写照：倒霉事总落在我头上，自嘲时说。",
+  "batch": "repair-P1-037"
  },
  "storyboard": {
   "text": "拍电影、广告前，把每个镜头画成一格格草图按顺序排好，像连环画一样预演画面，导演和摄影靠它沟通。",
@@ -160268,8 +160268,8 @@
   "batch": "cleanup-2026-12-20"
  },
  "straight as a die": {
-  "text": "笔直；正直（英）。",
-  "batch": "2026-12-20-round-17"
+  "text": "英国说法：笔直；比喻为人诚实正直、从不耍花招。",
+  "batch": "repair-P1-037"
  },
  "straight away": {
   "text": "立刻、马上，比 immediately 更口语英式。",
@@ -160596,8 +160596,8 @@
   "batch": "repair-C-019"
  },
  "streets ahead": {
-  "text": "遥遥领先（英口）。",
-  "batch": "2026-12-20-round-17"
+  "text": "英国口语：别人还在后面几条街，你已经走远了：遥遥领先，比 far better 更形象。",
+  "batch": "repair-P1-037"
  },
  "streetscape": {
   "text": "-",
@@ -160644,8 +160644,8 @@
   "batch": "2026-12-20-round-02"
  },
  "stress out": {
-  "text": "压力很大。",
-  "batch": "2026-12-20-round-17"
+  "text": "口语：让人压力大到焦虑紧张，stressed out 是压力山大。",
+  "batch": "repair-P1-037"
  },
  "stress test": {
   "text": "医生让人跑步检查心脏负荷的运动试验；银行、系统在极端情况下的压力测试。",
@@ -160800,8 +160800,8 @@
   "batch": "2026-12-20-round-14"
  },
  "strike at the heart of": {
-  "text": "直击核心。",
-  "batch": "2026-12-20-round-17"
+  "text": "一拳打在心脏上：直击问题核心，动摇根本。",
+  "batch": "repair-P1-037"
  },
  "strike back": {
   "text": "遭到攻击后反击回去，比 hit back 更正式。",
@@ -161052,8 +161052,8 @@
   "batch": "2026-12-20-round-02"
  },
  "strong as a horse": {
-  "text": "身强体壮。",
-  "batch": "2026-12-20-round-17"
+  "text": "像马一样强壮：力气大、身体好，中文常说力大如牛。",
+  "batch": "repair-P1-037"
  },
  "strong as an ox": {
   "text": "-",
@@ -161232,8 +161232,8 @@
   "batch": "repair-P1-023"
  },
  "students' union": {
-  "text": "学生会（英）。",
-  "batch": "2026-12-20-round-17"
+  "text": "英国大学的学生会，也指学生活动中心那栋楼。",
+  "batch": "repair-P1-037"
  },
  "studentship": {
   "text": "英国大学给研究生的奖学金，通常包学费和生活费；也泛指学生的身份、学生时代，比 scholarship 更限于读研。",
@@ -161476,8 +161476,8 @@
   "batch": "repair-B-064"
  },
  "sub in": {
-  "text": "替补上场。",
-  "batch": "2026-12-20-round-17"
+  "text": "口语：替补上场、临时顶替，sub 是 substitute 的缩写。",
+  "batch": "repair-P1-037"
  },
  "sub judice": {
   "text": "-",
@@ -162020,8 +162020,8 @@
   "batch": "cleanup-2026-12-20"
  },
  "such is life": {
-  "text": "人生就是如此。",
-  "batch": "2026-12-20-round-17"
+  "text": "人生就是如此，无奈地接受挫折，同 that's life。",
+  "batch": "repair-P1-037"
  },
  "such that": {
   "text": "-",
@@ -162204,8 +162204,8 @@
   "batch": "cleanup-2026-12-20"
  },
  "sugar high": {
-  "text": "吃糖后亢奋；短暂虚热。",
-  "batch": "2026-12-20-round-17"
+  "text": "小孩吃了很多糖后一时兴奋乱蹦；比喻短暂的亢奋或虚假繁荣。",
+  "batch": "repair-P1-037"
  },
  "sugar rush": {
   "text": "吃糖后兴奋。",
@@ -162240,8 +162240,8 @@
   "batch": "2026-12-20-round-02"
  },
  "suggest itself": {
-  "text": "浮现脑海（正式）。",
-  "batch": "2026-12-20-round-17"
+  "text": "正式用语：一个想法自己冒出来浮现在脑海，An idea suggested itself。",
+  "batch": "repair-P1-037"
  },
  "suggestible": {
   "text": "-",
@@ -162268,24 +162268,24 @@
   "batch": "cleanup-2026-12-20"
  },
  "suicide watch": {
-  "text": "防自杀监视。",
-  "batch": "2026-12-20-round-17"
+  "text": "对有自杀风险的犯人或病人进行的严密看守。",
+  "batch": "repair-P1-037"
  },
  "suit": {
   "text": "核心是“跟随、相配”：一套西装套装；适合某人、方便某人（suit sb）；衣服颜色相配；法庭诉讼（lawsuit）；纸牌花色。",
   "batch": "2026-12-20-round-02"
  },
  "suit down to the ground": {
-  "text": "完全适合（英口）。",
-  "batch": "2026-12-20-round-17"
+  "text": "英国口语：从头到脚都合适：完全适合某人，正中下怀。",
+  "batch": "repair-P1-037"
  },
  "suit someone to a t": {
   "text": "-",
   "batch": "cleanup-2026-12-20"
  },
  "suit up": {
-  "text": "穿好制服整装。",
-  "batch": "2026-12-20-round-17"
+  "text": "穿上制服、防护服或球衣准备上场，有整装待发的意味。",
+  "batch": "repair-P1-037"
  },
  "suit yourself": {
   "text": "随你便。",
@@ -162996,8 +162996,8 @@
   "batch": "cleanup-2026-12-20"
  },
  "sure bet": {
-  "text": "十拿九稳。",
-  "batch": "2026-12-20-round-17"
+  "text": "押上去几乎不可能输的赌注：十拿九稳的事或最稳妥的选择，同 safe bet。",
+  "batch": "repair-P1-037"
  },
  "sure enough": {
   "text": "果然、不出所料，Sure enough, it started to rain，印证之前的预料。",
@@ -163660,8 +163660,8 @@
   "batch": "cleanup-2026-12-20"
  },
  "sweet on": {
-  "text": "迷上（旧）。",
-  "batch": "2026-12-20-round-17"
+  "text": "旧式口语：对某人有好感、迷上某人，be sweet on her。",
+  "batch": "repair-P1-037"
  },
  "sweet pea": {
   "text": "-",
@@ -163680,8 +163680,8 @@
   "batch": "repair-P1-024"
  },
  "sweet summer child": {
-  "text": "天真不谙世事的人（谐）。",
-  "batch": "2026-12-20-round-17"
+  "text": "幽默说法：没经历过寒冬的夏天孩子：天真不谙世事的人，因《权力的游戏》流行。",
+  "batch": "repair-P1-037"
  },
  "sweet talk": {
   "text": "甜言蜜语、花言巧语，用来哄人、说服人，sweet-talk 作动词是哄骗。",
@@ -163964,8 +163964,8 @@
   "batch": "cleanup-2026-12-20"
  },
  "switch up": {
-  "text": "变换做法（美口）。",
-  "batch": "2026-12-20-round-17"
+  "text": "美国口语：换换花样、改变做法，switch it up。",
+  "batch": "repair-P1-037"
  },
  "switchback": {
   "text": "盘山公路上一个接一个的之字形急转弯；英式也指起伏的路、过山车。",
@@ -164696,8 +164696,8 @@
   "batch": "2026-12-20-round-14"
  },
  "take a beat": {
-  "text": "缓一下（美口）。",
-  "batch": "2026-12-20-round-17"
+  "text": "美国口语：停一拍：先缓一下再反应，剧本里也表示停顿。",
+  "batch": "repair-P1-037"
  },
  "take a beating": {
   "text": "惨败；挨打。",
@@ -164832,8 +164832,8 @@
   "batch": "cleanup-2026-12-20"
  },
  "take a load off": {
-  "text": "坐下歇歇（美）。",
-  "batch": "2026-12-20-round-17"
+  "text": "美国口语：把身上的重担卸下来：坐下歇歇脚。",
+  "batch": "repair-P1-037"
  },
  "take a look at": {
   "text": "看看；检查。",
@@ -164864,8 +164864,8 @@
   "batch": "cleanup-2026-12-20"
  },
  "take a rain check": {
-  "text": "改天吧。",
-  "batch": "2026-12-20-round-17"
+  "text": "棒球比赛因雨取消时发的改日票：婉拒邀请“这次不行，改天吧”。",
+  "batch": "repair-P1-037"
  },
  "take a ride": {
   "text": "-",
@@ -164876,8 +164876,8 @@
   "batch": "repair-P1-024"
  },
  "take a running jump": {
-  "text": "滚开（英口）。",
-  "batch": "2026-12-20-round-17"
+  "text": "英国口语：助跑一下跳远点：粗鲁地叫人滚开。",
+  "batch": "repair-P1-037"
  },
  "take a seat": {
   "text": "客气地请人坐下，Please take a seat，比 sit down 更礼貌。",
@@ -164900,8 +164900,8 @@
   "batch": "2026-12-20-round-14"
  },
  "take a shot in the dark": {
-  "text": "瞎猜一试。",
-  "batch": "2026-12-20-round-17"
+  "text": "在漆黑中朝看不见的目标放一枪：毫无把握地瞎猜一下、碰碰运气。",
+  "batch": "repair-P1-037"
  },
  "take a shower": {
   "text": "-",
@@ -164920,8 +164920,8 @@
   "batch": "cleanup-2026-12-20"
  },
  "take a step back": {
-  "text": "退一步看。",
-  "batch": "2026-12-20-round-17"
+  "text": "往后退一步：跳出局面冷静地看问题，比 calm down 更强调换个角度。",
+  "batch": "repair-P1-037"
  },
  "take a stroll": {
   "text": "-",
@@ -164944,8 +164944,8 @@
   "batch": "repair-P1-024"
  },
  "take a turn for the worse": {
-  "text": "恶化。",
-  "batch": "2026-12-20-round-17"
+  "text": "病情、局势拐了个弯往坏处发展，与 for the better 相对。",
+  "batch": "repair-P1-037"
  },
  "take a vacation": {
   "text": "-",
@@ -165024,8 +165024,8 @@
   "batch": "cleanup-2026-12-20"
  },
  "take at face value": {
-  "text": "信以为真。",
-  "batch": "2026-12-20-round-17"
+  "text": "只看纸币上印的面值就收下：不追问背后的意思，表面怎么说就怎么信。",
+  "batch": "repair-P1-037"
  },
  "take attendance": {
   "text": "-",
@@ -165036,8 +165036,8 @@
   "batch": "2026-12-20-round-14"
  },
  "take away from": {
-  "text": "减损。",
-  "batch": "2026-12-20-round-17"
+  "text": "从成就、优点里拿走一部分：削弱、减损其价值，That doesn't take away from her achievement。",
+  "batch": "repair-P1-037"
  },
  "take back": {
   "text": "收回前言；退货；重新接纳；让人回想起。",
@@ -165064,8 +165064,8 @@
   "batch": "repair-P1-024"
  },
  "take care of business": {
-  "text": "办好该办的事。",
-  "batch": "2026-12-20-round-17"
+  "text": "口语：把该办的事办好，常缩写 TCB，带干练的语气。",
+  "batch": "repair-P1-037"
  },
  "take center stage": {
   "text": "成为焦点（美）。",
@@ -165112,8 +165112,8 @@
   "batch": "repair-P1-024"
  },
  "take credit": {
-  "text": "居功（take credit for）。",
-  "batch": "2026-12-20-round-17"
+  "text": "把功劳揽到自己名下，take credit for others' work 是抢功。",
+  "batch": "repair-P1-037"
  },
  "take credit for": {
   "text": "-",
@@ -165156,8 +165156,8 @@
   "batch": "repair-P1-024"
  },
  "take for a ride": {
-  "text": "欺骗。",
-  "batch": "2026-12-20-round-17"
+  "text": "口语：带人去兜风：欺骗、让人上当；黑帮片里也指带出去干掉。",
+  "batch": "repair-P1-037"
  },
  "take for example": {
   "text": "-",
@@ -165224,8 +165224,8 @@
   "batch": "repair-P1-024"
  },
  "take it away": {
-  "text": "开始吧（介绍演出）。",
-  "batch": "2026-12-20-round-17"
+  "text": "口语：主持人介绍完表演者后说“开始吧”，把舞台交出去。",
+  "batch": "repair-P1-037"
  },
  "take it easy": {
   "text": "别紧张、放松点；悠着点、好好休息；美国告别语“保重”。",
@@ -165236,16 +165236,16 @@
   "batch": "repair-P1-024"
  },
  "take it from the top": {
-  "text": "从头再来。",
-  "batch": "2026-12-20-round-17"
+  "text": "口语：从乐谱顶端重新开始：排练时从头再来。",
+  "batch": "repair-P1-037"
  },
  "take it hard": {
   "text": "-",
   "batch": "cleanup-2026-12-20"
  },
  "take it in turns": {
-  "text": "轮流（英）。",
-  "batch": "2026-12-20-round-17"
+  "text": "英国说法：大家轮流做某事，美国多说 take turns。",
+  "batch": "repair-P1-037"
  },
  "take it on the chin": {
   "text": "-",
@@ -165264,12 +165264,12 @@
   "batch": "repair-P1-024"
  },
  "take it out on": {
-  "text": "拿…撒气。",
-  "batch": "2026-12-20-round-17"
+  "text": "把怒气撒到不相干的人身上：迁怒于人，Don't take it out on me。",
+  "batch": "repair-P1-037"
  },
  "take its course": {
-  "text": "顺其自然发展。",
-  "batch": "2026-12-20-round-17"
+  "text": "让事情按自己的规律发展，不去干预，let the illness take its course。",
+  "batch": "repair-P1-037"
  },
  "take its toll": {
   "text": "-",
@@ -165368,8 +165368,8 @@
   "batch": "repair-P1-024"
  },
  "take on faith": {
-  "text": "不求证就信。",
-  "batch": "2026-12-20-round-17"
+  "text": "没有证据、也不去求证，单凭信任或信仰就把一件事当真，比 believe 更强调“不求证”。",
+  "batch": "repair-P1-037"
  },
  "take on oneself": {
   "text": "-",
@@ -165380,12 +165380,12 @@
   "batch": "2026-12-20-round-14"
  },
  "take one day at a time": {
-  "text": "一步一步来。",
-  "batch": "2026-12-20-round-17"
+  "text": "一次只过一天，不想太远：困境中一步步来，戒酒互助会常用。",
+  "batch": "repair-P1-037"
  },
  "take one for the team": {
-  "text": "为集体牺牲。",
-  "batch": "2026-12-20-round-17"
+  "text": "棒球里故意被球砸中以帮队伍上垒：为集体利益做出个人牺牲。",
+  "batch": "repair-P1-037"
  },
  "take one's breath away": {
   "text": "美得屏息。",
@@ -165456,8 +165456,8 @@
   "batch": "2026-12-20-round-14"
  },
  "take out of context": {
-  "text": "断章取义。",
-  "batch": "2026-12-20-round-17"
+  "text": "把一句话从上下文里抽出来：断章取义，歪曲原意。",
+  "batch": "repair-P1-037"
  },
  "take over": {
   "text": "接管、接手；收购公司，takeover；占据控制、取而代之。",
@@ -165476,8 +165476,8 @@
   "batch": "2026-12-20-round-14"
  },
  "take personally": {
-  "text": "往心里去。",
-  "batch": "2026-12-20-round-17"
+  "text": "把别人的话当成针对自己：往心里去，Don't take it personally。",
+  "batch": "repair-P1-037"
  },
  "take pity on": {
   "text": "-",
@@ -165556,20 +165556,20 @@
   "batch": "repair-P1-024"
  },
  "take sitting down": {
-  "text": "甘心忍受（多否定）。",
-  "batch": "2026-12-20-round-17"
+  "text": "坐着挨打不还手：甘心忍受，多用否定 I won't take this sitting down。",
+  "batch": "repair-P1-037"
  },
  "take solace in": {
   "text": "从中得安慰。",
   "batch": "2026-12-20-round-17"
  },
  "take some doing": {
-  "text": "得费功夫。",
-  "batch": "2026-12-20-round-17"
+  "text": "口语：得费一番功夫才能做到，That will take some doing。",
+  "batch": "repair-P1-037"
  },
  "take someone at their word": {
-  "text": "信以为真。",
-  "batch": "2026-12-20-round-17"
+  "text": "对方说什么就当真，按他的承诺来办，也常暗示“到时别反悔”。",
+  "batch": "repair-P1-037"
  },
  "take someone under one's wing": {
   "text": "提携庇护。",
@@ -165584,8 +165584,8 @@
   "batch": "cleanup-2026-12-20"
  },
  "take something as it comes": {
-  "text": "来什么应对什么。",
-  "batch": "2026-12-20-round-17"
+  "text": "来什么就应对什么，不提前焦虑：顺其自然。",
+  "batch": "repair-P1-037"
  },
  "take something as read": {
   "text": "英国说法：当作已经读过、大家都同意：视为理所当然，不必再讨论。",
@@ -165640,8 +165640,8 @@
   "batch": "2026-12-20-round-14"
  },
  "take that": {
-  "text": "看招。",
-  "batch": "2026-12-20-round-17"
+  "text": "口语：出手打人或得意地赢了时说“看招、服了吧”。",
+  "batch": "repair-P1-037"
  },
  "take the air": {
   "text": "旧式说法：到户外呼吸新鲜空气、散步。",
@@ -165680,16 +165680,16 @@
   "batch": "repair-P1-024"
  },
  "take the easy way out": {
-  "text": "图省事。",
-  "batch": "2026-12-20-round-17"
+  "text": "选最省事的出路，常指逃避责任，甚至委婉指自杀。",
+  "batch": "repair-P1-037"
  },
  "take the edge off": {
   "text": "把刀刃磨钝：减轻疼痛、饥饿、紧张的程度。",
   "batch": "repair-P1-024"
  },
  "take the fall": {
-  "text": "背黑锅（美口）。",
-  "batch": "2026-12-20-round-17"
+  "text": "美国口语：替真正的责任人摔这一跤：顶罪、背黑锅，常是下属替老板。",
+  "batch": "repair-P1-037"
  },
  "take the field": {
   "text": "球员入场比赛；军队出征上战场。",
@@ -165712,8 +165712,8 @@
   "batch": "2026-12-20-round-15"
  },
  "take the heat": {
-  "text": "承受责难。",
-  "batch": "2026-12-20-round-17"
+  "text": "承受批评和压力，比 take the blame 更强调扛住外界火力。",
+  "batch": "repair-P1-037"
  },
  "take the high road": {
   "text": "-",
@@ -165788,8 +165788,8 @@
   "batch": "2026-12-20-round-15"
  },
  "take the point": {
-  "text": "承认说得对。",
-  "batch": "2026-12-20-round-17"
+  "text": "承认对方说得有道理，I take your point，比 agree 更带保留。",
+  "batch": "repair-P1-037"
  },
  "take the rap": {
   "text": "-",
@@ -165832,8 +165832,8 @@
   "batch": "cleanup-2026-12-20"
  },
  "take the weight off": {
-  "text": "坐下歇歇。",
-  "batch": "2026-12-20-round-17"
+  "text": "口语：把重量从脚上卸下来：坐下歇歇，take the weight off your feet。",
+  "batch": "repair-P1-037"
  },
  "take the wheel": {
   "text": "-",
@@ -165852,8 +165852,8 @@
   "batch": "cleanup-2026-12-20"
  },
  "take the wrong way": {
-  "text": "误解成冒犯。",
-  "batch": "2026-12-20-round-17"
+  "text": "把话往坏处理解，误以为被冒犯，Don't take this the wrong way, but…",
+  "batch": "repair-P1-037"
  },
  "take things as they come": {
   "text": "-",
@@ -165872,8 +165872,8 @@
   "batch": "repair-P1-024"
  },
  "take time out": {
-  "text": "抽空；暂停。",
-  "batch": "2026-12-20-round-17"
+  "text": "从忙碌中暂停一下，专门抽出时间做别的事，take time out to thank you。",
+  "batch": "repair-P1-037"
  },
  "take time out to": {
   "text": "抽空做。",
@@ -165884,8 +165884,8 @@
   "batch": "repair-P1-024"
  },
  "take to court": {
-  "text": "告上法庭。",
-  "batch": "2026-12-20-round-17"
+  "text": "把纠纷搬到法庭上解决：起诉某人，比 sue 更口语、更强调走法律程序。",
+  "batch": "repair-P1-037"
  },
  "take to heart": {
   "text": "把话认真放在心上牢记；也指把批评往心里去、很伤心。",
@@ -165924,12 +165924,12 @@
   "batch": "cleanup-2026-12-20"
  },
  "take to the streets": {
-  "text": "上街示威。",
-  "batch": "2026-12-20-round-17"
+  "text": "人们离开家走到街上：大规模游行示威，表达抗议。",
+  "batch": "repair-P1-037"
  },
  "take too far": {
-  "text": "做过头。",
-  "batch": "2026-12-20-round-17"
+  "text": "玩笑、争论或行为越过了大家能接受的界线，You've taken this too far。",
+  "batch": "repair-P1-037"
  },
  "take turns": {
   "text": "一个接一个地轮流，take turns driving。",
@@ -165944,8 +165944,8 @@
   "batch": "2026-12-20-round-15"
  },
  "take under": {
-  "text": "卷入水下。",
-  "batch": "2026-12-20-round-17"
+  "text": "水流或漩涡把人卷进水下拖走；比喻被局面拖垮。",
+  "batch": "repair-P1-037"
  },
  "take up": {
   "text": "开始从事爱好；占用时间空间；接受提议；接着讲。",
@@ -166036,8 +166036,8 @@
   "batch": "cleanup-2026-12-20"
  },
  "taken short": {
-  "text": "突然内急（英口）。",
-  "batch": "2026-12-20-round-17"
+  "text": "英国口语：突然内急却找不到厕所，同 caught short。",
+  "batch": "repair-P1-037"
  },
  "takeoff": {
   "text": "take off 的名词：飞机离地起飞（during takeoff 起飞时）；跳远起跳；经济腾飞；滑稽地模仿某人。",
@@ -166104,8 +166104,8 @@
   "batch": "cleanup-2026-12-20"
  },
  "talk a good game": {
-  "text": "说得头头是道。",
-  "batch": "2026-12-20-round-17"
+  "text": "嘴上说得头头是道、像个行家，真到动手时却未必拿得出本事。",
+  "batch": "repair-P1-037"
  },
  "talk a mile a minute": {
   "text": "-",
@@ -166116,12 +166116,12 @@
   "batch": "repair-P1-024"
  },
  "talk around": {
-  "text": "避而不谈；说服。",
-  "batch": "2026-12-20-round-17"
+  "text": "围着话题绕圈子不谈正题；把人说服转过来，talk sb around。",
+  "batch": "repair-P1-037"
  },
  "talk at": {
-  "text": "自说自话。",
-  "batch": "2026-12-20-round-17"
+  "text": "对着人说个不停却不听对方回应，与 talk with 相对。",
+  "batch": "repair-P1-037"
  },
  "talk back": {
   "text": "顶嘴、回嘴，常指孩子对大人，talk back to your mother。",
@@ -166140,8 +166140,8 @@
   "batch": "repair-P1-024"
  },
  "talk down to": {
-  "text": "居高临下说话。",
-  "batch": "2026-12-20-round-17"
+  "text": "像大人对小孩那样居高临下地说话，好像对方很笨，比 patronize 更口语。",
+  "batch": "repair-P1-037"
  },
  "talk in circles": {
   "text": "-",
@@ -166156,8 +166156,8 @@
   "batch": "repair-P1-024"
  },
  "talk is cheap": {
-  "text": "说来容易。",
-  "batch": "2026-12-20-round-17"
+  "text": "说话又不花钱：光嘴上说谁都会，真做到才算数，常用来要求对方拿出行动。",
+  "batch": "repair-P1-037"
  },
  "talk nineteen to the dozen": {
   "text": "-",
@@ -166192,16 +166192,16 @@
   "batch": "repair-P1-024"
  },
  "talk out of turn": {
-  "text": "说话冒失。",
-  "batch": "2026-12-20-round-17"
+  "text": "没轮到自己就开口：说了不该说的话、冒失多嘴。",
+  "batch": "repair-P1-037"
  },
  "talk over": {
   "text": "和人一起商量讨论；说话声音盖过别人。",
   "batch": "repair-P1-024"
  },
  "talk past": {
-  "text": "各说各话。",
-  "batch": "2026-12-20-round-17"
+  "text": "双方说话从对方身边擦过：各说各话、鸡同鸭讲，talk past each other。",
+  "batch": "repair-P1-037"
  },
  "talk radio": {
   "text": "美国以主持人评论时事、听众打电话进来讨论为主的电台节目，常带政治立场。",
@@ -166220,8 +166220,8 @@
   "batch": "2026-12-20-round-15"
  },
  "talk shit": {
-  "text": "胡说；说坏话（粗俗）。",
-  "batch": "2026-12-20-round-17"
+  "text": "粗口：胡说八道；在背后说坏话或嘴贱挑衅。",
+  "batch": "repair-P1-037"
  },
  "talk shop": {
   "text": "在社交场合三句不离本行，聊工作上的事。",
@@ -166240,12 +166240,12 @@
   "batch": "cleanup-2026-12-20"
  },
  "talk the talk": {
-  "text": "嘴上漂亮（对比 walk the walk）。",
-  "batch": "2026-12-20-round-17"
+  "text": "嘴上说得漂亮，常接 but can he walk the walk? 质疑是否做得到。",
+  "batch": "repair-P1-037"
  },
  "talk through": {
-  "text": "讨论透；逐步讲解。",
-  "batch": "2026-12-20-round-17"
+  "text": "把问题一步步谈清楚；一步步给人讲解，talk sb through the process。",
+  "batch": "repair-P1-037"
  },
  "talk through one's hat": {
   "text": "-",
@@ -166256,8 +166256,8 @@
   "batch": "cleanup-2026-12-20"
  },
  "talk to the hand": {
-  "text": "懒得听你说（无礼）。",
-  "batch": "2026-12-20-round-17"
+  "text": "口语：伸出手掌挡在对方面前：我懒得听你说，九十年代流行的无礼说法。",
+  "batch": "repair-P1-037"
  },
  "talk trash": {
   "text": "-",
@@ -166684,8 +166684,8 @@
   "batch": "repair-B-009"
  },
  "taste blood": {
-  "text": "尝到甜头。",
-  "batch": "2026-12-20-round-17"
+  "text": "猎犬尝过血就更凶猛：初尝胜果后更有劲头、乘胜追击。",
+  "batch": "repair-P1-037"
  },
  "taste of things to come": {
   "text": "未来预兆。",
@@ -166912,8 +166912,8 @@
   "batch": "2026-12-20-round-17"
  },
  "teach to the test": {
-  "text": "应试教学。",
-  "batch": "2026-12-20-round-17"
+  "text": "只教考试会考的内容，为分数而教，带批评。",
+  "batch": "repair-P1-037"
  },
  "teachable moment": {
   "text": "教育时机。",
@@ -167444,12 +167444,12 @@
   "batch": "cleanup-2026-12-20"
  },
  "tell against": {
-  "text": "对…不利（正式）。",
-  "batch": "2026-12-20-round-17"
+  "text": "正式用语：对某人不利，His age told against him。",
+  "batch": "repair-P1-037"
  },
  "tell all": {
-  "text": "和盘托出。",
-  "batch": "2026-12-20-round-17"
+  "text": "把知道的秘密全都抖出来，tell-all book 是爆料自传。",
+  "batch": "repair-P1-037"
  },
  "tell apart": {
   "text": "分辨出两个很像的人或物，I can't tell the twins apart。",
@@ -167464,24 +167464,24 @@
   "batch": "repair-P1-024"
  },
  "tell it to the judge": {
-  "text": "跟法官说去吧。",
-  "batch": "2026-12-20-round-17"
+  "text": "口语：你的借口跟法官说去吧：我不信你的辩解。",
+  "batch": "repair-P1-037"
  },
  "tell it to the marines": {
   "text": "-",
   "batch": "cleanup-2026-12-20"
  },
  "tell me about it": {
-  "text": "可不是嘛。",
-  "batch": "2026-12-20-round-17"
+  "text": "口语：可不是嘛，我深有体会，并不是真要对方讲。",
+  "batch": "repair-P1-037"
  },
  "tell me another one": {
-  "text": "少骗人。",
-  "batch": "2026-12-20-round-17"
+  "text": "口语：再编一个给我听听：少骗人了，鬼才信。",
+  "batch": "repair-P1-037"
  },
  "tell me something i don't know": {
-  "text": "这还用你说。",
-  "batch": "2026-12-20-round-17"
+  "text": "口语：说点我不知道的吧：你说的我早就知道了，这还用你说。",
+  "batch": "repair-P1-037"
  },
  "tell of": {
   "text": "正式、文学用语：讲述某事，The song tells of lost love。",
@@ -167496,8 +167496,8 @@
   "batch": "repair-P1-024"
  },
  "tell someone where to get off": {
-  "text": "怼回去。",
-  "batch": "2026-12-20-round-17"
+  "text": "口语：告诉某人在哪站下车：生气地叫他放尊重些、怼回去。",
+  "batch": "repair-P1-037"
  },
  "tell tales": {
   "text": "-",
@@ -167520,8 +167520,8 @@
   "batch": "repair-P1-024"
  },
  "tell you what": {
-  "text": "这样吧；我跟你说。",
-  "batch": "2026-12-20-round-17"
+  "text": "口语：这样吧，用来提出建议；也用来加强语气。",
+  "batch": "repair-P1-037"
  },
  "tell-all": {
   "text": "无所保留、把内幕和隐私全抖出来的：tell-all memoir 是名人爆料回忆录，常带八卦和争议。",
@@ -167532,8 +167532,8 @@
   "batch": "repair-B-064"
  },
  "telling off": {
-  "text": "训斥（英口）。",
-  "batch": "2026-12-20-round-17"
+  "text": "英国口语：一顿训斥，get a telling off from the teacher。",
+  "batch": "repair-P1-037"
  },
  "telltale": {
   "text": "tell + tale：露出马脚、暴露真相的（telltale signs 蛛丝马迹，衣领上的口红印）；名词爱打小报告的孩子。",
@@ -167852,8 +167852,8 @@
   "batch": "2026-12-20-round-02"
  },
  "term of address": {
-  "text": "称谓。",
-  "batch": "2026-12-20-round-17"
+  "text": "称呼别人时用的词，如 Sir、Madam、Dr。",
+  "batch": "repair-P1-037"
  },
  "term paper": {
   "text": "美国学生学期末要交的课程论文。",
@@ -168052,8 +168052,8 @@
   "batch": "repair-P1-024"
  },
  "test of time": {
-  "text": "时间考验。",
-  "batch": "2026-12-20-round-17"
+  "text": "时间的考验，stand the test of time 是历久弥新。",
+  "batch": "repair-P1-037"
  },
  "test one's mettle": {
   "text": "考验本领。",
@@ -168228,8 +168228,8 @@
   "batch": "repair-P1-024"
  },
  "thank god it's friday": {
-  "text": "终于周五了（TGIF）。",
-  "batch": "2026-12-20-round-17"
+  "text": "口语：谢天谢地终于到周五了，缩写 TGIF，也是一家餐厅名。",
+  "batch": "repair-P1-037"
  },
  "thank goodness": {
   "text": "-",
@@ -168244,8 +168244,8 @@
   "batch": "cleanup-2026-12-20"
  },
  "thank you very much": {
-  "text": "非常感谢；（讽，句末）不劳费心。",
-  "batch": "2026-12-20-round-17"
+  "text": "非常感谢；放在句末带讽刺：不劳你费心，I can manage, thank you very much。",
+  "batch": "repair-P1-037"
  },
  "thankful": {
   "text": "心里松了一口气、庆幸的（thankful that no one was hurt 庆幸没人受伤）；比 grateful 更偏“幸亏”。",
@@ -168260,24 +168260,24 @@
   "batch": "cleanup-2026-12-20"
  },
  "thanks a bunch": {
-  "text": "真是多谢了（讽）。",
-  "batch": "2026-12-20-round-17"
+  "text": "口语：多谢啦；常带讽刺“真是谢谢你了”。",
+  "batch": "repair-P1-037"
  },
  "thanks a lot": {
   "text": "非常感谢；语气一变就是讽刺“我可真谢谢你”。",
   "batch": "repair-P1-024"
  },
  "thanks a million": {
-  "text": "万分感谢。",
-  "batch": "2026-12-20-round-17"
+  "text": "口语：万分感谢，比 thanks a lot 更热情。",
+  "batch": "repair-P1-037"
  },
  "thanks but no thanks": {
   "text": "-",
   "batch": "cleanup-2026-12-20"
  },
  "thanks for nothing": {
-  "text": "谢谢你的“好意”（讽）。",
-  "batch": "2026-12-20-round-17"
+  "text": "口语：谢谢你什么忙都没帮，带不满和讽刺。",
+  "batch": "repair-P1-037"
  },
  "thanks to": {
   "text": "多亏、由于，Thanks to you, we won；也常讽刺地用于坏结果。",
@@ -168292,12 +168292,12 @@
   "batch": "2026-12-20-round-02"
  },
  "that being said": {
-  "text": "话虽如此。",
-  "batch": "2026-12-20-round-17"
+  "text": "话虽如此，先承认再转折，同 that said。",
+  "batch": "repair-P1-037"
  },
  "that does it": {
-  "text": "够了受不了了。",
-  "batch": "2026-12-20-round-17"
+  "text": "口语：这下够了，我忍不了了，接着往往会采取行动。",
+  "batch": "repair-P1-037"
  },
  "that figures": {
   "text": "-",
@@ -168332,72 +168332,72 @@
   "batch": "repair-P1-024"
  },
  "that's a laugh": {
-  "text": "真是笑话（讽）。",
-  "batch": "2026-12-20-round-17"
+  "text": "口语：这话简直可笑，讽刺对方的说法与事实相差太远。",
+  "batch": "repair-P1-037"
  },
  "that's a relief": {
-  "text": "这下放心了。",
-  "batch": "2026-12-20-round-17"
+  "text": "担心的事没发生，悬着的心终于放下：这下可放心了。",
+  "batch": "repair-P1-037"
  },
  "that's a wrap": {
   "text": "-",
   "batch": "cleanup-2026-12-20"
  },
  "that's about the size of it": {
-  "text": "情况大致如此。",
-  "batch": "2026-12-20-round-17"
+  "text": "口语：事情的“尺寸”大概就这么大：情况大致就是这样，常无奈地确认坏消息。",
+  "batch": "repair-P1-037"
  },
  "that's all": {
-  "text": "就这些。",
-  "batch": "2026-12-20-round-17"
+  "text": "就这些了，没有别的要说或要的，Just a coffee, that's all；也可表示“只不过是……而已”。",
+  "batch": "repair-P1-037"
  },
  "that's all she wrote": {
-  "text": "到此为止（美口）。",
-  "batch": "2026-12-20-round-17"
+  "text": "美国口语：她就写了这么多：事情到此为止、完了，据说来自二战时士兵收到的分手信。",
+  "batch": "repair-P1-037"
  },
  "that's all there is to it": {
-  "text": "就这么简单。",
-  "batch": "2026-12-20-round-17"
+  "text": "事情就这么简单，没有更深的门道或借口，常带不容商量的语气。",
+  "batch": "repair-P1-037"
  },
  "that's all very well": {
   "text": "-",
   "batch": "cleanup-2026-12-20"
  },
  "that's as may be": {
-  "text": "也许如此但（英）。",
-  "batch": "2026-12-20-round-17"
+  "text": "英国说法：也许是这样，但……，先让步再反驳。",
+  "batch": "repair-P1-037"
  },
  "that's beside the point": {
   "text": "-",
   "batch": "cleanup-2026-12-20"
  },
  "that's done it": {
-  "text": "这下完了（英口）。",
-  "batch": "2026-12-20-round-17"
+  "text": "英国口语：这下可坏事了，局面已经无法挽回。",
+  "batch": "repair-P1-037"
  },
  "that's enough": {
-  "text": "够了。",
-  "batch": "2026-12-20-round-17"
+  "text": "够了，到此为止，父母制止孩子吵闹时常说，比 stop it 更有威严。",
+  "batch": "repair-P1-037"
  },
  "that's it": {
-  "text": "就是这样；到此为止；受够了。",
-  "batch": "2026-12-20-round-17"
+  "text": "语气不同意思不同：答对时“对，就是这个”；收尾时“完事了”；发火时“我受够了，不干了”。",
+  "batch": "repair-P1-037"
  },
  "that's life": {
-  "text": "人生就这样。",
-  "batch": "2026-12-20-round-17"
+  "text": "人生就是这样起起落落，难免有不如意，只好接受，带无奈的豁达。",
+  "batch": "repair-P1-037"
  },
  "that's me told": {
-  "text": "好吧我挨训了（英，谐）。",
-  "batch": "2026-12-20-round-17"
+  "text": "英国幽默说法：好吧，我被训了，无话可说。",
+  "batch": "repair-P1-037"
  },
  "that's my boy": {
   "text": "-",
   "batch": "cleanup-2026-12-20"
  },
  "that's news to me": {
-  "text": "头一回听说。",
-  "batch": "2026-12-20-round-17"
+  "text": "这事我还是第一次听说，常暗示“怎么没人告诉我”或不太相信。",
+  "batch": "repair-P1-037"
  },
  "that's one way of putting it": {
   "text": "-",
@@ -168408,36 +168408,36 @@
   "batch": "cleanup-2026-12-20"
  },
  "that's saying something": {
-  "text": "那可不简单。",
-  "batch": "2026-12-20-round-17"
+  "text": "口语：这话分量不轻，那可真不简单，强调程度。",
+  "batch": "repair-P1-037"
  },
  "that's something": {
-  "text": "也算不错了。",
-  "batch": "2026-12-20-round-17"
+  "text": "情况虽然不理想，但这一点至少还值得安慰，Well, that's something。",
+  "batch": "repair-P1-037"
  },
  "that's that": {
-  "text": "就这么定了。",
-  "batch": "2026-12-20-round-17"
+  "text": "口语：事情就这么定了、到此为止，不再讨论，带一锤定音的语气。",
+  "batch": "repair-P1-037"
  },
  "that's the spirit": {
-  "text": "这就对了。",
-  "batch": "2026-12-20-round-17"
+  "text": "口语：看到别人振作或积极尝试时鼓励：这就对了，就要有这股精气神。",
+  "batch": "repair-P1-037"
  },
  "that's the stuff": {
-  "text": "好样的。",
-  "batch": "2026-12-20-round-17"
+  "text": "口语：看到别人做得好时喝彩：好样的，就该这么干，略带英式老派。",
+  "batch": "repair-P1-037"
  },
  "that's the thing": {
-  "text": "问题就在这儿。",
-  "batch": "2026-12-20-round-17"
+  "text": "口语：问题恰恰就出在这儿，用来点出对方忽略的关键难处。",
+  "batch": "repair-P1-037"
  },
  "that's the ticket": {
-  "text": "正合适。",
-  "batch": "2026-12-20-round-17"
+  "text": "旧式口语：这正是需要的那张“票”：正合适、就该这样。",
+  "batch": "repair-P1-037"
  },
  "that's the way it goes": {
-  "text": "事情就这样。",
-  "batch": "2026-12-20-round-17"
+  "text": "口语：事情就是会这样发展，谁也没办法，劝人接受现实。",
+  "batch": "repair-P1-037"
  },
  "that's the way the ball bounces": {
   "text": "-",
@@ -168452,8 +168452,8 @@
   "batch": "cleanup-2026-12-20"
  },
  "that's what i'm talking about": {
-  "text": "这才对嘛。",
-  "batch": "2026-12-20-round-17"
+  "text": "口语：这才对嘛，正是我想要的，兴奋地赞同。",
+  "batch": "repair-P1-037"
  },
  "that's what you think": {
   "text": "那只是你以为。",
@@ -168492,8 +168492,8 @@
   "batch": "cleanup-2026-12-20"
  },
  "the best things in life are free": {
-  "text": "最美好的东西不花钱。",
-  "batch": "2026-12-20-round-17"
+  "text": "人生中最美好的东西不用花钱，比如爱、友情、阳光。",
+  "batch": "repair-P1-037"
  },
  "the bigger they are the harder they fall": {
   "text": "-",
@@ -168508,20 +168508,20 @@
   "batch": "2026-12-20-round-17"
  },
  "the bomb": {
-  "text": "原子弹；棒极了（美口）。",
-  "batch": "2026-12-20-round-17"
+  "text": "核武器、原子弹；美国口语里 be the bomb 是棒极了。",
+  "batch": "repair-P1-037"
  },
  "the boys": {
-  "text": "哥儿们。",
-  "batch": "2026-12-20-round-17"
+  "text": "口语：一帮哥们儿，a night out with the boys。",
+  "batch": "repair-P1-037"
  },
  "the buck stops here": {
   "text": "责任由我担。",
   "batch": "2026-12-20-round-17"
  },
  "the business": {
-  "text": "棒极了（英口）；演艺圈。",
-  "batch": "2026-12-20-round-17"
+  "text": "英国口语：be the business 是棒极了；也指演艺圈。",
+  "batch": "repair-P1-037"
  },
  "the cat that ate the canary": {
   "text": "-",
@@ -168568,12 +168568,12 @@
   "batch": "2026-12-20-round-15"
  },
  "the customer is always right": {
-  "text": "顾客永远是对的。",
-  "batch": "2026-12-20-round-17"
+  "text": "顾客永远是对的，据说是百货业先驱塞尔福里奇等人提出的经营口号。",
+  "batch": "repair-P1-037"
  },
  "the damage is done": {
-  "text": "为时已晚。",
-  "batch": "2026-12-20-round-17"
+  "text": "伤害已经造成，就像打碎的杯子，再道歉、再后悔也收不回来了。",
+  "batch": "repair-P1-037"
  },
  "the dark ages": {
   "text": "黑暗时代；落后年代（谐）。",
@@ -168724,8 +168724,8 @@
   "batch": "cleanup-2026-12-20"
  },
  "the fix is in": {
-  "text": "早有黑幕。",
-  "batch": "2026-12-20-round-17"
+  "text": "口语：结果已经被暗中操纵，比赛、选举早有黑幕。",
+  "batch": "repair-P1-037"
  },
  "the floodgates open": {
   "text": "-",
@@ -168784,24 +168784,24 @@
   "batch": "cleanup-2026-12-20"
  },
  "the great and the good": {
-  "text": "社会名流（英，常讽）。",
-  "batch": "2026-12-20-round-17"
+  "text": "英国说法：社会名流和显要人物，常带讽刺。",
+  "batch": "repair-P1-037"
  },
  "the greatest thing since sliced bread": {
   "text": "绝妙新事物。",
   "batch": "2026-12-20-round-17"
  },
  "the hard way": {
-  "text": "吃苦头学（learn the hard way）。",
-  "batch": "2026-12-20-round-17"
+  "text": "吃了苦头、走了弯路的方式，learn the hard way。",
+  "batch": "repair-P1-037"
  },
  "the heat is on": {
-  "text": "压力来了。",
-  "batch": "2026-12-20-round-17"
+  "text": "像炉火被点上：压力突然加大，形势紧张起来，必须拿出成绩。",
+  "batch": "repair-P1-037"
  },
  "the hell out of": {
-  "text": "狠狠地（粗俗）。",
-  "batch": "2026-12-20-round-17"
+  "text": "粗口：放在动词后面加强语气：狠狠地、极度地，scare the hell out of me。",
+  "batch": "repair-P1-037"
  },
  "the ins and outs": {
   "text": "-",
@@ -168816,8 +168816,8 @@
   "batch": "2026-12-20-round-15"
  },
  "the joke is on someone": {
-  "text": "反成笑柄。",
-  "batch": "2026-12-20-round-17"
+  "text": "本想取笑别人，最后发现自己才是那个笑话。",
+  "batch": "repair-P1-037"
  },
  "the joker in the pack": {
   "text": "-",
@@ -168840,20 +168840,20 @@
   "batch": "cleanup-2026-12-20"
  },
  "the last i heard": {
-  "text": "据我所知。",
-  "batch": "2026-12-20-round-17"
+  "text": "我最近听到的消息是，暗示情况可能已有变化。",
+  "batch": "repair-P1-037"
  },
  "the last straw": {
   "text": "-",
   "batch": "cleanup-2026-12-20"
  },
  "the law is an ass": {
-  "text": "法律有时荒唐（英）。",
-  "batch": "2026-12-20-round-17"
+  "text": "英国说法：法律有时愚蠢荒唐，因狄更斯《雾都孤儿》里班布尔先生的台词而出名。",
+  "batch": "repair-P1-037"
  },
  "the left hand doesn't know what the right hand is doing": {
-  "text": "内部互不通气。",
-  "batch": "2026-12-20-round-17"
+  "text": "左手不知道右手在做什么：机构内部互不通气、各行其是。",
+  "batch": "repair-P1-037"
  },
  "the leopard can't change its spots": {
   "text": "-",
@@ -168864,48 +168864,48 @@
   "batch": "cleanup-2026-12-20"
  },
  "the long and short": {
-  "text": "要点（the long and short of it）。",
-  "batch": "2026-12-20-round-17"
+  "text": "the long and short of it 是不管长说短说，归结起来就是：要点、总的情况，比 in short 更口语。",
+  "batch": "repair-P1-038"
  },
  "the long and the short of it": {
   "text": "-",
   "batch": "cleanup-2026-12-20"
  },
  "the man": {
-  "text": "最厉害的人；当权体制（美俚）。",
-  "batch": "2026-12-20-round-17"
+  "text": "口语 You're the man! 是“你最厉害”；美国俚语里 the man 指压迫人的当权者、警察或老板。",
+  "batch": "repair-P1-038"
  },
  "the mandate of heaven": {
   "text": "-",
   "batch": "cleanup-2026-12-20"
  },
  "the new black": {
-  "text": "最新潮流。",
-  "batch": "2026-12-20-round-17"
+  "text": "时尚界说某颜色“是新的黑色”：最新流行的东西，X is the new black，常被套用来调侃。",
+  "batch": "repair-P1-038"
  },
  "the next best thing": {
   "text": "得不到最好的，退而求其次的最佳替代。",
   "batch": "repair-P1-024"
  },
  "the night is young": {
-  "text": "夜还长。",
-  "batch": "2026-12-20-round-17"
+  "text": "夜晚才刚开始，像个年轻人一样还有大把时间：别急着走，还早呢。",
+  "batch": "repair-P1-038"
  },
  "the one": {
-  "text": "真命天子。",
-  "batch": "2026-12-20-round-17"
+  "text": "在所有人里认定的那唯一一个：命中注定的伴侣，She's the one，比 Mr Right 更浪漫深情。",
+  "batch": "repair-P1-038"
  },
  "the one that got away": {
-  "text": "错过的人。",
-  "batch": "2026-12-20-round-17"
+  "text": "钓鱼时脱钩溜走的那条大鱼：错过的恋人或机会，常带遗憾。",
+  "batch": "repair-P1-038"
  },
  "the other day": {
   "text": "前几天、不久前，具体哪天不重要。",
   "batch": "repair-P1-024"
  },
  "the other place": {
-  "text": "另一院；地狱（委婉）。",
-  "batch": "2026-12-20-round-17"
+  "text": "英国幽默说法：牛津人指剑桥、剑桥人指牛津，下议院指上议院；也委婉指地狱。",
+  "batch": "repair-P1-038"
  },
  "the other side of the coin": {
   "text": "事情另一面。",
@@ -168924,8 +168924,8 @@
   "batch": "repair-P1-024"
  },
  "the party is over": {
-  "text": "好日子到头。",
-  "batch": "2026-12-20-round-17"
+  "text": "派对散场了：好日子、宽松的时期到头了，该面对现实。",
+  "batch": "repair-P1-038"
  },
  "the patience of a saint": {
   "text": "极大耐心。",
@@ -168988,8 +168988,8 @@
   "batch": "2026-12-20-round-17"
  },
  "the rest is history": {
-  "text": "后来的事都知道了。",
-  "batch": "2026-12-20-round-17"
+  "text": "后面的事大家都知道了，讲成功故事时用来收尾。",
+  "batch": "repair-P1-038"
  },
  "the right hand doesn't know what the left hand is doing": {
   "text": "-",
@@ -169040,8 +169040,8 @@
   "batch": "cleanup-2026-12-20"
  },
  "the shape of things to come": {
-  "text": "未来趋势。",
-  "batch": "2026-12-20-round-17"
+  "text": "未来事物会是什么样子：未来的趋势，源自威尔斯的同名科幻小说。",
+  "batch": "repair-P1-038"
  },
  "the sharp end": {
   "text": "-",
@@ -169056,16 +169056,16 @@
   "batch": "cleanup-2026-12-20"
  },
  "the shit out of": {
-  "text": "狠狠地（粗俗）。",
-  "batch": "2026-12-20-round-17"
+  "text": "粗口：狠狠地，scare the shit out of me，比 the hell out of 更粗。",
+  "batch": "repair-P1-038"
  },
  "the shoe is on the other foot": {
   "text": "-",
   "batch": "cleanup-2026-12-20"
  },
  "the show must go on": {
-  "text": "戏还得演下去。",
-  "batch": "2026-12-20-round-17"
+  "text": "演出不能因意外停下：不管发生什么，事情还得继续。",
+  "batch": "repair-P1-038"
  },
  "the silent majority": {
   "text": "-",
@@ -169164,8 +169164,8 @@
   "batch": "cleanup-2026-12-20"
  },
  "the story goes": {
-  "text": "据说。",
-  "batch": "2026-12-20-round-17"
+  "text": "据说、传说是这样的，引出未经证实的故事，比 they say 更像讲故事。",
+  "batch": "repair-P1-038"
  },
  "the straw that broke the camel's back": {
   "text": "-",
@@ -169212,28 +169212,28 @@
   "batch": "2026-12-20-round-17"
  },
  "the thing": {
-  "text": "问题在于（the thing is）；正合适的东西。",
-  "batch": "2026-12-20-round-17"
+  "text": "口语：the thing is 是“问题在于”；也指正合适或最时兴的东西，just the thing。",
+  "batch": "repair-P1-038"
  },
  "the thing is": {
   "text": "口语：问题是、事情是这样的，用来引出关键困难或解释。",
   "batch": "repair-P1-024"
  },
  "the time has come": {
-  "text": "是时候了。",
-  "batch": "2026-12-20-round-17"
+  "text": "时候已经到了，该做某个重大决定了，语气郑重。",
+  "batch": "repair-P1-038"
  },
  "the time of one's life": {
   "text": "-",
   "batch": "cleanup-2026-12-20"
  },
  "the very idea": {
-  "text": "岂有此理。",
-  "batch": "2026-12-20-round-17"
+  "text": "感叹：亏你想得出、岂有此理，对荒唐提议表示惊讶或愤慨。",
+  "batch": "repair-P1-038"
  },
  "the very thing": {
-  "text": "正需要的。",
-  "batch": "2026-12-20-round-17"
+  "text": "正是需要的那样东西，比 exactly what I need 更简洁。",
+  "batch": "repair-P1-038"
  },
  "the way forward": {
   "text": "前进方向。",
@@ -169248,8 +169248,8 @@
   "batch": "cleanup-2026-12-20"
  },
  "the whole world": {
-  "text": "全世界。",
-  "batch": "2026-12-20-round-17"
+  "text": "全世界；夸张地指所有人，mean the whole world to me 是对我比什么都重要。",
+  "batch": "repair-P1-038"
  },
  "the world is one's oyster": {
   "text": "-",
@@ -169260,8 +169260,8 @@
   "batch": "repair-P1-024"
  },
  "the wrong side of": {
-  "text": "超过（某年龄）；触犯（the wrong side of the law）。",
-  "batch": "2026-12-20-round-17"
+  "text": "超过某个年龄，the wrong side of forty；与法律作对，on the wrong side of the law。",
+  "batch": "repair-P1-038"
  },
  "theater": {
   "text": "剧院；美式里也指电影院（movie theater）；戏剧和戏剧界；军事上的战区；故意做给人看的作秀（political theater）。",
@@ -169408,8 +169408,8 @@
   "batch": "repair-B-003"
  },
  "theory of mind": {
-  "text": "心智理论。",
-  "batch": "2026-12-20-round-17"
+  "text": "心理学：理解别人有自己的想法、信念和意图的能力，儿童约四岁形成。",
+  "batch": "repair-P1-038"
  },
  "therapeutic": {
   "text": "therapy 的形容词：治疗用的（therapeutic drugs 治疗药物）；让身心放松、有疗愈效果的（Gardening is therapeutic 园艺能治愈人）。",
@@ -169432,8 +169432,8 @@
   "batch": "2026-12-20-round-02"
  },
  "there again": {
-  "text": "话说回来（英口）。",
-  "batch": "2026-12-20-round-17"
+  "text": "英国口语：不过话说回来，引出相反的考虑，同 then again。",
+  "batch": "repair-P1-038"
  },
  "there and then": {
   "text": "-",
@@ -169444,8 +169444,8 @@
   "batch": "cleanup-2026-12-20"
  },
  "there are two sides to every story": {
-  "text": "不能只听一面。",
-  "batch": "2026-12-20-round-17"
+  "text": "每件事都有两面说法，别只听一方之词就下结论。",
+  "batch": "repair-P1-038"
  },
  "there but for the grace of god go i": {
   "text": "-",
@@ -169480,8 +169480,8 @@
   "batch": "cleanup-2026-12-20"
  },
  "there is no such thing as bad press": {
-  "text": "黑红也是红。",
-  "batch": "2026-12-20-round-17"
+  "text": "没有所谓坏的报道：只要被谈论就是宣传，黑红也是红。",
+  "batch": "repair-P1-038"
  },
  "there is no telling": {
   "text": "-",
@@ -169500,20 +169500,20 @@
   "batch": "cleanup-2026-12-20"
  },
  "there is nothing new under the sun": {
-  "text": "太阳底下无新事。",
-  "batch": "2026-12-20-round-17"
+  "text": "源自《旧约·传道书》：太阳底下没有新鲜事，历史总在重演。",
+  "batch": "repair-P1-038"
  },
  "there is safety in numbers": {
   "text": "像鱼群、羊群聚在一起：人多就不容易被单独攻击，也不怕担责任。",
   "batch": "repair-P1-025"
  },
  "there is something to be said for": {
-  "text": "有其可取之处。",
-  "batch": "2026-12-20-round-17"
+  "text": "某种做法也有它的好处，值得考虑，比 has advantages 更委婉。",
+  "batch": "repair-P1-038"
  },
  "there must be something in the water": {
-  "text": "真是邪门（口）。",
-  "batch": "2026-12-20-round-17"
+  "text": "口语：一定是水里有什么东西：同一地方接连出现怪事或扎堆怀孕，真邪门。",
+  "batch": "repair-P1-038"
  },
  "there or thereabouts": {
   "text": "-",
@@ -169524,8 +169524,8 @@
   "batch": "cleanup-2026-12-20"
  },
  "there we go": {
-  "text": "这就成了。",
-  "batch": "2026-12-20-round-17"
+  "text": "口语：好了，弄好了；也可无奈地说“看吧，又这样”。",
+  "batch": "repair-P1-038"
  },
  "there will be hell to pay": {
   "text": "-",
@@ -169540,20 +169540,20 @@
   "batch": "2026-12-20-round-15"
  },
  "there you have it": {
-  "text": "就是这么回事。",
-  "batch": "2026-12-20-round-17"
+  "text": "口语：情况就是这样，说明或演示完后收尾。",
+  "batch": "repair-P1-038"
  },
  "there's a first time for everything": {
-  "text": "凡事总有第一次。",
-  "batch": "2026-12-20-round-17"
+  "text": "凡事总有第一次，常在做从没做过的事时说。",
+  "batch": "repair-P1-038"
  },
  "there's a thought": {
-  "text": "这倒是好主意。",
-  "batch": "2026-12-20-round-17"
+  "text": "口语：这倒是个好主意，对别人的提议表示赞同。",
+  "batch": "repair-P1-038"
  },
  "there's life in the old dog yet": {
-  "text": "宝刀未老（谐）。",
-  "batch": "2026-12-20-round-17"
+  "text": "幽默说法：老狗还有活力：老当益壮、宝刀未老。",
+  "batch": "repair-P1-038"
  },
  "there's many a slip twixt cup and lip": {
   "text": "-",
@@ -169568,40 +169568,40 @@
   "batch": "cleanup-2026-12-20"
  },
  "there's more where that came from": {
-  "text": "这样的还多着呢。",
-  "batch": "2026-12-20-round-17"
+  "text": "口语：那东西来的地方还多着呢：这样的还有很多，可以是好东西也可以是威胁。",
+  "batch": "repair-P1-038"
  },
  "there's no i in team": {
-  "text": "集体高于个人。",
-  "batch": "2026-12-20-round-17"
+  "text": "team 这个单词里没有字母 i（我）：团队高于个人，别只顾自己表现。",
+  "batch": "repair-P1-038"
  },
  "there's no love lost between": {
   "text": "-",
   "batch": "cleanup-2026-12-20"
  },
  "there's no place like home": {
-  "text": "金窝银窝不如草窝。",
-  "batch": "2026-12-20-round-17"
+  "text": "哪里都比不上自己的家，因《绿野仙踪》里桃乐丝的台词而深入人心。",
+  "batch": "repair-P1-038"
  },
  "there's no point in": {
   "text": "…没意义。",
   "batch": "2026-12-20-round-17"
  },
  "there's no such thing as a free lunch": {
-  "text": "天下没有免费午餐。",
-  "batch": "2026-12-20-round-17"
+  "text": "天下没有免费的午餐：看似白给的东西背后总有代价，经济学常引用。",
+  "batch": "repair-P1-038"
  },
  "there's no time like the present": {
-  "text": "要做趁现在。",
-  "batch": "2026-12-20-round-17"
+  "text": "没有比现在更好的时候：想做就现在做，别拖延。",
+  "batch": "repair-P1-038"
  },
  "there's nothing to it": {
-  "text": "很简单。",
-  "batch": "2026-12-20-round-17"
+  "text": "口语：这事里面没什么门道：很容易，一学就会。",
+  "batch": "repair-P1-038"
  },
  "there's one born every minute": {
-  "text": "总有傻瓜上当（讽）。",
-  "batch": "2026-12-20-round-17"
+  "text": "口语：每分钟都有一个傻瓜出生：总有人会上当，据说是马戏团老板巴纳姆的话。",
+  "batch": "repair-P1-038"
  },
  "there's the rub": {
   "text": "-",
@@ -169720,8 +169720,8 @@
   "batch": "repair-P1-025"
  },
  "these things happen": {
-  "text": "在所难免。",
-  "batch": "2026-12-20-round-17"
+  "text": "这种事难免会发生，不是谁的错，用来安慰人。",
+  "batch": "repair-P1-038"
  },
  "thesis": {
   "text": "thes 放：放出来的论点：文章要论证的中心论点；为拿学位写的论文（a master's thesis 硕士论文，美式博士论文多称 dissertation）。",
@@ -169880,8 +169880,8 @@
   "batch": "2026-12-20-round-02"
  },
  "thing of the past": {
-  "text": "过去的事。",
-  "batch": "2026-12-20-round-17"
+  "text": "已经成为过去、不复存在的事物，Cassette tapes are a thing of the past。",
+  "batch": "repair-P1-038"
  },
  "thingamabob": {
   "text": "那个啥东西。",
@@ -169940,12 +169940,12 @@
   "batch": "cleanup-2026-12-20"
  },
  "think big": {
-  "text": "敢想敢干。",
-  "batch": "2026-12-20-round-17"
+  "text": "往大处想：有雄心、敢想敢干，与 think small 相对。",
+  "batch": "repair-P1-038"
  },
  "think fast": {
-  "text": "接着！；迅速应对。",
-  "batch": "2026-12-20-round-17"
+  "text": "美国口语：突然扔东西给人时喊“接着”；也指脑子转得快、迅速应对。",
+  "batch": "repair-P1-038"
  },
  "think fit": {
   "text": "-",
@@ -169996,8 +169996,8 @@
   "batch": "repair-P1-025"
  },
  "think out loud": {
-  "text": "边想边说。",
-  "batch": "2026-12-20-round-17"
+  "text": "边想边把想法说出来，比 talk to oneself 更有“出主意”的意味。",
+  "batch": "repair-P1-038"
  },
  "think outside the box": {
   "text": "-",
@@ -170020,8 +170020,8 @@
   "batch": "2026-12-20-round-17"
  },
  "think straight": {
-  "text": "清醒思考（多 can't）。",
-  "batch": "2026-12-20-round-17"
+  "text": "头脑清醒、条理清楚地思考，多用否定 I can't think straight。",
+  "batch": "repair-P1-038"
  },
  "think tank": {
   "text": "像装满思想的“坦克”：研究政策、为政府出谋划策的智库，如兰德公司。",
@@ -170096,8 +170096,8 @@
   "batch": "cleanup-2026-12-20"
  },
  "third time lucky": {
-  "text": "第三次准成（英）。",
-  "batch": "2026-12-20-round-17"
+  "text": "英国说法：前两次失败，第三次总会成功，美国说 third time's the charm。",
+  "batch": "repair-P1-038"
  },
  "third time's the charm": {
   "text": "-",
@@ -170176,36 +170176,36 @@
   "batch": "cleanup-2026-12-20"
  },
  "this is it": {
-  "text": "关键时刻到了；正是如此（英口）。",
-  "batch": "2026-12-20-round-17"
+  "text": "关键时刻到了、就是它了；英国口语里也表示“正是如此”。",
+  "batch": "repair-P1-038"
  },
  "this is not a drill": {
   "text": "-",
   "batch": "cleanup-2026-12-20"
  },
  "this is the life": {
-  "text": "这才叫生活。",
-  "batch": "2026-12-20-round-17"
+  "text": "口语：这才叫生活，在享受惬意时刻时感叹。",
+  "batch": "repair-P1-038"
  },
  "this is where i came in": {
-  "text": "又绕回老路。",
-  "batch": "2026-12-20-round-17"
+  "text": "电影循环放映时，看到自己进场时的那一幕：又绕回老路了，这些我早听过。",
+  "batch": "repair-P1-038"
  },
  "this is why we can't have nice things": {
-  "text": "好东西就这样被糟蹋（谐）。",
-  "batch": "2026-12-20-round-17"
+  "text": "网络流行语：好东西就是这样被糟蹋的，幽默地抱怨有人搞破坏。",
+  "batch": "repair-P1-038"
  },
  "this just in": {
-  "text": "刚收到消息。",
-  "batch": "2026-12-20-round-17"
+  "text": "新闻主播插播：刚刚收到的消息，常被幽默借用。",
+  "batch": "repair-P1-038"
  },
  "this minute": {
-  "text": "立刻。",
-  "batch": "2026-12-20-round-17"
+  "text": "马上、立刻，常用来命令孩子，Come here this minute!",
+  "batch": "repair-P1-038"
  },
  "this too shall pass": {
-  "text": "一切都会过去。",
-  "batch": "2026-12-20-round-17"
+  "text": "据说源自古波斯的箴言：好事坏事都会过去，用来安慰或警醒。",
+  "batch": "repair-P1-038"
  },
  "thistle": {
   "text": "-",
@@ -170268,8 +170268,8 @@
   "batch": "repair-B-001"
  },
  "those were the days": {
-  "text": "那时真好。",
-  "batch": "2026-12-20-round-17"
+  "text": "回想过去的美好时光时感叹：那时候真好啊，带怀旧和一点惆怅。",
+  "batch": "repair-P1-038"
  },
  "thou": {
   "text": "古英语、圣经里的“你”（Thou shalt not kill 你不可杀人），宾格 thee；口语里一千（a few thou 几千块）。",
@@ -170284,8 +170284,8 @@
   "batch": "cleanup-2026-12-20"
  },
  "thought leader": {
-  "text": "思想领袖。",
-  "batch": "2026-12-20-round-17"
+  "text": "在某领域提出新思想、被视为权威的人，常带商业宣传腔。",
+  "batch": "repair-P1-038"
  },
  "thought police": {
   "text": "来自奥威尔《一九八四》中惩罚“思想罪”的警察：讽刺试图管控别人想法的人。",
@@ -170548,8 +170548,8 @@
   "batch": "2026-12-20-round-17"
  },
  "through the looking-glass": {
-  "text": "荒诞颠倒的世界。",
-  "batch": "2026-12-20-round-17"
+  "text": "穿过镜子进入颠倒世界，出自《爱丽丝镜中奇遇》：置身荒诞反常的处境。",
+  "batch": "repair-P1-038"
  },
  "through the mill": {
   "text": "-",
@@ -170612,8 +170612,8 @@
   "batch": "2026-12-20-round-15"
  },
  "throw a party": {
-  "text": "办聚会。",
-  "batch": "2026-12-20-round-17"
+  "text": "开一场派对、办聚会，比 have a party 更强调张罗。",
+  "batch": "repair-P1-038"
  },
  "throw a punch": {
   "text": "-",
@@ -170652,8 +170652,8 @@
   "batch": "repair-P1-025"
  },
  "throw away the key": {
-  "text": "永远关起来。",
-  "batch": "2026-12-20-round-17"
+  "text": "把人锁起来再把钥匙扔掉：永远关着不放出来，lock sb up and throw away the key。",
+  "batch": "repair-P1-038"
  },
  "throw back": {
   "text": "仰头一口喝光，throw back a drink；猛地掀开被子、拉开窗帘；把人推回从前的状态。",
@@ -170692,8 +170692,8 @@
   "batch": "repair-P1-025"
  },
  "throw in at the deep end": {
-  "text": "毫无准备挑重担（英）。",
-  "batch": "2026-12-20-round-17"
+  "text": "英国说法：把不会游泳的人扔进深水区：让人毫无准备就挑重担。",
+  "batch": "repair-P1-038"
  },
  "throw in one's hand": {
   "text": "-",
@@ -170712,8 +170712,8 @@
   "batch": "cleanup-2026-12-20"
  },
  "throw in with": {
-  "text": "与…联手（美）。",
-  "batch": "2026-12-20-round-17"
+  "text": "美国说法：把自己的命运和某人绑在一起：与之合伙、联手。",
+  "batch": "repair-P1-038"
  },
  "throw into question": {
   "text": "使受质疑。",
@@ -170732,8 +170732,8 @@
   "batch": "repair-P1-025"
  },
  "throw money around": {
-  "text": "挥霍。",
-  "batch": "2026-12-20-round-17"
+  "text": "像撒纸一样到处扔钱：大手大脚挥霍，比 spend 更带贬义。",
+  "batch": "repair-P1-038"
  },
  "throw mud at": {
   "text": "-",
@@ -170860,8 +170860,8 @@
   "batch": "repair-P1-025"
  },
  "throw under the bus": {
-  "text": "出卖当替罪羊。",
-  "batch": "2026-12-20-round-17"
+  "text": "口语：把同伴推到公交车底下：为了自保出卖别人，让他当替罪羊。",
+  "batch": "repair-P1-038"
  },
  "throw up": {
   "text": "呕吐（口）；匆匆建起；带来问题；放弃工作（英）。",
@@ -171400,8 +171400,8 @@
   "batch": "repair-B-028"
  },
  "till death do us part": {
-  "text": "至死不渝。",
-  "batch": "2026-12-20-round-17"
+  "text": "婚礼誓词：直到死亡将我们分开，原文是 till death us do part。",
+  "batch": "repair-P1-038"
  },
  "till kingdom come": {
   "text": "-",
@@ -171544,8 +171544,8 @@
   "batch": "repair-P1-025"
  },
  "time of the month": {
-  "text": "经期（委婉）。",
-  "batch": "2026-12-20-round-17"
+  "text": "委婉说法：女性每个月来月经的那几天，常用来解释情绪或身体不适。",
+  "batch": "repair-P1-038"
  },
  "time off": {
   "text": "不上班的休息时间、假期，take some time off。",
@@ -171572,12 +171572,12 @@
   "batch": "cleanup-2026-12-20"
  },
  "time stands still": {
-  "text": "时间静止。",
-  "batch": "2026-12-20-round-17"
+  "text": "时间仿佛停住了，常形容极度震惊、幸福或等待的时刻。",
+  "batch": "repair-P1-038"
  },
  "time to kill": {
-  "text": "要打发的时间。",
-  "batch": "2026-12-20-round-17"
+  "text": "离下一件事还早，手头多出一段需要想办法打发的空闲，比 free time 更像“干等着”。",
+  "batch": "repair-P1-038"
  },
  "time trial": {
   "text": "自行车、赛车里每人单独出发、按用时排名的计时赛。",
@@ -171588,8 +171588,8 @@
   "batch": "cleanup-2026-12-20"
  },
  "time will tell": {
-  "text": "时间会证明。",
-  "batch": "2026-12-20-round-17"
+  "text": "现在下结论还太早，等时间过去自然会见分晓，常用来回应别人的预言。",
+  "batch": "repair-P1-038"
  },
  "time zone": {
   "text": "按经度划分的使用同一标准时间的区域，全球大致分为二十四个时区。",
@@ -172016,16 +172016,16 @@
   "batch": "cleanup-2026-12-20"
  },
  "to be continued": {
-  "text": "未完待续。",
-  "batch": "2026-12-20-round-17"
+  "text": "连载、剧集结尾的“未完待续”；口语里也幽默地说“这事还没完”。",
+  "batch": "repair-P1-038"
  },
  "to be fair": {
   "text": "说句公道话，用来替对方说句好话或补充公平的一面。",
   "batch": "repair-P1-025"
  },
  "to be going on with": {
-  "text": "暂且够用（英口）。",
-  "batch": "2026-12-20-round-17"
+  "text": "英国口语：先用着、暂且够用，等以后再想办法，That'll do to be going on with。",
+  "batch": "repair-P1-038"
  },
  "to be honest": {
   "text": "说实话、老实说，常用来引出不太中听的真实想法。",
@@ -172056,8 +172056,8 @@
   "batch": "2026-12-20-round-15"
  },
  "to burn": {
-  "text": "多得用不完（money to burn）。",
-  "batch": "2026-12-20-round-17"
+  "text": "放在名词后：多得用不完，money to burn、time to burn。",
+  "batch": "repair-P1-038"
  },
  "to cap it all": {
   "text": "-",
@@ -172092,16 +172092,16 @@
   "batch": "2026-12-20-round-15"
  },
  "to die for": {
-  "text": "棒极了。",
-  "batch": "2026-12-20-round-17"
+  "text": "口语：好到值得为之去死：棒极了、让人特别想要，a dress to die for。",
+  "batch": "repair-P1-038"
  },
  "to distraction": {
   "text": "逼疯（drive sb to distraction）。",
   "batch": "2026-12-20-round-15"
  },
  "to each his own": {
-  "text": "人各有所好。",
-  "batch": "2026-12-20-round-17"
+  "text": "人各有所好，别去评判别人的选择，比 everyone is different 更宽容。",
+  "batch": "repair-P1-038"
  },
  "to err is human": {
   "text": "-",
@@ -172120,8 +172120,8 @@
   "batch": "cleanup-2026-12-20"
  },
  "to hell and back": {
-  "text": "历经磨难。",
-  "batch": "2026-12-20-round-17"
+  "text": "去地狱走了一趟又活着回来：经历了巨大的磨难和痛苦。",
+  "batch": "repair-P1-038"
  },
  "to hell with": {
   "text": "粗口：去他的、管它呢，To hell with the rules!",
@@ -172152,8 +172152,8 @@
   "batch": "cleanup-2026-12-20"
  },
  "to name a few": {
-  "text": "仅举几例。",
-  "batch": "2026-12-20-round-17"
+  "text": "只挑几个说说，实际还有更多，放在列举之后，比 for example 更强调“远不止这些”。",
+  "batch": "repair-P1-038"
  },
  "to name but a few": {
   "text": "仅举数例。",
@@ -172212,8 +172212,8 @@
   "batch": "2026-12-20-round-15"
  },
  "to put it another way": {
-  "text": "换句话说。",
-  "batch": "2026-12-20-round-17"
+  "text": "换句话说，用另一种说法解释刚才的话，比 in other words 更口语。",
+  "batch": "repair-P1-038"
  },
  "to put it bluntly": {
   "text": "直说吧。",
@@ -172380,8 +172380,8 @@
   "batch": "repair-P1-025"
  },
  "to the moon and back": {
-  "text": "深深地（爱）。",
-  "batch": "2026-12-20-round-17"
+  "text": "爱你到月亮再回来：无比深爱，源自童书《猜猜我有多爱你》。",
+  "batch": "repair-P1-038"
  },
  "to the nines": {
   "text": "盛装（dressed to the nines）。",
@@ -172432,8 +172432,8 @@
   "batch": "cleanup-2026-12-20"
  },
  "to top it off": {
-  "text": "更糟（妙）的是。",
-  "batch": "2026-12-20-round-17"
+  "text": "雪上加霜或锦上添花：更糟的是、更妙的是，像在蛋糕顶上再加一层。",
+  "batch": "repair-P1-038"
  },
  "to whom it may concern": {
   "text": "-",
@@ -172444,8 +172444,8 @@
   "batch": "cleanup-2026-12-20"
  },
  "to-do list": {
-  "text": "待办清单。",
-  "batch": "2026-12-20-round-17"
+  "text": "列出待办事项的清单，完成一项划掉一项。",
+  "batch": "repair-P1-038"
  },
  "toad": {
   "text": "皮肤疙疙瘩瘩、比青蛙丑的蟾蜍、癞蛤蟆；比喻让人讨厌的人（a nasty little toad）。",
@@ -172612,8 +172612,8 @@
   "batch": "2026-12-20-round-17"
  },
  "told you so": {
-  "text": "早说过吧。",
-  "batch": "2026-12-20-round-17"
+  "text": "口语：我早就说过吧，省略了 I，更显得意。",
+  "batch": "repair-P1-038"
  },
  "tolerable": {
   "text": "tolerate + able：还忍得下去的（疼还能忍）；还过得去、不算坏的（a tolerable meal 一顿凑合的饭），比 acceptable 更勉强。",
@@ -172708,8 +172708,8 @@
   "batch": "repair-B-005"
  },
  "tomorrow is another day": {
-  "text": "明天又是新的一天。",
-  "batch": "2026-12-20-round-17"
+  "text": "今天不顺没关系，明天又是新的一天，出自《飘》的结尾。",
+  "batch": "repair-P1-038"
  },
  "ton": {
   "text": "重量单位吨，英美制有出入；口语里 tons of 是一大堆（tons of homework 作业多得要命）；weigh a ton 是死沉。",
@@ -172848,8 +172848,8 @@
   "batch": "cleanup-2026-12-20"
  },
  "too big to fail": {
-  "text": "大到不能倒。",
-  "batch": "2026-12-20-round-17"
+  "text": "大到不能倒：银行规模太大，倒闭会拖垮经济，政府只好救，二零零八年金融危机后流行。",
+  "batch": "repair-P1-038"
  },
  "too clever by half": {
   "text": "-",
@@ -172860,24 +172860,24 @@
   "batch": "cleanup-2026-12-20"
  },
  "too close to call": {
-  "text": "难分高下。",
-  "batch": "2026-12-20-round-17"
+  "text": "票数、比分咬得太紧，连专家也没法预测谁会赢，常用于选举报道。",
+  "batch": "repair-P1-038"
  },
  "too cool for school": {
-  "text": "酷得不行。",
-  "batch": "2026-12-20-round-17"
+  "text": "口语：酷到不屑上学：自以为很酷、对什么都不屑。",
+  "batch": "repair-P1-038"
  },
  "too far gone": {
-  "text": "无可救药。",
-  "batch": "2026-12-20-round-17"
+  "text": "已经走得太远回不来：病得、醉得太厉害，或事情已无法挽回。",
+  "batch": "repair-P1-038"
  },
  "too good to be true": {
   "text": "好得让人不敢相信，暗示可能有诈。",
   "batch": "repair-P1-025"
  },
  "too hot to handle": {
-  "text": "烫手棘手。",
-  "batch": "2026-12-20-round-17"
+  "text": "烫得没法用手拿：太棘手、太敏感的话题，或太有魅力难以驾驭的人。",
+  "batch": "repair-P1-038"
  },
  "too many chiefs and not enough indians": {
   "text": "-",
@@ -172888,16 +172888,16 @@
   "batch": "cleanup-2026-12-20"
  },
  "too much information": {
-  "text": "这就别说了（TMI，谐）。",
-  "batch": "2026-12-20-round-17"
+  "text": "口语：这么私密的事就别说了，缩写 TMI，带幽默的嫌弃。",
+  "batch": "repair-P1-038"
  },
  "too much like hard work": {
   "text": "-",
   "batch": "cleanup-2026-12-20"
  },
  "too much of a good thing": {
-  "text": "过犹不及。",
-  "batch": "2026-12-20-round-17"
+  "text": "好东西多了也会变成坏事：过犹不及，比如吃太多甜食。",
+  "batch": "repair-P1-038"
  },
  "too rich for one's blood": {
   "text": "贵得受不起。",
@@ -173032,8 +173032,8 @@
   "batch": "repair-P1-025"
  },
  "top of mind": {
-  "text": "首先想到。",
-  "batch": "2026-12-20-round-17"
+  "text": "最先浮现在脑子里的：首要考虑的，营销里指品牌被消费者首先想到。",
+  "batch": "repair-P1-038"
  },
  "top of one's game": {
   "text": "-",
@@ -173048,16 +173048,16 @@
   "batch": "cleanup-2026-12-20"
  },
  "top of the hour": {
-  "text": "整点。",
-  "batch": "2026-12-20-round-17"
+  "text": "钟面分针指到最顶上：整点，广播报时常说。",
+  "batch": "repair-P1-038"
  },
  "top of the line": {
   "text": "同类产品中最高档、最贵的型号，比 high-end 更口语。",
   "batch": "repair-P1-025"
  },
  "top of the morning": {
-  "text": "早上好（爱尔兰式）。",
-  "batch": "2026-12-20-round-17"
+  "text": "爱尔兰式的“早上好”，现在常被模仿成刻板印象。",
+  "batch": "repair-P1-038"
  },
  "top of the tree": {
   "text": "-",
@@ -173084,8 +173084,8 @@
   "batch": "cleanup-2026-12-20"
  },
  "top to bottom": {
-  "text": "彻底。",
-  "batch": "2026-12-20-round-17"
+  "text": "从屋顶到地下室每个角落都不放过：彻底地，clean the house from top to bottom。",
+  "batch": "repair-P1-038"
  },
  "top up": {
   "text": "英国说法：把杯子、油箱加满；给手机、交通卡充值；把不足的补齐。",
@@ -173456,8 +173456,8 @@
   "batch": "repair-P1-025"
  },
  "touch home": {
-  "text": "说到痛处。",
-  "batch": "2026-12-20-round-17"
+  "text": "英国说法：话触到了家里：说到痛处、触动人心。",
+  "batch": "repair-P1-038"
  },
  "touch off": {
   "text": "像点燃导火索一样：引发骚乱、争论，比 cause 更突然。",
@@ -173540,20 +173540,20 @@
   "batch": "2026-12-20-round-02"
  },
  "tough act to follow": {
-  "text": "难以超越的前任。",
-  "batch": "2026-12-20-round-17"
+  "text": "前一个节目太精彩，接下来的人很难跟上，同 hard act to follow。",
+  "batch": "repair-P1-038"
  },
  "tough as nails": {
   "text": "坚强强硬。",
   "batch": "2026-12-20-round-17"
  },
  "tough break": {
-  "text": "倒霉事。",
-  "batch": "2026-12-20-round-17"
+  "text": "口语：一次运气不好的打击，常用来安慰人，比 bad luck 更像体育口吻。",
+  "batch": "repair-P1-038"
  },
  "tough call": {
-  "text": "艰难抉择。",
-  "batch": "2026-12-20-round-17"
+  "text": "很难做的判断或抉择，裁判、领导常用，比 difficult decision 更口语。",
+  "batch": "repair-P1-038"
  },
  "tough cookie": {
   "text": "-",
@@ -173568,8 +173568,8 @@
   "batch": "cleanup-2026-12-20"
  },
  "tough going": {
-  "text": "难以进展；难啃。",
-  "batch": "2026-12-20-round-17"
+  "text": "路很难走：进展艰难缓慢；书读起来费劲，比 difficult 更有画面。",
+  "batch": "repair-P1-038"
  },
  "tough it out": {
   "text": "口语：咬紧牙关硬挺过去，不放弃。",
@@ -173596,8 +173596,8 @@
   "batch": "cleanup-2026-12-20"
  },
  "tough shit": {
-  "text": "活该（粗俗）。",
-  "batch": "2026-12-20-round-17"
+  "text": "粗口：活该，自认倒霉吧，比 tough luck 粗得多。",
+  "batch": "repair-P1-038"
  },
  "toughen": {
   "text": "tough 的动词：让材料更结实（toughened glass 钢化玻璃）；磨炼得更坚强（toughen up 别那么娇气）；让法规更严（加重处罚）。",
@@ -173952,8 +173952,8 @@
   "batch": "2026-12-20-round-15"
  },
  "trade places": {
-  "text": "互换处境。",
-  "batch": "2026-12-20-round-17"
+  "text": "两人互换位置或互换处境，常用否定 I wouldn't trade places with him 表示不羡慕。",
+  "batch": "repair-P1-038"
  },
  "trade secret": {
   "text": "公司不公开的配方、技术等商业机密；幽默说法里个人的独门秘诀。",
@@ -174856,8 +174856,8 @@
   "batch": "repair-P1-025"
  },
  "tree of life": {
-  "text": "生命之树。",
-  "batch": "2026-12-20-round-17"
+  "text": "生命之树，源自《圣经》伊甸园；生物学里也指物种演化树。",
+  "batch": "repair-P1-038"
  },
  "treehouse": {
   "text": "-",
@@ -174984,8 +174984,8 @@
   "batch": "repair-P1-025"
  },
  "trial by media": {
-  "text": "媒体审判。",
-  "batch": "2026-12-20-round-17"
+  "text": "案件还没审判，媒体舆论就已经给人定了罪。",
+  "batch": "repair-P1-038"
  },
  "trial run": {
   "text": "正式启用前的试运行、试用，比 test 更强调完整走一遍流程。",
@@ -175592,16 +175592,16 @@
   "batch": "cleanup-2026-12-20"
  },
  "true crime": {
-  "text": "真实罪案作品。",
-  "batch": "2026-12-20-round-17"
+  "text": "讲述真实犯罪案件的书籍、纪录片、播客类型。",
+  "batch": "repair-P1-038"
  },
  "true north": {
   "text": "地理上的正北方，与磁北不同；比喻一个人坚守的根本准则。",
   "batch": "repair-P1-025"
  },
  "true that": {
-  "text": "说得对（美口）。",
-  "batch": "2026-12-20-round-17"
+  "text": "美国口语：说得对、确实如此，比 that's true 更随意。",
+  "batch": "repair-P1-038"
  },
  "true to": {
   "text": "忠于；符合。",
@@ -175644,8 +175644,8 @@
   "batch": "repair-B-007"
  },
  "truly yours": {
-  "text": "谨上（信末）。",
-  "batch": "2026-12-20-round-17"
+  "text": "信末敬语“谨上”；幽默地指“本人”，多说 yours truly。",
+  "batch": "repair-P1-038"
  },
  "trump": {
   "text": "打牌时最大的王牌；动词出王牌赢、比喻胜过、压倒（Love trumps hate 爱胜过恨）；trump card 是关键时刻的制胜法宝。",
@@ -175712,8 +175712,8 @@
   "batch": "repair-P1-026"
  },
  "trust fund baby": {
-  "text": "富二代。",
-  "batch": "2026-12-20-round-17"
+  "text": "口语：靠家族信托基金过日子、不用工作的富二代，带贬义。",
+  "batch": "repair-P1-038"
  },
  "trust in": {
   "text": "-",
@@ -175728,16 +175728,16 @@
   "batch": "2026-12-20-round-17"
  },
  "trust someone as far as one could throw them": {
-  "text": "完全信不过。",
-  "batch": "2026-12-20-round-17"
+  "text": "只信他到我能把他扔多远的程度：完全信不过。",
+  "batch": "repair-P1-038"
  },
  "trust someone to": {
-  "text": "某人就会这样（讽，Trust you to forget!）。",
-  "batch": "2026-12-20-round-17"
+  "text": "讽刺地说：果然是他，这种事他准干得出来，Trust you to forget!，带“一点都不意外”。",
+  "batch": "repair-P1-038"
  },
  "trust the process": {
-  "text": "相信过程。",
-  "batch": "2026-12-20-round-17"
+  "text": "口语：相信过程，按部就班总会有结果，因美国职业篮球费城队而流行。",
+  "batch": "repair-P1-038"
  },
  "trustee": {
   "text": "trust 的人：替别人管理财产的受托人；学校、慈善机构的理事、董事（board of trustees 理事会）。",
@@ -175764,8 +175764,8 @@
   "batch": "repair-B-003"
  },
  "truth be told": {
-  "text": "老实说。",
-  "batch": "2026-12-20-round-17"
+  "text": "说实话、老实说，引出不太愿意承认的真相。",
+  "batch": "repair-P1-038"
  },
  "truth hurts": {
   "text": "-",
@@ -175784,8 +175784,8 @@
   "batch": "repair-P1-026"
  },
  "truth will out": {
-  "text": "纸包不住火。",
-  "batch": "2026-12-20-round-17"
+  "text": "真相终将大白，纸包不住火，莎士比亚《威尼斯商人》里有此语。",
+  "batch": "repair-P1-038"
  },
  "truthful": {
   "text": "truth + ful：从不撒谎、有一说一的（a truthful child 诚实的孩子）；照实讲、不加粉饰的（a truthful account 原原本本的叙述）。",
@@ -175812,16 +175812,16 @@
   "batch": "repair-P1-026"
  },
  "try me": {
-  "text": "你试试看。",
-  "batch": "2026-12-20-round-17"
+  "text": "口语：你说来听听；带挑衅时是“你试试看，看我敢不敢”。",
+  "batch": "repair-P1-038"
  },
  "try on": {
   "text": "买衣服鞋子前穿上试试合不合身，try on a dress。",
   "batch": "repair-P1-026"
  },
  "try on for size": {
-  "text": "试穿；试试合不合适。",
-  "batch": "2026-12-20-round-17"
+  "text": "试穿看合不合身；比喻试试某个想法、身份是否适合自己。",
+  "batch": "repair-P1-038"
  },
  "try one's best": {
   "text": "尽力。",
@@ -176216,8 +176216,8 @@
   "batch": "cleanup-2026-12-20"
  },
  "turn a hair": {
-  "text": "面不改色（without turning a hair）。",
-  "batch": "2026-12-20-round-17"
+  "text": "without turning a hair 是连一根头发都不动：面不改色、毫不惊慌。",
+  "batch": "repair-P1-038"
  },
  "turn a profit": {
   "text": "做生意开始赚钱、盈利，比 make money 更商业化。",
@@ -176284,8 +176284,8 @@
   "batch": "cleanup-2026-12-20"
  },
  "turn inside-out": {
-  "text": "里外翻转；翻个底朝天。",
-  "batch": "2026-12-20-round-17"
+  "text": "把衣服里外翻过来；把房间翻个底朝天找东西。",
+  "batch": "repair-P1-038"
  },
  "turn into": {
   "text": "变成另一种东西，The caterpillar turned into a butterfly，比 become 更强调转变过程；拐进某条街。",
@@ -176340,8 +176340,8 @@
   "batch": "cleanup-2026-12-20"
  },
  "turn on its head": {
-  "text": "彻底颠覆。",
-  "batch": "2026-12-20-round-17"
+  "text": "把某物倒过来立：彻底颠覆传统观念或做法。",
+  "batch": "repair-P1-038"
  },
  "turn on one's heel": {
   "text": "-",
@@ -176420,8 +176420,8 @@
   "batch": "cleanup-2026-12-20"
  },
  "turn the air blue": {
-  "text": "破口大骂（英）。",
-  "batch": "2026-12-20-round-17"
+  "text": "英国说法：骂得空气都变蓝了：破口大骂、满嘴脏话。",
+  "batch": "repair-P1-038"
  },
  "turn the corner": {
   "text": "走过拐角就看到希望：病情、经济、局势渡过最坏阶段开始好转。",
@@ -176436,8 +176436,8 @@
   "batch": "cleanup-2026-12-20"
  },
  "turn the page": {
-  "text": "翻过这一页。",
-  "batch": "2026-12-20-round-17"
+  "text": "把这一页翻过去：告别不愉快的过去，重新开始，比 move on 更有象征感。",
+  "batch": "repair-P1-038"
  },
  "turn the scale": {
   "text": "天平往一边倾斜：起决定性作用、扭转局面，同 tip the scales。",
@@ -176460,8 +176460,8 @@
   "batch": "2026-12-20-round-15"
  },
  "turn to good account": {
-  "text": "充分利用（正式）。",
-  "batch": "2026-12-20-round-17"
+  "text": "正式用语：把某事转化为有利条件，充分利用。",
+  "batch": "repair-P1-038"
  },
  "turn to stone": {
   "text": "-",
@@ -176740,8 +176740,8 @@
   "batch": "repair-B-009"
  },
  "twenty questions": {
-  "text": "二十问游戏。",
-  "batch": "2026-12-20-round-17"
+  "text": "一人心里想一样东西，别人最多问二十个是非题来猜的游戏；也比喻连珠炮式盘问。",
+  "batch": "repair-P1-038"
  },
  "twenty-four seven": {
   "text": "-",
@@ -176892,32 +176892,32 @@
   "batch": "cleanup-2026-12-20"
  },
  "two by two": {
-  "text": "成双地。",
-  "batch": "2026-12-20-round-17"
+  "text": "两个两个地，像诺亚方舟里动物成对上船。",
+  "batch": "repair-P1-038"
  },
  "two can play that game": {
-  "text": "你会我也会。",
-  "batch": "2026-12-20-round-17"
+  "text": "你会这一招，我也会用：既然你这样对我，我就以牙还牙。",
+  "batch": "repair-P1-038"
  },
  "two cents": {
   "text": "个人浅见（my two cents）。",
   "batch": "2026-12-20-round-15"
  },
  "two for the price of one": {
-  "text": "一份钱两样。",
-  "batch": "2026-12-20-round-17"
+  "text": "只付一件的钱就得到两件：买一送一；比喻一举两得。",
+  "batch": "repair-P1-038"
  },
  "two heads are better than one": {
-  "text": "三个臭皮匠顶个诸葛亮。",
-  "batch": "2026-12-20-round-17"
+  "text": "两个脑袋比一个强：三个臭皮匠，顶个诸葛亮。",
+  "batch": "repair-P1-038"
  },
  "two left feet": {
-  "text": "笨手笨脚。",
-  "batch": "2026-12-20-round-17"
+  "text": "口语：长了两只左脚：跳舞、踢球笨手笨脚。",
+  "batch": "repair-P1-038"
  },
  "two of a kind": {
-  "text": "一路人。",
-  "batch": "2026-12-20-round-17"
+  "text": "同一类、一个模子刻出来的两个人，性格作风很像，常带“半斤八两”的贬义。",
+  "batch": "repair-P1-038"
  },
  "two peas in a pod": {
   "text": "-",
@@ -176932,8 +176932,8 @@
   "batch": "2026-12-20-round-17"
  },
  "two steps ahead": {
-  "text": "先人一步。",
-  "batch": "2026-12-20-round-17"
+  "text": "总比对手多想两步：早有预料、先人一步，常形容狡猾或聪明的人。",
+  "batch": "repair-P1-038"
  },
  "two thumbs up": {
   "text": "-",
@@ -177036,8 +177036,8 @@
   "batch": "cleanup-2026-12-20"
  },
  "type up": {
-  "text": "打印成稿。",
-  "batch": "2026-12-20-round-17"
+  "text": "把手写的笔记、草稿用电脑打出来，整理成干净的正式稿件。",
+  "batch": "repair-P1-038"
  },
  "typecast": {
   "text": "定型演同类角色（be typecast as）。",
@@ -177924,8 +177924,8 @@
   "batch": "cleanup-2026-12-20"
  },
  "under one roof": {
-  "text": "同一屋檐下。",
-  "batch": "2026-12-20-round-17"
+  "text": "在同一个屋檐下，住在一起；所有东西集中在一个地方。",
+  "batch": "repair-P1-038"
  },
  "under one's belt": {
   "text": "已取得经验成绩。",
@@ -179860,8 +179860,8 @@
   "batch": "cleanup-2026-12-20"
  },
  "until one is blue in the face": {
-  "text": "说破嘴也没用。",
-  "batch": "2026-12-20-round-17"
+  "text": "说到脸色发青也没用：怎么劝都不听，argue until you're blue in the face。",
+  "batch": "repair-P1-038"
  },
  "until the bitter end": {
   "text": "-",
@@ -180072,8 +180072,8 @@
   "batch": "repair-P1-026"
  },
  "up and": {
-  "text": "突然（up and leave）。",
-  "batch": "2026-12-20-round-17"
+  "text": "口语：没有预兆地突然就去做某事，He upped and left，up 在这里当动词用。",
+  "batch": "repair-P1-038"
  },
  "up and about": {
   "text": "病人康复后能下床走动了；早上已经起床活动。",
@@ -180088,12 +180088,12 @@
   "batch": "repair-P1-026"
  },
  "up and leave": {
-  "text": "说走就走。",
-  "batch": "2026-12-20-round-17"
+  "text": "口语：说走就走，突然收拾东西离开，不打招呼也不解释。",
+  "batch": "repair-P1-038"
  },
  "up and running": {
-  "text": "正常运转。",
-  "batch": "2026-12-20-round-17"
+  "text": "机器、系统、公司已经启动并正常运转起来，比 working 更强调“刚开始运作”。",
+  "batch": "repair-P1-038"
  },
  "up close": {
   "text": "凑得很近，up close and personal 是近距离亲密接触。",
@@ -180192,8 +180192,8 @@
   "batch": "2026-12-20-round-15"
  },
  "up to a point": {
-  "text": "一定程度上。",
-  "batch": "2026-12-20-round-17"
+  "text": "在一定程度上同意，但有保留，比 partly 更口语。",
+  "batch": "repair-P1-038"
  },
  "up to date": {
   "text": "最新的、跟得上时代的；了解最新情况，keep me up to date；工作没有积压。",
@@ -180272,8 +180272,8 @@
   "batch": "cleanup-2026-12-20"
  },
  "up until": {
-  "text": "直到。",
-  "batch": "2026-12-20-round-17"
+  "text": "直到某时为止，比 until 稍加强调。",
+  "batch": "repair-P1-038"
  },
  "up yours": {
   "text": "粗口：去你的，伴随竖中指等侮辱手势。",
@@ -180736,8 +180736,8 @@
   "batch": "2026-12-20-round-02"
  },
  "use it or lose it": {
-  "text": "不用就生疏。",
-  "batch": "2026-12-20-round-17"
+  "text": "技能、肌肉不用就会退化；额度、假期不用就作废。",
+  "batch": "repair-P1-038"
  },
  "use one's head": {
   "text": "-",
@@ -180752,8 +180752,8 @@
   "batch": "repair-P1-026"
  },
  "use-by date": {
-  "text": "保质期（英）。",
-  "batch": "2026-12-20-round-17"
+  "text": "英国食品包装上最迟食用日期，过期后不宜食用，比 best before 更严格。",
+  "batch": "repair-P1-038"
  },
  "used to": {
   "text": "同一个来源 use，却是两个用法：used to do 是“过去常常”，现在不了；be used to doing 是“已经习惯”。",
@@ -181852,8 +181852,8 @@
   "batch": "repair-B-001"
  },
  "very same": {
-  "text": "正是同一个。",
-  "batch": "2026-12-20-round-17"
+  "text": "正是同一个，强调没有别的，the very same day。",
+  "batch": "repair-P1-038"
  },
  "very well": {
   "text": "非常好；正式说法里“好吧”，带勉强；may very well 是很可能。",
@@ -182752,8 +182752,8 @@
   "batch": "2026-12-20-round-02"
  },
  "voice of reason": {
-  "text": "理性的声音。",
-  "batch": "2026-12-20-round-17"
+  "text": "在大家情绪激动时保持理智、说话在理的人。",
+  "batch": "repair-P1-038"
  },
  "voice over": {
   "text": "-",
@@ -183200,8 +183200,8 @@
   "batch": "cleanup-2026-12-20"
  },
  "wait for it": {
-  "text": "听好了（卖关子）。",
-  "batch": "2026-12-20-round-17"
+  "text": "口语：卖关子“听好了”，接着说出出人意料的事。",
+  "batch": "repair-P1-038"
  },
  "wait for the other shoe to drop": {
   "text": "-",
@@ -183224,8 +183224,8 @@
   "batch": "repair-P1-026"
  },
  "wait on someone hand and foot": {
-  "text": "无微不至伺候。",
-  "batch": "2026-12-20-round-17"
+  "text": "从手到脚都伺候到：无微不至地服侍某人，常带纵容的意味。",
+  "batch": "repair-P1-038"
  },
  "wait on table": {
   "text": "-",
@@ -183268,8 +183268,8 @@
   "batch": "repair-P1-026"
  },
  "waiting to happen": {
-  "text": "迟早出事（an accident waiting to happen）。",
-  "batch": "2026-12-20-round-17"
+  "text": "迟早会发生的，an accident waiting to happen 是隐患随时爆发。",
+  "batch": "repair-P1-038"
  },
  "waitress": {
   "text": "waiter 的阴性：餐厅里的女服务员，现多用中性的 server。",
@@ -183336,8 +183336,8 @@
   "batch": "cleanup-2026-12-20"
  },
  "walk all over": {
-  "text": "任意欺负；轻松击败。",
-  "batch": "2026-12-20-round-17"
+  "text": "从别人身上踩过去：随意欺负、不尊重；比赛中轻松击败对手。",
+  "batch": "repair-P1-038"
  },
  "walk and chew gum": {
   "text": "一心二用（多否定，讽）。",
@@ -183352,8 +183352,8 @@
   "batch": "repair-P1-026"
  },
  "walk back": {
-  "text": "收回说法（美）。",
-  "batch": "2026-12-20-round-17"
+  "text": "美国说法：沿原路走回去：收回或淡化之前说过的话，政界常用。",
+  "batch": "repair-P1-038"
  },
  "walk down memory lane": {
   "text": "-",
@@ -183364,16 +183364,16 @@
   "batch": "cleanup-2026-12-20"
  },
  "walk free": {
-  "text": "逃脱惩罚。",
-  "batch": "2026-12-20-round-17"
+  "text": "走出法庭获得自由：被判无罪或逃脱了惩罚。",
+  "batch": "repair-P1-038"
  },
  "walk in on": {
-  "text": "进门撞见。",
-  "batch": "2026-12-20-round-17"
+  "text": "推门进去时正好撞见别人在做私密或尴尬的事，双方都很窘。",
+  "batch": "repair-P1-038"
  },
  "walk in the park": {
-  "text": "轻而易举。",
-  "batch": "2026-12-20-round-17"
+  "text": "像在公园散步一样：轻而易举，多用否定 It's no walk in the park。",
+  "batch": "repair-P1-038"
  },
  "walk into": {
   "text": "撞上；落入圈套；轻松得到工作。",
@@ -183416,8 +183416,8 @@
   "batch": "cleanup-2026-12-20"
  },
  "walk on water": {
-  "text": "无所不能。",
-  "batch": "2026-12-20-round-17"
+  "text": "像耶稣那样在水上行走：被认为无所不能，常用于讽刺对某人的盲目崇拜。",
+  "batch": "repair-P1-038"
  },
  "walk out": {
   "text": "生气地离开会场；工人罢工；walk out on sb 是抛弃家人伴侣。",
@@ -183436,8 +183436,8 @@
   "batch": "cleanup-2026-12-20"
  },
  "walk the line": {
-  "text": "把握分寸；循规蹈矩。",
-  "batch": "2026-12-20-round-17"
+  "text": "在两者之间小心把握分寸；循规蹈矩，因约翰尼·卡什的同名歌而流行。",
+  "batch": "repair-P1-038"
  },
  "walk the plank": {
   "text": "-",
@@ -183448,16 +183448,16 @@
   "batch": "repair-P1-026"
  },
  "walk the talk": {
-  "text": "说到做到。",
-  "batch": "2026-12-20-round-17"
+  "text": "嘴上怎么说，脚下就怎么走：言出必行、说到做到，比 keep one's word 更强调行动。",
+  "batch": "repair-P1-038"
  },
  "walk the tightrope": {
   "text": "-",
   "batch": "cleanup-2026-12-20"
  },
  "walk the walk": {
-  "text": "用行动证明。",
-  "batch": "2026-12-20-round-17"
+  "text": "不只嘴上说，还用行动证明，常接在 talk the talk 后面。",
+  "batch": "repair-P1-038"
  },
  "walk through": {
   "text": "一步一步带人过一遍流程，walk sb through it；演员走台排练。",
@@ -183480,8 +183480,8 @@
   "batch": "cleanup-2026-12-20"
  },
  "walking dead": {
-  "text": "行尸走肉。",
-  "batch": "2026-12-20-round-17"
+  "text": "看着还在走动，心已经死了：行尸走肉；也指丧尸题材里的活死人。",
+  "batch": "repair-P1-038"
  },
  "walking encyclopedia": {
   "text": "-",
@@ -183532,8 +183532,8 @@
   "batch": "cleanup-2026-12-20"
  },
  "wall of sound": {
-  "text": "音墙。",
-  "batch": "2026-12-20-round-17"
+  "text": "多层乐器叠加出的厚重声墙，因制作人菲尔·斯佩克特的录音手法而著名。",
+  "batch": "repair-P1-038"
  },
  "wall off": {
   "text": "用墙把一块地方隔开；比喻把自己与他人隔绝。",
@@ -183664,8 +183664,8 @@
   "batch": "repair-P1-026"
  },
  "want no part of": {
-  "text": "不想沾边。",
-  "batch": "2026-12-20-round-17"
+  "text": "不想在某件事里占任何一份：坚决不参与、不愿沾边，比 refuse 更强调撇清关系。",
+  "batch": "repair-P1-039"
  },
  "want out": {
   "text": "口语：想从一段关系、一桩生意里抽身出来，I want out，比 quit 更带情绪。",
@@ -183696,8 +183696,8 @@
   "batch": "repair-P1-026"
  },
  "war effort": {
-  "text": "战时支援。",
-  "batch": "2026-12-20-round-17"
+  "text": "战争期间后方民众种菜、捐钱、进工厂造武器等支援前线的全民努力。",
+  "batch": "repair-P1-039"
  },
  "war footing": {
   "text": "-",
@@ -183720,8 +183720,8 @@
   "batch": "cleanup-2026-12-20"
  },
  "war of words": {
-  "text": "口水战。",
-  "batch": "2026-12-20-round-17"
+  "text": "没有动刀枪，只用言辞互相攻击的口水战，常指政客、明星之间的公开争吵。",
+  "batch": "repair-P1-039"
  },
  "war on drugs": {
   "text": "-",
@@ -183804,8 +183804,8 @@
   "batch": "2026-12-20-round-02"
  },
  "warm body": {
-  "text": "充数的人。",
-  "batch": "2026-12-20-round-17"
+  "text": "口语：只要是个活人、有体温就行：凑数的人，说明对能力毫无要求。",
+  "batch": "repair-P1-039"
  },
  "warm front": {
   "text": "暖空气推向冷空气的锋面，常带来连绵细雨。",
@@ -183816,8 +183816,8 @@
   "batch": "2026-12-20-round-15"
  },
  "warm over": {
-  "text": "重新加热；炒冷饭（美）。",
-  "batch": "2026-12-20-round-17"
+  "text": "美国说法：把剩饭再热一遍；比喻把旧观点、旧方案换个包装再拿出来，炒冷饭。",
+  "batch": "repair-P1-039"
  },
  "warm the bench": {
   "text": "-",
@@ -183856,8 +183856,8 @@
   "batch": "cleanup-2026-12-20"
  },
  "warning shot": {
-  "text": "鸣枪示警。",
-  "batch": "2026-12-20-round-17"
+  "text": "朝天或朝船头前方开枪示警，a warning shot across the bows：先给个警告，不真打。",
+  "batch": "repair-P1-039"
  },
  "warp": {
   "text": "木板受潮弯曲翘起、唱片受热变形；扭曲人的思想（a warped mind 心理扭曲）；织布的经线；科幻里的时空扭曲（time warp）。",
@@ -184048,16 +184048,16 @@
   "batch": "repair-P1-026"
  },
  "waste no time": {
-  "text": "毫不耽搁。",
-  "batch": "2026-12-20-round-17"
+  "text": "一刻也不耽搁，马上就去做，He wasted no time in calling her，比 hurry 更强调立刻。",
+  "batch": "repair-P1-039"
  },
  "waste not want not": {
   "text": "俭则不匮。",
   "batch": "2026-12-20-round-17"
  },
  "waste of space": {
-  "text": "废物（口）。",
-  "batch": "2026-12-20-round-17"
+  "text": "口语：只会白占地方的人：一无是处的废物，骂人很重。",
+  "batch": "repair-P1-039"
  },
  "waste one's breath": {
   "text": "-",
@@ -184140,12 +184140,12 @@
   "batch": "cleanup-2026-12-20"
  },
  "watch the world go by": {
-  "text": "看人来人往。",
-  "batch": "2026-12-20-round-17"
+  "text": "坐在咖啡馆窗边，悠闲地看着人来人往、时光流过。",
+  "batch": "repair-P1-039"
  },
  "watch this space": {
-  "text": "敬请关注。",
-  "batch": "2026-12-20-round-17"
+  "text": "报刊上说“请留意这块版面”：后续还有消息，敬请关注、等着瞧。",
+  "batch": "repair-P1-039"
  },
  "watchband": {
   "text": "-",
@@ -184220,8 +184220,8 @@
   "batch": "repair-P1-026"
  },
  "water wing": {
-  "text": "臂圈浮袋。",
-  "batch": "2026-12-20-round-17"
+  "text": "小孩学游泳时套在胳膊上的充气臂圈，常用复数 water wings。",
+  "batch": "repair-P1-039"
  },
  "waterbed": {
   "text": "-",
@@ -184388,8 +184388,8 @@
   "batch": "cleanup-2026-12-20"
  },
  "wave down": {
-  "text": "挥手拦车。",
-  "batch": "2026-12-20-round-17"
+  "text": "朝来车挥手示意让它停下，wave down a taxi，比 stop 更有动作画面。",
+  "batch": "repair-P1-039"
  },
  "wave goodbye to": {
   "text": "挥别；只好放弃。",
@@ -184412,8 +184412,8 @@
   "batch": "cleanup-2026-12-20"
  },
  "wave through": {
-  "text": "挥手放行。",
-  "batch": "2026-12-20-round-17"
+  "text": "守卫挥挥手让车辆、人员通过不检查；比喻议案未经审查就轻易批准。",
+  "batch": "repair-P1-039"
  },
  "waveband": {
   "text": "-",
@@ -184472,24 +184472,24 @@
   "batch": "repair-P1-026"
  },
  "way back when": {
-  "text": "想当年。",
-  "batch": "2026-12-20-round-17"
+  "text": "口语：很久很久以前、想当年，具体什么时候不重要，带怀旧口吻。",
+  "batch": "repair-P1-039"
  },
  "way in": {
-  "text": "入口（英）；门路。",
-  "batch": "2026-12-20-round-17"
+  "text": "英国说法：入口，与 way out 相对；比喻了解、进入某个领域的门路。",
+  "batch": "repair-P1-039"
  },
  "way of life": {
   "text": "一个群体的生活方式；习以为常的事，Hard work is a way of life for them。",
   "batch": "repair-P1-026"
  },
  "way of the world": {
-  "text": "世道常情。",
-  "batch": "2026-12-20-round-17"
+  "text": "世道就是这样：不公平但普遍的社会常情，只能接受。",
+  "batch": "repair-P1-039"
  },
  "way off": {
-  "text": "大错特错；还早。",
-  "batch": "2026-12-20-round-17"
+  "text": "口语：猜测、估计差得远、大错特错；时间上还早得很。",
+  "batch": "repair-P1-039"
  },
  "way out": {
   "text": "英国说法：出口；比喻摆脱困境的办法。",
@@ -184500,12 +184500,12 @@
   "batch": "repair-P1-026"
  },
  "way to go": {
-  "text": "干得好（美口）；该走的路。",
-  "batch": "2026-12-20-round-17"
+  "text": "美国口语：干得好，表扬人；be the way to go 是最好的做法、该走的路。",
+  "batch": "repair-P1-039"
  },
  "way too": {
-  "text": "实在太。",
-  "batch": "2026-12-20-round-17"
+  "text": "口语：实在太……，way too expensive，way 在这里加强语气，比 much too 更随意。",
+  "batch": "repair-P1-039"
  },
  "way with words": {
   "text": "-",
@@ -184544,8 +184544,8 @@
   "batch": "repair-B-001"
  },
  "we haven't got all day": {
-  "text": "别磨蹭。",
-  "batch": "2026-12-20-round-17"
+  "text": "口语：我们可没有一整天时间耗着：快点，别磨蹭。",
+  "batch": "repair-P1-039"
  },
  "weak": {
   "text": "“弱的”：身体虚弱、东西不牢固、性格软弱；饮料淡；理由没说服力；某方面差。",
@@ -184944,8 +184944,8 @@
   "batch": "repair-B-003"
  },
  "weight of the world": {
-  "text": "沉重精神负担。",
-  "batch": "2026-12-20-round-17"
+  "text": "像希腊神话中阿特拉斯扛着整个世界：独自承担沉重的精神负担。",
+  "batch": "repair-P1-039"
  },
  "weight off one's mind": {
   "text": "-",
@@ -184976,8 +184976,8 @@
   "batch": "repair-B-019"
  },
  "weird and wonderful": {
-  "text": "稀奇古怪又有趣。",
-  "batch": "2026-12-20-round-17"
+  "text": "稀奇古怪却又让人觉得有趣迷人的，常形容奇特的发明、风俗、生物。",
+  "batch": "repair-P1-039"
  },
  "weird out": {
   "text": "口语：让人觉得怪异、发毛，It weirds me out。",
@@ -185000,12 +185000,12 @@
   "batch": "2026-12-20-round-15"
  },
  "welcome to my world": {
-  "text": "我天天如此（同病相怜）。",
-  "batch": "2026-12-20-round-17"
+  "text": "口语：欢迎来到我的世界：你偶尔碰到的烦恼，我天天都在经历。",
+  "batch": "repair-P1-039"
  },
  "welcome to the club": {
-  "text": "彼此彼此。",
-  "batch": "2026-12-20-round-17"
+  "text": "口语：欢迎加入倒霉俱乐部：你也遇到了？我也一样，同病相怜。",
+  "batch": "repair-P1-039"
  },
  "welcome wagon": {
   "text": "-",
@@ -185308,40 +185308,40 @@
   "batch": "repair-P1-026"
  },
  "what are friends for": {
-  "text": "朋友何必客气。",
-  "batch": "2026-12-20-round-17"
+  "text": "朋友不就是这个用处吗：互相帮忙应该的，何必客气，回应感谢时说。",
+  "batch": "repair-P1-039"
  },
  "what can i say": {
-  "text": "我还能说什么。",
-  "batch": "2026-12-20-round-17"
+  "text": "口语：我还能说什么呢：无话可辩、只能认了，也可带点得意。",
+  "batch": "repair-P1-039"
  },
  "what do you know": {
-  "text": "真没想到。",
-  "batch": "2026-12-20-round-17"
+  "text": "口语：真没想到、你瞧，发现意外的事时说，并不是真的问你知道什么。",
+  "batch": "repair-P1-039"
  },
  "what doesn't kill you makes you stronger": {
   "text": "杀不死你的使你更强。",
   "batch": "2026-12-20-round-17"
  },
  "what else is new": {
-  "text": "老一套了。",
-  "batch": "2026-12-20-round-17"
+  "text": "口语：这有什么新鲜的：老一套了，早就习以为常，带讽刺。",
+  "batch": "repair-P1-039"
  },
  "what for": {
   "text": "为什么、干什么用，比 why 更口语；give sb what for 是狠狠教训一顿。",
   "batch": "repair-P1-026"
  },
  "what gives": {
-  "text": "怎么回事。",
-  "batch": "2026-12-20-round-17"
+  "text": "口语：到底怎么回事？对奇怪的情况或态度表示不解。",
+  "batch": "repair-P1-039"
  },
  "what goes around comes around": {
   "text": "你做的事最终会回到你身上：善有善报，恶有恶报。",
   "batch": "repair-P1-026"
  },
  "what goes up must come down": {
-  "text": "盛极必衰。",
-  "batch": "2026-12-20-round-17"
+  "text": "往上抛的东西终会落下：涨得越高跌得越重，盛极必衰。",
+  "batch": "repair-P1-039"
  },
  "what have you": {
   "text": "口语：诸如此类，放在列举后面，同 and so on。",
@@ -185352,8 +185352,8 @@
   "batch": "repair-P1-026"
  },
  "what in the world": {
-  "text": "究竟什么。",
-  "batch": "2026-12-20-round-17"
+  "text": "口语：到底、究竟是什么，在疑问词后加强语气，同 what on earth。",
+  "batch": "repair-P1-039"
  },
  "what is more": {
   "text": "而且、更重要的是，引出更强的论点，比 moreover 更口语。",
@@ -185368,44 +185368,44 @@
   "batch": "2026-12-20-round-17"
  },
  "what now": {
-  "text": "接下来怎么办；又怎么了。",
-  "batch": "2026-12-20-round-17"
+  "text": "接下来怎么办；不耐烦地问“又怎么了”，语气全看场合。",
+  "batch": "repair-P1-039"
  },
  "what of": {
   "text": "那……呢，文学性的追问，What of the future?",
   "batch": "repair-P1-026"
  },
  "what of it": {
-  "text": "那又怎样。",
-  "batch": "2026-12-20-round-17"
+  "text": "口语：那又怎么样？带挑衅，表示自己不在乎对方的指责。",
+  "batch": "repair-P1-039"
  },
  "what on earth": {
   "text": "-",
   "batch": "cleanup-2026-12-20"
  },
  "what someone says goes": {
-  "text": "某人说了算。",
-  "batch": "2026-12-20-round-17"
+  "text": "口语：某人说什么就是什么：他说了算，没人能反对。",
+  "batch": "repair-P1-039"
  },
  "what the doctor ordered": {
-  "text": "正是所需。",
-  "batch": "2026-12-20-round-17"
+  "text": "正是医生开的药方：恰好是此刻最需要的东西，just what the doctor ordered。",
+  "batch": "repair-P1-039"
  },
  "what the eye doesn't see": {
   "text": "-",
   "batch": "cleanup-2026-12-20"
  },
  "what the fuck": {
-  "text": "搞什么鬼（粗俗）。",
-  "batch": "2026-12-20-round-17"
+  "text": "粗口：搞什么鬼，表示极度惊讶或愤怒，网上缩写 WTF。",
+  "batch": "repair-P1-039"
  },
  "what the heck": {
   "text": "-",
   "batch": "cleanup-2026-12-20"
  },
  "what the hell": {
-  "text": "搞什么鬼；管他呢。",
-  "batch": "2026-12-20-round-17"
+  "text": "口语：到底怎么回事；无所谓地说“管他呢，干了”。",
+  "batch": "repair-P1-039"
  },
  "what with": {
   "text": "口语：由于种种原因，列举几个理由，What with work and the kids, I'm exhausted。",
@@ -185416,20 +185416,20 @@
   "batch": "2026-12-20-round-17"
  },
  "what you see is what you get": {
-  "text": "表里如一。",
-  "batch": "2026-12-20-round-17"
+  "text": "所见即所得：没有隐藏的东西，人表里如一；电脑排版界缩写 WYSIWYG。",
+  "batch": "repair-P1-039"
  },
  "what's cooking": {
   "text": "-",
   "batch": "cleanup-2026-12-20"
  },
  "what's done is done": {
-  "text": "事已至此。",
-  "batch": "2026-12-20-round-17"
+  "text": "已经做了的事改不了，后悔也没用，出自《麦克白》。",
+  "batch": "repair-P1-039"
  },
  "what's eating you": {
-  "text": "你烦什么。",
-  "batch": "2026-12-20-round-17"
+  "text": "口语：什么东西在啃你的心：你在烦什么，比 what's wrong 更关切。",
+  "batch": "repair-P1-039"
  },
  "what's going on": {
   "text": "出什么事了、怎么回事，也可是打招呼“最近怎么样”。",
@@ -185440,52 +185440,52 @@
   "batch": "cleanup-2026-12-20"
  },
  "what's in a name": {
-  "text": "名字算什么。",
-  "batch": "2026-12-20-round-17"
+  "text": "名字算什么，出自《罗密欧与朱丽叶》，换个名字玫瑰依旧芬芳。",
+  "batch": "repair-P1-039"
  },
  "what's in it for me": {
-  "text": "对我有啥好处。",
-  "batch": "2026-12-20-round-17"
+  "text": "口语：对我有什么好处？直白地问回报，带功利色彩。",
+  "batch": "repair-P1-039"
  },
  "what's it to you": {
-  "text": "关你什么事。",
-  "batch": "2026-12-20-round-17"
+  "text": "口语：关你什么事？不客气地拒绝别人打听。",
+  "batch": "repair-P1-039"
  },
  "what's new": {
-  "text": "近来怎样。",
-  "batch": "2026-12-20-round-17"
+  "text": "打招呼：最近怎么样，有什么新鲜事，回答常是 Not much。",
+  "batch": "repair-P1-039"
  },
  "what's not to like": {
-  "text": "有什么不好。",
-  "batch": "2026-12-20-round-17"
+  "text": "口语：有什么可不喜欢的？意思是当然好，全是优点。",
+  "batch": "repair-P1-039"
  },
  "what's on your mind": {
-  "text": "有什么心事。",
-  "batch": "2026-12-20-round-17"
+  "text": "你在想什么、有什么心事，鼓励对方说出来。",
+  "batch": "repair-P1-039"
  },
  "what's the big idea": {
-  "text": "你想干什么。",
-  "batch": "2026-12-20-round-17"
+  "text": "口语：你这是什么意思、想干什么，带不满和质问。",
+  "batch": "repair-P1-039"
  },
  "what's the catch": {
   "text": "-",
   "batch": "cleanup-2026-12-20"
  },
  "what's the damage": {
-  "text": "一共多少钱（谐）。",
-  "batch": "2026-12-20-round-17"
+  "text": "口语：损失有多大：幽默地问账单一共多少钱。",
+  "batch": "repair-P1-039"
  },
  "what's the deal": {
-  "text": "怎么回事。",
-  "batch": "2026-12-20-round-17"
+  "text": "口语：这到底是怎么回事？要求对方解释反常的情况或态度。",
+  "batch": "repair-P1-039"
  },
  "what's the matter": {
   "text": "怎么了、出什么事了，关心对方或问哪里不对。",
   "batch": "repair-P1-026"
  },
  "what's the use": {
-  "text": "有什么用。",
-  "batch": "2026-12-20-round-17"
+  "text": "做了又有什么用呢？带泄气，觉得再努力也是白费。",
+  "batch": "repair-P1-039"
  },
  "what's up": {
   "text": "口语：出什么事了；美国朋友间打招呼“嗨，最近怎样”，回答常是 Not much。",
@@ -185496,8 +185496,8 @@
   "batch": "repair-P1-027"
  },
  "what's with": {
-  "text": "…怎么了。",
-  "batch": "2026-12-20-round-17"
+  "text": "口语：……是怎么回事？What's with the long face? 问人为什么不高兴。",
+  "batch": "repair-P1-039"
  },
  "what's your poison": {
   "text": "-",
@@ -185516,20 +185516,20 @@
   "batch": "cleanup-2026-12-20"
  },
  "whatever it takes": {
-  "text": "不惜一切。",
-  "batch": "2026-12-20-round-17"
+  "text": "不管要付出多少代价、用什么方法都要做到，表示坚定的决心。",
+  "batch": "repair-P1-039"
  },
  "whatever possessed someone": {
   "text": "-",
   "batch": "cleanup-2026-12-20"
  },
  "whatever you do": {
-  "text": "千万别…。",
-  "batch": "2026-12-20-round-17"
+  "text": "无论如何，后面接千万别做的事，Whatever you do, don't tell Mum。",
+  "batch": "repair-P1-039"
  },
  "whatever you say": {
-  "text": "随你吧（无奈）。",
-  "batch": "2026-12-20-round-17"
+  "text": "你说怎样就怎样吧，表面顺从，常带无奈或不服。",
+  "batch": "repair-P1-039"
  },
  "whatnot": {
   "text": "-",
@@ -185636,8 +185636,8 @@
   "batch": "cleanup-2026-12-20"
  },
  "when it comes to": {
-  "text": "说到。",
-  "batch": "2026-12-20-round-17"
+  "text": "一说到某方面、就某事而言，When it comes to cooking, he's hopeless。",
+  "batch": "repair-P1-039"
  },
  "when it rains it pours": {
   "text": "-",
@@ -185700,8 +185700,8 @@
   "batch": "repair-B-001"
  },
  "where do i sign up": {
-  "text": "算我一个（谐）。",
-  "batch": "2026-12-20-round-17"
+  "text": "口语：在哪儿报名：幽默地表示“算我一个”，对好事很感兴趣。",
+  "batch": "repair-P1-039"
  },
  "where it counts": {
   "text": "在关键处。",
@@ -185712,8 +185712,8 @@
   "batch": "repair-P1-027"
  },
  "where someone is coming from": {
-  "text": "想法由来。",
-  "batch": "2026-12-20-round-17"
+  "text": "口语：某人的出发点、想法从何而来，I see where you're coming from。",
+  "batch": "repair-P1-039"
  },
  "where the rubber meets the road": {
   "text": "见真章之处。",
@@ -185728,8 +185728,8 @@
   "batch": "cleanup-2026-12-20"
  },
  "where there is a will there is a way": {
-  "text": "有志者事竟成。",
-  "batch": "2026-12-20-round-17"
+  "text": "只要有决心，总能找到办法：有志者事竟成。",
+  "batch": "repair-P1-039"
  },
  "where there's a will there's a way": {
   "text": "-",
@@ -185816,12 +185816,12 @@
   "batch": "2026-12-20-round-02"
  },
  "which is to say": {
-  "text": "也就是说。",
-  "batch": "2026-12-20-round-17"
+  "text": "也就是说，用来把前面的话说得更明白或更直白。",
+  "batch": "repair-P1-039"
  },
  "which is which": {
-  "text": "哪个是哪个。",
-  "batch": "2026-12-20-round-17"
+  "text": "分不清哪个是哪个，比如双胞胎，tell which is which。",
+  "batch": "repair-P1-039"
  },
  "whichever": {
   "text": "which + ever：选哪个都行、无论哪一个（Take whichever you like 随便挑），常用于给对方自由选择。",
@@ -186140,8 +186140,8 @@
   "batch": "cleanup-2026-12-20"
  },
  "white van man": {
-  "text": "粗鲁货车司机（英口）。",
-  "batch": "2026-12-20-round-17"
+  "text": "英国口语：开白色小货车、横冲直撞的粗鲁男司机，代表一种刻板印象。",
+  "batch": "repair-P1-039"
  },
  "white water": {
   "text": "河流湍急、浪花翻白的急流，white-water rafting 是激流漂流。",
@@ -186256,28 +186256,28 @@
   "batch": "cleanup-2026-12-20"
  },
  "who died and made you boss": {
-  "text": "谁让你发号施令。",
-  "batch": "2026-12-20-round-17"
+  "text": "口语：谁死了让你当老大了？讽刺对方凭什么发号施令。",
+  "batch": "repair-P1-039"
  },
  "who do you think you are": {
-  "text": "你以为你是谁。",
-  "batch": "2026-12-20-round-17"
+  "text": "你以为你是谁？斥责对方自大、摆架子或越过了本分。",
+  "batch": "repair-P1-039"
  },
  "who knew": {
-  "text": "谁能想到。",
-  "batch": "2026-12-20-round-17"
+  "text": "口语：谁能想到呢，对意外的发现表示惊喜，Who knew he could sing?",
+  "batch": "repair-P1-039"
  },
  "who knows": {
-  "text": "说不定。",
-  "batch": "2026-12-20-round-17"
+  "text": "谁知道呢、说不定，表示未来难以预料，也可带点期待。",
+  "batch": "repair-P1-039"
  },
  "who would have thought it": {
-  "text": "真没想到。",
-  "batch": "2026-12-20-round-17"
+  "text": "谁能事先料到会是这样：结果出人意料，可以是惊喜也可以是讽刺。",
+  "batch": "repair-P1-039"
  },
  "who's who": {
-  "text": "名人录；谁是谁。",
-  "batch": "2026-12-20-round-17"
+  "text": "英国名人录 Who's Who；名流精英，a who's who of Hollywood；也指弄清谁是谁。",
+  "batch": "repair-P1-039"
  },
  "whoa": {
   "text": "让马停下来的吆喝声：口语里表示惊讶“哇”（Whoa, that's huge! 哇，好大）；让人慢点、等一下（Whoa, slow down）。",
@@ -186424,8 +186424,8 @@
   "batch": "repair-P1-027"
  },
  "why on earth": {
-  "text": "究竟为什么。",
-  "batch": "2026-12-20-round-17"
+  "text": "究竟为什么，on earth 加强疑问语气，带惊讶或不满。",
+  "batch": "repair-P1-039"
  },
  "why the long face": {
   "text": "-",
@@ -186600,8 +186600,8 @@
   "batch": "repair-P1-027"
  },
  "wild child": {
-  "text": "放荡不羁的年轻人。",
-  "batch": "2026-12-20-round-17"
+  "text": "放荡不羁、爱玩爱闹、让父母头疼的年轻人。",
+  "batch": "repair-P1-039"
  },
  "wild goose chase": {
   "text": "徒劳追寻。",
@@ -186692,8 +186692,8 @@
   "batch": "repair-P1-027"
  },
  "will do": {
-  "text": "好的会办。",
-  "batch": "2026-12-20-round-17"
+  "text": "口语：好的，会办的，比 I will do it 更干脆。",
+  "batch": "repair-P1-039"
  },
  "will of iron": {
   "text": "钢铁意志。",
@@ -186784,8 +186784,8 @@
   "batch": "repair-P1-027"
  },
  "win big": {
-  "text": "大获全胜。",
-  "batch": "2026-12-20-round-17"
+  "text": "口语：赢得漂亮、大获全胜；在赌场或投资中赢一大笔钱。",
+  "batch": "repair-P1-039"
  },
  "win by a landslide": {
   "text": "压倒性获胜。",
@@ -186800,8 +186800,8 @@
   "batch": "cleanup-2026-12-20"
  },
  "win or lose": {
-  "text": "无论输赢。",
-  "batch": "2026-12-20-round-17"
+  "text": "不管输赢，都要做某事，Win or lose, we're proud of you。",
+  "batch": "repair-P1-039"
  },
  "win out": {
   "text": "经过一番较量最终胜出，Common sense won out，比 win 更强调过程。",
@@ -186852,8 +186852,8 @@
   "batch": "2026-12-20-round-02"
  },
  "wind back": {
-  "text": "倒回（英）。",
-  "batch": "2026-12-20-round-17"
+  "text": "英国说法：把磁带、录像往回倒；把时钟拨回去；比喻回到从前。",
+  "batch": "repair-P1-039"
  },
  "wind down": {
   "text": "发条慢慢松下来：放松休息；逐步收尾、缩减；英国指摇下车窗。",
@@ -186920,8 +186920,8 @@
   "batch": "cleanup-2026-12-20"
  },
  "window of opportunity": {
-  "text": "时机窗口。",
-  "batch": "2026-12-20-round-17"
+  "text": "像窗户只开一会儿：短暂的有利时机，错过就没有了。",
+  "batch": "repair-P1-039"
  },
  "window shopping": {
   "text": "-",
@@ -187280,8 +187280,8 @@
   "batch": "2026-12-20-round-15"
  },
  "wish someone well": {
-  "text": "祝人顺利。",
-  "batch": "2026-12-20-round-17"
+  "text": "祝某人好运顺利，常在分手、离职时说，表示没有怨恨。",
+  "batch": "repair-P1-039"
  },
  "wishbone": {
   "text": "-",
@@ -187440,8 +187440,8 @@
   "batch": "cleanup-2026-12-20"
  },
  "with any luck": {
-  "text": "但愿。",
-  "batch": "2026-12-20-round-17"
+  "text": "只要运气还过得去，事情就会如愿：但愿如此，With any luck we'll make it，比 hopefully 更口语。",
+  "batch": "repair-P1-039"
  },
  "with bad grace": {
   "text": "-",
@@ -188008,12 +188008,12 @@
   "batch": "repair-B-001"
  },
  "woman of few words": {
-  "text": "话不多的女人。",
-  "batch": "2026-12-20-round-17"
+  "text": "说话简短、不爱闲聊的女人，常暗示一开口就很有分量。",
+  "batch": "repair-P1-039"
  },
  "woman of the night": {
-  "text": "妓女（委婉，旧）。",
-  "batch": "2026-12-20-round-17"
+  "text": "旧式委婉说法：夜里出来工作的女人，妓女。",
+  "batch": "repair-P1-039"
  },
  "womanhood": {
   "text": "女孩长大成人后的女性身份（步入成年）；也指女性特质；集合起来泛指所有女性。",
@@ -188040,8 +188040,8 @@
   "batch": "cleanup-2026-12-20"
  },
  "women and children first": {
-  "text": "妇孺优先。",
-  "batch": "2026-12-20-round-17"
+  "text": "海难时让妇女儿童先上救生艇的传统，因泰坦尼克号而广为人知。",
+  "batch": "repair-P1-039"
  },
  "women's lib": {
   "text": "-",
@@ -188256,12 +188256,12 @@
   "batch": "repair-P1-027"
  },
  "word gets around": {
-  "text": "消息传开。",
-  "batch": "2026-12-20-round-17"
+  "text": "消息像长了腿一样一传十、十传百，很快人人都知道了，常指八卦或口碑。",
+  "batch": "repair-P1-039"
  },
  "word has it": {
-  "text": "据说。",
-  "batch": "2026-12-20-round-17"
+  "text": "据说、听说，word has it that…，不说出消息来源。",
+  "batch": "repair-P1-039"
  },
  "word of advice": {
   "text": "-",
@@ -188276,16 +188276,16 @@
   "batch": "repair-P1-027"
  },
  "word on the street": {
-  "text": "坊间传闻。",
-  "batch": "2026-12-20-round-17"
+  "text": "口语：街头巷尾流传的话：坊间传闻、小道消息，未经证实。",
+  "batch": "repair-P1-039"
  },
  "word order": {
   "text": "句子里词语排列的先后顺序，英语主谓宾顺序比中文更固定。",
   "batch": "repair-P1-027"
  },
  "word problem": {
-  "text": "应用题。",
-  "batch": "2026-12-20-round-17"
+  "text": "数学里用一段文字描述生活情境、要自己列式计算的应用题。",
+  "batch": "repair-P1-039"
  },
  "word salad": {
   "text": "-",
@@ -188336,8 +188336,8 @@
   "batch": "cleanup-2026-12-20"
  },
  "work around": {
-  "text": "绕开问题。",
-  "batch": "2026-12-20-round-17"
+  "text": "遇到障碍不正面硬碰，绕过去想办法，workaround 是变通方案。",
+  "batch": "repair-P1-039"
  },
  "work at": {
   "text": "在某件事上持续下功夫、努力做好，work at your relationship。",
@@ -188364,20 +188364,20 @@
   "batch": "cleanup-2026-12-20"
  },
  "work into the ground": {
-  "text": "累垮。",
-  "batch": "2026-12-20-round-17"
+  "text": "口语：把人干活干到趴在地上：把自己或别人累垮。",
+  "batch": "repair-P1-039"
  },
  "work like a charm": {
   "text": "-",
   "batch": "cleanup-2026-12-20"
  },
  "work like a dog": {
-  "text": "拼命干活。",
-  "batch": "2026-12-20-round-17"
+  "text": "口语：像拉车的狗一样不停干活：极其辛苦，比 work hard 更夸张。",
+  "batch": "repair-P1-039"
  },
  "work like a dream": {
-  "text": "效果极佳。",
-  "batch": "2026-12-20-round-17"
+  "text": "口语：像梦一样顺利：运行极好、效果出奇地好。",
+  "batch": "repair-P1-039"
  },
  "work like magic": {
   "text": "-",
@@ -188456,16 +188456,16 @@
   "batch": "cleanup-2026-12-20"
  },
  "work the crowd": {
-  "text": "调动观众。",
-  "batch": "2026-12-20-round-17"
+  "text": "演讲者、艺人调动台下观众情绪，与人群热烈互动。",
+  "batch": "repair-P1-039"
  },
  "work the room": {
-  "text": "四处交际。",
-  "batch": "2026-12-20-round-17"
+  "text": "在聚会上一桌桌一个个地走过去打招呼、拉关系。",
+  "batch": "repair-P1-039"
  },
  "work the system": {
-  "text": "钻制度空子。",
-  "batch": "2026-12-20-round-17"
+  "text": "熟悉制度后利用漏洞为自己谋利，同 game the system。",
+  "batch": "repair-P1-039"
  },
  "work through": {
   "text": "通过思考、交谈逐步解决问题或消化情绪；一项项处理完。",
@@ -188568,16 +188568,16 @@
   "batch": "repair-P1-027"
  },
  "working definition": {
-  "text": "暂用定义。",
-  "batch": "2026-12-20-round-17"
+  "text": "暂时用着、以后可以修改的定义，方便讨论。",
+  "batch": "repair-P1-039"
  },
  "working girl": {
   "text": "职业女性，八十年代同名电影即此义；委婉说法里也指妓女，用时要看语境。",
   "batch": "repair-P1-027"
  },
  "working knowledge": {
-  "text": "够用的知识。",
-  "batch": "2026-12-20-round-17"
+  "text": "够实际使用的知识，a working knowledge of French 是法语够用。",
+  "batch": "repair-P1-039"
  },
  "working majority": {
   "text": "议会中多到足以顺利通过法案、维持执政的多数席位。",
@@ -188592,8 +188592,8 @@
   "batch": "repair-P1-027"
  },
  "working poor": {
-  "text": "穷忙族。",
-  "batch": "2026-12-20-round-17"
+  "text": "有全职或兼职工作，收入却仍低于贫困线的人：穷忙族。",
+  "batch": "repair-P1-039"
  },
  "working stiff": {
   "text": "-",
@@ -188692,8 +188692,8 @@
   "batch": "repair-P1-027"
  },
  "world of difference": {
-  "text": "天壤之别。",
-  "batch": "2026-12-20-round-17"
+  "text": "差别大得像隔着一个世界：天壤之别，make a world of difference 是大有改善。",
+  "batch": "repair-P1-039"
  },
  "world view": {
   "text": "一个人对世界和人生的整体看法，同 worldview，比 outlook 更根本。",
@@ -188760,8 +188760,8 @@
   "batch": "repair-P1-027"
  },
  "worried well": {
-  "text": "健康却总担心生病的人。",
-  "batch": "2026-12-20-round-17"
+  "text": "身体健康却总担心自己生病、频繁看医生的人。",
+  "batch": "repair-P1-039"
  },
  "worrier": {
   "text": "爱担心的人。",
@@ -188780,8 +188780,8 @@
   "batch": "cleanup-2026-12-20"
  },
  "worry someone sick": {
-  "text": "担心得要命。",
-  "batch": "2026-12-20-round-17"
+  "text": "担心得都快生病了，常是父母对晚归孩子说 I've been worried sick!，比 worry 程度重得多。",
+  "batch": "repair-P1-039"
  },
  "worry wart": {
   "text": "-",
@@ -188792,8 +188792,8 @@
   "batch": "cleanup-2026-12-20"
  },
  "worse for wear": {
-  "text": "破旧疲惫；喝醉（英）。",
-  "batch": "2026-12-20-round-17"
+  "text": "东西用旧、破损；人疲惫不堪；英国口语里也指喝醉了。",
+  "batch": "repair-P1-039"
  },
  "worse off": {
   "text": "和以前或和别人比，处境更糟、手头更紧，be worse off than before，与 better off 相对。",
@@ -188824,8 +188824,8 @@
   "batch": "2026-12-20-round-17"
  },
  "worst comes to worst": {
-  "text": "万不得已时。",
-  "batch": "2026-12-20-round-17"
+  "text": "事情真坏到最坏那一步时的退路：万不得已，后面常接备选方案。",
+  "batch": "repair-P1-039"
  },
  "worst of all worlds": {
   "text": "最糟局面。",
@@ -188852,8 +188852,8 @@
   "batch": "cleanup-2026-12-20"
  },
  "worth it": {
-  "text": "值得。",
-  "batch": "2026-12-20-round-17"
+  "text": "值得的，付出的代价换来的东西是划算的，It was worth it。",
+  "batch": "repair-P1-039"
  },
  "worth one's salt": {
   "text": "-",
@@ -188896,8 +188896,8 @@
   "batch": "cleanup-2026-12-20"
  },
  "would it kill someone": {
-  "text": "做一下又不会死。",
-  "batch": "2026-12-20-round-17"
+  "text": "口语：做一下又不会要你的命，抱怨对方连小事都不肯做。",
+  "batch": "repair-P1-039"
  },
  "would just as soon": {
   "text": "-",
@@ -188924,8 +188924,8 @@
   "batch": "cleanup-2026-12-20"
  },
  "would you believe it": {
-  "text": "真没想到。",
-  "batch": "2026-12-20-round-17"
+  "text": "口语：你能相信吗？对意外的事表示惊讶或气愤。",
+  "batch": "repair-P1-039"
  },
  "would-be": {
   "text": "想当却还没当成的（想当演员的年轻人、未遂的劫匪）。",
@@ -188936,8 +188936,8 @@
   "batch": "cleanup-2026-12-20"
  },
  "wouldn't be seen dead": {
-  "text": "死也不愿（英）。",
-  "batch": "2026-12-20-round-17"
+  "text": "口语：死了也不愿被人看到：死也不愿穿、去或做某事。",
+  "batch": "repair-P1-039"
  },
  "wouldn't dream of": {
   "text": "-",
@@ -188960,8 +188960,8 @@
   "batch": "2026-12-20-round-17"
  },
  "wouldn't say no": {
-  "text": "求之不得。",
-  "batch": "2026-12-20-round-17"
+  "text": "口语：我不会拒绝的：委婉地表示乐意接受，I wouldn't say no to a cup of tea。",
+  "batch": "repair-P1-039"
  },
  "wouldn't touch with a bargepole": {
   "text": "绝不沾边（英口）。",
@@ -188980,8 +188980,8 @@
   "batch": "cleanup-2026-12-20"
  },
  "wouldn't you know it": {
-  "text": "偏偏这么巧。",
-  "batch": "2026-12-20-round-17"
+  "text": "口语：偏偏这么巧，你说气不气人，常指倒霉的巧合。",
+  "batch": "repair-P1-039"
  },
  "wound up": {
   "text": "口语：像上紧的发条：紧张焦躁、情绪绷紧。",
@@ -189200,8 +189200,8 @@
   "batch": "2026-12-20-round-15"
  },
  "write itself": {
-  "text": "写起来毫不费力。",
-  "batch": "2026-12-20-round-17"
+  "text": "文章、故事好像自己写出来一样：素材太好，写起来毫不费力。",
+  "batch": "repair-P1-039"
  },
  "write off": {
   "text": "注销坏账；认定没戏而放弃；车撞报废（英）。",
@@ -189220,8 +189220,8 @@
   "batch": "repair-P1-027"
  },
  "write the book": {
-  "text": "是…权威（write the book on）。",
-  "batch": "2026-12-20-round-17"
+  "text": "把某领域的书都写了：是这方面的权威，he wrote the book on marketing。",
+  "batch": "repair-P1-039"
  },
  "write up": {
   "text": "把笔记、调查结果整理成正式文章或报告；美国指给违规员工记过、给司机开罚单。",
@@ -189252,20 +189252,20 @@
   "batch": "repair-D-025"
  },
  "writing on the wall": {
-  "text": "不祥之兆。",
-  "batch": "2026-12-20-round-17"
+  "text": "源自《但以理书》巴比伦王宴会上墙上出现的神秘文字：不祥之兆，大势已去。",
+  "batch": "repair-P1-039"
  },
  "written all over it": {
-  "text": "明显带有…痕迹。",
-  "batch": "2026-12-20-round-17"
+  "text": "某种特征写满了全身：明显带有某人某物的痕迹。",
+  "batch": "repair-P1-039"
  },
  "written in stone": {
-  "text": "板上钉钉。",
-  "batch": "2026-12-20-round-17"
+  "text": "像刻在石头上：一成不变、板上钉钉，多用否定 nothing is written in stone。",
+  "batch": "repair-P1-039"
  },
  "written in the stars": {
-  "text": "命中注定。",
-  "batch": "2026-12-20-round-17"
+  "text": "早就写在星辰之间：命中注定，常形容爱情或缘分，比 fate 更浪漫。",
+  "batch": "repair-P1-039"
  },
  "wrong": {
   "text": "核心是“偏离正确”：错的；机器偏离正常是出毛病（What's wrong?）；行为偏离道德是不道德；动词 wrong 是冤枉、亏待某人。",
@@ -189276,12 +189276,12 @@
   "batch": "repair-P1-027"
  },
  "wrong crowd": {
-  "text": "坏圈子。",
-  "batch": "2026-12-20-round-17"
+  "text": "会把人带坏的一群人，fall in with the wrong crowd 是交上坏朋友。",
+  "batch": "repair-P1-039"
  },
  "wrong end of the stick": {
-  "text": "完全误解（英口）。",
-  "batch": "2026-12-20-round-17"
+  "text": "英国口语：抓错了棍子的那一头：完全误解了意思。",
+  "batch": "repair-P1-039"
  },
  "wrong side": {
   "text": "布料的反面；站在不利或错误的一方，on the wrong side of the law 是违法。",
@@ -189512,20 +189512,20 @@
   "batch": "cleanup-2026-12-20"
  },
  "year of our lord": {
-  "text": "公元（正式）。",
-  "batch": "2026-12-20-round-17"
+  "text": "正式用语：主的年份，即公元，拉丁语 Anno Domini 缩写 AD。",
+  "batch": "repair-P1-039"
  },
  "year on year": {
   "text": "-",
   "batch": "cleanup-2026-12-20"
  },
  "year out": {
-  "text": "间隔年（英）。",
-  "batch": "2026-12-20-round-17"
+  "text": "英国说法：上大学前或期间休学一年去旅行、工作，同 gap year。",
+  "batch": "repair-P1-039"
  },
  "year to date": {
-  "text": "年初至今。",
-  "batch": "2026-12-20-round-17"
+  "text": "从今年年初到今天为止，财报里缩写 YTD。",
+  "batch": "repair-P1-039"
  },
  "year-round": {
   "text": "一年到头都有的、常年的（四季开放的景区）。",
@@ -189564,8 +189564,8 @@
   "batch": "2026-12-20-round-17"
  },
  "years young": {
-  "text": "（谐）…岁“年轻”。",
-  "batch": "2026-12-20-round-17"
+  "text": "幽默说法：用 young 代替 old，说老人心态年轻，ninety years young。",
+  "batch": "repair-P1-039"
  },
  "yeast": {
   "text": "让面团发起来、啤酒和米酒冒泡发酵的一种单细胞真菌。",
@@ -189648,12 +189648,12 @@
   "batch": "repair-B-001"
  },
  "yes and no": {
-  "text": "很难说。",
-  "batch": "2026-12-20-round-17"
+  "text": "是也不是，很难简单回答，接下来通常要解释。",
+  "batch": "repair-P1-039"
  },
  "yes man": {
-  "text": "应声虫。",
-  "batch": "2026-12-20-round-17"
+  "text": "只会说“是”的人：对上司唯唯诺诺、毫无主见的应声虫。",
+  "batch": "repair-P1-039"
  },
  "yesterday": {
   "text": "昨天；也指已经过去的旧日（yesterday's news 过时的消息）；不加介词（I saw him yesterday）。",
@@ -189796,12 +189796,12 @@
   "batch": "cleanup-2026-12-20"
  },
  "you and whose army": {
-  "text": "就凭你？",
-  "batch": "2026-12-20-round-17"
+  "text": "口语：就凭你？你和谁的军队？嘲笑对方的威胁不自量力。",
+  "batch": "repair-P1-039"
  },
  "you are what you eat": {
-  "text": "人如其食。",
-  "batch": "2026-12-20-round-17"
+  "text": "吃进去的东西变成了你自己：饮食决定身体健康，常劝人吃得健康。",
+  "batch": "repair-P1-039"
  },
  "you asked for it": {
   "text": "-",
@@ -189828,20 +189828,20 @@
   "batch": "cleanup-2026-12-20"
  },
  "you can say that again": {
-  "text": "说得太对了。",
-  "batch": "2026-12-20-round-17"
+  "text": "口语：你可以再说一遍：说得太对了，完全同意。",
+  "batch": "repair-P1-039"
  },
  "you can't fight city hall": {
-  "text": "胳膊拧不过大腿（美）。",
-  "batch": "2026-12-20-round-17"
+  "text": "美国说法：斗不过市政厅：个人拧不过官僚体制，胳膊拧不过大腿。",
+  "batch": "repair-P1-039"
  },
  "you can't get blood from a stone": {
   "text": "-",
   "batch": "cleanup-2026-12-20"
  },
  "you can't go home again": {
-  "text": "往昔不可重回。",
-  "batch": "2026-12-20-round-17"
+  "text": "回不去从前了，源自托马斯·沃尔夫的同名小说：往昔不可重回。",
+  "batch": "repair-P1-039"
  },
  "you can't have it both ways": {
   "text": "-",
@@ -189852,12 +189852,12 @@
   "batch": "2026-12-20-round-17"
  },
  "you can't judge a book by its cover": {
-  "text": "不能以貌取人。",
-  "batch": "2026-12-20-round-17"
+  "text": "不能只看封面判断一本书好坏：不能以貌取人。",
+  "batch": "repair-P1-039"
  },
  "you can't keep a good man down": {
-  "text": "能人终会出头。",
-  "batch": "2026-12-20-round-17"
+  "text": "真正有本事的人压不住，跌倒了也终会东山再起。",
+  "batch": "repair-P1-039"
  },
  "you can't make a silk purse out of a sow's ear": {
   "text": "-",
@@ -189868,24 +189868,24 @@
   "batch": "2026-12-20-round-17"
  },
  "you can't make this stuff up": {
-  "text": "离奇得编不出来。",
-  "batch": "2026-12-20-round-17"
+  "text": "口语：这种事编都编不出来，现实比小说还离奇。",
+  "batch": "repair-P1-039"
  },
  "you can't please everyone": {
   "text": "-",
   "batch": "cleanup-2026-12-20"
  },
  "you can't take it with you": {
-  "text": "钱财死不带去。",
-  "batch": "2026-12-20-round-17"
+  "text": "钱财生不带来、死不带去，劝人别太吝啬，及时享受。",
+  "batch": "repair-P1-039"
  },
  "you can't teach an old dog new tricks": {
   "text": "-",
   "batch": "cleanup-2026-12-20"
  },
  "you can't win them all": {
-  "text": "不可能事事如意。",
-  "batch": "2026-12-20-round-17"
+  "text": "口语：没人能每次都赢，输一次很正常，用来安慰失败的人。",
+  "batch": "repair-P1-039"
  },
  "you catch more flies with honey": {
   "text": "-",
@@ -189904,44 +189904,44 @@
   "batch": "cleanup-2026-12-20"
  },
  "you do you": {
-  "text": "做自己就好。",
-  "batch": "2026-12-20-round-17"
+  "text": "口语：你就做你自己吧，别管别人怎么看；也可带点“随你便”。",
+  "batch": "repair-P1-039"
  },
  "you don't know the half of it": {
   "text": "实情更甚。",
   "batch": "2026-12-20-round-17"
  },
  "you don't say": {
-  "text": "真的吗；这还用说（讽）。",
-  "batch": "2026-12-20-round-17"
+  "text": "口语：真的吗；常讽刺地说“这还用你说”。",
+  "batch": "repair-P1-039"
  },
  "you get what you pay for": {
-  "text": "一分钱一分货。",
-  "batch": "2026-12-20-round-17"
+  "text": "付多少钱得多少货：一分钱一分货，便宜没好货。",
+  "batch": "repair-P1-039"
  },
  "you got it": {
-  "text": "没问题；答对了。",
-  "batch": "2026-12-20-round-17"
+  "text": "口语：没问题，马上办；也表示“答对了”。",
+  "batch": "repair-P1-039"
  },
  "you got this": {
-  "text": "你能行。",
-  "batch": "2026-12-20-round-17"
+  "text": "口语：这事你拿得下：在别人考试、比赛前打气，你能行的，比 good luck 更有信心。",
+  "batch": "repair-P1-039"
  },
  "you guys": {
-  "text": "你们。",
-  "batch": "2026-12-20-round-17"
+  "text": "口语：你们、各位，美国人对一群人的称呼，男女都可以。",
+  "batch": "repair-P1-039"
  },
  "you had me at hello": {
   "text": "-",
   "batch": "cleanup-2026-12-20"
  },
  "you had to be there": {
-  "text": "得在场才懂。",
-  "batch": "2026-12-20-round-17"
+  "text": "口语：你得在场才懂笑点，转述时就不好笑了。",
+  "batch": "repair-P1-039"
  },
  "you haven't lived": {
-  "text": "没体验过算白活（谐）。",
-  "batch": "2026-12-20-round-17"
+  "text": "口语：幽默地说：没尝过这个，你算白活了。",
+  "batch": "repair-P1-039"
  },
  "you know": {
   "text": "口语填充词：说话停顿、找词时用；也指“你知道的、你懂的”。",
@@ -189956,12 +189956,12 @@
   "batch": "repair-P1-027"
  },
  "you know what they say": {
-  "text": "俗话说得好。",
-  "batch": "2026-12-20-round-17"
+  "text": "你也知道大家常说的那句话吧，后面引出一句俗语，用来为观点撑腰。",
+  "batch": "repair-P1-039"
  },
  "you lot": {
-  "text": "你们这帮人（英口）。",
-  "batch": "2026-12-20-round-17"
+  "text": "英国口语：你们这帮人，带点不客气或亲昵的调侃。",
+  "batch": "repair-P1-039"
  },
  "you made your bed now lie in it": {
   "text": "-",
@@ -189972,8 +189972,8 @@
   "batch": "repair-P1-027"
  },
  "you never know": {
-  "text": "世事难料。",
-  "batch": "2026-12-20-round-17"
+  "text": "说不定呢，世事难料，常用来鼓励人去试试看。",
+  "batch": "repair-P1-039"
  },
  "you only live once": {
   "text": "-",
@@ -189996,56 +189996,56 @@
   "batch": "repair-P1-027"
  },
  "you should talk": {
-  "text": "你还好意思说。",
-  "batch": "2026-12-20-round-17"
+  "text": "口语：你还有脸说别人？你自己也一样，同 look who's talking。",
+  "batch": "repair-P1-039"
  },
  "you shouldn't have": {
-  "text": "你太客气了。",
-  "batch": "2026-12-20-round-17"
+  "text": "收到礼物时说“你太客气了”，其实很高兴。",
+  "batch": "repair-P1-039"
  },
  "you snooze you lose": {
   "text": "-",
   "batch": "cleanup-2026-12-20"
  },
  "you tell me": {
-  "text": "我哪知道。",
-  "batch": "2026-12-20-round-17"
+  "text": "口语：我哪知道，你倒是说说看，把问题推回给对方。",
+  "batch": "repair-P1-039"
  },
  "you win some you lose some": {
   "text": "-",
   "batch": "cleanup-2026-12-20"
  },
  "you wish": {
-  "text": "想得美。",
-  "batch": "2026-12-20-round-17"
+  "text": "口语：你倒是想啊：对方的幻想不可能实现，想得美，带调侃。",
+  "batch": "repair-P1-039"
  },
  "you'd better believe it": {
-  "text": "千真万确。",
-  "batch": "2026-12-20-round-17"
+  "text": "口语：你最好相信：那还用说，千真万确，用来强调肯定。",
+  "batch": "repair-P1-039"
  },
  "you'll live": {
-  "text": "死不了（谐）。",
-  "batch": "2026-12-20-round-17"
+  "text": "口语：幽默地说：死不了，没什么大事，别矫情。",
+  "batch": "repair-P1-039"
  },
  "you're on": {
-  "text": "一言为定。",
-  "batch": "2026-12-20-round-17"
+  "text": "口语：对方提出打赌或挑战时爽快接受：好，就这么定了。",
+  "batch": "repair-P1-039"
  },
  "you're only young once": {
   "text": "-",
   "batch": "cleanup-2026-12-20"
  },
  "you're telling me": {
-  "text": "这还用你说。",
-  "batch": "2026-12-20-round-17"
+  "text": "口语：这还用你说，我太清楚了，强烈同意。",
+  "batch": "repair-P1-039"
  },
  "you're the boss": {
-  "text": "你说了算。",
-  "batch": "2026-12-20-round-17"
+  "text": "口语：你说了算、听你的，可以真心也可以带无奈。",
+  "batch": "repair-P1-039"
  },
  "you're welcome": {
-  "text": "不客气。",
-  "batch": "2026-12-20-round-17"
+  "text": "对方道谢时的标准回答“不客气”；语气一变也可讽刺对方没道谢。",
+  "batch": "repair-P1-039"
  },
  "young": {
   "text": "“年轻的、幼小的”；the young 是年轻人；名词也指动物的幼崽。",
@@ -190056,16 +190056,16 @@
   "batch": "repair-P1-027"
  },
  "young at heart": {
-  "text": "心态年轻。",
-  "batch": "2026-12-20-round-17"
+  "text": "年纪大了，心却还像年轻人一样爱玩、好奇、有活力：人老心不老。",
+  "batch": "repair-P1-039"
  },
  "young blood": {
   "text": "给组织注入活力的年轻人、新鲜血液。",
   "batch": "repair-P1-027"
  },
  "young gun": {
-  "text": "年轻新秀。",
-  "batch": "2026-12-20-round-17"
+  "text": "口语：锋芒毕露、有冲劲的年轻新秀，像西部片里的年轻快枪手。",
+  "batch": "repair-P1-039"
  },
  "young turk": {
   "text": "激进少壮派。",
@@ -190084,32 +190084,32 @@
   "batch": "repair-B-001"
  },
  "your grace": {
-  "text": "阁下（尊称公爵、大主教）。",
-  "batch": "2026-12-20-round-17"
+  "text": "对公爵、公爵夫人或大主教的尊称“阁下”。",
+  "batch": "repair-P1-039"
  },
  "your guess is as good as mine": {
-  "text": "我也不知道。",
-  "batch": "2026-12-20-round-17"
+  "text": "口语：你的猜测和我的一样好：我也不知道。",
+  "batch": "repair-P1-039"
  },
  "your honor": {
   "text": "法庭上对法官的尊称“法官大人”。",
   "batch": "repair-P1-027"
  },
  "your man": {
-  "text": "最合适人选（英口）；那家伙（爱尔兰）。",
-  "batch": "2026-12-20-round-17"
+  "text": "英国口语：你要找的人、最合适的人选；爱尔兰口语里指“那个家伙”。",
+  "batch": "repair-P1-039"
  },
  "your mileage may vary": {
   "text": "-",
   "batch": "cleanup-2026-12-20"
  },
  "your money or your life": {
-  "text": "要钱还是要命。",
-  "batch": "2026-12-20-round-17"
+  "text": "旧时拦路强盗的喊话：交钱还是交命，现在常被幽默借用。",
+  "batch": "repair-P1-039"
  },
  "your wish is my command": {
-  "text": "悉听尊便（谐）。",
-  "batch": "2026-12-20-round-17"
+  "text": "你的愿望就是我的命令，像神灯精灵对主人说话：幽默地表示悉听尊便。",
+  "batch": "repair-P1-039"
  },
  "yours": {
   "text": "你的那个（东西），不再接名词（This book is yours）；信尾落款 Yours sincerely 是“谨上”；yours truly 戏称“鄙人”。",
@@ -190284,8 +190284,8 @@
   "batch": "2026-12-20-round-15"
  },
  "zero out": {
-  "text": "归零；取消经费（美）。",
-  "batch": "2026-12-20-round-17"
+  "text": "把数字、账户清零；美国政府里把某项目经费砍到零。",
+  "batch": "repair-P1-039"
  },
  "zero tolerance": {
   "text": "-",
