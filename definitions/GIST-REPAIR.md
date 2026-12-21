@@ -92,10 +92,10 @@
 | 4 | D 低频多义词 | 3,997 条（2026-12-21 实数） | ✅ 2026-12-21：3,997 条（repair-D-001…040） |
 | 5 | P1 常见短语 | 5,607 条（2026-12-21 实数） | 完成：六轮 5,607 条（repair-P1-001…039） |
 | 6 | E 低频单义词 | 7,420 条（预计 50% 写“-”；实际待修 7,373） | ✅ 2026-12-21：7,373 条（repair-E-001…037） |
-| 7 | 验收：词源核查、200 条抽样、遗留检查 | — | 未开始 |
+| 7 | 验收：词源核查、200 条抽样、遗留检查 | 词源 2,876 条；抽样 200 条 | 进行中：(a)(c)(d) 完成；(b) P1 不合格率约 20%，返工 921 条（definitions/rework/P1-senses.txt） |
 | 8 | 长期防线：文档、生词本新词自动补写 | — | 未开始 |
 
-当前块：无。阶段 1–6 全部完成（A、B、C、D、P1、E 层都已重写）。下一步是阶段 7 验收：先读 §4 阶段 7，从 (a) 词源核查开始。
+当前块：无。阶段 7 只剩 P1 返工：`gist-repair --tier P1 --list definitions/rework/P1-senses.txt --count 1000 --chunk 200` 生成块文件，写到 `definitions/gist-batches/rework-P1-<编号>.txt`。返工标准：多义短语先讲字面画面或核心意思，再说各义项怎么从它引申出来（put back：往后放→放回原处；往后挪→推迟）；原本就讲清了的照抄。返工完再抽 40 条 P1 复核。
 
 ### 执行记录
 
@@ -180,6 +180,7 @@
 - 2026-12-21 E 第六轮：repair-E-026…030 共 1,000 条，门槛全部通过，E 层剩 1,373 条。这一批透明复合词更多（cowshed、bookstall、coalfield），初稿隐藏 55–64%；对透明复合词也补一句场景、俗语或易混对比（gatepost 的俗语、hypercritical 与 hypocritical、proscriptive 与 prescriptive、sapwood 与 heartwood），降到 45–48%，中位 34–37 字。实在只剩复述的（glassful、hairdryer、junkman、ladleful）写 `-`。⚑多源词照旧写“同一个来源”（heil、ouija、goliath、lutz 等）。蔑称（limey、nuthouse、fatso、harelip）点明冒犯。抽样 10 条没有问题。
 - 2026-12-21 E 第七轮：repair-E-031…035 共 1,000 条，门槛全部通过，E 层剩 373 条。这一批大量连字符习语和网络缩写（hair-trigger、no-holds-barred、gtfo、potus），写字面画面再落到比喻义；隐藏 43–47%，中位 32–35 字。⚑多源词一轮最多（E-034 有 15 个），全部写“同一个来源”。种族与性别蔑称（nigga、mong、nance、massa）明确写“冒犯、不要用”。抽样时发现 chock-full 的“楔子”词源不确，改为“来历不确”。
 - 2026-12-21 E 第八轮（收尾）：repair-E-036…037 共 373 条，门槛全部通过，E 层清零（`--count 0` 报 0 条）。末尾多是网络新词和缩写（yolo、nsfw、devops、fintech），写全称加用法场景；⚑多源词（viagra、bitcoin、covid、spidey 等）照旧写“同一个来源”；粗口（stfu、fuckery、shitload）只写提醒。E-037 初稿隐藏 68%，补写后降到 39%。阶段 1–6 到此全部完成。
+- 2026-12-21 阶段 7 验收：(a) 词源核查 2,876 条，19 条有错或没加“据说”（Phillips 螺丝、凯撒沙拉、sabotage 木鞋、沙文、salary 盐钱、pastiche 等），已改（audit-etym-001）。(b) 200 条抽样：B 1/62 不合格（excuse，已改），C、D、E 全部合格，P1 8/41 不合格——多义短语只把义项列一遍（put back、open up、bring home），超过 3% 门槛；按“义项 ≥2 且没有字面/原指/像/比/：等讲解标记”筛出 921 条返工。gist-repair 加了 `--list`。(c) 英美对照词 66 处都是词典能查到的普通词，保留；粗俗词补标签 3 条；同文释义 48 组是 P2 变体短语；英文拼写没发现错；core-flags 为空。(d) 统计写进 LOG.md。
 - 写作要点（给下一轮的自己）：英文也算字数，长句很容易超过 90；派生词（-tion、-ment、-ship）要写出基础词和典型搭配、易混词，不能只写“X 的名词”。
 
 ## §4 阶段细节

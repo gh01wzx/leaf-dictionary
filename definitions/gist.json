@@ -916,8 +916,8 @@
   "batch": "cleanup-2026-12-20"
  },
  "a tinker's damn": {
-  "text": "-",
-  "batch": "cleanup-2026-12-20"
+  "text": "旧时口语，略粗：据说补锅匠满嘴骂人话，他们的一句 damn 最不值钱，所以 not give a tinker's damn 是半点不在乎。",
+  "batch": "audit-legacy-001"
  },
  "a total of": {
   "text": "-",
@@ -24892,8 +24892,8 @@
   "batch": "repair-B-063"
  },
  "caesar": {
-  "text": "罗马统帅凯撒的名字，后成为罗马皇帝称号（德语 Kaiser、俄语 Tsar 都源自它）；独裁者；Caesar salad 是凯撒沙拉，以墨西哥厨师得名。",
-  "batch": "repair-B-055"
+  "text": "罗马统帅凯撒，后成为皇帝称号（德语 Kaiser、俄语 Tsar 都源自它）；Caesar salad 以蒂华纳的意大利裔厨师卡尔迪尼得名。",
+  "batch": "audit-etym-001"
  },
  "caesarean": {
   "text": "剖开腹部取出婴儿的手术，传说凯撒就是这样出生的（其实未必）；美式常写 cesarean，口语叫 C-section。",
@@ -27992,8 +27992,8 @@
   "batch": "repair-C-032"
  },
  "celsius": {
-  "text": "源自瑞典天文学家摄尔修斯：把冰点定为 0、沸点定为 100 的摄氏度（20 degrees Celsius，写作 ℃）；摄氏的。",
-  "batch": "repair-B-102"
+  "text": "以瑞典天文学家摄尔修斯命名的温标：冰点 0 度、沸点 100 度的摄氏度（20 degrees Celsius，写作 ℃）；摄氏的。",
+  "batch": "audit-etym-001"
  },
  "celtic": {
   "text": "古代散布在爱尔兰、苏格兰、威尔士、布列塔尼一带的凯尔特人的（Celtic music 凯尔特音乐，风笛、竖琴）；凯尔特语族；凯尔特人足球队。",
@@ -29080,12 +29080,12 @@
   "batch": "repair-B-080"
  },
  "chauvinism": {
-  "text": "源自拿破仑的狂热老兵沙文：盲目狂热、觉得自己国家最牛的沙文主义；male chauvinism 是大男子主义（男尊女卑、女人就该在家）。",
-  "batch": "repair-B-097"
+  "text": "据说源自拿破仑的狂热老兵沙文（此人可能是虚构的）：盲目狂热、觉得自己国家最牛的沙文主义；male chauvinism 是大男子主义（男尊女卑、女人就该在家）。",
+  "batch": "audit-etym-001"
  },
  "chauvinist": {
-  "text": "来自拿破仑的狂热追随者沙文：盲目的极端爱国者；现在多指 male chauvinist，看不起女性的大男子主义者。",
-  "batch": "repair-D-018"
+  "text": "据说来自拿破仑的狂热追随者沙文（此人可能是虚构的）：盲目的极端爱国者；现在多指 male chauvinist，看不起女性的大男子主义者。",
+  "batch": "audit-etym-001"
  },
  "chauvinistic": {
   "text": "chauvinism 的形容词：觉得男人天生比女人强、饭桌上让老婆别插嘴的；觉得自己国家什么都第一、瞧不起外国的（狭隘排外的宣传）。",
@@ -32156,8 +32156,8 @@
   "batch": "2026-12-20-round-15"
  },
  "cock up": {
-  "text": "-",
-  "batch": "cleanup-2026-12-20"
+  "text": "英国口语，略粗：把事情搞得一团糟，名词 cock-up 是大乌龙；不算脏话，但别在正式场合用。",
+  "batch": "audit-legacy-001"
  },
  "cock-up": {
   "text": "英国俚语：把事情搞得一团糟，略粗。",
@@ -37412,8 +37412,8 @@
   "batch": "repair-B-105"
  },
  "corvette": {
-  "text": "两个来源：海军里比驱逐舰小、用于护航反潜的轻型护卫舰，来自法语；雪佛兰的科尔维特跑车借了这个名字，象征轻快灵活。",
-  "batch": "repair-D-028"
+  "text": "同一个来源，法语：海军里比驱逐舰小、用于护航反潜的轻型护卫舰；雪佛兰的科尔维特跑车借了这个名字，象征轻快灵活。",
+  "batch": "audit-etym-001"
  },
  "cos": {
   "text": "几个来源：口语里 cos 是 because 的缩写；长叶生菜因出自希腊科斯岛叫 cos lettuce；数学里是 cosine 的缩写。",
@@ -38404,8 +38404,8 @@
   "batch": "repair-E-004"
  },
  "crap": {
-  "text": "粗口：胡说八道（talk crap）；破烂、劣质东西（This phone is crap 这手机烂透了）；感叹“糟了、该死”；本义是屎。",
-  "batch": "repair-B-044"
+  "text": "粗口：胡说八道（talk crap）；破烂、劣质东西（This phone is crap 这手机烂透了）；感叹“糟了、该死”；也指屎。",
+  "batch": "audit-etym-001"
  },
  "crap out": {
   "text": "失败退出；坏掉（美口，略粗）。",
@@ -47692,8 +47692,8 @@
   "batch": "cleanup-2026-12-20"
  },
  "don": {
-  "text": "do + on 的缩合：穿上、戴上（don a hat 戴上帽子），比 put on 文雅；英国牛津剑桥的大学教师；黑手党老大（the Don，来自西班牙语尊称）。",
-  "batch": "repair-B-038"
+  "text": "do + on 的缩合：穿上、戴上（don a hat 戴上帽子），比 put on 文雅；英国牛津剑桥的大学教师；黑手党老大（the Don，来自意大利语尊称）。",
+  "batch": "audit-etym-001"
  },
  "don't ask me": {
   "text": "口语：别问我，我哪知道，带不耐烦或无奈。",
@@ -54624,8 +54624,8 @@
   "batch": "repair-E-015"
  },
  "etymology": {
-  "text": "etymo 真实 + logy：研究词从哪来、怎么演变的词源学；某个词的来历（the etymology of “salary” 来自罗马士兵买盐的钱）。",
-  "batch": "repair-B-097"
+  "text": "etymo 真实 + logy：研究词从哪来、怎么演变的词源学；某个词的来历（the etymology of “salary” 来自拉丁 salarium，和盐有关）。",
+  "batch": "audit-etym-001"
  },
  "eucalyptus": {
   "text": "澳大利亚原产、考拉爱吃叶子的桉树，叶子可提炼清凉的桉树油。",
@@ -55564,8 +55564,8 @@
   "batch": "repair-B-107"
  },
  "excuse": {
-  "text": "为过错找的借口、理由；动词原谅（Excuse me 劳驾、对不起）；准许离开或免于做某事；为别人的行为开脱。",
-  "batch": "repair-B-018"
+  "text": "ex 出 + cuse 罪责：把人从责任里摘出去——名词是推脱的借口、理由；动词原谅（Excuse me 劳驾），准许离开或免做某事；比 reason 多了“开脱”味。",
+  "batch": "audit-sample-001"
  },
  "excuse me": {
   "text": "“请原谅我”：打扰别人、借过时说；美国也用来道歉；升调说是“你说什么？”，重读时带不满。",
@@ -58068,8 +58068,8 @@
   "batch": "repair-P1-030"
  },
  "fat of the land": {
-  "text": "源自《圣经》约瑟对兄弟们的许诺：土地最肥美的出产，live off the fat of the land 是养尊处优。",
-  "batch": "repair-P1-030"
+  "text": "源自《圣经·创世记》法老让约瑟转告兄弟们的许诺：土地最肥美的出产，live off the fat of the land 是养尊处优。",
+  "batch": "audit-etym-001"
  },
  "fatal": {
   "text": "fate 的形容词：要命的、致命的（a fatal accident 致命事故）；导致失败、后果严重的（a fatal flaw 致命缺陷）。",
@@ -104004,8 +104004,8 @@
   "batch": "repair-E-015"
  },
  "mastoid": {
-  "text": "拉丁语“像乳房的”：耳朵后面那块凸起的骨头，内有蜂窝状空腔，发炎叫乳突炎。",
-  "batch": "repair-D-019"
+  "text": "希腊语“像乳房的”：耳朵后面那块凸起的骨头，内有蜂窝状空腔，发炎叫乳突炎。",
+  "batch": "audit-etym-001"
  },
  "masturbate": {
   "text": "自己刺激生殖器以获得性快感，即自慰。",
@@ -106188,8 +106188,8 @@
   "batch": "repair-D-037"
  },
  "midshipman": {
-  "text": "mid + ship + man：因睡在船中部而得名：海军见习军官或军校学员。",
-  "batch": "repair-E-011"
+  "text": "mid + ship + man：据说因在船中部值勤而得名：海军见习军官或军校学员。",
+  "batch": "audit-etym-001"
  },
  "midst": {
   "text": "正当中、在……进行之中（in the midst of a crisis 正处于危机之中），比 middle 更书面，多用于抽象处境。",
@@ -110388,8 +110388,8 @@
   "batch": "repair-B-044"
  },
  "napoleon": {
-  "text": "以拿破仑命名的千层酥（美式说法，英式叫 mille-feuille 或 vanilla slice）；Napoleon 本身是法国皇帝拿破仑。",
-  "batch": "repair-B-039"
+  "text": "美式说法的千层酥（英式叫 mille-feuille）；常说以拿破仑命名，也可能来自法语 napolitain“那不勒斯式的”。",
+  "batch": "audit-etym-001"
  },
  "napoleonic": {
   "text": "-",
@@ -113600,8 +113600,8 @@
   "batch": "cleanup-2026-12-20"
  },
  "not give a damn": {
-  "text": "-",
-  "batch": "cleanup-2026-12-20"
+  "text": "口语，略粗：连一句诅咒都懒得给，即一点都不在乎，比 not care 冲得多，正式场合别用。",
+  "batch": "audit-legacy-001"
  },
  "not give a hoot": {
   "text": "-",
@@ -122564,8 +122564,8 @@
   "batch": "repair-P1-035"
  },
  "parka": {
-  "text": "帽檐镶毛、长及大腿的防寒连帽大衣，源自因纽特人。",
-  "batch": "repair-C-017"
+  "text": "帽檐镶毛、长及大腿的防寒连帽大衣，源自北极地区原住民的语言，经俄语传入。",
+  "batch": "audit-etym-001"
  },
  "parking ticket": {
   "text": "-",
@@ -123116,8 +123116,8 @@
   "batch": "repair-C-043"
  },
  "pastiche": {
-  "text": "意大利语“肉酱面”：模仿某位作家、导演风格的仿作（a pastiche of Hitchcock 致敬希区柯克的电影）；东拼西凑多种风格的大杂烩。",
-  "batch": "repair-B-098"
+  "text": "意大利语 pasticcio“杂烩馅饼”：模仿某位作家、导演风格的仿作（a pastiche of Hitchcock 致敬希区柯克的电影）；东拼西凑多种风格的大杂烩。",
+  "batch": "audit-etym-001"
  },
  "pastime": {
   "text": "闲暇时用来消遣的爱好（钓鱼、打牌）；比 hobby 更随意，强调打发时间。",
@@ -125528,8 +125528,8 @@
   "batch": "repair-B-097"
  },
  "phillips": {
-  "text": "十字形的螺丝和螺丝刀（Phillips screwdriver 十字螺丝刀），以发明人菲利普斯命名；一字的是 flathead。",
-  "batch": "repair-B-030"
+  "text": "十字形的螺丝和螺丝刀（Phillips screwdriver 十字螺丝刀），以买下专利并推广它的美国商人菲利普斯命名；一字的是 flathead。",
+  "batch": "audit-etym-001"
  },
  "philology": {
   "text": "通过古代文献研究语言历史演变的语文学（考据古希腊文本）。",
@@ -140452,8 +140452,8 @@
   "batch": "repair-C-021"
  },
  "retinal": {
-  "text": "retina 视网膜，源自拉丁语 rete 网：视网膜的，eye 最里层感光的那层。",
-  "batch": "repair-E-006"
+  "text": "retina 视网膜，源自拉丁语 rete 网：视网膜的，即眼球最里层感光的那层膜的。",
+  "batch": "audit-etym-001"
  },
  "retinol": {
   "text": "retina 视网膜 + -ol：维生素 A 的一种，护肤品里号称抗皱。",
@@ -143924,8 +143924,8 @@
   "batch": "repair-D-012"
  },
  "sabotage": {
-  "text": "法语 sabot 木鞋（工人往机器里扔木鞋）：蓄意破坏设备（sabotage the railway 破坏铁路）；暗中拆台、使坏（sabotage his plans）。",
-  "batch": "repair-B-068"
+  "text": "法语 sabot 木鞋（据说工人往机器里扔木鞋）：蓄意破坏设备（sabotage the railway 破坏铁路）；暗中拆台、使坏（sabotage his plans）。",
+  "batch": "audit-etym-001"
  },
  "saboteur": {
   "text": "故意破坏机器、设施、计划的破坏分子。",
@@ -153092,8 +153092,8 @@
   "batch": "cleanup-2026-12-20"
  },
  "sluggard": {
-  "text": "书面：懒惰成性的懒汉，源自《圣经·箴言》“懒惰人哪，你去察看蚂蚁”。",
-  "batch": "repair-C-047"
+  "text": "书面：懒惰成性的懒汉；《圣经·箴言》里就有“懒惰人哪，你去察看蚂蚁”。",
+  "batch": "audit-etym-001"
  },
  "slugger": {
   "text": "棒球里击球力量大、常打全垒打的强击手；拳击里出拳凶猛的重拳手。",
@@ -189688,8 +189688,8 @@
   "batch": "repair-B-097"
  },
  "yiddish": {
-  "text": "欧洲犹太人讲的意第绪语，以德语为基础、用希伯来字母书写；英语里的 schmuck、glitch 等都借自它。",
-  "batch": "repair-D-005"
+  "text": "欧洲犹太人讲的意第绪语，以德语为基础、用希伯来字母书写；英语里的 schmuck、chutzpah 等都借自它。",
+  "batch": "audit-etym-001"
  },
  "yield": {
   "text": "核心是“交出来”：产出、带来收益（yield results）；产量、收益率；屈服让步（yield to）；交通让行。",

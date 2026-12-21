@@ -1,0 +1,925 @@
+# 阶段 7 验收返工：P1 多义短语只把义项列了一遍，没讲各义项怎么从字面画面引申出来。
+# 2026-12-21 200 条抽样里 P1 41 条有 8 条不合格（约 20%，门槛 3%）；用“义项 ≥2 且没有字面/原指/像/比/：等讲解标记”筛出下面这些。
+# 用法：python scripts/definitions.py gist-repair --tier P1 --list definitions/rework/P1-senses.txt --count 1000 --chunk 200
+# 写到 definitions/gist-batches/rework-P1-<编号>.txt；已有好的可以原样保留（照抄一遍也算返工完成）。
+about time
+above and beyond
+act of congress
+act of faith
+act out
+age of reason
+ahead of
+air rights
+alive and well
+all around
+all clear
+all set
+all that
+all the time
+along the way
+ancient history
+and all
+and company
+answer for
+answer to
+any more
+art house
+as much as
+as of
+as of now
+at least
+at the same time
+attack dog
+attorney general
+back door
+back number
+back room
+back seat
+back street
+back to back
+bad boy
+bad feeling
+bad hair day
+bad luck
+bad news
+balance of power
+ball and chain
+ball up
+ballot box
+be all about
+be around
+be done with
+be sick
+bear down
+beat down
+beat off
+beat up
+beauty spot
+bed and breakfast
+bed down
+best of
+best-kept secret
+big business
+big day
+big hand
+big league
+big man
+bird dog
+bit player
+black and white
+black box
+black eye
+black hole
+black out
+black spot
+block off
+block out
+blood money
+blood sport
+blow away
+blow out
+blow over
+blow up
+blue book
+blue screen
+body count
+bomb out
+book club
+border on
+bottom line
+bought and paid for
+box office
+break away
+break ground
+break in
+break into
+break off
+break out
+break through
+break with
+bring back
+bring down
+bring forward
+bring home
+bring in
+bring on
+building block
+buy in
+call back
+call box
+call for
+call in
+call up
+camp out
+car crash
+care for
+carry away
+carry forward
+carry through
+cash in hand
+cash out
+cast away
+cast off
+catch up
+chain of thought
+changing room
+charge up
+check into
+check through
+chief of staff
+city hall
+civil law
+clean out
+clean up
+clear out
+clear up
+close in
+close of play
+close out
+close to
+close up
+cold call
+cold reading
+come across
+come along
+come apart
+come around
+come at
+come back
+come by
+come down
+come first
+come for
+come home
+come in
+come into
+come of age
+come off
+come on
+come out with
+come over
+come to
+come together
+come under
+come up
+come up to
+coming of age
+cool down
+count out
+cover ground
+cover story
+critical mass
+cross over
+cross section
+cry out
+current account
+cut across
+cut down
+cut in
+cut out
+cut short
+cut up
+day release
+dead end
+dead letter
+dead zone
+deal in
+do someone proud
+do up
+do well
+do with
+do you mind
+door to door
+double time
+double up
+down below
+down with
+draw fire
+draw into
+drawing board
+dress down
+dress up
+drink to
+drive someone crazy
+drive time
+drop dead
+drop off
+drop out
+drug of choice
+dry up
+due date
+due to
+early days
+easy money
+end of the world
+engine room
+enter into
+evil eye
+eye of the storm
+face down
+fair play
+fair share
+fairy tale
+fall down
+fall in with
+fall into
+fall on
+fall out
+fall under
+false friend
+false start
+far off
+fault line
+feed off
+feed on
+field day
+fight back
+fill out
+finish off
+finish up
+finish with
+fire up
+first lady
+fix up
+fixed income
+flat out
+follow up
+food chain
+for one
+force of nature
+forget about
+forget it
+founding father
+free agent
+free pass
+fresh out of
+front line
+front man
+full house
+full stop
+full-court press
+get ahead
+get along
+get at
+get away
+get away with
+get back
+get back to
+get by
+get down
+get going
+get hold of
+get in
+get into trouble
+get lost
+get off
+get on with
+get out
+get out of
+get out of here
+get the better of
+get the idea
+get there
+get through
+get to
+get to the point
+get together
+get up
+get wrong
+give back
+give birth
+give credit
+give notice
+give off
+give out
+give someone a break
+give someone a hand
+give up
+give way
+go about
+go against
+go ahead
+go all the way
+go along
+go around
+go back
+go by
+go crazy
+go easy
+go for
+go in
+go in for
+go mad
+go over
+go public
+go soft
+go to war
+go to work
+go together
+go up
+go wild
+going over
+gold standard
+golden hour
+golden years
+good for
+good job
+grammar school
+grand slam
+grand tour
+ground floor
+grow into
+grow out of
+grow up
+gun show
+hand in hand
+hand off
+hand out
+hands off
+hands up
+hang on
+hang up
+hard core
+hard luck
+hard sell
+hard time
+have an accident
+have got
+have no use for
+have nothing on
+have on
+have the time
+have to
+head off
+hear from
+hear of
+heat up
+heavy metal
+here and now
+here we go
+here you are
+high note
+high tea
+hit and run
+hit list
+hit on
+hit out
+hit with
+hold down
+hold fire
+hold off
+hold over
+hold to
+hold together
+hold up
+home base
+home front
+home office
+home run
+home straight
+horse race
+hot money
+hot on
+hot spot
+how about
+how do you do
+human resources
+if you please
+in a hurry
+in advance of
+in and out
+in bed with
+in between
+in business
+in case of
+in doubt
+in effect
+in kind
+in love with
+in order
+in place
+in question
+in the business of
+in the middle of
+in the name of
+in the way of
+indian summer
+insurance policy
+involved in
+jack up
+jesus christ
+join up
+jump in
+jump off
+jump out
+just a minute
+just as well
+just cause
+keep at
+keep back
+keep company
+keep down
+keep faith
+keep fit
+keep from
+keep going
+keep in
+keep off
+keep out of
+keep quiet
+keep score
+keep time
+keep to
+keep up
+keep up with
+kick around
+kick off
+kick start
+kick up
+kill off
+land on
+last call
+last mile
+last minute
+lay away
+lay hands on
+lay off
+lay open
+lay to rest
+lay up
+lead up to
+leading edge
+league table
+leave alone
+leave behind
+leave for dead
+leave off
+leave out
+left field
+let fly
+let go
+let into
+let up
+let's go
+level off
+level up
+lie around
+lie with
+life cycle
+life support
+light on
+light up
+light year
+lights out
+line of fire
+line up
+listen in
+little black book
+live off
+live on
+live out
+live with
+lock in
+lock out
+lock up
+long march
+look back
+look for
+look on
+look out
+look through
+look to
+look up
+lose touch
+lost soul
+made man
+magic number
+magic word
+main street
+major league
+make a difference
+make a move
+make a point
+make a statement
+make away with
+make for
+make good
+make it
+make love
+make nothing of
+make over
+make peace
+make quick work of
+make sense
+make sth up
+make sure
+mark off
+mark out
+mark up
+master class
+match up
+meant to
+measure up
+meat market
+meet with
+middle distance
+middle name
+miss out
+missing in action
+mix it up
+mix up
+mixed up
+more or less
+move along
+move in
+move in on
+move on
+move up
+museum piece
+native american
+near miss
+next door
+next level
+next to
+no contest
+no good
+no less
+no more
+no problem
+not exactly
+not so much
+number one
+number two
+numbers game
+of all
+of course
+off day
+office hours
+oh yeah
+old boy
+old lady
+on guard
+on the order of
+on top
+on top of
+one and only
+one day
+one up
+one way or another
+one-way street
+one-way ticket
+open fire
+open house
+open out
+open season
+open up
+order of the day
+other side
+other than
+out of
+out of hand
+out of sight
+out of the way
+out of time
+out of touch
+out there
+outside of
+own goal
+pack away
+pack in
+pack up
+partner in crime
+party line
+pass by
+pass out
+pass over
+pay back
+pay for
+pay off
+pay out
+pick on
+pick out
+pick over
+pick up on
+piece of work
+plan on
+play a part
+play along
+play around
+play at
+play ball
+play off
+play on
+play out
+playing field
+point man
+point of contact
+pole position
+port of call
+power play
+prep school
+price tag
+public school
+pull away
+pull back
+pull down
+pull out
+pull over
+push back
+push forward
+push through
+put aside
+put back
+put down
+put forward
+put in
+put out
+put straight
+put through
+put to bed
+put to sleep
+put together
+question mark
+race card
+reach for
+reach out
+ready or not
+red eye
+refer to
+rely on
+rest on
+right of way
+road map
+road trip
+roll around
+roll back
+roll call
+roll over
+roll up
+round off
+round up
+rubber stamp
+rules of the road
+run after
+run against
+run around
+run at
+run away
+run away with
+run dry
+run into the ground
+run off
+run off with
+run on
+run out
+run over
+run through
+run to
+run up
+run wild
+run with
+running battle
+running water
+safety net
+score points
+screen name
+second act
+second class
+secret service
+secretary of state
+see about
+see in
+see off
+see out
+see through
+sell off
+sell out
+sell-by date
+send away
+send for
+send in
+send off
+send on
+send out
+sense of direction
+serve out
+serve up
+service charge
+service station
+set against
+set apart
+set aside
+set on
+set out
+set piece
+set to work
+set up
+shape up
+ship out
+shock wave
+shoot down
+shoot up
+shop floor
+shop window
+short cut
+short of
+short order
+short sale
+show off
+show the way
+shut down
+shut off
+side by side
+side effect
+sign off
+sign on
+sign up
+sit back
+sit down
+sit out
+sit still
+sit up
+sit with
+slow down
+small change
+smoke out
+so far
+so much
+social engineering
+social security
+some kind of
+something else
+soul brother
+space age
+speak for
+speak of
+speak to
+speak up
+spread out
+spring clean
+stand back
+stand by
+stand for
+stand still
+stand up
+stand up to
+standard issue
+standing order
+start out
+start up
+starting gun
+state school
+stay out
+staying power
+step into
+step on
+stepping stone
+stick by
+stick out
+stick up
+stick with
+stop short
+store up
+stress test
+strike down
+strike oil
+strike out
+strike up
+strong language
+strong point
+stuff up
+sudden death
+sugar high
+take a breath
+take a walk
+take advantage of
+take apart
+take care
+take care of
+take down
+take effect
+take flight
+take hold
+take home
+take it
+take it easy
+take leave
+take off
+take over
+take the field
+take the floor
+take the lead
+take to
+take to heart
+take wing
+talk about
+talk around
+talk down
+talk over
+talk through
+talk up
+talking point
+tank top
+tank up
+task force
+tea party
+tell on
+test case
+test drive
+testing ground
+thanks a lot
+that will do
+the bomb
+the man
+the wrong side of
+there you are
+think better of
+third party
+this is it
+throw back
+throw in
+throw open
+throw out
+throw together
+tidal wave
+tie in
+time bomb
+time out
+to begin with
+to go
+to no end
+too bad
+tool up
+top off
+top out
+town hall
+trade secret
+trip up
+trouble spot
+true blue
+true north
+truly yours
+try on for size
+try out
+turn aside
+turn away
+turn back
+turn inside-out
+turn off
+turn on
+two-way street
+up against
+up front
+up to date
+v sign
+vantage point
+very well
+vote of confidence
+wait a minute
+wait on
+wait up
+wake up
+wake-up call
+walk away
+walk away with
+walk off
+walk out
+walk the line
+walk the streets
+walk through
+war cry
+warm up
+water down
+wave off
+way of life
+way station
+ways and means
+wear down
+wear on
+wear out
+well up
+what about
+what now
+white heat
+who's who
+why not
+wide open
+wild card
+wild west
+wind up
+work of art
+work off
+work on
+work out
+work through
+work up
+working girl
+worse for wear
+write down
+write out
+write up
+wrong side
+x factor
+young adult
+yours truly
+zero in

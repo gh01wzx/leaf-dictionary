@@ -664,8 +664,17 @@ def cmd_gist_repair(args):
     if args.cleanup:
         return gist_cleanup(ledger, gists, tiers)
     wanted = [t for t in args.tier.split(',')]
-    todo = sorted((w for w in ledger if tier_of(w, tiers) in wanted and needs_repair(w, gists, ledger, tiers)),
-                  key=lambda w: (tiers.get(w, {}).get('rank', 10 ** 7), w))
+    prefix = 'repair'
+    if args.list:   # acceptance rework: words listed in a file ('#' comments, 'word|note'), until a rework- batch covers them
+        prefix = 'rework'
+        listed = {l.split('|')[0].strip() for l in Path(args.list).read_text(encoding='utf-8').splitlines()
+                  if l.strip() and not l.startswith('#')}
+        todo = sorted((w for w in listed if w in ledger and tier_of(w, tiers) in wanted
+                       and not gists.get(w, {}).get('batch', '').startswith('rework-')),
+                      key=lambda w: (tiers.get(w, {}).get('rank', 10 ** 7), w))
+    else:
+        todo = sorted((w for w in ledger if tier_of(w, tiers) in wanted and needs_repair(w, gists, ledger, tiers)),
+                      key=lambda w: (tiers.get(w, {}).get('rank', 10 ** 7), w))
     total = len(todo)
     if args.count == 0:   # --count 0: only report how many are left, leave the inbox alone
         print(f'{args.tier} 层待修 {total} 条（只统计，没有写块文件）。')
@@ -674,7 +683,7 @@ def cmd_gist_repair(args):
     REPAIR_INBOX.mkdir(parents=True, exist_ok=True)
     for old in REPAIR_INBOX.glob(f'{args.tier.replace(",", "+")}-*.txt'):
         old.unlink()
-    start = len(list((DEFS / 'gist-batches').glob(f'repair-{args.tier.replace(",", "+")}-*.txt'))) + 1
+    start = len(list((DEFS / 'gist-batches').glob(f'{prefix}-{args.tier.replace(",", "+")}-*.txt'))) + 1
     for part, first in enumerate(range(0, len(todo), args.chunk), start):
         chunk = todo[first:first + args.chunk]
         lines = [tier_card(tier_of(chunk[0], tiers))]
@@ -684,7 +693,7 @@ def cmd_gist_repair(args):
             lines.append(f"{w}|{senses}" + ('|⚑多源' if tiers.get(w, {}).get('multi') else ''))
         (REPAIR_INBOX / f'{args.tier.replace(",", "+")}-{part:03d}.txt').write_text('\n'.join(lines) + '\n', encoding='utf-8', newline='\n')
     print(f'{args.tier} 层待修 {total} 条；写出 {len(todo)} 条到 {REPAIR_INBOX}（每块 {args.chunk}，编号从 {start:03d} 起）。')
-    print('读块文件时连文件头一起读；写到 definitions/gist-batches/repair-<层>-<编号>.txt，再 gist-check、gist-apply。')
+    print(f'读块文件时连文件头一起读；写到 definitions/gist-batches/{prefix}-<层>-<编号>.txt，再 gist-check、gist-apply。')
 
 
 def gist_cleanup(ledger, gists, tiers):
@@ -750,6 +759,7 @@ def main(argv=None):
     p = sub.add_parser('gist-check'); p.add_argument('file', nargs='?'); p.add_argument('--calibrate', action='store_true')
     p = sub.add_parser('gist-repair'); p.add_argument('--tier', default='B'); p.add_argument('--count', type=int, default=None)
     p.add_argument('--chunk', type=int, default=100); p.add_argument('--rebuild-tiers', action='store_true'); p.add_argument('--cleanup', action='store_true')
+    p.add_argument('--list', help='rework only the words listed in this file (stage 7 acceptance)')
     p = sub.add_parser('gist-apply'); p.add_argument('file'); p.add_argument('--batch')
     args = parser.parse_args(argv)
     {'status':cmd_status, 'pending':cmd_pending, 'check':cmd_check, 'apply':cmd_apply,
