@@ -91,11 +91,11 @@
 | 3 | C 常用单义词 | 5,081 条待修（2026-12-21 实数） | ✅ 2026-12-21：5,081 条（repair-C-001…051） |
 | 4 | D 低频多义词 | 3,997 条（2026-12-21 实数） | ✅ 2026-12-21：3,997 条（repair-D-001…040） |
 | 5 | P1 常见短语 | 5,607 条（2026-12-21 实数） | 完成：六轮 5,607 条（repair-P1-001…039） |
-| 6 | E 低频单义词 | 7,420 条（预计 50% 写“-”） | 进行中：六轮 6,000 条（repair-E-001…030），剩 1,373 条 |
+| 6 | E 低频单义词 | 7,420 条（预计 50% 写“-”） | 进行中：七轮 7,000 条（repair-E-001…035），剩 373 条 |
 | 7 | 验收：词源核查、200 条抽样、遗留检查 | — | 未开始 |
 | 8 | 长期防线：文档、生词本新词自动补写 | — | 未开始 |
 
-当前块：无。E 层第六轮完成（repair-E-026…030），下一轮从 E-031 开始：先读 §4 阶段 6 和 §2 的 E 层好例，再用 `gist-repair --tier E --count 1000 --chunk 200` 生成块文件（编号接着已有的块往后排）。只看剩余数量用 `--count 0`。
+当前块：无。E 层第七轮完成（repair-E-031…035），下一轮从 E-036 开始，也是 E 层最后一轮（剩 373 条）：先读 §4 阶段 6 和 §2 的 E 层好例，再用 `gist-repair --tier E --count 1000 --chunk 200` 生成块文件（编号接着已有的块往后排）。只看剩余数量用 `--count 0`。
 
 ### 执行记录
 
@@ -178,6 +178,7 @@
 - 2026-12-21 E 第四轮：repair-E-016…020 共 1,000 条，门槛全部通过，E 层剩 3,373 条。中位 32–36 字，隐藏 36–48%，比前几轮高：这一批透明复合词多（woodpile、hayloft、tollbooth、cowhide），按标准写 `-`。被拦下的 abbess、screwy、androgyny、hellenic、smithy、thereupon、jerkin 补了词源或画面，讲不出的改 `-`。极粗的骂人话和种族蔑称（cocksucker、honky、blackface）只写“不要用”的提醒。易混词点明区别（typhus 与 typhoid、stalagmite 与 stalactite、biannual 与 biennial、antipasto 不是“反意面”）。抽样 10 条没有问题。
 - 2026-12-21 E 第五轮：repair-E-021…025 共 1,000 条，门槛全部通过，E 层剩 2,373 条。初稿隐藏比例偏高（E-022 64%、E-024 66%），回头给有词源、画面或易混对比的词补上内容后降到 46–54%，中位 36–38 字。补写的例子：gigabit 与 gigabyte 差八倍、translucency 与 transparency、amorality 与 immorality、egoistic 与 egotistic、karat 与 carat。来历不确定的加“据说”（catsup、eclair、jarhead、pumpernickel、porterhouse），查不到的写“来历不明”（flummox、greenroom、hogshead）。粗口和蔑称（shithead、dickhead、blowjob、gimpy、sodomite、wiseass）只写使用提醒。抽样 10 条没有问题。
 - 2026-12-21 E 第六轮：repair-E-026…030 共 1,000 条，门槛全部通过，E 层剩 1,373 条。这一批透明复合词更多（cowshed、bookstall、coalfield），初稿隐藏 55–64%；对透明复合词也补一句场景、俗语或易混对比（gatepost 的俗语、hypercritical 与 hypocritical、proscriptive 与 prescriptive、sapwood 与 heartwood），降到 45–48%，中位 34–37 字。实在只剩复述的（glassful、hairdryer、junkman、ladleful）写 `-`。⚑多源词照旧写“同一个来源”（heil、ouija、goliath、lutz 等）。蔑称（limey、nuthouse、fatso、harelip）点明冒犯。抽样 10 条没有问题。
+- 2026-12-21 E 第七轮：repair-E-031…035 共 1,000 条，门槛全部通过，E 层剩 373 条。这一批大量连字符习语和网络缩写（hair-trigger、no-holds-barred、gtfo、potus），写字面画面再落到比喻义；隐藏 43–47%，中位 32–35 字。⚑多源词一轮最多（E-034 有 15 个），全部写“同一个来源”。种族与性别蔑称（nigga、mong、nance、massa）明确写“冒犯、不要用”。抽样时发现 chock-full 的“楔子”词源不确，改为“来历不确”。
 - 写作要点（给下一轮的自己）：英文也算字数，长句很容易超过 90；派生词（-tion、-ment、-ship）要写出基础词和典型搭配、易混词，不能只写“X 的名词”。
 
 ## §4 阶段细节
