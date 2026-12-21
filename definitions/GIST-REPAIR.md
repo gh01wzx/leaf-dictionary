@@ -174,7 +174,7 @@
 - 2026-12-21 P1 第六轮（收尾）：repair-P1-036…039 共 607 条（P1-040 只有 7 条，并进了 repair-P1-039），门槛全部通过，P1 层待修 0 条。这一轮全是口语套话（that's it、you got this、tell me about it），初稿中位只有 25–27 字；照第五轮的办法把 20 字以下的条目补上语气、场合和近义对比后，回到 27–30 字，画面 62–70%。对比只有 7–16%，因为套话多半没有现成的近义词可比。抽样 8 条没有问题；自查给 the law is an ass、your wish is my command 的出处改了说法（狄更斯是让它出名，不是原创；神灯精灵只作比喻，不说出自《一千零一夜》）。
 - 2026-12-21 E 第一轮：repair-E-001…005 共 1,000 条，门槛全部通过，E 层剩 6,373 条。中位 38–39 字，隐藏 26–42%（低于预计的 50%：医学、化学、外来词多半能做词形拆解或讲出处）。只有 caloric 一条因新内容太少被拦下，补了 calor 词源。⚑多源的词都写明“同一个来源”；不确定的来历（sundae、upshot、halibut、cantaloupe、glitz、ollie）一律加“据说”。抽样 10 条没有问题。
 - 2026-12-21 E 第二轮：repair-E-006…010 共 1,000 条，门槛全部通过，E 层剩 5,373 条。中位 37–40 字，隐藏 23–32%。被拦下的都是“X 的”形容词（salivary、ably、vertebral、ventricular、caloric 一类）：词源能讲出新东西就补词源，讲不出就写 `-`。生硬的民间词源点明是附会（sirloin 的“牛肉封爵”），来历不明的写“来历不明”或“据说”（hobo、bozo、gringo、nacho、romaine、sequoia）。抽样 10 条没有问题。
-- 2026-12-21 E 第三轮：repair-E-011…015 共 1,000 条，门槛全部通过，E 层剩 4,373 条。中位 34–38 字，隐藏 28–37%。这一轮医学词（-ectomy、-itis、-oma、-scopy）和以人名、地名命名的词特别多（wisteria、poinsettia、begonia、macadamia、leotard、masochistic、Lyme、seltzer），一律写出命名来源。被拦下的 hillock、nitric、maxillary、aortic、trilateral、encamp 都是“X 的”或纯复述，补词源或改 `-`。来历有争议的（McCoy、hobnob、filbert、skeet）写“众说纷纭”或“据说”；带种族或粗口色彩的词（uppity、mulatto、schmuck、scumbag）写明要慎用。抽样 10 条没有问题。
+- 2026-12-21 E 第三轮：repair-E-011…015 共 1,000 条，门槛全部通过，E 层剩 4,373 条。中位 34–38 字，隐藏 28–37%。这一轮医学词（-ectomy、-itis、-oma、-scopy）和以人名、地名命名的词特别多（wisteria、poinsettia、begonia、macadamia、leotard、masochistic、Lyme、seltzer），一律写出命名来源。被拦下的 hillock、nitric、maxillary、aortic、trilateral、encamp 都是“X 的”或纯复述，补词源或改 `-`。来历有争议的（McCoy、hobnob、filbert、skeet）写“众说纷纭”或“据说”；带种族或粗口色彩的词（uppity、schmuck、scumbag）写明要慎用。抽样 10 条没有问题。
 - 写作要点（给下一轮的自己）：英文也算字数，长句很容易超过 90；派生词（-tion、-ment、-ship）要写出基础词和典型搭配、易混词，不能只写“X 的名词”。
 
 ## §4 阶段细节
