@@ -1,0 +1,275 @@
+# 对照条目：答案已定，用来考核审查者，不是待办清单。用法见 definitions/GIST-REWORK.md §4.2、§7、§11。
+# 句子是 2026-12-22 冻结的原文；这些词以后改写了也不要更新这里。不要把本文件给审查者看，也不要在提示里提到有对照条目。
+# [审查] 每行：答案|词|一句话|释义列表（★=常用义）|理由。答案 P=合格；F/R/L=不合格。标 * 的句子是故意造的错例。
+[审查]
+P|evoke|e- 出 + voke 叫：把藏在心底的记忆、情绪“叫”出来（The smell evoked memories of home 这味道勾起了思乡之情）。|★动词：唤起，引起（记忆、感情）|
+P|memoir|法语“回忆”：作者回顾自己一段人生经历写成的回忆录（a political memoir 政治回忆录），比 autobiography 更聚焦某段经历。|★名词：回忆录；传记|
+P|piecemeal|piece + meal 份：零零碎碎、东一块西一块地进行、缺乏整体规划的（piecemeal reforms 修修补补的改革），与 wholesale 全面的相对。|★形容词：零碎的，逐步进行的，缺乏统筹的｜★副词：零碎地，一点一点地|
+P|hoover|源自吸尘器品牌 Hoover：英式里用吸尘器吸地（hoover the carpet）；名词吸尘器；hoover up 是把食物、资源一扫而光（狼吞虎咽）。|★动词：用吸尘器清扫（英）｜★名词：吸尘器（英）｜动词：大量吸入，狼吞虎咽（hoover up）|
+P|peripatetic|希腊语“走来走去”（亚里士多德边散步边讲学，称逍遥学派）：到处奔走、居无定所的（a peripatetic life 四海为家）；在几所学校之间巡回上课的。|★形容词：到处走动的，（因工作）巡回各地的｜名词：（工作）四处奔走的人|
+P|similar|相似但不完全一样（similar to）；比 the same 弱，比 alike 更常放在名词前（a similar case）。|★形容词：相似的（be similar to）|
+P|asphalt|石油提炼后剩下的黑色黏稠物：铺马路、停车场的沥青，夏天晒得发软发烫（asphalt road 柏油马路）。|★名词：沥青，柏油｜名词：柏油路面|
+P|sync|synchronize 的缩写：口型和声音、手机和电脑步调一致（out of sync 配音对不上嘴型）；动词同步（照片自动同步到云端）。|★名词：同步，协调一致（in / out of sync）｜★动词：（使）同步（sync with sth）|
+P|diaper|美式的婴儿尿布、纸尿裤（change a diaper 换尿布），英式说 nappy。|★名词：尿布（美）|
+P|intelligent|理解快、会思考的聪明的，比 clever 更正式、偏思维能力；能自动判断处理的智能的（intelligent system）。|★形容词：聪明的，有才智的｜形容词：智能的|
+P|silt|河水带下来、沉在河底的细淤泥（黄河泥沙）；动词 silt up 是河道、港口被淤泥堵塞。|★名词：淤泥，泥沙｜动词：淤塞（silt up）|
+P|lime|绿色、比柠檬小而酸的青柠（lime juice 青柠汁）；建筑、农业用的石灰；椴树；三个来源各不相关；形容词青柠绿的。|★名词：青柠，酸橙｜名词：石灰｜名词：椴树｜形容词：青柠绿色的|
+P|stratosphere|strato 层 + sphere：离地面十几到五十公里、民航客机巡航的平流层（臭氧层就在这里）；比喻价格、名气高到天上（soar into the stratosphere）。|★名词：平流层｜名词：极高的水平（into the stratosphere）|
+P|coop|关鸡鸭的鸡笼、鸡舍；be cooped up 是像鸡关在笼子里一样憋在狭小空间里出不去（下雨天孩子被关在家里）。|★名词：鸡笼，（家禽）笼舍｜★动词：把…关在狭小空间里（be cooped up）|
+P|militant|milit 士兵：像打仗一样激进、好斗的（militant trade unions 激进的工会）；激进的武装分子，比 activist 更强硬。|★形容词：激进的，好斗的｜★名词：激进分子，好斗分子|
+P|dome|像倒扣的碗一样的半球形屋顶（the dome of the Capitol 美国国会大厦的圆顶）；任何鼓起来的圆形顶部。|★名词：圆顶，穹顶｜名词：圆顶状物|
+P|racketeer|racket（敲诈勒索）的人：靠收保护费、诈骗勒索谋利的黑帮分子（芝加哥黑帮，《教父》里的生意）；动词敲诈勒索。|★名词：诈骗勒索者，从事非法勾当的人｜动词：敲诈勒索，从事非法勾当|
+P|comrade|西班牙语“同屋的人”：共产党、社会主义者间互称的同志；一起打仗、共患难的战友、伙伴（comrades in arms 战友）。|★名词：同志｜★名词：战友，伙伴|
+P|envision|en 进 + vision 视觉：在脑子里看到未来的样子：设想、展望（envision a better future），英式多用 envisage。|★动词：想象，设想|
+P|blockbuster|二战时能炸毁整个街区的巨型炸弹：轰动一时的大片、畅销书（a summer blockbuster 暑期大片）。|★名词：大片，轰动一时的作品、畅销产品｜形容词：非常成功的，轰动的|
+P|sententious|sentence 格言的形容词：动不动就讲大道理、板着脸说教的（a sententious lecture 老学究式的说教），带贬义；简洁精辟、多警句的。|★形容词：说教的，爱讲大道理的｜形容词：简洁精辟的，多警句的|
+P|earring|ear + ring：戴在耳垂上、穿过耳洞或用夹子夹的首饰（a pair of earrings 一副耳坠），钉状的小耳钉叫 stud。|★名词：耳环，耳饰|
+P|silky|silk 的形容词：像丝绸一样柔滑的（silky hair 柔顺的头发）；声音、口感柔和顺滑的（a silky voice 丝滑的嗓音）。|★形容词：丝绸般的，柔滑的｜形容词：（声音等）柔和圆润的|
+P|pneumatic|pneuma 空气：靠压缩空气推动的（pneumatic drill 修马路时突突突震耳的风镐，公交车门开关时的“噗嗤”一声）；打气充起来的（充气轮胎）。|★形容词：气动的｜★形容词：充气的（pneumatic tire）|
+P|mistrust|mis + trust：凭直觉对人不放心（a deep mistrust of politicians），比 distrust 更偏感觉；动词怀疑。|★名词：不信任，猜疑｜★动词：不信任，怀疑|
+P|cooker|cook 的东西：英式里的灶台、炉具（gas cooker 燃气灶）；锅具（rice cooker 电饭煲，pressure cooker 高压锅）；注意 cooker 不是厨师。|★名词：（英）炉灶｜★名词：炊具，锅（rice cooker）|
+P|disease|“疾病”，有明确病因和症状的病；illness 偏患病状态。|★名词：疾病|
+P|inspire|核心是“吹入一口气”：激励鼓舞（inspire sb to do）；给人灵感启发；激起某种情感。比 encourage 更深、带灵感。|★动词：激励，鼓舞（inspire sb to do）｜★动词：给……灵感，启发｜动词：引起，激起（情感）|
+P|board|核心是“木板”：板、黑板、布告板；围着大桌子开会的董事会、委员会；上船（踏上甲板）、上车；旧时饭桌上的伙食，所以有膳食、寄宿。|★名词：木板；板｜★名词：董事会；委员会｜★动词：上（车、船、飞机）（on board）｜名词：黑板；布告板｜名词：膳食｜动词：寄宿，寄膳（boarding school）|
+P|spread|核心是“向四周铺开”：展开、铺开、涂抹；消息疾病扩散传播；可涂的酱；摆开的一桌饭菜。|★动词：传播，扩散（spread-spread-spread）｜★动词：展开，铺开｜★动词：涂，抹｜★名词：传播，扩散｜名词：（可涂抹的）酱｜名词：丰盛的一桌饭菜|
+P|solid|核心是“实心、硬实”：固体的；坚固结实；可靠扎实的；实心、纯的；时间连续不断的（two solid hours）。|★形容词：固体的｜★形容词：坚固的，结实的｜★名词：固体｜形容词：可靠的，扎实的｜形容词：实心的；纯的｜形容词：（时间）连续不断的（two solid hours）|
+P|crash|核心是“猛撞的巨响”：车祸坠机、相撞；股市暴跌；电脑崩溃；巨响；速成的（crash course）。|★名词：车祸，坠机｜★动词：碰撞，坠毁｜★动词：（电脑）崩溃｜名词：（股市）暴跌｜名词：巨响｜形容词：速成的（crash course）|
+P|radiate|核心是“从中心向四周发出”：发光热；散发流露情感（radiate confidence）；向外延伸。|★动词：散发，流露（情感、气质）｜★动词：发出（光、热）｜动词：从中心向外延伸，辐射|
+P|coach|核心是“载人前进的车”：长途大巴、火车客车厢、飞机经济舱；把学生“载”到目标的教练，动词是指导训练。|★名词：教练｜★动词：训练，指导｜名词：（英）长途汽车，大巴｜名词：（火车）客车厢；（飞机）经济舱|
+P|withdraw|核心是“往回拉”：收回撤回；从银行取钱；撤离退出（withdraw from）；情感上退缩、变得孤僻。|★动词：撤回，收回（withdraw-withdrew-withdrawn）｜★动词：取（钱）｜★动词：退出，撤离（withdraw from）｜动词：（情感上）退缩，孤僻|
+P|pass|核心是“经过、越过”：路过；时间流逝；东西从手里传过去（pass the salt）；越过关卡就是通过考试、法案；名词是通行证、传球。|★动词：经过，路过｜★动词：通过（考试）｜★动词：传递，递｜动词：（时间）流逝；度过｜动词：通过（法案）｜名词：通行证；及格；传球|
+P|technique|具体的“技术、技巧”，做某事的特定方法。比 skill 更指方法本身。|★名词：技术，技巧，方法|
+P|homogenize|homo 相同 + gen 种类：把牛奶搅匀、让奶油不浮在上面的均质化；比喻把各地文化、口味弄得千篇一律（全球化让每座城都长得一样）。|★动词：（英 homogenise）使趋同，使单一化｜动词：使（牛奶等）均质化|
+P|gyrate|gyr 圈：绕着圈旋转；跳舞时扭腰摆胯（猫王扭胯的舞姿）；比喻价格、股市上蹿下跳、剧烈波动。|★动词：旋转，扭动（身体）｜动词：（价格等）剧烈波动|
+P|contagious|con + tag 接触：病会通过接触传给别人的（highly contagious 传染性极强）；比喻笑声、情绪会传染、有感染力的（a contagious laugh）。|★形容词：传染性的；（人）患传染病会传人的｜★形容词：（情绪、笑声等）有感染力的|
+P|dictate|核心是“说出来让人照写”：口述听写；命令规定；决定支配（dictate the outcome）。|★动词：命令，规定｜★动词：决定，支配｜动词：口述，使听写|
+P|blur|像没对上焦一样看不清（泪水糊住了视线）；记不清的一团（The day was a blur 那天过得稀里糊涂）；blur the line 是让两者界限不清。|★动词：（使）变模糊｜★名词：模糊的事物；模糊的记忆｜动词：使界限不清（blur the line between）|
+P|senior|核心是“更年长、更资深”：级别高的（senior manager）；年长的；美式里是大四、高三学生；senior citizen 是老年人（委婉）。|★形容词：级别高的，资深的｜★形容词：年长的｜★名词：（美）高年级学生｜名词：老年人（senior citizen）|
+P|rosy|rose 的形容词：脸色红润、粉嘟嘟的（rosy cheeks）；比喻前景一片光明、乐观的（paint a rosy picture 把情况说得一片大好），常暗示过于乐观。|★形容词：红润的，玫瑰色的｜★形容词：（前景）美好的，乐观的|
+P|impervious|im + per + via 路：水、气透不进去的（防水的）；比喻对批评、痛苦刀枪不入、无动于衷的（impervious to criticism）。|★形容词：不受影响的，无动于衷的（impervious to）｜★形容词：不透（水、气等）的|
+P|patchy|patch 补丁：像打满补丁一样这里有那里没的（patchy fog 车开着开着突然一团雾），东一块西一块；水平、信号忽高忽低、断断续续的（他的英语时灵时不灵）。|★形容词：零散分布的，一块一块的｜★形容词：不完整的；时好时坏的|
+P|stage|核心是“一级台子”：舞台；过程中的一级就是阶段；动词是上演、举办（把事情搬上台）。|★名词：阶段｜★名词：舞台｜动词：举办；上演|
+P|labyrinth|希腊神话里关米诺牛怪的迷宫；比喻错综复杂、让人迷失的事物（a labyrinth of narrow streets 迷宫般的小巷，a labyrinth of rules）。|★名词：迷宫｜名词：错综复杂的事物（a labyrinth of）|
+P|transform|trans 跨越 + form 形态：从一种形态彻底变成另一种：改造、变换（transform into）；比 change 程度大得多。|★动词：彻底改变，改造（transform into）｜动词：变换，转变|
+P|attrition|at + tri 磨：一点点磨掉对方实力的消耗（war of attrition 消耗战）；员工离职、自然减员（staff attrition 员工流失）。|★名词：消耗，削弱（war of attrition）｜★名词：（人员）流失，自然减员|
+P|coterminous|co + termin 边界：两地共用一条边界、接壤的（coterminous with France 与法国接壤）；范围、时间完全重合的（任期与议会届期一致）。|★形容词：有共同边界的，接壤的（coterminous with）｜★形容词：范围（或时间）完全重合的|
+P|simultaneous|在同一时刻发生的（同声传译 simultaneous interpretation）；比 at the same time 更书面。|★形容词：同时发生的，同步的|
+P|calamity|突如其来的大灾难（地震、饥荒）；比 disaster 更书面、更带不幸色彩。|★名词：灾难，灾祸|
+P|zucchini|美式：形似黄瓜的绿皮西葫芦；英式叫 courgette。|★名词：西葫芦|
+P|plethora|多到有点泛滥的大量（a plethora of options 选择多到挑花眼）；比 many 更书面。|★名词：过多，大量（a plethora of）|
+P|eerie|安静得诡异、让人后背发凉的（深夜空荡荡的医院走廊）；比 scary 更偏说不清的怪异。|★形容词：怪异的，阴森可怕的|
+P|retaliate|遭到攻击后还手报复（对加征关税进行反制）；比 revenge 更强调对等回击。|★动词：报复，反击（retaliate against）|
+P|monotonous|一成不变、单调到让人犯困的（流水线上的重复劳动、平板的声音）；比 boring 更强调重复。|★形容词：单调乏味的，一成不变的|
+P|facetious|在严肃场合不合时宜地开玩笑的（轻佻的回答）；比 humorous 带贬义。|★形容词：（不合时宜地）开玩笑的，故作诙谐的|
+P|rebuttal|针对对方观点逐条反驳（辩论赛的驳论环节）；比 denial 更强调有理有据。|★名词：反驳，驳斥|
+P|bodyguard|贴身保护名人、要人的保镖（戴墨镜、耳麦的壮汉）；比 guard 更专指保护某个人。|★名词：保镖|
+P|skyscraper|高耸入云的摩天大楼（迪拜塔、上海中心），字面是“刮天的东西”。|★名词：摩天大楼|
+P|amass|日积月累地聚敛财富、收集资料（积攒大量藏书）；比 collect 更强调数量巨大。|★动词：积累，积聚（财富、信息）|
+P|irate|气得火冒三丈的（愤怒的顾客打电话投诉）；比 angry 更强烈、更书面。|★形容词：非常愤怒的|
+P|turncoat|背叛自己阵营、投靠敌方的叛徒（临阵倒戈的人），字面是“把外衣翻过来穿”。|★名词：叛徒，变节者|
+P|complaisant|书面：一味顺从、讨好别人的（对丈夫过于顺从的妻子）；别和 complacent 混。|★形容词：顺从的，殷勤讨好的|
+P|normative|规定“应该怎样”的、规范性的（规范语法）；与描述“实际怎样”的 descriptive 相对。|★形容词：规范性的，标准的|
+P|fad|一窝蜂流行、很快又过去的短暂风潮（指尖陀螺热）；比 trend 更短命、更带贬义。|★名词：一时的风尚，短暂的流行|
+P|headstrong|认准了就不听劝、一意孤行的（倔强任性的年轻人）；比 stubborn 更带冲动。|★形容词：任性固执的，一意孤行的|
+P|prolong|让持续时间变长、拖长（延长寿命、拖延谈判）；比 extend 更多指时间。|★动词：延长，拖延|
+P|monosyllabic|mono（单）+syllabic：只有一个音节的词，如 cat、run；比喻答话只有“嗯”“不”“行”，懒得多说，青少年常被这样形容。|★形容词：（答话）寡言少语的，只说一两个字的｜形容词：单音节的|
+P|ramrod|旧式前装枪炮用来把火药、弹丸捅进枪管的长铁条；因为又直又硬，ramrod straight 形容站姿笔挺，也比喻严厉刻板的人。|★名词：（旧式枪炮的）推弹杆，通条｜★副词：笔直地（ramrod straight）|
+P|automaton|希腊语“自己动的”：古代、中世纪那种上了发条就自己动的机械人偶；比喻做事机械、毫无感情的人。|★名词：行为机械的人，像机器一样的人｜名词：自动机器，自动装置（复数 automata/automatons）|
+P|shiva|两个来源：犹太人亲人去世后在家守丧七天叫 sit shiva，来自希伯来语“七”；印度教主神之一湿婆，主管毁灭与再生，来自梵语。|★名词：（犹太人为亲人守丧的）七日丧期（sit shiva）｜名词：（大写 Shiva）湿婆，印度教主神之一|
+P|publican|拉丁语 publicanus 本指替罗马收税的包税人，《圣经》里被人鄙视的税吏；英国后来借来称呼 public house（酒馆）的老板。|★名词：（英）酒馆老板｜名词：（圣经）税吏|
+P|oreo|美国夹心饼干品牌奥利奥，外面两片黑饼干、中间白色奶油；种族俚语里讽刺“外黑内白”、行事像白人的黑人，有冒犯性。|★名词：奥利奥饼干｜名词：（冒犯）外黑内白、行事像白人的黑人|
+P|rainmaker|原指能求来雨水的巫师；比喻律所、公司里能拉来大客户、带进大笔生意的人，像能让钱如雨下。|★名词：（为公司招揽大客户的）业务能手｜名词：祈雨法师；人工降雨者|
+P|schizoid|心理学里孤僻、冷漠、对人际关系没兴趣的分裂样人格；日常也指自相矛盾、两面派似的反复无常，非专业用法。|★形容词：（人格）分裂样的，孤僻冷漠的｜形容词：自相矛盾的，反复无常的｜名词：分裂样人格者|
+P|carpetbagger|美国内战后提着地毯布做的旅行包、南下捞好处的北方投机者；比喻跑到外地参选、对当地毫无感情的投机政客。|★名词：（到外地捞选票的）投机政客｜名词：（美国内战后南下投机的）北方人|
+P|clean-cut|五官线条清晰利落的；比喻打扮干净整洁、看上去规规矩矩的正派青年，像短发、刮净胡子、穿衬衫，比 neat 更强调“正派”。|★形容词：干净整洁、看着正派的｜形容词：轮廓分明的|
+P|inundation|in（进入）+unda（波浪）：洪水漫过来把田地、城镇淹掉；比喻信件、投诉、申请像潮水一样涌来，比 flood 书面。|★名词：泛滥，淹没｜名词：（信件、请求等的）大量涌来|
+P|shoebox|装鞋子的纸盒，常被拿来放旧照片、信件；比喻又小又方、挤得转不过身的房子或公寓。|★名词：鞋盒｜名词：极狭小的房子或房间|
+P|unfathomable|fathom 是测水深的单位“英寻”：测不到底的深渊；引申为高深莫测、无法理解的（an unfathomable mystery）。|★形容词：难以理解的，高深莫测的｜形容词：深不可测的|
+P|crossfire|两边火力交叉射击的地带；夹在中间的人两头挨枪，所以 caught in the crossfire 是夹在两方争斗中无辜受牵连。|★名词：交叉火力｜★短语：夹在冲突双方中间受牵连（caught in the crossfire）|
+P|bide|古英语“等待、停留”：bide one's time 耐心等待时机、按兵不动，比 wait 更有“蓄势”的意思；“停留、居住”是旧义或方言。|★动词：等待（时机）（bide your time）｜动词：（古、方言）停留，居住|
+P|impregnate|im 进 + pregnant 怀孕：使怀孕、受精；引申为让液体、气味浸透进去（wood impregnated with preservative 浸过防腐剂的木头）。|★动词：使浸透，使充满（impregnate sth with sth）｜★动词：使怀孕，使受精|
+P|merlin|两个来源：灰背隼这种小型猎鹰来自古法语；亚瑟王传说里的巫师梅林来自威尔士语人名 Myrddin，常借指老谋深算的智囊。|★名词：灰背隼｜名词：梅林（亚瑟王传说中的巫师）|
+P|antennae|antenna 的复数：昆虫头上的一对触角；收信号的天线（这个意思复数多用 antennas）；比喻人敏锐的感觉，像触角一样先察觉风吹草动。|★名词：（antenna 的复数）（昆虫的）触角｜名词：天线；敏锐的感觉|
+P|boa|拉丁语“大蛇”：缠绕绞杀猎物的蟒蛇、蚺（boa constrictor）；像蛇一样软软长长、绕在脖子上的羽毛围巾（feather boa），舞台演出常见。|★名词：蟒蛇，蚺（boa constrictor）｜★名词：（女用）羽毛或毛皮长围巾（feather boa）|
+P|parenthesis|希腊语“插在旁边”：插在句中的补充话，用圆括号括起来——所以括号本身也叫 parenthesis，复数 parentheses；英国口语多说 brackets。|★名词：圆括号（复数 parentheses；in parentheses）｜名词：插入语，插话|
+P|keyhole|key + hole：锁上插钥匙的孔，透过它偷看叫 keyhole peeping；keyhole surgery 是只开小孔的微创手术，像通过锁眼做手术。|★名词：钥匙孔，锁眼｜形容词：（手术）微创的（keyhole surgery）|
+P|clod|一块土疙瘩、泥块；比喻像土块一样笨头笨脑的人（clumsy clod 笨手笨脚的家伙），口语带嫌弃。|★名词：土块，泥块｜名词：笨蛋，蠢人|
+P|jowl|下巴两侧、脖子上松垂的肉（常用复数 jowls，像斗牛犬那样）；cheek by jowl 是脸颊挨着下巴——紧挨着、挤在一起。|★名词：下巴两侧的垂肉（常用复数 jowls）｜★短语：cheek by jowl 紧挨着，挤在一起|
+P|prong|叉子、干草叉的尖齿，电源插头的插脚；比喻一项计划分出的几路、几个方面，a three-pronged attack 三路进攻。|★名词：（叉子的）尖齿；（插头的）插脚｜★名词：（计划、攻势等的）方面，一路|
+P|outlier|out + lier（躺着的）：躺在外面、离开群体的东西——统计上明显偏离其他数据的异常值；与众不同的人或事，畅销书《异类》英文名就是 Outliers。|★名词：异常值，离群值｜★名词：与众不同的人或事物，例外|
+P|enchanted|本义是被魔法罩住（童话里被施了咒的城堡、森林）；人被美景、音乐迷住也像中了魔法，心醉神迷，比 charmed 更梦幻、更深。|★形容词：被施了魔法的｜★形容词：陶醉的，着迷的（be enchanted by/with）|
+P|nifty|口语，又巧妙又好用的（a nifty gadget）；比 clever 更轻快俏皮。|★形容词：巧妙实用的，灵巧的（口语）|
+P|crystalline|像水晶一样有规则结构的（晶体的），或清澈透明、闪亮的（crystalline water）；书面。|★形容词：晶体的，结晶的｜形容词：清澈透明的|
+P|cunning|靠心计、骗术达到目的的狡猾；比 clever 带贬义，比 sly 更强调聪明的手段。|★形容词：狡猾的，诡计多端的｜名词：狡猾，诡计|
+P|influx|大量的人、资金、物品像水流一样涌进来（an influx of refugees）；比 arrival 规模大。|★名词：涌入，流入（大量人或物）|
+P|besiege|带兵把城团团围住；引申为请求、记者、问题像围城一样纷纷涌向某人。|★动词：包围，围攻｜★动词：（请求、人群）纷纷涌向，困扰|
+P|insouciance|法语词，对本该操心的事轻松自在、满不在乎的样子；比 carelessness 更优雅潇洒。|★名词：漫不经心，无忧无虑|
+P|turret|核心是“能凸出、可眺望的小塔”：城堡墙角的小塔楼；转用到军械上，指坦克、军舰上能整体转动的炮塔。|★名词：塔楼，角楼｜名词：（坦克、军舰的）炮塔|
+P|precipitate|本义是“头朝下猛栽”：把事情一下子推到眼前是促成（危机）；做事不经考虑、一头冲进去是仓促鲁莽；溶液里的东西骤然“落”下来就是沉淀。和 cause 比，它强调“来得突然、提前爆发”。|★动词：促成，加速（危机等）｜形容词：仓促的，鲁莽的｜动词：（化学）沉淀，析出；（水汽）凝结降下｜名词：沉淀物|
+P|fabulous|来自 fable（寓言）：本义像传说中才有的，引申为好得惊人；口语里就是“棒极了”。|★形容词：极好的，绝妙的（口语）｜形容词：惊人的，巨大的（fabulous wealth）｜形容词：传说中的|
+P|red eye|拍照时闪光灯让眼睛发红；夜里起飞、清晨到达的红眼航班，乘客熬得双眼通红。|★名词：（照片）红眼｜名词：（美口）红眼航班|
+P|white heat|金属烧到发白时的极高温；比喻感情、斗争的最激烈阶段，白热化。|★名词：白热｜名词：（感情、活动的）极度激烈，白热化|
+P|kick start|踩一脚发动摩托车；比喻给停滞的经济、计划猛推一把。|★动词：（用脚踏）发动（摩托车）｜动词：启动，推动，使重新活跃｜名词：推动力，助力|
+P|price tag|商品上的价格标签；比喻某事要付出的代价、费用，a hefty price tag。|★名词：价格标签｜名词：价格，费用，代价|
+P|dry out|湿衣服、土地慢慢晒干；口语里去戒酒所戒酒，像把身体里的酒精“晾干”。|★动词：变干｜动词：戒酒|
+P|closed book|合上的书：难以了解、看不透的人或事；也指已经了结、不再讨论的事。|★名词：难以理解的人或事｜名词：已了结的事|
+P|body blow|拳击里打在躯干上的重拳；比喻对计划、组织的沉重打击，比 setback 更严重。|★名词：沉重打击｜名词：（拳击）击中身体的一拳|
+P|run out of gas|美国说法：汽油用光；比喻人或运动后劲不足、没劲了。|★动词：（美）汽油用光｜动词：（美口）没劲了，后劲不足|
+P|cook up|快速做顿饭；比喻编造借口、策划阴谋，像临时拼凑出来的，cook up a story。|★动词：（口）编造，策划｜动词：（快速）做（饭）|
+P|lead to|像路通向某处：导致某种结果，比 cause 更强调一步步引向。|★动词：导致，造成｜动词：通向|
+P|fall apart|像东西一块块散掉：物件散架；关系、组织瓦解；人精神崩溃，比 break 更强调慢慢垮掉。|★动词：散架，破碎｜★动词：（组织、关系等）瓦解，破裂｜★动词：（人）精神崩溃|
+P|talk into|用话把人“说进去”：劝服某人做某事，talk sb into buying it。|★动词：说服（某人）做（talk sb into doing）|
+P|one-horse town|小得只有一匹马的镇：偏僻乏味、没什么可玩的小地方。|★名词：偏僻乏味的小镇|
+P|fade away|像颜色褪去、声音渐弱：慢慢消失；人一天天衰弱下去。|★动词：逐渐消失｜动词：（人）日渐衰弱，逝去|
+P|take umbrage|umbrage 原意是“阴影”：觉得受了怠慢而不高兴、见怪（正式，略带讽刺）。|★动词：（正式）感到生气，见怪（take umbrage at）|
+P|wade in|蹚水走进去；比喻贸然插手争吵、讨论，常不管不顾。|★动词：（贸然）插手；介入（争吵等）｜动词：涉水进入|
+P|level the score|把记分牌两边拉平：比赛中扳平比分；比喻对曾经吃过的亏报复回来，两不相欠。|★动词：扳平比分｜动词：报仇，扯平|
+P|running sore|一直化脓流水的疮：长期得不到解决、令人头疼的问题。|★名词：化脓的疮｜名词：长期的祸患|
+L|vent|墙上、机器上的通风口、排气孔（air vent）；动词把憋着的情绪发泄出来（vent one's anger on sb 拿某人出气）；give vent to 是发泄。|★动词：发泄（情绪）（vent anger on sb）｜★名词：通风口，排气口｜短语：give vent to 发泄|“通风口”和“发泄”各说各的，没说发泄就是给憋着的火开个口子
+L|mint|清凉的薄荷，薄荷糖；造硬币的铸币厂；动词铸币，newly minted 是新鲜出炉的；in mint condition 是全新完好的。|★名词：薄荷｜★名词：薄荷糖｜★名词：铸币厂｜★动词：铸造（硬币）；使新产生（newly minted）｜形容词：崭新的，完好的（in mint condition）｜名词：（口语）一大笔钱（make a mint）|薄荷和铸币是两个来源，没说明；“崭新”怎么来的也没讲
+L|catwalk|cat + walk：模特走秀的 T 台（strut down the catwalk 在 T 台上走猫步）；高处只容一人通过的窄走道、检修通道。|★名词：（时装表演的）T 台｜名词：（高处的）狭窄走道|T 台和高处的窄走道之间没有关联
+L|canteen|学校、工厂、单位里的食堂（staff canteen 员工食堂，打饭排长队）；行军、露营时挂在腰上的水壶；英式成套餐具盒。|★名词：（工厂、学校等的）食堂｜★名词：（军人、旅行者的）水壶｜名词：成套餐具盒（英）|食堂、水壶、餐具盒只是并排列出
+L|obscurity|obscure 的名词：没人听说过、默默无闻（rise from obscurity 从小透明一夜成名）；文字晦涩得读不懂；昏暗。|★名词：默默无闻，无人知晓｜★名词：晦涩，难懂｜名词：昏暗|默默无闻、晦涩、昏暗都来自“看不清”，没讲
+L|motion|运动、移动（in motion）；动作手势、打手势示意；会议上的提议动议；go through the motions 是走过场。movement 更具体。|★名词：运动，移动（in motion）｜★名词：动作，手势｜名词：提议，动议｜动词：打手势示意（motion sb to do）｜短语：go through the motions 敷衍了事，走过场|运动、手势、提议只是列出
+L|flake|薄片（snowflake）；剥落；口语不靠谱的人、放鸽子。|★名词：薄片，碎片（snowflake）｜动词：剥落，片片脱落｜名词：（口）不可靠的人；动词：失约（flake out）|薄片怎么变成“不靠谱的人”没讲
+L|schooner|两根以上桅杆、挂纵帆的帆船，美国新英格兰渔民常用；也指大号啤酒杯、雪利酒杯，澳洲酒吧里是中等杯。|★名词：（多桅）纵帆船｜名词：大啤酒杯，雪利酒杯|帆船和酒杯只是并排列出，也没说来历不明
+L|payoff|pay off 的名词：努力换来的回报、好结果（a big payoff 丰厚回报）；为封口、办事给的贿赂；离职时的遣散费；故事的结局、包袱。|★名词：回报，（努力的）好结果｜名词：贿赂；封口费｜名词：遣散费｜名词：（故事等的）结局，高潮|回报、贿赂、遣散费只是列出
+L|ministry|minister 的名词：政府的部（Ministry of Education 教育部），美式多用 department；牧师的职务和工作。|★名词：（政府的）部｜名词：牧师职务|政府的部和牧师职务的关系没讲（minister 本义是服务的人）
+L|dispose|dispose of 是把不要的东西处理掉、清除（dispose of waste 处理垃圾）；be disposed to do 是倾向于；击败对手、解决问题。|★动词：处理掉，清除（dispose of sth）｜动词：使倾向于（be disposed to do）｜动词：解决，击败（dispose of sb/sth）|处理掉、倾向于、击败只是列出
+L|stunt|电影里飞车、跳楼的特技（stuntman 替身）；博眼球的噱头（a publicity stunt）；动词阻碍长高（stunted growth 发育不良）。|★名词：特技表演｜★名词：噱头，花招（publicity stunt）｜★动词：阻碍（生长、发展）｜短语：pull a stunt 干蠢事，耍花招|“特技”和“阻碍生长”没有说明是两回事
+L|appreciation|appreciate 的名词：对帮助的感激（in appreciation of）；懂得欣赏（art appreciation 艺术鉴赏）；对情况的理解；资产的升值。|★名词：感激｜★名词：欣赏，鉴赏｜名词：理解，认识｜名词：升值|感激、欣赏、理解、升值只是列出，没讲“看出价值”
+L|wing|翅膀、机翼；建筑的侧翼配楼；政党的派别（left wing）；足球边锋；wing it 是即兴应付。|★名词：翅膀；机翼｜★名词：（建筑）侧翼，配楼｜名词：（政党）派别（left wing）｜名词：（足球等）边锋｜动词：即兴应付（wing it）|翅膀、配楼、派别只是列出
+L|glee|按捺不住的欢喜，常带幸灾乐祸（rub his hands with glee 得意地搓手）；glee club 是合唱团（美剧《欢乐合唱团》Glee）。|★名词：欢喜，高兴（有时指幸灾乐祸）｜短语：合唱团（glee club）|欢喜和合唱团的关系没讲
+L|modesty|modest 的名词：不炫耀、不邀功的谦虚（in all modesty 不是我吹）；穿着举止端庄不暴露；规模不大、适中。|★名词：谦虚，谦逊｜★名词：端庄，（衣着、举止）得体｜名词：适中，不大|谦虚、端庄、适中没有共同的核心
+L|mainline|main + line：主流、正统派的（mainline Protestant churches 主流新教教会）；铁路的干线；俚语把毒品直接注射进静脉。|★形容词：主流的，正统的｜★形容词：（铁路）干线的｜动词：静脉注射（毒品）|主流、铁路干线、注射毒品只是列出
+L|chancellor|德国、奥地利的总理（默克尔总理）；英国财政大臣（Chancellor of the Exchequer）；英国大学挂名的名誉校长、美国某些大学校长。|★名词：（德国、奥地利的）总理｜★名词：（英国）财政大臣（Chancellor of the Exchequer）｜★名词：（美国）大学校长；（英国）大学名誉校长|总理、财政大臣、大学校长只是列出
+L|dead|“死的”；机器坏的、电池没电的；肢体麻木；最深沉的时刻（the dead of night）；副词“完全”（dead tired）。|★形容词：死的｜形容词：（机器）坏的，没电的｜副词：完全地（dead tired）｜名词：死者（the dead）｜形容词：（肢体）麻木的｜名词：最深沉的时刻（in the dead of night）|义项列表换了顺序再列一遍
+L|deep|“深的”；深入、深刻深奥的；声音低沉、颜色深；感情深厚；the deep 是大海。|★形容词：深的｜★副词：深深地，深入地｜形容词：深刻的，深奥的｜形容词：（声音）低沉的；（颜色）深的｜形容词：（感情）深厚的，强烈的｜名词：（the deep）（文学用语）大海，深海|义项列表换了顺序再列一遍
+L|mixed up|脑子乱、情绪混乱，a mixed-up kid；和坏事、坏人有牵连。|★形容词：困惑的，（情绪）混乱的｜形容词：卷入……的，与……有牵连的（mixed up in / with）|困惑和牵连只是列出
+L|hold off|暂缓、推迟做决定；挡住对手的进攻；雨一直没下来，The rain held off。|★动词：推迟，暂缓｜动词：抵挡住，击退｜动词：（雨）没有下|推迟、抵挡、雨没下只是列出，没讲“挡住”
+L|blow out|吹灭蜡烛；轮胎爆胎、保险丝烧断；美国口语里大比分轻松获胜；风暴自行减弱。|★动词：吹灭｜动词：（轮胎）爆裂，（电器）烧坏｜动词：（美）（口）轻松大胜｜动词：（风暴）平息（blow itself out）|吹灭、爆胎、大胜只是列出
+L|get up|起床；站起来；鼓起勇气、加快速度；打扮成某个样子，be got up as a clown。|★动词：起床｜动词：站起来｜动词：鼓起（勇气），加（速）｜动词：打扮，装扮（be got up as）|起床、站起、鼓起勇气只是列出
+L|put straight|把东西摆正、整理好；纠正别人的误解，put the record straight。|★动词：弄整齐，摆正｜动词：纠正（某人的）误解|摆正和纠正误解的关系没讲
+L|stand by|在困难时支持某人；在一旁袖手旁观；待命，standby；坚持说过的话，I stand by what I said。|★动词：支持，忠于（某人）｜动词：袖手旁观｜动词：待命，准备行动｜动词：坚持，信守（说过的话、决定）|支持、旁观、待命只是列出，没讲“站在旁边”
+L|live on|靠一定数额的钱或某种食物过日子，live on $20 a day；人死后名声、精神继续流传。|★动词：靠（收入、食物）生活｜动词：继续存在，流传下去|靠……生活和流传只是列出
+L|see in|迎接新年，see in the New Year；领客人进门；what she sees in him 是她看上他哪一点。|★动词：迎接（新年）｜动词：领（客人）进来｜动词：看中（某人的优点）（what she sees in him）|迎接新年、领进门、看中只是列出
+L|box office|剧院、电影院的售票处；票房收入，a box-office hit 是卖座大片。|★名词：售票处｜名词：票房（收入）|售票处怎么变成票房没讲
+L|pass off|英国说法：活动顺利进行完毕；疼痛、药效慢慢消退；pass sth off as 是冒充。|★动词：（英）（活动等）顺利进行，结束｜动词：（感觉、药效）逐渐消失｜动词：转手，推给别人|顺利进行、消退、冒充只是列出，还漏了“推给别人”
+L|break down|出故障；崩溃痛哭；谈判破裂；分解。|★动词：出故障，抛锚｜动词：情绪崩溃，痛哭｜动词：（谈判、关系）破裂，失败｜动词：分解，细分｜动词：砸开，推倒|义项列表再列一遍
+L|turn in|上交；告发自首；上床睡觉；交出成绩。|★动词：上交，交还｜动词：（向警方）告发；自首（turn oneself in）｜动词：（口）上床睡觉｜动词：取得（成绩），做出（表现）|义项列表再列一遍
+L|call out|大喊；召来；公开指责（call sb out）。|★动词：大声喊｜动词：召来（救援、军队等）｜动词：公开批评，当众质问（call sb out on sth）|义项列表再列一遍
+L|let off|从轻放过；放烟花；排出；放下车。|★动词：放过，从轻处置（let sb off）｜动词：燃放（烟花），引爆｜动词：放出，排出（蒸汽、气味等）｜动词：让（某人）下车|义项列表再列一遍，没讲“放掉”
+L|out of shape|缺乏锻炼身体变差；东西被挤压变形、走样。|★短语：身体状况不佳，缺乏锻炼｜短语：变形，走样|身体变差和变形的关系没讲（shape 是形状，也是体形）
+R|essentially|就本质而言、基本上（essentially the same 本质上一样）；口语里常用来概括“说到底”。|★副词：本质上，基本上|只是换个说法，没有画面、对比
+R|quality|“质量”的好坏；人或物的品质、特性；形容词是优质的。|★名词：质量｜★名词：品质，特性｜形容词：优质的|和释义列表一样
+R|window|窗户；电脑窗口；商店橱窗；能做某事的短暂时机（a window of opportunity）。|★名词：窗户｜★名词：（电脑）窗口｜名词：橱窗｜名词：时机，时间窗口|和释义列表一样
+R|distance|距离；远处（in the distance）；人际的疏远冷淡；动词是与某事撇清关系（distance oneself from）。|★名词：距离｜★名词：远处（in the distance）｜名词：疏远，冷淡｜动词：疏远，与……保持距离（distance oneself from）|和释义列表一样
+R|microbial|由微生物引起或与之有关的（微生物污染、肠道菌群）。|★形容词：微生物的，由微生物引起的|只是“微生物的”换个说法
+R|tubular|管子形状的、用钢管做成的（管状结构、钢管家具）。|★形容词：管状的；由管子制成的|只是“管状的”换个说法
+R|craw|嗉囊；stick in sb's craw 是难以接受。|★名词：（鸟的）嗉囊，（动物的）胃（stick in sb's craw 使人难以接受）|和释义列表一样
+R|papal|跟罗马教皇有关的（教皇通谕、教皇访问）。|★形容词：教皇的|只是“教皇的”换个说法
+R|doctrinal|跟宗教教义、政治学说有关的（教义之争）。|★形容词：教义的，学说的|只是“教义的”换个说法
+R|technologically|从技术水平、科技手段来说（技术上领先的国家，科技上可行）。|★副词：在技术上|只是“在技术上”换个说法
+R|plumage|鸟类身上的全部羽毛（孔雀华丽的羽毛）。|★名词：（鸟的）全身羽毛|和释义列表一样
+R|sentimentalism|过分沉溺于情感、多愁善感的倾向或文风。|★名词：感伤主义，多愁善感|只是换个说法
+R|vitrify|高温下熔融后变成玻璃一样的物质（核废料玻璃固化）。|★动词：（使）玻璃化，（使）变成玻璃状|只是换个说法
+R|rely on|依靠、依赖某人某物，rely on public transport；信任、指望，You can rely on me。|★动词：依靠，依赖｜动词：信任，指望|两个义项都是换个说法，没有画面或对比
+F|hooker|hook 的人：口语里站街拉客的妓女（比 prostitute 更俚俗）；英式橄榄球里争球时用脚钩球的钩球队员。|★名词：妓女（非正式）｜名词：（橄榄球）钩球队员|写成都来自 hook；资料说“妓女”义来历不明，和 hook 无关
+F|salary|按月或年固定发的薪水，多指白领；按小时或周给的工钱是 wage；来自拉丁“盐钱”。|★名词：薪水，工资（月薪或年薪）|“盐钱”说法资料标明没有证据，没加“据说”
+F|seal|核心是“封住”：印章封住文件，动词把信封口密封住；海豹潜水时能封住鼻孔，所以也叫 seal；敲定交易是把事情封死、不再变动。|★动词：封，密封（seal up）｜★名词：印章，图章；封印｜名词：海豹｜动词：确定，敲定（seal a deal）｜名词：密封条|*把海豹硬凑进来；资料说是两个来源
+F|grave|核心是“沉”：人沉在土里就是坟墓；事情沉就是严重的，脸色一沉就是严肃的、庄重的；比 serious 更沉重。|★名词：坟墓｜★形容词：严重的，重大的｜形容词：严肃的，庄重的|*把坟墓和严重硬凑成一个来源；资料说是两个来源
+F|clip|核心是“夹紧”：夹子、夹住；剪刀两片刀刃一夹就是剪，剪下来的一段就是视频片段；压子弹的夹子是弹匣。|★名词：片段，剪辑｜★名词：夹子｜动词：夹住｜动词：剪，修剪｜名词：弹匣，弹夹｜名词：速度（at a fast clip）|*把夹和剪硬凑成一个来源；资料说是两个来源
+F|peer|核心是“平视”：眼睛和你一样高的人就是同龄人、同辈；平着凑近去看就是仔细看；英国贵族彼此平起平坐，也叫 peer。|★名词：同龄人，同辈（peer pressure）｜★动词：凝视，费力地看（peer at）｜名词：（英国）贵族|*把同辈和凝视硬凑成一个来源；资料说是两个来源
+F|crap|粗口：本义是屎，所以胡说八道、破烂东西都叫 crap（This phone is crap 这手机烂透了）；感叹“糟了、该死”。|★名词：（粗）废话，胡说｜★名词：（粗）垃圾，劣质东西｜★形容词：（粗）蹩脚的，糟糕的｜感叹词：（粗）糟了，该死｜名词：（粗）屎|*资料说最早指谷壳、碎渣，“屎”是后来的意思
+F|parka|源自因纽特人的语言：帽檐镶毛、长及大腿的防寒连帽大衣，在雪地里挡风。|★名词：派克大衣，连帽防寒大衣|*资料说来自涅涅茨语，经阿留申语、俄语传入
+# [分拣] 每行：答案|短语|释义列表。Y=该写一句话；N=字面就懂，继续隐藏。
+[分拣]
+Y|pay through the nose|★动词：（口）花大价钱，被狠宰
+Y|have a soft spot for|★动词：偏爱，对…有特别的好感
+Y|talk through one's hat|★动词：（口）信口胡说，不懂装懂
+Y|what's good for the goose is good for the gander|★短语：对一方适用，对另一方也应适用
+Y|cut and thrust|★名词：（英）（辩论、竞争的）唇枪舌剑，激烈交锋
+Y|take sth in stride|★动词：（美）从容应对，泰然处之
+Y|within a hair's breadth|★副词：差一点就，险些（of）
+Y|like a lamb|★副词：温顺地，乖乖地
+Y|on the chopping block|★形容词：面临裁撤的
+Y|armchair critic|★名词：只会空谈的批评者
+Y|there's no love lost between|★短语：……之间毫无好感
+Y|smell blood|★动词：嗅到对手的弱点，准备进攻
+Y|have sth taped|★动词：（英口）对…了如指掌，应付自如
+Y|ride the bench|★动词：（美）（球员）坐冷板凳
+Y|in the year dot|★副词：（英，口）很久很久以前
+Y|old goat|★名词：（口）老色鬼；讨厌的老头
+Y|twinkling of an eye|★名词：一瞬间（in the twinkling of an eye）
+Y|cat's got one's tongue|★短语：（口）哑巴了，一言不发
+Y|wet behind the ears|★形容词：乳臭未干的，没经验的
+Y|see which way the wind blows|★动词：观望风向，见机行事
+Y|blow off steam|★动词：（美，口）发泄情绪，释放精力
+Y|knock sideways|★动词：（英）（口）使大为震惊，使不知所措
+Y|split a gut|★动词：（口）笑破肚皮｜动词：拼命干
+Y|in a hole|★形容词：（口）陷入困境
+Y|joe bloggs|★名词：（英）普通人，老百姓
+Y|through thick and thin|★副词：同甘共苦，不论顺境逆境
+Y|with an iron hand|★副词：以铁腕（统治）
+Y|at the eleventh hour|★副词：在最后关头
+Y|make one's skin crawl|★动词：令人起鸡皮疙瘩，令人厌恶
+Y|pregnant pause|★名词：意味深长的停顿
+N|war on terror|★名词：反恐战争
+N|have no shame|★动词：不知羞耻
+N|bring out the worst in|★动词：激发……最坏的一面
+N|within living memory|★副词：在人们记忆中，当代人记得的时期内
+N|back of|★介词：（美）在…后面
+N|for the better|★副词：好转，向好的方向（change for the better）
+N|never a dull moment|★短语：总有新鲜事，从不无聊
+N|diminishing returns|★名词：收益递减
+N|parking ticket|★名词：违停罚单
+N|and no wonder|★短语：难怪，不足为奇
+N|go abroad|★动词：出国
+N|leveraged buyout|★名词：杠杆收购（主要靠借款收购公司）
+N|in the act of|★介词：正在做……时（当场）
+N|take for example|★动词：以……为例
+N|blood feud|★名词：家族世仇
+N|plead not guilty|★动词：不认罪
+N|on the premises|★副词：在店内，在场所内
+N|earn a living|★动词：谋生
+N|never hurts to ask|★短语：问问又何妨（it never hurts to ask）
+N|speak the same language|★动词：有共同语言，想法一致
+N|or thereabouts|★副词：左右，上下
+N|conventional wisdom|★名词：普遍看法，传统观念
+N|happen to|★动词：发生在…身上｜动词：碰巧（happen to do sth）
+N|be rich in|★短语：富含，盛产
+N|ever so much|★副词：（口）非常，……得多
+N|glory in|★动词：为…而得意，沾沾自喜于
+N|all rights reserved|★短语：版权所有
+N|burn to the ground|★动词：烧成平地
+N|oil rig|★名词：石油钻井平台
+N|by one's own hand|★副词：（正式）亲手（die by one's own hand 自杀）
+# [分拣-单词] 同上，E 层单词。
+[分拣-单词]
+Y|entomological|★形容词：昆虫学的
+Y|polychromatic|★形容词：多色的
+Y|butterfingered|★形容词：手滑的，常拿不住东西的
+Y|ambulate|★动词：行走，走动（正式或医学用语）
+Y|anesthesiology|★名词：麻醉学
+Y|ornithological|★形容词：鸟类学的
+Y|hypodermis|★名词：皮下组织
+Y|deject|★动词：使沮丧，使灰心
+Y|psychopathic|★形容词：精神变态的，冷血无情的
+Y|especial|★形容词：特别的，格外的（正式）
+Y|echocardiogram|★名词：超声心动图
+Y|sanitarium|★名词：疗养院（= sanatorium）
+N|greenish|★形容词：略带绿色的，浅绿的
+N|flagpole|★名词：旗杆
+N|chessboard|★名词：（国际象棋）棋盘
+N|riverbed|★名词：河床
+N|webpage|★名词：网页
+N|rainstorm|★名词：暴雨，暴风雨
+N|sawmill|★名词：锯木厂
+N|shipmate|★名词：同船船员，同船水手
+N|milkshake|★名词：奶昔
+N|treehouse|★名词：树屋
+N|photocopier|★名词：复印机
+N|fortyish|★形容词：四十岁左右的
+N|reusable|★形容词：可重复使用的
+N|godson|★名词：教子
+N|bowstring|★名词：弓弦

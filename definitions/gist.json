@@ -1060,8 +1060,8 @@
   "batch": "repair-C-027"
  },
  "abbot": {
-  "text": "同一个来源，阿拉姆语 abba“父亲”：男修道院院长，女院长是 abbess。",
-  "batch": "repair-E-007"
+  "text": "阿拉姆语 abba“父亲”：男修道院院长，女院长是 abbess。",
+  "batch": "cleanup2-2026-12-22"
  },
  "abbreviate": {
   "text": "ab + brev 短：把一长串字母砍成几个打头的（United States 写成 US，Doctor 写成 Dr.）；把讲话、访问砍短（访问被临时腰斩）。",
@@ -2756,8 +2756,8 @@
   "batch": "repair-C-008"
  },
  "admiralty": {
-  "text": "同一个来源 admiral（海军上将）：旧时英国管理皇家海军的海军部；处理海上航运、船舶纠纷的海事法和海事法庭。",
-  "batch": "repair-D-016"
+  "text": "来自 admiral（海军上将）：旧时英国管理皇家海军的海军部；处理海上航运、船舶纠纷的海事法和海事法庭。",
+  "batch": "cleanup2-2026-12-22"
  },
  "admiration": {
   "text": "admire 的名词：对人才能、品德的钦佩、赞赏（in admiration 钦佩地），比 respect 更带欣赏和仰慕。",
@@ -3512,8 +3512,8 @@
   "batch": "repair-B-098"
  },
  "agar": {
-  "text": "同一个来源，马来语 agar-agar：从红藻中提取的琼脂，做果冻甜点或实验室培养细菌。",
-  "batch": "repair-E-010"
+  "text": "马来语 agar-agar：从红藻中提取的琼脂，做果冻甜点或实验室培养细菌。",
+  "batch": "cleanup2-2026-12-22"
  },
  "agate": {
   "text": "源自西西里岛的阿卡特斯河：带一圈圈彩色条纹的玛瑙。",
@@ -3960,8 +3960,8 @@
   "batch": "repair-D-019"
  },
  "airbus": {
-  "text": "同一个来源：欧洲空中客车公司及其生产的客机，与美国波音竞争。",
-  "batch": "repair-E-002"
+  "text": "欧洲空中客车公司及其生产的客机，与美国波音竞争。",
+  "batch": "cleanup2-2026-12-22"
  },
  "aircraft": {
   "text": "能在空中飞的航空器总称，包括飞机、直升机；单复数同形；比 plane 正式。",
@@ -4236,8 +4236,8 @@
   "batch": "repair-C-028"
  },
  "alderman": {
-  "text": "同一个来源，古英语 ealdorman 长者：美国等地的市议员；旧时英国地位高于普通议员的市政官。",
-  "batch": "repair-E-002"
+  "text": "古英语 ealdorman 长者：美国等地的市议员；旧时英国地位高于普通议员的市政官。",
+  "batch": "cleanup2-2026-12-22"
  },
  "ale": {
   "text": "英国传统的上发酵麦芽啤酒，比 lager 颜色深、口味浓。",
@@ -5016,8 +5016,8 @@
   "batch": "repair-B-034"
  },
  "alp": {
-  "text": "同一个来源，阿尔卑斯山（the Alps）：泛指高耸的雪山；瑞士人说的 alp 是山腰上夏季放牧的高山草场。",
-  "batch": "repair-D-023"
+  "text": "阿尔卑斯山（the Alps）：泛指高耸的雪山；瑞士人说的 alp 是山腰上夏季放牧的高山草场。",
+  "batch": "cleanup2-2026-12-22"
  },
  "alpaca": {
   "text": "南美安第斯山区驯养的羊驼，比美洲驼小，毛长而柔软；它的毛织成的面料保暖轻柔，比羊毛更贵。",
@@ -5080,8 +5080,8 @@
   "batch": "repair-E-031"
  },
  "alt": {
-  "text": "同一个来源，alternate、alternative 的缩写：键盘上切换功能的 Alt 键；主流之外的另类，如 alt-rock；网上的小号、备用账号，游戏里的备用角色。",
-  "batch": "repair-D-025"
+  "text": "alternate、alternative 的缩写：键盘上切换功能的 Alt 键；主流之外的另类，如 alt-rock；网上的小号、备用账号，游戏里的备用角色。",
+  "batch": "cleanup2-2026-12-22"
  },
  "altar": {
   "text": "教堂、寺庙里献祭、做仪式的祭坛、圣坛；lead sb to the altar 是娶某人，婚礼在圣坛前举行。",
@@ -5156,8 +5156,8 @@
   "batch": "repair-E-027"
  },
  "alto": {
-  "text": "同一个来源，意大利语“高”：原指高于男高音的声部，后来成了女声里最低的女低音、中音部；乐器里的中音号，如 alto sax 中音萨克斯。",
-  "batch": "rework-D-003"
+  "text": "意大利语“高”：原指高于男高音的声部，后来成了女声里最低的女低音、中音部；乐器里的中音号，如 alto sax 中音萨克斯。",
+  "batch": "cleanup2-2026-12-22"
  },
  "altogether": {
   "text": "完全（stop altogether 彻底停掉）；加起来一共（$50 altogether）；总的说来；和 all together（大家一起）不同。",
@@ -5260,8 +5260,8 @@
   "batch": "repair-C-003"
  },
  "amazon": {
-  "text": "同一个来源，希腊神话里骁勇善战的女战士：西班牙探险家在南美河边遭遇女战士，就给大河取了这个名；亚马逊公司又借了这条最大的河；也比喻高大强悍的女子。",
-  "batch": "repair-D-018"
+  "text": "希腊神话里骁勇善战的女战士：西班牙探险家在南美河边遭遇女战士，就给大河取了这个名；亚马逊公司又借了这条最大的河；也比喻高大强悍的女子。",
+  "batch": "cleanup2-2026-12-22"
  },
  "ambassador": {
   "text": "派驻外国、代表本国的大使（ambassador to China 驻华大使）；某品牌、事业的形象代表（brand ambassador 品牌大使）。",
@@ -5956,8 +5956,8 @@
   "batch": "repair-E-018"
  },
  "android": {
-  "text": "同一个来源，希腊语 andr“人”+ oid“像”：科幻里外形像人的仿真机器人（区别于普通 robot）；谷歌的安卓系统借了这个名，标志是绿色小机器人。",
-  "batch": "rework-D-005"
+  "text": "希腊语 andr“人”+ oid“像”：科幻里外形像人的仿真机器人（区别于普通 robot）；谷歌的安卓系统借了这个名，标志是绿色小机器人。",
+  "batch": "cleanup2-2026-12-22"
  },
  "anecdotal": {
   "text": "基于个人经历、道听途说而非系统数据的（anecdotal evidence 个例佐证）；常暗示不够科学。",
@@ -6024,8 +6024,8 @@
   "batch": "rework-D-002"
  },
  "angelica": {
-  "text": "同一个来源，拉丁语“天使的草”：一种香草，茎可糖渍成绿色蛋糕装饰。",
-  "batch": "repair-E-017"
+  "text": "拉丁语“天使的草”：一种香草，茎可糖渍成绿色蛋糕装饰。",
+  "batch": "cleanup2-2026-12-22"
  },
  "anger": {
   "text": "愤怒、怒气，名词和动词都可用（anger him 激怒他）；比 rage 弱、比 annoyance 强，形容词 angry。",
@@ -6084,8 +6084,8 @@
   "batch": "repair-E-023"
  },
  "angora": {
-  "text": "同一个来源，土耳其首都安卡拉的旧称：当地的安哥拉山羊、兔、猫都毛长如丝；它们的毛织成的柔软毛线也叫 angora。",
-  "batch": "repair-D-020"
+  "text": "土耳其首都安卡拉的旧称：当地的安哥拉山羊、兔、猫都毛长如丝；它们的毛织成的柔软毛线也叫 angora。",
+  "batch": "cleanup2-2026-12-22"
  },
  "angrily": {
   "text": "带着怒气地（摔门、吼叫）；比 crossly 重，比 furiously 轻。",
@@ -6588,8 +6588,8 @@
   "batch": "repair-B-101"
  },
  "antichrist": {
-  "text": "同一个来源：《圣经》预言末世会出现、冒充基督并与之为敌的人物；小写泛指反对基督教的人，也常被拿来夸张地骂人。",
-  "batch": "repair-D-016"
+  "text": "《圣经》预言末世会出现、冒充基督并与之为敌的人物；小写泛指反对基督教的人，也常被拿来夸张地骂人。",
+  "batch": "cleanup2-2026-12-22"
  },
  "anticipate": {
   "text": "核心是“提前拿到”：预料（anticipate problems）；期盼；提前做准备。比 expect 更强调事先应对。",
@@ -6624,8 +6624,8 @@
   "batch": "repair-B-067"
  },
  "antifa": {
-  "text": "同一个来源，anti-fascist 的缩写：松散的激进反法西斯运动。",
-  "batch": "repair-E-037"
+  "text": "anti-fascist 的缩写：松散的激进反法西斯运动。",
+  "batch": "cleanup2-2026-12-22"
  },
  "antigen": {
   "text": "anti(body) 抗体 + -gen 产生：能刺激身体产生抗体的物质，如病毒表面的蛋白。",
@@ -7032,8 +7032,8 @@
   "batch": "repair-B-098"
  },
  "app": {
-  "text": "同一个来源，application 的缩写：手机、电脑上安装的应用程序。",
-  "batch": "repair-E-002"
+  "text": "application 的缩写：手机、电脑上安装的应用程序。",
+  "batch": "cleanup2-2026-12-22"
  },
  "appal": {
   "text": "英式拼法：让人震惊、感到愤慨（对虐待动物深感震惊）；美式写 appall。",
@@ -7680,8 +7680,8 @@
   "batch": "repair-E-028"
  },
  "argent": {
-  "text": "同一个来源，拉丁语“银”：纹章学里的银色、白色，元素符号 Ag 也由此来；阿根廷（Argentina）就是“白银之国”。",
-  "batch": "repair-D-037"
+  "text": "拉丁语“银”：纹章学里的银色、白色，元素符号 Ag 也由此来；阿根廷（Argentina）就是“白银之国”。",
+  "batch": "cleanup2-2026-12-22"
  },
  "argentine": {
   "text": "Argentina 的形容词：南美那个盛产牛排、探戈和马拉多纳、梅西的国度的（Argentine tango）；那里的人，也说 Argentinian。",
@@ -7732,12 +7732,12 @@
   "batch": "repair-D-012"
  },
  "argus": {
-  "text": "同一个来源：希腊神话里浑身长满一百只眼睛、睡觉也总有眼睛睁着的巨人，替天后看守；所以比喻目光锐利、时刻警惕的看守者。",
-  "batch": "repair-D-017"
+  "text": "希腊神话里浑身长满一百只眼睛、睡觉也总有眼睛睁着的巨人，替天后看守；所以比喻目光锐利、时刻警惕的看守者。",
+  "batch": "cleanup2-2026-12-22"
  },
  "argyle": {
-  "text": "同一个来源，苏格兰阿盖尔郡氏族格纹：几种颜色的菱形格交叠、上面再压斜线，常见于毛衣、袜子，学院风标志。",
-  "batch": "repair-D-020"
+  "text": "苏格兰阿盖尔郡氏族格纹：几种颜色的菱形格交叠、上面再压斜线，常见于毛衣、袜子，学院风标志。",
+  "batch": "cleanup2-2026-12-22"
  },
  "aria": {
   "text": "歌剧里主角独唱、抒发情感的咏叹调（《今夜无人入睡》）。",
@@ -7752,8 +7752,8 @@
   "batch": "repair-D-028"
  },
  "aries": {
-  "text": "同一个来源，拉丁语“公羊”：黄道第一宫，太阳大约三月下旬到四月中旬经过；也指这段时间出生的人，占星说他们冲劲足、急脾气。",
-  "batch": "repair-D-012"
+  "text": "拉丁语“公羊”：黄道第一宫，太阳大约三月下旬到四月中旬经过；也指这段时间出生的人，占星说他们冲劲足、急脾气。",
+  "batch": "cleanup2-2026-12-22"
  },
  "arise": {
   "text": "问题、机会冒出来、出现（if the need arises 如有需要），比 come up 正式；arise from 是由……引起；古义是站起身。",
@@ -7816,8 +7816,8 @@
   "batch": "repair-E-010"
  },
  "armageddon": {
-  "text": "同一个来源，希伯来语“米吉多山”：《圣经·启示录》预言末日善恶两军在此决战；比喻毁灭性的大灾难、世界末日之战，核战争常被称为 nuclear Armageddon。",
-  "batch": "repair-D-022"
+  "text": "希伯来语“米吉多山”：《圣经·启示录》预言末日善恶两军在此决战；比喻毁灭性的大灾难、世界末日之战，核战争常被称为 nuclear Armageddon。",
+  "batch": "cleanup2-2026-12-22"
  },
  "armament": {
   "text": "arm 的名词：一个国家手里的枪炮、导弹、战舰（nuclear armaments 核武库）；冷战时美苏你追我赶地扩充军备（arms race 军备竞赛）。",
@@ -8240,8 +8240,8 @@
   "batch": "repair-B-038"
  },
  "arty": {
-  "text": "同一个来源，art + -y：故作艺术范、附庸风雅的，比 artistic 带贬义。",
-  "batch": "repair-E-009"
+  "text": "art + -y：故作艺术范、附庸风雅的，比 artistic 带贬义。",
+  "batch": "cleanup2-2026-12-22"
  },
  "arugula": {
   "text": "美国说法：带辛辣坚果味的沙拉菜芝麻菜，英国叫 rocket。",
@@ -8924,8 +8924,8 @@
   "batch": "repair-E-031"
  },
  "ascension": {
-  "text": "同一个来源 ascend（上升）：登上（王位）、上升；大写 the Ascension 是耶稣复活后升天，耶稣升天节在复活节后第四十天。",
-  "batch": "rework-D-003"
+  "text": "来自 ascend（上升）：登上（王位）、上升；大写 the Ascension 是耶稣复活后升天，耶稣升天节在复活节后第四十天。",
+  "batch": "cleanup2-2026-12-22"
  },
  "ascent": {
   "text": "往上走的过程：爬山、上升；比喻地位一路往上爬就是崛起；descent（下降）的反面。",
@@ -8944,8 +8944,8 @@
   "batch": "repair-B-090"
  },
  "ascot": {
-  "text": "同一个来源，英国伯克郡的阿斯科特赛马场：皇家赛马会上绅士们戴的宽领巾式领带因此得名，美国叫 ascot，英国更常说 cravat。",
-  "batch": "repair-D-026"
+  "text": "英国伯克郡的阿斯科特赛马场：皇家赛马会上绅士们戴的宽领巾式领带因此得名，美国叫 ascot，英国更常说 cravat。",
+  "batch": "cleanup2-2026-12-22"
  },
  "ascribe": {
   "text": "a 向 + scribe 写：把功劳、原因算在某人某事头上（ascribe his success to luck 把成功归于运气）；认为作品出自某人之手。",
@@ -10720,8 +10720,8 @@
   "batch": "repair-B-104"
  },
  "auburn": {
-  "text": "同一个来源：拉丁语原义是“发白的”，后来与 brown 相混，转指红褐色：头发红棕色的，比 red 深、比 brown 带红。",
-  "batch": "rework-D-001"
+  "text": "拉丁语原义是“发白的”，后来与 brown 相混，转指红褐色：头发红棕色的，比 red 深、比 brown 带红。",
+  "batch": "cleanup2-2026-12-22"
  },
  "auction": {
   "text": "大家当众竞相加价、出价最高者买走的卖法（sold at auction 拍卖成交，auctioneer 拍卖师）；动词 auction off 是拍卖掉。",
@@ -10844,8 +10844,8 @@
   "batch": "repair-B-022"
  },
  "auntie": {
-  "text": "同一个来源，aunt + -ie：口语里对姑妈姨妈的亲昵称呼，也用来叫邻家阿姨。",
-  "batch": "repair-E-011"
+  "text": "aunt + -ie：口语里对姑妈姨妈的亲昵称呼，也用来叫邻家阿姨。",
+  "batch": "cleanup2-2026-12-22"
  },
  "aunty": {
   "text": "-",
@@ -11384,8 +11384,8 @@
   "batch": "repair-P2-012"
  },
  "axel": {
-  "text": "同一个来源，以挪威花样滑冰运动员阿克塞尔·保尔森命名：唯一向前起跳的跳跃，因此要多转半周。",
-  "batch": "repair-E-023"
+  "text": "以挪威花样滑冰运动员阿克塞尔·保尔森命名：唯一向前起跳的跳跃，因此要多转半周。",
+  "batch": "cleanup2-2026-12-22"
  },
  "axial": {
   "text": "沿着或围绕一条轴的（地球的自转轴、轴向压力）。",
@@ -11448,8 +11448,8 @@
   "batch": "repair-D-019"
  },
  "baal": {
-  "text": "同一个来源，闪米特语“主人、主”：古代迦南人崇拜的雨水丰饶之神巴力，《圣经》里被斥为异教偶像，所以泛指邪神、假神。",
-  "batch": "repair-D-032"
+  "text": "闪米特语“主人、主”：古代迦南人崇拜的雨水丰饶之神巴力，《圣经》里被斥为异教偶像，所以泛指邪神、假神。",
+  "batch": "cleanup2-2026-12-22"
  },
  "baba": {
   "text": "几个来源：朗姆酒浸泡的蛋糕 rum baba 来自波兰语“老妇人”；印度对圣者、长辈的尊称来自印地语；儿语里的“宝宝”“爸爸”是牙牙学语。",
@@ -12248,8 +12248,8 @@
   "batch": "repair-E-027"
  },
  "badlands": {
-  "text": "同一个来源，译自法国探险者说的“难以穿越的坏地”：被雨水冲刷成沟壑纵横、寸草不生的荒原。",
-  "batch": "repair-E-009"
+  "text": "译自法国探险者说的“难以穿越的坏地”：被雨水冲刷成沟壑纵横、寸草不生的荒原。",
+  "batch": "cleanup2-2026-12-22"
  },
  "badly": {
   "text": "做得差、糟糕地（play badly）；伤得严重地（badly injured）；need、want 前面是非常、迫切地（badly need help）。",
@@ -12264,8 +12264,8 @@
   "batch": "repair-C-031"
  },
  "bae": {
-  "text": "同一个来源，据说是 babe 的缩略：网络用语里称恋人“宝贝”。",
-  "batch": "repair-E-003"
+  "text": "据说是 babe 的缩略：网络用语里称恋人“宝贝”。",
+  "batch": "cleanup2-2026-12-22"
  },
  "baffle": {
   "text": "让人百思不得其解、彻底难住（The question baffled everyone 这题把所有人都难倒了），比 confuse 更强调摸不着头脑；名词音箱、管道里的挡板。",
@@ -12612,8 +12612,8 @@
   "batch": "repair-E-009"
  },
  "bam": {
-  "text": "同一个来源，拟声：重拳、撞击的“砰”；口语里形容事情一下子就发生了，“然后——砰——就成了”，比 suddenly 更有冲击感。",
-  "batch": "repair-D-034"
+  "text": "拟声：重拳、撞击的“砰”；口语里形容事情一下子就发生了，“然后——砰——就成了”，比 suddenly 更有冲击感。",
+  "batch": "cleanup2-2026-12-22"
  },
  "bambino": {
   "text": "意大利语“婴儿”：小孩子；棒球巨星贝比·鲁斯的绰号就是 The Bambino。",
@@ -12668,8 +12668,8 @@
   "batch": "repair-P1-002"
  },
  "banda": {
-  "text": "同一个来源，西班牙语“乐队”：墨西哥锡那罗亚州一带以大号、小号、长号和鼓为主的铜管乐，节奏欢快；也指演奏这种音乐的乐队。",
-  "batch": "repair-D-030"
+  "text": "西班牙语“乐队”：墨西哥锡那罗亚州一带以大号、小号、长号和鼓为主的铜管乐，节奏欢快；也指演奏这种音乐的乐队。",
+  "batch": "cleanup2-2026-12-22"
  },
  "bandage": {
   "text": "缠在伤口上的绷带（wrap a bandage around 缠上绷带），小创可贴是 Band-Aid；动词用绷带包扎。",
@@ -13420,8 +13420,8 @@
   "batch": "repair-B-088"
  },
  "bastille": {
-  "text": "同一个来源，古法语“堡垒”：巴黎的巴士底监狱象征王权暴政，1789 年 7 月 14 日被民众攻占，这天成为法国国庆日。",
-  "batch": "repair-D-018"
+  "text": "古法语“堡垒”：巴黎的巴士底监狱象征王权暴政，1789 年 7 月 14 日被民众攻占，这天成为法国国庆日。",
+  "batch": "cleanup2-2026-12-22"
  },
  "bastion": {
   "text": "城墙上向外突出的棱堡；比喻守护某种信念、传统的最后堡垒（a bastion of democracy 民主的堡垒，牛津剑桥是传统的堡垒）。",
@@ -14896,8 +14896,8 @@
   "batch": "repair-E-010"
  },
  "beagle": {
-  "text": "同一个来源，来历不明：耳朵长垂、嗅觉灵敏的小型猎犬，原用来猎兔；达尔文环球考察的船也叫 Beagle。",
-  "batch": "repair-E-006"
+  "text": "来历不明：耳朵长垂、嗅觉灵敏的小型猎犬，原用来猎兔；达尔文环球考察的船也叫 Beagle。",
+  "batch": "cleanup2-2026-12-22"
  },
  "beak": {
   "text": "鸟又硬又尖的嘴（a parrot's curved beak 鹦鹉的弯喙）；戏谑里人的大鼻子、鹰钩鼻。",
@@ -15300,8 +15300,8 @@
   "batch": "cleanup-2026-12-20"
  },
  "beau": {
-  "text": "同一个来源，法语 beau 意为“美”：旧式说法里女人的男友、追求者；阴性形式 belle 指美女。",
-  "batch": "repair-E-001"
+  "text": "法语 beau 意为“美”：旧式说法里女人的男友、追求者；阴性形式 belle 指美女。",
+  "batch": "cleanup2-2026-12-22"
  },
  "beautician": {
   "text": "-",
@@ -16032,8 +16032,8 @@
   "batch": "repair-E-017"
  },
  "belle": {
-  "text": "同一个来源，法语“美”的阴性，阳性 beau 指男友：舞会或某地最美的女子。",
-  "batch": "repair-E-001"
+  "text": "法语“美”的阴性，阳性 beau 指男友：舞会或某地最美的女子。",
+  "batch": "cleanup2-2026-12-22"
  },
  "bellflower": {
   "text": "-",
@@ -16252,8 +16252,8 @@
   "batch": "repair-E-022"
  },
  "bender": {
-  "text": "同一个来源 bend（弯）：折弯机、把东西弄弯的人；口语 on a bender 是连着几天狂喝滥饮，出处说法不一。",
-  "batch": "rework-D-003"
+  "text": "来自 bend（弯）：折弯机、把东西弄弯的人；口语 on a bender 是连着几天狂喝滥饮，出处说法不一。",
+  "batch": "cleanup2-2026-12-22"
  },
  "bendy": {
   "text": "一弯就弯、软软的：可弯曲的吸管、橡胶玩具；道路弯弯曲曲的，英国口语，比 flexible 更孩子气。",
@@ -16412,8 +16412,8 @@
   "batch": "repair-C-025"
  },
  "berg": {
-  "text": "同一个来源，德语 Berg“山”：冰山 iceberg 的简称。",
-  "batch": "repair-E-016"
+  "text": "德语 Berg“山”：冰山 iceberg 的简称。",
+  "batch": "cleanup2-2026-12-22"
  },
  "berm": {
   "text": "平地上推起的一道土埂或窄平台：公路旁的路肩、海滩上浪推出的沙坎、挡噪声防洪的土堆，都强调“堆起来的一条边”。",
@@ -16920,8 +16920,8 @@
   "batch": "repair-E-032"
  },
  "bi": {
-  "text": "同一个来源，拉丁语“二”：作前缀表示“双、两”，如 bilingual、bicycle；口语里 bisexual 的缩写，双性恋的。",
-  "batch": "repair-D-035"
+  "text": "拉丁语“二”：作前缀表示“双、两”，如 bilingual、bicycle；口语里 bisexual 的缩写，双性恋的。",
+  "batch": "cleanup2-2026-12-22"
  },
  "biannual": {
   "text": "bi- 二 + annual：一年两次的，别与 biennial（两年一次）混淆。",
@@ -17148,8 +17148,8 @@
   "batch": "repair-P1-028"
  },
  "big brother": {
-  "text": "同一个来源：本义哥哥；奥威尔《一九八四》里无处不在、监视一切的“老大哥”，引申为监控民众的政府。",
-  "batch": "repair-P1-002"
+  "text": "本义哥哥；奥威尔《一九八四》里无处不在、监视一切的“老大哥”，引申为监控民众的政府。",
+  "batch": "cleanup2-2026-12-22"
  },
  "big bucks": {
   "text": "buck 是美元的俗称：口语里“大把的钱”，赚大钱叫 make big bucks。",
@@ -17244,8 +17244,8 @@
   "batch": "repair-P1-003"
  },
  "big lie": {
-  "text": "同一个来源，希特勒在《我的奋斗》里描述的宣传手法：谎言撒得越大越反复，民众反而越信。",
-  "batch": "repair-P1-003"
+  "text": "希特勒在《我的奋斗》里描述的宣传手法：谎言撒得越大越反复，民众反而越信。",
+  "batch": "cleanup2-2026-12-22"
  },
  "big man": {
   "text": "有权势、说话算数的大人物；口语里称呼人“大哥、老兄”，带讨好或调侃。",
@@ -17364,8 +17364,8 @@
   "batch": "repair-E-021"
  },
  "bigfoot": {
-  "text": "同一个来源，big + foot：传说中出没于北美森林、浑身长毛、脚印巨大的野人，同 Sasquatch。",
-  "batch": "repair-E-013"
+  "text": "big + foot：传说中出没于北美森林、浑身长毛、脚印巨大的野人，同 Sasquatch。",
+  "batch": "cleanup2-2026-12-22"
  },
  "bigger fish to fry": {
   "text": "-",
@@ -17576,8 +17576,8 @@
   "batch": "repair-B-072"
  },
  "bing": {
-  "text": "同一个来源，拟声词：叮的一声，常表示一下子想到或完成。",
-  "batch": "repair-E-021"
+  "text": "拟声词：叮的一声，常表示一下子想到或完成。",
+  "batch": "cleanup2-2026-12-22"
  },
  "binge": {
   "text": "一阵子停不下来地暴吃暴喝、疯狂购物（a shopping binge 买买买）；动词暴饮暴食；binge-watch 是一口气刷完整季剧。",
@@ -18072,8 +18072,8 @@
   "batch": "repair-D-024"
  },
  "bitcoin": {
-  "text": "同一个来源，bit + coin：2009 年中本聪推出的第一种去中心化加密货币。",
-  "batch": "repair-E-037"
+  "text": "bit + coin：2009 年中本聪推出的第一种去中心化加密货币。",
+  "batch": "cleanup2-2026-12-22"
  },
  "bite": {
   "text": "“咬”；一口、咬伤叮咬；简单吃点（a bite to eat）；政策困境开始产生痛的影响。",
@@ -18304,8 +18304,8 @@
   "batch": "repair-P1-003"
  },
  "black power": {
-  "text": "同一个来源：六十年代美国黑人运动的口号，强调种族自豪、自决和政治经济独立，比民权运动更激进。",
-  "batch": "repair-P1-003"
+  "text": "六十年代美国黑人运动的口号，强调种族自豪、自决和政治经济独立，比民权运动更激进。",
+  "batch": "cleanup2-2026-12-22"
  },
  "black sheep": {
   "text": "-",
@@ -18412,8 +18412,8 @@
   "batch": "2026-12-19-collection"
  },
  "blackwood": {
-  "text": "同一个来源，black + wood：澳大利亚黑檀等深色硬木，常做家具乐器。",
-  "batch": "repair-E-013"
+  "text": "black + wood：澳大利亚黑檀等深色硬木，常做家具乐器。",
+  "batch": "cleanup2-2026-12-22"
  },
  "bladder": {
   "text": "身体里储存尿液的膀胱（a full bladder 憋尿）；足球、篮球里充气的内胆。",
@@ -19336,8 +19336,8 @@
   "batch": "repair-C-005"
  },
  "bluebird": {
-  "text": "同一个来源：北美蓝色羽毛的小鸣禽蓝鸲，常被当作幸福的象征。",
-  "batch": "repair-E-007"
+  "text": "北美蓝色羽毛的小鸣禽蓝鸲，常被当作幸福的象征。",
+  "batch": "cleanup2-2026-12-22"
  },
  "bluebonnet": {
   "text": "blue + bonnet 女帽：花形像蓝色小帽的羽扇豆，得克萨斯州州花。",
@@ -19356,8 +19356,8 @@
   "batch": "repair-E-010"
  },
  "bluegrass": {
-  "text": "同一个来源：肯塔基州多早熟禾（蓝草），州别名 Bluegrass State；乐手 Bill Monroe 的乐队以此命名，班卓琴快拨的蓝草音乐由此得名。",
-  "batch": "rework-D-001"
+  "text": "肯塔基州多早熟禾（蓝草），州别名 Bluegrass State；乐手 Bill Monroe 的乐队以此命名，班卓琴快拨的蓝草音乐由此得名。",
+  "batch": "cleanup2-2026-12-22"
  },
  "blueprint": {
   "text": "旧时晒图法印出的蓝底白线的建筑设计图；比喻详细的行动计划、蓝图（a blueprint for reform 改革蓝图）。",
@@ -19556,8 +19556,8 @@
   "batch": "repair-B-035"
  },
  "bobcat": {
-  "text": "同一个来源：bob（短截的尾巴）+ cat，北美的短尾猫；美国一种小型滑移装载机品牌 Bobcat 借了这个名，口语泛指小铲车。",
-  "batch": "rework-D-005"
+  "text": "bob（短截的尾巴）+ cat，北美的短尾猫；美国一种小型滑移装载机品牌 Bobcat 借了这个名，口语泛指小铲车。",
+  "batch": "cleanup2-2026-12-22"
  },
  "bobsled": {
   "text": "几个人坐成一排、从冰道上高速冲下的大雪橇，冬奥会项目；英国叫 bobsleigh，《冰上轰天炮》讲的就是牙买加雪车队。",
@@ -19568,8 +19568,8 @@
   "batch": "repair-E-032"
  },
  "bock": {
-  "text": "同一个来源，据说是德国啤酒名城艾恩贝克 Einbeck 的讹读：深色烈性啤酒，Bock 在德语又是公山羊，酒标常画羊。",
-  "batch": "repair-E-032"
+  "text": "据说是德国啤酒名城艾恩贝克 Einbeck 的讹读：深色烈性啤酒，Bock 在德语又是公山羊，酒标常画羊。",
+  "batch": "cleanup2-2026-12-22"
  },
  "bodacious": {
   "text": "美国南方俚语，可能是 bold+audacious：大胆放肆的；超棒的；形容女人身材火辣，带轻佻。",
@@ -19580,8 +19580,8 @@
   "batch": "repair-C-022"
  },
  "bodega": {
-  "text": "同一个来源，西班牙语“储藏室”：西班牙的酒窖、小酒馆；纽约街角的拉美裔小杂货店也叫 bodega，常养着一只店猫。",
-  "batch": "repair-D-020"
+  "text": "西班牙语“储藏室”：西班牙的酒窖、小酒馆；纽约街角的拉美裔小杂货店也叫 bodega，常养着一只店猫。",
+  "batch": "cleanup2-2026-12-22"
  },
  "bodice": {
   "text": "由 bodies 演变而来：连衣裙腰部以上贴身的部分；旧时的紧身胸衣。",
@@ -19672,8 +19672,8 @@
   "batch": "repair-D-027"
  },
  "boer": {
-  "text": "同一个来源，荷兰语“农民”：荷兰移民在南非的后代，现多称阿非利卡人。",
-  "batch": "repair-E-001"
+  "text": "荷兰语“农民”：荷兰移民在南非的后代，现多称阿非利卡人。",
+  "batch": "cleanup2-2026-12-22"
  },
  "bog": {
   "text": "泥炭地沼泽、烂泥塘（peat bog 泥炭沼）；get bogged down 是陷进泥里、比喻被琐事拖住进展；英式俚语里的厕所。",
@@ -19816,8 +19816,8 @@
   "batch": "repair-D-029"
  },
  "bologna": {
-  "text": "同一个来源：意大利城市博洛尼亚以大香肠出名；美国超市里那种粉红色、切片夹三明治的便宜香肠就叫 bologna，常读作 baloney。",
-  "batch": "repair-D-012"
+  "text": "意大利城市博洛尼亚以大香肠出名；美国超市里那种粉红色、切片夹三明治的便宜香肠就叫 bologna，常读作 baloney。",
+  "batch": "cleanup2-2026-12-22"
  },
  "bolshevik": {
   "text": "俄语“多数派”：列宁领导的俄国社会民主工党多数派，后来的苏联共产党；口语里 bolshie 指桀骜不驯、爱唱反调。",
@@ -19896,8 +19896,8 @@
   "batch": "repair-B-086"
  },
  "bona": {
-  "text": "同一个来源，拉丁语“好的”：只用在 bona fide（真正的、真诚的）这类短语里。",
-  "batch": "repair-E-032"
+  "text": "拉丁语“好的”：只用在 bona fide（真正的、真诚的）这类短语里。",
+  "batch": "cleanup2-2026-12-22"
  },
  "bona fide": {
   "text": "拉丁语“善意的”：真正的、货真价实的，a bona fide expert；法律上出于善意的。",
@@ -20000,16 +20000,16 @@
   "batch": "repair-B-082"
  },
  "bonnie": {
-  "text": "同一个来源，苏格兰方言：漂亮可爱的，带亲切的乡土味，同 bonny。",
-  "batch": "repair-E-002"
+  "text": "苏格兰方言：漂亮可爱的，带亲切的乡土味，同 bonny。",
+  "batch": "cleanup2-2026-12-22"
  },
  "bonnie and clyde": {
   "text": "-",
   "batch": "cleanup-2026-12-20"
  },
  "bonny": {
-  "text": "同一个来源，据说来自法语 bon 好：苏格兰和英格兰北部方言，漂亮可爱、健康红润的。",
-  "batch": "repair-E-020"
+  "text": "据说来自法语 bon 好：苏格兰和英格兰北部方言，漂亮可爱、健康红润的。",
+  "batch": "cleanup2-2026-12-22"
  },
  "bonobo": {
   "text": "生活在刚果的倭黑猩猩，与黑猩猩相比更温和、雌性主导。",
@@ -20172,8 +20172,8 @@
   "batch": "repair-D-023"
  },
  "boolean": {
-  "text": "同一个来源，十九世纪英国数学家布尔：他把逻辑写成代数，只有真和假两个值；程序里 true/false 的布尔值、搜索时的 AND/OR 都源自他。",
-  "batch": "repair-D-021"
+  "text": "十九世纪英国数学家布尔：他把逻辑写成代数，只有真和假两个值；程序里 true/false 的布尔值、搜索时的 AND/OR 都源自他。",
+  "batch": "cleanup2-2026-12-22"
  },
  "boom": {
   "text": "核心是“隆隆声”：隆隆响；经济繁荣、激增（baby boom）；船的帆桁、起重机吊臂。",
@@ -20388,8 +20388,8 @@
   "batch": "repair-E-032"
  },
  "boron": {
-  "text": "同一个来源，由硼砂 borax 命名：元素硼，用于耐热玻璃和半导体。",
-  "batch": "repair-E-013"
+  "text": "由硼砂 borax 命名：元素硼，用于耐热玻璃和半导体。",
+  "batch": "cleanup2-2026-12-22"
  },
  "borough": {
   "text": "纽约的五个行政区（曼哈顿、布鲁克林等）、伦敦的自治市区（London boroughs）；英国旧时的自治市镇。",
@@ -20416,8 +20416,8 @@
   "batch": "repair-E-017"
  },
  "bosh": {
-  "text": "同一个来源，土耳其语 boş“空的”：英国老派口语，胡扯、废话。",
-  "batch": "repair-E-032"
+  "text": "土耳其语 boş“空的”：英国老派口语，胡扯、废话。",
+  "batch": "cleanup2-2026-12-22"
  },
  "bosom": {
   "text": "女性的胸部、胸怀；比喻家庭的温暖怀抱（in the bosom of the family 在家人的怀抱里）；bosom friend 是知心好友。",
@@ -20492,8 +20492,8 @@
   "batch": "repair-E-006"
  },
  "botox": {
-  "text": "同一个来源：肉毒杆菌毒素（botulinum toxin）做成的针剂品牌，少量注射能让肌肉放松、抚平皱纹，于是成了“打除皱针”的代名词。",
-  "batch": "repair-D-017"
+  "text": "肉毒杆菌毒素（botulinum toxin）做成的针剂品牌，少量注射能让肌肉放松、抚平皱纹，于是成了“打除皱针”的代名词。",
+  "batch": "cleanup2-2026-12-22"
  },
  "bottle": {
   "text": "瓶子；动词是装瓶；把情绪像装进瓶子一样压住就是 bottle up；英式口语里 bottle 还指勇气（lose one's bottle 吓破胆）。",
@@ -20756,8 +20756,8 @@
   "batch": "repair-B-098"
  },
  "bowie": {
-  "text": "同一个来源，以美国边疆人物吉姆·鲍伊命名的大型猎刀，刀尖上翘。",
-  "batch": "repair-E-002"
+  "text": "以美国边疆人物吉姆·鲍伊命名的大型猎刀，刀尖上翘。",
+  "batch": "cleanup2-2026-12-22"
  },
  "bowl": {
   "text": "两个来源：一是碗、碗状物（a bowl of rice），the Super Bowl 是碗形球场的超级碗；另一个来自法语“球”，在板球、保龄球里是投球。",
@@ -20796,8 +20796,8 @@
   "batch": "rework-D-004"
  },
  "bowser": {
-  "text": "同一个来源，美国鲍泽公司的名字：给飞机加油的油罐车、运水的水罐车，英澳常用；澳大利亚、新西兰也指加油站的加油泵。",
-  "batch": "repair-D-038"
+  "text": "美国鲍泽公司的名字：给飞机加油的油罐车、运水的水罐车，英澳常用；澳大利亚、新西兰也指加油站的加油泵。",
+  "batch": "cleanup2-2026-12-22"
  },
  "bowstring": {
   "text": "-",
@@ -20944,8 +20944,8 @@
   "batch": "repair-E-032"
  },
  "bracken": {
-  "text": "同一个来源：漫山遍野生长、秋天变成褐色的大型蕨丛。",
-  "batch": "repair-E-010"
+  "text": "漫山遍野生长、秋天变成褐色的大型蕨丛。",
+  "batch": "cleanup2-2026-12-22"
  },
  "bracket": {
   "text": "括号 ()、[]；收入、年龄的档次（the 18–24 age bracket 18 到 24 岁年龄段）；墙上托东西的支架；比赛的对阵表；动词把……归为一类。",
@@ -20976,8 +20976,8 @@
   "batch": "cleanup-2026-12-20"
  },
  "brahma": {
-  "text": "同一个来源：印度教的创造神梵天，与毗湿奴、湿婆并列三大神；印度瘤牛被称为“婆罗门牛”，背上有大肉峰，耐热抗病。",
-  "batch": "repair-D-038"
+  "text": "印度教的创造神梵天，与毗湿奴、湿婆并列三大神；印度瘤牛被称为“婆罗门牛”，背上有大肉峰，耐热抗病。",
+  "batch": "cleanup2-2026-12-22"
  },
  "brahmin": {
   "text": "印度种姓制度里地位最高的婆罗门，世代担任祭司、学者；美国人把波士顿老牌名门世家叫 Boston Brahmins，指有教养却排外的上层精英。",
@@ -21220,8 +21220,8 @@
   "batch": "repair-C-013"
  },
  "bravo": {
-  "text": "同一个来源，意大利语“勇敢的、好的”：剧院里观众喊 Bravo! 喝彩，对女演员严格说是 Brava；北约无线电字母表用它代表 B。",
-  "batch": "repair-D-026"
+  "text": "意大利语“勇敢的、好的”：剧院里观众喊 Bravo! 喝彩，对女演员严格说是 Brava；北约无线电字母表用它代表 B。",
+  "batch": "cleanup2-2026-12-22"
  },
  "bravura": {
   "text": "意大利语“勇敢”：炫技式的精湛技艺、华丽表演（a bravura performance 炉火纯青的演奏，郎朗的李斯特）；形容词技艺高超、大胆华丽的。",
@@ -21520,8 +21520,8 @@
   "batch": "repair-P1-003"
  },
  "break the internet": {
-  "text": "同一个来源：原指流量大到把网站服务器挤垮；二零一四年金·卡戴珊的杂志封面用它作标题后，泛指在网上一夜刷屏。",
-  "batch": "repair-P1-029"
+  "text": "原指流量大到把网站服务器挤垮；二零一四年金·卡戴珊的杂志封面用它作标题后，泛指在网上一夜刷屏。",
+  "batch": "cleanup2-2026-12-22"
  },
  "break the mold": {
   "text": "-",
@@ -21900,8 +21900,8 @@
   "batch": "repair-B-092"
  },
  "brie": {
-  "text": "同一个来源，源自巴黎东边的布里地区：外皮白绒、里面软滑的法国奶酪。",
-  "batch": "repair-E-027"
+  "text": "源自巴黎东边的布里地区：外皮白绒、里面软滑的法国奶酪。",
+  "batch": "cleanup2-2026-12-22"
  },
  "brief": {
   "text": "时间短的；说话写东西简短的（in brief 简言之）；动词是简要交代情况（brief sb on）；名词是任务指示、案情摘要。",
@@ -22540,8 +22540,8 @@
   "batch": "2026-12-19-collection"
  },
  "bronco": {
-  "text": "同一个来源，西班牙语“粗野的”：美国西部未驯服、乱尥蹶子的野马。",
-  "batch": "repair-E-017"
+  "text": "西班牙语“粗野的”：美国西部未驯服、乱尥蹶子的野马。",
+  "batch": "cleanup2-2026-12-22"
  },
  "brontosaurus": {
   "text": "brontē 雷 + sauros 蜥蜴：长脖子长尾巴的“雷龙”，曾被并入迷惑龙，2015 年又被恢复为独立属。",
@@ -22796,8 +22796,8 @@
   "batch": "repair-C-017"
  },
  "bubba": {
-  "text": "同一个来源，美国南方口音里 brother 的念法：亲昵地叫“老弟”；也拿来指南方乡下的白人大老粗，带刻板印象。",
-  "batch": "repair-D-018"
+  "text": "美国南方口音里 brother 的念法：亲昵地叫“老弟”；也拿来指南方乡下的白人大老粗，带刻板印象。",
+  "batch": "cleanup2-2026-12-22"
  },
  "bubble": {
   "text": "气泡；经济泡沫；冒泡；与外界隔绝的小圈子（social bubble）。",
@@ -22892,8 +22892,8 @@
   "batch": "repair-E-023"
  },
  "buckeye": {
-  "text": "同一个来源：七叶树的果实油亮褐色，中间一个浅斑，像公鹿的眼睛；这种树是俄亥俄州州树，所以俄亥俄人和州立大学球队都叫 Buckeyes。",
-  "batch": "repair-D-017"
+  "text": "七叶树的果实油亮褐色，中间一个浅斑，像公鹿的眼睛；这种树是俄亥俄州州树，所以俄亥俄人和州立大学球队都叫 Buckeyes。",
+  "batch": "cleanup2-2026-12-22"
  },
  "buckle": {
   "text": "搭扣；扣上；受压弯曲变形、腿发软；屈服；buckle up 是系安全带，buckle down 是开始认真干。",
@@ -23240,8 +23240,8 @@
   "batch": "repair-B-086"
  },
  "bullock": {
-  "text": "同一个来源，bull + -ock 小：阉割过的公牛，性情温顺，用来拉车耕田或育肥。",
-  "batch": "repair-E-011"
+  "text": "bull + -ock 小：阉割过的公牛，性情温顺，用来拉车耕田或育肥。",
+  "batch": "cleanup2-2026-12-22"
  },
  "bullpen": {
   "text": "棒球场边后援投手热身的区域；球队的后援投手群；美式开放式大办公区（警局、报社那种）。",
@@ -23476,8 +23476,8 @@
   "batch": "cleanup-2026-12-20"
  },
  "bunt": {
-  "text": "一般认为同一个来源：牛羊低头用角、额头顶撞；棒球里击球手不挥棒、只把球棒横着轻碰，让球滚不远，像轻轻一顶。",
-  "batch": "repair-D-018"
+  "text": "来历不明，可能和 butt（顶撞）有关：牛羊低头用角、额头顶撞；棒球里击球手不挥棒、只把球棒横着轻碰，让球滚不远，像轻轻一顶。",
+  "batch": "cleanup2-2026-12-22"
  },
  "bunting": {
   "text": "几个来源，都不太确定：节日挂在街上的一串三角彩旗，原指做旗用的薄毛料；一种褐色小鸣禽叫鹀；棒球的“触击”来自动词 bunt（轻顶）。",
@@ -23532,8 +23532,8 @@
   "batch": "repair-B-039"
  },
  "burg": {
-  "text": "同一个来源，日耳曼语“有城墙的城”：中世纪的城堡和堡垒小镇，德国许多地名以 -burg 结尾；美国口语用来随意称呼一座城镇，略带轻视。",
-  "batch": "repair-D-022"
+  "text": "日耳曼语“有城墙的城”：中世纪的城堡和堡垒小镇，德国许多地名以 -burg 结尾；美国口语用来随意称呼一座城镇，略带轻视。",
+  "batch": "cleanup2-2026-12-22"
  },
  "burgeon": {
   "text": "像嫩芽蓬勃冒出（burgeon 原义幼芽）：迅速发展、激增；比 grow 更有“蓬勃”感，书面。",
@@ -23708,8 +23708,8 @@
   "batch": "rework-D-005"
  },
  "burr": {
-  "text": "同一个来源说法不一：刺果、芒刺粘在衣服上，金属切口的毛刺也像它；带卷舌颤音 r 的粗喉音（苏格兰口音），据说像喉咙里卡着刺果。",
-  "batch": "rework-D-004"
+  "text": "来历说法不一：刺果、芒刺粘在衣服上，金属切口的毛刺也像它；带卷舌颤音 r 的粗喉音（苏格兰口音），据说像喉咙里卡着刺果。",
+  "batch": "cleanup2-2026-12-22"
  },
  "burrito": {
   "text": "西班牙语“小驴”：面饼卷着豆子、肉、米饭的墨西哥卷饼。",
@@ -24216,8 +24216,8 @@
   "batch": "cleanup-2026-12-20"
  },
  "buzzard": {
-  "text": "同一个来源，古法语“鵟”：英国指鵟这种中型猛禽；美国移民错把它安到秃鹫头上，所以美式指红头美洲鹫，old buzzard 骂讨厌的老头。",
-  "batch": "rework-D-004"
+  "text": "古法语“鵟”：英国指鵟这种中型猛禽；美国移民错把它安到秃鹫头上，所以美式指红头美洲鹫，old buzzard 骂讨厌的老头。",
+  "batch": "cleanup2-2026-12-22"
  },
  "buzzer": {
   "text": "buzz 的东西：答题抢答器、比赛结束的蜂鸣器（at the buzzer 终场哨响时绝杀）；按了会“嗡”一声的门铃。",
@@ -25076,16 +25076,16 @@
   "batch": "repair-B-105"
  },
  "calico": {
-  "text": "同一个来源，印度港口卡利卡特（Calicut）：最早从那里运来的平纹棉布；美国指印着碎花的棉布，于是毛色斑驳的三花猫也叫 calico。",
-  "batch": "repair-D-013"
+  "text": "印度港口卡利卡特（Calicut）：最早从那里运来的平纹棉布；美国指印着碎花的棉布，于是毛色斑驳的三花猫也叫 calico。",
+  "batch": "cleanup2-2026-12-22"
  },
  "calipers": {
   "text": "caliper 的复数：两只脚夹住物体测量厚度、直径的卡尺、卡钳（游标卡尺）；小儿麻痹患者绑在腿上的金属矫形支架。",
   "batch": "repair-B-106"
  },
  "caliph": {
-  "text": "同一个来源，阿拉伯语 khalīfa“继承者”：穆罕默德之后伊斯兰世界政教合一的领袖。",
-  "batch": "repair-E-016"
+  "text": "阿拉伯语 khalīfa“继承者”：穆罕默德之后伊斯兰世界政教合一的领袖。",
+  "batch": "cleanup2-2026-12-22"
  },
  "caliphate": {
   "text": "伊斯兰教先知穆罕默德去世后，由继承人哈里发统治的政教合一国家，历史上有倭马亚、阿拔斯等王朝。",
@@ -25376,8 +25376,8 @@
   "batch": "repair-C-044"
  },
  "calvary": {
-  "text": "同一个来源，拉丁语“头骨”：耶路撒冷城外耶稣被钉十字架的髑髅地；比喻极大的苦难和磨难，常小写。",
-  "batch": "repair-D-029"
+  "text": "拉丁语“头骨”：耶路撒冷城外耶稣被钉十字架的髑髅地；比喻极大的苦难和磨难，常小写。",
+  "batch": "cleanup2-2026-12-22"
  },
  "calve": {
   "text": "母牛、鲸、大象生下幼崽；冰川前缘大块冰体断裂、轰然坠入海中形成冰山，也叫 calve，像冰川“生”出孩子。",
@@ -25752,8 +25752,8 @@
   "batch": "repair-E-018"
  },
  "canning": {
-  "text": "同一个来源，can 罐头 + -ing：把食物装罐、密封杀菌保存的工艺。",
-  "batch": "repair-E-003"
+  "text": "can 罐头 + -ing：把食物装罐、密封杀菌保存的工艺。",
+  "batch": "cleanup2-2026-12-22"
  },
  "cannon": {
   "text": "古代打仗用的大炮（cannon ball 炮弹）；喷水驱散人群的水炮（water cannon）；loose cannon 是不受控、随时闯祸的人。",
@@ -25784,8 +25784,8 @@
   "batch": "repair-B-040"
  },
  "canola": {
-  "text": "同一个来源，由 Canada + oil 低酸组合而成：加拿大培育的低芥酸油菜及其菜籽油。",
-  "batch": "repair-E-001"
+  "text": "由 Canada + oil 低酸组合而成：加拿大培育的低芥酸油菜及其菜籽油。",
+  "batch": "cleanup2-2026-12-22"
  },
  "canon": {
   "text": "公认的经典作品总集（the Western canon 西方经典）；正史设定、官方设定（与同人的 fanon 相对）；教会法规；音乐里此起彼伏的卡农曲。",
@@ -25844,8 +25844,8 @@
   "batch": "repair-B-098"
  },
  "cantor": {
-  "text": "同一个来源，拉丁语“歌者”：犹太会堂里领唱祈祷文的人，或教堂唱诗班领唱。",
-  "batch": "repair-E-012"
+  "text": "拉丁语“歌者”：犹太会堂里领唱祈祷文的人，或教堂唱诗班领唱。",
+  "batch": "cleanup2-2026-12-22"
  },
  "canvas": {
   "text": "结实的帆布（canvas bag 帆布包）；画油画用的画布及油画本身；比喻展开活动的背景、舞台。",
@@ -26172,8 +26172,8 @@
   "batch": "cleanup-2026-12-20"
  },
  "carbonate": {
-  "text": "同一个来源 carbon：化学里的碳酸盐，如石灰石里的碳酸钙；把二氧化碳打进饮料，carbonated water 就是气泡水。",
-  "batch": "repair-D-028"
+  "text": "来自 carbon：化学里的碳酸盐，如石灰石里的碳酸钙；把二氧化碳打进饮料，carbonated water 就是气泡水。",
+  "batch": "cleanup2-2026-12-22"
  },
  "carbonated": {
   "text": "carbon + -ated：充了二氧化碳、喝着冒气泡的，如可乐、苏打水。",
@@ -26444,8 +26444,8 @@
   "batch": "repair-E-002"
  },
  "carmine": {
-  "text": "同一个来源，阿拉伯语里一种胭脂虫：把这种小虫碾碎提取的天然红色素，用在口红、酸奶里；也指那种鲜艳的深红色。",
-  "batch": "repair-D-030"
+  "text": "阿拉伯语里一种胭脂虫：把这种小虫碾碎提取的天然红色素，用在口红、酸奶里；也指那种鲜艳的深红色。",
+  "batch": "cleanup2-2026-12-22"
  },
  "carnage": {
   "text": "战争、恐袭、车祸造成的血腥大量死伤的惨状；比 slaughter 更强调现场。",
@@ -26640,8 +26640,8 @@
   "batch": "repair-P1-004"
  },
  "carry on": {
-  "text": "同一个来源，“继续往前搬”：继续做下去；口语里大吵大闹、大惊小怪；和人搞暧昧、婚外情。",
-  "batch": "repair-P1-004"
+  "text": "“继续往前搬”：继续做下去；口语里大吵大闹、大惊小怪；和人搞暧昧、婚外情。",
+  "batch": "cleanup2-2026-12-22"
  },
  "carry on with": {
   "text": "-",
@@ -26732,8 +26732,8 @@
   "batch": "cleanup-2026-12-20"
  },
  "carte": {
-  "text": "同一个来源，法语“卡片、纸”：à la carte 是按菜单卡点菜；carte blanche 原指一张白纸让对方随意填写条件，所以是全权委托。",
-  "batch": "repair-D-011"
+  "text": "法语“卡片、纸”：à la carte 是按菜单卡点菜；carte blanche 原指一张白纸让对方随意填写条件，所以是全权委托。",
+  "batch": "cleanup2-2026-12-22"
  },
  "carte blanche": {
   "text": "-",
@@ -26744,8 +26744,8 @@
   "batch": "repair-B-057"
  },
  "cartesian": {
-  "text": "同一个来源：法国哲学家笛卡尔（拉丁名 Cartesius）：“我思故我在”的哲学立场叫 Cartesian；他发明的直角坐标系也以此命名。",
-  "batch": "repair-D-013"
+  "text": "法国哲学家笛卡尔（拉丁名 Cartesius）：“我思故我在”的哲学立场叫 Cartesian；他发明的直角坐标系也以此命名。",
+  "batch": "cleanup2-2026-12-22"
  },
  "cartilage": {
   "text": "关节处、鼻尖耳朵里有弹性的软骨（膝盖软骨磨损）。",
@@ -27480,8 +27480,8 @@
   "batch": "repair-P1-029"
  },
  "catch-22": {
-  "text": "同一个来源，源自海勒同名小说：想免飞必须证明自己疯了，可申请免飞本身就证明你没疯。",
-  "batch": "repair-E-032"
+  "text": "源自海勒同名小说：想免飞必须证明自己疯了，可申请免飞本身就证明你没疯。",
+  "batch": "cleanup2-2026-12-22"
  },
  "catch-all": {
   "text": "catchall 的连字符写法：什么都往里装的杂物箱；笼统的、兜底的条款或分类，如“其他”。",
@@ -27924,8 +27924,8 @@
   "batch": "repair-C-001"
  },
  "celeste": {
-  "text": "同一个来源，法语“天上的”：钢片琴音色清亮如天上传来，《胡桃夹子》里糖梅仙子之舞就用它，也作 celesta；还指那种淡淡的天蓝色。",
-  "batch": "repair-D-022"
+  "text": "法语“天上的”：钢片琴音色清亮如天上传来，《胡桃夹子》里糖梅仙子之舞就用它，也作 celesta；还指那种淡淡的天蓝色。",
+  "batch": "cleanup2-2026-12-22"
  },
  "celestial": {
   "text": "celest 天空：抬头仰望的夜空里的（celestial bodies 日月星辰这些天体）；神仙住的地方那样的（celestial music 仙乐飘飘）。",
@@ -28344,8 +28344,8 @@
   "batch": "repair-B-085"
  },
  "chai": {
-  "text": "同一个来源，与汉语“茶”同源：印度加姜、豆蔻、肉桂煮的香料奶茶。",
-  "batch": "repair-E-032"
+  "text": "与汉语“茶”同源：印度加姜、豆蔻、肉桂煮的香料奶茶。",
+  "batch": "cleanup2-2026-12-22"
  },
  "chain": {
   "text": "链条、链子；一环扣一环的东西：连锁店（chain store）、一连串的事（a chain of events）；动词是用链条锁住。",
@@ -28488,8 +28488,8 @@
   "batch": "cleanup-2026-12-20"
  },
  "chamberlain": {
-  "text": "同一个来源，chamber 内室 + -lain：管理王室寝宫和内务的大臣，英国有宫务大臣 Lord Chamberlain。",
-  "batch": "repair-E-020"
+  "text": "chamber 内室 + -lain：管理王室寝宫和内务的大臣，英国有宫务大臣 Lord Chamberlain。",
+  "batch": "cleanup2-2026-12-22"
  },
  "chambermaid": {
   "text": "chamber 房间 + maid：酒店里负责打扫客房、铺床的女服务员。",
@@ -28852,8 +28852,8 @@
   "batch": "repair-E-006"
  },
  "chardonnay": {
-  "text": "同一个来源，以法国勃艮第的霞多丽村命名：最常见的白葡萄品种和白葡萄酒。",
-  "batch": "repair-E-009"
+  "text": "以法国勃艮第的霞多丽村命名：最常见的白葡萄品种和白葡萄酒。",
+  "batch": "cleanup2-2026-12-22"
  },
  "charge": {
   "text": "核心是“装载上去”：给电池充电；把费用加上就是收费；把罪名加上就是指控；把责任加上就是负责（in charge of）；向前冲锋。",
@@ -29544,8 +29544,8 @@
   "batch": "repair-B-065"
  },
  "chia": {
-  "text": "同一个来源，源自墨西哥纳瓦特尔语：泡水后外面裹一层黏胶的奇亚籽。",
-  "batch": "repair-E-032"
+  "text": "源自墨西哥纳瓦特尔语：泡水后外面裹一层黏胶的奇亚籽。",
+  "batch": "cleanup2-2026-12-22"
  },
  "chianti": {
   "text": "源自意大利托斯卡纳的基安蒂产区：传统上装在草编大肚瓶里的红葡萄酒。",
@@ -29816,8 +29816,8 @@
   "batch": "repair-D-030"
  },
  "chinese wall": {
-  "text": "同一个来源，借长城的意象：投行、律所内部防止敏感信息在部门之间流通的隔离墙，避免利益冲突。",
-  "batch": "repair-P1-005"
+  "text": "借长城的意象：投行、律所内部防止敏感信息在部门之间流通的隔离墙，避免利益冲突。",
+  "batch": "cleanup2-2026-12-22"
  },
  "chinese whispers": {
   "text": "-",
@@ -29840,12 +29840,12 @@
   "batch": "cleanup-2026-12-20"
  },
  "chino": {
-  "text": "一般认为是同一个来源：美军驻菲律宾时穿的卡其斜纹棉布，据说从中国进口，西班牙语叫 chino；如今是常见的休闲长裤。",
-  "batch": "repair-D-013"
+  "text": "来历说法不一，据说因为布料来自中国：美军驻菲律宾时穿的卡其斜纹棉布，西班牙语叫 chino；如今是常见的休闲长裤。",
+  "batch": "cleanup2-2026-12-22"
  },
  "chinook": {
-  "text": "同一个来源：美国西北部的原住民奇努克人；从他们那一带吹来的暖风叫 chinook，能一夜化掉积雪，当地河里最大的鲑鱼也以他们命名。",
-  "batch": "repair-D-012"
+  "text": "美国西北部的原住民奇努克人；从他们那一带吹来的暖风叫 chinook，能一夜化掉积雪，当地河里最大的鲑鱼也以他们命名。",
+  "batch": "cleanup2-2026-12-22"
  },
  "chinstrap": {
   "text": "chin + strap：头盔下系在下巴上的带子；企鹅中有一种叫帽带企鹅。",
@@ -30076,8 +30076,8 @@
   "batch": "cleanup-2026-12-20"
  },
  "choo": {
-  "text": "同一个来源，拟声：choo-choo 是儿语里的火车。",
-  "batch": "repair-E-032"
+  "text": "拟声：choo-choo 是儿语里的火车。",
+  "batch": "cleanup2-2026-12-22"
  },
  "choose": {
   "text": "“选择”，在几个中挑出想要的；choose to do 是决定。比 select 口语，比 pick 正式。",
@@ -30752,8 +30752,8 @@
   "batch": "repair-B-028"
  },
  "citrate": {
-  "text": "同一个来源，citric + -ate：柠檬酸盐，常见于食品添加剂和抗凝剂。",
-  "batch": "repair-E-023"
+  "text": "citric + -ate：柠檬酸盐，常见于食品添加剂和抗凝剂。",
+  "batch": "cleanup2-2026-12-22"
  },
  "citric": {
   "text": "拉丁语 citrus 柑橘：柠檬酸的，柠檬的酸味和许多饮料的酸味都来自它。",
@@ -30848,8 +30848,8 @@
   "batch": "repair-P1-005"
  },
  "civil war": {
-  "text": "同一个来源：一国内部不同派别之间的内战；大写 the Civil War 在美国指南北战争，在英国指十七世纪英国内战。",
-  "batch": "repair-P1-005"
+  "text": "一国内部不同派别之间的内战；大写 the Civil War 在美国指南北战争，在英国指十七世纪英国内战。",
+  "batch": "cleanup2-2026-12-22"
  },
  "civilian": {
   "text": "不是军人、警察的普通平民（civilian casualties 平民伤亡）；民用的（civilian aircraft 民航飞机）。",
@@ -30988,8 +30988,8 @@
   "batch": "rework-D-002"
  },
  "clapper": {
-  "text": "同一个来源 clap（拍、敲）：钟里面来回撞击钟壁发声的钟舌；拍手的人；拍电影时“咔”一合的场记板。",
-  "batch": "repair-D-021"
+  "text": "来自 clap（拍、敲）：钟里面来回撞击钟壁发声的钟舌；拍手的人；拍电影时“咔”一合的场记板。",
+  "batch": "cleanup2-2026-12-22"
  },
  "claptrap": {
   "text": "clap 鼓掌 + trap 圈套：原指演员骗掌声的噱头，后指空洞的废话。",
@@ -31196,8 +31196,8 @@
   "batch": "repair-C-022"
  },
  "cleanly": {
-  "text": "同一个来源 clean：干净利落、一刀两断（断得干净）；燃烧充分、排放少（burn cleanly），都是“不拖泥带水、不留残渣”。",
-  "batch": "rework-D-001"
+  "text": "来自 clean：干净利落、一刀两断（断得干净）；燃烧充分、排放少（burn cleanly），都是“不拖泥带水、不留残渣”。",
+  "batch": "cleanup2-2026-12-22"
  },
  "cleanout": {
   "text": "把东西彻底清空、清理一遍，如清理车库、衣柜；水管上用来疏通堵塞的清扫口。",
@@ -31344,8 +31344,8 @@
   "batch": "repair-B-062"
  },
  "clementine": {
-  "text": "同一个来源，据说以在阿尔及利亚培育它的法国修士克莱芒命名：无籽好剥的小柑橘。",
-  "batch": "repair-E-029"
+  "text": "据说以在阿尔及利亚培育它的法国修士克莱芒命名：无籽好剥的小柑橘。",
+  "batch": "cleanup2-2026-12-22"
  },
  "clench": {
   "text": "用力攥紧拳头、咬紧牙关（clench one's fists 攥紧拳头，clenched teeth 咬牙切齿），常伴随愤怒或忍痛；紧紧夹住。",
@@ -31856,8 +31856,8 @@
   "batch": "repair-D-032"
  },
  "clover": {
-  "text": "同一个来源：三片圆叶的草本植物，四叶的少见，被当作幸运象征；in clover 是过得舒服。",
-  "batch": "repair-E-002"
+  "text": "三片圆叶的草本植物，四叶的少见，被当作幸运象征；in clover 是过得舒服。",
+  "batch": "cleanup2-2026-12-22"
  },
  "cloverleaf": {
   "text": "三叶草叶子的形状；高速公路交叉口那种由四个环形匝道组成、俯看像四叶草的苜蓿叶形立交。",
@@ -32116,16 +32116,16 @@
   "batch": "repair-C-022"
  },
  "cobra": {
-  "text": "同一个来源，葡萄牙语“蛇”：受惊时颈部张开成兜帽状的毒蛇。",
-  "batch": "repair-E-002"
+  "text": "葡萄牙语“蛇”：受惊时颈部张开成兜帽状的毒蛇。",
+  "batch": "cleanup2-2026-12-22"
  },
  "cobweb": {
   "text": "cob（古英语“蜘蛛”）+ web：积满灰尘、没人打扫的旧蜘蛛网；比喻脑子昏沉，clear the cobwebs 是出去走走让头脑清醒。",
   "batch": "rework-D-003"
  },
  "coca": {
-  "text": "同一个来源，来自南美克丘亚语：安第斯山区的灌木，叶子可嚼提神，也可提炼可卡因。",
-  "batch": "repair-E-002"
+  "text": "来自南美克丘亚语：安第斯山区的灌木，叶子可嚼提神，也可提炼可卡因。",
+  "batch": "cleanup2-2026-12-22"
  },
  "cocaine": {
   "text": "从古柯叶中提炼的毒品可卡因，口语 coke；医学上曾用作局部麻醉药。",
@@ -32216,8 +32216,8 @@
   "batch": "repair-C-018"
  },
  "coco": {
-  "text": "同一个来源，葡萄牙语“鬼脸”，因椰子壳上三个孔像人脸：椰子树。",
-  "batch": "repair-E-017"
+  "text": "葡萄牙语“鬼脸”，因椰子壳上三个孔像人脸：椰子树。",
+  "batch": "cleanup2-2026-12-22"
  },
  "cocoa": {
   "text": "可可豆磨成的粉，也指用它冲的热可可饮料；巧克力（chocolate）也由可可制成。",
@@ -32640,8 +32640,8 @@
   "batch": "cleanup-2026-12-20"
  },
  "cold war": {
-  "text": "同一个来源：二战后美苏两大阵营不直接开打、靠军备和宣传对抗的冷战；比喻双方关系冷淡、暗中较劲。",
-  "batch": "repair-P1-005"
+  "text": "二战后美苏两大阵营不直接开打、靠军备和宣传对抗的冷战；比喻双方关系冷淡、暗中较劲。",
+  "batch": "cleanup2-2026-12-22"
  },
  "cold-blooded": {
   "text": "cold + blooded：蛇、蜥蜴这类体温随环境变化的冷血动物（冬天要晒太阳才能动）；比喻冷酷无情、杀人不眨眼的（a cold-blooded murder 冷血谋杀）。",
@@ -32676,8 +32676,8 @@
   "batch": "rework-D-004"
  },
  "coliseum": {
-  "text": "同一个来源，罗马斗兽场 Colosseum 的变体拼法：美国许多大型体育馆、演出场馆叫 Coliseum，借古罗马的宏伟气派。",
-  "batch": "repair-D-022"
+  "text": "罗马斗兽场 Colosseum 的变体拼法：美国许多大型体育馆、演出场馆叫 Coliseum，借古罗马的宏伟气派。",
+  "batch": "cleanup2-2026-12-22"
  },
  "colitis": {
   "text": "colon 结肠 + -itis 炎：结肠发炎，常伴腹痛腹泻。",
@@ -32988,8 +32988,8 @@
   "batch": "repair-C-047"
  },
  "columbine": {
-  "text": "同一个来源：耧斗菜，花瓣像一群鸽子聚在一起（拉丁语“鸽子”）；它是科罗拉多州州花，1999 年发生枪击案的中学以此地名命名。",
-  "batch": "repair-D-015"
+  "text": "耧斗菜，花瓣像一群鸽子聚在一起（拉丁语“鸽子”）；它是科罗拉多州州花，1999 年发生枪击案的中学以此地名命名。",
+  "batch": "cleanup2-2026-12-22"
  },
  "column": {
   "text": "核心是“竖直的一长条”：柱子，表格的纵列，报纸上的竖栏和专栏，人、车排成的纵队。",
@@ -33792,8 +33792,8 @@
   "batch": "repair-B-043"
  },
  "comforter": {
-  "text": "同一个来源 comfort（安慰、使舒适）：安慰人的人；美国把厚厚的被子叫 comforter（英国叫 duvet），盖着让人舒服。",
-  "batch": "rework-D-001"
+  "text": "来自 comfort（安慰、使舒适）：安慰人的人；美国把厚厚的被子叫 comforter（英国叫 duvet），盖着让人舒服。",
+  "batch": "cleanup2-2026-12-22"
  },
  "comfy": {
   "text": "comfortable 的口语简称：舒服的，常形容衣服、沙发，带亲昵感。",
@@ -33948,8 +33948,8 @@
   "batch": "repair-C-002"
  },
  "commie": {
-  "text": "同一个来源 communist 的口语缩写：冷战时期美国人轻蔑地称呼共产党人，带强烈贬义和讽刺。",
-  "batch": "repair-D-019"
+  "text": "communist 的口语缩写：冷战时期美国人轻蔑地称呼共产党人，带强烈贬义和讽刺。",
+  "batch": "cleanup2-2026-12-22"
  },
  "commingle": {
   "text": "书面：混合在一起，尤指不同来源的资金混在一起（挪用客户资金）。",
@@ -35440,8 +35440,8 @@
   "batch": "repair-B-029"
  },
  "congregational": {
-  "text": "同一个来源 congregation（会众、聚集的人群）：教堂会众的（congregational singing 会众合唱）；大写指由各教会会众自治的公理会。",
-  "batch": "rework-D-002"
+  "text": "来自 congregation（会众、聚集的人群）：教堂会众的（congregational singing 会众合唱）；大写指由各教会会众自治的公理会。",
+  "batch": "cleanup2-2026-12-22"
  },
  "congregative": {
   "text": "-",
@@ -36800,8 +36800,8 @@
   "batch": "rework-D-001"
  },
  "coon": {
-  "text": "同一个来源：raccoon 的美国口语缩写是浣熊；后来被用作骂黑人的极端冒犯词，所以现在单用 coon 要特别小心。",
-  "batch": "rework-D-005"
+  "text": "raccoon 的美国口语缩写是浣熊；后来被用作骂黑人的极端冒犯词，所以现在单用 coon 要特别小心。",
+  "batch": "cleanup2-2026-12-22"
  },
  "coop": {
   "text": "关鸡鸭的鸡笼、鸡舍；be cooped up 是像鸡关在笼子里一样憋在狭小空间里出不去（下雨天孩子被关在家里）。",
@@ -37132,16 +37132,16 @@
   "batch": "repair-C-022"
  },
  "corolla": {
-  "text": "同一个来源，拉丁语“小花环”：一朵花全部花瓣合称花冠，丰田卡罗拉也借此命名。",
-  "batch": "repair-E-028"
+  "text": "拉丁语“小花环”：一朵花全部花瓣合称花冠，丰田卡罗拉也借此命名。",
+  "batch": "cleanup2-2026-12-22"
  },
  "corollary": {
   "text": "从前一个事实或命题自然推出来的结果；比 result 更强调“逻辑上必然随之而来”。",
   "batch": "2026-12-19-collection"
  },
  "corona": {
-  "text": "同一个来源，拉丁语“王冠”：日全食时太阳周围的日冕光环；病毒表面突起像王冠，所以叫冠状病毒；科罗娜啤酒也取“王冠”之名。",
-  "batch": "rework-D-002"
+  "text": "拉丁语“王冠”：日全食时太阳周围的日冕光环；病毒表面突起像王冠，所以叫冠状病毒；科罗娜啤酒也取“王冠”之名。",
+  "batch": "cleanup2-2026-12-22"
  },
  "coronal": {
   "text": "来自 corona（冠）：太阳外层日冕的，日冕物质抛射会引发地磁暴；解剖学里把身体从头顶左右切开的那个面叫冠状面。",
@@ -37412,8 +37412,8 @@
   "batch": "repair-B-105"
  },
  "corvette": {
-  "text": "同一个来源，法语：海军里比驱逐舰小、用于护航反潜的轻型护卫舰；雪佛兰的科尔维特跑车借了这个名字，象征轻快灵活。",
-  "batch": "audit-etym-001"
+  "text": "法语：海军里比驱逐舰小、用于护航反潜的轻型护卫舰；雪佛兰的科尔维特跑车借了这个名字，象征轻快灵活。",
+  "batch": "cleanup2-2026-12-22"
  },
  "cos": {
   "text": "几个来源：口语里 cos 是 because 的缩写；长叶生菜因出自希腊科斯岛叫 cos lettuce；数学里是 cosine 的缩写。",
@@ -37440,8 +37440,8 @@
   "batch": "repair-B-036"
  },
  "cosmo": {
-  "text": "同一个来源，cosmopolitan 的缩写：伏特加加蔓越莓汁调成的粉红鸡尾酒，因美剧《欲望都市》流行。",
-  "batch": "repair-E-003"
+  "text": "cosmopolitan 的缩写：伏特加加蔓越莓汁调成的粉红鸡尾酒，因美剧《欲望都市》流行。",
+  "batch": "cleanup2-2026-12-22"
  },
  "cosmological": {
   "text": "研究宇宙起源和结构的宇宙学的（宇宙大爆炸理论、宇宙学常数）。",
@@ -37476,8 +37476,8 @@
   "batch": "repair-D-038"
  },
  "cossack": {
-  "text": "同一个来源，突厥语“自由人、冒险者”，与 Kazakh 同源：俄国南部草原以骑术闻名的武装群体。",
-  "batch": "repair-E-007"
+  "text": "突厥语“自由人、冒险者”，与 Kazakh 同源：俄国南部草原以骑术闻名的武装群体。",
+  "batch": "cleanup2-2026-12-22"
  },
  "cosset": {
   "text": "无微不至地宠爱、娇惯（被父母宠坏的独生子）；比 pamper 更强调保护过度。",
@@ -38116,8 +38116,8 @@
   "batch": "repair-D-015"
  },
  "covid": {
-  "text": "同一个来源，coronavirus disease 2019 的缩写：新冠肺炎。",
-  "batch": "repair-E-037"
+  "text": "coronavirus disease 2019 的缩写：新冠肺炎。",
+  "batch": "cleanup2-2026-12-22"
  },
  "cow": {
   "text": "母牛、奶牛（泛指牛用 cattle）；动词是吓唬、威吓使人屈服（be cowed into silence 被吓得不敢出声）；holy cow 是“天哪”。",
@@ -38772,8 +38772,8 @@
   "batch": "repair-C-039"
  },
  "cretaceous": {
-  "text": "同一个来源，拉丁语 creta（白垩）：恐龙时代最后一个纪，因当时海底沉积了大量白垩而得名，末尾小行星撞击让恐龙灭绝。",
-  "batch": "repair-D-016"
+  "text": "拉丁语 creta（白垩）：恐龙时代最后一个纪，因当时海底沉积了大量白垩而得名，末尾小行星撞击让恐龙灭绝。",
+  "batch": "cleanup2-2026-12-22"
  },
  "cretin": {
   "text": "旧时医学指先天甲状腺功能不足导致的呆小症患者；后来变成骂人“白痴”，冒犯性强，不宜使用。",
@@ -38820,8 +38820,8 @@
   "batch": "repair-E-026"
  },
  "crick": {
-  "text": "同一个来源，来历不详：睡姿不对或扭了一下，脖子、后背像卡住一样又酸又痛，a crick in the neck 就是落枕。",
-  "batch": "repair-D-025"
+  "text": "来历不详：睡姿不对或扭了一下，脖子、后背像卡住一样又酸又痛，a crick in the neck 就是落枕。",
+  "batch": "cleanup2-2026-12-22"
  },
  "cricket": {
   "text": "英联邦国家流行、用扁平球板击球的板球（play cricket）；夏夜里唧唧叫的蟋蟀；英式 It's not cricket 是不公平、不地道。",
@@ -39004,8 +39004,8 @@
   "batch": "repair-B-067"
  },
  "croc": {
-  "text": "同一个来源 crocodile 的缩写：口语里的鳄鱼；洞洞鞋品牌 Crocs 也借鳄鱼水陆两栖、皮实耐用的形象命名。",
-  "batch": "repair-D-016"
+  "text": "crocodile 的缩写：口语里的鳄鱼；洞洞鞋品牌 Crocs 也借鳄鱼水陆两栖、皮实耐用的形象命名。",
+  "batch": "cleanup2-2026-12-22"
  },
  "crochet": {
   "text": "法语“小钩子”：用一根带钩的针勾出镂空花样的钩针编织（钩桌布、杯垫、毛线娃娃）；动词钩织。",
@@ -39912,8 +39912,8 @@
   "batch": "repair-E-020"
  },
  "cupid": {
-  "text": "同一个来源，罗马神话里的爱神丘比特：背着弓箭、长翅膀的胖男孩，被他的箭射中就会坠入爱河；play Cupid 是替人牵线做媒。",
-  "batch": "repair-D-025"
+  "text": "罗马神话里的爱神丘比特：背着弓箭、长翅膀的胖男孩，被他的箭射中就会坠入爱河；play Cupid 是替人牵线做媒。",
+  "batch": "cleanup2-2026-12-22"
  },
  "cupidity": {
   "text": "书面：对钱财的贪婪；比 greed 更书面，与爱神丘比特同出拉丁语 cupido（欲望）。",
@@ -40444,16 +40444,16 @@
   "batch": "repair-B-091"
  },
  "cutie": {
-  "text": "同一个来源，cute + -ie：口语里可爱的人，cutie pie 是小可爱。",
-  "batch": "repair-E-012"
+  "text": "cute + -ie：口语里可爱的人，cutie pie 是小可爱。",
+  "batch": "cleanup2-2026-12-22"
  },
  "cutlass": {
   "text": "旧时水手和海盗用的宽刃短弯刀，海盗电影里常见。",
   "batch": "repair-E-013"
  },
  "cutler": {
-  "text": "同一个来源，拉丁语 culter 刀：制造或出售刀具的人，cutlery（刀叉餐具）同源。",
-  "batch": "repair-E-016"
+  "text": "拉丁语 culter 刀：制造或出售刀具的人，cutlery（刀叉餐具）同源。",
+  "batch": "cleanup2-2026-12-22"
  },
  "cutlery": {
   "text": "cutler（刀匠）的名词：英式里吃饭用的刀、叉、勺统称（餐桌上摆的一整套餐具，美式叫 silverware）；美式里刀具。",
@@ -40700,8 +40700,8 @@
   "batch": "repair-C-029"
  },
  "dai": {
-  "text": "同一个来源：主要生活在中国云南西双版纳一带的傣族，以泼水节闻名。",
-  "batch": "repair-E-003"
+  "text": "主要生活在中国云南西双版纳一带的傣族，以泼水节闻名。",
+  "batch": "cleanup2-2026-12-22"
  },
  "daily": {
   "text": "按天来的：每天一次、日常的（daily routine 日常作息）；每天出一期的报纸叫 a daily；比 everyday 更强调“每天一次”的节奏。",
@@ -40744,12 +40744,12 @@
   "batch": "repair-C-009"
  },
  "dal": {
-  "text": "同一个来源，梵语“劈开”：去皮劈开的豆子，及印度用它炖成的豆糊，配米饭或烤饼吃。",
-  "batch": "repair-E-012"
+  "text": "梵语“劈开”：去皮劈开的豆子，及印度用它炖成的豆糊，配米饭或烤饼吃。",
+  "batch": "cleanup2-2026-12-22"
  },
  "dale": {
-  "text": "同一个来源，古英语：英格兰北部开阔的山谷，如约克郡山谷 Yorkshire Dales。",
-  "batch": "repair-E-016"
+  "text": "古英语：英格兰北部开阔的山谷，如约克郡山谷 Yorkshire Dales。",
+  "batch": "cleanup2-2026-12-22"
  },
  "dalek": {
   "text": "英国科幻剧《神秘博士》里的外星机器怪物，长得像胡椒瓶，高喊“消灭！”。",
@@ -40904,8 +40904,8 @@
   "batch": "repair-B-059"
  },
  "dang": {
-  "text": "同一个来源，damn 的美式委婉说法：Dang it! 是“该死”，dang good 是“真他妈好”但不算粗口，带乡土味。",
-  "batch": "repair-D-035"
+  "text": "damn 的美式委婉说法：Dang it! 是“该死”，dang good 是“真他妈好”但不算粗口，带乡土味。",
+  "batch": "cleanup2-2026-12-22"
  },
  "danger": {
   "text": "危险（in danger）；危险的人或物；可能出坏事（danger that）。risk 偏可能性，danger 偏处境。",
@@ -41136,8 +41136,8 @@
   "batch": "repair-C-044"
  },
  "dauphin": {
-  "text": "同一个来源，源自法国多菲内地区，其纹章上有海豚：法国王太子的称号。",
-  "batch": "repair-E-019"
+  "text": "源自法国多菲内地区，其纹章上有海豚：法国王太子的称号。",
+  "batch": "cleanup2-2026-12-22"
  },
  "davenport": {
   "text": "都来自人名，但据说不是同一人：英国的小型斜面写字台据说是为一位 Davenport 上尉做的；美国旧称长沙发、沙发床据说得名于制造商。",
@@ -42024,8 +42024,8 @@
   "batch": "repair-C-046"
  },
  "deco": {
-  "text": "同一个来源，法语 décoratif：二三十年代流行的装饰艺术风格 art deco，几何线条、对称、金属光泽，纽约克莱斯勒大厦是代表。",
-  "batch": "repair-D-037"
+  "text": "法语 décoratif：二三十年代流行的装饰艺术风格 art deco，几何线条、对称、金属光泽，纽约克莱斯勒大厦是代表。",
+  "batch": "cleanup2-2026-12-22"
  },
  "decode": {
   "text": "de + code：把密码、电码破译出来（decode the Enigma 破译二战德军恩尼格玛密码）；读懂别人话里的意思、肢体语言。",
@@ -42956,8 +42956,8 @@
   "batch": "repair-D-024"
  },
  "demi": {
-  "text": "同一个来源，法语“一半”：作前缀表示半、部分，如 demigod（半神）、demitasse（小咖啡杯）。",
-  "batch": "repair-E-016"
+  "text": "法语“一半”：作前缀表示半、部分，如 demigod（半神）、demitasse（小咖啡杯）。",
+  "batch": "cleanup2-2026-12-22"
  },
  "demigod": {
   "text": "demi（一半）+god：希腊神话里神与凡人生下的半神，如赫拉克勒斯；比喻被崇拜者奉若神明的人，体育明星、领袖。",
@@ -43620,8 +43620,8 @@
   "batch": "repair-C-026"
  },
  "derrick": {
-  "text": "同一个来源：十七世纪伦敦一个绞刑吏姓 Derrick，绞架因此得名；后来指形似绞架的起重吊杆，再到油井上的高大铁架。",
-  "batch": "repair-D-013"
+  "text": "十七世纪伦敦一个绞刑吏姓 Derrick，绞架因此得名；后来指形似绞架的起重吊杆，再到油井上的高大铁架。",
+  "batch": "cleanup2-2026-12-22"
  },
  "derriere": {
   "text": "法语“后面”：委婉或调侃地说屁股。",
@@ -44128,8 +44128,8 @@
   "batch": "repair-B-091"
  },
  "deuce": {
-  "text": "同一个来源，古法语“二”：骰子、纸牌里的两点；网球 40 平时一方须连得两分才赢，故叫 deuce；旧时 what the deuce 是“见鬼”。",
-  "batch": "repair-D-026"
+  "text": "古法语“二”：骰子、纸牌里的两点；网球 40 平时一方须连得两分才赢，故叫 deuce；旧时 what the deuce 是“见鬼”。",
+  "batch": "cleanup2-2026-12-22"
  },
  "deus ex machina": {
   "text": "拉丁语“机器里降下的神”：古希腊戏剧用吊车放神仙下来解围：硬塞进故事的牵强结局。",
@@ -44324,8 +44324,8 @@
   "batch": "repair-B-079"
  },
  "diablo": {
-  "text": "同一个来源，西班牙语“魔鬼”：口语里借指魔鬼；美式菜单上 diablo sauce 是辣得像地狱火一样的酱料。",
-  "batch": "repair-D-038"
+  "text": "西班牙语“魔鬼”：口语里借指魔鬼；美式菜单上 diablo sauce 是辣得像地狱火一样的酱料。",
+  "batch": "cleanup2-2026-12-22"
  },
  "diabolic": {
   "text": "diabolos 魔鬼：魔鬼的、恶魔般的；残忍狠毒得像出自地狱的（a diabolic plot 恶毒的阴谋）；diabolical 在英式口语里还指糟透了。",
@@ -44540,8 +44540,8 @@
   "batch": "repair-P1-030"
  },
  "dickens": {
-  "text": "同一个来源，是 devil 的委婉替代，与作家狄更斯无关：What the dickens? 是“到底怎么回事”，as cute as the dickens 是“可爱得要命”。",
-  "batch": "repair-D-023"
+  "text": "是 devil 的委婉替代，与作家狄更斯无关：What the dickens? 是“到底怎么回事”，as cute as the dickens 是“可爱得要命”。",
+  "batch": "cleanup2-2026-12-22"
  },
  "dickhead": {
   "text": "粗俗骂人话，相当于“蠢货、混蛋”，正式场合别用。",
@@ -44928,8 +44928,8 @@
   "batch": "repair-C-043"
  },
  "dildo": {
-  "text": "同一个来源，来历不明：形似阴茎的性用品；英澳俚语里拿来骂人“蠢货”，非常粗俗，正式场合不说。",
-  "batch": "repair-D-025"
+  "text": "来历不明：形似阴茎的性用品；英澳俚语里拿来骂人“蠢货”，非常粗俗，正式场合不说。",
+  "batch": "cleanup2-2026-12-22"
  },
  "dilemma": {
   "text": "di 二 + lemma 前提：两个选择都不好、进退两难的困境（in a dilemma），比 problem 更强调二选一。",
@@ -45104,8 +45104,8 @@
   "batch": "repair-E-015"
  },
  "dino": {
-  "text": "同一个来源，dinosaur 的口语截短：恐龙，常用于儿童语境。",
-  "batch": "repair-E-016"
+  "text": "dinosaur 的口语截短：恐龙，常用于儿童语境。",
+  "batch": "cleanup2-2026-12-22"
  },
  "dinosaur": {
   "text": "dino 恐怖 + saur 蜥蜴：远古的恐龙；比喻过时落伍的人或机构（an old dinosaur 老古董）。",
@@ -45180,8 +45180,8 @@
   "batch": "cleanup-2026-12-20"
  },
  "dipper": {
-  "text": "同一个来源 dip（浸、舀）：伸进水里舀水的长柄勺；北斗七星排成勺子形状叫 Big Dipper；一种潜入溪流觅食、不停点头的鸟叫河乌。",
-  "batch": "repair-D-016"
+  "text": "来自 dip（浸、舀）：伸进水里舀水的长柄勺；北斗七星排成勺子形状叫 Big Dipper；一种潜入溪流觅食、不停点头的鸟叫河乌。",
+  "batch": "cleanup2-2026-12-22"
  },
  "dippy": {
   "text": "口语：傻乎乎、有点糊涂、心不在焉的，比 silly 更带呆萌；英国儿语里 dippy eggs 是蛋黄流心、可以拿面包条蘸着吃的煮蛋。",
@@ -45260,8 +45260,8 @@
   "batch": "repair-B-101"
  },
  "dirk": {
-  "text": "同一个来源，来历不明：苏格兰高地人插在腰间的长匕首，比 dagger 更有地方色彩。",
-  "batch": "repair-E-012"
+  "text": "来历不明：苏格兰高地人插在腰间的长匕首，比 dagger 更有地方色彩。",
+  "batch": "cleanup2-2026-12-22"
  },
  "dirt": {
   "text": "弄脏东西的污垢、尘土；美式指松散的泥土（dirt road 土路）；比喻见不得人的丑闻、黑料（dig up dirt on sb）；dirt cheap 是贱得像泥。",
@@ -46188,8 +46188,8 @@
   "batch": "2026-12-20-round-02"
  },
  "disorderly": {
-  "text": "同一个来源 disorder：杂乱无章的；法律上 disorderly conduct 是扰乱治安、酗酒闹事的行为。",
-  "batch": "rework-D-002"
+  "text": "来自 disorder：杂乱无章的；法律上 disorderly conduct 是扰乱治安、酗酒闹事的行为。",
+  "batch": "cleanup2-2026-12-22"
  },
  "disorganize": {
   "text": "dis + organize：把原本有条理的东西搞乱；disorganized 是丢三落四、没条理的（a disorganized person 桌面像垃圾堆、总找不到钥匙的人）。",
@@ -46476,8 +46476,8 @@
   "batch": "repair-D-027"
  },
  "diss": {
-  "text": "同一个来源 disrespect 的缩写：嘻哈圈里当众贬损、嘲讽别人，diss track 是专门骂对手的歌；口语、偏年轻。",
-  "batch": "repair-D-021"
+  "text": "disrespect 的缩写：嘻哈圈里当众贬损、嘲讽别人，diss track 是专门骂对手的歌；口语、偏年轻。",
+  "batch": "cleanup2-2026-12-22"
  },
  "dissatisfaction": {
   "text": "觉得不够好、不满意（对服务、工资不满）；比 anger 轻，偏失望。",
@@ -47156,8 +47156,8 @@
   "batch": "cleanup-2026-12-20"
  },
  "do or die": {
-  "text": "同一个来源，彭斯诗句“不成功便成仁”：要么做成、要么死，形容破釜沉舟的决心。",
-  "batch": "repair-P1-006"
+  "text": "彭斯诗句“不成功便成仁”：要么做成、要么死，形容破釜沉舟的决心。",
+  "batch": "cleanup2-2026-12-22"
  },
  "do out of": {
   "text": "口语：用不正当手段让人失去本该得到的东西，do sb out of their share。",
@@ -47320,8 +47320,8 @@
   "batch": "repair-B-028"
  },
  "docker": {
-  "text": "同一个来源 dock（码头）：码头装卸工；软件 Docker 借集装箱的比喻，把程序和运行环境打包成“容器”。",
-  "batch": "rework-D-001"
+  "text": "来自 dock（码头）：码头装卸工；软件 Docker 借集装箱的比喻，把程序和运行环境打包成“容器”。",
+  "batch": "cleanup2-2026-12-22"
  },
  "docket": {
   "text": "美国法院待审的案件日程表（on the docket 排上日程）；泛指议程、待办事项；英国指货物附带的单据、标签。",
@@ -47408,8 +47408,8 @@
   "batch": "repair-B-104"
  },
  "dodo": {
-  "text": "同一个来源，一说是葡萄牙语“傻瓜”：毛里求斯岛上不会飞、不怕人、十七世纪被吃光的渡渡鸟；as dead as a dodo 是彻底消失、过时；也骂人笨蛋。",
-  "batch": "repair-D-024"
+  "text": "一说是葡萄牙语“傻瓜”：毛里求斯岛上不会飞、不怕人、十七世纪被吃光的渡渡鸟；as dead as a dodo 是彻底消失、过时；也骂人笨蛋。",
+  "batch": "cleanup2-2026-12-22"
  },
  "doe": {
   "text": "母鹿或母兔；《音乐之声》Do-Re-Mi 第一句就唱“Doe, a deer”。",
@@ -47488,8 +47488,8 @@
   "batch": "repair-D-027"
  },
  "doggy": {
-  "text": "同一个来源 dog 加小称 -y：儿语里的“狗狗”；doggy bag 是餐馆把吃剩的打包带走（借口带回去喂狗）。",
-  "batch": "repair-D-011"
+  "text": "来自 dog 加小称 -y：儿语里的“狗狗”；doggy bag 是餐馆把吃剩的打包带走（借口带回去喂狗）。",
+  "batch": "cleanup2-2026-12-22"
  },
  "doggy bag": {
   "text": "-",
@@ -47980,8 +47980,8 @@
   "batch": "repair-D-027"
  },
  "doppler": {
-  "text": "同一个来源，奥地利物理学家多普勒：声源靠近时音调变高、远离时变低的多普勒效应，救护车鸣笛就是；用这个原理测速的雷达、看血流的超声。",
-  "batch": "repair-D-031"
+  "text": "奥地利物理学家多普勒：声源靠近时音调变高、远离时变低的多普勒效应，救护车鸣笛就是；用这个原理测速的雷达、看血流的超声。",
+  "batch": "cleanup2-2026-12-22"
  },
  "dork": {
   "text": "美国口语：呆头呆脑、不合群的人，比 nerd 少了“聪明”这层意思。",
@@ -48680,12 +48680,12 @@
   "batch": "repair-E-014"
  },
  "drake": {
-  "text": "同一个来源：公鸭，尾巴上有一撮上卷的羽毛，母鸭叫 duck。",
-  "batch": "repair-E-018"
+  "text": "公鸭，尾巴上有一撮上卷的羽毛，母鸭叫 duck。",
+  "batch": "cleanup2-2026-12-22"
  },
  "dram": {
-  "text": "同一个来源，希腊语 drachma（古钱币和重量单位）：药剂用的小重量单位；苏格兰人说来一小口威士忌叫 a dram；亚美尼亚货币名也由此来。",
-  "batch": "repair-D-014"
+  "text": "希腊语 drachma（古钱币和重量单位）：药剂用的小重量单位；苏格兰人说来一小口威士忌叫 a dram；亚美尼亚货币名也由此来。",
+  "batch": "cleanup2-2026-12-22"
  },
  "drama": {
   "text": "在舞台、电视上演的戏剧、剧集；现实中像演戏一样充满冲突的事件、闹剧（no drama 别闹事）；形容词 dramatic。",
@@ -49856,8 +49856,8 @@
   "batch": "repair-B-079"
  },
  "duma": {
-  "text": "同一个来源，俄语“思想、商议”：俄罗斯议会下院国家杜马。",
-  "batch": "repair-E-019"
+  "text": "俄语“思想、商议”：俄罗斯议会下院国家杜马。",
+  "batch": "cleanup2-2026-12-22"
  },
  "dumb": {
   "text": "核心是“说不出话”：哑的（旧、冒犯）；美式口语笨的；dumb down 是降低难度。",
@@ -50176,8 +50176,8 @@
   "batch": "repair-E-032"
  },
  "dyer": {
-  "text": "同一个来源，dye 染 + -r：给布料、纱线染色的工匠；也是常见英文姓氏。",
-  "batch": "repair-E-002"
+  "text": "dye 染 + -r：给布料、纱线染色的工匠；也是常见英文姓氏。",
+  "batch": "cleanup2-2026-12-22"
  },
  "dying breed": {
   "text": "快要灭绝的一类：越来越少见的某种人，如老派手艺人。",
@@ -50364,8 +50364,8 @@
   "batch": "repair-D-018"
  },
  "earl": {
-  "text": "同一个来源，古英语 eorl 贵族：英国伯爵，位于侯爵之下、子爵之上，妻子称 countess。",
-  "batch": "repair-E-005"
+  "text": "古英语 eorl 贵族：英国伯爵，位于侯爵之下、子爵之上，妻子称 countess。",
+  "batch": "cleanup2-2026-12-22"
  },
  "earldom": {
   "text": "-",
@@ -50676,8 +50676,8 @@
   "batch": "repair-P2-013"
  },
  "easy street": {
-  "text": "同一个来源，二十世纪初美国俚语：住在“安逸大街”上——生活富足无忧，on easy street。",
-  "batch": "repair-P1-007"
+  "text": "二十世纪初美国俚语：住在“安逸大街”上——生活富足无忧，on easy street。",
+  "batch": "cleanup2-2026-12-22"
  },
  "easy target": {
   "text": "一打就中的靶子：容易被攻击、批评的对象，软柿子。",
@@ -50828,8 +50828,8 @@
   "batch": "repair-E-032"
  },
  "ebony": {
-  "text": "同一个来源：乌木是又黑又沉的硬木，做钢琴黑键；由木色引申为乌黑发亮的，ebony and ivory 黑白琴键也比喻黑人和白人。",
-  "batch": "rework-D-001"
+  "text": "乌木是又黑又沉的硬木，做钢琴黑键；由木色引申为乌黑发亮的，ebony and ivory 黑白琴键也比喻黑人和白人。",
+  "batch": "cleanup2-2026-12-22"
  },
  "ebook": {
   "text": "-",
@@ -52236,8 +52236,8 @@
   "batch": "repair-D-038"
  },
  "emery": {
-  "text": "同一个来源，希腊语 smyris：用来打磨的天然磨料金刚砂，emery board 是指甲锉。",
-  "batch": "repair-E-020"
+  "text": "希腊语 smyris：用来打磨的天然磨料金刚砂，emery board 是指甲锉。",
+  "batch": "cleanup2-2026-12-22"
  },
  "emigrant": {
   "text": "移出国外的人。immigrant 是移入者。",
@@ -52516,8 +52516,8 @@
   "batch": "repair-B-107"
  },
  "emu": {
-  "text": "同一个来源：澳大利亚不会飞的大鸟鸸鹋，体型仅次于鸵鸟，跑得飞快。",
-  "batch": "repair-E-007"
+  "text": "澳大利亚不会飞的大鸟鸸鹋，体型仅次于鸵鸟，跑得飞快。",
+  "batch": "cleanup2-2026-12-22"
  },
  "emulate": {
   "text": "带着敬佩之心去效仿、力求赶上（emulate his success 效仿他的成功），比 imitate 更积极、想超越；电脑模拟其他系统（emulator 模拟器）。",
@@ -52896,8 +52896,8 @@
   "batch": "repair-E-021"
  },
  "endo": {
-  "text": "同一个来源，希腊语 endon 内：endoscope 内窥镜、endocrine 内分泌的前缀。",
-  "batch": "repair-E-032"
+  "text": "希腊语 endon 内：endoscope 内窥镜、endocrine 内分泌的前缀。",
+  "batch": "cleanup2-2026-12-22"
  },
  "endocrinal": {
   "text": "-",
@@ -54124,8 +54124,8 @@
   "batch": "repair-D-022"
  },
  "ergo": {
-  "text": "同一个来源，拉丁语“因此”：书面或调侃地说“所以”，笛卡尔的 cogito, ergo sum 即“我思故我在”。",
-  "batch": "repair-E-021"
+  "text": "拉丁语“因此”：书面或调侃地说“所以”，笛卡尔的 cogito, ergo sum 即“我思故我在”。",
+  "batch": "cleanup2-2026-12-22"
  },
  "ergonomic": {
   "text": "ergon 工作 + nomos 规律：按人体结构设计、用着不累的，如人体工学椅。",
@@ -54508,8 +54508,8 @@
   "batch": "repair-B-053"
  },
  "ether": {
-  "text": "同一个来源，希腊语“上层的清澈空气”：古人以为天空充满“以太”；无线电波在空中传播也说 the ether；化学上的乙醚和加密货币以太币都借了这个名。",
-  "batch": "rework-D-002"
+  "text": "希腊语“上层的清澈空气”：古人以为天空充满“以太”；无线电波在空中传播也说 the ether；化学上的乙醚和加密货币以太币都借了这个名。",
+  "batch": "cleanup2-2026-12-22"
  },
  "ethereal": {
   "text": "轻盈缥缈、不像人间的（空灵的歌声、仙气飘飘的美）；比 delicate 更带超凡感。",
@@ -54900,8 +54900,8 @@
   "batch": "repair-P1-007"
  },
  "evening star": {
-  "text": "同一个来源：傍晚西方天空最先出现的亮星，其实是金星，古人以为与晨星是两颗星。",
-  "batch": "repair-P1-007"
+  "text": "傍晚西方天空最先出现的亮星，其实是金星，古人以为与晨星是两颗星。",
+  "batch": "cleanup2-2026-12-22"
  },
  "evenly": {
   "text": "even（平）的副词：均匀、平均地（spread evenly 抹匀，evenly matched 势均力敌）；语气平静、不动声色地。",
@@ -55208,8 +55208,8 @@
   "batch": "repair-C-042"
  },
  "ex": {
-  "text": "同一个来源，拉丁语“从……出来”：ex-wife 这类前缀单独成词，指前夫、前妻、前任恋人；商务上 ex works 是“在工厂交货”。",
-  "batch": "repair-D-018"
+  "text": "拉丁语“从……出来”：ex-wife 这类前缀单独成词，指前夫、前妻、前任恋人；商务上 ex works 是“在工厂交货”。",
+  "batch": "cleanup2-2026-12-22"
  },
  "ex gratia": {
   "text": "-",
@@ -55580,8 +55580,8 @@
   "batch": "cleanup-2026-12-20"
  },
  "exe": {
-  "text": "同一个来源，executable 的截短：Windows 上双击就能运行的程序文件扩展名。",
-  "batch": "repair-E-016"
+  "text": "executable 的截短：Windows 上双击就能运行的程序文件扩展名。",
+  "batch": "cleanup2-2026-12-22"
  },
  "exec": {
   "text": "executive 的口语简称：公司高管（广告公司的高管）。",
@@ -58968,8 +58968,8 @@
   "batch": "2026-12-20-round-02"
  },
  "fez": {
-  "text": "同一个来源，以摩洛哥城市菲斯命名：红色平顶、带黑穗的圆筒毡帽。",
-  "batch": "repair-E-019"
+  "text": "以摩洛哥城市菲斯命名：红色平顶、带黑穗的圆筒毡帽。",
+  "batch": "cleanup2-2026-12-22"
  },
  "fiance": {
   "text": "已订婚、准备结婚的未婚夫；未婚妻是 fiancée，法语借词。",
@@ -59156,8 +59156,8 @@
   "batch": "rework-D-001"
  },
  "fife": {
-  "text": "同一个来源，德语 Pfeife 管子：音调尖亮的小横笛，常与鼓配合奏军乐。",
-  "batch": "repair-E-010"
+  "text": "德语 Pfeife 管子：音调尖亮的小横笛，常与鼓配合奏军乐。",
+  "batch": "cleanup2-2026-12-22"
  },
  "fifteen": {
   "text": "十五；fifteen minutes of fame 是“昙花一现的名气”；网球里第一分叫 fifteen。",
@@ -59504,8 +59504,8 @@
   "batch": "repair-P1-030"
  },
  "final solution": {
-  "text": "同一个来源：纳粹德语 Endlösung 的直译，指对犹太人的系统屠杀计划，带极其沉重的历史含义。",
-  "batch": "repair-P1-008"
+  "text": "纳粹德语 Endlösung 的直译，指对犹太人的系统屠杀计划，带极其沉重的历史含义。",
+  "batch": "cleanup2-2026-12-22"
  },
  "finale": {
   "text": "演出、剧集最后高潮的终场、大结局（烟花压轴的终曲）；比 ending 更带隆重收尾感。",
@@ -59664,8 +59664,8 @@
   "batch": "cleanup-2026-12-20"
  },
  "finger-pointing": {
-  "text": "同一个来源，finger + pointing：出了事大家伸手指着别人、互相推卸责任。",
-  "batch": "repair-E-033"
+  "text": "finger + pointing：出了事大家伸手指着别人、互相推卸责任。",
+  "batch": "cleanup2-2026-12-22"
  },
  "fingerboard": {
   "text": "finger + board：小提琴、吉他颈上手指按弦的那块长板。",
@@ -59740,8 +59740,8 @@
   "batch": "repair-D-025"
  },
  "fintech": {
-  "text": "同一个来源，financial technology 的缩写：移动支付、网络借贷等金融科技。",
-  "batch": "repair-E-037"
+  "text": "financial technology 的缩写：移动支付、网络借贷等金融科技。",
+  "batch": "cleanup2-2026-12-22"
  },
  "fir": {
   "text": "常绿的冷杉，树形呈塔状，常用作圣诞树。",
@@ -59880,8 +59880,8 @@
   "batch": "repair-D-011"
  },
  "firestone": {
-  "text": "同一个来源，fire + stone：能耐火或敲出火星的石头；美国轮胎品牌则取自创始人的姓。",
-  "batch": "repair-E-030"
+  "text": "fire + stone：能耐火或敲出火星的石头；美国轮胎品牌则取自创始人的姓。",
+  "batch": "cleanup2-2026-12-22"
  },
  "firestorm": {
   "text": "大火烧得太猛，自己卷起狂风、越烧越旺的火暴（二战轰炸城市）；比喻一下子炸开的强烈抗议、舆论风暴，比 controversy 激烈得多。",
@@ -60084,8 +60084,8 @@
   "batch": "repair-P1-008"
  },
  "first world problem": {
-  "text": "同一个来源，出自冷战时“第一世界”的说法：发达国家里有钱人的小烦恼，如 Wi-Fi 太慢，带自嘲。",
-  "batch": "repair-P1-030"
+  "text": "出自冷战时“第一世界”的说法：发达国家里有钱人的小烦恼，如 Wi-Fi 太慢，带自嘲。",
+  "batch": "cleanup2-2026-12-22"
  },
  "first-rate": {
   "text": "一流的、顶尖水准的（一流的厨师）；比 excellent 更口语。",
@@ -60292,8 +60292,8 @@
   "batch": "cleanup-2026-12-20"
  },
  "fitch": {
-  "text": "同一个来源，来自中古荷兰语：艾鼬的毛皮，旧时做衣领和画笔。",
-  "batch": "repair-E-017"
+  "text": "来自中古荷兰语：艾鼬的毛皮，旧时做衣领和画笔。",
+  "batch": "cleanup2-2026-12-22"
  },
  "fitful": {
   "text": "睡一会儿醒一会儿、风刮一阵停一阵的（整夜辗转难眠 fitful sleep）。",
@@ -60472,8 +60472,8 @@
   "batch": "cleanup-2026-12-20"
  },
  "flagstaff": {
-  "text": "同一个来源，flag + staff 杆：旗杆；美国亚利桑那州有座城市以此为名。",
-  "batch": "repair-E-030"
+  "text": "flag + staff 杆：旗杆；美国亚利桑那州有座城市以此为名。",
+  "batch": "cleanup2-2026-12-22"
  },
  "flagstone": {
   "text": "flag 石板 + stone：铺路、铺院子用的大块平整石板。",
@@ -61008,8 +61008,8 @@
   "batch": "2026-12-19-collection"
  },
  "flipper": {
-  "text": "同一个来源 flip（翻、拍）：海豹、海龟拍水的鳍状肢；潜水穿的脚蹼；弹珠机里翻起来拍球的挡板；快买快卖赚差价的倒卖者（house flipper 炒房者）。",
-  "batch": "rework-D-003"
+  "text": "来自 flip（翻、拍）：海豹、海龟拍水的鳍状肢；潜水穿的脚蹼；弹珠机里翻起来拍球的挡板；快买快卖赚差价的倒卖者（house flipper 炒房者）。",
+  "batch": "cleanup2-2026-12-22"
  },
  "flipside": {
   "text": "唱片翻过来的 B 面，放主打歌之外的歌；比喻事情不太被注意的另一面，常是代价或负面，比 downside 更中性。",
@@ -61168,8 +61168,8 @@
   "batch": "repair-E-033"
  },
  "floss": {
-  "text": "同一个来源，丝绵、丝线一类的柔软纤维：清洁牙缝的细线、刺绣用的丝线；英国人把一团丝絮似的棉花糖叫 candy floss。",
-  "batch": "repair-D-013"
+  "text": "丝绵、丝线一类的柔软纤维：清洁牙缝的细线、刺绣用的丝线；英国人把一团丝絮似的棉花糖叫 candy floss。",
+  "batch": "cleanup2-2026-12-22"
  },
  "flotation": {
   "text": "float 的名词：浮在水上（flotation device 救生衣、浮板）；英式里公司首次发行股票上市（stock market flotation）。",
@@ -61652,8 +61652,8 @@
   "batch": "repair-B-044"
  },
  "foley": {
-  "text": "同一个来源，以好莱坞音效师杰克·弗利命名：在录音棚里模拟脚步、开门等声音为影片配音效。",
-  "batch": "repair-E-002"
+  "text": "以好莱坞音效师杰克·弗利命名：在录音棚里模拟脚步、开门等声音为影片配音效。",
+  "batch": "cleanup2-2026-12-22"
  },
  "foliage": {
   "text": "foli 叶子：一棵树或一片植物上所有的枝叶（autumn foliage 秋叶，dense foliage 茂密的枝叶），不可数。",
@@ -62644,8 +62644,8 @@
   "batch": "rework-D-002"
  },
  "foregoing": {
-  "text": "同一个来源，fore 前 + go：前面已经说过的、上述的（the foregoing discussion）；the foregoing 是前述内容，法律、公文用语。",
-  "batch": "rework-D-003"
+  "text": "fore 前 + go：前面已经说过的、上述的（the foregoing discussion）；the foregoing 是前述内容，法律、公文用语。",
+  "batch": "cleanup2-2026-12-22"
  },
  "foregone conclusion": {
   "text": "-",
@@ -62756,8 +62756,8 @@
   "batch": "repair-C-017"
  },
  "forester": {
-  "text": "同一个来源，forest + -er：管理和巡护森林的林务员。",
-  "batch": "repair-E-003"
+  "text": "forest + -er：管理和巡护森林的林务员。",
+  "batch": "cleanup2-2026-12-22"
  },
  "forestry": {
   "text": "管理、培育森林和采伐木材的林业，也指这门学科。",
@@ -63316,8 +63316,8 @@
   "batch": "repair-D-031"
  },
  "foxy": {
-  "text": "同一个来源 fox：狐狸在西方象征狡猾，所以 foxy 先是“诡计多端”；美国俚语里引申为女人性感撩人；也可就指狐狸那种红褐色。",
-  "batch": "repair-D-012"
+  "text": "来自 fox：狐狸在西方象征狡猾，所以 foxy 先是“诡计多端”；美国俚语里引申为女人性感撩人；也可就指狐狸那种红褐色。",
+  "batch": "cleanup2-2026-12-22"
  },
  "foyer": {
   "text": "剧院、酒店进门后的大厅，观众中场休息时站着聊天的地方；家里的玄关也叫 foyer。",
@@ -63424,8 +63424,8 @@
   "batch": "rework-D-002"
  },
  "francophone": {
-  "text": "同一个来源，franco-（法国的）+phone（声音）：母语或日常用语是法语的人和地区，如魁北克、西非多国；对应讲英语的 anglophone。",
-  "batch": "repair-D-021"
+  "text": "franco-（法国的）+phone（声音）：母语或日常用语是法语的人和地区，如魁北克、西非多国；对应讲英语的 anglophone。",
+  "batch": "cleanup2-2026-12-22"
  },
  "frank": {
   "text": "坦白直率、有话直说的（to be frank 说实话，a frank discussion 坦诚的讨论），比 honest 更强调不绕弯子；美式口语里热狗肠。",
@@ -63652,8 +63652,8 @@
   "batch": "repair-E-027"
  },
  "freedman": {
-  "text": "同一个来源，freed + man：被解放的奴隶，常指古罗马或美国内战后的黑人。",
-  "batch": "repair-E-007"
+  "text": "freed + man：被解放的奴隶，常指古罗马或美国内战后的黑人。",
+  "batch": "cleanup2-2026-12-22"
  },
  "freedom": {
   "text": "free 的名词：想做就能做的自由；不受某种坏东西干扰是 freedom from（freedom from fear）；比 liberty 更日常。",
@@ -63872,8 +63872,8 @@
   "batch": "repair-C-045"
  },
  "freudian": {
-  "text": "同一个来源：奥地利心理学家弗洛伊德学说的；Freudian slip 是说漏嘴，被认为泄露了潜意识里的真实想法。",
-  "batch": "rework-D-001"
+  "text": "奥地利心理学家弗洛伊德学说的；Freudian slip 是说漏嘴，被认为泄露了潜意识里的真实想法。",
+  "batch": "cleanup2-2026-12-22"
  },
  "freudian slip": {
   "text": "-",
@@ -64036,8 +64036,8 @@
   "batch": "repair-B-096"
  },
  "fritz": {
-  "text": "同一个来源，来历不明的美国口语：on the fritz 是电器、机器出毛病、时好时坏。",
-  "batch": "repair-E-002"
+  "text": "来历不明的美国口语：on the fritz 是电器、机器出毛病、时好时坏。",
+  "batch": "cleanup2-2026-12-22"
  },
  "frivolity": {
   "text": "frivolous 的名词：轻浮、不正经（在严肃场合嬉皮笑脸）；无聊的玩乐、鸡毛蒜皮的小事（偶尔放纵一下的轻松玩乐）。",
@@ -65028,12 +65028,12 @@
   "batch": "repair-B-104"
  },
  "gabby": {
-  "text": "同一个来源，gab 闲扯 + -y：嘴巴停不下来、爱闲聊的，口语。",
-  "batch": "repair-E-028"
+  "text": "gab 闲扯 + -y：嘴巴停不下来、爱闲聊的，口语。",
+  "batch": "cleanup2-2026-12-22"
  },
  "gable": {
-  "text": "同一个来源：屋顶两坡相交，在房子两头形成的三角形墙面，即山墙。",
-  "batch": "repair-E-006"
+  "text": "屋顶两坡相交，在房子两头形成的三角形墙面，即山墙。",
+  "batch": "cleanup2-2026-12-22"
  },
  "gadfly": {
   "text": "gad 刺 + fly：叮牛、让牛乱跑的牛虻；比喻专门找当权者茬、让人烦又让人警醒的批评者（苏格拉底自称雅典的牛虻，叮醒这匹懒马）。",
@@ -65728,8 +65728,8 @@
   "batch": "repair-B-036"
  },
  "gaul": {
-  "text": "同一个来源，拉丁语 Gallia：古代凯尔特人居住的高卢，大致为今法国，恺撒曾征服。",
-  "batch": "repair-E-014"
+  "text": "拉丁语 Gallia：古代凯尔特人居住的高卢，大致为今法国，恺撒曾征服。",
+  "batch": "cleanup2-2026-12-22"
  },
  "gaunt": {
   "text": "饿得、病得脸颊凹陷、皮包骨头的（a gaunt face 憔悴瘦削的脸，难民、重病的人），比 thin 更凄惨；建筑、风景荒凉阴森的。",
@@ -65740,8 +65740,8 @@
   "batch": "repair-B-085"
  },
  "gaussian": {
-  "text": "同一个来源，以德国数学家高斯命名：gaussian distribution 即钟形的正态分布。",
-  "batch": "repair-E-018"
+  "text": "以德国数学家高斯命名：gaussian distribution 即钟形的正态分布。",
+  "batch": "cleanup2-2026-12-22"
  },
  "gauze": {
   "text": "稀疏透气、能透光的薄纱布：医用的包扎纱布，也指做窗纱、裙纱的薄纱；比 bandage 更指布料本身。",
@@ -65996,8 +65996,8 @@
   "batch": "cleanup-2026-12-20"
  },
  "generation x": {
-  "text": "同一个来源：因加拿大作家库普兰 1991 年的小说流行，指婴儿潮之后、六十年代中至八十年代初出生的一代人。",
-  "batch": "repair-P1-009"
+  "text": "因加拿大作家库普兰 1991 年的小说流行，指婴儿潮之后、六十年代中至八十年代初出生的一代人。",
+  "batch": "cleanup2-2026-12-22"
  },
  "generation z": {
   "text": "-",
@@ -66116,8 +66116,8 @@
   "batch": "2026-12-19-collection"
  },
  "gentile": {
-  "text": "同一个来源，拉丁语“同一族群的”：《圣经》译本用它翻译“外邦人”，所以犹太人用来指一切非犹太人；与 genteel、gentle 同源但意思已分开。",
-  "batch": "repair-D-025"
+  "text": "拉丁语“同一族群的”：《圣经》译本用它翻译“外邦人”，所以犹太人用来指一切非犹太人；与 genteel、gentle 同源但意思已分开。",
+  "batch": "cleanup2-2026-12-22"
  },
  "gentility": {
   "text": "gentle 的名词：文雅、彬彬有礼；上流社会的出身、体面身份；贬义里假斯文、装体面（shabby gentility 落魄还要硬撑门面的穷讲究）。",
@@ -66376,8 +66376,8 @@
   "batch": "repair-D-012"
  },
  "geronimo": {
-  "text": "同一个来源，源自阿帕奇首领杰罗尼莫：二战美军伞兵跳机时喊他的名字壮胆。",
-  "batch": "repair-E-033"
+  "text": "源自阿帕奇首领杰罗尼莫：二战美军伞兵跳机时喊他的名字壮胆。",
+  "batch": "cleanup2-2026-12-22"
  },
  "gerontocracy": {
   "text": "由一群年迈老人掌权的统治（老人政治）。",
@@ -68692,8 +68692,8 @@
   "batch": "repair-E-001"
  },
  "glen": {
-  "text": "同一个来源，来自苏格兰盖尔语：苏格兰、爱尔兰山间狭长幽深的峡谷，比 valley 窄。",
-  "batch": "repair-E-006"
+  "text": "来自苏格兰盖尔语：苏格兰、爱尔兰山间狭长幽深的峡谷，比 valley 窄。",
+  "batch": "cleanup2-2026-12-22"
  },
  "glib": {
   "text": "说得太顺溜、显得轻巧不真诚的（油嘴滑舌的推销员）；比 fluent 带贬义。",
@@ -69028,8 +69028,8 @@
   "batch": "repair-E-033"
  },
  "gnostic": {
-  "text": "同一个来源，希腊语“知识”：早期基督教时代的诺斯替派，认为靠秘传的灵性知识才能得救，被正统教会视为异端；小写泛指与神秘知识、灵知有关的。",
-  "batch": "repair-D-022"
+  "text": "希腊语“知识”：早期基督教时代的诺斯替派，认为靠秘传的灵性知识才能得救，被正统教会视为异端；小写泛指与神秘知识、灵知有关的。",
+  "batch": "cleanup2-2026-12-22"
  },
  "go": {
   "text": "核心是“离开这里去别处”：去，走；事情往前进行（How did it go?）；状态变到另一种（go bad）；be going to 是打算、将要。来这里用 come。",
@@ -69552,8 +69552,8 @@
   "batch": "cleanup-2026-12-20"
  },
  "go on": {
-  "text": "同一个来源，“继续往前走”：继续做；正在发生，What's going on?；唠叨个没完；灯亮起来；Go on! 是鼓励“来吧”。",
-  "batch": "repair-P1-010"
+  "text": "“继续往前走”：继续做；正在发生，What's going on?；唠叨个没完；灯亮起来；Go on! 是鼓励“来吧”。",
+  "batch": "cleanup2-2026-12-22"
  },
  "go on a bender": {
   "text": "-",
@@ -70268,8 +70268,8 @@
   "batch": "repair-E-007"
  },
  "godly": {
-  "text": "同一个来源，god + -ly：虔诚敬神、过圣洁生活的，与 ungodly 相对。",
-  "batch": "repair-E-009"
+  "text": "god + -ly：虔诚敬神、过圣洁生活的，与 ungodly 相对。",
+  "batch": "cleanup2-2026-12-22"
  },
  "godmother": {
   "text": "god + mother：基督教洗礼时为孩子担保、负责其信仰教育的教母；fairy godmother 是童话《灰姑娘》里的仙女教母，比喻关键时刻出手相助的人。",
@@ -70288,8 +70288,8 @@
   "batch": "repair-E-022"
  },
  "godspeed": {
-  "text": "同一个来源，旧语 God speed you，speed 古义“成功”：祝人一路顺风、马到成功。",
-  "batch": "repair-E-033"
+  "text": "旧语 God speed you，speed 古义“成功”：祝人一路顺风、马到成功。",
+  "batch": "cleanup2-2026-12-22"
  },
  "goggle": {
   "text": "复数 goggles 是游泳、滑雪、实验室用的护目镜、泳镜（swimming goggles）；动词瞪大眼睛看（goggle at 目瞪口呆地盯着）。",
@@ -70448,8 +70448,8 @@
   "batch": "repair-D-034"
  },
  "goldsmith": {
-  "text": "同一个来源，gold + smith 工匠：打造金器首饰的金匠；也是常见姓氏。",
-  "batch": "repair-E-009"
+  "text": "gold + smith 工匠：打造金器首饰的金匠；也是常见姓氏。",
+  "batch": "cleanup2-2026-12-22"
  },
  "golem": {
   "text": "希伯来语“未成形的东西”：犹太传说中被咒语赋予生命、听命于人的泥人。",
@@ -70468,8 +70468,8 @@
   "batch": "repair-E-001"
  },
  "goliath": {
-  "text": "同一个来源，圣经中被少年大卫用石子击倒的巨人歌利亚：David and Goliath 是以小胜大。",
-  "batch": "repair-E-028"
+  "text": "圣经中被少年大卫用石子击倒的巨人歌利亚：David and Goliath 是以小胜大。",
+  "batch": "cleanup2-2026-12-22"
  },
  "golly": {
   "text": "God 的委婉变体：老派的惊叹“天哪”，听起来天真可爱。",
@@ -70724,8 +70724,8 @@
   "batch": "repair-C-014"
  },
  "goon": {
-  "text": "同一个来源，据说源自“傻瓜”一词，经漫画《大力水手》里的大块头怪物 Alice the Goon 流行：笨蛋；被雇来打人、威胁人的打手。",
-  "batch": "rework-D-003"
+  "text": "据说源自“傻瓜”一词，经漫画《大力水手》里的大块头怪物 Alice the Goon 流行：笨蛋；被雇来打人、威胁人的打手。",
+  "batch": "cleanup2-2026-12-22"
  },
  "goop": {
   "text": "口语：一摊黏糊糊、说不清是什么的东西。",
@@ -70764,8 +70764,8 @@
   "batch": "repair-B-024"
  },
  "gopher": {
-  "text": "同一个来源：北美在地下挖洞、两腮有颊囊的囊地鼠。",
-  "batch": "repair-E-008"
+  "text": "北美在地下挖洞、两腮有颊囊的囊地鼠。",
+  "batch": "cleanup2-2026-12-22"
  },
  "gordian knot": {
   "text": "-",
@@ -70816,8 +70816,8 @@
   "batch": "cleanup-2026-12-20"
  },
  "goss": {
-  "text": "同一个来源，gossip 的截短：英国口语里的八卦，what's the goss?",
-  "batch": "repair-E-024"
+  "text": "gossip 的截短：英国口语里的八卦，what's the goss?",
+  "batch": "cleanup2-2026-12-22"
  },
  "gossamer": {
   "text": "goose + summer：秋天晴朗时空中飘的细蛛丝；形容词薄如蝉翼、轻飘透明的（gossamer wings 精灵透明的翅膀，gossamer silk 薄纱）。",
@@ -70844,20 +70844,20 @@
   "batch": "repair-P2-013"
  },
  "goth": {
-  "text": "同一个来源，古代日耳曼哥特人：文艺复兴时把中世纪尖顶建筑贬称为“哥特式”，后来又有阴森的哥特小说；八十年代穿黑衣、化浓黑眼妆的亚文化由此得名。",
-  "batch": "repair-D-015"
+  "text": "古代日耳曼哥特人：文艺复兴时把中世纪尖顶建筑贬称为“哥特式”，后来又有阴森的哥特小说；八十年代穿黑衣、化浓黑眼妆的亚文化由此得名。",
+  "batch": "cleanup2-2026-12-22"
  },
  "gothic": {
   "text": "中世纪尖顶、彩窗、飞扶壁的哥特式建筑（Notre-Dame is Gothic 巴黎圣母院是哥特式）；阴森恐怖、古堡鬼魂的哥特小说；黑衣浓妆的哥特风。",
   "batch": "repair-B-060"
  },
  "goto": {
-  "text": "同一个来源，go to：编程里无条件跳转的语句，迪杰斯特拉曾著文批评它有害。",
-  "batch": "repair-E-033"
+  "text": "go to：编程里无条件跳转的语句，迪杰斯特拉曾著文批评它有害。",
+  "batch": "cleanup2-2026-12-22"
  },
  "gotta": {
-  "text": "同一个来源 got：美国口语里 got to 的连读，“必须、得”，I gotta go；也是 got a 的连读，“有一个”，You gotta minute?",
-  "batch": "repair-D-038"
+  "text": "来自 got：美国口语里 got to 的连读，“必须、得”，I gotta go；也是 got a 的连读，“有一个”，You gotta minute?",
+  "batch": "cleanup2-2026-12-22"
  },
  "gouda": {
   "text": "以荷兰高达镇命名：圆饼状、外裹蜡皮的半硬奶酪。",
@@ -71148,8 +71148,8 @@
   "batch": "repair-C-002"
  },
  "grande": {
-  "text": "同一个来源，拉丁语 grandis“大”：星巴克借意大利语把中杯叫 grande（比 tall 大）；法语词组 grande dame 是德高望重的女前辈、贵妇。",
-  "batch": "rework-D-005"
+  "text": "拉丁语 grandis“大”：星巴克借意大利语把中杯叫 grande（比 tall 大）；法语词组 grande dame 是德高望重的女前辈、贵妇。",
+  "batch": "cleanup2-2026-12-22"
  },
  "grande dame": {
   "text": "-",
@@ -71192,8 +71192,8 @@
   "batch": "repair-C-006"
  },
  "grandmaster": {
-  "text": "同一个来源 grand+master：国际象棋最高头衔“特级大师”；武术等传统技艺的宗师；中世纪骑士团、共济会的大团长。",
-  "batch": "repair-D-025"
+  "text": "来自 grand+master：国际象棋最高头衔“特级大师”；武术等传统技艺的宗师；中世纪骑士团、共济会的大团长。",
+  "batch": "cleanup2-2026-12-22"
  },
  "grandmother": {
   "text": "父亲或母亲的母亲；口语叫 grandma、granny；teach your grandmother to suck eggs 是“班门弄斧”。",
@@ -71588,8 +71588,8 @@
   "batch": "repair-B-055"
  },
  "greaves": {
-  "text": "同一个来源：中世纪盔甲中护住小腿正面的金属护胫。",
-  "batch": "repair-E-010"
+  "text": "中世纪盔甲中护住小腿正面的金属护胫。",
+  "batch": "cleanup2-2026-12-22"
  },
  "greed": {
   "text": "永远不满足、想要更多钱财和权力的贪婪（driven by greed 受贪欲驱使），比 desire 带强烈贬义，形容词 greedy。",
@@ -71708,8 +71708,8 @@
   "batch": "repair-E-019"
  },
  "greenwood": {
-  "text": "同一个来源，green + wood：民谣里罗宾汉等绿林好汉藏身的茂密森林。",
-  "batch": "repair-E-001"
+  "text": "green + wood：民谣里罗宾汉等绿林好汉藏身的茂密森林。",
+  "batch": "cleanup2-2026-12-22"
  },
  "greet": {
   "text": "见面时打招呼、迎接（greet guests at the door）；用某种态度对待消息（be greeted with silence 换来一片沉默）。",
@@ -71792,8 +71792,8 @@
   "batch": "repair-B-093"
  },
  "griffin": {
-  "text": "同一个来源，希腊语 gryps：神话中鹰头鹰翅、狮子身体的守护神兽。",
-  "batch": "repair-E-015"
+  "text": "希腊语 gryps：神话中鹰头鹰翅、狮子身体的守护神兽。",
+  "batch": "cleanup2-2026-12-22"
  },
  "grill": {
   "text": "在铁架上直接烤（grill a steak 烤牛排）；烤架、烧烤店；口语里像放火上烤一样盘问（grill the suspect 审问嫌犯）。",
@@ -72052,8 +72052,8 @@
   "batch": "repair-P2-004"
  },
  "ground zero": {
-  "text": "同一个来源：核爆正下方的地面原点；引申为灾难、变革的中心点；大写特指九一一后的世贸中心遗址。",
-  "batch": "repair-P1-011"
+  "text": "核爆正下方的地面原点；引申为灾难、变革的中心点；大写特指九一一后的世贸中心遗址。",
+  "batch": "cleanup2-2026-12-22"
  },
  "ground-breaking": {
   "text": "破土动工：开天辟地、突破性的。",
@@ -72092,8 +72092,8 @@
   "batch": "repair-D-031"
  },
  "grounds": {
-  "text": "同一个来源 ground（地面）：一栋建筑周围的大片庭院、校园、场地；站得住脚的“地基”就是理由、根据，on the grounds that；沉到杯底的咖啡渣。",
-  "batch": "repair-D-039"
+  "text": "来自 ground（地面）：一栋建筑周围的大片庭院、校园、场地；站得住脚的“地基”就是理由、根据，on the grounds that；沉到杯底的咖啡渣。",
+  "batch": "cleanup2-2026-12-22"
  },
  "groundsheet": {
   "text": "ground + sheet：露营时铺在帐篷底下防潮的防水布。",
@@ -72140,8 +72140,8 @@
   "batch": "repair-B-081"
  },
  "grout": {
-  "text": "同一个来源，古英语“粗粉、渣滓”：如今专指瓷砖缝里那道灰白的浆，浴室里发霉发黑的就是它；动词是抹缝。",
-  "batch": "repair-D-014"
+  "text": "古英语“粗粉、渣滓”：如今专指瓷砖缝里那道灰白的浆，浴室里发霉发黑的就是它；动词是抹缝。",
+  "batch": "cleanup2-2026-12-22"
  },
  "grove": {
   "text": "一小片树林，常指整齐种植的果树林（an olive grove）；比 forest 小得多。",
@@ -72252,8 +72252,8 @@
   "batch": "repair-C-026"
  },
  "grundy": {
-  "text": "同一个来源，源自一七九八年剧本里从未登场的格兰迪太太：古板爱管闲事、代表世俗眼光的人。",
-  "batch": "repair-E-013"
+  "text": "源自一七九八年剧本里从未登场的格兰迪太太：古板爱管闲事、代表世俗眼光的人。",
+  "batch": "cleanup2-2026-12-22"
  },
  "grunge": {
   "text": "九十年代西雅图兴起的摇滚，吉他失真、歌声沙哑，配上破牛仔裤、法兰绒格子衬衫的邋遢打扮；本义是黏在角落里的脏污。",
@@ -72672,8 +72672,8 @@
   "batch": "repair-B-093"
  },
  "gurney": {
-  "text": "美国医院里推病人用的带轮担架床，据说得名于十九世纪一位姓 Gurney 的发明者；同一个来源。",
-  "batch": "repair-E-001"
+  "text": "美国医院里推病人用的带轮担架床，据说得名于十九世纪一位姓 Gurney 的人发明的带轮马车。",
+  "batch": "cleanup2-2026-12-22"
  },
  "guru": {
   "text": "梵语“老师”：印度教、锡克教里的精神导师；口语里某领域受人追捧的大师、权威（a fitness guru 健身达人）。",
@@ -72824,8 +72824,8 @@
   "batch": "repair-B-100"
  },
  "gyro": {
-  "text": "同一个来源，希腊语“转圈”：竖着串在转动烤架上、削下来夹进皮塔饼的希腊烤肉；能保持方向的陀螺仪（gyroscope）的简称。",
-  "batch": "repair-D-021"
+  "text": "希腊语“转圈”：竖着串在转动烤架上、削下来夹进皮塔饼的希腊烤肉；能保持方向的陀螺仪（gyroscope）的简称。",
+  "batch": "cleanup2-2026-12-22"
  },
  "gyroplane": {
   "text": "gyro- 旋转 + plane：头上旋翼不带动力、靠前进气流自转产生升力的旋翼机。",
@@ -72924,8 +72924,8 @@
   "batch": "repair-D-012"
  },
  "hackney": {
-  "text": "同一个来源，伦敦郊区哈克尼，旧时在那里养马：出租的乘骑马、出租马车，伦敦出租车正式名仍叫 hackney carriage；马谁都租来用，于是 hackneyed 是用滥了的。",
-  "batch": "repair-D-032"
+  "text": "伦敦郊区哈克尼，旧时在那里养马：出租的乘骑马、出租马车，伦敦出租车正式名仍叫 hackney carriage；马谁都租来用，于是 hackneyed 是用滥了的。",
+  "batch": "cleanup2-2026-12-22"
  },
  "hackneyed": {
   "text": "说烂了、毫无新意的（老套的比喻、陈词滥调）；与 trite 近义，更强调被用滥。",
@@ -72948,8 +72948,8 @@
   "batch": "repair-C-037"
  },
  "hadith": {
-  "text": "同一个来源，阿拉伯语“讲述”：记录先知穆罕默德言行的圣训，地位仅次于古兰经。",
-  "batch": "repair-E-033"
+  "text": "阿拉伯语“讲述”：记录先知穆罕默德言行的圣训，地位仅次于古兰经。",
+  "batch": "cleanup2-2026-12-22"
  },
  "hadron": {
   "text": "希腊语 hadros 粗重：由夸克组成的粒子，如质子、中子；大型强子对撞机即 LHC。",
@@ -73416,8 +73416,8 @@
   "batch": "repair-B-065"
  },
  "han": {
-  "text": "同一个来源：汉族、汉人的名称来自汉朝（公元前 202 年起），汉朝强盛，后人便以“汉”自称。",
-  "batch": "rework-D-002"
+  "text": "汉族、汉人的名称来自汉朝（公元前 202 年起），汉朝强盛，后人便以“汉”自称。",
+  "batch": "cleanup2-2026-12-22"
  },
  "hand": {
   "text": "手；用手递交（hand sb sth）；伸手帮忙（give a hand）；钟表的指针；on the other hand 是另一方面；牌局里的一手牌。",
@@ -73636,8 +73636,8 @@
   "batch": "cleanup-2026-12-20"
  },
  "hands down": {
-  "text": "同一个来源，赛马时骑手领先太多、放下双手松了缰绳也能赢：轻而易举地；引申为毫无疑问地。",
-  "batch": "repair-P1-011"
+  "text": "赛马时骑手领先太多、放下双手松了缰绳也能赢：轻而易举地；引申为毫无疑问地。",
+  "batch": "cleanup2-2026-12-22"
  },
  "hands off": {
   "text": "“把手拿开、别碰”；作形容词指不插手、放手让人自己干的管理方式。",
@@ -73860,8 +73860,8 @@
   "batch": "repair-D-039"
  },
  "hank": {
-  "text": "同一个来源，来自古挪威语：绕成一圈圈、松松扎起的一绞毛线或一束头发。",
-  "batch": "repair-E-015"
+  "text": "来自古挪威语：绕成一圈圈、松松扎起的一绞毛线或一束头发。",
+  "batch": "cleanup2-2026-12-22"
  },
  "hankering": {
   "text": "心里痒痒、总想得到的渴望（总想吃辣 a hankering for）；比 desire 更带念念不忘。",
@@ -74244,8 +74244,8 @@
   "batch": "repair-D-027"
  },
  "harlequin": {
-  "text": "同一个来源，意大利即兴喜剧里的机灵仆人阿莱基诺：戴黑面具、穿彩色菱格衣；所以花花绿绿的菱形格图案也叫 harlequin。",
-  "batch": "repair-D-015"
+  "text": "意大利即兴喜剧里的机灵仆人阿莱基诺：戴黑面具、穿彩色菱格衣；所以花花绿绿的菱形格图案也叫 harlequin。",
+  "batch": "cleanup2-2026-12-22"
  },
  "harlot": {
   "text": "-",
@@ -75756,8 +75756,8 @@
   "batch": "repair-B-016"
  },
  "headliner": {
-  "text": "同一个来源 headline：名字印在海报最上方、最大的主打艺人、压轴演出者；汽车车顶内侧那层衬布叫 headliner，是“顶上那层”。",
-  "batch": "rework-D-004"
+  "text": "来自 headline：名字印在海报最上方、最大的主打艺人、压轴演出者；汽车车顶内侧那层衬布叫 headliner，是“顶上那层”。",
+  "batch": "cleanup2-2026-12-22"
  },
  "headlock": {
   "text": "-",
@@ -76128,8 +76128,8 @@
   "batch": "repair-C-036"
  },
  "heathen": {
-  "text": "同一个来源，一说是古英语“荒野里的人”：基督教传入时住在乡野、仍信旧神的人，所以指异教徒；后来泛指粗野没教养的人，常半开玩笑。",
-  "batch": "repair-D-014"
+  "text": "一说是古英语“荒野里的人”：基督教传入时住在乡野、仍信旧神的人，所以指异教徒；后来泛指粗野没教养的人，常半开玩笑。",
+  "batch": "cleanup2-2026-12-22"
  },
  "heather": {
   "text": "长在苏格兰荒原上、开紫红色小花的石南（heather-covered hills 长满石南的山丘）；Heather 也是女名。",
@@ -76372,8 +76372,8 @@
   "batch": "repair-B-051"
  },
  "heil": {
-  "text": "同一个来源，德语“万岁、福祉”：因纳粹 Heil Hitler 敬礼而臭名昭著，在德国公开使用违法。",
-  "batch": "repair-E-026"
+  "text": "德语“万岁、福祉”：因纳粹 Heil Hitler 敬礼而臭名昭著，在德国公开使用违法。",
+  "batch": "cleanup2-2026-12-22"
  },
  "heinous": {
   "text": "极其残忍、令人发指的（滔天大罪）；比 evil 更强烈，多用于罪行。",
@@ -76620,8 +76620,8 @@
   "batch": "repair-C-038"
  },
  "hemlock": {
-  "text": "同一个来源：毒芹，苏格拉底被判饮下的就是毒芹汁；北美的铁杉，据说因枝叶气味像毒芹得名，其实无毒。",
-  "batch": "rework-D-002"
+  "text": "毒芹，苏格拉底被判饮下的就是毒芹汁；北美的铁杉，据说因枝叶气味像毒芹得名，其实无毒。",
+  "batch": "cleanup2-2026-12-22"
  },
  "hemophilia": {
   "text": "美式拼法：血液难以凝固、一出血就止不住的血友病，曾在欧洲王室遗传。",
@@ -76992,8 +76992,8 @@
   "batch": "repair-B-003"
  },
  "hertz": {
-  "text": "同一个来源，以德国物理学家赫兹命名：频率单位，每秒振动一次为一赫兹。",
-  "batch": "repair-E-012"
+  "text": "以德国物理学家赫兹命名：频率单位，每秒振动一次为一赫兹。",
+  "batch": "cleanup2-2026-12-22"
  },
  "hesitance": {
   "text": "-",
@@ -77132,16 +77132,16 @@
   "batch": "repair-D-016"
  },
  "hickey": {
-  "text": "同一个来源，来历不明：热吻吸吮在脖子上留下的红紫色吻痕；美国口语里也指一时叫不出名字的小玩意儿、小部件。",
-  "batch": "repair-D-028"
+  "text": "来历不明：热吻吸吮在脖子上留下的红紫色吻痕；美国口语里也指一时叫不出名字的小玩意儿、小部件。",
+  "batch": "cleanup2-2026-12-22"
  },
  "hickory": {
-  "text": "同一个来源，北美原住民语言：北美的山核桃树，木材坚韧，做斧柄、鼓槌，烟熏烤肉用的 hickory 木屑香气浓。",
-  "batch": "rework-D-004"
+  "text": "北美原住民语言：北美的山核桃树，木材坚韧，做斧柄、鼓槌，烟熏烤肉用的 hickory 木屑香气浓。",
+  "batch": "cleanup2-2026-12-22"
  },
  "hidalgo": {
-  "text": "同一个来源，西班牙语 hijo de algo“有点来头的人的儿子”：西班牙下层贵族，堂吉诃德即是。",
-  "batch": "repair-E-017"
+  "text": "西班牙语 hijo de algo“有点来头的人的儿子”：西班牙下层贵族，堂吉诃德即是。",
+  "batch": "cleanup2-2026-12-22"
  },
  "hidden agenda": {
   "text": "-",
@@ -77360,8 +77360,8 @@
   "batch": "cleanup-2026-12-20"
  },
  "high street": {
-  "text": "同一个来源：英国城镇里商店集中的主街；引申为大众连锁零售，high-street fashion 是平价时装，美国叫 Main Street。",
-  "batch": "repair-P1-012"
+  "text": "英国城镇里商店集中的主街；引申为大众连锁零售，high-street fashion 是平价时装，美国叫 Main Street。",
+  "batch": "cleanup2-2026-12-22"
  },
  "high table": {
   "text": "英国牛津剑桥学院食堂里，院士和贵宾坐在高出一截的台子上用餐的长桌。",
@@ -78160,8 +78160,8 @@
   "batch": "repair-P2-004"
  },
  "hogan": {
-  "text": "同一个来源，来自纳瓦霍语：纳瓦霍人用木头和泥土搭成的圆顶房屋，门朝东迎日出。",
-  "batch": "repair-E-006"
+  "text": "来自纳瓦霍语：纳瓦霍人用木头和泥土搭成的圆顶房屋，门朝东迎日出。",
+  "batch": "cleanup2-2026-12-22"
  },
  "hogshead": {
   "text": "hog 猪 + head，来历不明：装酒或烟草的大木桶。",
@@ -78516,8 +78516,8 @@
   "batch": "repair-E-033"
  },
  "holiness": {
-  "text": "同一个来源 holy：神圣、圣洁；His Holiness 是对教皇、达赖喇嘛的尊称，“陛下”式的敬语只用于宗教领袖。",
-  "batch": "rework-D-002"
+  "text": "来自 holy：神圣、圣洁；His Holiness 是对教皇、达赖喇嘛的尊称，“陛下”式的敬语只用于宗教领袖。",
+  "batch": "cleanup2-2026-12-22"
  },
  "holistic": {
   "text": "把人或问题当成一个整体来看、不只盯局部的（整体疗法、全面的方案）。",
@@ -79068,8 +79068,8 @@
   "batch": "repair-E-022"
  },
  "hooker": {
-  "text": "hook 的人：口语里站街拉客的妓女（比 prostitute 更俚俗）；英式橄榄球里争球时用脚钩球的钩球队员。",
-  "batch": "repair-B-075"
+  "text": "两回事：口语里的妓女，比 prostitute 俚俗，这个意思来历不明；橄榄球里的 hooker 才来自 hook（钩），是争球时用脚把球钩出来的队员。",
+  "batch": "cleanup2-2026-12-22"
  },
  "hookup": {
   "text": "hook up 挂上、接上：水、电、网络的连接；俚语里两人“接上”是随意的性关系、一夜情，比 date 随便得多。",
@@ -79156,8 +79156,8 @@
   "batch": "repair-C-018"
  },
  "hopper": {
-  "text": "同一个来源 hop（跳）：会蹦跳的人或虫；漏斗形的料斗，据说因谷物在里面抖动跳落得名；job-hopper 是频繁跳槽的人。",
-  "batch": "rework-D-001"
+  "text": "来自 hop（跳）：会蹦跳的人或虫；漏斗形的料斗，据说因谷物在里面抖动跳落得名；job-hopper 是频繁跳槽的人。",
+  "batch": "cleanup2-2026-12-22"
  },
  "hopping mad": {
   "text": "-",
@@ -79636,8 +79636,8 @@
   "batch": "repair-E-002"
  },
  "hottie": {
-  "text": "同一个来源 hot：口语里长得好看、性感的人，男女都可，带轻佻；英国、澳洲又把热水袋叫 hottie。",
-  "batch": "repair-D-023"
+  "text": "来自 hot：口语里长得好看、性感的人，男女都可，带轻佻；英国、澳洲又把热水袋叫 hottie。",
+  "batch": "cleanup2-2026-12-22"
  },
  "houdini": {
   "text": "源自美国逃脱大师胡迪尼：总能从困境中脱身的人。",
@@ -80460,16 +80460,16 @@
   "batch": "cleanup-2026-12-20"
  },
  "hustler": {
-  "text": "同一个来源 hustle（推搡、催赶），引申为拼命钻营：褒义是到处找机会的拼命三郎，贬义是坑蒙拐骗的老千，街头拉客的妓女也这么叫。",
-  "batch": "rework-D-001"
+  "text": "来自 hustle（推搡、催赶），引申为拼命钻营：褒义是到处找机会的拼命三郎，贬义是坑蒙拐骗的老千，街头拉客的妓女也这么叫。",
+  "batch": "cleanup2-2026-12-22"
  },
  "hut": {
   "text": "用木头、茅草、铁皮搭的简陋小房子（a mountain hut 山间避难屋，a beach hut 海滩更衣棚），比 cabin 更简陋。",
   "batch": "repair-B-031"
  },
  "hutch": {
-  "text": "同一个来源，古法语“箱子”：养兔子的木笼舍（rabbit hutch）；美式指上面带搁架的餐具柜、展示柜。",
-  "batch": "rework-D-005"
+  "text": "古法语“箱子”：养兔子的木笼舍（rabbit hutch）；美式指上面带搁架的餐具柜、展示柜。",
+  "batch": "cleanup2-2026-12-22"
  },
  "hvac": {
   "text": "-",
@@ -80484,8 +80484,8 @@
   "batch": "repair-B-042"
  },
  "hydra": {
-  "text": "同一个来源，希腊神话里砍掉一个头就长出两个的九头蛇：淡水里切断后能再生的水螅因此得名；比喻斩不尽、越打越多的祸患。",
-  "batch": "repair-D-029"
+  "text": "希腊神话里砍掉一个头就长出两个的九头蛇：淡水里切断后能再生的水螅因此得名；比喻斩不尽、越打越多的祸患。",
+  "batch": "cleanup2-2026-12-22"
  },
  "hydrangea": {
   "text": "hydro- 水 + angeion 容器：种子荚像水罐、开一团团大花球的绣球花，非常喜水。",
@@ -80600,8 +80600,8 @@
   "batch": "repair-E-029"
  },
  "hydrophobic": {
-  "text": "同一个来源，hydro（水）+phobic（怕）：化学里不溶于水、把水珠排开的疏水性，如荷叶表面、油；医学旧称狂犬病为恐水病，病人一见水就痉挛。",
-  "batch": "repair-D-030"
+  "text": "hydro（水）+phobic（怕）：化学里不溶于水、把水珠排开的疏水性，如荷叶表面、油；医学旧称狂犬病为恐水病，病人一见水就痉挛。",
+  "batch": "cleanup2-2026-12-22"
  },
  "hydrophone": {
   "text": "-",
@@ -81112,8 +81112,8 @@
   "batch": "repair-C-002"
  },
  "ibis": {
-  "text": "同一个来源，来自古埃及语：长腿、长长弯嘴的水鸟，古埃及视为智慧之神托特的化身。",
-  "batch": "repair-E-011"
+  "text": "来自古埃及语：长腿、长长弯嘴的水鸟，古埃及视为智慧之神托特的化身。",
+  "batch": "cleanup2-2026-12-22"
  },
  "ibuprofen": {
   "text": "常用的非处方止痛退烧消炎药，如“芬必得”。",
@@ -81124,8 +81124,8 @@
   "batch": "2026-12-20-round-02"
  },
  "ice age": {
-  "text": "同一个来源：地球气候寒冷、冰川大面积覆盖陆地的冰河期，最近一次约一万年前结束。",
-  "batch": "repair-P1-012"
+  "text": "地球气候寒冷、冰川大面积覆盖陆地的冰河期，最近一次约一万年前结束。",
+  "batch": "cleanup2-2026-12-22"
  },
  "ice over": {
   "text": "水面、路面、窗户整个被一层冰盖住。",
@@ -82180,8 +82180,8 @@
   "batch": "repair-B-034"
  },
  "impala": {
-  "text": "同一个来源，来自南非祖鲁语：非洲草原上善于高跳的黑斑羚；雪佛兰一款车也以此命名。",
-  "batch": "repair-E-012"
+  "text": "来自南非祖鲁语：非洲草原上善于高跳的黑斑羚；雪佛兰一款车也以此命名。",
+  "batch": "cleanup2-2026-12-22"
  },
  "impale": {
   "text": "被尖的东西刺穿身体（被钢筋刺穿、古代穿刺刑）。",
@@ -87636,8 +87636,8 @@
   "batch": "repair-C-026"
  },
  "infra": {
-  "text": "同一个来源，拉丁语“在下面”：书里 infra 指“见下文”，与 supra 相对；口语 infra 是 infrastructure 的缩写，指打在底下的基础设施、IT 底层。",
-  "batch": "repair-D-012"
+  "text": "拉丁语“在下面”：书里 infra 指“见下文”，与 supra 相对；口语 infra 是 infrastructure 的缩写，指打在底下的基础设施、IT 底层。",
+  "batch": "cleanup2-2026-12-22"
  },
  "infraction": {
   "text": "违反规则的小过失（交通违规、犯规）；比 crime 轻得多。",
@@ -88148,8 +88148,8 @@
   "batch": "repair-B-017"
  },
  "inquisition": {
-  "text": "同一个来源，拉丁语“追问、调查”：中世纪天主教设立机构审讯、拷打异端；所以小写指咄咄逼人、不留情面的盘问。",
-  "batch": "repair-D-012"
+  "text": "拉丁语“追问、调查”：中世纪天主教设立机构审讯、拷打异端；所以小写指咄咄逼人、不留情面的盘问。",
+  "batch": "cleanup2-2026-12-22"
  },
  "inquisitive": {
   "text": "inquire 的形容词：好奇心强、什么都想问个为什么的（an inquisitive child 十万个为什么的小孩）；爱打听别人私事的，带点贬义。",
@@ -90372,8 +90372,8 @@
   "batch": "repair-B-064"
  },
  "islamophobia": {
-  "text": "同一个来源，Islam + -phobia：对穆斯林和伊斯兰教的恐惧与敌视。",
-  "batch": "repair-E-034"
+  "text": "Islam + -phobia：对穆斯林和伊斯兰教的恐惧与敌视。",
+  "batch": "cleanup2-2026-12-22"
  },
  "island": {
   "text": "四面环水的岛；像岛一样被隔开的孤立地方；马路中间供行人等候的安全岛；s 不发音。",
@@ -90484,8 +90484,8 @@
   "batch": "repair-P1-032"
  },
  "it bag": {
-  "text": "同一个来源，借自 it girl 里那个代表魅力的 it：某一季最热门、人人想要的名牌包。",
-  "batch": "repair-P1-032"
+  "text": "借自 it girl 里那个代表魅力的 it：某一季最热门、人人想要的名牌包。",
+  "batch": "cleanup2-2026-12-22"
  },
  "it can't be helped": {
   "text": "事情已经这样，谁也没法改变，只好接受，带无奈的平静，常用来安慰别人。",
@@ -90496,8 +90496,8 @@
   "batch": "repair-P1-032"
  },
  "it girl": {
-  "text": "同一个来源：二十年代小说和电影《It》里 it 指性感魅力，主演克拉拉·鲍被称为 It girl；现指当红时髦女郎。",
-  "batch": "repair-P1-032"
+  "text": "二十年代小说和电影《It》里 it 指性感魅力，主演克拉拉·鲍被称为 It girl；现指当红时髦女郎。",
+  "batch": "cleanup2-2026-12-22"
  },
  "it goes without saying": {
   "text": "这话不说大家也明白、不言而喻，引出公认的事实。",
@@ -90832,8 +90832,8 @@
   "batch": "rework-D-004"
  },
  "jackass": {
-  "text": "同一个来源：jack（雄性）+ass（驴）：公驴本义；驴在西方象征愚蠢固执，所以骂人“蠢货、混蛋”，美式口语很常见。",
-  "batch": "repair-D-012"
+  "text": "jack（雄性）+ass（驴）：公驴本义；驴在西方象征愚蠢固执，所以骂人“蠢货、混蛋”，美式口语很常见。",
+  "batch": "cleanup2-2026-12-22"
  },
  "jackdaw": {
   "text": "jack + daw 寒鸦：灰色后颈的小型鸦，爱捡亮闪闪的东西。",
@@ -90880,8 +90880,8 @@
   "batch": "2026-12-19-collection"
  },
  "jaguar": {
-  "text": "同一个来源，南美图皮语：美洲豹，身上的斑点圈里还有小黑点（豹子没有）；英国捷豹汽车以它命名。",
-  "batch": "rework-D-002"
+  "text": "南美图皮语：美洲豹，身上的斑点圈里还有小黑点（豹子没有）；英国捷豹汽车以它命名。",
+  "batch": "cleanup2-2026-12-22"
  },
  "jail": {
   "text": "关押犯人的地方，美式多指短期拘留所（判了重刑去 prison）；动词是把人关起来（jailed for 5 years）；英式旧拼 gaol。",
@@ -91100,8 +91100,8 @@
   "batch": "repair-B-017"
  },
  "jedi": {
-  "text": "同一个来源，卢卡斯《星球大战》自造：手持光剑、能运用原力的绝地武士。",
-  "batch": "repair-E-034"
+  "text": "卢卡斯《星球大战》自造：手持光剑、能运用原力的绝地武士。",
+  "batch": "cleanup2-2026-12-22"
  },
  "jeep": {
   "text": "四轮驱动、能跑山路的越野车，源自二战美军吉普；品牌名 Jeep 常泛指越野车。",
@@ -91620,8 +91620,8 @@
   "batch": "repair-D-016"
  },
  "josh": {
-  "text": "同一个来源，来历不明：善意地开玩笑、拿人打趣，I'm only joshing 是“我只是逗你”，比 tease 更温和友好。",
-  "batch": "repair-D-027"
+  "text": "来历不明：善意地开玩笑、拿人打趣，I'm only joshing 是“我只是逗你”，比 tease 更温和友好。",
+  "batch": "cleanup2-2026-12-22"
  },
  "jostle": {
   "text": "在拥挤人群里推推搡搡、挤来挤去（jostle through the crowd 挤过人群）；比喻争抢位置、机会（jostle for position 争夺位置）。",
@@ -91712,12 +91712,12 @@
   "batch": "rework-D-003"
  },
  "jpeg": {
-  "text": "同一个来源，Joint Photographic Experts Group 的缩写：有损压缩的常见图片格式。",
-  "batch": "repair-E-034"
+  "text": "Joint Photographic Experts Group 的缩写：有损压缩的常见图片格式。",
+  "batch": "cleanup2-2026-12-22"
  },
  "jr": {
-  "text": "同一个来源，Junior 的缩写：放在与父亲同名的儿子名字后，如 Martin Luther King Jr。",
-  "batch": "repair-E-001"
+  "text": "Junior 的缩写：放在与父亲同名的儿子名字后，如 Martin Luther King Jr。",
+  "batch": "cleanup2-2026-12-22"
  },
  "jubilant": {
   "text": "因为胜利或成功而欢欣鼓舞、喜形于色；比 happy 更强烈，常是一群人庆祝。",
@@ -91736,8 +91736,8 @@
   "batch": "repair-C-033"
  },
  "judas": {
-  "text": "同一个来源：出卖耶稣的门徒犹大，用一吻为暗号：泛指叛徒；门上的窥视孔也叫 judas hole。",
-  "batch": "repair-E-002"
+  "text": "出卖耶稣的门徒犹大，用一吻为暗号：泛指叛徒；门上的窥视孔也叫 judas hole。",
+  "batch": "cleanup2-2026-12-22"
  },
  "judas kiss": {
   "text": "-",
@@ -91840,8 +91840,8 @@
   "batch": "repair-E-024"
  },
  "juke": {
-  "text": "一般认为同一个来源，美国南方黑人方言里的“喧闹”：路边可喝酒跳舞的小酒馆叫 juke joint，里面的投币点唱机就是 jukebox；体育里用假动作晃人另有用法。",
-  "batch": "repair-D-020"
+  "text": "几个来源：美国南方黑人方言里的“喧闹”，路边可喝酒跳舞的小酒馆叫 juke joint，里面的投币点唱机就是 jukebox；体育里用假动作晃人，可能来自苏格兰语“躲闪”。",
+  "batch": "cleanup2-2026-12-22"
  },
  "jukebox": {
   "text": "酒吧、餐厅里投一枚硬币就能点歌播放的老式点唱机。",
@@ -92336,8 +92336,8 @@
   "batch": "cleanup-2026-12-20"
  },
  "juve": {
-  "text": "同一个来源，juvenile 的截短：俚语里的青少年，尤指少年犯。",
-  "batch": "repair-E-034"
+  "text": "juvenile 的截短：俚语里的青少年，尤指少年犯。",
+  "batch": "cleanup2-2026-12-22"
  },
  "juvenile": {
   "text": "juven 年轻：法律上未成年的、青少年的（juvenile delinquency 青少年犯罪）；贬义是幼稚的（juvenile behaviour 孩子气）。",
@@ -92368,8 +92368,8 @@
   "batch": "repair-D-027"
  },
  "kale": {
-  "text": "同一个来源：叶子皱缩、耐寒的甘蓝，近年被奉为健康的“超级食物”。",
-  "batch": "repair-E-002"
+  "text": "叶子皱缩、耐寒的甘蓝，近年被奉为健康的“超级食物”。",
+  "batch": "cleanup2-2026-12-22"
  },
  "kaleidoscope": {
   "text": "希腊语“看美丽的形状”：一转就变花样的万花筒；比喻五彩缤纷、千变万化的景象（a kaleidoscope of colors 秋天满山的五颜六色）。",
@@ -92384,8 +92384,8 @@
   "batch": "repair-D-013"
  },
  "kana": {
-  "text": "同一个来源，日语“假名”：由汉字简化来的日文音节字母，分平假名和片假名。",
-  "batch": "repair-E-034"
+  "text": "日语“假名”：由汉字简化来的日文音节字母，分平假名和片假名。",
+  "batch": "cleanup2-2026-12-22"
  },
  "kangaroo": {
   "text": "用强壮后腿蹦跳、把幼崽装在育儿袋里的澳洲袋鼠。",
@@ -93156,8 +93156,8 @@
   "batch": "repair-C-033"
  },
  "kelvin": {
-  "text": "同一个来源，以英国物理学家开尔文勋爵命名：从绝对零度起算的温度单位，零开约等于零下二百七十三摄氏度。",
-  "batch": "repair-E-008"
+  "text": "以英国物理学家开尔文勋爵命名：从绝对零度起算的温度单位，零开约等于零下二百七十三摄氏度。",
+  "batch": "cleanup2-2026-12-22"
  },
  "kempt": {
   "text": "古英语 cemban 梳：梳理整齐的，远不如反义词 unkempt 常用。",
@@ -93244,8 +93244,8 @@
   "batch": "repair-E-027"
  },
  "kevlar": {
-  "text": "同一个来源，杜邦公司的商标名：重量相同时强度约为钢的五倍的合成纤维，做防弹衣。",
-  "batch": "repair-E-010"
+  "text": "杜邦公司的商标名：重量相同时强度约为钢的五倍的合成纤维，做防弹衣。",
+  "batch": "cleanup2-2026-12-22"
  },
  "key": {
   "text": "钥匙；打开问题的关键、秘诀（the key to）；形容词是关键的；键盘按键；音乐的调；答案。",
@@ -93556,8 +93556,8 @@
   "batch": "repair-P1-033"
  },
  "kiev": {
-  "text": "同一个来源：乌克兰首都基辅的旧英文拼法，现多拼 Kyiv；chicken Kiev 是包黄油的炸鸡卷，以基辅命名。",
-  "batch": "rework-D-001"
+  "text": "乌克兰首都基辅的旧英文拼法，现多拼 Kyiv；chicken Kiev 是包黄油的炸鸡卷，以基辅命名。",
+  "batch": "cleanup2-2026-12-22"
  },
  "kill": {
   "text": "核心是“使停止存在”：杀死；消磨时间（kill time）；否决提案、关掉；口语夸张地指痛死（killing me）、笑死、迷倒人。比 murder 不一定是故意。",
@@ -93988,8 +93988,8 @@
   "batch": "repair-D-036"
  },
  "klingon": {
-  "text": "同一个来源，《星际迷航》里好战的外星种族，克林贡语是专门设计的人造语言。",
-  "batch": "repair-E-008"
+  "text": "《星际迷航》里好战的外星种族，克林贡语是专门设计的人造语言。",
+  "batch": "cleanup2-2026-12-22"
  },
  "klutz": {
   "text": "意第绪语“木块”：笨手笨脚、老碰翻东西的人，美国口语。",
@@ -94572,12 +94572,12 @@
   "batch": "repair-E-015"
  },
  "koala": {
-  "text": "同一个来源，来自澳大利亚土著语：只吃桉树叶、整天睡觉的考拉，其实不是熊。",
-  "batch": "repair-E-013"
+  "text": "来自澳大利亚土著语：只吃桉树叶、整天睡觉的考拉，其实不是熊。",
+  "batch": "cleanup2-2026-12-22"
  },
  "kohl": {
-  "text": "同一个来源，阿拉伯语 kuhl：古埃及以来描黑眼圈的眼影粉，alcohol 一词也源自它。",
-  "batch": "repair-E-023"
+  "text": "阿拉伯语 kuhl：古埃及以来描黑眼圈的眼影粉，alcohol 一词也源自它。",
+  "batch": "cleanup2-2026-12-22"
  },
  "koi": {
   "text": "日本培育的观赏锦鲤，红白金黑花纹，养在庭院池塘里。",
@@ -94612,8 +94612,8 @@
   "batch": "repair-E-037"
  },
  "kraft": {
-  "text": "同一个来源，德语 Kraft“力量”：用硫酸盐法制成、结实耐撕的牛皮纸。",
-  "batch": "repair-E-016"
+  "text": "德语 Kraft“力量”：用硫酸盐法制成、结实耐撕的牛皮纸。",
+  "batch": "cleanup2-2026-12-22"
  },
  "kraut": {
   "text": "德语“菜”：sauerkraut（德国酸菜）的简称；二战时英美兵用来蔑称德国人，带冒犯。",
@@ -94632,8 +94632,8 @@
   "batch": "repair-E-037"
  },
  "krypton": {
-  "text": "同一个来源，希腊语“隐藏的”：藏在空气里很难发现的稀有气体氪，用于照明灯；超人的故乡氪星借了这个名字，克星 kryptonite 由此而来。",
-  "batch": "repair-D-033"
+  "text": "希腊语“隐藏的”：藏在空气里很难发现的稀有气体氪，用于照明灯；超人的故乡氪星借了这个名字，克星 kryptonite 由此而来。",
+  "batch": "cleanup2-2026-12-22"
  },
  "kryptonite": {
   "text": "超人漫画里来自氪星的矿石，能让超人失去力量：一个人的致命弱点。",
@@ -94652,8 +94652,8 @@
   "batch": "repair-E-019"
  },
  "kush": {
-  "text": "同一个来源，据说源自阿富汗兴都库什山脉：俚语里的高品质大麻。",
-  "batch": "repair-E-034"
+  "text": "据说源自阿富汗兴都库什山脉：俚语里的高品质大麻。",
+  "batch": "cleanup2-2026-12-22"
  },
  "kymograph": {
   "text": "在旋转滚筒上记录脉搏、肌肉收缩等波动曲线的记波器。",
@@ -94732,8 +94732,8 @@
   "batch": "repair-C-043"
  },
  "labrador": {
-  "text": "同一个来源，得名于加拿大纽芬兰与拉布拉多地区：性情温顺的猎犬，常做导盲犬。",
-  "batch": "repair-E-001"
+  "text": "得名于加拿大纽芬兰与拉布拉多地区：性情温顺的猎犬，常做导盲犬。",
+  "batch": "cleanup2-2026-12-22"
  },
  "labyrinth": {
   "text": "希腊神话里关米诺牛怪的迷宫；比喻错综复杂、让人迷失的事物（a labyrinth of narrow streets 迷宫般的小巷，a labyrinth of rules）。",
@@ -94848,8 +94848,8 @@
   "batch": "2026-12-19-collection"
  },
  "ladies": {
-  "text": "同一个来源 lady：对一群女士的礼貌称呼，Ladies and gentlemen；英国口语 the ladies 是女厕所，与 the gents 相对。",
-  "batch": "repair-D-039"
+  "text": "来自 lady：对一群女士的礼貌称呼，Ladies and gentlemen；英国口语 the ladies 是女厕所，与 the gents 相对。",
+  "batch": "cleanup2-2026-12-22"
  },
  "ladies first": {
   "text": "让女士先走、先选的礼节，也被女权视角质疑。",
@@ -94956,8 +94956,8 @@
   "batch": "repair-E-034"
  },
  "lam": {
-  "text": "可能同一个来源，古北欧语“打”：旧口语里痛打一顿；美国黑话 on the lam 是在逃、躲避警察，大概由“赶紧溜（beat it）”转来。",
-  "batch": "repair-D-035"
+  "text": "来自古北欧语“打”：旧口语里痛打一顿；美国黑话 on the lam 是在逃、躲避警察，可能由“赶紧溜（beat it）”转来，没有定论。",
+  "batch": "cleanup2-2026-12-22"
  },
  "lamb": {
   "text": "一岁以下的小羊、羔羊（a lamb chop 羊排）；比喻温顺乖巧的人（as gentle as a lamb）；宗教里 the Lamb of God 指耶稣。",
@@ -94968,8 +94968,8 @@
   "batch": "repair-C-045"
  },
  "lambda": {
-  "text": "同一个来源，希腊字母 λ：物理里表示波长；编程里的 lambda 是不用起名字的匿名函数，来自数学的 λ 演算。",
-  "batch": "rework-D-005"
+  "text": "希腊字母 λ：物理里表示波长；编程里的 lambda 是不用起名字的匿名函数，来自数学的 λ 演算。",
+  "batch": "cleanup2-2026-12-22"
  },
  "lambskin": {
   "text": "lamb + skin：柔软细腻的小羊皮，做手套、外套的好料子。",
@@ -95284,8 +95284,8 @@
   "batch": "repair-E-015"
  },
  "lard": {
-  "text": "同一个来源：熬出来的猪油；厨师把猪油条穿进瘦肉里叫 lard，所以 be larded with 是文章、讲话里塞满了（术语、引语），略贬。",
-  "batch": "rework-D-003"
+  "text": "熬出来的猪油；厨师把猪油条穿进瘦肉里叫 lard，所以 be larded with 是文章、讲话里塞满了（术语、引语），略贬。",
+  "batch": "cleanup2-2026-12-22"
  },
  "larder": {
   "text": "旧式厨房里存放食物的阴凉储藏室、食品柜。",
@@ -95580,8 +95580,8 @@
   "batch": "repair-B-011"
  },
  "latina": {
-  "text": "同一个来源，西班牙语“拉丁的”：美国拉丁美洲裔的女性，男性是 Latino，性别中立写法是 Latinx 或 Latine。",
-  "batch": "repair-D-039"
+  "text": "西班牙语“拉丁的”：美国拉丁美洲裔的女性，男性是 Latino，性别中立写法是 Latinx 或 Latine。",
+  "batch": "cleanup2-2026-12-22"
  },
  "latino": {
   "text": "美国的拉丁裔人，来自拉丁美洲或有拉美血统（女性 Latina，中性 Latinx）。",
@@ -96128,8 +96128,8 @@
   "batch": "repair-B-035"
  },
  "lea": {
-  "text": "同一个来源，古英语 lēah 林间空地：诗歌里的草地、牧场。",
-  "batch": "repair-E-018"
+  "text": "古英语 lēah 林间空地：诗歌里的草地、牧场。",
+  "batch": "cleanup2-2026-12-22"
  },
  "leach": {
   "text": "雨水把土壤里的养分、化学物质冲走、溶出（chemicals leach into groundwater 化学物质渗入地下水，塑料瓶晒太阳析出有害物）。",
@@ -96852,8 +96852,8 @@
   "batch": "repair-C-010"
  },
  "lego": {
-  "text": "同一个来源，丹麦语 leg godt“好好玩”的缩合：可拼插组合的塑料积木。",
-  "batch": "repair-E-011"
+  "text": "丹麦语 leg godt“好好玩”的缩合：可拼插组合的塑料积木。",
+  "batch": "cleanup2-2026-12-22"
  },
  "legroom": {
   "text": "-",
@@ -97352,8 +97352,8 @@
   "batch": "repair-E-008"
  },
  "letterman": {
-  "text": "同一个来源，letter 字母：因在校队表现出色而获准佩戴校名首字母标志的美国学生运动员。",
-  "batch": "repair-E-019"
+  "text": "letter 字母：因在校队表现出色而获准佩戴校名首字母标志的美国学生运动员。",
+  "batch": "cleanup2-2026-12-22"
  },
  "letterpress": {
   "text": "letter + press：把铅字排好、上墨压印的凸版印刷，如今成了手工印刷的复古风。",
@@ -97484,8 +97484,8 @@
   "batch": "repair-E-017"
  },
  "ley": {
-  "text": "同一个来源，古英语“草地、空地”：农业上轮作中临时种几年草的田；1921 年有人提出古迹之间连成直线，借这个词称 ley lines，后被神秘学说附会成能量线。",
-  "batch": "repair-D-020"
+  "text": "古英语“草地、空地”：农业上轮作中临时种几年草的田；1921 年有人提出古迹之间连成直线，借这个词称 ley lines，后被神秘学说附会成能量线。",
+  "batch": "cleanup2-2026-12-22"
  },
  "lgbt": {
   "text": "女同、男同、双性恋、跨性别四个英文首字母：泛指性少数群体。",
@@ -97572,8 +97572,8 @@
   "batch": "repair-B-038"
  },
  "liberator": {
-  "text": "同一个来源，liberate 解放 + -or：把人从压迫、占领下解救出来的解放者。",
-  "batch": "repair-E-004"
+  "text": "liberate 解放 + -or：把人从压迫、占领下解救出来的解放者。",
+  "batch": "cleanup2-2026-12-22"
  },
  "libertarian": {
   "text": "liberty 的主义者：主张政府管得越少越好、个人自由至上的自由意志主义者（反对强制戴头盔、高税收），比 liberal 更极端。",
@@ -98300,8 +98300,8 @@
   "batch": "repair-B-087"
  },
  "lilith": {
-  "text": "同一个来源，犹太传说中亚当的第一任妻子，后成为夜间害人的女妖。",
-  "batch": "repair-E-034"
+  "text": "犹太传说中亚当的第一任妻子，后成为夜间害人的女妖。",
+  "batch": "cleanup2-2026-12-22"
  },
  "lilt": {
   "text": "说话声音一起一伏、像唱歌一样，爱尔兰、苏格兰口音常被这样形容；也指曲调轻快、富有节奏感。",
@@ -98604,8 +98604,8 @@
   "batch": "repair-E-034"
  },
  "lino": {
-  "text": "同一个来源，linoleum 的缩写：亚麻籽油加工成的油地毡，旧式厨房地面常见。",
-  "batch": "repair-E-006"
+  "text": "linoleum 的缩写：亚麻籽油加工成的油地毡，旧式厨房地面常见。",
+  "batch": "cleanup2-2026-12-22"
  },
  "linoleum": {
   "text": "老式厨房、教室地面上铺的油地毡，耐磨防水，常简称 lino。",
@@ -98636,8 +98636,8 @@
   "batch": "repair-P1-015"
  },
  "lioness": {
-  "text": "同一个来源 lion：母狮，狮群里真正负责捕猎的是她们；英格兰女足以三狮队徽为基础，昵称 the Lionesses。",
-  "batch": "repair-D-016"
+  "text": "来自 lion：母狮，狮群里真正负责捕猎的是她们；英格兰女足以三狮队徽为基础，昵称 the Lionesses。",
+  "batch": "cleanup2-2026-12-22"
  },
  "lionfish": {
   "text": "lion + fish：鳍条像狮子鬃毛一样张开的狮子鱼，鳍刺有毒。",
@@ -98748,8 +98748,8 @@
   "batch": "repair-E-009"
  },
  "lisp": {
-  "text": "同一个来源，古英语拟声：舌头抵在牙间，把 s 发成 th，“sing”说成“thing”，像小孩说话；比 stammer（结巴）不同，是发音不准而非卡顿。",
-  "batch": "repair-D-023"
+  "text": "古英语拟声：舌头抵在牙间，把 s 发成 th，“sing”说成“thing”，像小孩说话；比 stammer（结巴）不同，是发音不准而非卡顿。",
+  "batch": "cleanup2-2026-12-22"
  },
  "lissome": {
   "text": "文学用语：身段柔软苗条、动作轻盈的（舞者轻盈的身姿）；比 slim 更强调柔韧。",
@@ -99204,8 +99204,8 @@
   "batch": "repair-E-034"
  },
  "lmfao": {
-  "text": "同一个来源，网络缩写，比 lmao 多了一个脏字：笑到不行，更粗俗。",
-  "batch": "repair-E-034"
+  "text": "网络缩写，比 lmao 多了一个脏字：笑到不行，更粗俗。",
+  "batch": "cleanup2-2026-12-22"
  },
  "lo": {
   "text": "古英语感叹词：lo and behold 是“瞧瞧，你猜怎么着”（带调侃的惊讶，说曹操曹操就到）；非正式拼写里的 low（lo-fi 低保真音乐）。",
@@ -99600,8 +99600,8 @@
   "batch": "rework-D-004"
  },
  "lolly": {
-  "text": "几个用法大概同一个来源 lollipop：英国的棒棒糖、冰棍（ice lolly），澳洲泛指糖果；英国旧俚语里“钱”这一义来历不明。",
-  "batch": "repair-D-031"
+  "text": "大概是 lollipop 的缩短：英国的棒棒糖、冰棍（ice lolly），澳洲泛指糖果；英国旧俚语里“钱”这一义来历不明。",
+  "batch": "cleanup2-2026-12-22"
  },
  "lone": {
   "text": "孤零零一个的（a lone tree 一棵孤树），只放名词前，比 lonely 不带“寂寞”的情绪；lone wolf 是独行侠。",
@@ -100352,8 +100352,8 @@
   "batch": "repair-P1-015"
  },
  "lost cause": {
-  "text": "同一个来源：注定失败、不值得再努力的事业或人；大写在美国指南方事后美化内战的说法。",
-  "batch": "repair-P1-015"
+  "text": "注定失败、不值得再努力的事业或人；大写在美国指南方事后美化内战的说法。",
+  "batch": "cleanup2-2026-12-22"
  },
  "lost for words": {
   "text": "惊讶、感动或气愤得一时找不到合适的话，比 speechless 更口语英式。",
@@ -100400,8 +100400,8 @@
   "batch": "repair-D-018"
  },
  "lotus": {
-  "text": "同一个来源，希腊语 lotos：荷花、睡莲，佛教里象征纯洁；瑜伽、打坐时双脚交叉盘在大腿上的姿势叫 lotus position 莲花坐。",
-  "batch": "rework-D-003"
+  "text": "希腊语 lotos：荷花、睡莲，佛教里象征纯洁；瑜伽、打坐时双脚交叉盘在大腿上的姿势叫 lotus position 莲花坐。",
+  "batch": "cleanup2-2026-12-22"
  },
  "lotus eater": {
   "text": "荷马史诗里吃了忘忧果就忘记回家的人：贪图安逸、不问世事的人。",
@@ -100428,8 +100428,8 @@
   "batch": "repair-C-015"
  },
  "lough": {
-  "text": "同一个来源，来自爱尔兰语：爱尔兰的湖或狭长海湾，相当于苏格兰的 loch。",
-  "batch": "repair-E-003"
+  "text": "来自爱尔兰语：爱尔兰的湖或狭长海湾，相当于苏格兰的 loch。",
+  "batch": "cleanup2-2026-12-22"
  },
  "lounge": {
   "text": "酒店、机场里供人歇脚的休息厅（VIP lounge 贵宾室）；动词懒洋洋地靠着、躺着；英式里家中的起居室。",
@@ -100684,8 +100684,8 @@
   "batch": "repair-D-013"
  },
  "lube": {
-  "text": "同一个来源 lubricant 的缩写：口语里汽车换机油、给链条上油的润滑油；也常指性生活用的润滑剂。",
-  "batch": "repair-D-017"
+  "text": "lubricant 的缩写：口语里汽车换机油、给链条上油的润滑油；也常指性生活用的润滑剂。",
+  "batch": "cleanup2-2026-12-22"
  },
  "lubricant": {
   "text": "涂在机器零件之间减少摩擦的润滑油、润滑剂。",
@@ -100928,8 +100928,8 @@
   "batch": "repair-D-019"
  },
  "lupus": {
-  "text": "同一个来源，拉丁语“狼”，据说因皮疹像被狼咬过而得名：红斑狼疮，一种自身免疫病。",
-  "batch": "repair-E-004"
+  "text": "拉丁语“狼”，据说因皮疹像被狼咬过而得名：红斑狼疮，一种自身免疫病。",
+  "batch": "cleanup2-2026-12-22"
  },
  "lurch": {
   "text": "突然向一侧猛地一歪、摇摇晃晃；leave sb in the lurch 是在别人困难时甩手不管。",
@@ -100984,16 +100984,16 @@
   "batch": "2026-12-20-round-07"
  },
  "lute": {
-  "text": "同一个来源，阿拉伯语 al-ʿūd“那块木头”：梨形琴身、琴颈后折的拨弦乐器，与琵琶同源。",
-  "batch": "repair-E-009"
+  "text": "阿拉伯语 al-ʿūd“那块木头”：梨形琴身、琴颈后折的拨弦乐器，与琵琶同源。",
+  "batch": "cleanup2-2026-12-22"
  },
  "lutheran": {
   "text": "基督教新教路德宗的（信徒），由十六世纪发起宗教改革的马丁·路德创立，北欧、德国最多。",
   "batch": "repair-B-054"
  },
  "lutz": {
-  "text": "同一个来源，据说以奥地利滑冰运动员卢茨命名：滑行方向与旋转方向相反的点冰跳。",
-  "batch": "repair-E-028"
+  "text": "据说以奥地利滑冰运动员卢茨命名：滑行方向与旋转方向相反的点冰跳。",
+  "batch": "cleanup2-2026-12-22"
  },
  "luv": {
   "text": "英国口语里 love 的拼写变体：小店老板、公交司机随口称呼顾客“亲爱的”；短信、网络里也写作“爱、喜欢”。",
@@ -101080,8 +101080,8 @@
   "batch": "repair-P2-006"
  },
  "lynx": {
-  "text": "同一个来源，据说与希腊语“光”有关，因目光锐利：耳尖竖着黑色簇毛、短尾的猞猁。",
-  "batch": "repair-E-008"
+  "text": "据说与希腊语“光”有关，因目光锐利：耳尖竖着黑色簇毛、短尾的猞猁。",
+  "batch": "cleanup2-2026-12-22"
  },
  "lyre": {
   "text": "古希腊的竖琴状小弦琴，阿波罗和奥菲斯手中的乐器。",
@@ -102844,8 +102844,8 @@
   "batch": "repair-D-017"
  },
  "mami": {
-  "text": "同一个来源，西班牙语“妈妈”：拉美口语里也用来叫美女，带调情。",
-  "batch": "repair-E-034"
+  "text": "西班牙语“妈妈”：拉美口语里也用来叫美女，带调情。",
+  "batch": "cleanup2-2026-12-22"
  },
  "mamma": {
   "text": "-",
@@ -103172,8 +103172,8 @@
   "batch": "repair-B-095"
  },
  "manila": {
-  "text": "同一个来源：菲律宾马尼拉一带产的蕉麻纤维叫马尼拉麻，用它做的纸是马尼拉纸；办公用的黄褐色牛皮纸信封叫 manila envelope。",
-  "batch": "rework-D-002"
+  "text": "菲律宾马尼拉一带产的蕉麻纤维叫马尼拉麻，用它做的纸是马尼拉纸；办公用的黄褐色牛皮纸信封叫 manila envelope。",
+  "batch": "cleanup2-2026-12-22"
  },
  "manipulate": {
   "text": "核心是“用手操作”：巧妙地操作处理；暗中操纵摆布（贬义）；篡改数据。",
@@ -103204,8 +103204,8 @@
   "batch": "repair-E-024"
  },
  "manna": {
-  "text": "同一个来源：《圣经》里以色列人在旷野中挨饿，神每天早上从天降下的食物；manna from heaven 比喻天上掉下的好事。",
-  "batch": "repair-D-016"
+  "text": "《圣经》里以色列人在旷野中挨饿，神每天早上从天降下的食物；manna from heaven 比喻天上掉下的好事。",
+  "batch": "cleanup2-2026-12-22"
  },
  "manna from heaven": {
   "text": "-",
@@ -103440,8 +103440,8 @@
   "batch": "repair-C-007"
  },
  "margarita": {
-  "text": "同一个来源，西班牙语女名“玛格丽特”：龙舌兰酒加青柠汁、杯口抹盐的鸡尾酒。",
-  "batch": "repair-E-001"
+  "text": "西班牙语女名“玛格丽特”：龙舌兰酒加青柠汁、杯口抹盐的鸡尾酒。",
+  "batch": "cleanup2-2026-12-22"
  },
  "margin": {
   "text": "边上留出的空白：页边；输赢之间差出的距离（win by a narrow margin 险胜）；卖价减成本留下的利润空间；margin of error 是误差余地。",
@@ -103472,8 +103472,8 @@
   "batch": "repair-C-013"
  },
  "marguerite": {
-  "text": "同一个来源，法语人名玛格丽特，源自希腊语“珍珠”：白瓣黄心的木茼蒿。",
-  "batch": "repair-E-029"
+  "text": "法语人名玛格丽特，源自希腊语“珍珠”：白瓣黄心的木茼蒿。",
+  "batch": "cleanup2-2026-12-22"
  },
  "mariachi": {
   "text": "墨西哥传统街头乐队，戴宽边草帽、穿银扣紧身礼服，拉小提琴、吹小号、弹吉他，婚礼、节日上沿桌献唱。",
@@ -103636,8 +103636,8 @@
   "batch": "rework-D-002"
  },
  "marlin": {
-  "text": "同一个来源，因尖长的吻像水手用的穿索针 marlinspike 而得名：大型远洋游钓鱼。",
-  "batch": "repair-E-003"
+  "text": "因尖长的吻像水手用的穿索针 marlinspike 而得名：大型远洋游钓鱼。",
+  "batch": "cleanup2-2026-12-22"
  },
  "marmalade": {
   "text": "葡萄牙语“榅桲酱”：带果皮丝的橘子酱、柑橘酱（英式早餐抹吐司，帕丁顿熊最爱）；形容猫橘黄色的（a marmalade cat 大橘猫）。",
@@ -103740,8 +103740,8 @@
   "batch": "repair-B-100"
  },
  "mart": {
-  "text": "同一个来源，荷兰语 markt：市场、卖场，多用于店名，如 Walmart、Kmart。",
-  "batch": "repair-E-010"
+  "text": "荷兰语 markt：市场、卖场，多用于店名，如 Walmart、Kmart。",
+  "batch": "cleanup2-2026-12-22"
  },
  "martial": {
   "text": "Mars（战神）的形容词：军事、战争的（martial law 戒严令，court martial 军事法庭）；martial arts 是功夫、跆拳道这类武术。",
@@ -103852,8 +103852,8 @@
   "batch": "repair-B-084"
  },
  "masonic": {
-  "text": "同一个来源，mason 石匠：源自中世纪石匠行会的秘密兄弟会“共济会”的。",
-  "batch": "repair-E-006"
+  "text": "mason 石匠：源自中世纪石匠行会的秘密兄弟会“共济会”的。",
+  "batch": "cleanup2-2026-12-22"
  },
  "masonry": {
   "text": "用砖块、石块和砂浆砌成的结构，也指砌石的手艺（mason 石匠）。",
@@ -103876,8 +103876,8 @@
   "batch": "repair-P1-016"
  },
  "massa": {
-  "text": "同一个来源，美国南方奴隶口中 master 的读音：主人、老爷，承载奴隶制的伤痛。",
-  "batch": "repair-E-034"
+  "text": "美国南方奴隶口中 master 的读音：主人、老爷，承载奴隶制的伤痛。",
+  "batch": "cleanup2-2026-12-22"
  },
  "massacre": {
   "text": "大批杀害手无寸铁的人的大屠杀（the Nanjing Massacre 南京大屠杀），比 killing 规模大、更残忍；口语里比赛中把对手打得落花流水。",
@@ -104256,8 +104256,8 @@
   "batch": "repair-B-036"
  },
  "matty": {
-  "text": "同一个来源，mat 缠结 + -y：毛发打结纠成一团的。",
-  "batch": "repair-E-034"
+  "text": "mat 缠结 + -y：毛发打结纠成一团的。",
+  "batch": "cleanup2-2026-12-22"
  },
  "maturation": {
   "text": "生物体、果实、葡萄酒慢慢成熟的过程（青春期的发育、陈酿）。",
@@ -104308,8 +104308,8 @@
   "batch": "repair-C-045"
  },
  "max": {
-  "text": "同一个来源 maximum：口语里 to the max 是“到极点”，max out 是把信用卡刷爆、把力气用尽，副词就是“顶多”。",
-  "batch": "repair-D-015"
+  "text": "来自 maximum：口语里 to the max 是“到极点”，max out 是把信用卡刷爆、把力气用尽，副词就是“顶多”。",
+  "batch": "cleanup2-2026-12-22"
  },
  "max out": {
   "text": "口语：达到上限，把信用卡额度刷爆，maxed out；把力气用到极限。",
@@ -104360,8 +104360,8 @@
   "batch": "repair-D-025"
  },
  "mayflower": {
-  "text": "同一个来源 May+flower：五月开花的植物，如美洲的岩梨、英国的山楂花；1620 年载着清教徒横渡大西洋到美洲的“五月花号”。",
-  "batch": "repair-D-035"
+  "text": "来自 May+flower：五月开花的植物，如美洲的岩梨、英国的山楂花；1620 年载着清教徒横渡大西洋到美洲的“五月花号”。",
+  "batch": "cleanup2-2026-12-22"
  },
  "mayfly": {
   "text": "may 五月 + fly：成虫只活一两天的蜉蝣，常比喻短暂。",
@@ -104372,8 +104372,8 @@
   "batch": "repair-C-013"
  },
  "mayo": {
-  "text": "同一个来源，mayonnaise 的口语缩写：蛋黄酱，据说得名于西班牙梅诺卡岛的马翁港。",
-  "batch": "repair-E-007"
+  "text": "mayonnaise 的口语缩写：蛋黄酱，据说得名于西班牙梅诺卡岛的马翁港。",
+  "batch": "cleanup2-2026-12-22"
  },
  "mayonnaise": {
   "text": "蛋黄加油和醋打成的白色蛋黄酱，做沙拉、三明治常用，口语叫 mayo。",
@@ -104744,8 +104744,8 @@
   "batch": "repair-C-010"
  },
  "medicare": {
-  "text": "同一个来源，medical+care：美国联邦政府为 65 岁以上老人提供的医疗保险；加拿大、澳大利亚把全民公费医疗也叫 Medicare，内容不同。",
-  "batch": "repair-D-022"
+  "text": "medical+care：美国联邦政府为 65 岁以上老人提供的医疗保险；加拿大、澳大利亚把全民公费医疗也叫 Medicare，内容不同。",
+  "batch": "cleanup2-2026-12-22"
  },
  "medicate": {
   "text": "给病人用药治疗，常指镇静类药物（被下了药 heavily medicated）。",
@@ -104808,8 +104808,8 @@
   "batch": "repair-D-033"
  },
  "medusa": {
-  "text": "同一个来源，希腊神话里满头毒蛇、看一眼就把人变成石头的蛇发女妖美杜莎；水母触手垂下摆动、像她的蛇发，所以伞状水母也叫 medusa。",
-  "batch": "repair-D-034"
+  "text": "希腊神话里满头毒蛇、看一眼就把人变成石头的蛇发女妖美杜莎；水母触手垂下摆动、像她的蛇发，所以伞状水母也叫 medusa。",
+  "batch": "cleanup2-2026-12-22"
  },
  "meek": {
   "text": "温顺得从不反抗、逆来顺受的（像小绵羊一样）；比 gentle 多了软弱意味。",
@@ -104896,8 +104896,8 @@
   "batch": "repair-E-037"
  },
  "mega": {
-  "text": "同一个来源，希腊语 megas“大”：前缀表示大、超级（megastore），科学单位里是百万（megabyte 兆字节）；口语单用 mega 表示超级、极其。",
-  "batch": "rework-D-003"
+  "text": "希腊语 megas“大”：前缀表示大、超级（megastore），科学单位里是百万（megabyte 兆字节）；口语单用 mega 表示超级、极其。",
+  "batch": "cleanup2-2026-12-22"
  },
  "megabit": {
   "text": "-",
@@ -105076,8 +105076,8 @@
   "batch": "repair-E-023"
  },
  "meme": {
-  "text": "同一个来源：道金斯仿照 gene（基因）造的词，指在人群中模仿复制、传播的文化单位；网络上被不断改编转发的梗、表情包。",
-  "batch": "repair-D-039"
+  "text": "道金斯仿照 gene（基因）造的词，指在人群中模仿复制、传播的文化单位；网络上被不断改编转发的梗、表情包。",
+  "batch": "cleanup2-2026-12-22"
  },
  "memento": {
   "text": "留下来让人回忆某人某事的纪念物（旅行带回的贝壳）；比 souvenir 更重情感。",
@@ -105280,8 +105280,8 @@
   "batch": "repair-D-016"
  },
  "merc": {
-  "text": "同一个来源，mercenary 的截短：口语和游戏里的雇佣兵。",
-  "batch": "repair-E-025"
+  "text": "mercenary 的截短：口语和游戏里的雇佣兵。",
+  "batch": "cleanup2-2026-12-22"
  },
  "mercantile": {
   "text": "merchant 同源：跟做买卖、跑生意有关的（the mercantile marine 远洋商船队，威尼斯商人、丝绸之路上的驼队）；重商主义的（拼命出口、囤积金银）。",
@@ -105392,8 +105392,8 @@
   "batch": "rework-D-002"
  },
  "merlot": {
-  "text": "同一个来源，法国波尔多的一种红葡萄，据说名字源于法语“乌鸫”；酿出的酒果味柔和、单宁低，容易入口。",
-  "batch": "repair-D-015"
+  "text": "法国波尔多的一种红葡萄，据说名字源于法语“乌鸫”；酿出的酒果味柔和、单宁低，容易入口。",
+  "batch": "cleanup2-2026-12-22"
  },
  "mermaid": {
   "text": "上半身是女人、下半身是鱼尾的美人鱼（安徒生童话《海的女儿》）。",
@@ -105496,8 +105496,8 @@
   "batch": "repair-B-093"
  },
  "messianic": {
-  "text": "同一个来源 Messiah（弥赛亚、救世主）：救世主的；形容人或运动热情到近乎狂热，觉得自己肩负拯救世界的使命，常带贬义。",
-  "batch": "rework-D-003"
+  "text": "来自 Messiah（弥赛亚、救世主）：救世主的；形容人或运动热情到近乎狂热，觉得自己肩负拯救世界的使命，常带贬义。",
+  "batch": "cleanup2-2026-12-22"
  },
  "messy": {
   "text": "mess 的形容词：乱七八糟、脏乱的（a messy room 乱糟糟的房间）；人际关系、局面复杂难收拾的（a messy divorce 闹得很难看的离婚）。",
@@ -105508,8 +105508,8 @@
   "batch": "repair-E-005"
  },
  "meta": {
-  "text": "同一个来源，希腊语“在……之后、之上”：作品跳出来谈论自身的自我指涉；游戏里大家公认最有效的主流打法；作前缀如 metadata（关于数据的数据）。",
-  "batch": "repair-D-039"
+  "text": "希腊语“在……之后、之上”：作品跳出来谈论自身的自我指涉；游戏里大家公认最有效的主流打法；作前缀如 metadata（关于数据的数据）。",
+  "batch": "cleanup2-2026-12-22"
  },
  "metabolic": {
   "text": "跟身体把食物烧成能量这套化学过程有关的（基础代谢率，代谢综合征导致的肥胖和血糖高）。",
@@ -105684,8 +105684,8 @@
   "batch": "repair-B-015"
  },
  "meth": {
-  "text": "同一个来源，methamphetamine 的口语缩写：冰毒，极易成瘾。",
-  "batch": "repair-E-002"
+  "text": "methamphetamine 的口语缩写：冰毒，极易成瘾。",
+  "batch": "cleanup2-2026-12-22"
  },
  "methadone": {
   "text": "合成的阿片类药物，用来替代海洛因、帮助戒毒或止痛。",
@@ -105804,8 +105804,8 @@
   "batch": "repair-C-050"
  },
  "mew": {
-  "text": "同一个来源，拟声：小猫细声细气的“喵”，比 meow 更弱；海鸥等鸟的尖细鸣叫也可以这么说。",
-  "batch": "repair-D-027"
+  "text": "拟声：小猫细声细气的“喵”，比 meow 更弱；海鸥等鸟的尖细鸣叫也可以这么说。",
+  "batch": "cleanup2-2026-12-22"
  },
  "mews": {
   "text": "英国城市里由旧马厩改建成的小巷住宅，如今多是昂贵的小屋。",
@@ -105836,8 +105836,8 @@
   "batch": "repair-B-101"
  },
  "mica": {
-  "text": "同一个来源，拉丁语 mica 碎屑：能一层层剥成透明薄片、闪闪发亮的矿物。",
-  "batch": "repair-E-013"
+  "text": "拉丁语 mica 碎屑：能一层层剥成透明薄片、闪闪发亮的矿物。",
+  "batch": "cleanup2-2026-12-22"
  },
  "mick": {
   "text": "对爱尔兰人的冒犯性称呼；英式 take the mick 是取笑、挖苦人（take the mickey）。",
@@ -106304,8 +106304,8 @@
   "batch": "repair-B-054"
  },
  "mil": {
-  "text": "同一个来源，拉丁语 mille“千”：口语里百万（a million 说成 a mil）；千分之一英寸叫密耳；也是毫升、毫米的口语简称。",
-  "batch": "rework-D-004"
+  "text": "拉丁语 mille“千”：口语里百万（a million 说成 a mil）；千分之一英寸叫密耳；也是毫升、毫米的口语简称。",
+  "batch": "cleanup2-2026-12-22"
  },
  "mild": {
   "text": "“温和的”：程度轻微（mild symptoms）；天气暖和；味道不辣；性格温和。",
@@ -106452,8 +106452,8 @@
   "batch": "repair-C-032"
  },
  "millennial": {
-  "text": "同一个来源 millennium（千年）：千禧年的、一千年的；现在多指千禧一代——约 1981–1996 年出生、在网络时代成年的人。",
-  "batch": "rework-D-004"
+  "text": "来自 millennium（千年）：千禧年的、一千年的；现在多指千禧一代——约 1981–1996 年出生、在网络时代成年的人。",
+  "batch": "cleanup2-2026-12-22"
  },
  "millennium": {
   "text": "mill 千 + enn 年：一千年（复数 millennia）；the millennium 指 2000 年前后的千禧年；millennials 是千禧一代。",
@@ -106684,8 +106684,8 @@
   "batch": "repair-E-025"
  },
  "ming": {
-  "text": "同一个来源，中国的明朝：Ming vase 指明代青花瓷，西方拍卖行里身价极高，常比喻珍贵易碎之物。",
-  "batch": "repair-D-019"
+  "text": "中国的明朝：Ming vase 指明代青花瓷，西方拍卖行里身价极高，常比喻珍贵易碎之物。",
+  "batch": "cleanup2-2026-12-22"
  },
  "mingle": {
   "text": "在聚会中走动交际；混合交织（mingle with）。mix 更泛。",
@@ -106816,8 +106816,8 @@
   "batch": "repair-B-007"
  },
  "minotaur": {
-  "text": "同一个来源，Minos 米诺斯 + tauros 牛：希腊神话中关在迷宫里、牛头人身的怪物。",
-  "batch": "repair-E-018"
+  "text": "Minos 米诺斯 + tauros 牛：希腊神话中关在迷宫里、牛头人身的怪物。",
+  "batch": "cleanup2-2026-12-22"
  },
  "minster": {
   "text": "古英语 mynster 修道院：英国一些大教堂的名称，如约克大教堂 York Minster。",
@@ -107084,16 +107084,16 @@
   "batch": "repair-C-016"
  },
  "mismatch": {
-  "text": "同一个来源，mis 错 + match 配：两样东西配不上——实力悬殊的比赛、能力和职位不相称（a mismatch between skills and jobs）。",
-  "batch": "rework-D-001"
+  "text": "mis 错 + match 配：两样东西配不上——实力悬殊的比赛、能力和职位不相称（a mismatch between skills and jobs）。",
+  "batch": "cleanup2-2026-12-22"
  },
  "misnomer": {
   "text": "名字和实际不符的叫法（考拉熊其实不是熊）。",
   "batch": "repair-C-030"
  },
  "miso": {
-  "text": "同一个来源，日语：大豆加盐和曲发酵成的酱，味噌汤的原料。",
-  "batch": "repair-E-007"
+  "text": "日语：大豆加盐和曲发酵成的酱，味噌汤的原料。",
+  "batch": "cleanup2-2026-12-22"
  },
  "misogamy": {
   "text": "厌恶结婚、排斥婚姻的心理；别和 misogyny（厌女）混淆。",
@@ -107232,12 +107232,12 @@
   "batch": "repair-E-034"
  },
  "missus": {
-  "text": "同一个来源 mistress（女主人）：口语里称“我老婆”the missus；英国人也用来随口称呼陌生的已婚妇女。",
-  "batch": "repair-D-015"
+  "text": "来自 mistress（女主人）：口语里称“我老婆”the missus；英国人也用来随口称呼陌生的已婚妇女。",
+  "batch": "cleanup2-2026-12-22"
  },
  "missy": {
-  "text": "同一个来源，miss + -y：长辈对小姑娘的称呼，常在责备时用，Now listen, missy。",
-  "batch": "repair-E-012"
+  "text": "miss + -y：长辈对小姑娘的称呼，常在责备时用，Now listen, missy。",
+  "batch": "cleanup2-2026-12-22"
  },
  "mist": {
   "text": "薄雾，比 fog 淡；镜子、眼镜蒙上水汽（mist up）；眼睛含泪、泪眼模糊（eyes misted over）。",
@@ -107340,8 +107340,8 @@
   "batch": "repair-E-026"
  },
  "mitt": {
-  "text": "同一个来源，mitten 的缩写：分指不分掌的连指手套、隔热手套；棒球接球手套；俚语里把手叫 mitts（Get your mitts off!）。",
-  "batch": "rework-D-001"
+  "text": "mitten 的缩写：分指不分掌的连指手套、隔热手套；棒球接球手套；俚语里把手叫 mitts（Get your mitts off!）。",
+  "batch": "cleanup2-2026-12-22"
  },
  "mitten": {
   "text": "大拇指单独一格、其余四指连在一起的连指手套，冬天戴着很暖。",
@@ -107476,8 +107476,8 @@
   "batch": "rework-D-004"
  },
  "mocha": {
-  "text": "同一个来源，也门港口摩卡（Mocha）：当年从那里出口的优质阿拉伯咖啡；后来指加巧克力的摩卡咖啡，以及深咖啡色。",
-  "batch": "rework-D-005"
+  "text": "也门港口摩卡（Mocha）：当年从那里出口的优质阿拉伯咖啡；后来指加巧克力的摩卡咖啡，以及深咖啡色。",
+  "batch": "cleanup2-2026-12-22"
  },
  "mock": {
   "text": "学着别人的样子来取笑（mock his accent 学他口音逗乐）；形容词仿造的、演练用的（mock exam 正式考试前的模拟考）。",
@@ -107740,8 +107740,8 @@
   "batch": "rework-D-001"
  },
  "mollie": {
-  "text": "同一个来源，源自其旧属名 Mollienesia，以法国政治家莫利安命名：常见的热带观赏鱼茉莉鱼。",
-  "batch": "repair-E-017"
+  "text": "源自其旧属名 Mollienesia，以法国政治家莫利安命名：常见的热带观赏鱼茉莉鱼。",
+  "batch": "cleanup2-2026-12-22"
  },
  "mollify": {
   "text": "说好话、让步来安抚对方的怒气（安抚愤怒的顾客）；比 calm 更强调平息不满。",
@@ -107804,8 +107804,8 @@
   "batch": "repair-C-005"
  },
  "momo": {
-  "text": "同一个来源，藏语，与汉语“馍馍”有关：尼泊尔、西藏的蒸饺。",
-  "batch": "repair-E-034"
+  "text": "藏语，与汉语“馍馍”有关：尼泊尔、西藏的蒸饺。",
+  "batch": "cleanup2-2026-12-22"
  },
  "monarch": {
   "text": "mono 一 + arch 统治：一人统治一国的国王、女王、君主；北美迁徙数千公里的帝王蝶（monarch butterfly）。",
@@ -107932,8 +107932,8 @@
   "batch": "repair-E-028"
  },
  "mong": {
-  "text": "同一个来源，由对唐氏综合征患者的旧蔑称截来：英国俚语骂人蠢，极冒犯。",
-  "batch": "repair-E-034"
+  "text": "由对唐氏综合征患者的旧蔑称截来：英国俚语骂人蠢，极冒犯。",
+  "batch": "cleanup2-2026-12-22"
  },
  "monger": {
   "text": "古英语“商人”：现在几乎只做后缀，fishmonger、ironmonger 是卖鱼、卖五金的；warmonger、scaremonger 则贬指散布战争、恐慌的人。",
@@ -108168,8 +108168,8 @@
   "batch": "repair-B-046"
  },
  "monsignor": {
-  "text": "同一个来源，意大利语 monsignore“我的大人”：教皇授予神父的荣誉称号蒙席。",
-  "batch": "repair-E-017"
+  "text": "意大利语 monsignore“我的大人”：教皇授予神父的荣誉称号蒙席。",
+  "batch": "cleanup2-2026-12-22"
  },
  "monsoon": {
   "text": "阿拉伯语“季节”：南亚、东南亚随季节改变方向的季风；季风带来的雨季（印度六月到九月的瓢泼大雨）。",
@@ -108220,8 +108220,8 @@
   "batch": "repair-E-021"
  },
  "moo": {
-  "text": "同一个来源，拟声：牛低沉悠长的叫声；比 low（牛叫的书面词）更口语，童书和儿语里常见。",
-  "batch": "repair-D-012"
+  "text": "拟声：牛低沉悠长的叫声；比 low（牛叫的书面词）更口语，童书和儿语里常见。",
+  "batch": "cleanup2-2026-12-22"
  },
  "mooch": {
   "text": "美国口语：蹭吃蹭喝、白占便宜，mooch off friends，moocher 是揩油的人；英国口语是没事闲逛、晃悠。",
@@ -108300,8 +108300,8 @@
   "batch": "repair-B-089"
  },
  "moorish": {
-  "text": "同一个来源，Moor 摩尔人：中世纪统治西班牙的北非穆斯林的，如阿尔罕布拉宫的摩尔式建筑。",
-  "batch": "repair-E-009"
+  "text": "Moor 摩尔人：中世纪统治西班牙的北非穆斯林的，如阿尔罕布拉宫的摩尔式建筑。",
+  "batch": "cleanup2-2026-12-22"
  },
  "moorland": {
   "text": "英国高地上长满石南、风大荒凉的荒野（约克郡荒原）。",
@@ -108344,8 +108344,8 @@
   "batch": "repair-D-028"
  },
  "mora": {
-  "text": "同一个来源，拉丁语“延迟”：语音学的音拍，日语俳句五七五按它来数。",
-  "batch": "repair-E-034"
+  "text": "拉丁语“延迟”：语音学的音拍，日语俳句五七五按它来数。",
+  "batch": "cleanup2-2026-12-22"
  },
  "moral": {
   "text": "核心是“关于对错”：道德上的；做人端正就是有道德的；故事讲出的对错道理是寓意；moral support 是精神上的支持。",
@@ -109356,8 +109356,8 @@
   "batch": "repair-B-097"
  },
  "mulligan": {
-  "text": "同一个来源，爱尔兰姓氏，各用法出处说法不一：高尔夫朋友间打坏一杆不计、重打一次；引申为人生里重来的机会；流浪汉用剩菜一锅炖叫 mulligan stew。",
-  "batch": "repair-D-020"
+  "text": "爱尔兰姓氏，各用法出处说法不一：高尔夫朋友间打坏一杆不计、重打一次；引申为人生里重来的机会；流浪汉用剩菜一锅炖叫 mulligan stew。",
+  "batch": "cleanup2-2026-12-22"
  },
  "multi": {
   "text": "作前缀极常见：multi-（多），如 multinational、multimedia；单独做形容词较少，口语里指多种多样的，比 many 更技术化。",
@@ -109644,8 +109644,8 @@
   "batch": "repair-A-001"
  },
  "muppet": {
-  "text": "同一个来源，美国《布偶秀》里的手套布偶（Muppets）：英国俚语借来骂人“傻瓜、呆子”，像布偶一样任人摆布、蠢头蠢脑。",
-  "batch": "repair-D-032"
+  "text": "美国《布偶秀》里的手套布偶（Muppets）：英国俚语借来骂人“傻瓜、呆子”，像布偶一样任人摆布、蠢头蠢脑。",
+  "batch": "cleanup2-2026-12-22"
  },
  "mural": {
   "text": "mur 墙：直接画在墙上的大幅壁画（a colourful mural 色彩斑斓的壁画），比 painting 专指墙上的。",
@@ -109796,8 +109796,8 @@
   "batch": "repair-E-020"
  },
  "musk": {
-  "text": "同一个来源，据说源自梵语“睾丸”，因麝香腺形似：雄麝分泌的浓烈香料，也泛指类似体香。",
-  "batch": "repair-E-007"
+  "text": "据说源自梵语“睾丸”，因麝香腺形似：雄麝分泌的浓烈香料，也泛指类似体香。",
+  "batch": "cleanup2-2026-12-22"
  },
  "musket": {
   "text": "十六到十九世纪步兵用的前装滑膛枪（独立战争时的火枪手）。",
@@ -109864,8 +109864,8 @@
   "batch": "repair-E-015"
  },
  "mustang": {
-  "text": "同一个来源，西班牙语“走失的牲畜”：殖民者带来的马跑进北美原野变成野马；福特跑车 Mustang 借这股奔放劲儿命名。",
-  "batch": "repair-D-016"
+  "text": "西班牙语“走失的牲畜”：殖民者带来的马跑进北美原野变成野马；福特跑车 Mustang 借这股奔放劲儿命名。",
+  "batch": "cleanup2-2026-12-22"
  },
  "mustard": {
   "text": "黄色辣口的芥末酱（配热狗、汉堡）；芥菜；芥末黄色；cut the mustard 是达到要求、够格。",
@@ -109996,8 +109996,8 @@
   "batch": "repair-B-001"
  },
  "my ass": {
-  "text": "同一个来源 ass：放在句末是粗俗的“才怪、胡扯”，He's sorry, my ass；cover my ass 里又指“我自己”。",
-  "batch": "repair-P1-034"
+  "text": "来自 ass：放在句末是粗俗的“才怪、胡扯”，He's sorry, my ass；cover my ass 里又指“我自己”。",
+  "batch": "cleanup2-2026-12-22"
  },
  "my bad": {
   "text": "美国口语：“我的错”，轻松随意地认错，比 sorry 更随便。",
@@ -110076,8 +110076,8 @@
   "batch": "repair-E-017"
  },
  "myrtle": {
-  "text": "同一个来源：常绿芳香灌木，古希腊罗马视为爱神的圣树，象征爱情。",
-  "batch": "repair-E-003"
+  "text": "常绿芳香灌木，古希腊罗马视为爱神的圣树，象征爱情。",
+  "batch": "cleanup2-2026-12-22"
  },
  "myself": {
   "text": "反身代词“我自己”；强调“我亲自”（I did it myself）；by myself 是独自；I'm not myself today 是今天状态不对。",
@@ -110320,12 +110320,12 @@
   "batch": "repair-B-104"
  },
  "nana": {
-  "text": "同一个来源，儿语：小孩对奶奶、外婆的叫法。",
-  "batch": "repair-E-022"
+  "text": "儿语：小孩对奶奶、外婆的叫法。",
+  "batch": "cleanup2-2026-12-22"
  },
  "nance": {
-  "text": "同一个来源，由女名 Nancy 来：对娘娘腔男子的蔑称，有冒犯性。",
-  "batch": "repair-E-034"
+  "text": "由女名 Nancy 来：对娘娘腔男子的蔑称，有冒犯性。",
+  "batch": "cleanup2-2026-12-22"
  },
  "nani": {
   "text": "-",
@@ -110552,8 +110552,8 @@
   "batch": "repair-P1-016"
  },
  "nativity": {
-  "text": "同一个来源，拉丁语“出生”：大写专指耶稣降生，圣诞节教堂、学校摆出的马槽、牧羊人、三博士场景叫 nativity scene。",
-  "batch": "repair-D-014"
+  "text": "拉丁语“出生”：大写专指耶稣降生，圣诞节教堂、学校摆出的马槽、牧羊人、三博士场景叫 nativity scene。",
+  "batch": "cleanup2-2026-12-22"
  },
  "natty": {
   "text": "neat 同源：衣着整洁时髦、很精神的（a natty dresser 讲究穿搭的人，笔挺西装配领结）；健身圈俚语里不用药、纯天然练出来的。",
@@ -110700,8 +110700,8 @@
   "batch": "repair-E-004"
  },
  "nay": {
-  "text": "同一个来源，古北欧语“不”：旧式的“不”，议会表决的 nays 是反对票；书面里还用来加强语气“甚至可以说”（difficult, nay impossible）。",
-  "batch": "rework-D-003"
+  "text": "古北欧语“不”：旧式的“不”，议会表决的 nays 是反对票；书面里还用来加强语气“甚至可以说”（difficult, nay impossible）。",
+  "batch": "cleanup2-2026-12-22"
  },
  "naysay": {
   "text": "nay（不）+ say：一盆冷水泼过去、什么提议都说“不行”（naysayers 唱衰的人，听到新想法第一句就是“不可能”）；否决、驳回。",
@@ -110716,12 +110716,12 @@
   "batch": "repair-B-031"
  },
  "nazism": {
-  "text": "同一个来源，Nazi 是德语“国家社会主义者”的缩写：希特勒的极端种族主义意识形态。",
-  "batch": "repair-E-002"
+  "text": "Nazi 是德语“国家社会主义者”的缩写：希特勒的极端种族主义意识形态。",
+  "batch": "cleanup2-2026-12-22"
  },
  "neanderthal": {
-  "text": "同一个来源：德国尼安德河谷发现的古人类化石，以河谷命名；后人想象他们粗笨野蛮，所以小写骂人思想落后、粗鲁不开化。",
-  "batch": "repair-D-013"
+  "text": "德国尼安德河谷发现的古人类化石，以河谷命名；后人想象他们粗笨野蛮，所以小写骂人思想落后、粗鲁不开化。",
+  "batch": "cleanup2-2026-12-22"
  },
  "neapolitan": {
   "text": "意大利那不勒斯的：那不勒斯披萨饼边厚而焦软；Neapolitan ice cream 是草莓、香草、巧克力三色并排的冰淇淋。",
@@ -111116,8 +111116,8 @@
   "batch": "cleanup-2026-12-20"
  },
  "nelly": {
-  "text": "同一个来源，女子名 Nelly：nervous Nelly 是瞎担心、胆小的人；英国俚语 not on your nelly 是“门儿都没有”。",
-  "batch": "repair-D-023"
+  "text": "女子名 Nelly：nervous Nelly 是瞎担心、胆小的人；英国俚语 not on your nelly 是“门儿都没有”。",
+  "batch": "cleanup2-2026-12-22"
  },
  "nematode": {
   "text": "nema 线 + -ode 像：细长如线的线虫，有的寄生在人和动植物体内。",
@@ -111128,12 +111128,12 @@
   "batch": "2026-12-19-collection"
  },
  "nene": {
-  "text": "同一个来源，夏威夷语，模仿其叫声：夏威夷州鸟夏威夷雁，曾濒临灭绝。",
-  "batch": "repair-E-015"
+  "text": "夏威夷语，模仿其叫声：夏威夷州鸟夏威夷雁，曾濒临灭绝。",
+  "batch": "cleanup2-2026-12-22"
  },
  "neo": {
-  "text": "同一个来源，希腊语 neos 新：多作前缀，neo-Nazi 新纳粹、neoclassical 新古典。",
-  "batch": "repair-E-026"
+  "text": "希腊语 neos 新：多作前缀，neo-Nazi 新纳粹、neoclassical 新古典。",
+  "batch": "cleanup2-2026-12-22"
  },
  "neoclassic": {
   "text": "-",
@@ -111276,8 +111276,8 @@
   "batch": "repair-D-026"
  },
  "ness": {
-  "text": "同一个来源，古英语“岬”：多出现在地名里的海角，如英国的 Sheerness。",
-  "batch": "repair-E-008"
+  "text": "古英语“岬”：多出现在地名里的海角，如英国的 Sheerness。",
+  "batch": "cleanup2-2026-12-22"
  },
  "nest": {
   "text": "鸟筑的巢、动物的窝；比喻温暖的小家（empty nest 子女离家后的空巢）；一组大小嵌套的东西；动词筑巢、嵌套放置。",
@@ -111672,8 +111672,8 @@
   "batch": "repair-P2-006"
  },
  "new wave": {
-  "text": "同一个来源：五十年代末法国电影的“新浪潮”（nouvelle vague）；后指七十年代末的新浪潮摇滚，或泛指一股新潮流。",
-  "batch": "repair-P1-016"
+  "text": "五十年代末法国电影的“新浪潮”（nouvelle vague）；后指七十年代末的新浪潮摇滚，或泛指一股新潮流。",
+  "batch": "cleanup2-2026-12-22"
  },
  "new wine in old bottles": {
   "text": "-",
@@ -112064,8 +112064,8 @@
   "batch": "repair-E-015"
  },
  "nightingale": {
-  "text": "同一个来源，古英语 night + galan 唱：夜里歌唱的夜莺；南丁格尔的姓即此。",
-  "batch": "repair-E-009"
+  "text": "古英语 night + galan 唱：夜里歌唱的夜莺；南丁格尔的姓即此。",
+  "batch": "cleanup2-2026-12-22"
  },
  "nightlife": {
   "text": "-",
@@ -113248,8 +113248,8 @@
   "batch": "repair-P1-034"
  },
  "north star": {
-  "text": "同一个来源：几乎正对地球北极、可用来辨别方向的北极星；比喻指引方向的目标、原则。",
-  "batch": "repair-P1-016"
+  "text": "几乎正对地球北极、可用来辨别方向的北极星；比喻指引方向的目标、原则。",
+  "batch": "cleanup2-2026-12-22"
  },
  "northbound": {
   "text": "朝北走的：北行列车、北行车道；公路标志、地铁站台常见，与 southbound 相对。",
@@ -114340,8 +114340,8 @@
   "batch": "repair-E-035"
  },
  "novella": {
-  "text": "同一个来源，意大利语“小故事”：篇幅介于短篇和长篇之间的中篇小说。",
-  "batch": "repair-E-004"
+  "text": "意大利语“小故事”：篇幅介于短篇和长篇之间的中篇小说。",
+  "batch": "cleanup2-2026-12-22"
  },
  "novelty": {
   "text": "novel（新的）的名词：刚接触时的新鲜感（the novelty wears off 新鲜劲儿一过就腻了）；新奇事物；便宜好玩的小玩意儿。",
@@ -116356,8 +116356,8 @@
   "batch": "cleanup-2026-12-20"
  },
  "old man": {
-  "text": "同一个来源：老头；俚语里称自己的父亲、丈夫或男友，也指老板、船长，都是“家里或团体里的老大”。",
-  "batch": "repair-P1-017"
+  "text": "老头；俚语里称自己的父亲、丈夫或男友，也指老板、船长，都是“家里或团体里的老大”。",
+  "batch": "cleanup2-2026-12-22"
  },
  "old man of the sea": {
   "text": "-",
@@ -116388,8 +116388,8 @@
   "batch": "repair-P1-034"
  },
  "old school": {
-  "text": "同一个来源：本义是自己的母校；引申为老派、守旧的作风，old-school 现在常带褒义的“经典范儿”。",
-  "batch": "repair-P1-017"
+  "text": "本义是自己的母校；引申为老派、守旧的作风，old-school 现在常带褒义的“经典范儿”。",
+  "batch": "cleanup2-2026-12-22"
  },
  "old soul": {
   "text": "年纪轻轻却成熟睿智、像活过好几辈子的人。",
@@ -116500,8 +116500,8 @@
   "batch": "cleanup-2026-12-20"
  },
  "ollie": {
-  "text": "同一个来源，据说得名于发明这一动作的滑板手 Alan “Ollie” Gelfand：脚踩板尾让滑板连人跳起。",
-  "batch": "repair-E-003"
+  "text": "据说得名于发明这一动作的滑板手 Alan “Ollie” Gelfand：脚踩板尾让滑板连人跳起。",
+  "batch": "cleanup2-2026-12-22"
  },
  "olympian": {
   "text": "两个来源的地名：奥林匹斯山（希腊众神住处）——像神一样超凡、高高在上的；奥林匹亚（古代奥运会举办地）——奥运会的、奥运选手。",
@@ -118764,8 +118764,8 @@
   "batch": "repair-B-097"
  },
  "opal": {
-  "text": "同一个来源：会随角度闪出彩虹色光的宝石，澳大利亚是主要产地。",
-  "batch": "repair-E-008"
+  "text": "会随角度闪出彩虹色光的宝石，澳大利亚是主要产地。",
+  "batch": "cleanup2-2026-12-22"
  },
  "opalescence": {
   "text": "像蛋白石那样泛出乳白色、带柔和虹彩的光泽。",
@@ -119908,8 +119908,8 @@
   "batch": "repair-C-012"
  },
  "ottoman": {
-  "text": "同一个来源：土耳其奥斯曼帝国得名于开国君主奥斯曼；这种软垫无靠背的矮凳十八世纪从东方传到欧洲，就以帝国命名，放在沙发前搁脚。",
-  "batch": "repair-D-012"
+  "text": "土耳其奥斯曼帝国得名于开国君主奥斯曼；这种软垫无靠背的矮凳十八世纪从东方传到欧洲，就以帝国命名，放在沙发前搁脚。",
+  "batch": "cleanup2-2026-12-22"
  },
  "ouch": {
   "text": "被烫、被扎时脱口而出的“哎哟”；听到扎心的话、坏消息时的“哎呀，好扎心”（\"You've gained weight.\" \"Ouch!\"）。",
@@ -119924,8 +119924,8 @@
   "batch": "repair-P1-017"
  },
  "ouija": {
-  "text": "同一个来源，据说取法语 oui 和德语 ja 两个“是”拼成：通灵板，原为商标。",
-  "batch": "repair-E-030"
+  "text": "据说取法语 oui 和德语 ja 两个“是”拼成：通灵板，原为商标。",
+  "batch": "cleanup2-2026-12-22"
  },
  "ounce": {
   "text": "重量单位盎司，约 28 克；液量盎司约 30 毫升；比喻一丁点（not an ounce of truth 毫无真实性）。",
@@ -120956,8 +120956,8 @@
   "batch": "repair-D-023"
  },
  "overdrive": {
-  "text": "同一个来源：汽车的超速挡，发动机转得不快车却跑得快；比喻进入全速运转、高度亢奋忙碌的状态（go into overdrive）。",
-  "batch": "rework-D-003"
+  "text": "汽车的超速挡，发动机转得不快车却跑得快；比喻进入全速运转、高度亢奋忙碌的状态（go into overdrive）。",
+  "batch": "cleanup2-2026-12-22"
  },
  "overdue": {
   "text": "over + due：过了期限还没交、没还的（逾期的图书，拖欠的房租）；long overdue 是早就该做了。",
@@ -121392,8 +121392,8 @@
   "batch": "repair-B-036"
  },
  "ozzie": {
-  "text": "同一个来源，Aussie 的另一拼法：口语里的澳大利亚人。",
-  "batch": "repair-E-035"
+  "text": "Aussie 的另一拼法：口语里的澳大利亚人。",
+  "batch": "cleanup2-2026-12-22"
  },
  "p": {
   "text": "字母缩写：p. 是 page（页，复数 pp.）；英国货币里 p 是 pence/penny 便士（50p）。",
@@ -121552,8 +121552,8 @@
   "batch": "repair-D-011"
  },
  "padre": {
-  "text": "同一个来源，西班牙语、意大利语“父亲”：对神父的称呼，英国军队里指随军牧师。",
-  "batch": "repair-E-004"
+  "text": "西班牙语、意大利语“父亲”：对神父的称呼，英国军队里指随军牧师。",
+  "batch": "cleanup2-2026-12-22"
  },
  "paean": {
   "text": "热情洋溢地赞美某人某物的颂歌（这部电影是一曲献给青春的赞歌）。",
@@ -121704,8 +121704,8 @@
   "batch": "repair-P1-035"
  },
  "paisley": {
-  "text": "同一个来源：苏格兰佩斯利镇大量仿织印度、波斯的羊毛披肩，这种像腰果、水滴的弯曲花纹因此叫 paisley，嬉皮时代很流行。",
-  "batch": "rework-D-005"
+  "text": "苏格兰佩斯利镇大量仿织印度、波斯的羊毛披肩，这种像腰果、水滴的弯曲花纹因此叫 paisley，嬉皮时代很流行。",
+  "batch": "cleanup2-2026-12-22"
  },
  "pajama": {
   "text": "-",
@@ -121780,8 +121780,8 @@
   "batch": "cleanup-2026-12-20"
  },
  "paleo": {
-  "text": "同一个来源，希腊语“古老的”：作前缀如 paleontology（古生物学）；paleo diet 是模仿旧石器时代人只吃肉、鱼、蔬果坚果的原始饮食法。",
-  "batch": "repair-D-039"
+  "text": "希腊语“古老的”：作前缀如 paleontology（古生物学）；paleo diet 是模仿旧石器时代人只吃肉、鱼、蔬果坚果的原始饮食法。",
+  "batch": "cleanup2-2026-12-22"
  },
  "paleoanthropologist": {
   "text": "-",
@@ -121820,8 +121820,8 @@
   "batch": "repair-B-093"
  },
  "palladium": {
-  "text": "同一个来源，以小行星智神星 Pallas 命名：银白色贵金属钯，用于汽车尾气催化器。",
-  "batch": "repair-E-013"
+  "text": "以小行星智神星 Pallas 命名：银白色贵金属钯，用于汽车尾气催化器。",
+  "batch": "cleanup2-2026-12-22"
  },
  "pallbearer": {
   "text": "pall 棺罩 + bearer：葬礼上抬棺或扶棺的人，通常是亲友。",
@@ -121872,8 +121872,8 @@
   "batch": "repair-E-017"
  },
  "paloma": {
-  "text": "同一个来源，西班牙语“鸽子”：墨西哥流行的龙舌兰加西柚汽水鸡尾酒。",
-  "batch": "repair-E-031"
+  "text": "西班牙语“鸽子”：墨西哥流行的龙舌兰加西柚汽水鸡尾酒。",
+  "batch": "cleanup2-2026-12-22"
  },
  "palomino": {
   "text": "毛色金黄、鬃毛和尾巴近乎白色的马，美国西部片里常见；也指那种浅金黄色。",
@@ -121980,8 +121980,8 @@
   "batch": "repair-C-022"
  },
  "pandit": {
-  "text": "同一个来源，梵语“学者”：印度对婆罗门学者的尊称，英语 pundit（评论员）由此而来。",
-  "batch": "repair-E-035"
+  "text": "梵语“学者”：印度对婆罗门学者的尊称，英语 pundit（评论员）由此而来。",
+  "batch": "cleanup2-2026-12-22"
  },
  "pandora's box": {
   "text": "希腊神话潘多拉打开盒子放出人间灾祸：一旦打开就收拾不了的祸根。",
@@ -122008,8 +122008,8 @@
   "batch": "repair-B-080"
  },
  "panhandle": {
-  "text": "同一个来源：锅柄是平底锅上伸出的长把手；美国地图上佛罗里达、得州伸出去的狭长地带像锅柄；“沿街乞讨”一说来自乞丐伸出锅碗讨钱。",
-  "batch": "repair-D-012"
+  "text": "锅柄是平底锅上伸出的长把手；美国地图上佛罗里达、得州伸出去的狭长地带像锅柄；“沿街乞讨”一说来自乞丐伸出锅碗讨钱。",
+  "batch": "cleanup2-2026-12-22"
  },
  "panic": {
   "text": "突然的恐慌、惊慌（in a panic 慌了神），源自牧神潘（Pan）能令人莫名惊恐；动词慌乱（Don't panic! 别慌）。",
@@ -122056,8 +122056,8 @@
   "batch": "repair-B-083"
  },
  "pansy": {
-  "text": "同一个来源，法语 pensée（思念）：三色堇，花脸像人在沉思；旧时用来骂柔弱、娘娘腔的男人，带冒犯，现在少用。",
-  "batch": "rework-D-004"
+  "text": "法语 pensée（思念）：三色堇，花脸像人在沉思；旧时用来骂柔弱、娘娘腔的男人，带冒犯，现在少用。",
+  "batch": "cleanup2-2026-12-22"
  },
  "pant": {
   "text": "动词是大口喘气（panting after running）；裤子义来自复数 pants（美式长裤，英式内裤），两个来源。",
@@ -122116,8 +122116,8 @@
   "batch": "repair-E-008"
  },
  "panzer": {
-  "text": "同一个来源，德语“铠甲”：二战德军的坦克和装甲部队，闪电战的主力；英语里提到它多带二战历史色彩。",
-  "batch": "repair-D-022"
+  "text": "德语“铠甲”：二战德军的坦克和装甲部队，闪电战的主力；英语里提到它多带二战历史色彩。",
+  "batch": "cleanup2-2026-12-22"
  },
  "pap": {
   "text": "几个来源：给婴儿、病人吃的糊状软食模仿嘴的“吧唧”声，引申为没营养的浅薄读物；宫颈涂片 Pap test 来自医生 Papanicolaou；狗仔是 paparazzi 的简称。",
@@ -122328,8 +122328,8 @@
   "batch": "repair-E-022"
  },
  "paralympic": {
-  "text": "同一个来源，para- 并行 + Olympic：残奥会的。",
-  "batch": "repair-E-021"
+  "text": "残疾人奥运会的：para 最早取自 paraplegic（截瘫的），现在解释成 parallel（并行），因为它和奥运会同年、同城举办。",
+  "batch": "cleanup2-2026-12-22"
  },
  "paralympics": {
   "text": "para- 并行 + Olympics：与奥运会并行举办的残奥会。",
@@ -122580,8 +122580,8 @@
   "batch": "repair-E-035"
  },
  "parkway": {
-  "text": "同一个来源，park + way：两旁和中间带绿化的景观公路，美国常禁止货车通行。",
-  "batch": "repair-E-004"
+  "text": "park + way：两旁和中间带绿化的景观公路，美国常禁止货车通行。",
+  "batch": "cleanup2-2026-12-22"
  },
  "parlance": {
   "text": "某个群体、行业的说法、用语（in common parlance 用通俗的话说）。",
@@ -122840,8 +122840,8 @@
   "batch": "repair-E-026"
  },
  "partridge": {
-  "text": "同一个来源：圆胖、短尾、常在地面活动的猎鸟；圣诞歌里有 a partridge in a pear tree。",
-  "batch": "repair-E-006"
+  "text": "圆胖、短尾、常在地面活动的猎鸟；圣诞歌里有 a partridge in a pear tree。",
+  "batch": "cleanup2-2026-12-22"
  },
  "parturition": {
   "text": "医学用语：分娩、生产；日常说 childbirth。",
@@ -122884,12 +122884,12 @@
   "batch": "repair-D-021"
  },
  "pas": {
-  "text": "同一个来源，法语“步”：芭蕾舞步，pas de deux 是双人舞。",
-  "batch": "repair-E-019"
+  "text": "法语“步”：芭蕾舞步，pas de deux 是双人舞。",
+  "batch": "cleanup2-2026-12-22"
  },
  "pascal": {
-  "text": "同一个来源，以法国科学家帕斯卡命名：压强单位，一帕是每平方米受一牛顿的力。",
-  "batch": "repair-E-002"
+  "text": "以法国科学家帕斯卡命名：压强单位，一帕是每平方米受一牛顿的力。",
+  "batch": "cleanup2-2026-12-22"
  },
  "pass": {
   "text": "核心是“经过、越过”：路过；时间流逝；东西从手里传过去（pass the salt）；越过关卡就是通过考试、法案；名词是通行证、传球。",
@@ -123392,8 +123392,8 @@
   "batch": "2026-12-19-collection"
  },
  "patsy": {
-  "text": "同一个来源，来历不明的美国俚语：容易被骗、被利用或被推出来顶罪的倒霉蛋。",
-  "batch": "repair-E-005"
+  "text": "来历不明的美国俚语：容易被骗、被利用或被推出来顶罪的倒霉蛋。",
+  "batch": "cleanup2-2026-12-22"
  },
  "patter": {
   "text": "拟声：雨点、小脚丫啪嗒啪嗒的轻响（the patter of rain on the roof 屋顶上的雨声）；推销员、魔术师滔滔不绝的套话。",
@@ -125236,8 +125236,8 @@
   "batch": "repair-P2-007"
  },
  "petit": {
-  "text": "同一个来源，法语“小”：只出现在法语借来的词组里，如 petit four（小甜点）、petit bourgeois（小资产者）。",
-  "batch": "repair-E-007"
+  "text": "法语“小”：只出现在法语借来的词组里，如 petit four（小甜点）、petit bourgeois（小资产者）。",
+  "batch": "cleanup2-2026-12-22"
  },
  "petite": {
   "text": "法语“小”：形容女子身材娇小玲珑，服装尺码里的小号也叫 petite。",
@@ -125344,8 +125344,8 @@
   "batch": "repair-E-035"
  },
  "phalanx": {
-  "text": "同一个来源，希腊语“横排”：古希腊重装步兵肩并肩、长矛如林的方阵；引申为紧密排列的一大群人（a phalanx of reporters）；手指的一节指骨也叫 phalanx。",
-  "batch": "rework-D-003"
+  "text": "希腊语“横排”：古希腊重装步兵肩并肩、长矛如林的方阵；引申为紧密排列的一大群人（a phalanx of reporters）；手指的一节指骨也叫 phalanx。",
+  "batch": "cleanup2-2026-12-22"
  },
  "phallic": {
   "text": "phallus 阴茎：形状或象征意义上像阴茎的，phallic symbol 如方尖碑。",
@@ -125368,8 +125368,8 @@
   "batch": "cleanup-2026-12-20"
  },
  "pharaoh": {
-  "text": "同一个来源，古埃及语“大房子”，原指王宫：古埃及国王的称号。",
-  "batch": "repair-E-004"
+  "text": "古埃及语“大房子”，原指王宫：古埃及国王的称号。",
+  "batch": "cleanup2-2026-12-22"
  },
  "pharisaic": {
   "text": "源自《圣经》里死守教条、表面虔诚的法利赛人：伪善、假正经、满口仁义道德的（pharisaic self-righteousness 伪君子的自以为是）。",
@@ -125484,8 +125484,8 @@
   "batch": "repair-C-032"
  },
  "phi": {
-  "text": "同一个来源：希腊字母 φ，数学里常代表黄金比例约 1.618。",
-  "batch": "repair-E-011"
+  "text": "希腊字母 φ，数学里常代表黄金比例约 1.618。",
+  "batch": "cleanup2-2026-12-22"
  },
  "phial": {
   "text": "装药水、香水的小玻璃瓶，美式多写 vial。",
@@ -125800,8 +125800,8 @@
   "batch": "repair-E-037"
  },
  "photoshop": {
-  "text": "同一个来源，Adobe 公司的图像处理软件：用它修图，口语里泛指 P 图，photoshopped 常暗示照片造假。",
-  "batch": "repair-D-039"
+  "text": "Adobe 公司的图像处理软件：用它修图，口语里泛指 P 图，photoshopped 常暗示照片造假。",
+  "batch": "cleanup2-2026-12-22"
  },
  "photoshopped": {
   "text": "Photoshop 修图软件 + -ed：被 P 过、修过的照片。",
@@ -125948,8 +125948,8 @@
   "batch": "2026-12-19-collection"
  },
  "piccolo": {
-  "text": "同一个来源，意大利语“小的”：长笛的一半长、音高八度的短笛，音色尖亮。",
-  "batch": "repair-E-021"
+  "text": "意大利语“小的”：长笛的一半长、音高八度的短笛，音色尖亮。",
+  "batch": "cleanup2-2026-12-22"
  },
  "pick": {
   "text": "核心是“用手指一个个挑起来”：挑选、采摘；剔牙、撬锁；pick up 是拿起、接人、顺便学会；名词是选择、镐。比 choose 更随意。",
@@ -126100,8 +126100,8 @@
   "batch": "repair-E-021"
  },
  "picker": {
-  "text": "同一个来源 pick（用指尖拣）：采摘水果的人或机器、仓库里按单拣货的拣货员；弹吉他、班卓琴的人用手指“拨”弦，也叫 picker。",
-  "batch": "rework-D-001"
+  "text": "来自 pick（用指尖拣）：采摘水果的人或机器、仓库里按单拣货的拣货员；弹吉他、班卓琴的人用手指“拨”弦，也叫 picker。",
+  "batch": "cleanup2-2026-12-22"
  },
  "picket": {
   "text": "罢工工人在工厂门口举牌抗议、阻止别人上班（picket line 纠察线）；尖头木桩（white picket fence 白色尖桩篱笆，美式中产理想生活）；军队哨兵。",
@@ -126252,8 +126252,8 @@
   "batch": "repair-P2-007"
  },
  "piedmont": {
-  "text": "同一个来源，意大利语“山脚下”：意大利西北部紧贴阿尔卑斯山的皮埃蒙特大区；地理上泛指山麓的缓坡地带，美国阿巴拉契亚山东侧的高原也借了这个名字。",
-  "batch": "repair-D-021"
+  "text": "意大利语“山脚下”：意大利西北部紧贴阿尔卑斯山的皮埃蒙特大区；地理上泛指山麓的缓坡地带，美国阿巴拉契亚山东侧的高原也借了这个名字。",
+  "batch": "cleanup2-2026-12-22"
  },
  "pier": {
   "text": "从岸边伸进海里的栈桥、码头（walk along the pier 在海边栈桥上散步，英国海滨常有游乐栈桥）；撑着桥面的桥墩。",
@@ -126360,8 +126360,8 @@
   "batch": "repair-E-012"
  },
  "pilates": {
-  "text": "同一个来源，以德国健身家约瑟夫·普拉提命名：着重核心力量和身体控制的健身法。",
-  "batch": "repair-E-035"
+  "text": "以德国健身家约瑟夫·普拉提命名：着重核心力量和身体控制的健身法。",
+  "batch": "cleanup2-2026-12-22"
  },
  "pile": {
   "text": "一堆（a pile of，较乱、往上叠）；堆积（pile up）；大量；人群涌挤；另外还有桩子、地毯绒面。heap 更凌乱。",
@@ -126664,8 +126664,8 @@
   "batch": "repair-B-021"
  },
  "pinto": {
-  "text": "同一个来源，西班牙语“涂了颜色的、有斑点的”：身上有大块白斑的花斑马；带斑点的斑豆，墨西哥菜常用。",
-  "batch": "rework-D-005"
+  "text": "西班牙语“涂了颜色的、有斑点的”：身上有大块白斑的花斑马；带斑点的斑豆，墨西哥菜常用。",
+  "batch": "cleanup2-2026-12-22"
  },
  "pinup": {
   "text": "pin + up 钉起来：二战美军宿舍墙上钉的明星性感海报。",
@@ -126728,8 +126728,8 @@
   "batch": "cleanup-2026-12-20"
  },
  "pippin": {
-  "text": "同一个来源，古法语 pepin 种子：由种子长成的甜苹果品种，如考克斯橙苹。",
-  "batch": "repair-E-018"
+  "text": "古法语 pepin 种子：由种子长成的甜苹果品种，如考克斯橙苹。",
+  "batch": "cleanup2-2026-12-22"
  },
  "pipsqueak": {
   "text": "pip 小响 + squeak 吱吱声：口语里不值一提、却爱逞强的小人物。",
@@ -126820,8 +126820,8 @@
   "batch": "repair-P2-007"
  },
  "pita": {
-  "text": "同一个来源：希腊和中东地区的扁圆面饼，可切开成口袋塞馅料，也拼作 pitta。",
-  "batch": "repair-E-002"
+  "text": "希腊和中东地区的扁圆面饼，可切开成口袋塞馅料，也拼作 pitta。",
+  "batch": "cleanup2-2026-12-22"
  },
  "pitbull": {
   "text": "美国比特犬，本是斗狗用的，咬住就不松口；比喻凶狠强硬、咬住不放的人，如难缠的律师、政客。",
@@ -126932,8 +126932,8 @@
   "batch": "repair-C-007"
  },
  "pixie": {
-  "text": "同一个来源，来历不详：英格兰西南部民间传说里尖耳朵、爱恶作剧的小精灵；女生剪得极短、露出耳朵的俏皮发型因此叫 pixie cut。",
-  "batch": "repair-D-014"
+  "text": "来历不详：英格兰西南部民间传说里尖耳朵、爱恶作剧的小精灵；女生剪得极短、露出耳朵的俏皮发型因此叫 pixie cut。",
+  "batch": "cleanup2-2026-12-22"
  },
  "pixilated": {
   "text": "美国旧口语，来自 pixie（小精灵）：被小精灵迷住般疯疯癫癫、行为古怪的；也指喝醉的；常被误用作 pixelated（像素化的）。",
@@ -127168,8 +127168,8 @@
   "batch": "repair-B-025"
  },
  "plano": {
-  "text": "同一个来源，拉丁语“平的”：眼镜片一面或两面是平面、没有度数的平光镜；作前缀表示平面，如 plano-convex（平凸透镜）。",
-  "batch": "repair-D-039"
+  "text": "拉丁语“平的”：眼镜片一面或两面是平面、没有度数的平光镜；作前缀表示平面，如 plano-convex（平凸透镜）。",
+  "batch": "cleanup2-2026-12-22"
  },
  "plant": {
   "text": "核心是“种下、放定”：种植、植物；建在地上的工厂、大型设备；暗中放下就是安插卧底、栽赃。",
@@ -127272,8 +127272,8 @@
   "batch": "2026-12-20-round-02"
  },
  "plating": {
-  "text": "同一个来源 plate（薄片、盘子）：在金属表面镀一层金银铬；军舰、车辆外面包的钢板；厨师把菜摆进盘子里的摆盘。",
-  "batch": "repair-D-012"
+  "text": "来自 plate（薄片、盘子）：在金属表面镀一层金银铬；军舰、车辆外面包的钢板；厨师把菜摆进盘子里的摆盘。",
+  "batch": "cleanup2-2026-12-22"
  },
  "platinum": {
   "text": "比金子还贵的银白色金属铂、白金（a platinum ring）；唱片卖出百万张的白金唱片（go platinum）；银灰色的（platinum blonde 白金色头发）。",
@@ -128332,8 +128332,8 @@
   "batch": "cleanup-2026-12-20"
  },
  "pogo": {
-  "text": "同一个来源：装着弹簧、人站在踏板上一蹦一蹦跳着走的弹簧单高跷；七十年代朋克演出时观众原地笔直上下蹦跳的舞，像踩着这种跷。",
-  "batch": "repair-D-037"
+  "text": "装着弹簧、人站在踏板上一蹦一蹦跳着走的弹簧单高跷；七十年代朋克演出时观众原地笔直上下蹦跳的舞，像踩着这种跷。",
+  "batch": "cleanup2-2026-12-22"
  },
  "poignancy": {
   "text": "poignant 源自古法语“刺”：刺痛人心、让人心酸动容的力量，比 sadness 更细腻。",
@@ -128520,8 +128520,8 @@
   "batch": "cleanup-2026-12-20"
  },
  "pol": {
-  "text": "同一个来源，politician 的缩写：美国口语里的“政客”，略带轻蔑。",
-  "batch": "repair-E-006"
+  "text": "politician 的缩写：美国口语里的“政客”，略带轻蔑。",
+  "batch": "cleanup2-2026-12-22"
  },
  "polar": {
   "text": "pole（地极）的形容词：南北两端冰天雪地的（polar bear 北极熊，冰盖）；像南北极一样完全对着干的（polar opposites 两个极端）。",
@@ -128708,8 +128708,8 @@
   "batch": "repair-P1-018"
  },
  "pollard": {
-  "text": "同一个来源 poll（头顶）：把树干顶部的枝冠全部砍掉，让它年年从断口抽出一丛新枝，欧洲街边常见这种光秃秃的柳树、梧桐。",
-  "batch": "repair-D-012"
+  "text": "来自 poll（头顶）：把树干顶部的枝冠全部砍掉，让它年年从断口抽出一丛新枝，欧洲街边常见这种光秃秃的柳树、梧桐。",
+  "batch": "cleanup2-2026-12-22"
  },
  "pollen": {
   "text": "花朵上细小的黄色粉末花粉，蜜蜂传播它；春天花粉过敏的元凶。",
@@ -128728,8 +128728,8 @@
   "batch": "repair-C-031"
  },
  "pollock": {
-  "text": "同一个来源：北大西洋的鳕鱼一类，常做成鱼排、蟹棒。",
-  "batch": "repair-E-006"
+  "text": "北大西洋的鳕鱼一类，常做成鱼排、蟹棒。",
+  "batch": "cleanup2-2026-12-22"
  },
  "pollster": {
   "text": "做民意调查、预测选情的人或机构（盖洛普）。",
@@ -129060,8 +129060,8 @@
   "batch": "2026-12-20-round-08"
  },
  "pooh": {
-  "text": "同一个来源，拟声：嘴里“噗”地喷一口气，表示嫌弃、闻到臭味；儿语里转指便便；叠成 pooh-pooh 是对别人的意见嗤之以鼻、不屑一顾。",
-  "batch": "repair-D-013"
+  "text": "拟声：嘴里“噗”地喷一口气，表示嫌弃、闻到臭味；儿语里转指便便；叠成 pooh-pooh 是对别人的意见嗤之以鼻、不屑一顾。",
+  "batch": "cleanup2-2026-12-22"
  },
  "pooh-pooh": {
   "text": "pooh 嗤 + 重叠：嗤之以鼻，把别人的建议或担心不当回事。",
@@ -129176,8 +129176,8 @@
   "batch": "repair-E-026"
  },
  "popper": {
-  "text": "同一个来源，拟声词 pop：“砰”一下扣上的子母扣、爆米花机、派对拉炮；吸入后让人一阵晕眩的亚硝酸酯毒品；夹芝士炸辣椒也叫 popper。",
-  "batch": "repair-D-016"
+  "text": "拟声词 pop：“砰”一下扣上的子母扣、爆米花机、派对拉炮；吸入后让人一阵晕眩的亚硝酸酯毒品；夹芝士炸辣椒也叫 popper。",
+  "batch": "cleanup2-2026-12-22"
  },
  "poppet": {
   "text": "英国口语：对小孩、心爱之人的昵称“小宝贝、小乖乖”；机械里上下开合的提升阀，汽车发动机里就有。",
@@ -129192,8 +129192,8 @@
   "batch": "repair-E-023"
  },
  "popsicle": {
-  "text": "同一个来源，原是美国商标名：带木棍的冰棍，英国叫 ice lolly。",
-  "batch": "repair-E-008"
+  "text": "原是美国商标名：带木棍的冰棍，英国叫 ice lolly。",
+  "batch": "cleanup2-2026-12-22"
  },
  "populace": {
   "text": "一个国家或地区的全体民众（普通百姓）；比 population 更强调作为群体的人们。",
@@ -129368,8 +129368,8 @@
   "batch": "repair-E-005"
  },
  "portico": {
-  "text": "同一个来源，意大利语，与 porch 同源：建筑正门前由一排立柱撑起屋顶的门廊，如希腊神庙。",
-  "batch": "repair-E-007"
+  "text": "意大利语，与 porch 同源：建筑正门前由一排立柱撑起屋顶的门廊，如希腊神庙。",
+  "batch": "cleanup2-2026-12-22"
  },
  "portion": {
   "text": "从整体分出的一部分；食物的一份（a large portion）；分到的份额；动词 portion out 是分配。",
@@ -130040,8 +130040,8 @@
   "batch": "repair-B-057"
  },
  "powerpoint": {
-  "text": "同一个来源，微软演示软件的商标名：口语里泛指幻灯片。",
-  "batch": "repair-E-035"
+  "text": "微软演示软件的商标名：口语里泛指幻灯片。",
+  "batch": "cleanup2-2026-12-22"
  },
  "powers that be": {
   "text": "那些有权决定一切的人：上头、当局，常带无奈或讽刺。",
@@ -130212,8 +130212,8 @@
   "batch": "cleanup-2026-12-20"
  },
  "pre": {
-  "text": "同一个来源，拉丁前缀 pre-“在前”：prewar、prepay；英国学生口语把 pre-drinking（聚会前先在家喝）缩成动词 pre。",
-  "batch": "rework-D-001"
+  "text": "拉丁前缀 pre-“在前”：prewar、prepay；英国学生口语把 pre-drinking（聚会前先在家喝）缩成动词 pre。",
+  "batch": "cleanup2-2026-12-22"
  },
  "preach": {
   "text": "牧师在教堂布道、传教；比喻对人说教、唠叨大道理（Don't preach to me 别跟我说教）；practise what you preach 是言行一致。",
@@ -130516,8 +130516,8 @@
   "batch": "repair-C-037"
  },
  "prefix": {
-  "text": "同一个来源，拉丁语“固定在前面”：加在词前的前缀，如 un-；电话区号、编号开头的字头；动词就是在前面加上。",
-  "batch": "repair-D-014"
+  "text": "拉丁语“固定在前面”：加在词前的前缀，如 un-；电话区号、编号开头的字头；动词就是在前面加上。",
+  "batch": "cleanup2-2026-12-22"
  },
  "pregame": {
   "text": "pre 前 + game 比赛：赛前的（赛前节目、赛前分析）；美国学生口语里去派对、看球前先在宿舍喝几杯也叫 pregame。",
@@ -130596,8 +130596,8 @@
   "batch": "repair-B-042"
  },
  "premiership": {
-  "text": "同一个来源 premier（首相、第一）：首相、总理的职位和任期；英格兰足球顶级联赛的旧称，现在叫 Premier League；澳洲联赛的常规赛冠军。",
-  "batch": "repair-D-030"
+  "text": "来自 premier（首相、第一）：首相、总理的职位和任期；英格兰足球顶级联赛的旧称，现在叫 Premier League；澳洲联赛的常规赛冠军。",
+  "batch": "cleanup2-2026-12-22"
  },
  "premise": {
   "text": "核心是“先摆在前面的”：推理所依据的前提；复数 premises 指一处房产及其场地，如 on the premises 在本场所内。",
@@ -131228,8 +131228,8 @@
   "batch": "repair-B-073"
  },
  "priestly": {
-  "text": "同一个来源，priest + -ly：神职人员的，带着神父般的庄重虔诚。",
-  "batch": "repair-E-004"
+  "text": "priest + -ly：神职人员的，带着神父般的庄重虔诚。",
+  "batch": "cleanup2-2026-12-22"
  },
  "prig": {
   "text": "自以为道德高尚、爱教训别人的一本正经的人；比 prude 不限于性方面。",
@@ -131292,8 +131292,8 @@
   "batch": "2026-12-20-round-02"
  },
  "prime minister": {
-  "text": "同一个来源，prime 是“第一”：议会制国家的首相或总理，政府首脑，与国家元首不同。",
-  "batch": "repair-P1-019"
+  "text": "prime 是“第一”：议会制国家的首相或总理，政府首脑，与国家元首不同。",
+  "batch": "cleanup2-2026-12-22"
  },
  "prime mover": {
   "text": "-",
@@ -131372,8 +131372,8 @@
   "batch": "repair-B-015"
  },
  "principality": {
-  "text": "同一个来源，prince + -ality：由亲王统治的小国，如摩纳哥；威尔士也常被称作 the Principality。",
-  "batch": "repair-E-008"
+  "text": "prince + -ality：由亲王统治的小国，如摩纳哥；威尔士也常被称作 the Principality。",
+  "batch": "cleanup2-2026-12-22"
  },
  "principally": {
   "text": "主要地、首要地（主要靠出口）；比 mainly 更书面。",
@@ -133384,8 +133384,8 @@
   "batch": "repair-B-068"
  },
  "pug": {
-  "text": "同一个来源：脸扁平多皱、鼻子短塌、尾巴卷曲的小型犬，中国古代宫廷犬。",
-  "batch": "repair-E-006"
+  "text": "脸扁平多皱、鼻子短塌、尾巴卷曲的小型犬，中国古代宫廷犬。",
+  "batch": "cleanup2-2026-12-22"
  },
  "pugilism": {
   "text": "书面：拳击运动、拳击术；日常说 boxing。",
@@ -133688,8 +133688,8 @@
   "batch": "repair-B-094"
  },
  "puma": {
-  "text": "同一个来源，来自秘鲁克丘亚语：美洲狮，同 cougar、mountain lion。",
-  "batch": "repair-E-008"
+  "text": "来自秘鲁克丘亚语：美洲狮，同 cougar、mountain lion。",
+  "batch": "cleanup2-2026-12-22"
  },
  "pumice": {
   "text": "火山岩浆冷却时布满气孔、轻得能浮在水上的浮石，可磨脚后跟死皮。",
@@ -133904,8 +133904,8 @@
   "batch": "repair-C-018"
  },
  "purdy": {
-  "text": "同一个来源，pretty 的方言读音：美国南方口语，漂亮的。",
-  "batch": "repair-E-029"
+  "text": "pretty 的方言读音：美国南方口语，漂亮的。",
+  "batch": "cleanup2-2026-12-22"
  },
  "pure": {
   "text": "没掺别的东西的：纯净的（pure water）；强调“完完全全就是”（pure luck 纯属运气）；心灵上没沾污点的纯洁；只讲理论不讲应用的。",
@@ -133960,8 +133960,8 @@
   "batch": "repair-B-075"
  },
  "puritan": {
-  "text": "同一个来源：十六七世纪要求“净化”英国国教的新教徒，生活极简、禁欲，一部分乘五月花号去了北美；小写泛指对娱乐、性事极其拘谨的人。",
-  "batch": "repair-D-012"
+  "text": "十六七世纪要求“净化”英国国教的新教徒，生活极简、禁欲，一部分乘五月花号去了北美；小写泛指对娱乐、性事极其拘谨的人。",
+  "batch": "cleanup2-2026-12-22"
  },
  "puritanical": {
   "text": "源自十六十七世纪主张清除享乐的英国清教徒：道德上极端严苛、反对一切享乐的。",
@@ -135184,8 +135184,8 @@
   "batch": "cleanup-2026-12-20"
  },
  "quaker": {
-  "text": "同一个来源：17 世纪英国基督教派，据说因信徒“在神面前战栗（quake）”被讥称 Quaker，后来自己也用；主张和平、朴素，正式名称是公谊会。",
-  "batch": "rework-D-001"
+  "text": "17 世纪英国基督教派，据说因信徒“在神面前战栗（quake）”被讥称 Quaker，后来自己也用；主张和平、朴素，正式名称是公谊会。",
+  "batch": "cleanup2-2026-12-22"
  },
  "qualification": {
   "text": "qualify 的名词：学历、证书（academic qualifications 学历）；做某事的资格条件；体育比赛的晋级资格；说话时附加的保留意见。",
@@ -135364,8 +135364,8 @@
   "batch": "repair-D-025"
  },
  "quaternary": {
-  "text": "同一个来源，拉丁语“第四”：地质年代第四纪，包括冰期和人类出现至今；化学里四个基团相连的季铵盐；由四部分组成的。",
-  "batch": "repair-D-033"
+  "text": "拉丁语“第四”：地质年代第四纪，包括冰期和人类出现至今；化学里四个基团相连的季铵盐；由四部分组成的。",
+  "batch": "cleanup2-2026-12-22"
  },
  "quaver": {
   "text": "声音发颤、哆嗦（her voice quavered 她声音发抖，快要哭出来）；名词颤音；英式乐谱的八分音符（尾巴带一个小旗）。",
@@ -135540,8 +135540,8 @@
   "batch": "cleanup-2026-12-20"
  },
  "quidditch": {
-  "text": "同一个来源，J.K. 罗琳在《哈利·波特》中自造：巫师骑扫帚打的空中球赛。",
-  "batch": "repair-E-031"
+  "text": "J.K. 罗琳在《哈利·波特》中自造：巫师骑扫帚打的空中球赛。",
+  "batch": "cleanup2-2026-12-22"
  },
  "quids in": {
   "text": "-",
@@ -136380,8 +136380,8 @@
   "batch": "repair-B-083"
  },
  "rambo": {
-  "text": "同一个来源，源自史泰龙主演的电影《第一滴血》主角兰博：一个人横冲直撞、只信武力的硬汉。",
-  "batch": "repair-E-010"
+  "text": "源自史泰龙主演的电影《第一滴血》主角兰博：一个人横冲直撞、只信武力的硬汉。",
+  "batch": "cleanup2-2026-12-22"
  },
  "rambunctious": {
   "text": "吵吵闹闹、精力过剩、难以管束的，多说孩子、宠物；比 noisy 多了“管不住”的意味，美式口语。",
@@ -136456,8 +136456,8 @@
   "batch": "repair-E-014"
  },
  "rand": {
-  "text": "同一个来源，以南非盛产黄金的威特沃特斯兰德山脉命名：南非货币兰特。",
-  "batch": "repair-E-011"
+  "text": "以南非盛产黄金的威特沃特斯兰德山脉命名：南非货币兰特。",
+  "batch": "cleanup2-2026-12-22"
  },
  "random": {
   "text": "没有规律、不按计划挑的（at random 随机地）；口语里指莫名其妙、八竿子打不着的（That's so random 这也太突然了）或陌生人（some random guy）。",
@@ -136500,8 +136500,8 @@
   "batch": "repair-E-014"
  },
  "rani": {
-  "text": "同一个来源，梵语“王后”：印度王公的妻子或女王，与 raja 对应。",
-  "batch": "repair-E-035"
+  "text": "梵语“王后”：印度王公的妻子或女王，与 raja 对应。",
+  "batch": "cleanup2-2026-12-22"
  },
  "rank": {
   "text": "核心是“一排、一级”：等级、军衔；排名位列（rank among）；行列、普通士兵（the ranks）。",
@@ -136596,8 +136596,8 @@
   "batch": "repair-C-026"
  },
  "raptor": {
-  "text": "同一个来源，拉丁语“掠夺者”：鹰、隼、猫头鹰等用利爪捕猎的猛禽；迅猛龙（velociraptor 意为“迅捷的掠夺者”）的简称。",
-  "batch": "rework-D-003"
+  "text": "拉丁语“掠夺者”：鹰、隼、猫头鹰等用利爪捕猎的猛禽；迅猛龙（velociraptor 意为“迅捷的掠夺者”）的简称。",
+  "batch": "cleanup2-2026-12-22"
  },
  "rapture": {
   "text": "rapt 抓住：像被抓上天一样欣喜若狂（listen in rapture 听得如痴如醉）；大写 the Rapture 是基督教末世信徒被提升天。",
@@ -138068,8 +138068,8 @@
   "batch": "repair-E-011"
  },
  "redhead": {
-  "text": "同一个来源，red + head：天生一头红发的人，英语里常带性格火爆的刻板印象。",
-  "batch": "repair-E-001"
+  "text": "red + head：天生一头红发的人，英语里常带性格火爆的刻板印象。",
+  "batch": "cleanup2-2026-12-22"
  },
  "redirect": {
   "text": "re + direct：让车流、航班改道（redirect traffic 交通改道）；把资源、精力转投别处；转寄信件；网址重定向。",
@@ -138216,8 +138216,8 @@
   "batch": "repair-P2-008"
  },
  "reeve": {
-  "text": "同一个来源，古英语“管事”：中世纪英国替领主管庄园、管地方的官员，sheriff 就是 shire-reeve（郡的 reeve）；加拿大部分地方的镇议会议长。",
-  "batch": "rework-D-002"
+  "text": "古英语“管事”：中世纪英国替领主管庄园、管地方的官员，sheriff 就是 shire-reeve（郡的 reeve）；加拿大部分地方的镇议会议长。",
+  "batch": "cleanup2-2026-12-22"
  },
  "ref": {
   "text": "referee 的口语：吹哨、出示红黄牌的比赛裁判（球迷冲着场边大骂“黑哨”）；reference 的缩写，参考、编号；动词当裁判。",
@@ -138576,8 +138576,8 @@
   "batch": "repair-C-043"
  },
  "regina": {
-  "text": "同一个来源，拉丁语“女王”：英国在位女王的正式称号，案件名 R v Smith 中的 R 即指它或 Rex。",
-  "batch": "repair-E-009"
+  "text": "拉丁语“女王”：英国在位女王的正式称号，案件名 R v Smith 中的 R 即指它或 Rex。",
+  "batch": "cleanup2-2026-12-22"
  },
  "region": {
   "text": "“地区、区域”，较大且有某种共同特征；in the region of 是大约。",
@@ -141196,8 +141196,8 @@
   "batch": "repair-B-082"
  },
  "ridley": {
-  "text": "同一个来源，来历不明：体型最小的海龟之一，成群在同一片海滩集体上岸产卵。",
-  "batch": "repair-E-012"
+  "text": "来历不明：体型最小的海龟之一，成群在同一片海滩集体上岸产卵。",
+  "batch": "cleanup2-2026-12-22"
  },
  "rife": {
   "text": "坏事、疾病到处都是、泛滥成灾的（Corruption is rife 腐败成风，rumors were rife 谣言四起）；be rife with 是充斥着，常带贬义。",
@@ -141472,8 +141472,8 @@
   "batch": "repair-P2-015"
  },
  "ring out": {
-  "text": "同一个来源：钟声、枪声、喊声清脆响亮地传出去，Shots rang out；ring out the old year 是敲钟送旧岁。",
-  "batch": "repair-P1-020"
+  "text": "钟声、枪声、喊声清脆响亮地传出去，Shots rang out；ring out the old year 是敲钟送旧岁。",
+  "batch": "cleanup2-2026-12-22"
  },
  "ring the changes": {
   "text": "英国教堂敲钟人按各种顺序轮换敲钟：变换花样，不让事情单调。",
@@ -141492,8 +141492,8 @@
   "batch": "repair-D-021"
  },
  "ringer": {
-  "text": "同一个来源 ring：敲钟人、手机里响铃的装置；dead ringer 是长得一模一样的人，据说来自赛马时偷换上场的相貌相同的马，所以冒名替赛的高手也叫 ringer。",
-  "batch": "rework-D-003"
+  "text": "来自 ring：敲钟人、手机里响铃的装置；dead ringer 是长得一模一样的人，据说来自赛马时偷换上场的相貌相同的马，所以冒名替赛的高手也叫 ringer。",
+  "batch": "cleanup2-2026-12-22"
  },
  "ringleader": {
   "text": "ring 团伙 + leader：带头闹事、违法的首犯，带贬义。",
@@ -141624,8 +141624,8 @@
   "batch": "repair-D-027"
  },
  "ripper": {
-  "text": "同一个来源 rip（撕开）：十九世纪伦敦开膛手杰克让 ripper 成了残忍杀人魔的代称；拆缝线的小刀叫 seam ripper；澳洲口语里却是“棒极了”。",
-  "batch": "repair-D-015"
+  "text": "来自 rip（撕开）：十九世纪伦敦开膛手杰克让 ripper 成了残忍杀人魔的代称；拆缝线的小刀叫 seam ripper；澳洲口语里却是“棒极了”。",
+  "batch": "cleanup2-2026-12-22"
  },
  "ripple": {
   "text": "石子丢进水里荡开的一圈圈涟漪；动词起波纹；一阵笑声、议论像涟漪一样扩散（a ripple of laughter）；ripple effect 是连锁反应。",
@@ -141688,8 +141688,8 @@
   "batch": "cleanup-2026-12-20"
  },
  "riser": {
-  "text": "同一个来源 rise（升起）：起床的人（early riser 早起的人）；楼梯每级的竖板；合唱团站的阶梯台；楼里上下贯通的竖管，都是“往上立起来”。",
-  "batch": "rework-D-003"
+  "text": "来自 rise（升起）：起床的人（early riser 早起的人）；楼梯每级的竖板；合唱团站的阶梯台；楼里上下贯通的竖管，都是“往上立起来”。",
+  "batch": "cleanup2-2026-12-22"
  },
  "rising star": {
   "text": "-",
@@ -141744,8 +141744,8 @@
   "batch": "repair-E-029"
  },
  "ritz": {
-  "text": "同一个来源，得名于瑞士酒店业者里兹创办的豪华酒店：put on the ritz 是摆阔讲排场。",
-  "batch": "repair-E-001"
+  "text": "得名于瑞士酒店业者里兹创办的豪华酒店：put on the ritz 是摆阔讲排场。",
+  "batch": "cleanup2-2026-12-22"
  },
  "ritzy": {
   "text": "源自奢华的丽兹酒店：口语里豪华高档、带炫耀感的。",
@@ -141800,8 +141800,8 @@
   "batch": "2026-12-19-collection"
  },
  "riviera": {
-  "text": "同一个来源，意大利语“海岸”：法国、意大利地中海沿岸的蓝色海岸，名流度假胜地；也泛指别处的海滨度假区。",
-  "batch": "repair-D-015"
+  "text": "意大利语“海岸”：法国、意大利地中海沿岸的蓝色海岸，名流度假胜地；也泛指别处的海滨度假区。",
+  "batch": "cleanup2-2026-12-22"
  },
  "rivulet": {
   "text": "文学用语：细细的小溪流（雨水顺着窗户流下的细流）。",
@@ -141996,8 +141996,8 @@
   "batch": "repair-P1-020"
  },
  "rock up": {
-  "text": "同一个来源，英澳口语里的 rock 指“晃荡着来”：随随便便、大摇大摆地到场，常是迟到或不请自来。",
-  "batch": "repair-P1-036"
+  "text": "英澳口语里的 rock 指“晃荡着来”：随随便便、大摇大摆地到场，常是迟到或不请自来。",
+  "batch": "cleanup2-2026-12-22"
  },
  "rock-bottom": {
   "text": "rock + bottom 岩底：跌到不能再低的谷底，hit rock bottom。",
@@ -142332,8 +142332,8 @@
   "batch": "repair-B-009"
  },
  "roofing": {
-  "text": "同一个来源 roof：盖屋顶的材料（瓦、沥青毡）和盖屋顶这门活，roofing contractor 是屋面工程承包商。",
-  "batch": "rework-D-001"
+  "text": "来自 roof：盖屋顶的材料（瓦、沥青毡）和盖屋顶这门活，roofing contractor 是屋面工程承包商。",
+  "batch": "cleanup2-2026-12-22"
  },
  "roofline": {
   "text": "-",
@@ -142468,8 +142468,8 @@
   "batch": "cleanup-2026-12-20"
  },
  "rosebud": {
-  "text": "同一个来源，rose + bud：玫瑰花苞，电影《公民凯恩》主角临终说出的最后一个词。",
-  "batch": "repair-E-011"
+  "text": "rose + bud：玫瑰花苞，电影《公民凯恩》主角临终说出的最后一个词。",
+  "batch": "cleanup2-2026-12-22"
  },
  "rosebush": {
   "text": "-",
@@ -142496,8 +142496,8 @@
   "batch": "repair-E-035"
  },
  "rosewood": {
-  "text": "同一个来源，rose + wood：切开时散发玫瑰香的深红色硬木，做高档家具和乐器。",
-  "batch": "repair-E-010"
+  "text": "rose + wood：切开时散发玫瑰香的深红色硬木，做高档家具和乐器。",
+  "batch": "cleanup2-2026-12-22"
  },
  "roster": {
   "text": "荷兰语“烤架”，像格子一样的表：值班表、排班表（duty roster）；球队的花名册（the team roster 球员名单）。",
@@ -142568,8 +142568,8 @@
   "batch": "repair-B-099"
  },
  "rotunda": {
-  "text": "同一个来源，意大利语 rotonda 圆的：顶上有圆穹顶的圆形建筑或大厅，如美国国会大厦圆厅。",
-  "batch": "repair-E-005"
+  "text": "意大利语 rotonda 圆的：顶上有圆穹顶的圆形建筑或大厅，如美国国会大厦圆厅。",
+  "batch": "cleanup2-2026-12-22"
  },
  "rouble": {
   "text": "英式拼法：俄罗斯货币卢布；美式写 ruble。",
@@ -142700,8 +142700,8 @@
   "batch": "cleanup-2026-12-20"
  },
  "round table": {
-  "text": "同一个来源：亚瑟王让骑士们围坐圆桌、不分上下；引申为各方平等参与的圆桌会议。",
-  "batch": "repair-P1-020"
+  "text": "亚瑟王让骑士们围坐圆桌、不分上下；引申为各方平等参与的圆桌会议。",
+  "batch": "cleanup2-2026-12-22"
  },
  "round the bend": {
   "text": "-",
@@ -142800,8 +142800,8 @@
   "batch": "repair-B-027"
  },
  "roux": {
-  "text": "同一个来源，法语“红褐色的”：黄油炒面粉做的油面糊，用来给汤汁勾芡增稠。",
-  "batch": "repair-E-008"
+  "text": "法语“红褐色的”：黄油炒面粉做的油面糊，用来给汤汁勾芡增稠。",
+  "batch": "cleanup2-2026-12-22"
  },
  "rove": {
   "text": "没有固定目标地四处漫游、游荡（roving reporter 流动记者）；目光到处扫视（his eyes roved around the room）。",
@@ -142828,8 +142828,8 @@
   "batch": "repair-P1-020"
  },
  "rowan": {
-  "text": "同一个来源，来自北欧语：秋天挂满鲜红小果的花楸树，传说能辟邪。",
-  "batch": "repair-E-027"
+  "text": "来自北欧语：秋天挂满鲜红小果的花楸树，传说能辟邪。",
+  "batch": "cleanup2-2026-12-22"
  },
  "rowboat": {
   "text": "-",
@@ -142880,8 +142880,8 @@
   "batch": "repair-B-043"
  },
  "rsvp": {
-  "text": "同一个来源，法语 répondez s'il vous plaît（请回复）的缩写：请柬上要求客人告知是否出席；美国口语里也当动词用，RSVP by Friday。",
-  "batch": "repair-D-037"
+  "text": "法语 répondez s'il vous plaît（请回复）的缩写：请柬上要求客人告知是否出席；美国口语里也当动词用，RSVP by Friday。",
+  "batch": "cleanup2-2026-12-22"
  },
  "rub": {
   "text": "“擦、揉、摩擦”；涂抹；rub it in 是故意提起别人的痛处；there's the rub 是难处所在。",
@@ -143032,8 +143032,8 @@
   "batch": "repair-E-005"
  },
  "rudd": {
-  "text": "同一个来源：欧洲淡水里鳍呈鲜红色的红眼鱼，垂钓常见。",
-  "batch": "repair-E-015"
+  "text": "欧洲淡水里鳍呈鲜红色的红眼鱼，垂钓常见。",
+  "batch": "cleanup2-2026-12-22"
  },
  "rudder": {
   "text": "装在船尾水下或飞机尾翼上、左右摆动来控制方向的舵。",
@@ -143812,8 +143812,8 @@
   "batch": "cleanup-2026-12-20"
  },
  "rusher": {
-  "text": "同一个来源 rush（冲）：橄榄球里抱着球往前冲跑的进攻球员；也指冲向对方四分卫施压的防守球员，都是“往前猛冲”。",
-  "batch": "rework-D-002"
+  "text": "来自 rush（冲）：橄榄球里抱着球往前冲跑的进攻球员；也指冲向对方四分卫施压的防守球员，都是“往前猛冲”。",
+  "batch": "cleanup2-2026-12-22"
  },
  "rusk": {
   "text": "西班牙语、葡萄牙语“卷饼”：烤得干硬的面包片，给出牙的婴儿啃。",
@@ -143904,8 +143904,8 @@
   "batch": "repair-C-013"
  },
  "sabbatical": {
-  "text": "同一个来源，安息日（Sabbath）：古犹太人每七年让土地休耕一年；大学教师每隔几年带薪休一段时间去研究、进修，叫 sabbatical。",
-  "batch": "rework-D-001"
+  "text": "安息日（Sabbath）：古犹太人每七年让土地休耕一年；大学教师每隔几年带薪休一段时间去研究、进修，叫 sabbatical。",
+  "batch": "cleanup2-2026-12-22"
  },
  "sabbatical year": {
   "text": "-",
@@ -143920,8 +143920,8 @@
   "batch": "repair-E-035"
  },
  "sable": {
-  "text": "一般认为是同一个来源：紫貂毛皮的名字源自斯拉夫语，经中世纪毛皮贸易传入；纹章学把黑色叫 sable，大概因深色貂皮而来，文学里遂作“黑色的”。",
-  "batch": "repair-D-012"
+  "text": "紫貂毛皮的名字源自斯拉夫语，经中世纪毛皮贸易传入；纹章学把黑色叫 sable，大概因深色貂皮而来，文学里遂作“黑色的”。",
+  "batch": "cleanup2-2026-12-22"
  },
  "sabotage": {
   "text": "法语 sabot 木鞋（据说工人往机器里扔木鞋）：蓄意破坏设备（sabotage the railway 破坏铁路）；暗中拆台、使坏（sabotage his plans）。",
@@ -144244,12 +144244,12 @@
   "batch": "repair-B-017"
  },
  "sakura": {
-  "text": "同一个来源，日语“樱”：日本樱花，春天赏樱叫 hanami。",
-  "batch": "repair-E-035"
+  "text": "日语“樱”：日本樱花，春天赏樱叫 hanami。",
+  "batch": "cleanup2-2026-12-22"
  },
  "salaam": {
-  "text": "同一个来源，阿拉伯语“平安”：穆斯林的问候语 salaam alaikum（愿你平安）；伴随问候把右手掌放在额头上鞠躬的额手礼。",
-  "batch": "repair-D-034"
+  "text": "阿拉伯语“平安”：穆斯林的问候语 salaam alaikum（愿你平安）；伴随问候把右手掌放在额头上鞠躬的额手礼。",
+  "batch": "cleanup2-2026-12-22"
  },
  "salacious": {
   "text": "拉丁语 salax 好色的：带色情挑逗意味的，常说八卦小报的 salacious details。",
@@ -144268,16 +144268,16 @@
   "batch": "repair-E-003"
  },
  "salami": {
-  "text": "同一个来源，意大利语 salame 腌肉的复数：风干意式腌肠；salami tactics 是切香肠式的一点点蚕食。",
-  "batch": "repair-E-004"
+  "text": "意大利语 salame 腌肉的复数：风干意式腌肠；salami tactics 是切香肠式的一点点蚕食。",
+  "batch": "cleanup2-2026-12-22"
  },
  "salaried": {
   "text": "按月领固定工资的（白领、受薪员工）；按小时计酬的是 hourly。",
   "batch": "repair-C-029"
  },
  "salary": {
-  "text": "按月或年固定发的薪水，多指白领；按小时或周给的工钱是 wage；来自拉丁“盐钱”。",
-  "batch": "repair-B-011"
+  "text": "按月或年固定发的薪水，多指白领；按小时或周给的工钱是 wage。词根是拉丁语“盐”，但“给古罗马士兵发盐当工资”只是传说，没有证据。",
+  "batch": "cleanup2-2026-12-22"
  },
  "sale": {
   "text": "卖：出售（for sale 待售，on sale 在售或打折）；卖出的总量是销售额（sales）；为了多卖而降价是促销；当众叫价卖是拍卖。",
@@ -144488,8 +144488,8 @@
   "batch": "repair-B-092"
  },
  "samaritan": {
-  "text": "同一个来源：《圣经》寓言中救助被抢劫路人的撒玛利亚人：good Samaritan 是见义勇为的好心人。",
-  "batch": "repair-E-005"
+  "text": "《圣经》寓言中救助被抢劫路人的撒玛利亚人：good Samaritan 是见义勇为的好心人。",
+  "batch": "cleanup2-2026-12-22"
  },
  "samba": {
   "text": "源自巴西、带非洲节奏的舞蹈，鼓点密、胯部快速摆动，里约狂欢节街头游行的主角；也指它的乐曲。",
@@ -144612,8 +144612,8 @@
   "batch": "repair-D-027"
  },
  "sandman": {
-  "text": "同一个来源，sand + man：欧洲民间传说中往孩子眼里撒沙子让他们犯困入睡的睡魔。",
-  "batch": "repair-E-023"
+  "text": "sand + man：欧洲民间传说中往孩子眼里撒沙子让他们犯困入睡的睡魔。",
+  "batch": "cleanup2-2026-12-22"
  },
  "sandpaper": {
   "text": "sand + paper：一面粘着砂粒的砂纸，用来打磨木头、去锈；动词是用砂纸磨；比喻粗糙磨人的嗓音、皮肤。",
@@ -144708,8 +144708,8 @@
   "batch": "repair-B-030"
  },
  "santo": {
-  "text": "同一个来源，西班牙语“圣人”：拉美和美国西南部手工木雕彩绘的圣像。",
-  "batch": "repair-E-014"
+  "text": "西班牙语“圣人”：拉美和美国西南部手工木雕彩绘的圣像。",
+  "batch": "cleanup2-2026-12-22"
  },
  "sap": {
   "text": "树干里流的汁液、树液（maple sap 熬枫糖浆）；动词一点点耗尽精力、信心（The heat sapped my energy 热得人没劲）；口语里容易上当的傻瓜。",
@@ -144816,8 +144816,8 @@
   "batch": "repair-E-025"
  },
  "sass": {
-  "text": "同一个来源，sassy（saucy 的变体）：孩子对大人顶嘴、说话没大没小；也是正面的泼辣劲儿、敢说敢做的个性，美式口语。",
-  "batch": "repair-D-022"
+  "text": "sassy（saucy 的变体）：孩子对大人顶嘴、说话没大没小；也是正面的泼辣劲儿、敢说敢做的个性，美式口语。",
+  "batch": "cleanup2-2026-12-22"
  },
  "sassafras": {
   "text": "北美的檫木，根皮带特殊香气，最早的根汁汽水 root beer 就用它调味。",
@@ -144836,8 +144836,8 @@
   "batch": "repair-B-083"
  },
  "satchel": {
-  "text": "同一个来源，拉丁语 saccus 袋子的小称：带翻盖、斜挎的皮书包。",
-  "batch": "repair-E-002"
+  "text": "拉丁语 saccus 袋子的小称：带翻盖、斜挎的皮书包。",
+  "batch": "cleanup2-2026-12-22"
  },
  "sate": {
   "text": "书面：让食欲、欲望得到充分满足（满足好奇心）；比 satisfy 更强调彻底满足。",
@@ -145000,8 +145000,8 @@
   "batch": "repair-E-004"
  },
  "savanna": {
-  "text": "同一个来源，经西班牙语来自加勒比泰诺语：热带草地上零星长着树的稀树草原，如非洲塞伦盖蒂。",
-  "batch": "repair-E-003"
+  "text": "经西班牙语来自加勒比泰诺语：热带草地上零星长着树的稀树草原，如非洲塞伦盖蒂。",
+  "batch": "cleanup2-2026-12-22"
  },
  "savannah": {
   "text": "非洲那种大片草地上零星长着金合欢树的热带稀树草原。",
@@ -145148,8 +145148,8 @@
   "batch": "repair-D-023"
  },
  "sawyer": {
-  "text": "同一个来源，saw 锯 + -yer：旧时以锯木为生的工匠；马克·吐温笔下的汤姆·索亚即此姓。",
-  "batch": "repair-E-011"
+  "text": "saw 锯 + -yer：旧时以锯木为生的工匠；马克·吐温笔下的汤姆·索亚即此姓。",
+  "batch": "cleanup2-2026-12-22"
  },
  "sax": {
   "text": "-",
@@ -145488,8 +145488,8 @@
   "batch": "repair-B-021"
  },
  "scat": {
-  "text": "几个来源：爵士乐里用无意义音节即兴吟唱的拟声唱法；野生动物的粪便，来自希腊语“粪”；赶猫狗的“去、走开！”是另一个口语词。",
-  "batch": "rework-D-005"
+  "text": "几个来源：爵士乐里用无意义音节即兴吟唱的拟声唱法；野生动物的粪便，据说和希腊语“粪”有关，没有定论；赶猫狗的“去、走开！”是另一个口语词。",
+  "batch": "cleanup2-2026-12-22"
  },
  "scathe": {
   "text": "古北欧语“伤害”：伤害、损害；严厉抨击（scathing criticism 尖刻的批评）；unscathed 是毫发无伤（从车祸现场自己走出来）。",
@@ -145968,8 +145968,8 @@
   "batch": "repair-B-065"
  },
  "scrabble": {
-  "text": "同一个来源，荷兰语“刮、扒”：手指在地上、包里慌乱地抠来抠去找东西，或手脚并用往上爬；拼字游戏 Scrabble 就取这个“扒拉”的意思。",
-  "batch": "repair-D-011"
+  "text": "荷兰语“刮、扒”：手指在地上、包里慌乱地抠来抠去找东西，或手脚并用往上爬；拼字游戏 Scrabble 就取这个“扒拉”的意思。",
+  "batch": "cleanup2-2026-12-22"
  },
  "scraggly": {
   "text": "胡子、植物稀稀拉拉、乱七八糟的，常形容营养不良的样子。",
@@ -146248,8 +146248,8 @@
   "batch": "repair-E-027"
  },
  "scrooge": {
-  "text": "同一个来源，狄更斯《圣诞颂歌》里的吝啬老头斯克鲁奇：守财奴、讨厌圣诞的人。",
-  "batch": "repair-E-018"
+  "text": "狄更斯《圣诞颂歌》里的吝啬老头斯克鲁奇：守财奴、讨厌圣诞的人。",
+  "batch": "cleanup2-2026-12-22"
  },
  "scrotal": {
   "text": "-",
@@ -146896,8 +146896,8 @@
   "batch": "repair-B-008"
  },
  "secretary general": {
-  "text": "同一个来源的称呼用在两种职位上：联合国等国际组织的秘书长；共产党的总书记，英文更常说 general secretary。",
-  "batch": "repair-P1-021"
+  "text": "同一个称呼用在两种职位上：联合国等国际组织的秘书长；共产党的总书记，英文更常说 general secretary。",
+  "batch": "cleanup2-2026-12-22"
  },
  "secretary of state": {
   "text": "美国的国务卿，主管外交、内阁首席；英国则是各部大臣的正式头衔，两国含义不同。",
@@ -148860,8 +148860,8 @@
   "batch": "repair-D-028"
  },
  "sexton": {
-  "text": "同一个来源，由 sacristan（圣器管理员）变来：负责敲钟、挖墓、看管教堂的司事。",
-  "batch": "repair-E-017"
+  "text": "由 sacristan（圣器管理员）变来：负责敲钟、挖墓、看管教堂的司事。",
+  "batch": "cleanup2-2026-12-22"
  },
  "sextuple": {
   "text": "sex（六）+tuple：增加到原来的六倍；由六部分组成的、六重的。",
@@ -148896,8 +148896,8 @@
   "batch": "repair-C-024"
  },
  "shabbat": {
-  "text": "同一个来源，希伯来语“休息”：犹太教从周五日落到周六日落的安息日。",
-  "batch": "repair-E-035"
+  "text": "希伯来语“休息”：犹太教从周五日落到周六日落的安息日。",
+  "batch": "cleanup2-2026-12-22"
  },
  "shabby": {
   "text": "衣服、家具穿用得破旧寒酸的（a shabby coat 破旧的外套）；对人刻薄、不地道的（shabby treatment 亏待）；not too shabby 是还挺不错。",
@@ -148916,8 +148916,8 @@
   "batch": "repair-B-088"
  },
  "shad": {
-  "text": "同一个来源：鲱科洄游鱼，春天从海里游回河中产卵，北美有吃 shad roe（鱼子）的传统。",
-  "batch": "repair-E-003"
+  "text": "鲱科洄游鱼，春天从海里游回河中产卵，北美有吃 shad roe（鱼子）的传统。",
+  "batch": "cleanup2-2026-12-22"
  },
  "shade": {
   "text": "核心是“挡住光的暗处”：阴凉处（in the shade）；遮阳物、灯罩；颜色深浅；细微差别（shades of meaning）。shadow 是有形的影子。",
@@ -148964,8 +148964,8 @@
   "batch": "cleanup-2026-12-20"
  },
  "shah": {
-  "text": "同一个来源，波斯语“国王”：旧时伊朗君主的称号；国际象棋的 check 和 checkmate 也源于这个词。",
-  "batch": "repair-E-005"
+  "text": "波斯语“国王”：旧时伊朗君主的称号；国际象棋的 check 和 checkmate 也源于这个词。",
+  "batch": "cleanup2-2026-12-22"
  },
  "shake": {
   "text": "“摇动、抖动”；握手、摇头；使震惊动摇；shake off 是甩掉；名词也是奶昔。比 tremble 是主动或外力的摇。",
@@ -149068,8 +149068,8 @@
   "batch": "repair-B-022"
  },
  "shalom": {
-  "text": "同一个来源，希伯来语“平安”：犹太人见面和告别时的问候。",
-  "batch": "repair-E-035"
+  "text": "希伯来语“平安”：犹太人见面和告别时的问候。",
+  "batch": "cleanup2-2026-12-22"
  },
  "shalt": {
   "text": "shall 的古体，只与 thou 连用：《圣经》十诫的 Thou shalt not kill 即“不可杀人”。",
@@ -149452,12 +149452,12 @@
   "batch": "repair-B-029"
  },
  "sherlock": {
-  "text": "同一个来源，源自柯南·道尔笔下的福尔摩斯：No shit, Sherlock 讽刺对方说了句废话。",
-  "batch": "repair-E-029"
+  "text": "源自柯南·道尔笔下的福尔摩斯：No shit, Sherlock 讽刺对方说了句废话。",
+  "batch": "cleanup2-2026-12-22"
  },
  "sherpa": {
-  "text": "同一个来源，喜马拉雅山区的夏尔巴人：常为登山队背物资、当向导，于是 sherpa 泛指登山背夫；比喻替首脑打前站、谈好细节的峰会协调人；仿羊羔绒面料也借了这个名字。",
-  "batch": "repair-D-022"
+  "text": "喜马拉雅山区的夏尔巴人：常为登山队背物资、当向导，于是 sherpa 泛指登山背夫；比喻替首脑打前站、谈好细节的峰会协调人；仿羊羔绒面料也借了这个名字。",
+  "batch": "cleanup2-2026-12-22"
  },
  "sherry": {
   "text": "西班牙南部产的加强型葡萄酒雪利酒，从干到甜都有，常作餐前酒。",
@@ -149532,8 +149532,8 @@
   "batch": "repair-B-097"
  },
  "shim": {
-  "text": "同一个来源：木工、机械里塞进缝隙把东西垫平、垫紧的薄片，比如桌腿下的垫片；程序员借来指在新旧系统之间补齐差异的兼容代码层。",
-  "batch": "repair-D-024"
+  "text": "木工、机械里塞进缝隙把东西垫平、垫紧的薄片，比如桌腿下的垫片；程序员借来指在新旧系统之间补齐差异的兼容代码层。",
+  "batch": "cleanup2-2026-12-22"
  },
  "shimmer": {
   "text": "月光下湖面、丝绸、亮片泛着微微摇曳的光（the lake shimmered in the moonlight 湖面波光粼粼），比 glitter 更柔、更朦胧；名词微光。",
@@ -149728,8 +149728,8 @@
   "batch": "repair-E-035"
  },
  "shite": {
-  "text": "同一个来源，shit 的英国、爱尔兰变体：屎；胡扯、烂东西；骂一声“该死”，在苏格兰、爱尔兰口语里很常见，同样粗俗。",
-  "batch": "repair-D-034"
+  "text": "shit 的英国、爱尔兰变体：屎；胡扯、烂东西；骂一声“该死”，在苏格兰、爱尔兰口语里很常见，同样粗俗。",
+  "batch": "cleanup2-2026-12-22"
  },
  "shitfaced": {
   "text": "-",
@@ -149836,8 +149836,8 @@
   "batch": "repair-E-006"
  },
  "shoemaker": {
-  "text": "同一个来源：做鞋、修鞋的鞋匠，与修鞋为主的 cobbler 意思相近。",
-  "batch": "repair-E-007"
+  "text": "做鞋、修鞋的鞋匠，与修鞋为主的 cobbler 意思相近。",
+  "batch": "cleanup2-2026-12-22"
  },
  "shoeshine": {
   "text": "-",
@@ -150216,8 +150216,8 @@
   "batch": "repair-E-009"
  },
  "shorty": {
-  "text": "同一个来源 short+y：对小个子的绰号“小矮子”，带亲昵或调侃；美国黑人俚语里称呼年轻女孩、女朋友，嘻哈歌词常见。",
-  "batch": "repair-D-029"
+  "text": "来自 short+y：对小个子的绰号“小矮子”，带亲昵或调侃；美国黑人俚语里称呼年轻女孩、女朋友，嘻哈歌词常见。",
+  "batch": "cleanup2-2026-12-22"
  },
  "shot in the arm": {
   "text": "在胳膊上打一针：让人或经济重新振作的强心剂。",
@@ -151684,8 +151684,8 @@
   "batch": "repair-E-013"
  },
  "sissy": {
-  "text": "同一个来源 sister：骂男孩像小姑娘一样娘娘腔、胆小怕事，带性别刻板印象和贬义。",
-  "batch": "repair-D-026"
+  "text": "来自 sister：骂男孩像小姑娘一样娘娘腔、胆小怕事，带性别刻板印象和贬义。",
+  "batch": "cleanup2-2026-12-22"
  },
  "sister": {
   "text": "姐妹，英语不分姐姐妹妹；推广开是修女（Sister Mary）、英式护士长，以及同一集团的“姊妹”公司、城市。",
@@ -151824,8 +151824,8 @@
   "batch": "cleanup-2026-12-20"
  },
  "situ": {
-  "text": "同一个来源，拉丁语“位置”：只用在 in situ 里，就地、在原处。",
-  "batch": "repair-E-036"
+  "text": "拉丁语“位置”：只用在 in situ 里，就地、在原处。",
+  "batch": "cleanup2-2026-12-22"
  },
  "situate": {
   "text": "site（位置）的动词：多用被动 be situated in，表示建筑、城市坐落于（The hotel is situated by the lake）；把事放到某背景中看。",
@@ -152168,8 +152168,8 @@
   "batch": "repair-C-025"
  },
  "skinner": {
-  "text": "同一个来源，skin + -er：剥兽皮或经营兽皮的人；也是常见姓氏。",
-  "batch": "repair-E-020"
+  "text": "skin + -er：剥兽皮或经营兽皮的人；也是常见姓氏。",
+  "batch": "cleanup2-2026-12-22"
  },
  "skinny": {
   "text": "瘦得皮包骨的（a skinny kid），比 slim、thin 更带贬义；紧身的（skinny jeans）；低脂的（skinny latte）；口语里内幕。",
@@ -152292,8 +152292,8 @@
   "batch": "repair-C-005"
  },
  "skype": {
-  "text": "同一个来源，网络通话软件 Skype：口语里用它打视频电话，Let's skype tomorrow，类似“微信视频”被当动词用。",
-  "batch": "repair-D-040"
+  "text": "网络通话软件 Skype：口语里用它打视频电话，Let's skype tomorrow，类似“微信视频”被当动词用。",
+  "batch": "cleanup2-2026-12-22"
  },
  "skyrocket": {
   "text": "sky + rocket：价格、数字像火箭一样直冲上天、飞涨（House prices skyrocketed 房价飙升）；名词冲天烟花。",
@@ -152732,8 +152732,8 @@
   "batch": "2026-12-19-collection"
  },
  "slider": {
-  "text": "同一个来源 slide（滑）：能滑动的滑块、滑动条；棒球里横向滑开的滑球；美国小汉堡叫 slider，据说因为一口就能滑下肚。",
-  "batch": "rework-D-001"
+  "text": "来自 slide（滑）：能滑动的滑块、滑动条；棒球里横向滑开的滑球；美国小汉堡叫 slider，据说因为一口就能滑下肚。",
+  "batch": "cleanup2-2026-12-22"
  },
  "slideshow": {
   "text": "-",
@@ -153148,8 +153148,8 @@
   "batch": "repair-B-092"
  },
  "slurry": {
-  "text": "同一个来源：水和泥土、水泥等混成的稀浆、浆料；农场里牲畜粪便加水成的液态粪肥。",
-  "batch": "rework-D-005"
+  "text": "水和泥土、水泥等混成的稀浆、浆料；农场里牲畜粪便加水成的液态粪肥。",
+  "batch": "cleanup2-2026-12-22"
  },
  "slush": {
   "text": "半融的雪泥，踩上去又脏又湿；slush fund 是用于贿赂、非法用途的小金库，据说源自船上卖剩油脂换钱；冰沙饮料（slushie）。",
@@ -153456,8 +153456,8 @@
   "batch": "repair-P2-009"
  },
  "smiley": {
-  "text": "同一个来源 smile：总是笑眯眯的人叫 smiley，聊天里那个黄色圆脸 :-) 也叫 smiley；口语、轻松，常带点孩子气。",
-  "batch": "repair-D-011"
+  "text": "来自 smile：总是笑眯眯的人叫 smiley，聊天里那个黄色圆脸 :-) 也叫 smiley；口语、轻松，常带点孩子气。",
+  "batch": "cleanup2-2026-12-22"
  },
  "smirch": {
   "text": "smear 同源：书面里弄上污迹；玷污名声（besmirch 更常用，抹黑别人的清白）；名词污点、污迹。",
@@ -155468,8 +155468,8 @@
   "batch": "repair-E-006"
  },
  "southland": {
-  "text": "同一个来源，south + land：一国的南方地区，书面或地区用语。",
-  "batch": "repair-E-018"
+  "text": "south + land：一国的南方地区，书面或地区用语。",
+  "batch": "cleanup2-2026-12-22"
  },
  "southpaw": {
   "text": "south + paw 爪：据说因美国棒球场朝向，左撇子投手的左手朝南：左撇子选手。",
@@ -155724,8 +155724,8 @@
   "batch": "cleanup-2026-12-20"
  },
  "sparky": {
-  "text": "同一个来源 spark（火花）：形容人活泼机灵、像冒火花一样有朝气；英国口语管电工叫 sparky，因为天天和电火花打交道。",
-  "batch": "repair-D-031"
+  "text": "来自 spark（火花）：形容人活泼机灵、像冒火花一样有朝气；英国口语管电工叫 sparky，因为天天和电火花打交道。",
+  "batch": "cleanup2-2026-12-22"
  },
  "sparring partner": {
   "text": "拳手的陪练；比喻经常和你斗嘴、争论的老对手。",
@@ -156324,8 +156324,8 @@
   "batch": "repair-E-014"
  },
  "sphinx": {
-  "text": "同一个来源，希腊神话里的怪物：狮身人面，拦路出谜题，答不出就吃人；埃及金字塔旁的巨像沿用这个名字；比喻神秘莫测、守口如瓶的人。",
-  "batch": "repair-D-015"
+  "text": "希腊神话里的怪物：狮身人面，拦路出谜题，答不出就吃人；埃及金字塔旁的巨像沿用这个名字；比喻神秘莫测、守口如瓶的人。",
+  "batch": "cleanup2-2026-12-22"
  },
  "spice": {
   "text": "胡椒、肉桂、八角这类香料；比喻给生活增添的趣味（Variety is the spice of life 多样化让生活有滋味）；spice up 是加料、添趣。",
@@ -156360,8 +156360,8 @@
   "batch": "repair-D-018"
  },
  "spidey": {
-  "text": "同一个来源，Spider-Man 的昵称：spidey sense 是蜘蛛侠式的危险直觉。",
-  "batch": "repair-E-037"
+  "text": "Spider-Man 的昵称：spidey sense 是蜘蛛侠式的危险直觉。",
+  "batch": "cleanup2-2026-12-22"
  },
  "spiel": {
   "text": "德语“戏”，经意第绪语：推销员背得滚瓜烂熟、滔滔不绝的说辞，带贬义。",
@@ -156632,8 +156632,8 @@
   "batch": "repair-E-010"
  },
  "spitfire": {
-  "text": "同一个来源，字面“吐火”：旧时形容脾气火爆、牙尖嘴利的人，尤指女人；二战英国赢得不列颠空战的主力战斗机借了这个凶猛的名字。",
-  "batch": "repair-D-022"
+  "text": "字面“吐火”：旧时形容脾气火爆、牙尖嘴利的人，尤指女人；二战英国赢得不列颠空战的主力战斗机借了这个凶猛的名字。",
+  "batch": "cleanup2-2026-12-22"
  },
  "spitter": {
   "text": "爱吐口水的人或动物，如会喷毒液的眼镜蛇、吐唾沫的羊驼；棒球里投手偷偷在球上抹口水的违规唾液球。",
@@ -157212,8 +157212,8 @@
   "batch": "repair-C-024"
  },
  "sprite": {
-  "text": "同一个来源，拉丁语“灵魂”：民间传说里轻盈调皮的小精灵；电子游戏里在背景上移动的二维小图片借用了这个名字，雪碧品牌名也是它。",
-  "batch": "repair-D-017"
+  "text": "拉丁语“灵魂”：民间传说里轻盈调皮的小精灵；电子游戏里在背景上移动的二维小图片借用了这个名字，雪碧品牌名也是它。",
+  "batch": "cleanup2-2026-12-22"
  },
  "sprocket": {
   "text": "带一圈齿、咬住链条或胶片孔带动转动的链轮。",
@@ -157276,8 +157276,8 @@
   "batch": "repair-B-080"
  },
  "sputnik": {
-  "text": "同一个来源，俄语“同路人、旅伴”：1957 年苏联发射的第一颗人造卫星，震动美国、引发太空竞赛；俄罗斯的新冠疫苗 Sputnik V 借了这个名字。",
-  "batch": "repair-D-029"
+  "text": "俄语“同路人、旅伴”：1957 年苏联发射的第一颗人造卫星，震动美国、引发太空竞赛；俄罗斯的新冠疫苗 Sputnik V 借了这个名字。",
+  "batch": "cleanup2-2026-12-22"
  },
  "sputter": {
   "text": "摩托、蜡烛噼啪噼啪、要熄不熄（The engine sputtered and died 发动机突突几下熄火了）；气急败坏地说话结巴；经济断断续续、勉强撑着。",
@@ -157508,8 +157508,8 @@
   "batch": "repair-D-030"
  },
  "squire": {
-  "text": "同一个来源，古法语“持盾者”：中世纪替骑士扛盾、牵马的侍从；后来指英国乡间有地有名望的乡绅；英国口语也拿来随意称呼男子。",
-  "batch": "repair-D-013"
+  "text": "古法语“持盾者”：中世纪替骑士扛盾、牵马的侍从；后来指英国乡间有地有名望的乡绅；英国口语也拿来随意称呼男子。",
+  "batch": "cleanup2-2026-12-22"
  },
  "squirm": {
   "text": "像虫子一样扭来扭去（The child squirmed in his seat 孩子在座位上扭来扭去）；尴尬、不自在得浑身难受。",
@@ -158352,16 +158352,16 @@
   "batch": "repair-E-001"
  },
  "starling": {
-  "text": "同一个来源：羽毛带金属光泽的椋鸟，善模仿声音，常成千上万只结群飞舞。",
-  "batch": "repair-E-005"
+  "text": "羽毛带金属光泽的椋鸟，善模仿声音，常成千上万只结群飞舞。",
+  "batch": "cleanup2-2026-12-22"
  },
  "starlit": {
   "text": "-",
   "batch": "repair-E-020"
  },
  "starry": {
-  "text": "同一个来源 star：满天星斗的（starry night）；眼睛闪亮得像星星；明星云集的（starry cast）；starry-eyed 是天真、满脑子幻想。",
-  "batch": "rework-D-001"
+  "text": "来自 star：满天星斗的（starry night）；眼睛闪亮得像星星；明星云集的（starry cast）；starry-eyed 是天真、满脑子幻想。",
+  "batch": "cleanup2-2026-12-22"
  },
  "starry-eyed": {
   "text": "starry + eyed：眼里闪着星星：天真乐观、满脑子美好幻想的。",
@@ -158568,8 +158568,8 @@
   "batch": "repair-P1-023"
  },
  "stateside": {
-  "text": "同一个来源，the States（美国）+side：身在海外的美国人说回国、回到美国本土；作形容词指美国本土的。",
-  "batch": "repair-D-028"
+  "text": "the States（美国）+side：身在海外的美国人说回国、回到美国本土；作形容词指美国本土的。",
+  "batch": "cleanup2-2026-12-22"
  },
  "statesman": {
   "text": "德高望重的政治家。politician 中性或略贬。",
@@ -158932,8 +158932,8 @@
   "batch": "repair-B-072"
  },
  "steed": {
-  "text": "同一个来源，古英语：文学或戏谑说法的骏马、坐骑，比 horse 更有骑士风。",
-  "batch": "repair-E-013"
+  "text": "古英语：文学或戏谑说法的骏马、坐骑，比 horse 更有骑士风。",
+  "batch": "cleanup2-2026-12-22"
  },
  "steel": {
   "text": "钢；动词 steel oneself 是像钢一样硬起心肠、做好心理准备；nerves of steel 是钢铁般的意志。",
@@ -159008,8 +159008,8 @@
   "batch": "repair-E-027"
  },
  "stein": {
-  "text": "同一个来源，德语 Stein“石头”，原指陶石质的酒罐：带盖、有把手的大啤酒杯。",
-  "batch": "repair-E-006"
+  "text": "德语 Stein“石头”，原指陶石质的酒罐：带盖、有把手的大啤酒杯。",
+  "batch": "cleanup2-2026-12-22"
  },
  "stellar": {
   "text": "stella 星：恒星的；像明星一样出色、一流的（a stellar performance 精彩绝伦的表现），比 excellent 更夸张。",
@@ -159056,8 +159056,8 @@
   "batch": "repair-E-012"
  },
  "stent": {
-  "text": "同一个来源，一般认为得名于十九世纪英国牙医斯坦特：放进狭窄血管或管道里撑开通路的小网管。",
-  "batch": "repair-E-007"
+  "text": "一般认为得名于十九世纪英国牙医斯坦特：放进狭窄血管或管道里撑开通路的小网管。",
+  "batch": "cleanup2-2026-12-22"
  },
  "stentorian": {
   "text": "书面：声音洪亮如钟的（洪亮的嗓门），源自荷马史诗中嗓门极大的传令官斯滕托尔。",
@@ -159152,8 +159152,8 @@
   "batch": "cleanup-2026-12-20"
  },
  "step up": {
-  "text": "同一个来源，“往上迈一步”：加强、加大力度，step up security；在需要时挺身而出、担起责任。",
-  "batch": "repair-P1-023"
+  "text": "“往上迈一步”：加强、加大力度，step up security；在需要时挺身而出、担起责任。",
+  "batch": "cleanup2-2026-12-22"
  },
  "step up to the plate": {
   "text": "-",
@@ -160152,8 +160152,8 @@
   "batch": "repair-E-002"
  },
  "stork": {
-  "text": "同一个来源：长腿长嘴的大型涉禽鹳，西方传说婴儿是它衔着送来的。",
-  "batch": "repair-E-006"
+  "text": "长腿长嘴的大型涉禽鹳，西方传说婴儿是它衔着送来的。",
+  "batch": "cleanup2-2026-12-22"
  },
  "storm": {
   "text": "核心是“猛烈的爆发”：暴风雨；言论掀起的风波；人带着怒气猛冲出去（storm out）；军队猛攻冲进（storm the castle）。",
@@ -161412,8 +161412,8 @@
   "batch": "repair-B-041"
  },
  "sturgeon": {
-  "text": "同一个来源：身上长着骨板的古老大型鱼类，鱼卵制成昂贵的鱼子酱。",
-  "batch": "repair-E-002"
+  "text": "身上长着骨板的古老大型鱼类，鱼卵制成昂贵的鱼子酱。",
+  "batch": "cleanup2-2026-12-22"
  },
  "sturm und drang": {
   "text": "-",
@@ -161496,8 +161496,8 @@
   "batch": "repair-B-090"
  },
  "subcontinent": {
-  "text": "同一个来源，sub- 次 + continent 大陆：大洲中自成一体的大块陆地，多指印度次大陆。",
-  "batch": "repair-E-005"
+  "text": "sub- 次 + continent 大陆：大洲中自成一体的大块陆地，多指印度次大陆。",
+  "batch": "cleanup2-2026-12-22"
  },
  "subcontracted": {
   "text": "总承包商把工程、订单的一部分再转包给别的公司做的，比 outsourced 更多用于建筑和制造。",
@@ -162068,8 +162068,8 @@
   "batch": "repair-D-012"
  },
  "suckling": {
-  "text": "同一个来源 suckle（吃奶）：还在吃奶、没断奶的婴儿或幼崽；suckling pig 是整只烤的乳猪，粤菜、西班牙菜都有。",
-  "batch": "repair-D-026"
+  "text": "来自 suckle（吃奶）：还在吃奶、没断奶的婴儿或幼崽；suckling pig 是整只烤的乳猪，粤菜、西班牙菜都有。",
+  "batch": "cleanup2-2026-12-22"
  },
  "sucrose": {
   "text": "法语 sucre 糖 + -ose：从甘蔗、甜菜提取的蔗糖，即日常的白砂糖。",
@@ -163348,8 +163348,8 @@
   "batch": "repair-D-016"
  },
  "swain": {
-  "text": "同一个来源，古北欧语“男仆、少年”：旧时诗歌里的乡村小伙、牧童；后来特指痴情追求姑娘的情郎，现在带调侃。",
-  "batch": "repair-D-028"
+  "text": "古北欧语“男仆、少年”：旧时诗歌里的乡村小伙、牧童；后来特指痴情追求姑娘的情郎，现在带调侃。",
+  "batch": "cleanup2-2026-12-22"
  },
  "swallow": {
   "text": "把食物吞下、咽下；轻易相信别人的话（hard to swallow 难以置信）；忍下（swallow one's pride 放下面子）；燕子是另一来源。",
@@ -164008,8 +164008,8 @@
   "batch": "cleanup-2026-12-20"
  },
  "swoon": {
-  "text": "同一个来源，中古英语“昏倒”：旧时淑女一激动就晕过去；现在多夸张地指被迷得神魂颠倒（swoon over a pop star），口语带调侃。",
-  "batch": "rework-D-003"
+  "text": "中古英语“昏倒”：旧时淑女一激动就晕过去；现在多夸张地指被迷得神魂颠倒（swoon over a pop star），口语带调侃。",
+  "batch": "cleanup2-2026-12-22"
  },
  "swoon over": {
   "text": "-",
@@ -164100,8 +164100,8 @@
   "batch": "repair-E-017"
  },
  "sylvan": {
-  "text": "同一个来源，拉丁语 silva 森林：文学用语，林木葱郁的，Pennsylvania 即“宾的森林”。",
-  "batch": "repair-E-008"
+  "text": "拉丁语 silva 森林：文学用语，林木葱郁的，Pennsylvania 即“宾的森林”。",
+  "batch": "cleanup2-2026-12-22"
  },
  "symbiosis": {
   "text": "sym 共 + bio 生活：两种生物互相依存、各取所需的共生（小丑鱼和海葵，蚂蚁和蚜虫）；比喻互利互惠的合作关系。",
@@ -164328,8 +164328,8 @@
   "batch": "rework-D-001"
  },
  "synth": {
-  "text": "同一个来源 synthesize（合成）：synthesizer 的简称，电子合成器，八十年代流行音乐的标志；科幻里由人工合成的仿生人。",
-  "batch": "repair-D-029"
+  "text": "来自 synthesize（合成）：synthesizer 的简称，电子合成器，八十年代流行音乐的标志；科幻里由人工合成的仿生人。",
+  "batch": "cleanup2-2026-12-22"
  },
  "synthesis": {
   "text": "syn 一起 + thesis 放：把不同观点、元素综合成一个整体；化学上用简单物质合成新物质（protein synthesis 蛋白质合成）。",
@@ -164412,12 +164412,12 @@
   "batch": "repair-E-021"
  },
  "tabby": {
-  "text": "同一个来源：巴格达一个城区出产的带条纹的丝绸，后来指毛色有虎斑条纹的猫，额头常有“M”形花纹。",
-  "batch": "repair-D-015"
+  "text": "巴格达一个城区出产的带条纹的丝绸，后来指毛色有虎斑条纹的猫，额头常有“M”形花纹。",
+  "batch": "cleanup2-2026-12-22"
  },
  "tabernacle": {
-  "text": "同一个来源，拉丁语“帐篷、小屋”：以色列人在旷野中搬运的会幕，后来指一些教派的大礼拜堂，以及祭坛上存放圣体的小龛。",
-  "batch": "repair-D-011"
+  "text": "拉丁语“帐篷、小屋”：以色列人在旷野中搬运的会幕，后来指一些教派的大礼拜堂，以及祭坛上存放圣体的小龛。",
+  "batch": "cleanup2-2026-12-22"
  },
  "table": {
   "text": "桌子；把数据摆成行列就是表格；“放上桌”的说法英美相反：英式是提交讨论，美式是搁置。",
@@ -165696,8 +165696,8 @@
   "batch": "repair-P1-024"
  },
  "take the fifth": {
-  "text": "同一个来源：美国宪法第五修正案规定任何人不得被迫自证其罪，所以拒绝回答；口语里幽默地拒绝回答问题。",
-  "batch": "repair-P1-024"
+  "text": "美国宪法第五修正案规定任何人不得被迫自证其罪，所以拒绝回答；口语里幽默地拒绝回答问题。",
+  "batch": "cleanup2-2026-12-22"
  },
  "take the floor": {
   "text": "在会场里站起来发言；走进舞池开始跳舞。",
@@ -166360,8 +166360,8 @@
   "batch": "repair-C-025"
  },
  "tam": {
-  "text": "同一个来源，源自彭斯的诗《汤姆·奥桑特》主人公：苏格兰顶上有绒球的圆扁软帽。",
-  "batch": "repair-E-022"
+  "text": "源自彭斯的诗《汤姆·奥桑特》主人公：苏格兰顶上有绒球的圆扁软帽。",
+  "batch": "cleanup2-2026-12-22"
  },
  "tamale": {
   "text": "来自纳瓦特尔语：玉米面团包馅、裹在玉米叶里蒸熟的墨西哥小吃，有点像粽子。",
@@ -166416,8 +166416,8 @@
   "batch": "repair-D-031"
  },
  "tang": {
-  "text": "同一个来源，古北欧语“尖头”：刀插进刀柄的那截柄脚；味道像尖头刺舌头一样冲——浓烈刺鼻的味道，引申为一丝意味。",
-  "batch": "rework-D-002"
+  "text": "古北欧语“尖头”：刀插进刀柄的那截柄脚；味道像尖头刺舌头一样冲——浓烈刺鼻的味道，引申为一丝意味。",
+  "batch": "cleanup2-2026-12-22"
  },
  "tangency": {
   "text": "-",
@@ -166476,8 +166476,8 @@
   "batch": "repair-B-057"
  },
  "tanner": {
-  "text": "同一个来源 tan（鞣皮、晒黑）：用树皮汁鞣制皮革的制革工人；tan 的比较级是晒得更黑的；英国旧俚语里 tanner 是六便士硬币。",
-  "batch": "rework-D-002"
+  "text": "来自 tan（鞣皮、晒黑）：用树皮汁鞣制皮革的制革工人；tan 的比较级是晒得更黑的；英国旧俚语里 tanner 是六便士硬币。",
+  "batch": "cleanup2-2026-12-22"
  },
  "tannery": {
   "text": "tan 鞣制 + -ery：用树皮鞣酸把生皮加工成皮革的作坊，气味刺鼻。",
@@ -166760,8 +166760,8 @@
   "batch": "repair-D-036"
  },
  "taurus": {
-  "text": "同一个来源，拉丁语“公牛”：金牛座，四月下旬到五月下旬出生的人。",
-  "batch": "repair-E-002"
+  "text": "拉丁语“公牛”：金牛座，四月下旬到五月下旬出生的人。",
+  "batch": "cleanup2-2026-12-22"
  },
  "taut": {
   "text": "绳子、皮肤绷得紧紧的（a taut rope 绷紧的绳子）；神情紧张的；身体紧实的；小说、电影情节紧凑的（a taut thriller）。",
@@ -166784,8 +166784,8 @@
   "batch": "repair-B-095"
  },
  "tawny": {
-  "text": "同一个来源，古法语“鞣过的皮色”：狮子、猫头鹰那种黄褐色、茶色；tawny port 是陈放后变成琥珀色的茶色波特酒。",
-  "batch": "rework-D-004"
+  "text": "古法语“鞣过的皮色”：狮子、猫头鹰那种黄褐色、茶色；tawny port 是陈放后变成琥珀色的茶色波特酒。",
+  "batch": "cleanup2-2026-12-22"
  },
  "tax": {
   "text": "政府向人收的税；动词“征税”；像税一样压在身上的负担就是 tax（taxing work 累人的工作），比 burden 更有“消耗力气”的感觉。",
@@ -166884,8 +166884,8 @@
   "batch": "repair-B-009"
  },
  "tea party": {
-  "text": "下午喝茶聊天的茶会；同一个来源，美国保守派“茶党”运动得名于 1773 年反抗英国征税的波士顿倾茶事件。",
-  "batch": "repair-P1-024"
+  "text": "下午喝茶聊天的茶会；美国保守派“茶党”运动则得名于 1773 年反抗英国征税的波士顿倾茶事件。",
+  "batch": "cleanup2-2026-12-22"
  },
  "teabag": {
   "text": "tea + bag：袋泡茶的茶包，英国人泡茶多用它。",
@@ -167268,8 +167268,8 @@
   "batch": "repair-C-037"
  },
  "teflon": {
-  "text": "同一个来源，杜邦公司的商标：不粘锅表面那层聚四氟乙烯涂层，什么都粘不上；比喻丑闻缠身却毫发无损的政客，里根被称为“特氟龙总统”。",
-  "batch": "repair-D-033"
+  "text": "杜邦公司的商标：不粘锅表面那层聚四氟乙烯涂层，什么都粘不上；比喻丑闻缠身却毫发无损的政客，里根被称为“特氟龙总统”。",
+  "batch": "cleanup2-2026-12-22"
  },
  "tel": {
   "text": "telephone 的缩写，写在名片、表格的电话号码前（Tel: 123-4567）。",
@@ -167280,8 +167280,8 @@
   "batch": "rework-D-003"
  },
  "telecom": {
-  "text": "同一个来源，telecommunications 的缩写：电信业或电信公司。",
-  "batch": "repair-E-001"
+  "text": "telecommunications 的缩写：电信业或电信公司。",
+  "batch": "cleanup2-2026-12-22"
  },
  "telecommunication": {
   "text": "tele 远 + communication：远距离传送信息的电信（电话、网络、广播），多用复数 telecommunications，简称 telecom。",
@@ -167908,8 +167908,8 @@
   "batch": "repair-E-003"
  },
  "terra": {
-  "text": "同一个来源，拉丁语“土地”：多见于 terra firma（坚实的陆地）、terra incognita（未知领域）。",
-  "batch": "repair-E-002"
+  "text": "拉丁语“土地”：多见于 terra firma（坚实的陆地）、terra incognita（未知领域）。",
+  "batch": "cleanup2-2026-12-22"
  },
  "terra firma": {
   "text": "-",
@@ -168028,8 +168028,8 @@
   "batch": "repair-B-090"
  },
  "tesla": {
-  "text": "同一个来源，塞尔维亚裔发明家特斯拉：磁感应强度的国际单位，核磁共振常说 1.5 tesla；马斯克的电动车公司也以他命名。",
-  "batch": "repair-D-040"
+  "text": "塞尔维亚裔发明家特斯拉：磁感应强度的国际单位，核磁共振常说 1.5 tesla；马斯克的电动车公司也以他命名。",
+  "batch": "cleanup2-2026-12-22"
  },
  "test": {
   "text": "“测试、考试、检验”；考验；检测结果呈阳性、阴性（test positive）。比 exam 更泛。",
@@ -168216,8 +168216,8 @@
   "batch": "2026-12-20-round-02"
  },
  "thang": {
-  "text": "同一个来源，thing 的美国南方及黑人英语读音：口语里“东西、那档子事”。",
-  "batch": "repair-E-036"
+  "text": "thing 的美国南方及黑人英语读音：口语里“东西、那档子事”。",
+  "batch": "cleanup2-2026-12-22"
  },
  "thank": {
   "text": "感谢（thank you for…）；名词总用复数 thanks（Thanks a lot），thanks to 是“多亏了、由于”，可以是好事也可以是讽刺。",
@@ -169896,8 +169896,8 @@
   "batch": "repair-P2-016"
  },
  "thingy": {
-  "text": "同一个来源 thing+y：一时想不起名字时说的“那个东西、那玩意儿”，也可以指想不起名字的人，英国口语，比 whatsit 更随意。",
-  "batch": "repair-D-029"
+  "text": "来自 thing+y：一时想不起名字时说的“那个东西、那玩意儿”，也可以指想不起名字的人，英国口语，比 whatsit 更随意。",
+  "batch": "cleanup2-2026-12-22"
  },
  "think": {
   "text": "在脑子里想：认为、觉得（表达看法）；思考；think of 是想到、想起。比 believe 语气轻。",
@@ -170208,16 +170208,16 @@
   "batch": "repair-P1-038"
  },
  "thistle": {
-  "text": "同一个来源：叶边带刺、开紫色绒球花的蓟，传说曾帮苏格兰人发现夜袭的敌人，成为苏格兰象征。",
-  "batch": "repair-E-003"
+  "text": "叶边带刺、开紫色绒球花的蓟，传说曾帮苏格兰人发现夜袭的敌人，成为苏格兰象征。",
+  "batch": "cleanup2-2026-12-22"
  },
  "thither": {
   "text": "与 hither 成对的古语：hither and thither 是东奔西走、到处。",
   "batch": "repair-E-022"
  },
  "thong": {
-  "text": "同一个来源，古英语“皮带条”：一根窄窄的带子——后面只剩一根带子的丁字裤；脚趾夹着一根带子的人字拖（美澳说法，英国叫 flip-flops）。",
-  "batch": "rework-D-002"
+  "text": "古英语“皮带条”：一根窄窄的带子——后面只剩一根带子的丁字裤；脚趾夹着一根带子的人字拖（美澳说法，英国叫 flip-flops）。",
+  "batch": "cleanup2-2026-12-22"
  },
  "thoracic": {
   "text": "thorax 胸腔：胸部的，thoracic surgery 是胸外科。",
@@ -170880,8 +170880,8 @@
   "batch": "repair-B-085"
  },
  "thrower": {
-  "text": "同一个来源 throw：投掷的人，铅球、标枪、铁饼运动员；投掷器、发射装置（flamethrower 喷火器）。",
-  "batch": "rework-D-004"
+  "text": "来自 throw：投掷的人，铅球、标枪、铁饼运动员；投掷器、发射装置（flamethrower 喷火器）。",
+  "batch": "cleanup2-2026-12-22"
  },
  "thrown in at the deep end": {
   "text": "-",
@@ -170984,12 +170984,12 @@
   "batch": "repair-B-051"
  },
  "thunderbird": {
-  "text": "同一个来源：北美原住民神话里的巨鸟，扇翅打雷、眨眼闪电，图腾柱上常见；福特跑车 Thunderbird 借用了这个名字。",
-  "batch": "repair-D-016"
+  "text": "北美原住民神话里的巨鸟，扇翅打雷、眨眼闪电，图腾柱上常见；福特跑车 Thunderbird 借用了这个名字。",
+  "batch": "cleanup2-2026-12-22"
  },
  "thunderbolt": {
-  "text": "同一个来源 thunder + bolt（箭、闪电）：一道霹雳，神话里宙斯掷的雷电；比喻晴天霹雳般的消息；英式足球报道里的大力远射。",
-  "batch": "rework-D-005"
+  "text": "来自 thunder + bolt（箭、闪电）：一道霹雳，神话里宙斯掷的雷电；比喻晴天霹雳般的消息；英式足球报道里的大力远射。",
+  "batch": "cleanup2-2026-12-22"
  },
  "thunderclap": {
   "text": "一声炸响的惊雷；比喻突如其来、令人震惊的消息，比 bombshell 更强调“突然”。",
@@ -171068,16 +171068,16 @@
   "batch": "repair-E-014"
  },
  "tiara": {
-  "text": "同一个来源，古波斯人戴的高帽：后来指教皇的三重冕，如今多指公主、新娘、选美冠军头上那顶镶钻的半圆小冠。",
-  "batch": "repair-D-012"
+  "text": "古波斯人戴的高帽：后来指教皇的三重冕，如今多指公主、新娘、选美冠军头上那顶镶钻的半圆小冠。",
+  "batch": "cleanup2-2026-12-22"
  },
  "tibia": {
   "text": "拉丁语“笛子”，因古人用胫骨做笛：小腿前侧那根粗骨，即胫骨。",
   "batch": "repair-E-006"
  },
  "tic": {
-  "text": "同一个来源，法语 tic：脸上不由自主的抽动；引申为改不掉的习惯性小动作、口头禅，verbal tic 是说话老带的口癖。",
-  "batch": "rework-D-001"
+  "text": "法语 tic：脸上不由自主的抽动；引申为改不掉的习惯性小动作、口头禅，verbal tic 是说话老带的口癖。",
+  "batch": "cleanup2-2026-12-22"
  },
  "tick": {
   "text": "钟表的滴答声；英式里打的对勾 ✓（美式 check）；吸血的蜱虫；口语里一小会儿（in a tick 马上）；tick off 是逐项勾掉，英式也指训斥。",
@@ -171380,8 +171380,8 @@
   "batch": "repair-E-030"
  },
  "tiki": {
-  "text": "同一个来源：毛利神话里的第一个人，波利尼西亚人雕成木石神像；三十年代美国兴起的南太平洋主题酒吧借用了这个形象。",
-  "batch": "repair-D-019"
+  "text": "毛利神话里的第一个人，波利尼西亚人雕成木石神像；三十年代美国兴起的南太平洋主题酒吧借用了这个形象。",
+  "batch": "cleanup2-2026-12-22"
  },
  "til": {
   "text": "until 的口语简写（也写 'til）：直到（Wait 'til tomorrow 等到明天，歌词里常见）；从 till 简化而来，非正式。",
@@ -171712,8 +171712,8 @@
   "batch": "repair-E-015"
  },
  "ting": {
-  "text": "同一个来源，拟声：小勺敲玻璃杯、微波炉热完那一声清脆短促的“叮”；比 ring 更轻更短，比 clang 更细巧。",
-  "batch": "repair-D-011"
+  "text": "拟声：小勺敲玻璃杯、微波炉热完那一声清脆短促的“叮”；比 ring 更轻更短，比 clang 更细巧。",
+  "batch": "cleanup2-2026-12-22"
  },
  "tinge": {
   "text": "淡淡地染上一层颜色（白里透粉）；话语、心情里夹着一丝（a tinge of sadness 一丝淡淡的忧伤），比 trace 更带情绪色彩。",
@@ -171900,8 +171900,8 @@
   "batch": "repair-E-036"
  },
  "titan": {
-  "text": "同一个来源：希腊神话里宙斯之前的巨神族泰坦；引申为体型或势力巨大的人，titans of industry 是商界巨头；泰坦尼克号也由此得名。",
-  "batch": "rework-D-001"
+  "text": "希腊神话里宙斯之前的巨神族泰坦；引申为体型或势力巨大的人，titans of industry 是商界巨头；泰坦尼克号也由此得名。",
+  "batch": "cleanup2-2026-12-22"
  },
  "titanic": {
   "text": "源自希腊神话巨人族泰坦：规模、力量巨大无比的（a titanic struggle 惊天动地的较量）；大写 the Titanic 是 1912 年首航撞冰山沉没的泰坦尼克号。",
@@ -172596,8 +172596,8 @@
   "batch": "repair-E-030"
  },
  "toke": {
-  "text": "同一个来源，来历不明：吸一口大麻烟，动词是抽大麻，美式俚语，比 puff 更特指大麻。",
-  "batch": "repair-D-027"
+  "text": "来历不明：吸一口大麻烟，动词是抽大麻，美式俚语，比 puff 更特指大麻。",
+  "batch": "cleanup2-2026-12-22"
  },
  "token": {
   "text": "小信物（a token of my gratitude 聊表谢意）；地铁、游戏厅的代币；形容词装门面的（a token gesture）；AI 文本的词元。",
@@ -172652,8 +172652,8 @@
   "batch": "repair-B-007"
  },
  "tomahawk": {
-  "text": "同一个来源，北美原住民语言：原住民用的短柄战斧；美国战斧巡航导弹以它命名；bury the tomahawk 指言和。",
-  "batch": "rework-D-005"
+  "text": "北美原住民语言：原住民用的短柄战斧；美国战斧巡航导弹以它命名；bury the tomahawk 指言和。",
+  "batch": "cleanup2-2026-12-22"
  },
  "tomatillo": {
   "text": "西班牙语“小番茄”：外面包着纸质薄衣的绿色果实，墨西哥青酱 salsa verde 的原料。",
@@ -173028,8 +173028,8 @@
   "batch": "cleanup-2026-12-20"
  },
  "top line": {
-  "text": "同一个来源，“最上面那一行”：损益表最上一行的营业总收入；也指最重要的要点，top-line results。",
-  "batch": "repair-P1-025"
+  "text": "“最上面那一行”：损益表最上一行的营业总收入；也指最重要的要点，top-line results。",
+  "batch": "cleanup2-2026-12-22"
  },
  "top of mind": {
   "text": "最先浮现在脑子里的：首要考虑的，营销里指品牌被消费者首先想到。",
@@ -173320,8 +173320,8 @@
   "batch": "repair-E-009"
  },
  "tory": {
-  "text": "同一个来源，爱尔兰语“被追捕的人、亡命徒”：17 世纪用来骂拥护詹姆斯二世的人，后成为保守党的别称，现在中性。",
-  "batch": "rework-D-002"
+  "text": "爱尔兰语“被追捕的人、亡命徒”：17 世纪用来骂拥护詹姆斯二世的人，后成为保守党的别称，现在中性。",
+  "batch": "cleanup2-2026-12-22"
  },
  "tosh": {
   "text": "英国口语：胡说八道、废话，比 nonsense 更随意。",
@@ -175464,8 +175464,8 @@
   "batch": "repair-P2-010"
  },
  "trotter": {
-  "text": "同一个来源 trot（小跑）：被训练成快步小跑、拉着轻车比赛的马；猪蹄、羊蹄是“跑路的脚”，pig's trotters 是猪蹄菜。",
-  "batch": "repair-D-031"
+  "text": "来自 trot（小跑）：被训练成快步小跑、拉着轻车比赛的马；猪蹄、羊蹄是“跑路的脚”，pig's trotters 是猪蹄菜。",
+  "batch": "cleanup2-2026-12-22"
  },
  "troubadour": {
   "text": "中世纪法国南部弹着琴、到各地宫廷吟唱骑士爱情诗的诗人；如今比喻抱着吉他唱自创民谣的歌手。",
@@ -175880,8 +175880,8 @@
   "batch": "repair-B-032"
  },
  "tuba": {
-  "text": "同一个来源，拉丁语“喇叭”：铜管乐器中体型最大、音最低的大号。",
-  "batch": "repair-E-006"
+  "text": "拉丁语“喇叭”：铜管乐器中体型最大、音最低的大号。",
+  "batch": "cleanup2-2026-12-22"
  },
  "tubal": {
   "text": "与输卵管有关的：受精卵卡在输卵管里的宫外孕叫 tubal pregnancy；女性结扎叫 tubal ligation。",
@@ -176624,8 +176624,8 @@
   "batch": "repair-B-097"
  },
  "tut": {
-  "text": "同一个来源，拟声：舌尖抵上齿龈吸气发出的“啧”，表示不满、不以为然，常重复说 tut-tut，比 sigh 更带责备。",
-  "batch": "repair-D-036"
+  "text": "拟声：舌尖抵上齿龈吸气发出的“啧”，表示不满、不以为然，常重复说 tut-tut，比 sigh 更带责备。",
+  "batch": "cleanup2-2026-12-22"
  },
  "tut-tut": {
   "text": "拟声：连续两下舌尖“啧啧”，表示不赞成、看不惯，比 tut 更强调批评，常写成动词 tut-tutted。",
@@ -176644,12 +176644,12 @@
   "batch": "repair-B-085"
  },
  "tutu": {
-  "text": "同一个来源，法语：芭蕾舞者穿的多层薄纱蓬蓬短裙。",
-  "batch": "repair-E-008"
+  "text": "法语：芭蕾舞者穿的多层薄纱蓬蓬短裙。",
+  "batch": "cleanup2-2026-12-22"
  },
  "tux": {
-  "text": "同一个来源，tuxedo 的口语缩写，据说得名于纽约的塔克西多公园：男士无尾晚礼服。",
-  "batch": "repair-E-005"
+  "text": "tuxedo 的口语缩写，据说得名于纽约的塔克西多公园：男士无尾晚礼服。",
+  "batch": "cleanup2-2026-12-22"
  },
  "tuxedo": {
   "text": "美式：男士出席正式晚宴穿的黑色无尾礼服（配领结）；英式叫 dinner jacket。",
@@ -176668,8 +176668,8 @@
   "batch": "repair-C-047"
  },
  "twain": {
-  "text": "同一个来源，古英语 twegen 二：古雅地说“二”，马克·吐温的笔名就是水深两寻的报水声。",
-  "batch": "repair-E-022"
+  "text": "古英语 twegen 二：古雅地说“二”，马克·吐温的笔名就是水深两寻的报水声。",
+  "batch": "cleanup2-2026-12-22"
  },
  "twang": {
   "text": "拟声：弓弦、吉他弦“嘣”地一弹；带浓重鼻音的地方口音（a Texan twang 德州腔，美国南方乡村歌手的鼻音）。",
@@ -176700,8 +176700,8 @@
   "batch": "repair-D-026"
  },
  "tween": {
-  "text": "同一个来源 between：诗歌里的缩写 'tween；营销界把 8 到 12 岁、介于儿童和少年（teen）之间的孩子叫 tweens。",
-  "batch": "repair-D-020"
+  "text": "来自 between：诗歌里的缩写 'tween；营销界把 8 到 12 岁、介于儿童和少年（teen）之间的孩子叫 tweens。",
+  "batch": "cleanup2-2026-12-22"
  },
  "tweet": {
   "text": "拟声：小鸟短促的“啾啾”；推特（现名 X）上发的短帖借用这个词，动词是发推，比 post 更特指这个平台。",
@@ -176864,8 +176864,8 @@
   "batch": "repair-D-021"
  },
  "twit": {
-  "text": "一般认为同一个来源，古英语“责备、嘲弄”：动词是挖苦、取笑人；英国口语名词指犯傻的笨蛋，比 idiot 轻，常带点亲昵的责怪。",
-  "batch": "repair-D-023"
+  "text": "来自古英语“责备、嘲弄”：动词是挖苦、取笑人；英国口语名词指犯傻的笨蛋，比 idiot 轻，常带点亲昵的责怪。",
+  "batch": "cleanup2-2026-12-22"
  },
  "twitch": {
   "text": "肌肉不由自主地抽动（my eye keeps twitching 眼皮一直跳）；猛地一扯；Twitch 是游戏直播平台。",
@@ -176876,8 +176876,8 @@
   "batch": "repair-D-024"
  },
  "twitter": {
-  "text": "同一个来源，拟声：小鸟一连串轻快的啁啾；人兴奋地叽叽喳喳说个不停；社交平台推特（现名 X）就借了“鸟叫”的形象，发帖叫 tweet。",
-  "batch": "repair-D-023"
+  "text": "拟声：小鸟一连串轻快的啁啾；人兴奋地叽叽喳喳说个不停；社交平台推特（现名 X）就借了“鸟叫”的形象，发帖叫 tweet。",
+  "batch": "cleanup2-2026-12-22"
  },
  "twixt": {
   "text": "-",
@@ -177016,8 +177016,8 @@
   "batch": "repair-D-019"
  },
  "tylenol": {
-  "text": "同一个来源，强生旗下对乙酰氨基酚的商标名：常见退烧止痛药，英国叫 paracetamol。",
-  "batch": "repair-E-036"
+  "text": "强生旗下对乙酰氨基酚的商标名：常见退烧止痛药，英国叫 paracetamol。",
+  "batch": "cleanup2-2026-12-22"
  },
  "tympanic": {
   "text": "tympanum 鼓：鼓膜的，tympanic membrane 是鼓膜，正式医学说法。",
@@ -177180,8 +177180,8 @@
   "batch": "repair-B-108"
  },
  "uber": {
-  "text": "同一个来源，德语 über（之上）：美式口语前缀“超级”，uber-cool；网约车公司优步借了这个名字，口语里 uber 也当动词，打网约车。",
-  "batch": "repair-D-040"
+  "text": "德语 über（之上）：美式口语前缀“超级”，uber-cool；网约车公司优步借了这个名字，口语里 uber 也当动词，打网约车。",
+  "batch": "cleanup2-2026-12-22"
  },
  "ubiquitous": {
   "text": "无论走到哪儿都能看到的（ubique 到处）；比 common 更强调“遍布每个角落”，常带点“多到烦”。",
@@ -178200,8 +178200,8 @@
   "batch": "cleanup-2026-12-20"
  },
  "underage": {
-  "text": "同一个来源，under + age：年龄不到法定标准的，常说 underage drinking（未成年饮酒）。",
-  "batch": "repair-E-001"
+  "text": "under + age：年龄不到法定标准的，常说 underage drinking（未成年饮酒）。",
+  "batch": "cleanup2-2026-12-22"
  },
  "underarm": {
   "text": "胳膊下面：腋下，止汗剂就涂这里；运动里手臂从下往上甩的低手投球、发球，英国常说 underarm，美国多说 underhand。",
@@ -179048,8 +179048,8 @@
   "batch": "repair-B-007"
  },
  "union jack": {
-  "text": "同一个来源：英国国旗米字旗，jack 原指挂在船头旗杆上的小旗，所以严格说陆上该叫 Union Flag。",
-  "batch": "repair-P1-026"
+  "text": "英国国旗米字旗，jack 原指挂在船头旗杆上的小旗，所以严格说陆上该叫 Union Flag。",
+  "batch": "cleanup2-2026-12-22"
  },
  "unionism": {
   "text": "union 的主义：工会主义、主张工人组织工会争取权益（trade unionism）；北爱尔兰主张留在英国、反对并入爱尔兰的联合主义（多为新教徒）。",
@@ -179092,8 +179092,8 @@
   "batch": "repair-P1-026"
  },
  "unitarian": {
-  "text": "同一个来源 unity（单一）：只信上帝一位、不认三位一体的一位论派教徒；美国的一位论普救派以宗教宽容、自由思想著称。",
-  "batch": "rework-D-005"
+  "text": "来自 unity（单一）：只信上帝一位、不认三位一体的一位论派教徒；美国的一位论普救派以宗教宽容、自由思想著称。",
+  "batch": "cleanup2-2026-12-22"
  },
  "unitary": {
   "text": "unit 的形容词：拧成一股、合为一体的；政体上权力集中在中央、地方听中央的单一制（a unitary state 法国、中国，与美国、德国的联邦制相对）。",
@@ -180512,8 +180512,8 @@
   "batch": "repair-E-037"
  },
  "upstanding": {
-  "text": "同一个来源，字面“站得直”：比喻为人正直、品行端正，an upstanding citizen；英国正式场合 be upstanding 是“请全体起立”。",
-  "batch": "repair-D-014"
+  "text": "字面“站得直”：比喻为人正直、品行端正，an upstanding citizen；英国正式场合 be upstanding 是“请全体起立”。",
+  "batch": "cleanup2-2026-12-22"
  },
  "upstart": {
   "text": "up + start：刚冒出头就目中无人的新贵、暴发户；新冒出来挑战老大的后起之秀（an upstart company 挑战巨头的新兴公司）。",
@@ -180756,8 +180756,8 @@
   "batch": "repair-P1-038"
  },
  "used to": {
-  "text": "同一个来源 use，却是两个用法：used to do 是“过去常常”，现在不了；be used to doing 是“已经习惯”。",
-  "batch": "repair-P1-026"
+  "text": "都来自 use，却是两个用法：used to do 是“过去常常”，现在不了；be used to doing 是“已经习惯”。",
+  "batch": "cleanup2-2026-12-22"
  },
  "used to be": {
   "text": "-",
@@ -181016,8 +181016,8 @@
   "batch": "repair-D-014"
  },
  "valentine": {
-  "text": "同一个来源，圣瓦伦丁：2 月 14 日情人节以他命名；这天寄出的匿名贺卡、礼物叫 valentine，收卡的心上人也叫 valentine（Be my valentine）。",
-  "batch": "rework-D-003"
+  "text": "圣瓦伦丁：2 月 14 日情人节以他命名；这天寄出的匿名贺卡、礼物叫 valentine，收卡的心上人也叫 valentine（Be my valentine）。",
+  "batch": "cleanup2-2026-12-22"
  },
  "valerian": {
   "text": "开小白花或粉花的草本植物，根有怪味，自古用来安神助眠。",
@@ -181072,8 +181072,8 @@
   "batch": "repair-B-013"
  },
  "valley girl": {
-  "text": "同一个来源：八十年代洛杉矶圣费尔南多谷的富家少女，说话爱用 like、totally，语调上扬；后泛指肤浅的女孩。",
-  "batch": "repair-P1-026"
+  "text": "八十年代洛杉矶圣费尔南多谷的富家少女，说话爱用 like、totally，语调上扬；后泛指肤浅的女孩。",
+  "batch": "cleanup2-2026-12-22"
  },
  "valor": {
   "text": "美式拼法：战场上的英勇无畏（英勇勋章）；比 courage 更书面、更多用于军事。",
@@ -181144,8 +181144,8 @@
   "batch": "repair-C-031"
  },
  "vane": {
-  "text": "同一个来源，古英语“旗子”：屋顶上随风转的风向标（weather vane）；风车、涡轮、电扇上被风或水推动的叶片。",
-  "batch": "rework-D-004"
+  "text": "古英语“旗子”：屋顶上随风转的风向标（weather vane）；风车、涡轮、电扇上被风或水推动的叶片。",
+  "batch": "cleanup2-2026-12-22"
  },
  "vanguard": {
   "text": "van 前 + guard：行军时走在最前面的先头部队；比喻运动、潮流的先锋（in the vanguard of fashion 走在时尚前沿）。",
@@ -181204,8 +181204,8 @@
   "batch": "repair-P1-026"
  },
  "vape": {
-  "text": "同一个来源 vapor（蒸汽）：抽电子烟，吸的是加热烟油产生的雾气而非燃烧的烟；名词是电子烟设备本身。",
-  "batch": "repair-D-040"
+  "text": "来自 vapor（蒸汽）：抽电子烟，吸的是加热烟油产生的雾气而非燃烧的烟；名词是电子烟设备本身。",
+  "batch": "cleanup2-2026-12-22"
  },
  "vapid": {
   "text": "书面：平淡空洞、毫无生气的（无聊的谈话、空洞的流行歌词）；比 dull 更强调空洞。",
@@ -181384,8 +181384,8 @@
   "batch": "repair-B-061"
  },
  "vedic": {
-  "text": "同一个来源，梵语 veda 知识：印度最古老的经典吠陀的，或其时代的。",
-  "batch": "repair-E-023"
+  "text": "梵语 veda 知识：印度最古老的经典吠陀的，或其时代的。",
+  "batch": "cleanup2-2026-12-22"
  },
  "vee": {
   "text": "-",
@@ -181476,8 +181476,8 @@
   "batch": "repair-B-029"
  },
  "velcro": {
-  "text": "同一个来源，法语 velours（丝绒）+crochet（钩子）：一面布满小钩、一面布满小圈，一压就粘、一撕就开的魔术贴，灵感来自粘在狗毛上的苍耳。",
-  "batch": "repair-D-027"
+  "text": "法语 velours（丝绒）+crochet（钩子）：一面布满小钩、一面布满小圈，一压就粘、一撕就开的魔术贴，灵感来自粘在狗毛上的苍耳。",
+  "batch": "cleanup2-2026-12-22"
  },
  "vellum": {
   "text": "用小牛皮刮薄、打磨成的上等书写材料，中世纪的手抄《圣经》、重要文书写在上面，比 parchment 更细腻；现在也指仿皮纸、半透明的绘图纸。",
@@ -181752,8 +181752,8 @@
   "batch": "repair-C-016"
  },
  "verity": {
-  "text": "同一个来源，拉丁语 veritas（真理）：永恒不变的基本道理，eternal verities；也指一件事的真实性，比 truth 更书面庄重。",
-  "batch": "repair-D-018"
+  "text": "拉丁语 veritas（真理）：永恒不变的基本道理，eternal verities；也指一件事的真实性，比 truth 更书面庄重。",
+  "batch": "cleanup2-2026-12-22"
  },
  "vermicelli": {
   "text": "意大利语“小虫子”：比 spaghetti 更细的意面；英语里也用来称呼中国、越南的米粉、粉丝。",
@@ -181808,8 +181808,8 @@
   "batch": "repair-B-016"
  },
  "vert": {
-  "text": "同一个来源，vertical 的截短：滑板、小轮车在 U 形池垂直坡面上做的腾空技巧。",
-  "batch": "repair-E-016"
+  "text": "vertical 的截短：滑板、小轮车在 U 形池垂直坡面上做的腾空技巧。",
+  "batch": "cleanup2-2026-12-22"
  },
  "vertebra": {
   "text": "一节一节串成脊柱的椎骨，复数 vertebrae。",
@@ -181980,8 +181980,8 @@
   "batch": "repair-C-040"
  },
  "viagra": {
-  "text": "同一个来源，辉瑞西地那非的商标名，据说取 vigor 活力与 Niagara 瀑布拼合：伟哥。",
-  "batch": "repair-E-037"
+  "text": "辉瑞西地那非的商标名，据说取 vigor 活力与 Niagara 瀑布拼合：伟哥。",
+  "batch": "cleanup2-2026-12-22"
  },
  "vial": {
   "text": "装药水、疫苗、香水的小玻璃瓶（一小瓶疫苗）。",
@@ -182044,8 +182044,8 @@
   "batch": "2026-12-20-round-04"
  },
  "vice president": {
-  "text": "同一个来源，vice 是“代替”：政府的副总统，或公司的副总裁，美国公司里副总裁可以有很多个。",
-  "batch": "repair-P1-026"
+  "text": "vice 是“代替”：政府的副总统，或公司的副总裁，美国公司里副总裁可以有很多个。",
+  "batch": "cleanup2-2026-12-22"
  },
  "vice versa": {
   "text": "拉丁语“位置调转”：反之亦然。",
@@ -182600,8 +182600,8 @@
   "batch": "repair-B-039"
  },
  "vita": {
-  "text": "同一个来源，拉丁语“生命”：curriculum vitae（人生经历）的简称，美国学术界的个人简历；古代人物、圣徒的生平传记。",
-  "batch": "rework-D-004"
+  "text": "拉丁语“生命”：curriculum vitae（人生经历）的简称，美国学术界的个人简历；古代人物、圣徒的生平传记。",
+  "batch": "cleanup2-2026-12-22"
  },
  "vital": {
   "text": "核心是“生命的”：维持生命必需的（vital organs）；至关重要的（vital to）；充满活力的。比 important 强得多。",
@@ -182980,8 +182980,8 @@
   "batch": "repair-B-010"
  },
  "vulcan": {
-  "text": "同一个来源：罗马神话里的火神、锻造之神伏尔甘（volcano 火山也由此来）；《星际迷航》里尖耳朵、讲逻辑的瓦肯人借了这个名字。",
-  "batch": "rework-D-002"
+  "text": "罗马神话里的火神、锻造之神伏尔甘（volcano 火山也由此来）；《星际迷航》里尖耳朵、讲逻辑的瓦肯人借了这个名字。",
+  "batch": "cleanup2-2026-12-22"
  },
  "vulcanization": {
   "text": "源自罗马火神伏尔甘：生橡胶加硫加热变得结实耐用，固特异发明。",
@@ -184268,8 +184268,8 @@
   "batch": "repair-C-006"
  },
  "watergate": {
-  "text": "同一个来源，水门大厦以旁边河岸的水闸得名：1972 年尼克松手下潜入大楼里的民主党总部窃听，丑闻迫使总统辞职；后缀 -gate 从此指丑闻。",
-  "batch": "repair-D-014"
+  "text": "水门大厦以旁边河岸的水闸得名：1972 年尼克松手下潜入大楼里的民主党总部窃听，丑闻迫使总统辞职；后缀 -gate 从此指丑闻。",
+  "batch": "cleanup2-2026-12-22"
  },
  "waterhole": {
   "text": "water + hole：旱季里动物都来饮水的水坑，纪录片里狮子常埋伏在旁边。",
@@ -184296,8 +184296,8 @@
   "batch": "repair-C-006"
  },
  "waterman": {
-  "text": "同一个来源，water + man：在河上撑船、摆渡为生的人，泰晤士河船工有专门行会。",
-  "batch": "repair-E-009"
+  "text": "water + man：在河上撑船、摆渡为生的人，泰晤士河船工有专门行会。",
+  "batch": "cleanup2-2026-12-22"
  },
  "watermark": {
   "text": "纸张对着光才能看到的暗纹，钞票防伪常用；数字图片上的半透明标记；high watermark 是洪水曾达到的最高位，引申为顶峰。",
@@ -184960,8 +184960,8 @@
   "batch": "repair-E-029"
  },
  "weightlifting": {
-  "text": "同一个来源，weight + lifting：奥运举重项目，分抓举和挺举。",
-  "batch": "repair-E-037"
+  "text": "weight + lifting：奥运举重项目，分抓举和挺举。",
+  "batch": "cleanup2-2026-12-22"
  },
  "weighty": {
   "text": "weight 的形容词：分量重、关系重大的（weighty matters 要事，a weighty decision 关乎全局的决定）；书、箱子沉甸甸的。",
@@ -186508,8 +186508,8 @@
   "batch": "repair-B-016"
  },
  "widget": {
-  "text": "同一个来源，大概是 gadget 的变体：经济学教材里泛指某种虚构的产品，也指叫不出名的小玩意；如今多指手机桌面、网页上的小组件。",
-  "batch": "repair-D-014"
+  "text": "大概是 gadget 的变体：经济学教材里泛指某种虚构的产品，也指叫不出名的小玩意；如今多指手机桌面、网页上的小组件。",
+  "batch": "cleanup2-2026-12-22"
  },
  "widow": {
   "text": "丈夫去世、没有再嫁的寡妇（a war widow 战争遗孀）；男的叫 widower；动词使丧偶。",
@@ -186580,8 +186580,8 @@
   "batch": "repair-E-020"
  },
  "wiki": {
-  "text": "同一个来源，夏威夷语“快”：任何人都能直接修改的协作网站，如维基百科。",
-  "batch": "repair-E-005"
+  "text": "夏威夷语“快”：任何人都能直接修改的协作网站，如维基百科。",
+  "batch": "cleanup2-2026-12-22"
  },
  "wikipedia": {
   "text": "wiki 夏威夷语“快” + encyclopedia：人人可编辑的网络百科全书。",
@@ -188000,8 +188000,8 @@
   "batch": "repair-D-030"
  },
  "wolverine": {
-  "text": "同一个来源，wolf + -erine：北美凶猛的狼獾；X 战警金刚狼即用此名。",
-  "batch": "repair-E-037"
+  "text": "wolf + -erine：北美凶猛的狼獾；X 战警金刚狼即用此名。",
+  "batch": "cleanup2-2026-12-22"
  },
  "woman": {
   "text": "成年女性；比 lady 中性直接（lady 更礼貌或老派），比 female 更口语——female 偏生物学、统计用语，指人时略显冷淡。",
@@ -188136,8 +188136,8 @@
   "batch": "repair-E-017"
  },
  "woodcock": {
-  "text": "同一个来源，wood + cock：长嘴、羽色像落叶的林鸟丘鹬，常被猎取。",
-  "batch": "repair-E-007"
+  "text": "wood + cock：长嘴、羽色像落叶的林鸟丘鹬，常被猎取。",
+  "batch": "cleanup2-2026-12-22"
  },
  "woodcraft": {
   "text": "在森林里生存的本领：辨方向、生火、搭棚、追踪动物；也指精巧的木工手艺。",
@@ -188172,8 +188172,8 @@
   "batch": "repair-B-066"
  },
  "woodman": {
-  "text": "同一个来源，wood + man：林中砍柴的樵夫或看护树林的人，童话中常见。",
-  "batch": "repair-E-026"
+  "text": "wood + man：林中砍柴的樵夫或看护树林的人，童话中常见。",
+  "batch": "cleanup2-2026-12-22"
  },
  "woodpecker": {
   "text": "用尖嘴咚咚啄树干、找虫子吃的啄木鸟。",
@@ -188840,8 +188840,8 @@
   "batch": "cleanup-2026-12-20"
  },
  "wort": {
-  "text": "同一个来源，古英语“植物、草”：老植物名里的 -wort，如 St John's wort；酿啤酒时麦芽泡出的甜汁也叫 wort，发酵后才成酒。",
-  "batch": "repair-D-014"
+  "text": "古英语“植物、草”：老植物名里的 -wort，如 St John's wort；酿啤酒时麦芽泡出的甜汁也叫 wort，发酵后才成酒。",
+  "batch": "cleanup2-2026-12-22"
  },
  "worth": {
   "text": "“值……的”：值多少钱、值得做（be worth doing）；价值；一定量（a week's worth of food）。",
@@ -189332,8 +189332,8 @@
   "batch": "2026-12-19-collection"
  },
  "wye": {
-  "text": "同一个来源，字母 Y 的读音拼写：泛指 Y 形的东西，如管道三通、铁路的 Y 形岔道。",
-  "batch": "repair-E-002"
+  "text": "字母 Y 的读音拼写：泛指 Y 形的东西，如管道三通、铁路的 Y 形岔道。",
+  "batch": "cleanup2-2026-12-22"
  },
  "x": {
   "text": "数学未知数；表示错误或签名的叉号；信末的 x 表示亲吻。",
@@ -189428,8 +189428,8 @@
   "batch": "repair-B-081"
  },
  "yang": {
-  "text": "同一个来源，来自汉语“阳”：阴阳中代表明亮、刚强、男性的一面。",
-  "batch": "repair-E-008"
+  "text": "来自汉语“阳”：阴阳中代表明亮、刚强、男性的一面。",
+  "batch": "cleanup2-2026-12-22"
  },
  "yank": {
   "text": "猛地一拽、一扯（yank the door open 猛地拉开门），比 pull 更突然用力；Yank 是对美国人的口语称呼（Yankee 的缩写）。",
@@ -189444,8 +189444,8 @@
   "batch": "repair-B-093"
  },
  "yap": {
-  "text": "同一个来源，拟声：小型犬尖着嗓子一声声乱叫；引申为人喋喋不休、吵吵嚷嚷；俚语里干脆指嘴，shut your yap 是“闭嘴”。",
-  "batch": "repair-D-012"
+  "text": "拟声：小型犬尖着嗓子一声声乱叫；引申为人喋喋不休、吵吵嚷嚷；俚语里干脆指嘴，shut your yap 是“闭嘴”。",
+  "batch": "cleanup2-2026-12-22"
  },
  "yappy": {
   "text": "yap 尖叫 + -y：小狗尖声吠个不停的，也指人话多聒噪。",
@@ -189640,8 +189640,8 @@
   "batch": "repair-C-002"
  },
  "yer": {
-  "text": "同一个来源，方言、口语拼写：模仿 your 或 you 的含糊读音（Mind yer head!），小说里用来表现人物口音，常见于英国北部、爱尔兰。",
-  "batch": "rework-D-003"
+  "text": "方言、口语拼写：模仿 your 或 you 的含糊读音（Mind yer head!），小说里用来表现人物口音，常见于英国北部、爱尔兰。",
+  "batch": "cleanup2-2026-12-22"
  },
  "yes": {
   "text": "回答“是、对”；英语的 yes/no 跟着事实走，不跟着问句走：Don't you like it? 喜欢就答 Yes，跟中文“不，我喜欢”相反。",
@@ -189704,8 +189704,8 @@
   "batch": "repair-P2-011"
  },
  "yin": {
-  "text": "同一个来源，来自汉语“阴”：阴阳中代表阴暗、柔和、女性的一面。",
-  "batch": "repair-E-006"
+  "text": "来自汉语“阴”：阴阳中代表阴暗、柔和、女性的一面。",
+  "batch": "cleanup2-2026-12-22"
  },
  "yin and yang": {
   "text": "-",
@@ -189760,12 +189760,12 @@
   "batch": "repair-C-010"
  },
  "yolo": {
-  "text": "同一个来源，you only live once 的缩写：网络口头禅，常为冒险或冲动消费找借口。",
-  "batch": "repair-E-037"
+  "text": "you only live once 的缩写：网络口头禅，常为冒险或冲动消费找借口。",
+  "batch": "cleanup2-2026-12-22"
  },
  "yon": {
-  "text": "同一个来源，古英语“那个”：诗歌、方言里的“那边的、远处的”（yon hill 那边的山）；hither and yon 是到处、四面八方。",
-  "batch": "rework-D-004"
+  "text": "古英语“那个”：诗歌、方言里的“那边的、远处的”（yon hill 那边的山）；hither and yon 是到处、四面八方。",
+  "batch": "cleanup2-2026-12-22"
  },
  "yonder": {
   "text": "yon 的加强形：旧式、方言里的“在那边、那边的”；the wild blue yonder 是远方的碧空，美国空军军歌里的名句。",
@@ -190172,8 +190172,8 @@
   "batch": "repair-E-008"
  },
  "yuck": {
-  "text": "同一个来源，模仿作呕的声音：表示恶心“呕”，yucky 是恶心的。",
-  "batch": "repair-E-007"
+  "text": "模仿作呕的声音：表示恶心“呕”，yucky 是恶心的。",
+  "batch": "cleanup2-2026-12-22"
  },
  "yucky": {
   "text": "-",
@@ -190192,8 +190192,8 @@
   "batch": "repair-E-027"
  },
  "yum": {
-  "text": "同一个来源，模仿咂嘴的声音：口语“好吃”，yummy 更像儿语。",
-  "batch": "repair-E-005"
+  "text": "模仿咂嘴的声音：口语“好吃”，yummy 更像儿语。",
+  "batch": "cleanup2-2026-12-22"
  },
  "yummy": {
   "text": "口语、儿语：好吃、美味的（真好吃！）；比 delicious 更孩子气。",
@@ -190264,8 +190264,8 @@
   "batch": "repair-C-041"
  },
  "zeppelin": {
-  "text": "同一个来源，以德国伯爵齐柏林命名：硬骨架的雪茄形大飞艇，一九三七年兴登堡号空难后没落。",
-  "batch": "repair-E-007"
+  "text": "以德国伯爵齐柏林命名：硬骨架的雪茄形大飞艇，一九三七年兴登堡号空难后没落。",
+  "batch": "cleanup2-2026-12-22"
  },
  "zero": {
   "text": "零；温度零度；限定词表示一点没有（zero tolerance 零容忍）；zero in on 是像瞄准镜归零一样瞄准、集中精力于。",
@@ -190352,8 +190352,8 @@
   "batch": "repair-D-033"
  },
  "zion": {
-  "text": "同一个来源，耶路撒冷的一座山：后来代表犹太人的故土和圣城，锡安主义由此得名；基督教里象征天国、理想之地。",
-  "batch": "repair-D-016"
+  "text": "耶路撒冷的一座山：后来代表犹太人的故土和圣城，锡安主义由此得名；基督教里象征天国、理想之地。",
+  "batch": "cleanup2-2026-12-22"
  },
  "zionism": {
   "text": "源自耶路撒冷的锡安山：主张犹太人回到巴勒斯坦建国的运动，赫茨尔为奠基人。",
