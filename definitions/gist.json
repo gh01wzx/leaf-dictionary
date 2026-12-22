@@ -19156,8 +19156,8 @@
   "batch": "repair-P1-003"
  },
  "blow over": {
-  "text": "风暴刮过去、渐渐平息；比喻争吵、丑闻慢慢过去被人遗忘。",
-  "batch": "repair-P1-003"
+  "text": "像一阵大风刮过去：风刮过去了，天就静下来，争吵、丑闻也这样慢慢没人提，就是平息；风太猛，把树和围栏刮倒在地，就是吹倒。",
+  "batch": "rework2-Q2-002"
  },
  "blow smoke": {
   "text": "美式口语：吐烟雾遮住视线：说空话吹牛，或故意蒙骗人。",
@@ -19196,8 +19196,8 @@
   "batch": "cleanup-2026-12-20"
  },
  "blow up": {
-  "text": "爆炸；给气球、轮胎充气；突然大发脾气；把照片放大，把事情夸大；口语里在网上突然爆红。",
-  "batch": "repair-P1-003"
+  "text": "blow 是吹，up 是变大：把气球吹得鼓起来是充气，照片、小事撑大了是放大、夸大；撑到极限“砰”地炸开是爆炸，人憋不住炸了是发火，名气炸开是爆红。",
+  "batch": "rework2-Q2-002"
  },
  "blow up in one's face": {
   "text": "-",
@@ -19624,8 +19624,8 @@
   "batch": "cleanup-2026-12-20"
  },
  "body count": {
-  "text": "战争、灾难后清点的死亡人数；俚语里指一个人交往过的性伴侣数量。",
-  "batch": "repair-P1-003"
+  "text": "字面是“数身体”：打完仗、出了灾难，数地上有多少具，就是死亡人数；年轻人拿这个词开玩笑，数自己睡过多少人，就是性伴侣数量，说法粗俗。",
+  "batch": "rework2-Q2-002"
  },
  "body double": {
   "text": "拍裸露镜头或替身动作时，只露身体不露脸、代替主演的替身。",
@@ -19852,8 +19852,8 @@
   "batch": "2026-12-20-round-02"
  },
  "bomb out": {
-  "text": "房子被炸毁、人无家可归；口语里考试、比赛惨败出局。",
-  "batch": "repair-P1-003"
+  "text": "像被炸出去一样：炮弹落下，人从自己家里被炸出去，就是房子没了、无家可归；比赛、考试里成绩惨得像被炸出去，就是惨败出局，很口语。",
+  "batch": "rework2-Q2-002"
  },
  "bomb scare": {
   "text": "-",
@@ -21360,8 +21360,8 @@
   "batch": "cleanup-2026-12-20"
  },
  "break away": {
-  "text": "挣脱束缚、逃开；从组织、国家里分裂出去，breakaway region 是分离地区。",
-  "batch": "repair-P1-003"
+  "text": "核心是“猛地断开跑掉”：从抓着你的手里断开跑掉是挣脱；一个地区、一派人和整体断开是脱离，常说自立门户；和老规矩断开是打破传统（break away from）。",
+  "batch": "rework2-Q2-002"
  },
  "break away from": {
   "text": "-",
@@ -21388,8 +21388,8 @@
   "batch": "repair-P1-003"
  },
  "break down": {
-  "text": "出故障；崩溃痛哭；谈判破裂；分解。",
-  "batch": "2026-12-20-round-12"
+  "text": "好好的东西散了架：机器、车散了架是出故障，人的情绪散了架是崩溃痛哭，谈判、婚姻散了架是破裂；有意把大东西拆散，就是分解、细分；把门拆散是砸开。",
+  "batch": "rework2-Q2-002"
  },
  "break down into": {
   "text": "-",
@@ -21412,16 +21412,16 @@
   "batch": "repair-P1-003"
  },
  "break in": {
-  "text": "破门而入；打断别人说话插嘴；把新鞋穿软合脚、新车磨合；让新手熟悉工作。",
-  "batch": "repair-P1-003"
+  "text": "先是“硬把门弄开”进屋，就是闯入；硬挤进别人的谈话是插嘴；新鞋、新车又硬又生，也得硬磨一阵才听话，就是穿合脚、磨合，新手上手也这么说。",
+  "batch": "rework2-Q2-002"
  },
  "break in on": {
   "text": "-",
   "batch": "cleanup-2026-12-20"
  },
  "break into": {
-  "text": "破门闯入；突然开始做某事，break into tears、break into a run；打进某个行业、市场。",
-  "batch": "repair-P1-003"
+  "text": "核心是“一下冲破进去”：冲破门窗是强行闯入；从平静里一下冲进另一种状态，就是突然跑起来、笑起来、唱起来；冲破门槛挤进某个行业，就是打入市场。",
+  "batch": "rework2-Q2-002"
  },
  "break it to": {
   "text": "把坏消息“打开”告诉对方，break it to sb gently 是委婉地说出来。",
@@ -21472,8 +21472,8 @@
   "batch": "cleanup-2026-12-20"
  },
  "break out": {
-  "text": "战争、火灾、疫情突然爆发；从监狱逃出；身上冒出汗、疹子，break out in a rash。",
-  "batch": "repair-P1-003"
+  "text": "关在里面的一下“冲破关着它的东西”：犯人冲出去是越狱；压着的战争、火灾、疫病冲出来是爆发；汗和疹子冲出皮肤，就是突然冒了一身。",
+  "batch": "rework2-Q2-002"
  },
  "break out in": {
   "text": "-",
@@ -21552,8 +21552,8 @@
   "batch": "repair-P1-003"
  },
  "break up": {
-  "text": "分手解散；打碎；驱散；放假；通话断续。",
-  "batch": "2026-12-20-round-12"
+  "text": "整个的碎成几块：东西碎了是打碎、拆散；一对恋人、一个乐队碎了是分手、解散；人群被弄散是驱散；一学期散场是英国的放假；声音碎了是通话断断续续。",
+  "batch": "rework2-Q2-002"
  },
  "break up into": {
   "text": "-",
@@ -21564,8 +21564,8 @@
   "batch": "repair-P1-003"
  },
  "break with": {
-  "text": "和过去的人、组织决裂；打破传统，break with tradition。",
-  "batch": "repair-P1-003"
+  "text": "核心是“一刀两断”：和老朋友、老东家一刀两断，就是决裂，比 leave 更绝；和老规矩一刀两断、从此不照着做，就是打破传统（break with tradition）。",
+  "batch": "rework2-Q2-002"
  },
  "break-even point": {
   "text": "收入刚好等于成本的那个销量或时间点，过了这一点才开始赚钱。",
@@ -22040,16 +22040,16 @@
   "batch": "repair-P2-002"
  },
  "bring back": {
-  "text": "把东西带回来；恢复旧制度，bring back the death penalty；唤起回忆，That song brings back memories。",
-  "batch": "repair-P1-003"
+  "text": "把走掉的又拿回来：东西拿回来是带回；废掉的制度、死刑拿回来是恢复；过去的日子被一首歌、一种气味拿回眼前，就是使人回忆起。",
+  "batch": "rework2-Q2-002"
  },
  "bring charges against": {
   "text": "-",
   "batch": "cleanup-2026-12-20"
  },
  "bring down": {
-  "text": "降低价格、温度；把政府、独裁者拉下台；击落飞机；让人情绪低落。",
-  "batch": "repair-P1-003"
+  "text": "核心是“从高处拉到地上”：高高的价格、温度拉下来是降低；坐在高位的政府拉下来是推翻；天上的飞机、站着的人拉下来是击落、击倒；高兴的情绪拉下来是使沮丧。",
+  "batch": "rework2-Q2-002"
  },
  "bring down the house": {
   "text": "掌声笑声大到要把剧院震塌：演出赢得满堂彩。",
@@ -22068,8 +22068,8 @@
   "batch": "cleanup-2026-12-20"
  },
  "bring home": {
-  "text": "让人深切体会到，bring home to sb how serious it is；挣钱养家。",
-  "batch": "repair-P1-003"
+  "text": "home 是“家”，也是最里面：把工资送到家里，是挣钱养家；把一个道理送到人心最里头，让他真正觉得疼、觉得重要，就是使人深切体会。",
+  "batch": "rework2-Q2-002"
  },
  "bring home the bacon": {
   "text": "-",
@@ -22080,8 +22080,8 @@
   "batch": "cleanup-2026-12-20"
  },
  "bring in": {
-  "text": "推行新法律、制度；请专家、外援加入；带来收入、顾客。",
-  "batch": "repair-P1-003"
+  "text": "核心是“领进门”：把新法律、新制度领进门是引入、推行；把专家、帮手领进门是请来参与；把钱、顾客领进门是带来收入、招来客人。",
+  "batch": "rework2-Q2-002"
  },
  "bring into disrepute": {
   "text": "-",
@@ -22124,8 +22124,8 @@
   "batch": "repair-P1-003"
  },
  "bring on": {
-  "text": "引发疾病、症状，stress can bring on headaches；让球员上场；自作自受，bring it on oneself。",
-  "batch": "repair-P1-003"
+  "text": "把本来没有的“招到眼前来”：熬夜把头痛招来，是引起疾病；教练朝场边一招手，替补就来到眼前，是让他上场；倒霉事是自己招来的，就是自找（bring sth on oneself）。",
+  "batch": "rework2-Q2-002"
  },
  "bring oneself to do sth": {
   "text": "多用否定：心里过不去，怎么也狠不下心去做某事。",
@@ -22288,8 +22288,8 @@
   "batch": "cleanup-2026-12-20"
  },
  "bring up": {
-  "text": "抚养；提出话题；呕吐。raise 也可指抚养。",
-  "batch": "2026-12-20-round-12"
+  "text": "从低处带到高处：把孩子从小带到大是抚养，比 raise 更重教养；把话题带到台面上是提出；胃里的东西带上来是呕吐；资料带到屏幕上是调出。",
+  "batch": "rework2-Q2-002"
  },
  "bring up short": {
   "text": "像马被缰绳猛地一勒：让人突然停住，或突然意识到问题而愣住。",
@@ -23968,8 +23968,8 @@
   "batch": "2026-12-20-round-02"
  },
  "but for": {
-  "text": "“要不是有……”：But for your help, I'd have failed，引出假设的反面；也作“除了”。",
-  "batch": "repair-P1-004"
+  "text": "but 在这里是“把它拿掉”：把你的帮助拿掉，我早就失败了，就是要不是，后面跟的事其实没发生；把这几个人拿掉，其余全到齐，就是除了；比 except for 书面。",
+  "batch": "rework2-Q2-002"
  },
  "but for the grace of god": {
   "text": "看到别人遭难时说：要不是上帝保佑，落到这地步的就是我了。",
@@ -24140,16 +24140,16 @@
   "batch": "cleanup-2026-12-20"
  },
  "buy in": {
-  "text": "商业上团队成员真心认同并支持某计划，get buy-in；也指大量买进囤货。",
-  "batch": "repair-P1-004"
+  "text": "核心是“掏钱入一份”：像入了股一样把计划当自己的事，就是真心认同并支持，不只是嘴上说好；趁便宜掏钱往家里搬，就是大批买进、囤货。",
+  "batch": "rework2-Q2-002"
  },
  "buy into": {
   "text": "买入公司股份；比喻接受、相信某种观点，I don't buy into that theory，比 believe 更有“买账”的感觉。",
   "batch": "repair-P1-004"
  },
  "buy it": {
-  "text": "口语：相信对方的说法，I don't buy it 是“我才不信”；俚语里也指送命，同 buy the farm。",
-  "batch": "repair-P1-004"
+  "text": "本义是“买下”：别人推销一套说法，你买下了，就是相信，多用否定（I don't buy it）；当兵的、开飞机的说谁“买下了”，是送命的黑色俏皮说法，来历说不清。",
+  "batch": "rework2-Q2-002"
  },
  "buy off": {
   "text": "用钱收买、堵住某人的嘴，让对方不再反对或闹事，比 bribe 更强调“摆平”。",
@@ -24668,8 +24668,8 @@
   "batch": "cleanup-2026-12-20"
  },
  "by way of": {
-  "text": "经由某地，by way of Paris；作为、以……的方式，by way of apology，比 as 更正式。",
-  "batch": "repair-P1-004"
+  "text": "way 是路，核心是“从这条路走”：去伦敦从巴黎这条路走，是经由；要表达歉意，从送花这条路走，就是通过……方式、作为（by way of apology），很正式。",
+  "batch": "rework2-Q2-002"
  },
  "by way of example": {
   "text": "-",
@@ -25124,8 +25124,8 @@
   "batch": "repair-P1-004"
  },
  "call back": {
-  "text": "回电话；把人叫回来；产品召回，call-back 也指面试后的复试通知。",
-  "batch": "repair-P1-004"
+  "text": "核心是“往回喊”：没接到的电话，你再打过去，声音往回送，就是回电话；人已经走远又被喊回来，就是叫回；卖出去的问题产品喊回厂里，就是召回。",
+  "batch": "rework2-Q2-002"
  },
  "call box": {
   "text": "英国街头的电话亭，红色电话亭是标志；美国指公路边的紧急求助电话。",
@@ -25152,8 +25152,8 @@
   "batch": "repair-P1-004"
  },
  "call for": {
-  "text": "公开呼吁、要求；某事需要某种品质，This calls for courage；顺道去接人；天气预报说会有雨。",
-  "batch": "repair-P1-004"
+  "text": "for 是“为了得到”，核心是“喊着要”：人群喊着要改革是呼吁、要求；局面喊着要勇气是需要；到门口喊人出来一起走是去接他；云层“喊着要”下雨，是预报有雨。",
+  "batch": "rework2-Q2-002"
  },
  "call forth": {
   "text": "-",
@@ -25164,8 +25164,8 @@
   "batch": "repair-P1-004"
  },
  "call in": {
-  "text": "请专家、警察来处理；观众打电话进节目；银行收回贷款；顺路拜访。",
-  "batch": "repair-P1-004"
+  "text": "把人和东西“喊进来”：把专家、警察喊进来是请来帮忙；听众的声音从电话里进来是打进电台、单位；放在外面的贷款喊进来是收回；路过进门坐坐是顺路拜访。",
+  "batch": "rework2-Q2-002"
  },
  "call in a favor": {
   "text": "把以前帮人的人情“召回来”：要求对方回报，帮自己一个忙。",
@@ -25224,12 +25224,12 @@
   "batch": "repair-P1-029"
  },
  "call off": {
-  "text": "取消已经安排好的活动、比赛、罢工；喝住正在扑人的狗，比 cancel 更口语。",
-  "batch": "repair-P1-004"
+  "text": "off 是“离开、断掉”，核心是“喊停”：比赛、婚礼、罢工喊停就是取消，比 cancel 口语；狗正扑向人，主人一声喊停让它走开，就是喝住。",
+  "batch": "rework2-Q2-002"
  },
  "call on": {
-  "text": "拜访（人）；号召。call at 是拜访地方。",
-  "batch": "2026-12-20-round-12"
+  "text": "核心是“找上门去喊他”：去家里找他是拜访；公开找上某人、要他出力是呼吁、要求；老师的目光找上你是点名回答；把自己的勇气、力气找出来是动用。",
+  "batch": "rework2-Q2-002"
  },
  "call on the carpet": {
   "text": "-",
@@ -25244,8 +25244,8 @@
   "batch": "cleanup-2026-12-20"
  },
  "call out": {
-  "text": "大喊；召来；公开指责（call sb out）。",
-  "batch": "2026-12-20-round-12"
+  "text": "核心是“喊出来”：把声音喊出来是大声喊；把消防队、军队从驻地喊出来是召来；把别人做的错事当众喊出来，不给他留面子，就是公开批评、质问。",
+  "batch": "rework2-Q2-002"
  },
  "call sheet": {
   "text": "影视拍摄每天发给剧组的通告单，写明时间、场景、演员。",
@@ -25296,8 +25296,8 @@
   "batch": "repair-P1-004"
  },
  "call up": {
-  "text": "打电话给某人；征召入伍或选入国家队；在电脑上调出资料；唤起回忆。",
-  "batch": "repair-P1-004"
+  "text": "把远处、底下的“叫上来”：用电话把人叫上线是打电话；从老百姓里叫上来是征召入伍，叫进球队是入选；从电脑里叫上来是调出信息，从脑子里叫上来是回忆。",
+  "batch": "rework2-Q2-002"
  },
  "call upon": {
   "text": "正式场合里“点名请”某人发言、出力；也指动用自身力量，或上门拜访。",
@@ -25328,8 +25328,8 @@
   "batch": "repair-C-029"
  },
  "calling card": {
-  "text": "旧时上门拜访时留下的名片；比喻能代表某人的标志、特点，像留下的印记；美国也指电话卡。",
-  "batch": "repair-P1-004"
+  "text": "call 是登门拜访，也是打电话：拜访时递上报上身份的卡片，就是名片；一看就知道是谁干的痕迹，像留了名片，就是标志、招牌；美国打电话付费的卡是电话卡。",
+  "batch": "rework2-Q2-002"
  },
  "callous": {
   "text": "心像长了老茧一样麻木（与 callus 同源），对别人的痛苦冷酷无情；比 unkind 严重得多。",
@@ -26324,8 +26324,8 @@
   "batch": "cleanup-2026-12-20"
  },
  "care for": {
-  "text": "照顾病人、老人；喜欢、爱，多用于否定，I don't care for jazz；客气地问 Would you care for tea?",
-  "batch": "repair-P1-004"
+  "text": "核心是“放在心上”：把人放在心上、动手去照应，就是照顾；心里惦记、觉得好，就是关爱、喜欢，常用否定；客气地问对方心里想不想来一点，就是想要（Would you care for）。",
+  "batch": "rework2-Q2-002"
  },
  "care home": {
   "text": "英国给老人或残疾人提供长期护理的养老院，比 nursing home 更泛。",
@@ -26620,8 +26620,8 @@
   "batch": "repair-P1-004"
  },
  "carry away": {
-  "text": "把东西卷走、冲走；get carried away 是激动得忘乎所以、过了头。",
-  "batch": "repair-P1-004"
+  "text": "核心是“被一股劲卷走”：洪水、大风把东西卷走，是冲走、带走；人被兴奋、激动卷走，忘了分寸，就是忘乎所以，几乎总用 get carried away。",
+  "batch": "rework2-Q2-002"
  },
  "carry coals to newcastle": {
   "text": "-",
@@ -26632,16 +26632,16 @@
   "batch": "cleanup-2026-12-20"
  },
  "carry forward": {
-  "text": "推动计划向前发展；会计上把余额结转到下一期。",
-  "batch": "repair-P1-004"
+  "text": "字面是“搬到前面去”：把一件事业接过来往前搬，就是推进；记账时这一页剩的数搬到下一页、下一年接着算，就是结转。",
+  "batch": "rework2-Q2-002"
  },
  "carry off": {
-  "text": "把难事办得漂亮自如，比 manage 更强调“表现出色”；夺走奖项；把人掳走。",
-  "batch": "repair-P1-004"
+  "text": "核心是“带着走掉”：从领奖台带着走掉的是奖，就是夺得；从村里带着走掉的是人，就是掳走；一件别人会出丑的事，你带着它从容走完，就是成功办到、应付自如。",
+  "batch": "rework2-Q2-002"
  },
  "carry on": {
-  "text": "“继续往前搬”：继续做下去；口语里大吵大闹、大惊小怪；和人搞暧昧、婚外情。",
-  "batch": "cleanup2-2026-12-22"
+  "text": "核心是“不停地往下走”：做着的事不停是继续，比 continue 口语；谈话、生意一路走着是进行；闹起来没完没了是吵闹、大惊小怪；两人私下一直来往是有暧昧。",
+  "batch": "rework2-Q2-002"
  },
  "carry on with": {
   "text": "-",
@@ -26688,8 +26688,8 @@
   "batch": "repair-P2-012"
  },
  "carry through": {
-  "text": "把困难的计划坚持到底；某种力量帮人度过难关。",
-  "batch": "repair-P1-004"
+  "text": "through 是“穿过去”：把计划一直扛到那头，中途不撂下，就是坚持完成、贯彻；一股信念、一笔钱把人一直扛到那头，就是使他渡过难关。",
+  "batch": "rework2-Q2-002"
  },
  "carry to extremes": {
   "text": "-",
@@ -26916,8 +26916,8 @@
   "batch": "2026-12-19-collection"
  },
  "cash in hand": {
-  "text": "手头上的现金；英国指为逃税私下用现金结算的工钱。",
-  "batch": "repair-P1-004"
+  "text": "钱攥在手里，看得见摸得着：没存进银行、随时能花的，是手头现金；英国人说干活拿 cash in hand，是老板直接塞现钱、不走账，常为了躲税。",
+  "batch": "rework2-Q2-002"
  },
  "cash in on": {
   "text": "把机会兑成现金：趁某事热度捞好处，常带贬义。",
@@ -26940,8 +26940,8 @@
   "batch": "cleanup-2026-12-20"
  },
  "cash out": {
-  "text": "把股票、筹码、积分换成现金；收银员下班时清点结账。",
-  "batch": "repair-P1-004"
+  "text": "核心是“换成现金走人”：赌客把筹码、股东把股票换成现金退出来，就是套现、兑现；收银员下班前把抽屉里的现金数清、交账走人，就是下班结账。",
+  "batch": "rework2-Q2-002"
  },
  "cash-strapped": {
   "text": "cash + strapped 被捆住：手头紧、资金周转不灵的。",
@@ -27052,8 +27052,8 @@
   "batch": "cleanup-2026-12-20"
  },
  "cast away": {
-  "text": "把东西扔掉；船失事后被冲到荒岛上，castaway 是荒岛余生者。",
-  "batch": "repair-P1-004"
+  "text": "核心是“扔得远远的”：东西不要了远远扔掉，就是抛弃，带文学味；船沉了，海浪把人扔到远远的荒岛上，就是漂流到荒岛（be cast away）。",
+  "batch": "rework2-Q2-002"
  },
  "cast caution to the wind": {
   "text": "-",
@@ -27088,8 +27088,8 @@
   "batch": "cleanup-2026-12-20"
  },
  "cast off": {
-  "text": "把旧衣服、旧习惯甩掉；解开缆绳让船出发；织毛衣时收针。",
-  "batch": "repair-P1-004"
+  "text": "核心是“从身上甩开”：旧衣服、旧习惯、枷锁从身上甩开，是抛弃、摆脱；船把拴在岸边的缆绳从身上甩开，就能走了，是解缆开船。",
+  "batch": "rework2-Q2-002"
  },
  "cast one's lot with": {
   "text": "-",
@@ -27368,8 +27368,8 @@
   "batch": "cleanup-2026-12-20"
  },
  "catch on": {
-  "text": "像火种接上一样：流行起来；口语里明白过来，slow to catch on 是反应慢。",
-  "batch": "repair-P1-004"
+  "text": "像钩子一下挂住了：新歌、新说法在大家心里挂住了，越传越广，就是流行起来；一个意思在你脑子里终于挂住了，就是明白过来，多指慢了半拍。",
+  "batch": "rework2-Q2-002"
  },
  "catch on the hop": {
   "text": "-",
@@ -27452,8 +27452,8 @@
   "batch": "cleanup-2026-12-20"
  },
  "catch up": {
-  "text": "追上前面的人；补上落下的功课、工作，catch up on sleep；和老朋友叙旧聊近况。",
-  "batch": "repair-P1-004"
+  "text": "核心是“把落下的一段赶上”：路上落在后面，快走几步是追上；功课、觉落下了，赶上是补上（catch up on）；老朋友许久没见，把中间落下的事聊一遍是叙旧。",
+  "batch": "rework2-Q2-002"
  },
  "catch up on": {
   "text": "把落下的补上：补觉、补做工作；和久不见的人叙叙近况。",
@@ -28868,8 +28868,8 @@
   "batch": "cleanup-2026-12-20"
  },
  "charge up": {
-  "text": "给电池充电；口语里让人兴奋、精神振奋，charged up 是情绪高涨。",
-  "batch": "repair-P1-004"
+  "text": "charge 是往里装：电池充得满满的，是充电；人像电充得满满的，坐不住、跃跃欲试，就是使激动、使振奋，常说 be charged up。",
+  "batch": "rework2-Q2-002"
  },
  "charge with": {
   "text": "把罪名“加”在人身上：指控某人犯罪；正式文体里也指委托以任务。",
@@ -29164,16 +29164,16 @@
   "batch": "cleanup-2026-12-20"
  },
  "check in": {
-  "text": "入住；值机；报个平安（check in with）。",
-  "batch": "2026-12-20-round-12"
+  "text": "核心是“报到”：到酒店前台报到是登记入住，到机场柜台报到是办理登机；人在外面，隔一阵打电话向家里、同事报到一声，就是报个信、问候近况。",
+  "batch": "rework2-Q2-002"
  },
  "check in on": {
   "text": "-",
   "batch": "repair-P2-012"
  },
  "check into": {
-  "text": "在酒店前台登记入住，也指住进医院、戒毒所；调查某事，check into a complaint。",
-  "batch": "repair-P1-004"
+  "text": "核心是“走进去核对”：人走进酒店、医院，在前台核对登记，就是登记入住；走进一件事里面，把说法一条条核对，就是调查，比 investigate 口语。",
+  "batch": "rework2-Q2-002"
  },
  "check mark": {
   "text": "美国说的对勾 ✓，英国叫 tick。",
@@ -29196,8 +29196,8 @@
   "batch": "cleanup-2026-12-20"
  },
  "check out": {
-  "text": "out 是“出去”：结账离开酒店、超市收银；口语里“去瞧瞧”，Check it out!；核实后属实，His story checks out；从图书馆借出书。",
-  "batch": "repair-P1-005"
+  "text": "核心是“核对完放行”：账对清了是退房、结账，图书馆登记好让你把书拿走是借出；说法经得起核对是查证属实；叫你也去核对一眼、看值不值，就是瞧瞧（Check it out）。",
+  "batch": "rework2-Q2-002"
  },
  "check out of": {
   "text": "-",
@@ -29208,8 +29208,8 @@
   "batch": "repair-P1-005"
  },
  "check through": {
-  "text": "一项项翻看检查；机场把行李直接托运到最终目的地，中转时不用再取。",
-  "batch": "repair-P1-005"
+  "text": "核心是“从头到尾过一遍”：眼睛从第一页过到最后一页，是仔细检查；行李在始发机场办一次，就一路过到终点，转机时不用再取，是托运直达。",
+  "batch": "rework2-Q2-002"
  },
  "check up": {
   "text": "核查、查看，常接 on；名词 checkup 是体检。",
@@ -30812,8 +30812,8 @@
   "batch": "cleanup-2026-12-20"
  },
  "civil law": {
-  "text": "处理私人之间纠纷的民法，与刑法相对；也指法国、德国等以成文法典为主的大陆法系，与英美普通法相对。",
-  "batch": "repair-P1-005"
+  "text": "civil 是“公民的”：管公民之间借钱、离婚、合同这些事，是民法，和刑法相对；罗马人管自己的法典就叫“公民法”，沿用这套成文法典的法、德等国，就叫大陆法。",
+  "batch": "rework2-Q2-002"
  },
  "civil liberties": {
   "text": "言论、集会、宗教、隐私等不受政府侵犯的公民自由，比 civil rights 更强调“免受干涉”。",
@@ -31160,8 +31160,8 @@
   "batch": "repair-P1-005"
  },
  "clean out": {
-  "text": "把柜子、房间彻底打扫、清空；口语里把人的钱掏光，The casino cleaned me out。",
-  "batch": "repair-P1-005"
+  "text": "核心是“掏得一点不剩”：柜子、车库里的东西全掏出来、扫干净，是彻底清空；人的钱包被赌场、骗子、小偷掏得一点不剩，就是钱财耗尽。",
+  "batch": "rework2-Q2-002"
  },
  "clean slate": {
   "text": "-",
@@ -31176,8 +31176,8 @@
   "batch": "cleanup-2026-12-20"
  },
  "clean up": {
-  "text": "打扫干净；清除污染、犯罪，clean up the city；口语里大赚一笔、赢一大把。",
-  "batch": "repair-P1-005"
+  "text": "核心是“一扫而光”：地上的脏乱一扫而光是打扫干净；街上的犯罪、河里的污染一扫而光是整治、清除；把桌上的钱全扫进自己口袋，是大赚一笔。",
+  "batch": "rework2-Q2-002"
  },
  "clean up on": {
   "text": "-",
@@ -31252,8 +31252,8 @@
   "batch": "cleanup-2026-12-20"
  },
  "clear out": {
-  "text": "把房间、柜子里的东西全清理出去；口语里赶紧离开，Clear out before the police come。",
-  "batch": "repair-P1-005"
+  "text": "核心是“腾出地方”：把屋里没用的东西搬走，是清理、腾空；自己从那儿消失，把地方腾出来，就是赶快离开，多是催人滚或怕被抓。",
+  "batch": "rework2-Q2-002"
  },
  "clear sailing": {
   "text": "海上没有暴风、暗礁，船顺风航行：事情一帆风顺（美式；英式 plain sailing）。",
@@ -31272,8 +31272,8 @@
   "batch": "cleanup-2026-12-20"
  },
  "clear up": {
-  "text": "把疑问、误会澄清解决；天气放晴、皮疹消退；把乱糟糟的地方收拾干净。",
-  "batch": "repair-P1-005"
+  "text": "像乌云散开、变得清清楚楚：天上的散开是放晴；心里的疑问散开是澄清、解决；身上的疹子、感冒散开是好转；屋里的乱七八糟散开是收拾干净。",
+  "batch": "rework2-Q2-002"
  },
  "clear-cut": {
   "text": "界限分明、毫不含糊的（是非分明的答案，棱角清晰的五官）。",
@@ -31644,8 +31644,8 @@
   "batch": "repair-P1-005"
  },
  "close in": {
-  "text": "从四面慢慢逼近、包围，close in on the suspect；秋冬白天渐短，夜幕降临。",
-  "batch": "repair-P1-005"
+  "text": "想成一个“圈子越收越小”：警察、狼群从四面围上来是逼近、包围（close in on）；白天的光亮一天天收短，是昼渐短；黑暗从四周收拢过来，是夜幕降临。",
+  "batch": "rework2-Q2-002"
  },
  "close in for the kill": {
   "text": "-",
@@ -31672,8 +31672,8 @@
   "batch": "cleanup-2026-12-20"
  },
  "close out": {
-  "text": "把账户、项目结掉了结；美国商店清仓甩卖，closeout sale。",
-  "batch": "repair-P1-005"
+  "text": "核心是“清到零为止”：账户、项目里的事一件件办完，余额归零，就是结束、了结；店里的货降价卖到一件不剩，就是美国的清仓出售。",
+  "batch": "rework2-Q2-002"
  },
  "close quarters": {
   "text": "-",
@@ -31712,8 +31712,8 @@
   "batch": "repair-P1-029"
  },
  "close to": {
-  "text": "空间上靠近；数量上将近，close to 100 people；关系亲密，close to her mother。",
-  "batch": "repair-P1-005"
+  "text": "核心是“离得很近、没碰上”：站的位置离目标很近是靠近；数目离一百很近但还差一点，是将近、几乎，多指没到；about 则多一点少一点都行。",
+  "batch": "rework2-Q2-002"
  },
  "close to home": {
   "text": "离家很近：话题触及个人痛处、和自己切身相关，hit close to home。",
@@ -31728,8 +31728,8 @@
   "batch": "repair-P1-005"
  },
  "close up": {
-  "text": "近距离地，close-up 是特写；伤口愈合、花朵合拢；店铺打烊关门。",
-  "batch": "repair-P1-005"
+  "text": "close 既是“近”也是“合”，都是挨到一起：脸凑近了看是近距离地；伤口两边、花瓣挨到一起是愈合、合拢；门板合上不做生意是关门，可以只是打烊，也可以是歇业。",
+  "batch": "rework2-Q2-002"
  },
  "close-knit": {
   "text": "close + knit 编织：像毛线织得紧密一样，关系亲密团结的。",
@@ -33080,8 +33080,8 @@
   "batch": "repair-P1-005"
  },
  "come across": {
-  "text": "偶然碰见、发现；给人留下某种印象，come across as arrogant；意思被别人理解。",
-  "batch": "repair-P1-005"
+  "text": "across 是“横着穿过”，核心是“走过时撞上”：没有特意去找，走着走着撞上了，是偶然遇见、发现；你的样子、意思穿过来到了别人那里，就是给人印象、被理解。",
+  "batch": "rework2-Q2-002"
  },
  "come again": {
   "text": "口语：Come again? 是“你说什么？再说一遍”，带惊讶或没听清。",
@@ -33092,8 +33092,8 @@
   "batch": "repair-P1-005"
  },
  "come along": {
-  "text": "跟着一起来；机会、人出现，when the right person comes along；工作进展得怎么样，How's it coming along?",
-  "batch": "repair-P1-005"
+  "text": "想成“沿着路过来”：人跟着你沿路走，是一起来；机会、合适的人沿路走到你跟前，是出现；事情沿着路往前走，走得顺不顺，是进展（how's it coming along）。",
+  "batch": "rework2-Q2-002"
  },
  "come and go": {
   "text": "来了又走：人进进出出；疼痛、潮流时有时无、来去匆匆。",
@@ -33108,8 +33108,8 @@
   "batch": "repair-P2-002"
  },
  "come around": {
-  "text": "改变看法、终于同意；昏迷后醒来；定期到来，Christmas comes around again。",
-  "batch": "repair-P1-005"
+  "text": "核心是“转一圈又转回来”：原先反对，心思转过来了，是改变看法；昏过去的人魂转回来，是苏醒；转到你家门口是来访，节日一年年转回来是定期到来。",
+  "batch": "rework2-Q2-002"
  },
  "come around to": {
   "text": "-",
@@ -33132,20 +33132,20 @@
   "batch": "cleanup-2026-12-20"
  },
  "come at": {
-  "text": "向某人扑过来攻击；从某个角度着手处理问题，come at it from a different angle。",
-  "batch": "repair-P1-005"
+  "text": "at 指着目标，核心是“冲着它过来”：人举着刀冲你过来，是扑向、攻击；你自己冲着一个难题过去，选从哪一面下手，就是从某个角度考虑、处理。",
+  "batch": "rework2-Q2-002"
  },
  "come back": {
-  "text": "回来；记忆重新浮现；过时的东西重新流行，人东山再起；口语里回嘴反驳。",
-  "batch": "repair-P1-005"
+  "text": "走了又回来：人走了又回来是回来，忘掉的事回到脑子里是重现；过时的衣服、过气的明星回到台前是再度流行、东山再起；话丢过来又顶回去是反驳、回嘴。",
+  "batch": "rework2-Q2-002"
  },
  "come between": {
   "text": "插进两人中间：破坏、离间两人的关系，Don't let money come between us。",
   "batch": "repair-P1-005"
  },
  "come by": {
-  "text": "得到、弄到，jobs are hard to come by；顺路过来坐坐。",
-  "batch": "repair-P1-005"
+  "text": "by 是“旁边”，走着走着到了手边：东西到了你手边是得到、弄到，多说难不难（hard to come by）；人走到你家旁边，进来坐坐，是顺道来访。",
+  "batch": "rework2-Q2-002"
  },
  "come clean": {
   "text": "把藏着的真相全部说出来、坦白交代，比 confess 更口语。",
@@ -33156,8 +33156,8 @@
   "batch": "cleanup-2026-12-20"
  },
  "come down": {
-  "text": "从高处下来；价格、气温下降；建筑倒塌、被拆除；在争论中最终表态支持某一方。",
-  "batch": "repair-P1-005"
+  "text": "核心是“从上面落下来”：人、雨落下来是下来，价格落下来是下降，楼房落下来是倒塌、被拆；犹豫半天像骑在墙头，最后落到一边，就是决定支持哪一方。",
+  "batch": "rework2-Q2-002"
  },
  "come down in the world": {
   "text": "-",
@@ -33188,12 +33188,12 @@
   "batch": "repair-P2-002"
  },
  "come first": {
-  "text": "排在第一位、最重要，My family comes first；比赛得第一。",
-  "batch": "repair-P1-005"
+  "text": "所有的都排成一队，它“排在最前头”：心里排的队，家人、安全在最前头，别的都得让路，就是最重要；赛场上排的队，跑在最前头，就是得第一名。",
+  "batch": "rework2-Q2-002"
  },
  "come for": {
-  "text": "来取东西、来接人；警察来抓人，They'll come for you。",
-  "batch": "repair-P1-005"
+  "text": "人来了，核心是“冲着这个来的”：冲着包裹、孩子来，是来取、来接；警察、仇人冲着你来，是来抓捕、来对付，听着就让人发慌。",
+  "batch": "rework2-Q2-002"
  },
  "come forth": {
   "text": "-",
@@ -33204,8 +33204,8 @@
   "batch": "repair-P1-005"
  },
  "come from": {
-  "text": "来自某地；源于某事；where sb is coming from 是理解对方的出发点和立场。",
-  "batch": "repair-P1-005"
+  "text": "核心是“起点在那里”：人的起点是哪座城市、东西的起点是哪家厂，就是来自、源于；一句话、一个观点的起点，就是他为什么这么想（where sb is coming from）。",
+  "batch": "rework2-Q2-002"
  },
  "come from behind": {
   "text": "在落后的情况下追上来：后来居上、反败为胜。",
@@ -33224,8 +33224,8 @@
   "batch": "repair-P1-005"
  },
  "come home": {
-  "text": "回家；某个道理终于让人深深体会到，It came home to me how lucky I was。",
-  "batch": "repair-P1-005"
+  "text": "核心是“到家”：人走进家门，是回家；一个道理以前只在耳边飘，这回走进心里到家了，就是使人恍然明白，多由一件痛事触发（come home to sb）。",
+  "batch": "rework2-Q2-002"
  },
  "come home to": {
   "text": "-",
@@ -33236,8 +33236,8 @@
   "batch": "cleanup-2026-12-20"
  },
  "come in": {
-  "text": "进来；潮水上涨，消息、款项到达；新时尚开始流行、新法实施；在整体中扮演某个角色，That's where you come in。",
-  "batch": "repair-P1-005"
+  "text": "都是从外头进来：人进屋、火车进站是进来、到达；潮水、消息、钱款进来是上涨、收到；新规矩、新款式进入生活是开始实施、流行；轮到你进场出力，是发挥作用。",
+  "batch": "rework2-Q2-002"
  },
  "come in for": {
   "text": "受到批评、指责，come in for criticism，比 receive 更被动。",
@@ -33260,8 +33260,8 @@
   "batch": "cleanup-2026-12-20"
  },
  "come into": {
-  "text": "继承一笔遗产，come into a fortune；进入某种状态，come into view；与某事有关。",
-  "batch": "repair-P1-005"
+  "text": "核心是“走进里面去”：人一下走进一大笔钱里，是继承遗产，多说意外得来；车走进视线、花走进花期，是进入某种状态；运气走进这件事里，是起作用、有关系。",
+  "batch": "rework2-Q2-002"
  },
  "come into being": {
   "text": "从无到有地产生、形成，比 begin 更正式，常说制度、组织。",
@@ -33344,8 +33344,8 @@
   "batch": "repair-P1-005"
  },
  "come off": {
-  "text": "从某物上脱落；计划成功，The plan came off；较量后的结果，come off worst；给人印象，come off as rude。",
-  "batch": "repair-P1-005"
+  "text": "off 是“离开”，核心是“从上头下来”：扣子、油漆掉下来，是脱落；计划从纸上下来、真做成了，是成功；人从赛场上下来是输是赢，是结果如何；下来后别人觉得你怎样，是给人印象。",
+  "batch": "rework2-Q2-002"
  },
  "come off it": {
   "text": "口语：Come off it! 是“得了吧、别胡扯了”，不相信对方的话。",
@@ -33356,8 +33356,8 @@
   "batch": "cleanup-2026-12-20"
  },
  "come on": {
-  "text": "催促“快点”；鼓励“加油”；不信时说“得了吧”；灯、电视打开，节目开始。",
-  "batch": "repair-P1-005"
+  "text": "本来是招手叫人“往这边来”：催他是快点，鼓劲是加油，听他胡说时叫他回到正经上来，是得了吧；灯光、节目来到眼前是启动、开始；本事一步步上来是进步。",
+  "batch": "rework2-Q2-002"
  },
  "come on board": {
   "text": "像登上一条船：加入团队、项目，或接受某个计划。",
@@ -33380,8 +33380,8 @@
   "batch": "repair-P1-029"
  },
  "come out": {
-  "text": "出版上映；暴露；出柜；污渍去掉；公开表态。",
-  "batch": "2026-12-20-round-12"
+  "text": "核心是“从里头出来”：人出门是出来，书和电影从厂里出来是出版、上映；藏着的真相出来是暴露，藏着的取向说出来是出柜；污渍从布里出来是去掉；立场亮出来是公开表态。",
+  "batch": "rework2-Q2-002"
  },
  "come out against": {
   "text": "-",
@@ -33428,32 +33428,32 @@
   "batch": "cleanup-2026-12-20"
  },
  "come out with": {
-  "text": "突然冒出一句让人意外的话；公司推出新产品、新书。",
-  "batch": "repair-P1-005"
+  "text": "字面是“带着一样东西亮相”：嘴里带出来一句没人料到的话，是突然说出，让人一愣；公司带出来一款新货，是推出新产品。",
+  "batch": "rework2-Q2-002"
  },
  "come over": {
-  "text": "过来、来访；某种情绪突然支配了一个人，What came over you? 是“你怎么了”；英国口语突然感到。",
-  "batch": "repair-P1-005"
+  "text": "核心是“从那头过到这头”：人从自己家过到你家，是过来、来访；一股冲动、一阵头晕从头上漫过来罩住你，是感觉突然袭来；他的样子传到你这儿，是给人印象。",
+  "batch": "rework2-Q2-002"
  },
  "come rain or shine": {
   "text": "-",
   "batch": "cleanup-2026-12-20"
  },
  "come round": {
-  "text": "英国说法：昏迷后苏醒；改变看法；来家里坐坐，同 come around。",
-  "batch": "repair-P1-005"
+  "text": "round 是绕圈，核心是“转回来”：昏迷的人神志转回来，是苏醒；反对的人慢慢转回来站到你这边，是改变看法；绕到你家来坐坐，是来访；英国多用，美国说 come around。",
+  "batch": "rework2-Q2-002"
  },
  "come straight to the point": {
   "text": "-",
   "batch": "cleanup-2026-12-20"
  },
  "come through": {
-  "text": "挺过；消息到来；不负所望；流露。",
-  "batch": "2026-12-20-round-12"
+  "text": "核心是“穿过去到了这头”：人穿过大病、战火是熬过；消息、批文穿过层层关卡是到来；答应的事穿过困难真办成，是不负所望；感情透过字句是流露。",
+  "batch": "rework2-Q2-002"
  },
  "come to": {
-  "text": "苏醒过来；总计多少钱，The bill came to $50；when it comes to 是“说到……”；事情发展到某种地步。",
-  "batch": "repair-P1-005"
+  "text": "to 指终点，核心是“到了某一点”：神志到了清醒这一点是苏醒；账一笔笔加到最后是总计；话说到这儿是谈到（when it comes to）；事情走到这一步，是达到某种地步。",
+  "batch": "rework2-Q2-002"
  },
  "come to a bad end": {
   "text": "一路走下去到了坏的终点：落得没有好下场，常预言人会坐牢、横死。",
@@ -33608,16 +33608,16 @@
   "batch": "repair-P1-029"
  },
  "come together": {
-  "text": "人们聚到一起、团结起来；计划、作品各部分渐渐成形。",
-  "batch": "repair-P1-005"
+  "text": "核心是“凑到一块”：人从各处凑到一块是聚集，心也凑到一块是团结，多在难关面前；计划、菜、乐曲的零散部分凑到一块、对得上了，是逐渐成形。",
+  "batch": "rework2-Q2-002"
  },
  "come true": {
   "text": "-",
   "batch": "repair-P1-005"
  },
  "come under": {
-  "text": "遭受攻击、批评、压力，come under fire；归某部门管辖、属于某一类。",
-  "batch": "repair-P1-005"
+  "text": "under 是“下面”，核心是“走到它下面”：走到炮火、批评的下面，挨着打，就是受到攻击、压力；放在某个部门、某个标题的下面，就是归它管、属于这一类。",
+  "batch": "rework2-Q2-002"
  },
  "come under attack": {
   "text": "-",
@@ -33652,8 +33652,8 @@
   "batch": "cleanup-2026-12-20"
  },
  "come up": {
-  "text": "走上前来；问题、话题被提出来；即将发生，my birthday is coming up；太阳升起。",
-  "batch": "repair-P1-005"
+  "text": "up 是“往上、到跟前”，核心是“来到跟前”：人来到跟前，是走近；一个问题来到跟前，是出现、被提到；日子快来到跟前，是即将到来；太阳从地平线下上来，是升起。",
+  "batch": "rework2-Q2-002"
  },
  "come up against": {
   "text": "撞上一堵墙：在前进中碰到困难、强大的对手，比 meet 更强调阻碍。",
@@ -33684,8 +33684,8 @@
   "batch": "repair-P2-003"
  },
  "come up to": {
-  "text": "达到期望、标准，didn't come up to expectations；走到某人跟前；时间快到某个点。",
-  "batch": "repair-P1-005"
+  "text": "up to 是“一直到那里”，核心是“够到那条线”：水平够到期望的线，是达到标准，常用否定；人一步步走到你跟前，是走近；钟快够到十二点，是接近。",
+  "batch": "rework2-Q2-002"
  },
  "come up trumps": {
   "text": "牌局里亮出一张王牌：出人意料地做得很好、帮了大忙（英式）。",
@@ -36760,8 +36760,8 @@
   "batch": "cleanup-2026-12-20"
  },
  "cool down": {
-  "text": "东西变凉；人冷静下来；运动后的放松整理，cool-down。",
-  "batch": "repair-P1-005"
+  "text": "核心是“把火降下去”：汤、发动机的火降下去是变凉；人心里的火降下去是冷静下来；calm down 说人不慌不闹，cool down 说的是消气。",
+  "batch": "rework2-Q2-002"
  },
  "cool head": {
   "text": "冷静的头脑，keep a cool head 是遇事不慌，与 hothead 相对。",
@@ -37724,8 +37724,8 @@
   "batch": "cleanup-2026-12-20"
  },
  "count out": {
-  "text": "不把某人算在内，Count me out! 是“别算上我”；拳击裁判数到十判对手失败；一张张数出钞票。",
-  "batch": "repair-P1-006"
+  "text": "想成“数一个拿出去一个”：点钱时数一张往桌上放一张，是逐个数出；点人数时把你拿出去，是不把你算在内（count me out），反过来是 count me in。",
+  "batch": "rework2-Q2-002"
  },
  "count sheep": {
   "text": "-",
@@ -38068,8 +38068,8 @@
   "batch": "cleanup-2026-12-20"
  },
  "cover story": {
-  "text": "杂志封面上主推的重点报道；间谍、罪犯为掩盖真实身份或目的编出来的说法。",
-  "batch": "repair-P1-006"
+  "text": "cover 是盖在外面的，story 是报道，也是故事：杂志封面盖在外面，封面上那篇是封面报道；间谍、出轨的人编一套故事盖在真相外面，就是掩护用的假说法。",
+  "batch": "rework2-Q2-002"
  },
  "cover up": {
   "text": "用东西把身体、物品盖住；比喻掩盖错误、丑闻，cover-up 是掩盖真相的行为，比 hide 更带阴谋感。",
@@ -39896,8 +39896,8 @@
   "batch": "repair-B-003"
  },
  "cup of tea": {
-  "text": "合口味的东西（not my cup of tea）。",
-  "batch": "2026-12-20-round-12"
+  "text": "本义是一杯茶；各人口味不同，“自己爱喝的那杯茶”就成了喜欢、合意的事物，多用否定：not my cup of tea 是不合我口味，比 I hate it 客气得多。",
+  "batch": "rework2-Q2-002"
  },
  "cupboard": {
   "text": "带门的橱柜、壁橱，放碗碟、食物；英式日常比 cabinet 更常用。",
@@ -40032,8 +40032,8 @@
   "batch": "2026-12-20-round-02"
  },
  "current account": {
-  "text": "英国的活期账户，随时存取、可开支票，美国叫 checking account；也指一国国际收支中的经常账户。",
-  "batch": "repair-P1-006"
+  "text": "current 是“流动着的”，核心是“流动着的账”：个人天天存、天天取的，是英国的活期账户，美国叫 checking account；一国天天进出口、收付的，是经常账户。",
+  "batch": "rework2-Q2-002"
  },
  "current affairs": {
   "text": "当前国内外的政治、社会大事，current affairs programme 是时事节目。",
@@ -40256,8 +40256,8 @@
   "batch": "cleanup-2026-12-20"
  },
  "cut down": {
-  "text": "把树砍倒；减少吃、用某物，cut down on smoking；子弹、疾病夺走人的性命。",
-  "batch": "repair-P1-006"
+  "text": "想成“一刀下去变矮”：树挨一刀倒了，是砍倒；吃的、花的砍矮一截，是减少，没戒光（cut down on）；人正年轻就被子弹、疾病砍倒，是夺去生命。",
+  "batch": "rework2-Q2-002"
  },
  "cut down on": {
   "text": "减少摄入。cut back on 偏开支。",
@@ -40276,8 +40276,8 @@
   "batch": "cleanup-2026-12-20"
  },
  "cut in": {
-  "text": "别人说话时插嘴打断；开车强行并线加塞；分一份好处给某人。",
-  "batch": "repair-P1-006"
+  "text": "像“一刀插进来”：别人话说到一半，你插进来是打断；车流里你猛打方向插进来是强行并线、加塞；切一刀利润分给人，让他也插进来，是分他一份。",
+  "batch": "rework2-Q2-002"
  },
  "cut in line": {
   "text": "美国说法：插队，英国说 jump the queue。",
@@ -40312,8 +40312,8 @@
   "batch": "cleanup-2026-12-20"
  },
  "cut off": {
-  "text": "切掉；停供；隔绝；打断；别车。",
-  "batch": "2026-12-20-round-12"
+  "text": "核心是“一刀切开”：枝条、头发切下来是剪下；水电、钱的来路切开是切断供应；村子和外面切开是隔绝；话说一半给切开是打断；车头猛插到你前面，是切断你的路。",
+  "batch": "rework2-Q2-002"
  },
  "cut off one's nose to spite one's face": {
   "text": "为了气别人割掉自己的鼻子：因赌气报复反而害了自己。",
@@ -40336,12 +40336,12 @@
   "batch": "cleanup-2026-12-20"
  },
  "cut out": {
-  "text": "剪下来；删掉；戒掉，Cut it out! 是“别闹了”；be cut out for 是天生适合做某事。",
-  "batch": "repair-P1-006"
+  "text": "核心是“剪掉不要”：纸样、肿块、段落剪掉是剪下、切除、删去；坏毛病剪掉是戒掉、停止；发动机的动力断掉是熄火；照着形状剪好的人，正合身，就是天生是这块料。",
+  "batch": "rework2-Q2-002"
  },
  "cut short": {
-  "text": "提前结束，假期、演讲被迫中断；粗鲁地打断别人说话。",
-  "batch": "repair-P1-006"
+  "text": "核心是“没到头就剪断”：假期、讲话没到头就剪断，是提前结束，常因出了意外；人家一句话没到头就剪断，是打断（cut sb short），比 interrupt 粗鲁。",
+  "batch": "rework2-Q2-002"
  },
  "cut someone dead": {
   "text": "英国说法：当面装作没看见某人，故意冷落。",
@@ -40396,8 +40396,8 @@
   "batch": "repair-P1-029"
  },
  "cut up": {
-  "text": "切碎；英国口语里伤心难过，be cut up about it；开车超车后猛地挤到别人前面。",
-  "batch": "repair-P1-006"
+  "text": "核心是“切成一块块”：肉、纸是切碎、剪碎；心像被切成一块块，就是伤心难过（be cut up about）；马路上硬切到别人车头前，把车流切乱，是超车后抢道，后两个是英国口语。",
+  "batch": "rework2-Q2-002"
  },
  "cut up about": {
   "text": "-",
@@ -41216,8 +41216,8 @@
   "batch": "repair-P1-006"
  },
  "day release": {
-  "text": "英国员工每周有一天去学校进修的脱产学习；囚犯白天获准外出工作、晚上回监狱。",
-  "batch": "repair-P1-006"
+  "text": "release 是放人，核心是“放出来一天”：公司每周放员工一天去学校上课，是脱产进修日；监狱白天放犯人出去干活，晚上回来，是白天获准外出，都是英国制度。",
+  "batch": "rework2-Q2-002"
  },
  "day tripper": {
   "text": "-",
@@ -41380,12 +41380,12 @@
   "batch": "repair-P1-006"
  },
  "dead letter": {
-  "text": "法律还在但已经没人执行，名存实亡；邮局里地址不明、无法投递的死信。",
-  "batch": "repair-P1-006"
+  "text": "letter 是“文字”，也是“信”，字面是“死掉的字纸”：法律还印在书上，却没人执行，字死了，是一纸空文；信写错地址，送不到也退不回，也死在邮局里，是无法投递的信。",
+  "batch": "rework2-Q2-002"
  },
  "dead loss": {
-  "text": "英国口语：毫无用处的人或东西，He's a dead loss at football；也指彻底的亏损。",
-  "batch": "repair-P1-006"
+  "text": "dead 是“彻底”，核心是“彻底亏掉”：一分钱没捞回来是净亏损；在一个人、一件东西身上花力气也是彻底亏掉，就是没用的人或东西，英国口语。",
+  "batch": "rework2-Q2-002"
  },
  "dead man walking": {
   "text": "美国监狱死囚走向刑场时狱警的喊声：注定完蛋的人。",
@@ -41456,8 +41456,8 @@
   "batch": "repair-P1-006"
  },
  "dead zone": {
-  "text": "手机完全没信号的盲区；海洋里因污染导致缺氧、鱼虾无法生存的死亡区。",
-  "batch": "repair-P1-006"
+  "text": "字面是“什么都活不了的地方”：海里缺氧，鱼虾活不了，是缺氧死亡区；手机到了这儿像死了一样，一格信号都没有，是无信号区、盲区。",
+  "batch": "rework2-Q2-002"
  },
  "dead-end job": {
   "text": "-",
@@ -41532,16 +41532,16 @@
   "batch": "cleanup-2026-12-20"
  },
  "deal in": {
-  "text": "做某类商品的买卖，deal in antiques；deal me in 是打牌时“算我一个”。",
-  "batch": "repair-P1-006"
+  "text": "deal 本义是分发、发牌：把货一份份分到买主手里，就是经营、买卖，多说某类货（deal in antiques）；发牌时也给他发一手，就是让他入伙，算他一份。",
+  "batch": "rework2-Q2-002"
  },
  "deal someone a blow": {
   "text": "像打出一拳：给人沉重打击，让计划、希望受挫。",
   "batch": "repair-P2-012"
  },
  "deal with": {
-  "text": "处理问题、应付难缠的人；书、文章涉及某主题；和某人打交道、做生意，比 handle 更泛。",
-  "batch": "repair-P1-006"
+  "text": "核心是“跟它打交道”：跟麻烦事打交道，把它摆平，是处理、应付；一本书从头到尾在跟某个主题打交道，是论述；跟人和公司打交道，是来往、做生意。",
+  "batch": "rework2-Q2-002"
  },
  "dealer": {
   "text": "做买卖的经销商（car dealer 车行）；专指贩毒的毒贩；牌桌上发牌的人；证券市场上替自己买卖的交易员。",
@@ -47088,8 +47088,8 @@
   "batch": "cleanup-2026-12-20"
  },
  "do in": {
-  "text": "口语：把人累垮，I'm done in；杀死；弄伤背、膝盖。",
-  "batch": "repair-P1-006"
+  "text": "核心是“把它弄完蛋”：一天的活把人弄得快完蛋，是筋疲力尽（be done in）；真把人弄完蛋是杀死；搬东西把腰弄完蛋是弄伤；都很口语，常带夸张。",
+  "batch": "rework2-Q2-002"
  },
  "do in rome as the romans do": {
   "text": "-",
@@ -47164,8 +47164,8 @@
   "batch": "repair-P1-030"
  },
  "do over": {
-  "text": "美国口语：重新做一遍，do-over 是重来的机会；把房子重新装修；英国俚语里痛打、洗劫。",
-  "batch": "repair-P1-006"
+  "text": "over 是“再一遍”，核心是“从头再来一遍”：作业没做好再来，是美国的重做；屋子从头弄一遍，是重新装修；英国俚语里把人、把店从头到脚“收拾”一遍，是痛打、洗劫。",
+  "batch": "rework2-Q2-002"
  },
  "do right by": {
   "text": "公正地对待某人，尽到对他的责任，do right by your family。",
@@ -47248,12 +47248,12 @@
   "batch": "cleanup-2026-12-20"
  },
  "do up": {
-  "text": "把扣子、拉链、鞋带系好；英国指把旧房子翻修一新；打扮得漂漂亮亮。",
-  "batch": "repair-P1-006"
+  "text": "核心是“收拾利索”：敞着的衣服、鞋带收拾利索，是扣上、系上；破旧的房子收拾利索，是英国的翻修；人和礼物收拾利索，是打扮、包扎。",
+  "batch": "rework2-Q2-002"
  },
  "do well": {
-  "text": "事业、学业表现好、进展顺利；you would do well to listen 是“你最好听一听”。",
-  "batch": "repair-P1-006"
+  "text": "字面是“做得好”：考试、生意做得好，就是表现好、成功、进展顺利；劝人时说这么做算你做得好，就是最好这样做（you'd do well to listen），客气里带提醒。",
+  "batch": "rework2-Q2-003"
  },
  "do well by": {
   "text": "-",
@@ -47268,8 +47268,8 @@
   "batch": "repair-P2-003"
  },
  "do with": {
-  "text": "what to do with it 是怎么处置；could do with 是“很需要”，I could do with a drink；与……有关。",
-  "batch": "repair-P1-006"
+  "text": "with 是“拿着、跟着”：常问的是“拿它怎么办”，就是处置、处理；could do with 是有它就好办了，即很想要；have to do with 是跟它搭着边，即有关。",
+  "batch": "rework2-Q2-003"
  },
  "do without": {
   "text": "没有某物也能将就过下去；could do without 是“最好别有”，I could do without the noise。",
@@ -47840,8 +47840,8 @@
   "batch": "repair-P1-006"
  },
  "done for": {
-  "text": "口语：完蛋了、没救了，If we're caught, we're done for；也指累垮。",
-  "batch": "repair-P1-006"
+  "text": "done 是“完了”，这里指一个人到头了：被抓、快死，再没救，就是完蛋了；力气用到头了，一步也走不动，就是累垮的，都是口语。",
+  "batch": "rework2-Q2-003"
  },
  "done thing": {
   "text": "英国说法：社会上大家公认合乎规矩的做法，It's not the done thing。",
@@ -47904,8 +47904,8 @@
   "batch": "2026-12-20-round-02"
  },
  "door to door": {
-  "text": "挨家挨户上门，door-to-door salesman；也指从起点到终点全程，door-to-door delivery。",
-  "batch": "repair-P1-006"
+  "text": "字面是“从一扇门到另一扇门”：推销员敲完这家敲那家，是挨家挨户；从自家的门一直算到目的地的门，等车换车都在内，是全程。",
+  "batch": "rework2-Q2-003"
  },
  "doorbell": {
   "text": "装在大门边、客人一按就叮咚作响的门铃。",
@@ -48148,12 +48148,12 @@
   "batch": "repair-P1-006"
  },
  "double time": {
-  "text": "加班或节假日上班拿的双倍工资；军队里的跑步前进；口语里加倍快，in double time。",
-  "batch": "repair-P1-006"
+  "text": "double 是“翻一倍”：加班、过节干一小时拿两小时的钱，是双倍工资；士兵脚步翻一倍地快，是跑步前进；平常人手脚也这么快，就是赶紧。",
+  "batch": "rework2-Q2-003"
  },
  "double up": {
-  "text": "因疼痛、大笑弯下腰；两个人合住一间房、共用东西；一物兼作两用。",
-  "batch": "repair-P1-006"
+  "text": "想成一张纸“折成两层”：人疼得、笑得身子折成两层，是弯下腰；两个人叠用一间房、一张床，是合住、共用；一样东西叠着两种用途，是兼作（double up as）。",
+  "batch": "rework2-Q2-003"
  },
  "double whammy": {
   "text": "-",
@@ -48276,8 +48276,8 @@
   "batch": "cleanup-2026-12-20"
  },
  "down below": {
-  "text": "在下面、楼下；船上指甲板下的船舱；委婉地说下身。",
-  "batch": "repair-P1-006"
+  "text": "字面是“底下”：站在高处说，是在下面；站在船上说，底下就是船舱，即在甲板下；说身体又不好意思直说，“底下”就是下身、私处。",
+  "batch": "rework2-Q2-003"
  },
  "down but not out": {
   "text": "拳击手被打倒但还没被判出局：受挫但还有翻身机会。",
@@ -48352,8 +48352,8 @@
   "batch": "cleanup-2026-12-20"
  },
  "down to": {
-  "text": "归因于（be down to sb）；只剩；包括细节。",
-  "batch": "2026-12-20-round-12"
+  "text": "核心是“一直落到这里”：责任一路落到某人头上，是由他造成、由他决定；东西越用越少，落到最后几个，是只剩下；检查得一路落到最小的细节，是直到、包括。",
+  "batch": "rework2-Q2-003"
  },
  "down to a fine art": {
   "text": "把某事练到像艺术一样精熟，have it down to a fine art。",
@@ -48380,8 +48380,8 @@
   "batch": "repair-P1-006"
  },
  "down with": {
-  "text": "喊口号“打倒……”，Down with the dictator!；美国口语 be down with 是赞成、愿意参与；也指患上病。",
-  "batch": "repair-P1-006"
+  "text": "down 是“倒下”：喊着要国王倒下，是打倒；人因为流感倒下，是患上（go down with）；口语 be down with 是把自己的名字也写下，算我一个，即赞成、乐意。",
+  "batch": "rework2-Q2-003"
  },
  "down-and-out": {
   "text": "拳击里被击倒在地、爬不起来；比喻失业、无家可归、穷困潦倒的人，比 poor 更有“跌到谷底”的意味。",
@@ -48860,16 +48860,16 @@
   "batch": "repair-P1-007"
  },
  "draw on": {
-  "text": "像从井里打水：动用经验、积蓄、资源，draw on years of experience；时间渐渐推移；吸一口烟。",
-  "batch": "repair-P1-007"
+  "text": "draw 是拉，核心是“拉过来”：从积蓄、经验里拉过来用，是利用、借助；夜晚、冬天被一点点拉过来，是时间渐渐过去、临近；把烟拉进肺里，是吸一口烟。",
+  "batch": "rework2-Q2-003"
  },
  "draw oneself up": {
   "text": "-",
   "batch": "cleanup-2026-12-20"
  },
  "draw out": {
-  "text": "像把线越拉越长：把会议、过程拖长；把害羞的人引得开口说话；从银行取钱。",
-  "batch": "repair-P1-007"
+  "text": "核心是“往外拉”：像拉面一样把会议越拉越长，是拖长；把闷在心里的话往外拉，是引害羞的人开口；把存着的钱从银行往外拉，是取钱。",
+  "batch": "rework2-Q2-003"
  },
  "draw straws": {
   "text": "-",
@@ -48900,8 +48900,8 @@
   "batch": "cleanup-2026-12-20"
  },
  "draw up": {
-  "text": "起草合同、计划，像画出草图；车子开过来停下；把椅子拉近；挺直身子显得威严。",
-  "batch": "repair-P1-007"
+  "text": "draw 是画，也是拉：把合同、计划画成稿子，是起草；马车勒住缰绳拉过来定住，后来汽车开到门前停住也这么说，是停下；椅子拉过来是拉近，身子拉直是挺直。",
+  "batch": "rework2-Q2-003"
  },
  "drawback": {
   "text": "一件事、一个方案美中不足的地方（价格便宜，缺点是离市区远）；比 disadvantage 更口语。",
@@ -49048,8 +49048,8 @@
   "batch": "repair-P1-007"
  },
  "dress down": {
-  "text": "故意穿得比平时随意，dress-down Friday；dress sb down 是狠狠训斥一顿。",
-  "batch": "repair-P1-007"
+  "text": "down 是“往下降”：穿戴的讲究程度往下降，是穿得随意，和 dress up 相对；把人训得矮下去、抬不起头，是训斥（dress sb down），比 scold 更狠。",
+  "batch": "rework2-Q2-003"
  },
  "dress rehearsal": {
   "text": "-",
@@ -49064,8 +49064,8 @@
   "batch": "cleanup-2026-12-20"
  },
  "dress up": {
-  "text": "穿上最好的衣服盛装打扮；化装成某角色，dress up as a pirate；把平淡的事粉饰得好看。",
-  "batch": "repair-P1-007"
+  "text": "核心是“往隆重里穿”：赴宴穿上最好的，是盛装打扮；孩子过节穿成海盗、公主，是装扮成；给难听的事实也套上漂亮衣服，是粉饰、美化。",
+  "batch": "rework2-Q2-003"
  },
  "dressage": {
   "text": "法语 dresser 训练：让马踩着优雅步伐完成规定动作的盛装舞步，奥运项目。",
@@ -49176,8 +49176,8 @@
   "batch": "cleanup-2026-12-20"
  },
  "drink to": {
-  "text": "举杯为某人某事祝酒；I'll drink to that 是“这话我完全赞同”。",
-  "batch": "repair-P1-007"
+  "text": "朝着一个人、一件事“举杯”，就是为它干杯；听到一句说到心坎里的话，想举杯庆祝，说 I'll drink to that，就是完全赞同，不一定真有酒。",
+  "batch": "rework2-Q2-003"
  },
  "drink to sb's health": {
   "text": "祝酒时的说法：举杯为某人的健康干杯；当场说出口通常只说 To your health! 或 Cheers!",
@@ -49228,12 +49228,12 @@
   "batch": "cleanup-2026-12-20"
  },
  "drive home": {
-  "text": "像把钉子一锤锤钉牢：把道理反复讲透、让人彻底明白；也就是开车回家。",
-  "batch": "repair-P1-007"
+  "text": "home 是“家”，也是“到底的位置”：开着车一直送到家，是开车回家；钉子敲到底是钉牢；把道理一直送到人心里那个“家”，就是讲透、使人充分明白。",
+  "batch": "rework2-Q2-003"
  },
  "drive off": {
-  "text": "把敌人、野兽、苍蝇赶跑，比 chase away 更强调击退；也指开车离开。",
-  "batch": "repair-P1-007"
+  "text": "drive 本义是赶牲口、赶车，核心是“赶着走开”：把野狗、敌人赶着走开，是驱赶、击退；赶着自己的车走开，就是开车离去。",
+  "batch": "rework2-Q2-003"
  },
  "drive out of": {
   "text": "-",
@@ -49388,8 +49388,8 @@
   "batch": "cleanup-2026-12-20"
  },
  "drop dead": {
-  "text": "突然倒地死亡；口语里 Drop dead! 是很粗鲁的“去死吧”；drop-dead gorgeous 是美得惊人。",
-  "batch": "repair-P1-007"
+  "text": "drop 是倒下，字面是“倒下就死了”：好端端的人忽然倒地没了，是暴毙；气头上叫人当场倒下死掉，就是“去死吧”，很粗鲁，别随便说。",
+  "batch": "rework2-Q2-003"
  },
  "drop everything": {
   "text": "把手里的东西全扔下：放下一切，马上去处理某件急事。",
@@ -49416,8 +49416,8 @@
   "batch": "repair-P2-003"
  },
  "drop off": {
-  "text": "开车顺路把人或东西放下；数量渐渐下降；口语里不知不觉睡着了。",
-  "batch": "repair-P1-007"
+  "text": "核心是“掉下去”：开车顺路，让人、包裹在门口“掉”下去，是放下；销量、人数掉下去是减少；眼皮一沉掉进梦里，是睡着、打盹；扣子、叶子掉下去是脱落。",
+  "batch": "rework2-Q2-003"
  },
  "drop one's guard": {
   "text": "-",
@@ -49660,8 +49660,8 @@
   "batch": "cleanup-2026-12-20"
  },
  "dry up": {
-  "text": "河流、井水干涸；资金、供应枯竭；英国指擦干洗好的碗；演讲时突然忘词、说不出话。",
-  "batch": "repair-P1-007"
+  "text": "核心是“一滴都不剩”：河、井里的水一滴都不剩，是干涸；钱、订单像水源断了，是枯竭；洗好的碗擦到一滴都不剩，是英国的擦干；站在台上话像干了一样，是忘词。",
+  "batch": "rework2-Q2-003"
  },
  "drycleaner": {
   "text": "dry + cleaner：用溶剂代替水洗衣服的干洗店。",
@@ -49776,8 +49776,8 @@
   "batch": "repair-P1-030"
  },
  "due date": {
-  "text": "账单、作业应当完成的截止日期；孕妇的预产期。",
-  "batch": "repair-P1-007"
+  "text": "due 是“该到的”，字面是“该到的那天”：钱该还到、作业该交到，是到期日；宝宝该来到世上，是预产期，早几天晚几天都正常。",
+  "batch": "rework2-Q2-003"
  },
  "due diligence": {
   "text": "-",
@@ -49788,8 +49788,8 @@
   "batch": "repair-P1-007"
  },
  "due to": {
-  "text": "“由于”，传统语法认为只能放在 be 后，the delay was due to rain；be due to do 是“预定要”。",
-  "batch": "repair-P1-007"
+  "text": "due 是“应该的”，意思是该归到、该轮到：结果该归到哪个原因头上，就是由于；时间表上该轮到了，就是预定、预计会（be due to do），后面跟动词。",
+  "batch": "rework2-Q2-003"
  },
  "duel": {
   "text": "两人约好用剑、手枪一对一决斗（普希金死于决斗）；比喻两强之间的较量对决（a penalty duel 点球大战）；动词决斗。",
@@ -50388,8 +50388,8 @@
   "batch": "repair-P1-007"
  },
  "early days": {
-  "text": "一件事刚开始的阶段；英国口语 It's early days 是现在下结论还太早。",
-  "batch": "repair-P1-007"
+  "text": "字面是“刚开头的日子”：回头讲一家公司、一段婚姻刚起步那阵，是初期；正在进行的事还处在刚开头的日子，看不出结果，英国人就说 it's early days，即为时尚早。",
+  "batch": "rework2-Q2-003"
  },
  "early night": {
   "text": "have an early night 是今晚早点睡。",
@@ -50660,8 +50660,8 @@
   "batch": "repair-P1-007"
  },
  "easy money": {
-  "text": "不费力气就能赚到的钱，常暗示来路不正；经济学里指低利率的宽松货币政策。",
-  "batch": "repair-P1-007"
+  "text": "字面是“容易到手的钱”：个人不费劲就赚到，是来得容易的钱，常有点可疑；央行压低利率，让大家贷款容易，满街都是容易到手的钱，就是宽松货币。",
+  "batch": "rework2-Q2-003"
  },
  "easy on the eye": {
   "text": "-",
@@ -50776,8 +50776,8 @@
   "batch": "repair-P2-013"
  },
  "eat up": {
-  "text": "吃光；耗尽；被情绪折磨（eaten up with）。",
-  "batch": "2026-12-20-round-12"
+  "text": "核心是“吃得一点不剩”：盘子吃空是吃光；大房子把油钱、时间吃空，是耗尽；嫉妒、内疚从里面一口口把人吃掉，是被情绪折磨；观众把好话全吞下，是津津有味地接受。",
+  "batch": "rework2-Q2-003"
  },
  "eat your heart out": {
   "text": "-",
@@ -53432,8 +53432,8 @@
   "batch": "2026-12-20-round-02"
  },
  "enter into": {
-  "text": "开始谈判、签订协议，enter into a contract；某因素对结果有影响；全身心投入某种氛围。",
-  "batch": "repair-P1-007"
+  "text": "核心是“走进去成为一方”：走进谈判、合同里成为一方，是开始、订立，比 start 正式；一个因素走进这笔账里，是对结果有影响；人走进节日的气氛里，是投入、融入。",
+  "batch": "rework2-Q2-003"
  },
  "enter upon": {
   "text": "正式语：踏进一个新阶段，开始一段事业、任期。",
@@ -55020,8 +55020,8 @@
   "batch": "repair-P1-007"
  },
  "every other": {
-  "text": "每隔一个，every other day 是隔一天一次；也指其余所有的，every other student。",
-  "batch": "repair-P1-007"
+  "text": "other 是“另外的”，有两种用法，隔着数，或剩下的全部：跳一个数一个，是每隔一个（every other day 是隔天）；除了这个，另外的每一个，是其他所有的。",
+  "batch": "rework2-Q2-003"
  },
  "every other day": {
   "text": "-",
@@ -55040,8 +55040,8 @@
   "batch": "cleanup-2026-12-20"
  },
  "every time": {
-  "text": "每次、每当，Every time I call, he's out；口语里也作“总是这样”。",
-  "batch": "repair-P1-007"
+  "text": "字面是“每一次”，重点在没有一次例外：放在句子前头带出一件事，是每当、每次；放在句尾，是每次都、总是这样，比 always 更有画面。",
+  "batch": "rework2-Q2-003"
  },
  "every tom dick and harry": {
   "text": "-",
@@ -56812,8 +56812,8 @@
   "batch": "repair-P1-008"
  },
  "face down": {
-  "text": "脸朝下趴着、牌面朝下放；作动词是迎面对峙、用强硬态度把对方压下去。",
-  "batch": "repair-P1-008"
+  "text": "字面是“脸朝下”：人趴着、牌扣着，就是脸朝下、正面朝下；当动词，是和对手脸对着脸瞪着，直到他把脸低下去认输，就是压倒、慑服。",
+  "batch": "rework2-Q2-003"
  },
  "face facts": {
   "text": "正视现实，不再自欺欺人，face the facts。",
@@ -56840,8 +56840,8 @@
   "batch": "repair-P1-008"
  },
  "face time": {
-  "text": "美国口语：和人面对面相处的时间；职场上为了让老板看到而在办公室露脸的时间。",
-  "batch": "repair-P1-008"
+  "text": "核心是“露脸”：两个人真的露脸见着、坐下来谈，而不是发邮件，是面对面相处的时间；没多少活也要在老板跟前露脸，就是在办公室耗着给人看的时间。",
+  "batch": "rework2-Q2-003"
  },
  "face to face": {
   "text": "面对面地，比 in person 更强调直接对视；face to face with 是直接面对危险、难题。",
@@ -56924,8 +56924,8 @@
   "batch": "2026-12-20-round-02"
  },
  "fact of life": {
-  "text": "不管喜不喜欢都得接受的现实，比 reality 更带无奈；the facts of life 是委婉地给孩子讲性知识。",
-  "batch": "repair-P1-008"
+  "text": "字面是“人生里躲不掉的事”：交税、变老，不喜欢也得认，是不得不接受的现实；孩子长大总要知道的那件躲不掉的事，人是怎么来的，就是性知识（the facts of life）。",
+  "batch": "rework2-Q2-003"
  },
  "fact of the matter": {
   "text": "实际情况是，用来引出不受欢迎的真相，The fact of the matter is…",
@@ -57100,8 +57100,8 @@
   "batch": "repair-P1-008"
  },
  "fair play": {
-  "text": "比赛中守规则、尊重对手的公平竞争精神；英国口语 fair play to him 是“这点得夸他”。",
-  "batch": "repair-P1-008"
+  "text": "核心是“规规矩矩地比赛”：不耍赖、不使阴招，是公平竞争、公平对待；说句公道话，他这事做得漂亮，英国人就说 fair play to him，即值得称赞。",
+  "batch": "rework2-Q2-003"
  },
  "fair share": {
   "text": "字面是“公平分到的那一份”：蛋糕、活儿大家分，是应得或应承担的一份；倒霉事也像按份分，你那份早领够了，是遇到过不少（have had your fair share of）。",
@@ -57308,16 +57308,16 @@
   "batch": "cleanup-2026-12-20"
  },
  "fall guy": {
-  "text": "美国口语：替别人背黑锅的替罪羊，像摔跤表演里注定被摔倒的那个人。",
-  "batch": "repair-P1-008"
+  "text": "字面是“专门负责摔倒的人”：出了事，别人把他推出来摔这一跤，是替罪羊；人家一伸腿他就摔，也说明好骗，是容易上当的人；比 scapegoat 口语。",
+  "batch": "rework2-Q2-003"
  },
  "fall head over heels": {
   "text": "-",
   "batch": "cleanup-2026-12-20"
  },
  "fall in": {
-  "text": "屋顶、地面塌下去；士兵听口令站好队列，与 fall out（解散）相对；掉进水里。",
-  "batch": "repair-P1-008"
+  "text": "核心是“落进去”：屋顶、地面往里落，是塌陷；散着的士兵一个个落进队伍里自己的位置，是列队，反过来 fall out 是解散；人落进水里，是掉进去。",
+  "batch": "rework2-Q2-003"
  },
  "fall in line": {
   "text": "像士兵站回队列：服从命令、遵守大家的规矩，比 obey 更有“随大流”的意味。",
@@ -57332,12 +57332,12 @@
   "batch": "cleanup-2026-12-20"
  },
  "fall in with": {
-  "text": "偶然和某群人混到一起，常是坏伙伴；同意、顺从别人的计划。",
-  "batch": "repair-P1-008"
+  "text": "想成半路“走进同一支队伍”：和路上碰到的人走到一起，是结识、混在一起，多指坏伙伴；别人往哪走你也跟着走，是同意、顺从他的计划。",
+  "batch": "rework2-Q2-003"
  },
  "fall into": {
-  "text": "不知不觉陷入某种状态，fall into debt；可分成几类；偶然入行，fall into teaching。",
-  "batch": "repair-P1-008"
+  "text": "核心是“掉进一个框里”：人不知不觉掉进债务、绝望、坏习惯，是陷入、养成；东西各自掉进自己那一格，是可分为几类；没打算干这行却掉了进来，是偶然开始做。",
+  "batch": "rework2-Q2-003"
  },
  "fall into a trap": {
   "text": "-",
@@ -57388,8 +57388,8 @@
   "batch": "repair-P2-013"
  },
  "fall on": {
-  "text": "责任、费用落在某人身上；节日正好在某天；目光落在某处；猛扑上去袭击。",
-  "batch": "repair-P1-008"
+  "text": "核心是“落到头上”：担子、账单落到谁头上，是责任由他担；节日落到星期几上，是适逢；目光、光线落到东西上是落在；人从高处一下扑落到敌人头上，是袭击。",
+  "batch": "rework2-Q2-003"
  },
  "fall on deaf ears": {
   "text": "话落进了聋耳朵：说了也没人理会。",
@@ -57416,8 +57416,8 @@
   "batch": "cleanup-2026-12-20"
  },
  "fall out": {
-  "text": "头发、牙齿脱落；英国口语里两人吵翻，fall out with sb；士兵解散；名词 fallout 是核尘、后果。",
-  "batch": "repair-P1-008"
+  "text": "核心是“从里面掉出来”：头发、牙从原处掉出来，是脱落；两个人从好交情里掉出来，互不理睬，是英国口语的吵翻；士兵从队列里走出来，是解散。",
+  "batch": "rework2-Q2-003"
  },
  "fall out of favor": {
   "text": "从受宠的位置上掉下来：失宠；某种做法、款式不再流行。",
@@ -57464,8 +57464,8 @@
   "batch": "repair-P1-008"
  },
  "fall under": {
-  "text": "归入某一类、属于某部门管辖；受到某人的影响或控制，fall under his spell。",
-  "batch": "repair-P1-008"
+  "text": "想成一把伞，核心是“罩在下面”：东西罩在某个标题、某个部门下面，是属于、归入；人罩在一股魔力、一个强权下面，动弹不得，是受到影响、控制。",
+  "batch": "rework2-Q2-003"
  },
  "fall victim to": {
   "text": "-",
@@ -57528,8 +57528,8 @@
   "batch": "repair-P2-013"
  },
  "false friend": {
-  "text": "语言学上两种语言形似义异的词，如法语 librairie 是书店，不是英语 library（图书馆）；也指靠不住的朋友。",
-  "batch": "repair-P1-008"
+  "text": "核心是“看着亲近，其实坑人”：当面热络、背后捅刀的人，是不可靠的朋友；外语里长得像、意思却不同的词，也这样坑学生，就是形似义异的词，本是法语的说法。",
+  "batch": "rework2-Q2-003"
  },
  "false modesty": {
   "text": "-",
@@ -57812,8 +57812,8 @@
   "batch": "repair-P1-008"
  },
  "far off": {
-  "text": "时间、距离上很遥远；not far off 是快到了、猜得差不多。",
-  "batch": "repair-P1-008"
+  "text": "核心是“隔得远”：地方、日子和现在隔得远，是遥远的；加上 not，和目标隔得不远，就是猜得差不多、日子快到了（not far off），这一用法很常见。",
+  "batch": "rework2-Q2-003"
  },
  "far out": {
   "text": "六十年代嬉皮士俚语：离奇、前卫、远离常规的；也作感叹“太棒了”。",
@@ -58500,8 +58500,8 @@
   "batch": "cleanup-2026-12-20"
  },
  "feel for": {
-  "text": "设身处地为人难过，I really feel for you，比 pity 更平等；在黑暗中用手摸索寻找。",
-  "batch": "repair-P1-008"
+  "text": "feel 是用手摸，也是用心感受，核心是“伸手去摸”：黑暗里伸手去摸开关、钥匙，是摸索着找；用心去摸别人的难处，跟着他难受，是同情，比 pity 平等。",
+  "batch": "rework2-Q2-003"
  },
  "feel free": {
   "text": "请随意、别客气，feel free to call me。",
@@ -58520,8 +58520,8 @@
   "batch": "repair-P2-003"
  },
  "feel like": {
-  "text": "想要做某事，feel like a drink；感觉自己像……，I feel like an idiot。",
-  "batch": "repair-P1-008"
+  "text": "字面是“感觉像”，心里像有那么回事：觉得自己像个傻瓜，是感觉像；嘴里心里已经像在喝啤酒了，就是馋它，于是成了想要、想做（feel like doing），多是一时的念头。",
+  "batch": "rework2-Q2-003"
  },
  "feel like doing": {
   "text": "-",
@@ -59224,8 +59224,8 @@
   "batch": "cleanup-2026-12-20"
  },
  "fight back": {
-  "text": "被打后还手反击；忍住眼泪、怒气，fight back tears。",
-  "batch": "repair-P1-008"
+  "text": "back 是“往回”，核心是“顶回去”：别人打过来，你把他顶回去，是反击、还击；眼泪、火气往外涌，你硬把它顶回去，是忍住（fight back tears）。",
+  "batch": "rework2-Q2-003"
  },
  "fight fire with fire": {
   "text": "据说来自森林灭火时先烧掉一片隔离带：用对手同样的手段反击对手。",
@@ -59392,8 +59392,8 @@
   "batch": "repair-P2-003"
  },
  "fill in": {
-  "text": "填表（英）；告知近况（fill sb in）；临时代替。",
-  "batch": "2026-12-20-round-12"
+  "text": "核心是“把空着的地方补上”：表格上的空补上是填写；没赶上的消息补上是告诉他最新情况（fill sb in）；同事的位子空着，你补上是临时代替；坑补上是填满。",
+  "batch": "rework2-Q2-003"
  },
  "fill in for": {
   "text": "-",
@@ -59412,8 +59412,8 @@
   "batch": "repair-P2-003"
  },
  "fill out": {
-  "text": "填完整张表格，美国多说 fill out，英国说 fill in；瘦人长胖、变丰满。",
-  "batch": "repair-P1-008"
+  "text": "核心是“从里到外撑满”：一张表从头到尾每格都满了，是填写，美国多用；瘦巴巴的身子撑满了、有肉了，是长胖、变丰满，多是好话。",
+  "batch": "rework2-Q2-003"
  },
  "fill the bill": {
   "text": "-",
@@ -59704,16 +59704,16 @@
   "batch": "repair-P1-008"
  },
  "finish up": {
-  "text": "收尾、用光；英国口语里最后落得某种境地，同 end up。",
-  "batch": "repair-P1-008"
+  "text": "up 是“到底”，核心是“走到最后”：手上的活走到最后，是完成、收尾；盘里的饭走到最后，是吃完、用完；人兜兜转转走到最后停在哪，是最终落得，同 end up。",
+  "batch": "rework2-Q2-003"
  },
  "finish up with": {
   "text": "-",
   "batch": "cleanup-2026-12-20"
  },
  "finish with": {
-  "text": "用完某物；英国口语里和恋人分手；以某事结束，finish with a song。",
-  "batch": "repair-P1-008"
+  "text": "核心是“到此为止”：工具、书用到此为止，是用完、做完；和恋人到此为止，是英国口语的分手；晚会唱到最后一首为止，是以它结束。",
+  "batch": "rework2-Q2-003"
  },
  "finished article": {
   "text": "英国说法：成品；比喻已经成熟完备的人，常说年轻球员还不是 the finished article。",
@@ -60008,8 +60008,8 @@
   "batch": "repair-P1-008"
  },
  "first lady": {
-  "text": "美国总统夫人；也指某领域首屈一指的女性，the first lady of jazz。",
-  "batch": "repair-P1-008"
+  "text": "字面是“头一位女士”：全国排在头一位的，是总统、州长的夫人；某一行里本事排在头一位的，是该领域的第一女性（the first lady of jazz），靠的是自己。",
+  "batch": "rework2-Q2-003"
  },
  "first language": {
   "text": "一个人最先学会、最熟练的语言，同 mother tongue。",
@@ -60348,8 +60348,8 @@
   "batch": "cleanup-2026-12-20"
  },
  "fix up": {
-  "text": "修好、整修；安排会面；给人介绍对象，fix sb up with；为某人提供住处等。",
-  "batch": "repair-P1-008"
+  "text": "核心是“弄妥当”：旧屋、旧车弄妥当，是修理、整修；时间地点弄妥当，是安排见面；缺对象、缺住处的人，替他弄妥当，就是介绍对象、提供（fix sb up with）。",
+  "batch": "rework2-Q2-003"
  },
  "fixate": {
   "text": "fix 的动词：心思一直钉在某件事上、放不下（be fixated on her weight 对体重念念不忘），比 obsess 更像目光、注意力被锁住；目光凝视。",
@@ -60644,8 +60644,8 @@
   "batch": "repair-P2-013"
  },
  "flat out": {
-  "text": "全速、竭尽全力，work flat out；美国口语里直截了当地，flat out refuse。",
-  "batch": "repair-P1-008"
+  "text": "核心是“一点不留”：油门踩到底，力气一点不留，是全力、全速；说话余地一点不留，一口回绝（flat out refuse），是直截了当地、断然，多见美国口语。",
+  "batch": "rework2-Q2-003"
  },
  "flat rate": {
   "text": "不管用多少都收一样钱的统一收费，比 fixed price 更常用于服务费用。",
@@ -61728,8 +61728,8 @@
   "batch": "repair-P2-013"
  },
  "follow on": {
-  "text": "英国说法：紧接着前一件事发生，follow on from 是承接上文、由此而来。",
-  "batch": "repair-P1-009"
+  "text": "字面是“跟在后头来”：一件事刚完，另一件跟在后头来，是随后发生、接续；后面这件是顺着前面那件来的，就是承接、由它引起（follow on from），英国多用。",
+  "batch": "rework2-Q2-003"
  },
  "follow one's heart": {
   "text": "-",
@@ -62288,8 +62288,8 @@
   "batch": "cleanup-2026-12-20"
  },
  "for nothing": {
-  "text": "“换来零”：付出努力却一场空，all that work for nothing；不花钱拿到；没理由地吵架，比 in vain 更口语。",
-  "batch": "repair-P1-009"
+  "text": "for 是“换”，字面是“换的是零”：花了力气，换来零，是白白地；拿东西付出零，是免费地；打人骂人，问他为了什么，答案是零，就是无缘无故地。",
+  "batch": "rework2-Q2-003"
  },
  "for now": {
   "text": "-",
@@ -62304,8 +62304,8 @@
   "batch": "cleanup-2026-12-20"
  },
  "for one": {
-  "text": "I, for one 是“至少我本人”，表明立场；也指先举一个例子。",
-  "batch": "repair-P1-009"
+  "text": "字面是“先算一个”：别人怎么想不管，先算我一个，I, for one 是至少我个人，带着表态的味道；要举例子，先算上他一个，是举一个例子来说（for one thing 的缩略）。",
+  "batch": "rework2-Q2-003"
  },
  "for one thing": {
   "text": "-",
@@ -62836,12 +62836,12 @@
   "batch": "repair-B-003"
  },
  "forget about": {
-  "text": "把某事抛在脑后；forget about it 也是“别指望了”。",
-  "batch": "repair-P1-009"
+  "text": "核心是“从脑子里拿掉”：烦心事、旧情人从脑子里拿掉，是忘掉、不再想；你盼的那件事也请从脑子里拿掉，根本没戏，就是别指望、打消念头。",
+  "batch": "rework2-Q2-003"
  },
  "forget it": {
-  "text": "“没关系，别放心上”回应道歉；“想都别想”拒绝请求；“算了不说了”带不耐烦。",
-  "batch": "repair-P1-009"
+  "text": "字面是“把这事忘了吧”：别人道歉道谢，叫他忘了，是没关系；别人开口要东西，叫他趁早忘了，是想都别想；说了半天说不通，自己不提了，是算了；全看语气。",
+  "batch": "rework2-Q2-003"
  },
  "forget one's manners": {
   "text": "-",
@@ -63832,8 +63832,8 @@
   "batch": "cleanup-2026-12-20"
  },
  "fresh out of": {
-  "text": "刚从学校毕业出来，fresh out of college；美国口语里某物刚好用完，We're fresh out of milk。",
-  "batch": "repair-P1-009"
+  "text": "核心是“刚从里面出来”：人刚从学校、监狱出来，是刚毕业、刚离开，带点没经验；牛奶刚从店里全出去了，一点不剩，是美国口语的刚用完、没有了。",
+  "batch": "rework2-Q2-003"
  },
  "fresh start": {
   "text": "一切从头再来、抛开过去的新开始，比 new beginning 更口语。",
@@ -64284,8 +64284,8 @@
   "batch": "repair-P1-030"
  },
  "front office": {
-  "text": "美国职业球队、公司的管理层；金融机构里直接面对客户的业务部门，与 back office 相对。",
-  "batch": "repair-P1-009"
+  "text": "字面是“站在最前头的办公室”：在银行里，是直接见客户、挣钱的前台业务部门；在球队、公司里，是代表整个机构出面拿主意的管理层。",
+  "batch": "rework2-Q2-003"
  },
  "front page": {
   "text": "报纸第一版，登最重要的新闻，front-page news 是头条大新闻。",
@@ -64468,8 +64468,8 @@
   "batch": "2026-12-20-round-03"
  },
  "fuck around": {
-  "text": "粗口：瞎混、不干正事；耍弄别人；到处乱搞男女关系，比 mess around 粗俗得多。",
-  "batch": "repair-P1-009"
+  "text": "粗话，核心是“不当正经事”：时间不当正经事用，是瞎混、胡闹；把人不当正经事看，随口骗着玩，是耍弄、糊弄；感情不当正经事，是乱搞男女关系；温和的说法是 mess around。",
+  "batch": "rework2-Q2-003"
  },
  "fuck it": {
   "text": "粗口：去他的、管他呢，表示放弃顾虑。",
@@ -64596,8 +64596,8 @@
   "batch": "repair-P1-009"
  },
  "full house": {
-  "text": "剧院、球场座位全满；扑克里三张同点加一对的“葫芦”。",
-  "batch": "repair-P1-009"
+  "text": "字面是一座房子“全住满了”：剧院、球场一个空位都没有，是满座；扑克五张牌张张派上用场，三张一伙、两张一伙，没有闲牌，也像住满了，是葫芦。",
+  "batch": "rework2-Q2-003"
  },
  "full of beans": {
   "text": "-",
@@ -66536,16 +66536,16 @@
   "batch": "cleanup-2026-12-20"
  },
  "get across": {
-  "text": "把意思讲清楚让别人明白，get your point across，比 explain 更强调“传达成功”；也指穿过去。",
-  "batch": "repair-P1-009"
+  "text": "核心是“送到对面去”：人把自己送到河、马路对面去，是越过、穿过；把自己脑子里的意思送到对方脑子里去，他真懂了，就是讲清楚、使人理解。",
+  "batch": "rework2-Q2-003"
  },
  "get ahead": {
-  "text": "在事业上超过别人、出人头地；get ahead of 是领先、抢先。",
-  "batch": "repair-P1-009"
+  "text": "核心是“走到别人前头”：职场上别人还在原地，你升了职、有了名，是出人头地；赛跑、竞争里走到别人前头，是领先（get ahead of）。",
+  "batch": "rework2-Q2-003"
  },
  "get along": {
-  "text": "和人相处融洽，get along with；事情进展，How are you getting along?",
-  "batch": "repair-P1-009"
+  "text": "along 是“沿着路”：两个人能一起往前走、不拌嘴，是相处融洽（get along with），英国多说 get on；日子、活计沿着路往前走，是进展、设法应付。",
+  "batch": "rework2-Q2-003"
  },
  "get along famously": {
   "text": "口语：好得出名：两人相处得极其融洽，一见如故。",
@@ -66560,20 +66560,20 @@
   "batch": "cleanup-2026-12-20"
  },
  "get around": {
-  "text": "绕过规定、障碍；四处走动旅行；消息传开，比 avoid 更强调想办法绕开。",
-  "batch": "repair-P1-009"
+  "text": "想成不走中间，绕着走：路障、规定挡在中间，绕着走就是绕过、规避；一处处绕着走，是四处走动、旅行；消息绕着人群走一圈，人人都知道，是传开。",
+  "batch": "rework2-Q2-003"
  },
  "get around to": {
   "text": "拖了很久终于抽出时间去做，I finally got around to fixing it。",
   "batch": "repair-P1-009"
  },
  "get at": {
-  "text": "够得着；查明真相，get at the truth；话里暗示，What are you getting at?；英国口语里不停数落人。",
-  "batch": "repair-P1-009"
+  "text": "at 指目标，核心是“伸手去碰到”：碰到高处的罐子是够到；碰到藏着的真相是查明；话里绕来绕去想碰到的那一点，是意指；老拿话碰人的痛处，是一再数落。",
+  "batch": "rework2-Q2-003"
  },
  "get away": {
-  "text": "离开、脱身；逃跑；外出度假，getaway 是短假或逃跑；英国口语 Get away! 是“不会吧”。",
-  "batch": "repair-P1-009"
+  "text": "核心是“从这里走脱”：从会议、办公室走脱，是离开、脱身；从警察手里走脱，是逃跑；从日常里走脱几天，是外出度假；英国口语叫人“走开、少来”，是不会吧。",
+  "batch": "rework2-Q2-003"
  },
  "get away from": {
   "text": "-",
@@ -66584,8 +66584,8 @@
   "batch": "cleanup-2026-12-20"
  },
  "get away with": {
-  "text": "做了坏事却没受惩罚；勉强应付过去；偷了东西逃走。",
-  "batch": "repair-P1-009"
+  "text": "字面是“带着它溜掉”：带着赃物溜掉，是偷走；带着做过的坏事溜掉，没人追究，是不受惩罚；带着马虎的活儿、便宜的衣服也混过去了，是勉强应付过去。",
+  "batch": "rework2-Q2-003"
  },
  "get away with it": {
   "text": "-",
@@ -66596,8 +66596,8 @@
   "batch": "repair-P1-009"
  },
  "get back": {
-  "text": "回来；拿回、重新得到；get back to sb 是稍后再回复你。",
-  "batch": "repair-P1-009"
+  "text": "核心是“回到原处”：人回到原处是回来、返回；东西、钱回到自己手里是取回；别人问的事，过后把话送回到他那里，是稍后回复（get back to sb）。",
+  "batch": "rework2-Q2-003"
  },
  "get back at": {
   "text": "向伤害过自己的人报复，比 revenge 更口语。",
@@ -66616,8 +66616,8 @@
   "batch": "repair-P1-031"
  },
  "get back to": {
-  "text": "稍后再回复某人，I'll get back to you；回到原来的工作或话题。",
-  "batch": "repair-P1-009"
+  "text": "核心是“转回来找它”：现在答不上，过后转回来找你，是稍后回复，办公电话里常说；中间被打断，转回来找刚才的活、刚才的话头，是回到工作、话题。",
+  "batch": "rework2-Q2-003"
  },
  "get back together": {
   "text": "-",
@@ -66644,8 +66644,8 @@
   "batch": "repair-P2-004"
  },
  "get by": {
-  "text": "勉强过得去、刚够维持生活，get by on a small income；从旁边挤过去。",
-  "batch": "repair-P1-009"
+  "text": "by 是“从旁边”，核心是“勉强挤过去”：走廊窄，侧着身挤过去，是从旁边通过；钱不多、外语不灵，日子也能挤过去，是勉强维持、过得去。",
+  "batch": "rework2-Q2-003"
  },
  "get carried away": {
   "text": "-",
@@ -66664,8 +66664,8 @@
   "batch": "cleanup-2026-12-20"
  },
  "get down": {
-  "text": "下来、趴下；让人情绪低落，get sb down；把话记下来；把东西咽下去。",
-  "batch": "repair-P1-009"
+  "text": "核心是“往下去”：人从梯子往下去、趴到地上，是下来、趴下；心情被压得往下去，是使沮丧；把话落到纸上是记下；把饭、药送下喉咙是咽下。",
+  "batch": "rework2-Q2-003"
  },
  "get down and dirty": {
   "text": "-",
@@ -66696,8 +66696,8 @@
   "batch": "repair-P1-031"
  },
  "get going": {
-  "text": "出发、动身；事情开始运转；一旦说起来就停不下来。",
-  "batch": "repair-P1-009"
+  "text": "字面是“动起来”：人动起来是出发、动身，催人时常用；机器、会议动起来是开始、启动；话匣子、火气动起来就停不住，是滔滔不绝、激动。",
+  "batch": "rework2-Q2-003"
  },
  "get high": {
   "text": "口语：吸毒后飘飘然、嗨起来；也可夸张地指因某事兴奋，get high on life。",
@@ -66708,8 +66708,8 @@
   "batch": "cleanup-2026-12-20"
  },
  "get hold of": {
-  "text": "弄到某物；联系上某人，I couldn't get hold of him；用手抓住。",
-  "batch": "repair-P1-009"
+  "text": "本义是“一把抓在手里”：抓住绳子、胳膊，是抓住；难买的票、资料抓到手，是弄到；老不接电话的人终于被你抓住说上话，是联系上。",
+  "batch": "rework2-Q2-003"
  },
  "get hold of oneself": {
   "text": "-",
@@ -66732,8 +66732,8 @@
   "batch": "repair-P1-031"
  },
  "get in": {
-  "text": "进去、上车；到达、到家；当选、被录取；插上话，抽空做某事。",
-  "batch": "repair-P1-009"
+  "text": "核心是“挤进里面”：人进门、进车里，是进去、上车；火车进站、人进家门，是到达、到家；挤进议会、学校，是当选、录取；一句话、一件事挤进空当里，是插话、抽空做。",
+  "batch": "rework2-Q2-003"
  },
  "get in a jam": {
   "text": "-",
@@ -66784,8 +66784,8 @@
   "batch": "repair-P1-031"
  },
  "get into": {
-  "text": "上车；陷入；迷上；深谈；考上。",
-  "batch": "2026-12-20-round-12"
+  "text": "核心是“一脚踏进去”：踏进车里是上车，踏进麻烦、债务是陷入；越踏越深，出不来了，是迷上、感兴趣；往一个话题深处走是深入谈论；踏进大学是考上。",
+  "batch": "rework2-Q2-003"
  },
  "get into a fix": {
   "text": "-",
@@ -66880,8 +66880,8 @@
   "batch": "cleanup-2026-12-20"
  },
  "get lost": {
-  "text": "迷路；口语里 Get lost! 是粗鲁的“滚开、别烦我”。",
-  "batch": "repair-P1-009"
+  "text": "字面是“走丢、找不着了”：自己找不着了路，是迷路；冲人吼 Get lost! 是叫他去走丢、让我再也找不着了他，就是滚开，比 go away 粗鲁得多。",
+  "batch": "rework2-Q2-003"
  },
  "get mad": {
   "text": "-",
@@ -66908,8 +66908,8 @@
   "batch": "cleanup-2026-12-20"
  },
  "get off": {
-  "text": "下车、下飞机；出发；从轻发落、逃过惩罚；下班；把东西脱下来。",
-  "batch": "repair-P1-009"
+  "text": "off 是“离开接触”，核心是“脱开”：脚脱开车是下车；人脱开家门是动身；脱开罪名、重罚，是从轻发落；脱开工作是下班；衣服、手脱开是脱下、移开。",
+  "batch": "rework2-Q2-003"
  },
  "get off easy": {
   "text": "-",
@@ -66980,8 +66980,8 @@
   "batch": "repair-P1-031"
  },
  "get on": {
-  "text": "上车；处得好；进展；继续；上年纪。",
-  "batch": "2026-12-20-round-12"
+  "text": "核心是“上去接着往前走”：上车船是第一步；两人一路走得顺，是相处融洽；事情往前走是进展，问人近况也用它；手上的活接着往前是继续做；年纪往前走，是上年纪。",
+  "batch": "rework2-Q2-003"
  },
  "get on board": {
   "text": "-",
@@ -67040,8 +67040,8 @@
   "batch": "cleanup-2026-12-20"
  },
  "get on with": {
-  "text": "继续做手头的事，get on with your work；英国说法里和人相处融洽。",
-  "batch": "repair-P1-009"
+  "text": "字面是“跟它一起往前走”：跟手头的活往前走，别停别磨蹭，是继续做、赶紧做；跟一个人往前走，不闹别扭，是相处融洽，美国多说 get along with。",
+  "batch": "rework2-Q2-003"
  },
  "get one over on": {
   "text": "英式口语：比别人多占一步：胜过对方、占上风，常靠小聪明。",
@@ -67184,16 +67184,16 @@
   "batch": "repair-P1-009"
  },
  "get out": {
-  "text": "出去、逃出来；秘密、消息漏出去传开；口语 Get out! 是“不会吧、别逗了”，表示惊讶不信。",
-  "batch": "repair-P1-010"
+  "text": "核心是“跑到外面去”：人跑到外面去，是出去、逃出；消息跑到外面去，是泄露、传开；听到离谱的话，笑着把人“轰出去”，Get out! 就是不会吧、别逗了。",
+  "batch": "rework2-Q2-003"
  },
  "get out from under": {
   "text": "从压在身上的重物下钻出来：摆脱债务、困境。",
   "batch": "repair-P1-031"
  },
  "get out of": {
-  "text": "从某处出来；找借口推掉不想做的事，get out of doing the dishes；从某事中得到收获，get a lot out of it。",
-  "batch": "repair-P1-010"
+  "text": "核心是“从里面脱身”：从车里、屋里脱身，是离开、出来；从洗碗、开会这种差事里脱身，是逃避、推掉；反过来从里面拿出好处来，是从中得到（get sth out of）。",
+  "batch": "rework2-Q2-003"
  },
  "get out of bed on the wrong side": {
   "text": "从床的错误一侧下床，据说旧时迷信从左侧下床不吉利：一早起来就心情不好。",
@@ -67248,8 +67248,8 @@
   "batch": "repair-P1-031"
  },
  "get over": {
-  "text": "越过障碍那样：从病痛、失恋、打击中恢复过来，比 recover 更口语；也指把意思讲明白。",
-  "batch": "repair-P1-010"
+  "text": "像面前有座山，核心是“翻过去”：病、失恋、打击翻过去了，是恢复、忘怀；困难、害羞翻过去是克服；把意思扔过墙送到对方那边，是使人明白（get sth over）。",
+  "batch": "rework2-Q2-003"
  },
  "get over oneself": {
   "text": "-",
@@ -67360,8 +67360,8 @@
   "batch": "repair-P2-004"
  },
  "get the better of": {
-  "text": "在较量中占上风、打败对手；好奇心、怒气控制住了人，Curiosity got the better of me。",
-  "batch": "repair-P1-010"
+  "text": "the better 是“占优的那一方”，核心是“赢过”：两人较量，你赢过他，是占上风、打败；好奇心、火气赢过了理智，人管不住自己，是被情感控制住。",
+  "batch": "rework2-Q2-003"
  },
  "get the boot": {
   "text": "被一脚踢出去：被解雇、被赶走，口语。",
@@ -67488,8 +67488,8 @@
   "batch": "cleanup-2026-12-20"
  },
  "get through": {
-  "text": "熬过困难时期；电话打通；把工作做完、东西用完；通过考试；get through to sb 是让人听懂。",
-  "batch": "repair-P1-010"
+  "text": "核心是“从这头穿到那头”：穿过难熬的日子是熬过；声音穿过线路是电话接通；活、纸巾一路穿到底是做完、用完；穿过考试、审议是通过；话穿进脑子是使他明白。",
+  "batch": "rework2-Q2-003"
  },
  "get through to": {
   "text": "电话打通了；终于让对方听懂、明白；比赛晋级到下一轮。",
@@ -67504,8 +67504,8 @@
   "batch": "cleanup-2026-12-20"
  },
  "get to": {
-  "text": "到达某处；让人烦恼，Don't let it get to you；得以有机会做，I got to meet her；开始做某事。",
-  "batch": "repair-P1-010"
+  "text": "核心是“到了那里”：人到了地方是到达；一句话、一件事到了心里，戳得难受，是使人烦恼；轮到你、到了能做的份上，是有机会做；到了动起来的一步，是开始。",
+  "batch": "rework2-Q2-003"
  },
  "get to first base": {
   "text": "美国棒球：打者安全上一垒：取得初步进展；俚语里也指恋爱中第一步的亲吻。",
@@ -67536,8 +67536,8 @@
   "batch": "rework2-Q2-009"
  },
  "get together": {
-  "text": "聚会、碰面，get-together 是小聚；开始谈恋爱；把钱、东西凑齐。",
-  "batch": "repair-P1-010"
+  "text": "核心是“凑到一处”：几个朋友凑到一处，吃饭聊天，是聚会、碰面，比 meet 随意；两个人凑到一处成了一对，是开始谈恋爱；把钱、人手凑到一处，是筹集。",
+  "batch": "rework2-Q2-003"
  },
  "get tongues wagging": {
   "text": "-",
@@ -67560,8 +67560,8 @@
   "batch": "cleanup-2026-12-20"
  },
  "get up": {
-  "text": "起床；站起来；鼓起勇气、加快速度；打扮成某个样子，be got up as a clown。",
-  "batch": "repair-P1-010"
+  "text": "核心是“立起来”：从床上立起来是起床，从椅子、地上立起来是站起来；胆子、速度也得让它立起来，是鼓起勇气、加速；从头到脚拾掇起来，是打扮（be got up as）。",
+  "batch": "rework2-Q2-003"
  },
  "get up on the wrong side of the bed": {
   "text": "从床的“错误一边”下来：一起床就脾气不好，整天看什么都不顺眼。",
@@ -67580,8 +67580,8 @@
   "batch": "cleanup-2026-12-20"
  },
  "get up to": {
-  "text": "英国口语：背着人搞什么鬼，What have you been getting up to?；进行到某一点。",
-  "batch": "repair-P1-010"
+  "text": "up to 是“一直到”，核心是“一路凑到那儿”：读书、数数凑到第几页、第几个，是进行到；人不声不响凑到什么事上去了，多半没好事，是英国口语的搞鬼、干坏事。",
+  "batch": "rework2-Q2-003"
  },
  "get used to": {
   "text": "逐渐习惯（接 doing）；used to do 是过去常常。",
@@ -68044,8 +68044,8 @@
   "batch": "repair-P1-010"
  },
  "give away": {
-  "text": "赠送；泄露暴露；白丢机会；交出新娘。",
-  "batch": "2026-12-20-round-12"
+  "text": "核心是“白白送出去”：东西白白送出去是赠送；不小心把秘密送出去是泄露，表情、口音也会出卖人；到手的机会送出去是白丢；婚礼上父亲把新娘送出去，是交给新郎。",
+  "batch": "rework2-Q2-003"
  },
  "give away the store": {
   "text": "美国口语：把整个店都送人了：谈判中让步太多，吃了大亏。",
@@ -68080,8 +68080,8 @@
   "batch": "cleanup-2026-12-20"
  },
  "give credit": {
-  "text": "承认别人的功劳，give her credit for trying；商店允许赊账、银行提供贷款。",
-  "batch": "repair-P1-010"
+  "text": "credit 的根是“相信”：相信事情是他做成的，把功劳记在他名下，是归功、肯定（give sb credit for）；相信你以后会还钱，先让你拿走，是准许赊账、贷款。",
+  "batch": "rework2-Q2-003"
  },
  "give credit for": {
   "text": "-",
@@ -68112,8 +68112,8 @@
   "batch": "repair-P1-010"
  },
  "give in": {
-  "text": "顶不住压力而屈服，give in to temptation，比 surrender 更日常；英国也指上交作业。",
-  "batch": "repair-P1-010"
+  "text": "字面是“交进去”：作业、表格交进老师手里，是英国的上交；吵了半天、顶了半天，最后把自己的坚持也交了进去，是屈服、让步（give in to）。",
+  "batch": "rework2-Q2-003"
  },
  "give it a break": {
   "text": "口语：别再唠叨了、适可而止吧，让话题歇一歇。",
@@ -68168,16 +68168,16 @@
   "batch": "repair-P1-031"
  },
  "give notice": {
-  "text": "提前通知要辞职、解雇或退租，give two weeks' notice；正式场合预先通知。",
-  "batch": "repair-P1-010"
+  "text": "notice 是正式的告知，核心是“提前打招呼”：要走、要赶人，按合同提前打招呼，是递辞呈、通知解雇或退租；别的事正式地提前打招呼，是预先通知。",
+  "batch": "rework2-Q2-003"
  },
  "give odds": {
   "text": "打赌时开出赔率：表示自己很有把握某事会发生。",
   "batch": "repair-P2-004"
  },
  "give off": {
-  "text": "向四周散发出气味、热量、光；给人某种感觉，give off a weird vibe。",
-  "batch": "repair-P1-010"
+  "text": "核心是“从身上往外散”：花、火炉、灯泡从身上往外散的，是气味、热、光；人从身上往外散的是一股气场，让人觉得好亲近或不舒服，是给人某种感觉。",
+  "batch": "rework2-Q2-003"
  },
  "give one's eye teeth": {
   "text": "愿意献出犬齿（eye teeth）：为得到某物不惜付出很大代价。",
@@ -68212,8 +68212,8 @@
   "batch": "repair-P1-010"
  },
  "give out": {
-  "text": "把东西分发出去；机器、身体撑不住停止运转；供应耗尽；发出光、热；公布消息。",
-  "batch": "repair-P1-010"
+  "text": "out 是“往外”，也是“光了”，一路给到没有：把传单往外给，是分发；力气、供应给到没有，是用尽，机器、心脏撑到最后不动了，是失灵；往外放光热是发出，放消息是公布。",
+  "batch": "rework2-Q2-003"
  },
  "give pause to": {
   "text": "-",
@@ -68428,8 +68428,8 @@
   "batch": "repair-P1-010"
  },
  "give up": {
-  "text": "放弃、认输；戒掉坏习惯；把位置、东西让出来；give up on 是对某人不再抱希望；向警方自首。",
-  "batch": "repair-P1-010"
+  "text": "攥着的东西松手交出去：不再争了是放弃、认输；烟、酒松手是戒掉；座位、孩子松手是让出、交出；对一个人松了手是不抱希望（give up on）；把自己交给警察是自首。",
+  "batch": "rework2-Q2-003"
  },
  "give up for lost": {
   "text": "-",
@@ -69044,8 +69044,8 @@
   "batch": "repair-P2-004"
  },
  "go about": {
-  "text": "着手处理一件事，How do I go about it?；照常忙自己的事，go about one's business。",
-  "batch": "repair-P1-010"
+  "text": "about 是“在周围”，核心是“围着转”：围着一件难事转，找地方下手，是着手做；每天围着自己那点事转，是忙于日常事务；围着街上、村里转，是四处走动。",
+  "batch": "rework2-Q2-003"
  },
  "go abroad": {
   "text": "-",
@@ -69056,8 +69056,8 @@
   "batch": "repair-P1-010"
  },
  "go against": {
-  "text": "违背规则、意愿；结果对某人不利，The verdict went against him。",
-  "batch": "repair-P1-010"
+  "text": "核心是“逆着走”：人逆着规矩、父母的意思走，是违反、违背；判决、比分、风向逆着你走，是对你不利，这时主语是事情，不是人。",
+  "batch": "rework2-Q2-003"
  },
  "go against the grain": {
   "text": "-",
@@ -69068,8 +69068,8 @@
   "batch": "cleanup-2026-12-20"
  },
  "go ahead": {
-  "text": "开始做、继续进行；活动如期举行；“请便、说吧”，允许对方；先走一步。",
-  "batch": "repair-P1-010"
+  "text": "字面是“往前走”：计划往前走是开始做（go ahead with）；没被雨、罢工拦住，照样往前走，是如期进行；抬手让人往前走，是请便、说吧；自己先往前走，是先走一步。",
+  "batch": "rework2-Q2-003"
  },
  "go all out": {
   "text": "使出全力、毫无保留地去做，比 try hard 更强调尽全力。",
@@ -69084,8 +69084,8 @@
   "batch": "repair-P2-004"
  },
  "go along": {
-  "text": "事情一边进行一边……，learn as you go along；go along with 是赞同、配合。",
-  "batch": "repair-P1-010"
+  "text": "核心是“顺着一起走”：别人出主意，你顺着一起走，是赞同、配合，心里未必真服（go along with）；人顺着事情一步步走，边做边学，是进行、发展。",
+  "batch": "rework2-Q2-003"
  },
  "go along for the ride": {
   "text": "口语：没什么目的，就是跟着一起去凑个热闹。",
@@ -69100,8 +69100,8 @@
   "batch": "cleanup-2026-12-20"
  },
  "go around": {
-  "text": "话、病在人群中流传；东西够每人一份，enough to go around；老是做某事。",
-  "batch": "repair-P1-010"
+  "text": "核心是“转一圈”：谣言、感冒在人群里转一圈是流传、流行；一盘菜转一圈人人都有是够分；轮子转一圈是转动、绕行；整天转着做讨厌事是老是；转到谁家是拜访。",
+  "batch": "rework2-Q2-003"
  },
  "go astray": {
   "text": "-",
@@ -69124,8 +69124,8 @@
   "batch": "cleanup-2026-12-20"
  },
  "go back": {
-  "text": "回去；历史追溯到，go back to the 1800s；go back a long way 是两人相识多年。",
-  "batch": "repair-P1-010"
+  "text": "想成沿原路往回走：人往回走是回去；顺着时间往回走，走到事情开头的那年，是追溯到；两个人往回走很远还能碰见对方，是相识已久（go back a long way）。",
+  "batch": "rework2-Q2-004"
  },
  "go back on": {
   "text": "向后退回去：违背诺言、反悔，go back on one's word，比 break 更有“出尔反尔”感。",
@@ -69180,8 +69180,8 @@
   "batch": "cleanup-2026-12-20"
  },
  "go by": {
-  "text": "时间流逝；以某物为依据，go by the rules；以某个名字为人所知；从旁边经过。",
-  "batch": "repair-P1-010"
+  "text": "by 是“旁边”：人、车从身边过去是经过，日子从身边过去是流逝；贴着规定、手表走，不偏开，是以它为准；人贴着一个名字过日子，是被叫作（go by the name of）。",
+  "batch": "rework2-Q2-004"
  },
  "go by the board": {
   "text": "从船舷掉进海里：计划、原则被抛弃、落空。",
@@ -69212,8 +69212,8 @@
   "batch": "repair-P1-031"
  },
  "go down": {
-  "text": "下降；沉没；反响（go down well）；死机；载入史册（go down as）。",
-  "batch": "2026-12-20-round-12"
+  "text": "核心是“往下走”：价格往下走是下跌，船和飞机往下走是沉没、坠落；话和菜咽得下，是反响好（go down well）；系统趴下是瘫痪；名字落到史册上，是被载入。",
+  "batch": "rework2-Q2-004"
  },
  "go down a storm": {
   "text": "-",
@@ -69236,8 +69236,8 @@
   "batch": "repair-P2-013"
  },
  "go down on": {
-  "text": "粗俗：口交；go down on one's knees 是跪下，如求婚时单膝跪地。",
-  "batch": "repair-P1-010"
+  "text": "字面是“身子低下去”：膝盖落地是跪下，如求婚、祈祷（go down on one's knees）；只说 go down on 某人，是低到对方身前，粗俗地指口交，用错很尴尬。",
+  "batch": "rework2-Q2-004"
  },
  "go down the drain": {
   "text": "-",
@@ -69264,8 +69264,8 @@
   "batch": "cleanup-2026-12-20"
  },
  "go easy": {
-  "text": "别对人太严厉，go easy on him；少吃、少用某物，go easy on the salt。",
-  "batch": "repair-P1-010"
+  "text": "easy 是“轻松、不使劲”，核心是“下手轻一点”：对犯错的新手下手轻一点，是手下留情（go easy on sb）；对盐、酒、奶油下手轻一点，是少用、省着用。",
+  "batch": "rework2-Q2-004"
  },
  "go easy on": {
   "text": "下手轻一点：对人宽容些；也指东西少用点、省着点。",
@@ -69288,8 +69288,8 @@
   "batch": "cleanup-2026-12-20"
  },
  "go for": {
-  "text": "选择某个，I'll go for the fish；努力争取；喜欢某种类型；扑上去攻击；the same goes for 是同样适用于。",
-  "batch": "repair-P1-010"
+  "text": "核心是“冲着它去”：菜单上冲着一道菜去是选择，冲着冠军去是争取；老是冲着某类人去是喜欢；狗冲着喉咙去是攻击；这话也冲着你去，是同样适用（the same goes for）。",
+  "batch": "rework2-Q2-004"
  },
  "go for a song": {
   "text": "口语：便宜得只值一首歌：以极低价格卖掉。",
@@ -69376,20 +69376,20 @@
   "batch": "cleanup-2026-12-20"
  },
  "go in": {
-  "text": "走进去；太阳、月亮被云遮住了。",
-  "batch": "repair-P1-010"
+  "text": "字面是“进到里头”：人进到屋里头，是进去；太阳、月亮像回了屋，进到云里头，光一下子没了，是被云遮住，come out 则是又露出来。",
+  "batch": "rework2-Q2-004"
  },
  "go in for": {
-  "text": "喜欢、热衷于某事，I don't go in for sports；参加比赛、考试；从事某职业。",
-  "batch": "repair-P1-010"
+  "text": "为了某样东西“掺和进去”：报上名、掺和进比赛和考试，是参加；一门手艺掺和进去当饭碗，是从事；平时爱往里掺和，是喜欢、爱好，常用否定，说自己不好这个。",
+  "batch": "rework2-Q2-004"
  },
  "go in one ear and out the other": {
   "text": "-",
   "batch": "cleanup-2026-12-20"
  },
  "go into": {
-  "text": "进入行业；详谈；投入；陷入状态。",
-  "batch": "2026-12-20-round-12"
+  "text": "核心是“往里面走”：走进屋是进入，走进一个行当是从事；往细节里面走是详细讨论、深入调查；时间、钱往里面走是投入；人走进休克、走进恐慌，是陷入某种状态。",
+  "batch": "rework2-Q2-004"
  },
  "go into a tailspin": {
   "text": "-",
@@ -69464,8 +69464,8 @@
   "batch": "cleanup-2026-12-20"
  },
  "go mad": {
-  "text": "发疯；英国口语里气疯了、大发雷霆；也指兴奋得发狂，The crowd went mad。",
-  "batch": "repair-P1-010"
+  "text": "字面是“疯了”，程度全看场合：真的失去理智，是发疯；爸妈看见成绩单“疯了”，是英国口语的大发雷霆；进球后全场“疯了”，是欣喜若狂；美国说生气多用 get mad。",
+  "batch": "rework2-Q2-004"
  },
  "go missing": {
   "text": "英国常用：人、东西不见了、失踪，比 disappear 更日常。",
@@ -69492,8 +69492,8 @@
   "batch": "repair-P2-013"
  },
  "go off": {
-  "text": "爆炸；警报响；离开；关掉；变质（英）。",
-  "batch": "2026-12-20-round-12"
+  "text": "想成“一下离开原来的样子”：安静的炸弹、枪、闹钟忽然动了，是爆炸、走火、响起；人离开原地是离开；灯离开亮着的样子是关掉；牛奶离开新鲜是变质。",
+  "batch": "rework2-Q2-004"
  },
  "go off at a tangent": {
   "text": "-",
@@ -69552,8 +69552,8 @@
   "batch": "cleanup-2026-12-20"
  },
  "go on": {
-  "text": "“继续往前走”：继续做；正在发生，What's going on?；唠叨个没完；灯亮起来；Go on! 是鼓励“来吧”。",
-  "batch": "cleanup2-2026-12-22"
+  "text": "on 是“接着、不断”，核心是“一直往下走”：做着的事往下走是继续；眼前的事正往下走，是发生；嘴里往下走个没完是唠叨；灯接上电是打开；催人往下走是来吧、快点。",
+  "batch": "rework2-Q2-004"
  },
  "go on a bender": {
   "text": "-",
@@ -69628,8 +69628,8 @@
   "batch": "cleanup-2026-12-20"
  },
  "go out": {
-  "text": "外出；熄灭；交往（go out with）；退潮；过时。",
-  "batch": "2026-12-20-round-12"
+  "text": "像人离开屋里：晚上离开屋里去玩是外出，两个人老一起外出是谈恋爱（go out with）；火、灯光离开屋里是熄灭；潮水离开岸边是退去；款式离开大家的视线是过时。",
+  "batch": "rework2-Q2-004"
  },
  "go out for": {
   "text": "出门去吃饭、散步；美式也指报名参加球队等的选拔。",
@@ -69672,8 +69672,8 @@
   "batch": "cleanup-2026-12-20"
  },
  "go over": {
-  "text": "仔细检查、过一遍；复习；表演、讲话反响如何，go over well。",
-  "batch": "repair-P1-010"
+  "text": "over 是“从上面过”，核心是“从上面过一遍”：眼睛从账目上过一遍，是仔细检查；考前从笔记上过一遍，是复习；人从这边过到那边，是走过去；话送到听众那边，是反响如何。",
+  "batch": "rework2-Q2-004"
  },
  "go over big": {
   "text": "-",
@@ -69812,8 +69812,8 @@
   "batch": "repair-P1-010"
  },
  "go through": {
-  "text": "经历；翻查；用完；获通过；穿过。",
-  "batch": "2026-12-20-round-12"
+  "text": "through 是“穿过”，核心是“从头走到尾”：把苦日子从头走到尾是经历；把抽屉、账本从头翻到尾是检查、翻找；一箱啤酒喝到尾是用完；法案走完所有关是通过；走隧道是穿过。",
+  "batch": "rework2-Q2-004"
  },
  "go through hell": {
   "text": "像下了一趟地狱：经受极大的痛苦和煎熬。",
@@ -69868,8 +69868,8 @@
   "batch": "repair-P1-031"
  },
  "go to hell": {
-  "text": "粗口：滚、见鬼去；也指事情彻底搞砸、一团糟。",
-  "batch": "repair-P1-010"
+  "text": "字面是“下地狱去”：冲人喊，是叫他下地狱去，即见鬼去、滚蛋，骂得很重；事情、国家自己一路往地狱去，就是彻底完蛋、一团糟，也说 go to hell in a handbasket。",
+  "batch": "rework2-Q2-004"
  },
  "go to it": {
   "text": "-",
@@ -69916,8 +69916,8 @@
   "batch": "repair-P1-031"
  },
  "go to sleep": {
-  "text": "入睡，比 fall asleep 更强调主动去睡；手脚压久了发麻。",
-  "batch": "repair-P1-010"
+  "text": "字面是“睡着”：人睡着是入睡，可以是自己打算去睡，fall asleep 则是不知不觉睡过去；手脚被压久了，也像它自己睡着了，没知觉、叫不动，醒过来还一阵针扎，就是发麻。",
+  "batch": "rework2-Q2-004"
  },
  "go to the dogs": {
   "text": "沦落到给狗吃的地步：衰败、堕落，每况愈下。",
@@ -69952,8 +69952,8 @@
   "batch": "repair-P1-031"
  },
  "go to the wall": {
-  "text": "英国口语：企业被逼到墙角倒闭；也指为某人某事拼尽全力。",
-  "batch": "repair-P1-010"
+  "text": "据说来自打仗时背靠墙、没处再退：企业被逼到墙根，撑不下去，是倒闭、破产；自己情愿被逼到墙根也要替人拼到底，是为他全力以赴（go to the wall for）。",
+  "batch": "rework2-Q2-004"
  },
  "go to town": {
   "text": "乡下人进城大采购：放开手脚大干一场、尽情挥霍。",
@@ -69976,8 +69976,8 @@
   "batch": "cleanup-2026-12-20"
  },
  "go together": {
-  "text": "颜色、东西搭配协调；两件事总相伴出现；旧式说法里两人谈恋爱。",
-  "batch": "repair-P1-010"
+  "text": "字面是“走在一起”：红配绿、酒配奶酪，走在一起不别扭，是相配、协调；贫穷和疾病老走在一起，是相伴出现；一男一女老走在一起，是旧时说的恋爱交往。",
+  "batch": "rework2-Q2-004"
  },
  "go too far": {
   "text": "走过头了：言行过分、越界，比 overdo 更强调冒犯。",
@@ -69996,8 +69996,8 @@
   "batch": "cleanup-2026-12-20"
  },
  "go up": {
-  "text": "价格、数字上升；建筑盖起来；爆炸烧毁，go up in flames；走到某人跟前。",
-  "batch": "repair-P1-010"
+  "text": "核心是“往上去”：价格、气温往上去是上涨；一层层砖往上去是楼房建起来；火苗、浓烟往上去是爆炸、烧毁（go up in flames）；朝着人往前凑上去，是走近（go up to）。",
+  "batch": "rework2-Q2-004"
  },
  "go up against": {
   "text": "和强大的对手正面较量，go up against the champion。",
@@ -70040,12 +70040,12 @@
   "batch": "cleanup-2026-12-20"
  },
  "go wild": {
-  "text": "兴奋得发狂，The crowd went wild；失去控制、撒野。",
-  "batch": "repair-P1-010"
+  "text": "wild 是“野的”：歌手一出场，观众像野兽放出了笼，又叫又跳，是欣喜若狂；没人管的孩子、怒火也这样乱冲乱撞，是发狂、失控；比 go mad 更少生气的意思。",
+  "batch": "rework2-Q2-004"
  },
  "go with": {
-  "text": "相配；选择方案；伴随；谈恋爱。",
-  "batch": "2026-12-20-round-13"
+  "text": "核心是“跟它一道走”：领带跟衬衫一道走得顺眼，是相配；几个方案里决定跟这个走，是选择、采纳；麻烦跟着名气一道来，是伴随；跟一个人一道走，是口语的谈恋爱。",
+  "batch": "rework2-Q2-004"
  },
  "go with a swing": {
   "text": "-",
@@ -70316,8 +70316,8 @@
   "batch": "cleanup-2026-12-20"
  },
  "going over": {
-  "text": "彻底检查、清理一遍，give the car a going-over；口语里也指痛打一顿。",
-  "batch": "repair-P1-010"
+  "text": "来自 go over，核心是“从头到尾过一遍”：把车、屋子从头到尾过一遍，不漏角落，是仔细检查、彻底清理；拳脚把人从头到尾过一遍，是痛打；前面多用 give。",
+  "batch": "rework2-Q2-004"
  },
  "going rate": {
   "text": "市场上某种服务、商品的现行价格，比 price 更强调“行情”。",
@@ -70424,8 +70424,8 @@
   "batch": "cleanup-2026-12-20"
  },
  "golden years": {
-  "text": "委婉地说退休后的晚年；也指某事物最辉煌的岁月。",
-  "batch": "repair-P1-010"
+  "text": "字面是“像金子一样的年头”：好莱坞、球队最辉煌的那段，是鼎盛时期；老人退了休，不用上班、自在过日子，也被说成像金子，是委婉的晚年，比 old age 好听。",
+  "batch": "rework2-Q2-004"
  },
  "goldenrod": {
   "text": "夏末秋初开一串串金黄小花的野草，北美原野上随处可见，常被误认为花粉过敏的元凶；也指它那种暗金黄色。",
@@ -70564,8 +70564,8 @@
   "batch": "cleanup-2026-12-20"
  },
  "good for": {
-  "text": "对身体有益；有效期为，The ticket is good for a year；能拿出多少钱。",
-  "batch": "repair-P1-010"
+  "text": "good 是“顶用”，核心是“派得上用场”：对身体派得上用场，是有益；车票、手机还能派用场多久，是有效期、能维持多久；这个人真能掏出钱来，是能提供多少钱。",
+  "batch": "rework2-Q2-004"
  },
  "good form": {
   "text": "英国旧式说法：合乎礼节、得体的举止，It's not good form to…。",
@@ -70608,8 +70608,8 @@
   "batch": "repair-P1-031"
  },
  "good old boy": {
-  "text": "美国南方说法：传统保守、喜欢喝酒打猎的白人男子；也指圈内抱团的老伙计。",
-  "batch": "repair-P1-010"
+  "text": "字面是“好老弟、老伙计”：从小一起混大、互相关照的，是圈内老哥们儿，常带抱团排外的意味；美国南方这种男人多半爱打猎、守旧，于是专指南方保守的白人男子。",
+  "batch": "rework2-Q2-004"
  },
  "good old days": {
   "text": "怀念的过去美好时光，常带美化，比 the past 更有感情。",
@@ -71052,8 +71052,8 @@
   "batch": "repair-B-052"
  },
  "grammar school": {
-  "text": "英国通过考试选拔、注重学术的公立中学；美国旧时指小学。",
-  "batch": "repair-P1-010"
+  "text": "原是“教拉丁语法的学校”：英国一直走读书升学的路，成了考试选拔的文法中学；美国借这个名字叫教孩子读写语法的学校，就是旧说的小学，现在多说 elementary school。",
+  "batch": "rework2-Q2-004"
  },
  "grammarian": {
   "text": "-",
@@ -71108,8 +71108,8 @@
   "batch": "repair-P2-013"
  },
  "grand slam": {
-  "text": "网球、高尔夫一年内赢遍四大赛的大满贯；棒球里满垒本垒打。",
-  "batch": "repair-P1-010"
+  "text": "原是桥牌里一圈不丢、全部赢下，核心是“一个不漏全拿下”：四大赛事一个不漏全拿下，是大满贯；棒球垒上站满人，一棒把所有人都送回来得分，是满垒本垒打。",
+  "batch": "rework2-Q2-004"
  },
  "grand total": {
   "text": "把各项小计全部加起来、账单最底下那个最终总数，比 total 更强调“全部”。",
@@ -72160,20 +72160,20 @@
   "batch": "repair-P1-031"
  },
  "grow into": {
-  "text": "慢慢长成某种样子；孩子长大后衣服刚好合身；渐渐胜任新角色，grow into the job。",
-  "batch": "repair-P1-011"
+  "text": "核心是“长着长着就成了”：小苗、小店长着长着就成了大树、大公司，是长成、发展成；衣服先大着，长着长着就合身了；新职务起初撑不起，慢慢撑起来了，是逐渐适应。",
+  "batch": "rework2-Q2-004"
  },
  "grow on": {
   "text": "起初不喜欢，慢慢地越来越喜欢，The song grows on you，像植物在身上慢慢长。",
   "batch": "repair-P1-011"
  },
  "grow out of": {
-  "text": "长大后自然改掉某习惯、不再喜欢；长大了衣服穿不下；由某事发展而来。",
-  "batch": "repair-P1-011"
+  "text": "核心是“从里面长出去”：身子从小衣服里长出去，是穿不下；人从咬指甲、怕黑里长出去，是长大后自然改掉；一本书从几次闲聊里长出来，是由它产生。",
+  "batch": "rework2-Q2-004"
  },
  "grow up": {
-  "text": "长大成人；城市、产业逐渐兴起；口语 Grow up! 是“成熟点，别孩子气”。",
-  "batch": "repair-P1-011"
+  "text": "字面是“往上长大”：孩子长大是成年；一片镇子、一个行业从无到有往上长，是逐渐形成、兴起；冲一个大人说 Grow up! 是叫他快长大，即成熟点、别孩子气。",
+  "batch": "rework2-Q2-004"
  },
  "grower": {
   "text": "grow 的人：种植某种作物或花卉的人（coffee growers 咖啡种植者，fruit grower 果农）。",
@@ -73428,8 +73428,8 @@
   "batch": "repair-P1-011"
  },
  "hand down": {
-  "text": "从上一代手里往下传：传家宝、衣服、传统传给后代；法官宣布判决。",
-  "batch": "repair-P1-011"
+  "text": "核心是“从上面递下来”：老一辈递给小一辈，传的是首饰、手艺、旧衣服，就是传给后代；法官坐在高处，把判决递下来，就是宣布判决，大机关的决定也这么说。",
+  "batch": "rework2-Q2-004"
  },
  "hand in": {
   "text": "把作业、报告、辞呈交上去，比 submit 更口语。",
@@ -73452,8 +73452,8 @@
   "batch": "repair-P1-031"
  },
  "hand off": {
-  "text": "把任务、责任移交给别人；美式橄榄球里手递手传球，handoff。",
-  "batch": "repair-P1-011"
+  "text": "字面是“从手里交出去”：四分卫把球直接塞进队友怀里，不扔不抛，是手递手传球；下班时把活、把病人的情况交到下一班手里，是移交、转交。",
+  "batch": "rework2-Q2-004"
  },
  "hand on": {
   "text": "把东西、知识转交下去，传给下一个人。",
@@ -73636,8 +73636,8 @@
   "batch": "cleanup-2026-12-20"
  },
  "hands down": {
-  "text": "赛马时骑手领先太多、放下双手松了缰绳也能赢：轻而易举地；引申为毫无疑问地。",
-  "batch": "cleanup2-2026-12-22"
+  "text": "据说来自赛马：骑手领先太多，松开缰绳，垂下双手也能赢，就是轻而易举地；赢得这么没悬念，也就没人能争，便是毫无疑问地，常和 best、win 连用。",
+  "batch": "rework2-Q2-004"
  },
  "hands off": {
   "text": "“把手拿开、别碰”；作形容词指不插手、放手让人自己干的管理方式。",
@@ -73724,8 +73724,8 @@
   "batch": "2026-12-20-round-02"
  },
  "hang about": {
-  "text": "英国口语：无所事事地闲逛、待着；Hang about! 是“等一下”，表示有疑问。",
-  "batch": "repair-P1-011"
+  "text": "hang 是“挂着”：人像挂在街角赖着不走，没什么正事，是闲逛、逗留；叫别人先挂在那儿、别往下说别往下走，是英国口语的等一下，多因为忽然发现不对。",
+  "batch": "rework2-Q2-004"
  },
  "hang around": {
   "text": "在某处闲荡、待着不走；常和某人混在一起，比 stay 更带无所事事。",
@@ -73772,8 +73772,8 @@
   "batch": "cleanup-2026-12-20"
  },
  "hang on": {
-  "text": "电话里“稍等一下”；紧紧抓住不放；困境中坚持住；结果取决于，Everything hangs on this。",
-  "batch": "repair-P1-011"
+  "text": "核心是“抓着别松手”：抓住扶手别松手，是紧紧抓住；日子再难别松手，是坚持住；电话那头别松手、别挂，是等一下；一件事挂在另一件事上，是取决于它。",
+  "batch": "rework2-Q2-004"
  },
  "hang on every word": {
   "text": "-",
@@ -73792,8 +73792,8 @@
   "batch": "repair-P2-004"
  },
  "hang out": {
-  "text": "口语：和朋友一起闲逛、消磨时间，hangout 是常去的地方；把湿衣服晾出去。",
-  "batch": "repair-P1-011"
+  "text": "字面是“挂在外头”：湿衣服挂在外头吹风，是晾晒；人也像挂在外头，不急着回家，和朋友待着，没什么正事，是闲逛、一起玩，美国口语极常用。",
+  "batch": "rework2-Q2-004"
  },
  "hang over": {
   "text": "像乌云悬在头顶：威胁、忧虑一直笼罩着，比 threaten 更有压迫感。",
@@ -74008,8 +74008,8 @@
   "batch": "repair-P1-011"
  },
  "hard core": {
-  "text": "最核心、最坚定的那一小批人，hard-core fans；色情作品里尺度最露骨的一类。",
-  "batch": "repair-P1-011"
+  "text": "想成果子“最里头啃不动的硬核”：一群人里立场最硬的，是骨干、死忠；这种人的态度也是铁杆的、顽固的；作品硬到底、什么都不遮，是赤裸露骨的，反义是 soft-core。",
+  "batch": "rework2-Q2-004"
  },
  "hard currency": {
   "text": "美元、欧元这类币值稳定、国际上随时可兑换的硬通货。",
@@ -74080,8 +74080,8 @@
   "batch": "repair-P1-011"
  },
  "hard time": {
-  "text": "艰难的日子；give sb a hard time 是刁难、数落人；口语里也指在监狱服刑。",
-  "batch": "repair-P1-011"
+  "text": "字面是“难熬的时光”：日子紧、事难办，是艰难时期；故意让别人难熬，是刁难、数落（give sb a hard time）；在牢里一天天熬，是服刑。",
+  "batch": "rework2-Q2-004"
  },
  "hard up": {
   "text": "口语：手头很紧、缺钱，比 poor 更强调暂时；hard up for 是缺少某物。",
@@ -74600,8 +74600,8 @@
   "batch": "repair-P2-004"
  },
  "have a fit": {
-  "text": "口语：气得发疯、吓坏了，Mom will have a fit；医学上指癫痫等发作抽搐。",
-  "batch": "repair-P1-011"
+  "text": "fit 是“一阵发作”，核心是“突然控制不住”：身体突然控制不住，倒地抽搐，是疾病发作；脾气、惊吓突然控制不住，又跳又叫，是大发脾气、大惊失色，这是夸张的口语。",
+  "batch": "rework2-Q2-004"
  },
  "have a fling": {
   "text": "-",
@@ -74900,8 +74900,8 @@
   "batch": "cleanup-2026-12-20"
  },
  "have been around": {
-  "text": "口语：经历过很多、见过世面，有时暗示感情经历丰富；某物存在很久了。",
-  "batch": "repair-P1-011"
+  "text": "字面是“在世上待得久、到处待过”：一样东西在世上待得久，是存在已久；一个人这儿那儿都待过、什么都碰过，是见过世面、阅历丰富，有时暗指情史多。",
+  "batch": "rework2-Q2-004"
  },
  "have been around the block": {
   "text": "在街区转过好几圈：阅历丰富、见过世面，有时暗示情史丰富。",
@@ -74960,8 +74960,8 @@
   "batch": "cleanup-2026-12-20"
  },
  "have got": {
-  "text": "英国口语里的“有”，I've got a car；have got to 是“必须”。",
-  "batch": "repair-P1-011"
+  "text": "got 是“得到了”，字面是“手里已经得到”：得到了，就是有、拥有，英国口语比 have 常用；后面接 to 加动词，是手里有件事等着办，躲不开，就是必须。",
+  "batch": "rework2-Q2-004"
  },
  "have got to": {
   "text": "口语里的“必须”；也表示推断：You've got to be kidding! 你一定是在开玩笑。",
@@ -74972,8 +74972,8 @@
   "batch": "repair-P1-031"
  },
  "have had it": {
-  "text": "口语：受够了，I've had it with you；东西用坏了、报废了；人要完蛋了。",
-  "batch": "repair-P1-011"
+  "text": "核心是“已经到头了”：耐心到头了，是受够了（have had it with）；旧车、旧鞋寿命到头了，是报废；人的好日子到头了，爸爸回来就得挨揍，是要倒霉、完蛋。",
+  "batch": "rework2-Q2-004"
  },
  "have had it up to here": {
   "text": "手比到脖子：已经忍到这儿了，忍无可忍。",
@@ -74992,8 +74992,8 @@
   "batch": "repair-P1-011"
  },
  "have it": {
-  "text": "rumor has it 是据说；won't have it 是不能容忍；have it 也指有天赋，She's got it。",
-  "batch": "repair-P1-011"
+  "text": "字面是“手里有它”：传言手里有这么个说法，是据说（rumor has it）；不许自己手里有这种事，是不容忍（won't have it）；身上有“那股劲儿”，是有天赋。",
+  "batch": "rework2-Q2-004"
  },
  "have it all": {
   "text": "事业、家庭、财富样样都有，常用来讨论女性能否兼顾一切。",
@@ -75116,16 +75116,16 @@
   "batch": "repair-P1-011"
  },
  "have no use for": {
-  "text": "用不着；比喻非常讨厌、瞧不起，I have no use for liars。",
-  "batch": "repair-P1-011"
+  "text": "字面是“一点用处都没有”：旧传真机对我一点用处都没有，是用不着；对撒谎的人也这么说，等于说这种人我根本不想要，是厌恶、瞧不起，比 dislike 更冷。",
+  "batch": "rework2-Q2-004"
  },
  "have none of": {
   "text": "-",
   "batch": "cleanup-2026-12-20"
  },
  "have nothing on": {
-  "text": "远远比不上，Paris has nothing on this view；手上没有某人的罪证；身上什么都没穿。",
-  "batch": "repair-P1-011"
+  "text": "字面是“上面什么都没有”：身上什么都没有，是没穿衣服；警察的案卷上什么都没有，是没有罪证；拿来压过对方的本钱什么都没有，是远不如、比不上。",
+  "batch": "rework2-Q2-004"
  },
  "have nothing to do with": {
   "text": "-",
@@ -75136,8 +75136,8 @@
   "batch": "cleanup-2026-12-20"
  },
  "have on": {
-  "text": "身上穿着戴着；电视、灯开着；英国口语里逗人、哄人，You're having me on；日程上有安排。",
-  "batch": "repair-P1-011"
+  "text": "on 是“在上面、接通着”：衣帽套在上面是穿着、戴着；电视、灯接通着，是开着；给人套上一个假话，看他当真，是英国口语的哄骗、逗；日程上挂着事，是有安排。",
+  "batch": "rework2-Q2-004"
  },
  "have one foot in the grave": {
   "text": "-",
@@ -75420,8 +75420,8 @@
   "batch": "cleanup-2026-12-20"
  },
  "have to": {
-  "text": "必须，常指外界要求，与 must（自己觉得必须）略有不同；也作推测“一定是”。",
-  "batch": "repair-P1-011"
+  "text": "字面是“有……要做”，核心是“有事非做不可”：规矩、处境压着，是必须、不得不，must 更像自己要求自己；道理也压得只剩一种可能，是推测的一定是。",
+  "batch": "rework2-Q2-004"
  },
  "have too many irons in the fire": {
   "text": "铁匠炉里同时烧太多块铁，顾不过来：同时揽的事太多。",
@@ -75644,8 +75644,8 @@
   "batch": "cleanup-2026-12-20"
  },
  "head off": {
-  "text": "朝某地出发；抢在前面拦住，阻止坏事发生，head off a crisis。",
-  "batch": "repair-P1-011"
+  "text": "head 是头，off 是离开：人的头朝那边走，是动身离开；抢到羊群、逃犯前头，逼得它们的头转开，是拦截；坏事刚冒头就抢先一步把它拨开，是阻止、防止。",
+  "batch": "rework2-Q2-004"
  },
  "head office": {
   "text": "公司总部，与各地分公司相对，比 headquarters 更商务。",
@@ -75812,8 +75812,8 @@
   "batch": "cleanup-2026-12-20"
  },
  "heads up": {
-  "text": "口语：提前打个招呼、预警，give sb a heads-up；喊 Heads up! 是“小心头上”。",
-  "batch": "repair-P1-011"
+  "text": "字面是“快抬头看”：球飞过来，喊一声叫大家抬头躲开，是小心、注意；事情还没到，先叫人抬头有个准备，是提前通知（give sb a heads-up），比 warning 轻松。",
+  "batch": "rework2-Q2-004"
  },
  "heads will roll": {
   "text": "会有脑袋落地：出了大错，有人要被追责、丢饭碗。",
@@ -75936,12 +75936,12 @@
   "batch": "cleanup-2026-12-20"
  },
  "hear from": {
-  "text": "收到某人的消息、来信，I haven't heard from him；听取某人的意见。",
-  "batch": "repair-P1-011"
+  "text": "from 是“从”，字面是“听到他那边传来的声音”：信、电话从他那里来，是收到消息；会上请他开口，是听取意见；hear of 只是听别人说起他，两人没联系。",
+  "batch": "rework2-Q2-004"
  },
  "hear of": {
-  "text": "听说过某人某事；won't hear of it 是坚决不答应。",
-  "batch": "repair-P1-011"
+  "text": "字面是“听人说起”：听人说起过这个名字、这回事，是听说过，不等于认识；won't hear of it 是连听人说起都不肯，一口挡回去，就是不允许、不答应。",
+  "batch": "rework2-Q2-004"
  },
  "hear out": {
   "text": "耐心听某人把话说完，不打断，Just hear me out。",
@@ -76228,8 +76228,8 @@
   "batch": "cleanup-2026-12-20"
  },
  "heavy metal": {
-  "text": "七八十年代节奏强、吉他失真重的重金属摇滚；化学上指铅、汞等有毒金属。",
-  "batch": "repair-P1-011"
+  "text": "字面是“沉甸甸的金属”：化学上指铅、汞、镉，进了身体排不出去、有毒；音乐上那种轰隆隆、又重又硬的吉他声，听着就像沉甸甸的金属，是重金属摇滚，名字来历有争议。",
+  "batch": "rework2-Q2-004"
  },
  "heavy sleeper": {
   "text": "睡得特别沉、很难被叫醒的人（反义 light sleeper）。",
@@ -76784,8 +76784,8 @@
   "batch": "repair-B-001"
  },
  "here and now": {
-  "text": "此时此地，live in the here and now；作副词是立刻、当场。",
-  "batch": "repair-P1-011"
+  "text": "字面是“这里和现在”：不想过去、不等将来，只看脚下这一刻，是此时此地、眼前；当副词说在这里、现在就要办，一刻不等，是立刻、当下。",
+  "batch": "rework2-Q2-004"
  },
  "here and there": {
   "text": "这儿一点那儿一点：零零散散地分布。",
@@ -76820,8 +76820,8 @@
   "batch": "repair-P1-032"
  },
  "here you are": {
-  "text": "把东西递给人时说“给你”；见到久等的人说“你终于来了”。",
-  "batch": "repair-P1-011"
+  "text": "核心是“到你这儿了”：把钥匙、零钱递过去，东西到你这儿了，是给你、拿着；找了半天、等了半天的人出现在眼前，是你原来在这儿、你终于到了。",
+  "batch": "rework2-Q2-004"
  },
  "here you go": {
   "text": "-",
@@ -77840,16 +77840,16 @@
   "batch": "cleanup-2026-12-20"
  },
  "hit on": {
-  "text": "口语里对人搭讪、明显地调情；突然想到好主意，hit on an idea。",
-  "batch": "repair-P1-012"
+  "text": "hit 是“碰到、撞上”：苦想半天，忽然碰上一个好主意，是突然想到、偶然发现；在酒吧碰上顺眼的人就凑过去撩，是搭讪、调情，被撩的人往往嫌烦。",
+  "batch": "rework2-Q2-004"
  },
  "hit one's stride": {
   "text": "-",
   "batch": "cleanup-2026-12-20"
  },
  "hit out": {
-  "text": "对某人猛烈抨击，hit out at critics；乱挥拳头。",
-  "batch": "repair-P1-012"
+  "text": "核心是“往外乱打”：拳头朝四周往外乱打，是挥拳乱打，不一定打中谁；嘴上朝批评自己的人打出去，是猛烈抨击（hit out at），英国报纸标题常见。",
+  "batch": "rework2-Q2-004"
  },
  "hit out at": {
   "text": "-",
@@ -77988,8 +77988,8 @@
   "batch": "repair-P1-032"
  },
  "hit up": {
-  "text": "联系某人；向人要钱（hit sb up for）。",
-  "batch": "2026-12-20-round-13"
+  "text": "hit 是“碰到”，核心是“找上门去”：发个消息、打个电话找上朋友，是联系；找上他是为了借钱，是向他要（hit sb up for）；找上一家新开的店，是去那儿玩；都很随便。",
+  "batch": "rework2-Q2-004"
  },
  "hit upon": {
   "text": "偶然想到、碰巧找到好办法，比 hit on 稍正式。",
@@ -78244,8 +78244,8 @@
   "batch": "repair-P1-012"
  },
  "hold down": {
-  "text": "按住不让动；保住一份工作不被炒；把价格、成本压低。",
-  "batch": "repair-P1-012"
+  "text": "核心是“按住不让它跑”：把人、纸按住是按住；把往上蹿的物价按住是压低、控制；一份工作也按得牢，不让它从手里跑掉，是保住，多说总被炒的人。",
+  "batch": "rework2-Q2-004"
  },
  "hold fast": {
   "text": "紧紧抓住不放；比喻坚守信念、原则，hold fast to，比 stick to 更书面坚定。",
@@ -78288,8 +78288,8 @@
   "batch": "cleanup-2026-12-20"
  },
  "hold off": {
-  "text": "暂缓、推迟做决定；挡住对手的进攻；雨一直没下来，The rain held off。",
-  "batch": "repair-P1-012"
+  "text": "核心是“挡在外面别过来”：把敌人、对手挡在外面，是抵挡、击退；把要做的决定先挡着，过阵子再说，是推迟、暂缓；雨像也被挡住了，一直没过来，是没有下。",
+  "batch": "rework2-Q2-004"
  },
  "hold off on": {
   "text": "-",
@@ -78344,8 +78344,8 @@
   "batch": "repair-P1-012"
  },
  "hold out": {
-  "text": "坚持抵抗；伸出；抱希望；够用；坚持要求（hold out for）。",
-  "batch": "2026-12-20-round-13"
+  "text": "hold 是“握住”，out 是“向外、到底”，核心是“撑着不放”：敌人围着撑着不放是抵抗住；粮食撑到底是够用；希望攥着不丢是抱有；价钱不松口是坚持要求；手往外撑是伸出、递出。",
+  "batch": "rework2-Q2-004"
  },
  "hold out for": {
   "text": "一直坚持不松口：非要等到更好的条件才肯接受。",
@@ -78364,8 +78364,8 @@
   "batch": "cleanup-2026-12-20"
  },
  "hold over": {
-  "text": "推迟到以后；拿某事要挟某人，hold sth over sb；演出因受欢迎而延长档期。",
-  "batch": "repair-P1-012"
+  "text": "核心是“压着不放”：会议先压着、留到以后，是推迟；一个把柄压在人头顶上，随时能落下，是要挟（hold sth over sb）；好戏舍不得放走，是延长演出。",
+  "batch": "rework2-Q2-004"
  },
  "hold someone's feet to the fire": {
   "text": "据说旧时用火烤脚逼供：向某人施压，逼他兑现承诺。",
@@ -78396,8 +78396,8 @@
   "batch": "repair-P2-004"
  },
  "hold the line": {
-  "text": "守住防线不后退：坚持立场、不让价格上涨；电话里“别挂断”。",
-  "batch": "repair-P1-012"
+  "text": "line 是战线，也是电话线：士兵守着线不放、不让防线后退，引申为坚守立场，如不肯涨价；接电话的人守着线不放、不放下听筒，就是别挂断。",
+  "batch": "rework2-Q2-004"
  },
  "hold the phone": {
   "text": "美国口语：电话先别挂：等一下，用来打断对方或对刚听到的事表示惊讶。",
@@ -78412,8 +78412,8 @@
   "batch": "repair-P2-004"
  },
  "hold to": {
-  "text": "坚持原则、承诺；hold sb to their word 是要求某人说话算数。",
-  "batch": "repair-P1-012"
+  "text": "字面是“紧紧抓着”：自己紧紧抓着诺言、观点，风再大也不撒手，是坚持、遵守；把别人也按在他说过的话上，不准抵赖，是要求他信守（hold sb to sth）。",
+  "batch": "rework2-Q2-004"
  },
  "hold to account": {
   "text": "让某人为自己的行为负责、接受追究，比 blame 更正式。",
@@ -78432,8 +78432,8 @@
   "batch": "repair-P1-012"
  },
  "hold up": {
-  "text": "撑起来、举起来；耽搁、让人延误，holdup 是堵车或持枪抢劫；论据站得住；撑得住。",
-  "batch": "repair-P1-012"
+  "text": "核心是“举着不放下”：用手、柱子举着是支撑、举起；劫匪举枪叫人举起手来，是持枪抢劫；路上被人这样拦下，是耽搁；说法、身体经得住压、不塌，是站得住脚、撑住。",
+  "batch": "rework2-Q2-004"
  },
  "hold up as": {
   "text": "把某人举起来给大家看：树为榜样或典型，hold sb up as an example。",
@@ -78636,8 +78636,8 @@
   "batch": "repair-P2-013"
  },
  "home office": {
-  "text": "在家里办公的房间；大写在英国指负责治安、移民的内政部；美国指公司总部。",
-  "batch": "repair-P1-012"
+  "text": "home 是“家”，也是“本部、本国”：家里那间是家庭办公室；公司老家那间办公室，各地分店都听它的，是美国说的总公司；管本国事务的官署，是英国内政部。",
+  "batch": "rework2-Q2-004"
  },
  "home rule": {
   "text": "一个地区在中央政府下自己管理内部事务的自治权，历史上常指爱尔兰自治运动。",
@@ -165056,8 +165056,8 @@
   "batch": "cleanup-2026-12-20"
  },
  "take care": {
-  "text": "小心、当心；告别时说“保重”。",
-  "batch": "repair-P1-024"
+  "text": "care 是“留神、照料”，核心是“多留点神”：过马路时说，是当心；分手时说，是叫你对自己多留点神，即保重，比 bye 多一分关心。",
+  "batch": "rework2-Q2-010"
  },
  "take care of": {
   "text": "照顾孩子、病人；处理、负责事情，I'll take care of it；黑帮口语里委婉地说干掉。",
@@ -165124,16 +165124,16 @@
   "batch": "cleanup-2026-12-20"
  },
  "take down": {
-  "text": "把东西取下来、拆掉；把话记下来；删除网上的内容；把对手扳倒、打倒。",
-  "batch": "repair-P1-024"
+  "text": "核心是“从上头弄下来”：墙上的画是取下，帐篷是拆除；嘴里的话弄到纸上，是记录；网上的帖子是撤下；站着的对手弄倒，是击倒、扳倒。",
+  "batch": "rework2-Q2-010"
  },
  "take each day as it comes": {
   "text": "-",
   "batch": "cleanup-2026-12-20"
  },
  "take effect": {
-  "text": "法律、规定开始生效；药物开始起作用。",
-  "batch": "repair-P1-024"
+  "text": "effect 是“效力”，说的是效力开始管用：新法律到了日子，人人得照办，是生效；药吃下去过一阵，疼轻了，是见效；都有个“从这时起”的点。",
+  "batch": "rework2-Q2-010"
  },
  "take exception to": {
   "text": "-",
@@ -165148,8 +165148,8 @@
   "batch": "repair-P1-024"
  },
  "take flight": {
-  "text": "飞鸟起飞；比喻人仓皇逃跑，同 take to flight。",
-  "batch": "repair-P1-024"
+  "text": "两个 flight 来源不同：一个和 fly（飞）是一家，鸟、飞机离地，是起飞、飞走；一个和 flee（逃）是一家，人听见枪响撒腿就跑，是逃跑。",
+  "batch": "rework2-Q2-010"
  },
  "take for": {
   "text": "把人或物看成、误认为，What do you take me for? 是“你把我当什么人了”。",
@@ -165180,24 +165180,24 @@
   "batch": "cleanup-2026-12-20"
  },
  "take hold": {
-  "text": "抓住；某种情绪、病、习惯扎下根来，开始占上风，Panic took hold。",
-  "batch": "repair-P1-024"
+  "text": "字面是“一把抓牢”：手抓牢绳子，是抓住（take hold of）；恐慌、习惯、新做法像手一样抓牢了人，甩不掉，是扎根、开始占上风。",
+  "batch": "rework2-Q2-010"
  },
  "take hold of": {
   "text": "一把抓住；比喻某种情绪、观念牢牢控制住人。",
   "batch": "repair-P2-010"
  },
  "take home": {
-  "text": "税后实际拿到手的钱，take home $3,000 a month；把奖项赢回家。",
-  "batch": "repair-P1-024"
+  "text": "字面是“带回家”：工资扣了税，真正能带回家的那部分，是净赚、实得，名词是 take-home pay；比赛完把奖杯带回家，就是赢得。",
+  "batch": "rework2-Q2-010"
  },
  "take ill": {
   "text": "旧式说法：突然生病、病倒，同 be taken ill。",
   "batch": "repair-P1-024"
  },
  "take in": {
-  "text": "理解；收留；欺骗（be taken in）；饱览；改小衣服。",
-  "batch": "2026-12-20-round-14"
+  "text": "核心是“往里收”：话、道理收进脑子是理解、记住，风景收进眼里是饱览；流浪的人和猫收进家里是收留；假话也照单全收，就是被骗（be taken in）；衣服往里收是改小。",
+  "batch": "rework2-Q2-010"
  },
  "take in hand": {
   "text": "接手管教不听话的人，或整治一件乱糟糟的事。",
@@ -165220,16 +165220,16 @@
   "batch": "repair-P1-024"
  },
  "take it": {
-  "text": "I take it that… 是“我想、我猜”；can't take it 是受不了。",
-  "batch": "repair-P1-024"
+  "text": "字面是“把它接下来”：没人明说，你先当它是真的接下来，是我想、想必（I take it that）；打击、难听话硬接下来，是忍受，常说受不了了（can't take it）。",
+  "batch": "rework2-Q2-010"
  },
  "take it away": {
   "text": "口语：主持人介绍完表演者后说“开始吧”，把舞台交出去。",
   "batch": "repair-P1-037"
  },
  "take it easy": {
-  "text": "别紧张、放松点；悠着点、好好休息；美国告别语“保重”。",
-  "batch": "repair-P1-024"
+  "text": "easy 是“轻松”，意思是“轻轻松松地来”：对急得冒火的人说，是别紧张；累了一周，是歇一歇、悠着点；美国人分手时说，是保重、别太拼。",
+  "batch": "rework2-Q2-010"
  },
  "take it from me": {
   "text": "口语：相信我的话，我是过来人，后面常接建议。",
@@ -165280,8 +165280,8 @@
   "batch": "cleanup-2026-12-20"
  },
  "take leave": {
-  "text": "向人告辞，take leave of；也指请假休假。",
-  "batch": "repair-P1-024"
+  "text": "leave 本是“准许”，也就是准许离开：古时客人先请主人准许才走，后来就成了告别（take leave of），文气；请公司准许离开几天，就是休假。",
+  "batch": "rework2-Q2-010"
  },
  "take leave of": {
   "text": "正式语：向人告别；take leave of one's senses 是丧失理智、疯了。",
@@ -165340,8 +165340,8 @@
   "batch": "repair-P1-024"
  },
  "take off": {
-  "text": "飞机起飞；脱掉衣服；匆忙离开；事业、产品突然腾飞走红；请假休息几天。",
-  "batch": "repair-P1-024"
+  "text": "off 是“离开”，核心是“一下离开原处”：飞机离开地面是起飞，衣帽离开身体是脱掉，人离开是匆匆走掉；生意像飞机一样离地，是突然走红；从班上离开一天是休假。",
+  "batch": "rework2-Q2-010"
  },
  "take offence": {
   "text": "觉得被冒犯而生气，常因对方无意的一句话（美式拼作 offense）。",
@@ -165356,8 +165356,8 @@
   "batch": "repair-P1-024"
  },
  "take on": {
-  "text": "承担；雇用；挑战；呈现面貌；搭载。",
-  "batch": "2026-12-20-round-14"
+  "text": "on 是“在身上”，核心是“揽到自己身上”：活儿、责任揽过来是承担；人手揽进来是雇用；强手也敢揽下，是与他较量；新样子上了身，是呈现出。",
+  "batch": "rework2-Q2-010"
  },
  "take on a life of its own": {
   "text": "像有了自己的生命：事情脱离控制，自行发展下去。",
@@ -165452,16 +165452,16 @@
   "batch": "cleanup-2026-12-20"
  },
  "take out": {
-  "text": "取出；带人出去约会；干掉；办理贷款保险；外带。",
-  "batch": "2026-12-20-round-14"
+  "text": "核心是“往外带”：东西从包里带出来是取出；人从家里带出去，是请吃饭、约会；饭菜从店里带走，是美国说的外带；把敌人从场上弄出去，是干掉。",
+  "batch": "rework2-Q2-010"
  },
  "take out of context": {
   "text": "把一句话从上下文里抽出来：断章取义，歪曲原意。",
   "batch": "repair-P1-037"
  },
  "take over": {
-  "text": "接管、接手；收购公司，takeover；占据控制、取而代之。",
-  "batch": "repair-P1-024"
+  "text": "over 是“从那边到这边”，核心是“接到自己手里”：方向盘、职位接过来，是接管、接手；别人的公司买过来，是收购；杂草、情绪把地盘都接过去，是占据。",
+  "batch": "rework2-Q2-010"
  },
  "take pains": {
   "text": "-",
@@ -165692,8 +165692,8 @@
   "batch": "repair-P1-037"
  },
  "take the field": {
-  "text": "球员入场比赛；军队出征上战场。",
-  "batch": "repair-P1-024"
+  "text": "field 是“场地”，也是“战场”，字面是“踏上那片场地”：球员从通道里跑出来，是上场；军队开过去，是出征。",
+  "batch": "rework2-Q2-010"
  },
  "take the fifth": {
   "text": "美国宪法第五修正案规定任何人不得被迫自证其罪，所以拒绝回答；口语里幽默地拒绝回答问题。",
@@ -165732,8 +165732,8 @@
   "batch": "cleanup-2026-12-20"
  },
  "take the lead": {
-  "text": "带头、起带头作用；比赛中跑到前面领先。",
-  "batch": "repair-P1-024"
+  "text": "lead 是“领头的位置”，字面是“走到最前头”：没人动，你先走，大家跟着，是带头；赛跑、比分上走到最前头，是领先。",
+  "batch": "rework2-Q2-010"
  },
  "take the lid off": {
   "text": "掀开锅盖：揭露内幕、丑闻，让真相曝光。",
@@ -165880,16 +165880,16 @@
   "batch": "repair-P2-010"
  },
  "take to": {
-  "text": "喜欢上某人某物，took to her at once；养成习惯，take to drinking；逃往某处，take to the hills。",
-  "batch": "repair-P1-024"
+  "text": "to 是“朝着”，核心是“朝着它去了”：心朝着一个人、一件事去了，是一见就喜欢上；身子老朝着它去，成了习惯，是开始常做（take to doing）；逃命朝着山里去，是逃往。",
+  "batch": "rework2-Q2-010"
  },
  "take to court": {
   "text": "把纠纷搬到法庭上解决：起诉某人，比 sue 更口语、更强调走法律程序。",
   "batch": "repair-P1-037"
  },
  "take to heart": {
-  "text": "把话认真放在心上牢记；也指把批评往心里去、很伤心。",
-  "batch": "repair-P1-024"
+  "text": "字面是“放到心上”：忠告放到心上，是认真听取、牢记；挨了批评也放到心上，久久放不下，是很伤心、往心里去。",
+  "batch": "rework2-Q2-010"
  },
  "take to one's bed": {
   "text": "-",
@@ -165948,8 +165948,8 @@
   "batch": "repair-P1-037"
  },
  "take up": {
-  "text": "开始从事爱好；占用时间空间；接受提议；接着讲。",
-  "batch": "2026-12-20-round-15"
+  "text": "核心是“拿起来”：把吉他、画笔拿起来，是开始学一样爱好；别人递来的挑战你拿起来，是接受；放下的话头又拿起来，是接着讲；地方、时间被它拿走了，是占用。",
+  "batch": "rework2-Q2-010"
  },
  "take up a position": {
   "text": "-",
@@ -165980,8 +165980,8 @@
   "batch": "cleanup-2026-12-20"
  },
  "take up with": {
-  "text": "结交（坏人）；向某人提出问题。",
-  "batch": "2026-12-20-round-15"
+  "text": "字面是“凑到一块儿去”：好孩子和一帮混混凑到一块儿去了，是开始交往，旁人多半摇头；有意见别到处说，拿去找经理，是向他提出（take sth up with sb）。",
+  "batch": "rework2-Q2-010"
  },
  "take upon oneself": {
   "text": "-",
@@ -165992,8 +165992,8 @@
   "batch": "repair-P1-024"
  },
  "take wing": {
-  "text": "鸟儿展翅飞走；比喻想象、计划腾飞，变得生动活跃。",
-  "batch": "repair-P1-024"
+  "text": "wing 是“翅膀”，字面是“张开翅膀”：鸟一拍翅膀，是飞走；计划、想象也像张开翅膀，离了地自己往高处去，是腾飞，文学味。",
+  "batch": "rework2-Q2-010"
  },
  "take with a grain of salt": {
   "text": "-",
@@ -166112,8 +166112,8 @@
   "batch": "cleanup-2026-12-20"
  },
  "talk about": {
-  "text": "谈论；口语里 Talk about lucky! 是“要说走运，这才叫走运”。",
-  "batch": "repair-P1-024"
+  "text": "平常就是“谈论”；放在句首感叹时，意思是要讲走运，说的就是这个（Talk about lucky!），即真是……啊、这才叫……，常带夸张或反讽。",
+  "batch": "rework2-Q2-010"
  },
  "talk around": {
   "text": "围着话题绕圈子不谈正题；把人说服转过来，talk sb around。",
@@ -166196,8 +166196,8 @@
   "batch": "repair-P1-037"
  },
  "talk over": {
-  "text": "和人一起商量讨论；说话声音盖过别人。",
-  "batch": "repair-P1-024"
+  "text": "over 是“整个盖过一遍”：一件事从头到尾盖一遍，也就是把话铺开来说，是商量、详谈，比 talk about 更为了拿主意；别人正说着，你的声音盖上去，是盖过人家说话。",
+  "batch": "rework2-Q2-010"
  },
  "talk past": {
   "text": "双方说话从对方身边擦过：各说各话、鸡同鸭讲，talk past each other。",
@@ -166216,8 +166216,8 @@
   "batch": "cleanup-2026-12-20"
  },
  "talk sense": {
-  "text": "说话在理；劝人理智（talk sense into）。",
-  "batch": "2026-12-20-round-15"
+  "text": "sense 是“道理”，字面是“说的话在道理上”：不瞎扯，是说话有道理；对一个犯糊涂的人，把道理说进他脑子里去，是劝他理智些（talk sense into sb）。",
+  "batch": "rework2-Q2-010"
  },
  "talk shit": {
   "text": "shit 在这里是“废话、脏话”，说的是嘴里没一句好话：没根据地瞎吹，是胡说八道；冲着人、背着人往坏里讲，是说坏话、嘴贱挑衅（talk shit about）；粗俗。",
@@ -166272,8 +166272,8 @@
   "batch": "cleanup-2026-12-20"
  },
  "talk up": {
-  "text": "大力吹捧、夸大优点；把价格抬高。",
-  "batch": "repair-P1-024"
+  "text": "up 是“往上”，字面是“用嘴往上抬”：一部还没上映的片子，说得天花乱坠，是大力吹捧；靠放消息把股价、房价抬起来，是抬高价格；反过来是 talk down。",
+  "batch": "rework2-Q2-010"
  },
  "talkative": {
   "text": "-",
@@ -166304,8 +166304,8 @@
   "batch": "cleanup-2026-12-20"
  },
  "talking point": {
-  "text": "大家都在谈论的话题；辩论、宣传中准备好的要点。",
-  "batch": "repair-P1-024"
+  "text": "字面是“可以拿来说的一点”：昨晚的进球、街上的怪楼，谁见了都要聊两句，是话题焦点；上台辩论前先写在小纸条上、到时照着说的，是论点、要点。",
+  "batch": "rework2-Q2-010"
  },
  "talking shop": {
   "text": "英国口语：只开会讨论、从不行动的清谈机构，带贬义。",
@@ -166464,8 +166464,8 @@
   "batch": "repair-P1-024"
  },
  "tank up": {
-  "text": "把车的油箱加满；口语里喝很多酒。",
-  "batch": "repair-P1-024"
+  "text": "tank 是“油箱”，字面是“把油箱灌满”：出远门前给车加满油；人把自己也当油箱，一杯接一杯往里灌，是美国口语的喝很多酒。",
+  "batch": "rework2-Q2-010"
  },
  "tankard": {
   "text": "带把手、常有盖的金属大啤酒杯。",
@@ -167492,8 +167492,8 @@
   "batch": "repair-P1-024"
  },
  "tell on": {
-  "text": "向老师、家长告状、打小报告；压力、疲劳在人身上显出来，The strain is telling on him。",
-  "batch": "repair-P1-024"
+  "text": "tell 是“说出来”，核心是“把底细露出去”：小孩跑去跟老师说谁干的，是告状、打小报告；熬了几夜，脸色把底细露出去了，是压力、劳累显出影响。",
+  "batch": "rework2-Q2-010"
  },
  "tell someone where to get off": {
   "text": "口语：告诉某人在哪站下车：生气地叫他放尊重些、怼回去。",
@@ -168036,8 +168036,8 @@
   "batch": "2026-12-20-round-02"
  },
  "test case": {
-  "text": "判决结果会成为同类案件先例的案件；比喻检验某事能否行得通的典型例子。",
-  "batch": "repair-P1-024"
+  "text": "case 是“案子”，也是“事例”，字面是“拿它来试的那一件”：第一个这样的官司，看法官怎么判，以后都照它，是判例案件；一个城先试新办法，看行不行，是典型例子。",
+  "batch": "rework2-Q2-010"
  },
  "test drive": {
   "text": "买车前开一圈试驾；比喻先试用产品，take it for a test drive。",
@@ -168116,8 +168116,8 @@
   "batch": "repair-C-048"
  },
  "testing ground": {
-  "text": "试验武器、新技术的场地；比喻试行新想法的试验田。",
-  "batch": "repair-P1-024"
+  "text": "字面是“拿来试东西的地方”：荒漠里试炸弹、试新车，是试验场；一座小城先试无人车、新政策，成了再推开，是新想法的试验田。",
+  "batch": "rework2-Q2-010"
  },
  "testosterone": {
   "text": "主要由睾丸分泌的雄性激素，影响肌肉、体毛和攻击性。",
@@ -168328,8 +168328,8 @@
   "batch": "cleanup-2026-12-20"
  },
  "that will do": {
-  "text": "够了、行了；对孩子说“够了，别闹了”。",
-  "batch": "repair-P1-024"
+  "text": "do 在这里是“够用、行”，字面是“这样就行了”：倒水倒到这儿，是够了；孩子吵个没完，大人沉下脸说这样就行了，是别闹了；一样的话，全看口气。",
+  "batch": "rework2-Q2-010"
  },
  "that's a laugh": {
   "text": "口语：这话简直可笑，讽刺对方的说法与事实相差太远。",
@@ -169536,8 +169536,8 @@
   "batch": "repair-P1-025"
  },
  "there you go": {
-  "text": "给你；对了；没办法就这样；你又来了。",
-  "batch": "2026-12-20-round-15"
+  "text": "像一摊手说“喏，就是这样”：东西递过去，是给你；孩子自己系好鞋带，是这就对了；没办法的事，摊摊手，是就这样吧；重读 you、加个 again，是你又来这一套了。",
+  "batch": "rework2-Q2-010"
  },
  "there you have it": {
   "text": "口语：情况就是这样，说明或演示完后收尾。",
@@ -169932,8 +169932,8 @@
   "batch": "repair-P1-025"
  },
  "think better of": {
-  "text": "想了想觉得不妥，于是放弃原打算，He was going to complain but thought better of it。",
-  "batch": "repair-P1-025"
+  "text": "字面是“想到了更好的”，也就是再想想，觉得不妥：气话到了嘴边、信写好了要寄，忽然停住，是改变主意、不做了（think better of it）；对人想得更好，是更看重他。",
+  "batch": "rework2-Q2-010"
  },
  "think better of it": {
   "text": "-",
@@ -170688,8 +170688,8 @@
   "batch": "repair-P1-025"
  },
  "throw in": {
-  "text": "买东西时免费附送，They threw in a free bag；谈话中插一句。",
-  "batch": "repair-P1-025"
+  "text": "字面是“顺手丢进去”：你买了相机，老板又丢进一个包，不要钱，是免费附送；别人聊着，你也丢进一句，是插话；说得轻巧，像不费什么。",
+  "batch": "rework2-Q2-010"
  },
  "throw in at the deep end": {
   "text": "英国说法：把不会游泳的人扔进深水区：让人毫无准备就挑重担。",
@@ -170740,8 +170740,8 @@
   "batch": "cleanup-2026-12-20"
  },
  "throw off": {
-  "text": "匆匆脱掉；甩掉；使乱了阵脚；造成偏差。",
-  "batch": "2026-12-20-round-15"
+  "text": "off 是“离开”，核心是“一把甩开”：外套一把甩开是匆匆脱掉；跟踪的人、感冒是摆脱；把人从原来的路子上甩开，是使他乱了阵脚；把数字甩离了准头，是使出错。",
+  "batch": "rework2-Q2-010"
  },
  "throw off balance": {
   "text": "让人站不稳；比喻让人措手不及、不知所措。",
@@ -170792,12 +170792,12 @@
   "batch": "cleanup-2026-12-20"
  },
  "throw open": {
-  "text": "猛地一下把门窗推开；把原本不开放的地方对公众开放。",
-  "batch": "repair-P1-025"
+  "text": "字面是“一把推到大开”：天亮了，两手把窗户推开，是猛地打开；王宫、比赛原来不让外人进，如今大门推开、谁都能来，是对公众开放。",
+  "batch": "rework2-Q2-010"
  },
  "throw out": {
-  "text": "把东西扔掉；把人赶出去；法官驳回案子、议会否决提案；随口提出想法。",
-  "batch": "repair-P1-025"
+  "text": "核心是“往外一扔”：垃圾是扔掉；闹事的客人是赶走；法官把证据不足的案子扔出去，是驳回；聊天时把一个没想好的主意扔出来，是随口提出。",
+  "batch": "rework2-Q2-010"
  },
  "throw over": {
   "text": "旧式说法：甩掉恋人，像把东西从船上扔下去。",
@@ -170856,16 +170856,16 @@
   "batch": "cleanup-2026-12-20"
  },
  "throw together": {
-  "text": "匆匆拼凑出一顿饭或一份报告；命运让陌生人偶然凑到一起。",
-  "batch": "repair-P1-025"
+  "text": "字面是“胡乱扔到一堆”：剩菜、旧材料扔到一堆凑成个样子，是匆匆拼凑；几个陌生人像被命运扔到一堆，困在同一部电梯里，是偶然相遇。",
+  "batch": "rework2-Q2-010"
  },
  "throw under the bus": {
   "text": "口语：把同伴推到公交车底下：为了自保出卖别人，让他当替罪羊。",
   "batch": "repair-P1-038"
  },
  "throw up": {
-  "text": "呕吐（口）；匆匆建起；带来问题；放弃工作（英）。",
-  "batch": "2026-12-20-round-15"
+  "text": "字面是“往上抛出来”：胃里的东西是呕吐，口语，vomit 更正式；几个月就抛出一排楼，是匆匆建起；一次调查抛出一堆新问题，是带来、产生。",
+  "batch": "rework2-Q2-010"
  },
  "throw up one's hands": {
   "text": "无奈地举起双手：表示没辙了、放弃了。",
@@ -171232,8 +171232,8 @@
   "batch": "cleanup-2026-12-20"
  },
  "tie up": {
-  "text": "捆住；使忙得脱不开身；占用资金；了结；堵塞交通。",
-  "batch": "2026-12-20-round-15"
+  "text": "核心是“用绳子拴牢”：船、马是拴住；人被活儿拴牢了，是忙得脱不开身（be tied up）；钱、电话被拴在一处，别处用不了，是占用；最后打个结，是办妥、了结。",
+  "batch": "rework2-Q2-010"
  },
  "tie up loose ends": {
   "text": "把散开的线头系好：处理收尾的零星事务。",
@@ -171556,8 +171556,8 @@
   "batch": "cleanup-2026-12-20"
  },
  "time out": {
-  "text": "比赛中的暂停；休息片刻；家长让孩子去角落冷静一下的惩罚；电脑连接超时。",
-  "batch": "repair-P1-025"
+  "text": "字面是“时间之外”，等于说“表先停一停”：教练一比手势，是比赛暂停；忙中抽身，是休息片刻；孩子闹得凶，让他去墙角坐几分钟，是隔离冷静。",
+  "batch": "rework2-Q2-010"
  },
  "time out of mind": {
   "text": "旧式说法：远到没人记得的时候，自古以来。",
@@ -172044,8 +172044,8 @@
   "batch": "repair-P1-025"
  },
  "to begin with": {
-  "text": "首先，列举理由的第一条；起初、原本，To begin with, I didn't like him。",
-  "batch": "repair-P1-025"
+  "text": "字面是“从头说起”：列理由时头一条，是首先，后面还有第二、第三；讲经过时最早的样子，是起初、原本，多半后来变了。",
+  "batch": "rework2-Q2-010"
  },
  "to blame": {
   "text": "应该负责、该怪的，Who is to blame?，主动形式表示被动意思。",
@@ -172164,8 +172164,8 @@
   "batch": "cleanup-2026-12-20"
  },
  "to no end": {
-  "text": "努力了却毫无结果；美国口语里也表示“极其、非常”，同 no end，annoyed me to no end。",
-  "batch": "repair-P1-025"
+  "text": "字面是“没有 end”，看 end 指什么：指“目的”，忙了半天没达到，是毫无结果；指“尽头”，烦得没有尽头，是美国口语的极其（annoy me to no end）。",
+  "batch": "rework2-Q2-010"
  },
  "to no purpose": {
   "text": "-",
@@ -172908,8 +172908,8 @@
   "batch": "repair-B-005"
  },
  "tool up": {
-  "text": "给工厂配备新设备；英国口语里带上武器。",
-  "batch": "repair-P1-025"
+  "text": "tool 是“工具”，字面是“把家伙备齐”：工厂要造新车型，先换上新机器，是配备设备；英国街头混混说的“家伙”是刀枪，就是带上武器。",
+  "batch": "rework2-Q2-010"
  },
  "toolbar": {
   "text": "-",
@@ -173064,12 +173064,12 @@
   "batch": "cleanup-2026-12-20"
  },
  "top off": {
-  "text": "把杯子、油箱加满到顶；以某事圆满结束，top off the evening with dessert。",
-  "batch": "repair-P1-025"
+  "text": "top 是“顶”，字面是“把最上头补上”：杯子、油箱差一点就满，是加满；一顿好饭最后再来份甜点，把最上头补上，是圆满结束。",
+  "batch": "rework2-Q2-010"
  },
  "top out": {
-  "text": "价格、数字升到最高点不再涨，top out at $100；建筑封顶。",
-  "batch": "repair-P1-025"
+  "text": "top 是“顶”，字面是“到顶了”：气温、价格爬到某个数就不再往上，是达到顶点（top out at）；大楼架上最高的那根梁，是封顶。",
+  "batch": "rework2-Q2-010"
  },
  "top secret": {
   "text": "最高级别的机密，只有极少数人能接触。",
@@ -173088,8 +173088,8 @@
   "batch": "repair-P1-038"
  },
  "top up": {
-  "text": "英国说法：把杯子、油箱加满；给手机、交通卡充值；把不足的补齐。",
-  "batch": "repair-P1-025"
+  "text": "英国人说的“往上添到顶”，差多少补多少：客人的茶喝掉半杯，是添满；手机话费快没了，是充值；工资不够花，靠打零工补，是补足。",
+  "batch": "rework2-Q2-010"
  },
  "top-down": {
   "text": "自上而下的。bottom-up 是自下而上。",
@@ -173472,8 +173472,8 @@
   "batch": "cleanup-2026-12-20"
  },
  "touch up": {
-  "text": "小修小补：补妆、补漆、润色照片；英国口语里对人动手动脚。",
-  "batch": "repair-P1-025"
+  "text": "touch 是“碰”，字面是“这儿那儿轻轻碰几下”：口红、掉漆、照片，不重做，只碰几下，是修饰、补；在人身上这么碰，就是英国口语的动手动脚。",
+  "batch": "rework2-Q2-010"
  },
  "touch upon": {
   "text": "像手指轻轻碰一下：简略地提到一个话题，不深入展开。",
@@ -173724,8 +173724,8 @@
   "batch": "cleanup-2026-12-20"
  },
  "town hall": {
-  "text": "市政厅；美国指政客、公司领导与民众或员工面对面交流的公开会议。",
-  "batch": "repair-P1-025"
+  "text": "字面是“全镇人聚头的大厅”：镇上办公、开会的那栋楼，是市政厅；美国的候选人、老板站在大厅里让大家随便问，这种会也叫 town hall，是公开座谈会。",
+  "batch": "rework2-Q2-010"
  },
  "town house": {
   "text": "几栋相连的联排住宅；英式指贵族在城里的宅邸（相对乡间庄园）。",
@@ -173956,8 +173956,8 @@
   "batch": "repair-P1-038"
  },
  "trade secret": {
-  "text": "公司不公开的配方、技术等商业机密；幽默说法里个人的独门秘诀。",
-  "batch": "repair-P1-025"
+  "text": "trade 是“行业、买卖”，字面是“这一行里不外传的”：可乐的配方锁在保险柜里，是商业机密；问奶奶饼为什么这么香，她笑着不说，是打趣的秘诀。",
+  "batch": "rework2-Q2-010"
  },
  "trade surplus": {
   "text": "-",
@@ -175292,8 +175292,8 @@
   "batch": "cleanup-2026-12-20"
  },
  "trip up": {
-  "text": "把人绊倒；设圈套让人说错话、出错，trip sb up with tricky questions。",
-  "batch": "repair-P1-025"
+  "text": "字面是“脚下一绊”：绊在石头、电线上，是绊倒；考试、答话时像脚下一绊，栽在一个小地方，是出错；记者故意伸出这只脚，是设圈套使人说错。",
+  "batch": "rework2-Q2-010"
  },
  "trip wire": {
   "text": "-",
@@ -175488,8 +175488,8 @@
   "batch": "cleanup-2026-12-20"
  },
  "trouble spot": {
-  "text": "经常爆发冲突的动乱地区；机器、计划里常出问题的地方。",
-  "batch": "repair-P1-025"
+  "text": "spot 是“点”，像地图上冒火的点：动不动就打起来的边境、街区，是动乱地区；机器、计划里老在这一处坏，是常出问题的地方。",
+  "batch": "rework2-Q2-010"
  },
  "troublemaker": {
   "text": "-",
@@ -175836,8 +175836,8 @@
   "batch": "cleanup-2026-12-20"
  },
  "try out": {
-  "text": "试用新方法、新产品；参加球队、剧团的选拔，tryout 是选拔赛。",
-  "batch": "repair-P1-026"
+  "text": "字面是“拿出来试一把”：新车、新办法先用用看，是试用，try 只说尝试，try out 是要看好不好用；把自己拿出来给教练试，是参加选拔（try out for）。",
+  "batch": "rework2-Q2-010"
  },
  "try someone's patience": {
   "text": "-",
@@ -176240,24 +176240,24 @@
   "batch": "repair-P1-026"
  },
  "turn around": {
-  "text": "转身；扭亏为盈；完成订单；竟然（turn around and say）。",
-  "batch": "2026-12-20-round-15"
+  "text": "字面是“转个一百八十度”：人、车是转身、掉头；亏钱的公司、糟糕的局面转过来，是好转、扭亏为盈；接了活儿转手就交回去，是完成订单。",
+  "batch": "rework2-Q2-010"
  },
  "turn aside": {
-  "text": "身子、目光转向一边避开；对请求、批评不予理会。",
-  "batch": "repair-P1-026"
+  "text": "aside 是“旁边”，字面是“往旁边一偏”：迎面走来不想见的人，身子一偏，是避开；别人的问题、批评过来，也往旁边一偏不接，是不理会、拒绝。",
+  "batch": "rework2-Q2-010"
  },
  "turn away": {
-  "text": "把脸转过去不看；把人拒之门外，turn away refugees；背弃信仰、朋友。",
-  "batch": "repair-P1-026"
+  "text": "字面是“把脸扭开”：血淋淋的场面不忍看，是转过脸去；客满了，店家对排队的人扭开脸，是拒之门外；对信仰、老朋友也扭开脸，是离弃（turn away from）。",
+  "batch": "rework2-Q2-010"
  },
  "turn away from": {
   "text": "转身背过脸去；比喻放弃某种做法，不再支持。",
   "batch": "repair-P2-010"
  },
  "turn back": {
-  "text": "掉头往回走；把人挡回去；比喻改变主意回头，There's no turning back。",
-  "batch": "repair-P1-026"
+  "text": "字面是“掉头往回”：雪太大，走到半路是折返；边境的兵叫人掉头，是把人挡回去；婚都订了，不能掉头了，是没法反悔（no turning back）。",
+  "batch": "rework2-Q2-010"
  },
  "turn back the clock": {
   "text": "-",
@@ -176272,8 +176272,8 @@
   "batch": "repair-P1-026"
  },
  "turn in": {
-  "text": "上交；告发自首；上床睡觉；交出成绩。",
-  "batch": "2026-12-20-round-15"
+  "text": "字面是“转交进去”：作业、捡到的钱包交进去，是上交、交还；把坏人或自己交进警察局，是告发、自首；把自己交进被窝，是口语的上床睡觉。",
+  "batch": "rework2-Q2-010"
  },
  "turn in one's grave": {
   "text": "英式：死者在坟墓里翻身：若在世一定会震惊、愤怒。",
@@ -176328,12 +176328,12 @@
   "batch": "repair-P2-016"
  },
  "turn off": {
-  "text": "关掉电器、水龙头；从大路拐进小路；口语里让人反感、失去兴趣，turn-off 是让人扫兴的东西。",
-  "batch": "repair-P1-026"
+  "text": "off 是“断开、离开”，像一拧，断开：灯、水龙头是关掉；车和大路断开，是拐下去；一句脏话让人的兴致一下断开，是使反感、没了兴趣。",
+  "batch": "rework2-Q2-010"
  },
  "turn on": {
-  "text": "打开电器；突然翻脸攻击，The dog turned on him；让人兴奋、感兴趣；取决于某关键点。",
-  "batch": "repair-P1-026"
+  "text": "on 是“接通”，像一拧，接通：灯、水龙头是打开；人的兴致接通了，是使兴奋、感兴趣；on 又是“冲着”，狗忽然转身冲着主人咬，是突然攻击、翻脸。",
+  "batch": "rework2-Q2-010"
  },
  "turn on a dime": {
   "text": "-",
@@ -176372,16 +176372,16 @@
   "batch": "cleanup-2026-12-20"
  },
  "turn out": {
-  "text": "结果是（it turns out）；关灯；到场；大量生产；赶走。",
-  "batch": "2026-12-20-round-15"
+  "text": "字面是“翻出来”，核心是“翻出来见分晓”：谜底翻出来，是结果是、原来是（it turns out that）；人从家里出来，是出席、到场；工厂一批批往外出货，是生产；灯灭了是关掉。",
+  "batch": "rework2-Q2-010"
  },
  "turn out to be": {
   "text": "-",
   "batch": "cleanup-2026-12-20"
  },
  "turn over": {
-  "text": "翻转；移交；营业额为；反复考虑；发动机启动。",
-  "batch": "2026-12-20-round-15"
+  "text": "over 是“到另一面”，核心是“翻到另一面”：人、煎饼是翻身、翻转；东西从我这面翻到你那面，是移交；货卖出去钱翻回来，转了多少是营业额；在脑子里翻来翻去，是反复考虑。",
+  "batch": "rework2-Q2-010"
  },
  "turn over a new leaf": {
   "text": "-",
@@ -176456,8 +176456,8 @@
   "batch": "cleanup-2026-12-20"
  },
  "turn to": {
-  "text": "求助于；转向话题；翻到某页；变成；染上恶习。",
-  "batch": "2026-12-20-round-15"
+  "text": "字面是“转身朝着它”：有难处，转身朝着朋友、上帝，是求助于；话头转过去，是转而谈到；书翻到那儿，是翻到第几页；冰转成水、爱转成恨，是变成。",
+  "batch": "rework2-Q2-010"
  },
  "turn to good account": {
   "text": "正式用语：把某事转化为有利条件，充分利用。",
@@ -176472,8 +176472,8 @@
   "batch": "repair-P2-010"
  },
  "turn up": {
-  "text": "意外出现；失物找到；调高；翻起改短。",
-  "batch": "2026-12-20-round-15"
+  "text": "字面是“往上翻”，核心是“翻着翻着冒出来”：没约好的人冒出来，是出现、到来，比 arrive 多一点意外；丢了的钥匙冒出来，是被找到；旋钮往上拧，是调高。",
+  "batch": "rework2-Q2-010"
  },
  "turn up for the books": {
   "text": "-",
@@ -176984,8 +176984,8 @@
   "batch": "repair-D-040"
  },
  "two-way street": {
-  "text": "双向通行的街道；比喻需要双方互相付出的关系，Trust is a two-way street。",
-  "batch": "repair-P1-026"
+  "text": "字面是“两边都有车来”的路，即双向街道；友谊、信任也一样，光你往我这边开不行，我也得往你那边开，是需要双方共同付出的事。",
+  "batch": "rework2-Q2-010"
  },
  "twofaced": {
   "text": "-",
@@ -180064,8 +180064,8 @@
   "batch": "cleanup-2026-12-20"
  },
  "up against": {
-  "text": "面对强大的对手或困难，be up against stiff competition；身体紧贴着某物。",
-  "batch": "repair-P1-026"
+  "text": "想成“脸贴着墙”：柜子、身体贴着墙，是紧挨着；往前走，迎面顶上强队、难题，像脸贴着墙没有退路，是面临、遭遇（be up against it）。",
+  "batch": "rework2-Q2-010"
  },
  "up against the wall": {
   "text": "被逼到墙边无路可退：走投无路、处境极其艰难。",
@@ -180100,8 +180100,8 @@
   "batch": "repair-P1-026"
  },
  "up for": {
-  "text": "愿意参加（be up for it）；待售待议；面临评选。",
-  "batch": "2026-12-20-round-15"
+  "text": "像“举手报上了名”：有人喊去爬山，你举手，是愿意参加、有兴趣（be up for it）；房子报上名等买主，是待售（up for sale）；议员报上名等人选，是面临选举。",
+  "batch": "rework2-Q2-010"
  },
  "up for grabs": {
   "text": "摆在那里谁伸手都能抢：人人都有机会争取的职位、奖项。",
@@ -180112,8 +180112,8 @@
   "batch": "cleanup-2026-12-20"
  },
  "up front": {
-  "text": "事先先付钱，pay up front；为人坦率不隐瞒；坐在前排。",
-  "batch": "repair-P1-026"
+  "text": "字面是“摆在最前头”：活儿还没干，钱先摆出来，是预先付款；丑话先说、缺点先讲，是坦率不隐瞒；坐车、听课坐在最前头，是在前排。",
+  "batch": "rework2-Q2-010"
  },
  "up hill and down dale": {
   "text": "-",
@@ -180188,16 +180188,16 @@
   "batch": "cleanup-2026-12-20"
  },
  "up to": {
-  "text": "多达；由…决定（It's up to you）；在搞鬼（What are you up to?）；能胜任。",
-  "batch": "2026-12-20-round-15"
+  "text": "核心是“一直够到那儿”：数目、日子够到那儿为止，是多达、直到；力气够得到，是能胜任；事情到你手上为止，是由你决定（up to you）；在偷偷忙什么，是在搞鬼。",
+  "batch": "rework2-Q2-010"
  },
  "up to a point": {
   "text": "在一定程度上同意，但有保留，比 partly 更口语。",
   "batch": "repair-P1-038"
  },
  "up to date": {
-  "text": "最新的、跟得上时代的；了解最新情况，keep me up to date；工作没有积压。",
-  "batch": "repair-P1-026"
+  "text": "date 是“日期”，字面是“跟到了今天”：地图、软件跟到了今天，是最新的；人的消息跟到了今天，是了解最新情况；账和活儿跟到了今天，是没有拖欠。",
+  "batch": "rework2-Q2-010"
  },
  "up to here": {
   "text": "-",
@@ -181200,8 +181200,8 @@
   "batch": "2026-12-19-collection"
  },
  "vantage point": {
-  "text": "能看清楚周围的高处有利位置；比喻看问题的角度。",
-  "batch": "repair-P1-026"
+  "text": "vantage 和 advantage（优势）是一家，说的是“站得高看得全的那个点”：山顶、塔楼，是有利的观察位置；从老师、从孩子那个点看过去，是看问题的角度。",
+  "batch": "rework2-Q2-010"
  },
  "vape": {
   "text": "来自 vapor（蒸汽）：抽电子烟，吸的是加热烟油产生的雾气而非燃烧的烟；名词是电子烟设备本身。",
@@ -181856,8 +181856,8 @@
   "batch": "repair-P1-038"
  },
  "very well": {
-  "text": "非常好；正式说法里“好吧”，带勉强；may very well 是很可能。",
-  "batch": "repair-P1-026"
+  "text": "字面是“很好”，全看口气：夸人唱得好，是非常好；板着脸只答这两个字，是“好吧、行”，心里并不情愿；may very well 是“完全有理由”，即很可能。",
+  "batch": "rework2-Q2-010"
  },
  "vesicle": {
   "text": "拉丁语“小膀胱”：细胞里包着物质运输的小囊泡；皮肤上冒出的透明小水疱，如水痘、疱疹，比 blister 更小。",
@@ -183172,8 +183172,8 @@
   "batch": "2026-12-20-round-02"
  },
  "wait a minute": {
-  "text": "等一下；突然想到问题或不同意时说“等等，不对啊”。",
-  "batch": "repair-P1-026"
+  "text": "字面是“等一分钟”，其实是先停一下：对催你的人说，是等一下；听着听着觉得哪儿不对，叫对方和自己都先停一下，是等等，不对。",
+  "batch": "rework2-Q2-010"
  },
  "wait a second": {
   "text": "“等一下”；也用来打断：慢着，好像不对。",
@@ -183220,8 +183220,8 @@
   "batch": "cleanup-2026-12-20"
  },
  "wait on": {
-  "text": "在餐厅为客人服务，wait on tables；等待结果、消息。",
-  "batch": "repair-P1-026"
+  "text": "字面是“守在一旁听吩咐”：服务员守在桌边，是招待、为客人服务；人守着一个结果、一通电话，是等待；等人一般说 wait for，等消息才说 wait on。",
+  "batch": "rework2-Q2-010"
  },
  "wait on someone hand and foot": {
   "text": "从手到脚都伺候到：无微不至地服侍某人，常带纵容的意味。",
@@ -183244,8 +183244,8 @@
   "batch": "cleanup-2026-12-20"
  },
  "wait up": {
-  "text": "晚上不睡等人回来，Don't wait up for me；美国口语里“等等我”。",
-  "batch": "repair-P1-026"
+  "text": "up 是“没躺下”：过了半夜还没躺下，等孩子回家，是熬夜等人；走在后头的人喊 Wait up! 是美国口语的停下来等等我；都是为了等人，先别歇、先别走。",
+  "batch": "rework2-Q2-010"
  },
  "wait up for": {
   "text": "熬夜不睡等某人回家；美式也指停下脚步等一等。",
@@ -183288,8 +183288,8 @@
   "batch": "2026-12-20-round-02"
  },
  "wake up": {
-  "text": "醒来、叫醒；终于意识到问题，wake up to the danger。",
-  "batch": "repair-P1-026"
+  "text": "字面是“眼睛睁开了”：早上闹钟响，是醒来、叫醒；一直不当回事，忽然像眼睛睁开了，看见危险就在跟前，是开始意识到（wake up to）。",
+  "batch": "rework2-Q2-010"
  },
  "wake up and smell the coffee": {
   "text": "-",
@@ -183344,12 +183344,12 @@
   "batch": "repair-P2-017"
  },
  "walk away": {
-  "text": "一走了之、撒手不管，walk away from a deal；事故中毫发无伤地走出来。",
-  "batch": "repair-P1-026"
+  "text": "谈不拢、过不下去，不吵了，“转身走掉”，是一走了之、抽身不管（walk away from）；车撞烂了，人还能自己转身走掉，是安然脱身。",
+  "batch": "rework2-Q2-010"
  },
  "walk away with": {
-  "text": "轻轻松松赢走奖项；口语里顺手拿走别人的东西。",
-  "batch": "repair-P1-026"
+  "text": "字面是“拿着就走了”，一点不费劲：奖杯拿着就走了，是轻松赢得；别人的伞、笔拿着就走了，是顺手拿走、偷走，口语。",
+  "batch": "rework2-Q2-010"
  },
  "walk back": {
   "text": "美国说法：沿原路走回去：收回或淡化之前说过的话，政界常用。",
@@ -183376,8 +183376,8 @@
   "batch": "repair-P1-038"
  },
  "walk into": {
-  "text": "撞上；落入圈套；轻松得到工作。",
-  "batch": "2026-12-20-round-15"
+  "text": "字面是“没留神走了进去”：低头看手机，走到玻璃门上，是撞上；别人布好的圈套走了进去，是不慎陷入；一毕业就走进一份好工作，是轻松得到。",
+  "batch": "rework2-Q2-010"
  },
  "walk it off": {
   "text": "-",
@@ -183396,8 +183396,8 @@
   "batch": "repair-P2-011"
  },
  "walk off": {
-  "text": "突然走开；散步消食、缓解疼痛，walk off a big meal。",
-  "batch": "repair-P1-026"
+  "text": "字面是“抬脚就走开”：话没说完，人一扭头，是突然走开；吃撑了、腿抽筋了，走一走让它也离开，是靠散步消除（walk sth off）。",
+  "batch": "rework2-Q2-010"
  },
  "walk off with": {
   "text": "不费力气就把奖杯带走：轻松夺冠；口语里也指把别人的东西顺手拿走。",
@@ -183420,8 +183420,8 @@
   "batch": "repair-P1-038"
  },
  "walk out": {
-  "text": "生气地离开会场；工人罢工；walk out on sb 是抛弃家人伴侣。",
-  "batch": "repair-P1-026"
+  "text": "字面是“起身走出去”，拿走人表示不满：戏太烂、话太难听，是愤然离场；工人放下活儿一起走出去，是罢工；丢下老婆孩子走出去，是抛弃（walk out on）。",
+  "batch": "rework2-Q2-010"
  },
  "walk out of": {
   "text": "起身走出去不再回来：愤然离场表示抗议；walk out on sb 则是抛弃某人。",
@@ -183444,8 +183444,8 @@
   "batch": "cleanup-2026-12-20"
  },
  "walk the streets": {
-  "text": "自由安全地在街上走，It's not safe to walk the streets at night；委婉地指做街头妓女。",
-  "batch": "repair-P1-026"
+  "text": "字面是“在街上走来走去”：夜里也敢出门，是自由、安全地在街上走；女人夜里这么走着等客人，是委婉说的当街头妓女；用在女性身上要小心。",
+  "batch": "rework2-Q2-010"
  },
  "walk the talk": {
   "text": "嘴上怎么说，脚下就怎么走：言出必行、说到做到，比 keep one's word 更强调行动。",
@@ -183460,8 +183460,8 @@
   "batch": "repair-P1-038"
  },
  "walk through": {
-  "text": "一步一步带人过一遍流程，walk sb through it；演员走台排练。",
-  "batch": "repair-P1-026"
+  "text": "字面是“带着走一遍”：像领人看房子，一步一停地说，是逐步讲解（walk sb through sth）；演员不带戏，先把站哪儿、往哪儿走走一遍，是走台、排练。",
+  "batch": "rework2-Q2-010"
  },
  "walk up to": {
   "text": "-",
@@ -183692,8 +183692,8 @@
   "batch": "repair-P1-026"
  },
  "war cry": {
-  "text": "冲锋时的呐喊；比喻政治运动的战斗口号。",
-  "batch": "repair-P1-026"
+  "text": "字面是“打仗时的喊声”，就是冲锋时那一嗓子：给自己壮胆、吓对手，是呐喊；政党、球迷也要有一句人人会喊的，是战斗口号。",
+  "batch": "rework2-Q2-010"
  },
  "war effort": {
   "text": "战争期间后方民众种菜、捐钱、进工厂造武器等支援前线的全民努力。",
@@ -183832,8 +183832,8 @@
   "batch": "repair-P2-011"
  },
  "warm up": {
-  "text": "变暖和；运动前热身；把剩饭热一热；气氛、观众活跃起来。",
-  "batch": "repair-P1-026"
+  "text": "核心是“慢慢热起来”：天、屋子是变暖；身子动开了再上场，是热身；剩饭是热一热；刚见面冷冷的，聊着聊着话多了，是气氛、人活跃起来。",
+  "batch": "rework2-Q2-010"
  },
  "warmly": {
   "text": "warm 的副词：像老朋友一样握手拥抱、笑脸相迎地（welcome warmly）；裹得严严实实、不怕冻地（dress warmly 穿厚点）。",
@@ -184200,8 +184200,8 @@
   "batch": "cleanup-2026-12-20"
  },
  "water down": {
-  "text": "往酒、饮料里掺水稀释；比喻把计划、规定弱化，watered-down version。",
-  "batch": "repair-P1-026"
+  "text": "字面是“兑水兑淡了”：酒、果汁是掺水稀释；一份厉害的法案、一篇狠话，为了不得罪人，改来改去兑淡了，是缓和、削弱，多有不满。",
+  "batch": "rework2-Q2-010"
  },
  "water main": {
   "text": "埋在街道下面的自来水总管道，爆裂时会淹街。",
@@ -184480,8 +184480,8 @@
   "batch": "repair-P1-039"
  },
  "way of life": {
-  "text": "一个群体的生活方式；习以为常的事，Hard work is a way of life for them。",
-  "batch": "repair-P1-026"
+  "text": "字面是“过日子的路子”：草原上的人放羊、搬家，日子就这么过，是生活方式；堵车、加班天天有，也成了日子的一部分，是习以为常的事。",
+  "batch": "rework2-Q2-010"
  },
  "way of the world": {
   "text": "世道就是这样：不公平但普遍的社会常情，只能接受。",
@@ -184492,12 +184492,12 @@
   "batch": "rework2-Q2-009"
  },
  "way out": {
-  "text": "英国说法：出口；比喻摆脱困境的办法。",
-  "batch": "repair-P1-026"
+  "text": "字面是“走得出去的路”：英国的地铁、影院墙上写着的，是出口，美国写 Exit；欠了债、吵僵了，也在找一条走得出去的路，是出路、办法。",
+  "batch": "rework2-Q2-010"
  },
  "way station": {
-  "text": "旅途中途停靠的小站；比喻通往目标途中的过渡阶段。",
-  "batch": "repair-P1-026"
+  "text": "字面是“半路上歇脚的站”：美国大站之间停一停的小站；一份工作、一段日子，知道自己不会久留，只是歇脚，是过渡阶段。",
+  "batch": "rework2-Q2-010"
  },
  "way to go": {
   "text": "字面是“该走的路”：看人进了球、升了职，喊一声这条路走对了，是干得好；几个办法比来比去，说这条路走对了，是最好的选择、该走的路（be the way to go）。",
@@ -184632,8 +184632,8 @@
   "batch": "repair-P1-026"
  },
  "wear down": {
-  "text": "把鞋底磨薄；用持续压力把人磨得疲惫屈服，wear down the opposition。",
-  "batch": "repair-P1-026"
+  "text": "wear 是“磨损”，核心是“一点点磨薄”：鞋跟、台阶是磨损；天天缠、天天谈，把人的力气和耐心也磨薄，是使疲惫、最后屈服。",
+  "batch": "rework2-Q2-010"
  },
  "wear many hats": {
   "text": "-",
@@ -184644,16 +184644,16 @@
   "batch": "repair-P1-026"
  },
  "wear on": {
-  "text": "时间慢慢流逝，as the evening wore on；某事让人渐渐心烦。",
-  "batch": "repair-P1-026"
+  "text": "wear 是“磨损”，核心是“慢慢磨着往前”：会议、冬天一点点磨过去，嫌它长，是时间慢慢过去；一种声音、一个人老在你神经上磨，是使人渐渐心烦。",
+  "batch": "rework2-Q2-010"
  },
  "wear one's heart on one's sleeve": {
   "text": "-",
   "batch": "cleanup-2026-12-20"
  },
  "wear out": {
-  "text": "把衣服鞋子穿破、东西用坏；把人累垮，worn out 是筋疲力尽。",
-  "batch": "repair-P1-026"
+  "text": "out 是“到头”，核心是“磨到不能用”：鞋、衣服、电池是穿破、用坏；人干了一天，也像被用坏了，是筋疲力尽（be worn out），比 tired 重得多。",
+  "batch": "rework2-Q2-010"
  },
  "wear out one's welcome": {
   "text": "把主人的欢迎都用光了：待得太久、来得太勤，惹人厌烦。",
@@ -185064,8 +185064,8 @@
   "batch": "cleanup-2026-12-20"
  },
  "well up": {
-  "text": "泪水在眼眶里涌上来；某种感情涌上心头。",
-  "batch": "repair-P1-026"
+  "text": "这个 well 就是“井、泉”的那个词，字面是“像井水往上冒”：眼眶里一下满了，是泪水涌出；说不清的难过、骄傲从底下冒上来，是涌上心头。",
+  "batch": "rework2-Q2-010"
  },
  "well versed in": {
   "text": "-",
@@ -185304,8 +185304,8 @@
   "batch": "repair-P1-026"
  },
  "what about": {
-  "text": "提建议“……怎么样”；问“那……呢”。",
-  "batch": "repair-P1-026"
+  "text": "字面是“那这个呢”，把一样东西推到对方面前：推的是个主意，如周六去看海，是提建议的……怎么样；推的是漏掉的人和事，是那……呢、……怎么办。",
+  "batch": "rework2-Q2-010"
  },
  "what are friends for": {
   "text": "朋友不就是这个用处吗：互相帮忙应该的，何必客气，回应感谢时说。",
@@ -185348,8 +185348,8 @@
   "batch": "repair-P1-026"
  },
  "what if": {
-  "text": "要是……怎么办，表达担心；提建议“要是……怎么样”。",
-  "batch": "repair-P1-026"
+  "text": "字面是“假如真这样呢”：往坏处想，假如真这样，赶不上车、他不来，是要是……怎么办；往新鲜处想，咱们换条路走，是要是……怎么样，试探着提建议。",
+  "batch": "rework2-Q2-010"
  },
  "what in the world": {
   "text": "口语：到底、究竟是什么，在疑问词后加强语气，同 what on earth。",
@@ -186420,8 +186420,8 @@
   "batch": "repair-B-001"
  },
  "why not": {
-  "text": "“何不……”提建议，Why not try again?；同意时“好啊，有何不可”。",
-  "batch": "repair-P1-027"
+  "text": "字面是“为什么不”，等于说“有什么不行的呢”：放在动词前，劝人试一试，是何不……；别人邀你，你这么答，是好啊、有何不可，爽快但不算热烈。",
+  "batch": "rework2-Q2-010"
  },
  "why on earth": {
   "text": "究竟为什么，on earth 加强疑问语气，带惊讶或不满。",
@@ -186484,8 +186484,8 @@
   "batch": "repair-P1-027"
  },
  "wide open": {
-  "text": "门窗大开；比赛胜负完全难料；毫无防备、容易被攻击批评，wide open to criticism。",
-  "batch": "repair-P1-027"
+  "text": "字面是“敞得大大的”：门、眼睛是大开的；胜负的门还敞着，谁都可能赢，是胜负难料；身上没遮没挡，是易受攻击、批评（wide open to）。",
+  "batch": "rework2-Q2-010"
  },
  "wide-eyed": {
   "text": "wide + eyed：吃惊、好奇时瞪大眼睛的（看魔术看得目瞪口呆的孩子）；天真、没见过世面的（初来乍到的愣头青）。",
@@ -186596,8 +186596,8 @@
   "batch": "cleanup-2026-12-20"
  },
  "wild card": {
-  "text": "牌戏里可以当任何牌用的百搭牌；难以预测的人或因素；体育外卡；计算机通配符。",
-  "batch": "repair-P1-027"
+  "text": "牌里“能当任何牌的那张”，是百搭牌；谁也说不准它会变成什么，于是指难以预测的人或因素；没按成绩入围、特别给的名额，是外卡；电脑里顶替任何字符的，是通配符。",
+  "batch": "rework2-Q2-010"
  },
  "wild child": {
   "text": "放荡不羁、爱玩爱闹、让父母头疼的年轻人。",
@@ -186868,8 +186868,8 @@
   "batch": "cleanup-2026-12-20"
  },
  "wind up": {
-  "text": "最终落得某种境地，wind up in jail；结束会议、关闭公司；给钟表上发条；英国口语里故意逗人生气。",
-  "batch": "repair-P1-027"
+  "text": "wind 是“绕、拧”，核心是“一圈圈绕到头”：绕来绕去到了头，是最终落得；会议绕到头，是收尾；发条拧紧，是上弦；把人拧得上火，是英国口语的故意逗弄。",
+  "batch": "rework2-Q2-010"
  },
  "wind up with": {
   "text": "-",
@@ -188388,20 +188388,20 @@
   "batch": "cleanup-2026-12-20"
  },
  "work of art": {
-  "text": "艺术作品；比喻做得精美绝伦的东西，The cake was a work of art。",
-  "batch": "repair-P1-027"
+  "text": "字面是“艺术的作品”，画、雕像都是；一个蛋糕、一道菜本来不算，可做得精致得让人舍不得动，就夸它也是花了心思做出来的艺术，即精美绝伦的东西。",
+  "batch": "rework2-Q2-010"
  },
  "work off": {
-  "text": "通过运动消耗掉热量、发泄掉怒气；做工抵债。",
-  "batch": "repair-P1-027"
+  "text": "off 是“去掉”，核心是“靠干活、出汗去掉”：吃多的肉、憋着的火，跑几圈去掉，是消耗、发泄；没钱还，给人干活把账去掉，是做工抵债。",
+  "batch": "rework2-Q2-011"
  },
  "work off steam": {
   "text": "-",
   "batch": "cleanup-2026-12-20"
  },
  "work on": {
-  "text": "正在做某个项目、改进某方面；设法说服某人，I'm working on him。",
-  "batch": "repair-P1-027"
+  "text": "on 是“在上头”，核心是“在它上头下功夫”：在一本书、一口英语上头下功夫，是从事、改进；在一个还没点头的人身上下功夫，是设法说服。",
+  "batch": "rework2-Q2-011"
  },
  "work one's fingers to the bone": {
   "text": "干活干到手指只剩骨头：拼命劳作，累得要死。",
@@ -188424,16 +188424,16 @@
   "batch": "repair-P2-017"
  },
  "work out": {
-  "text": "健身锻炼；想办法弄明白、算出来；事情顺利有好结果，It'll work out；总额合计为。",
-  "batch": "repair-P1-027"
+  "text": "out 是“出来”，核心是“一步步做出结果”：题目、办法做出来，是算出、想出；事情自己走出好结果，是进展顺利；在健身房把身材练出来，是锻炼身体。",
+  "batch": "rework2-Q2-011"
  },
  "work out for the best": {
   "text": "事情最后的结果反而是最好的，坏事变好事。",
   "batch": "repair-P2-017"
  },
  "work over": {
-  "text": "口语：把人痛打一顿；把文稿反复修改琢磨。",
-  "batch": "repair-P1-027"
+  "text": "字面是“从头到脚收拾一遍”：打手把人按在墙角收拾，是口语的痛打；作者把稿子从头到尾收拾，是仔细修改、反复琢磨。",
+  "batch": "rework2-Q2-011"
  },
  "work overtime": {
   "text": "-",
@@ -188468,8 +188468,8 @@
   "batch": "repair-P1-039"
  },
  "work through": {
-  "text": "通过思考、交谈逐步解决问题或消化情绪；一项项处理完。",
-  "batch": "repair-P1-027"
+  "text": "through 是“穿过”，核心是“一点点穿过去”：伤心事、心结不绕开，想它、谈它，是逐步克服；一摞文件从上到下，是逐项处理完。",
+  "batch": "rework2-Q2-011"
  },
  "work to rule": {
   "text": "英国说法：工人故意死守每一条规章、不多干一点，以此怠工抗议。",
@@ -188480,8 +188480,8 @@
   "batch": "repair-P2-011"
  },
  "work up": {
-  "text": "逐步激起兴趣、鼓起勇气；把人弄得激动生气；逐步上升到，work up to。",
-  "batch": "repair-P1-027"
+  "text": "up 是“往上”，核心是“一点点往上攒”：攒出胃口、攒出胆子，是激起、鼓起；火气越攒越高，是激动、生气；从小处一步步上去，是逐步发展到（work up to）。",
+  "batch": "rework2-Q2-011"
  },
  "work up an appetite": {
   "text": "-",
@@ -189188,12 +189188,12 @@
   "batch": "cleanup-2026-12-20"
  },
  "write down": {
-  "text": "把话、信息写下来记住；会计上降低资产的账面价值。",
-  "batch": "repair-P1-027"
+  "text": "down 是“落下、往下”，说的是往纸上落、往下写：怕忘，把电话落到纸上，是记下；账本上把一批旧货的价钱往下写，是减记账面价值。",
+  "batch": "rework2-Q2-011"
  },
  "write in": {
-  "text": "写信给媒体；选票上填名（美）。",
-  "batch": "2026-12-20-round-15"
+  "text": "in 是“往里”，字面是“往里头写”：听众把意见写了寄进电台，是写信去；美国选票上没有你中意的人，自己把名字写进空格，是写入候选人。",
+  "batch": "rework2-Q2-011"
  },
  "write in for": {
   "text": "-",
@@ -189204,8 +189204,8 @@
   "batch": "repair-P1-039"
  },
  "write off": {
-  "text": "注销坏账；认定没戏而放弃；车撞报废（英）。",
-  "batch": "2026-12-20-round-15"
+  "text": "off 是“去掉”，核心是“从账本上划掉”：收不回来的钱，是注销、勾销；一个人、一支队早早被划掉，是认定没希望而放弃；车撞烂了、修不如买，是英国说的报废。",
+  "batch": "rework2-Q2-011"
  },
  "write off as": {
   "text": "把某人某事看作失败、没用，从此不再当回事。",
@@ -189216,16 +189216,16 @@
   "batch": "cleanup-2026-12-20"
  },
  "write out": {
-  "text": "完整地写出来；开支票；把角色从电视剧剧本里写没。",
-  "batch": "repair-P1-027"
+  "text": "out 是“写全、写出去”：缩写、支票从头到尾写全，是完整写出、开支票；编剧安排一场车祸、一次远行，把角色写出剧外，是把他写没。",
+  "batch": "rework2-Q2-011"
  },
  "write the book": {
   "text": "把某领域的书都写了：是这方面的权威，he wrote the book on marketing。",
   "batch": "repair-P1-039"
  },
  "write up": {
-  "text": "把笔记、调查结果整理成正式文章或报告；美国指给违规员工记过、给司机开罚单。",
-  "batch": "repair-P1-027"
+  "text": "up 是“弄成形”，字面是“写成像样的一份”：潦草的笔记、实验数据，是整理成文；上司、警察把你犯的事写成一份交上去，是美国说的记过、开单。",
+  "batch": "rework2-Q2-011"
  },
  "write-off": {
   "text": "write + off：会计上把收不回的坏账、没价值的资产注销冲销；英式里车祸后修都不值得修、直接报废的车；口语里白白浪费、一事无成的一段时间。",
@@ -189284,8 +189284,8 @@
   "batch": "repair-P1-039"
  },
  "wrong side": {
-  "text": "布料的反面；站在不利或错误的一方，on the wrong side of the law 是违法。",
-  "batch": "repair-P1-027"
+  "text": "字面是“翻错了的那一面”：布料有线头、颜色浅、不该朝外的，是反面；人站到了不该站的那一边，和法律、历史作对，是不利的、错误的一边。",
+  "batch": "rework2-Q2-011"
  },
  "wrong side of the tracks": {
   "text": "-",
@@ -189340,8 +189340,8 @@
   "batch": "2026-12-20-round-02"
  },
  "x factor": {
-  "text": "难以言传、让人脱颖而出的特质；也指无法预测的影响因素。",
-  "batch": "repair-P1-027"
+  "text": "数学里 X 是未知数，字面是“说不清的那个 X”：有人一上台你就移不开眼，又讲不出为什么，是难以言传的特质；算来算去还有一样没法预料，是未知的影响因素。",
+  "batch": "rework2-Q2-011"
  },
  "x marks the spot": {
   "text": "藏宝图上画叉的地方就是宝藏：目标就在这儿。",
