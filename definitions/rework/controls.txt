@@ -3,13 +3,14 @@
 # 2026-12-22 owner 同意，把 price tag、run out of gas、running sore 换成 sweet spot、port of call、high road：前三条只是把两个义项各说一遍，答案标错了（被判不合格 12/12、8/10、5/7）。
 # 2026-12-22 owner 同意，把 essentially、vent 换成 everywhere、hat：前两条多数审查者判合格（合格 5 次比不合格 2 次、3 次比 1 次），后两条在 Q3-010 被三个审查者一致判不合格。
 # 2026-12-22 owner 同意，把 silky、crash 换成 recognize、attack：前两条只重复释义或漏讲“电脑崩溃”，答案标错了（被判不合格 7/7、7/8），后两条被四个审查者一致判合格。
+# 2026-12-22 owner 同意，把 peripatetic、attrition 换成 realize、concern：前两条一条讲了没加“据说”的故事（被判不合格 3/3），一条没讲“人员流失”怎么来的（4/8），答案标错了；后两条被四个审查者一致判合格。
 # [审查] 每行：答案|词|一句话|释义列表（★=常用义）|理由。答案 P=合格；F/R/L=不合格。标 * 的句子是故意造的错例。
 [审查]
 P|evoke|e- 出 + voke 叫：把藏在心底的记忆、情绪“叫”出来（The smell evoked memories of home 这味道勾起了思乡之情）。|★动词：唤起，引起（记忆、感情）|
 P|memoir|法语“回忆”：作者回顾自己一段人生经历写成的回忆录（a political memoir 政治回忆录），比 autobiography 更聚焦某段经历。|★名词：回忆录；传记|
 P|piecemeal|piece + meal 份：零零碎碎、东一块西一块地进行、缺乏整体规划的（piecemeal reforms 修修补补的改革），与 wholesale 全面的相对。|★形容词：零碎的，逐步进行的，缺乏统筹的｜★副词：零碎地，一点一点地|
 P|hoover|源自吸尘器品牌 Hoover：英式里用吸尘器吸地（hoover the carpet）；名词吸尘器；hoover up 是把食物、资源一扫而光（狼吞虎咽）。|★动词：用吸尘器清扫（英）｜★名词：吸尘器（英）｜动词：大量吸入，狼吞虎咽（hoover up）|
-P|peripatetic|希腊语“走来走去”（亚里士多德边散步边讲学，称逍遥学派）：到处奔走、居无定所的（a peripatetic life 四海为家）；在几所学校之间巡回上课的。|★形容词：到处走动的，（因工作）巡回各地的｜名词：（工作）四处奔走的人|
+P|realize|核心是“变成真的”：梦想、目标变成现实就是实现；心里“变清楚”就是意识到；资产变成钱就是变现。|★动词：意识到，认识到｜★动词：实现（梦想、目标）｜动词：变卖，变现；（出售后）得到（收益）|
 P|similar|相似但不完全一样（similar to）；比 the same 弱，比 alike 更常放在名词前（a similar case）。|★形容词：相似的（be similar to）|
 P|asphalt|石油提炼后剩下的黑色黏稠物：铺马路、停车场的沥青，夏天晒得发软发烫（asphalt road 柏油马路）。|★名词：沥青，柏油｜名词：柏油路面|
 P|sync|synchronize 的缩写：口型和声音、手机和电脑步调一致（out of sync 配音对不上嘴型）；动词同步（照片自动同步到云端）。|★名词：同步，协调一致（in / out of sync）｜★动词：（使）同步（sync with sth）|
@@ -54,7 +55,7 @@ P|patchy|patch 补丁：像打满补丁一样这里有那里没的（patchy fog 
 P|stage|核心是“一级台子”：舞台；过程中的一级就是阶段；动词是上演、举办（把事情搬上台）。|★名词：阶段｜★名词：舞台｜动词：举办；上演|
 P|labyrinth|希腊神话里关米诺牛怪的迷宫；比喻错综复杂、让人迷失的事物（a labyrinth of narrow streets 迷宫般的小巷，a labyrinth of rules）。|★名词：迷宫｜名词：错综复杂的事物（a labyrinth of）|
 P|transform|trans 跨越 + form 形态：从一种形态彻底变成另一种：改造、变换（transform into）；比 change 程度大得多。|★动词：彻底改变，改造（transform into）｜动词：变换，转变|
-P|attrition|at + tri 磨：一点点磨掉对方实力的消耗（war of attrition 消耗战）；员工离职、自然减员（staff attrition 员工流失）。|★名词：消耗，削弱（war of attrition）｜★名词：（人员）流失，自然减员|
+P|concern|核心是“和你有关、让你挂心”：涉及、关系到；担心、忧虑；关心的事；企业（a going concern）。比 worry 更正式。|★名词：担心，忧虑｜★动词：涉及，关系到｜★动词：使担心（be concerned about）｜名词：关心的事｜名词：公司，企业（a going concern）|
 P|coterminous|co + termin 边界：两地共用一条边界、接壤的（coterminous with France 与法国接壤）；范围、时间完全重合的（任期与议会届期一致）。|★形容词：有共同边界的，接壤的（coterminous with）｜★形容词：范围（或时间）完全重合的|
 P|simultaneous|在同一时刻发生的（同声传译 simultaneous interpretation）；比 at the same time 更书面。|★形容词：同时发生的，同步的|
 P|calamity|突如其来的大灾难（地震、饥荒）；比 disaster 更书面、更带不幸色彩。|★名词：灾难，灾祸|
