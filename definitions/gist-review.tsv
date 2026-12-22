@@ -1,0 +1,2394 @@
+# 词	文字哈希	代码	理由	审查文件	日期（只由 gist-verdict 追加，不手改）
+ominous	71cd7ad0	P		Q1-002	2026-12-22
+tributary	010e75ba	L	没讲“进贡、附属”怎么来的	Q1-002	2026-12-22
+synagogue	16cb9dc2	P		Q1-002	2026-12-22
+preoccupation	42acc585	P		Q1-002	2026-12-22
+anecdote	756ae4f0	P		Q1-002	2026-12-22
+meager	a269b032	P		Q1-002	2026-12-22
+wilt	9e5838f2	P		Q1-002	2026-12-22
+thwart	0b3c703a	P		Q1-002	2026-12-22
+demeanor	96e0b1a5	P		Q1-002	2026-12-22
+knack	1c5319f6	P		Q1-002	2026-12-22
+wad	3e77becb	L	没讲“一沓钞票”怎么来的	Q1-002	2026-12-22
+warden	4acdb7de	P		Q1-002	2026-12-22
+macho	7fd67826	P		Q1-002	2026-12-22
+hunch	bebda8b5	L	没讲“直觉”和“弓背”的关系	Q1-002	2026-12-22
+delicacy	f6854e71	P		Q1-002	2026-12-22
+entourage	3e660b1f	P		Q1-002	2026-12-22
+subversive	51690c88	P		Q1-002	2026-12-22
+heroine	e9ccc91a	P		Q1-002	2026-12-22
+mammoth	79688d49	P		Q1-002	2026-12-22
+obliterate	d22cfe62	P		Q1-002	2026-12-22
+evade	ebf603dd	P		Q1-002	2026-12-22
+defiance	9d2b36bc	P		Q1-002	2026-12-22
+pessimistic	b1de39b8	P		Q1-002	2026-12-22
+mortar	0f2ac60f	L	没讲“砂浆”和研钵的关系	Q1-002	2026-12-22
+cactus	42d1e853	P		Q1-002	2026-12-22
+liaison	8591e67a	P		Q1-002	2026-12-22
+scarcity	b5198102	P		Q1-002	2026-12-22
+hobble	2ac47912	P		Q1-002	2026-12-22
+convent	1bc68da5	P		Q1-002	2026-12-22
+herring	5f92f555	P		Q1-002	2026-12-22
+rake	8b8b7b13	P		Q1-002	2026-12-22
+sever	f80c805d	P		Q1-002	2026-12-22
+monastery	90b01139	R	只是把释义换个说法	Q1-002	2026-12-22
+pronouncement	8d368a71	P		Q1-002	2026-12-22
+ulcer	dc927aba	P		Q1-002	2026-12-22
+imperative	99432900	P		Q1-002	2026-12-22
+upheaval	504ad9ea	P		Q1-002	2026-12-22
+bristle	30e9a15c	P		Q1-002	2026-12-22
+deprivation	ffa64ea0	P		Q1-002	2026-12-22
+fraternity	df4e105b	P		Q1-002	2026-12-22
+deference	976fdd9e	P		Q1-002	2026-12-22
+infuse	c6db641c	P		Q1-002	2026-12-22
+illicit	594b9645	P		Q1-002	2026-12-22
+incite	a11ecd83	P		Q1-002	2026-12-22
+connotation	5a9a9719	P		Q1-002	2026-12-22
+auspices	82e7db73	P		Q1-002	2026-12-22
+allusion	34386246	P		Q1-002	2026-12-22
+jockey	1f6fb7da	P		Q1-002	2026-12-22
+barge	49d23ee4	P		Q1-002	2026-12-22
+hamper	8d76baef	L	没讲“篮子”是另一来源	Q1-002	2026-12-22
+convoy	3dfa8706	P		Q1-002	2026-12-22
+scold	55a11437	P		Q1-002	2026-12-22
+protrude	f38e9879	P		Q1-002	2026-12-22
+wail	9165cb83	P		Q1-002	2026-12-22
+blurt	98e877e8	P		Q1-002	2026-12-22
+gait	4c799680	P		Q1-002	2026-12-22
+heady	0a75ccb0	P		Q1-002	2026-12-22
+outright	cc8354e0	P		Q1-002	2026-12-22
+chute	9291b18f	P		Q1-002	2026-12-22
+ardent	704799b3	P		Q1-002	2026-12-22
+accreditation	2f439b1b	P		Q1-002	2026-12-22
+cot	52d0008d	P		Q1-002	2026-12-22
+ore	5b1aeb1f	P		Q1-002	2026-12-22
+complexion	8e269784	P		Q1-002	2026-12-22
+dispel	a6f96b43	P		Q1-002	2026-12-22
+famine	b289f2d5	W	“比 hunger 是灾难级的”是病句	Q1-002	2026-12-22
+revolt	e6345399	P		Q1-002	2026-12-22
+rink	756f472c	P		Q1-002	2026-12-22
+curtail	c5e79c59	P		Q1-002	2026-12-22
+plaster	0b7163a3	P		Q1-002	2026-12-22
+muster	8c0f3cf7	P		Q1-002	2026-12-22
+grace	cad0cdae	P		Q1-002	2026-12-22
+shrewd	d2f14d05	P		Q1-002	2026-12-22
+chic	7d16a155	P		Q1-002	2026-12-22
+envoy	8020e5ef	P		Q1-002	2026-12-22
+hysterical	9864abf1	P		Q1-002	2026-12-22
+stern	af61e135	P		Q1-002	2026-12-22
+orphanage	fb18d44e	P		Q1-002	2026-12-22
+influx	74d142a0	P		Q1-002	2026-12-22
+excursion	197e7e60	P		Q1-002	2026-12-22
+tenuous	b6215406	P		Q1-002	2026-12-22
+cocoa	10e7535d	P		Q1-002	2026-12-22
+commotion	ead53be0	P		Q1-002	2026-12-22
+outward	0114c937	P		Q1-002	2026-12-22
+clad	7267c5f3	P		Q1-002	2026-12-22
+treacherous	c35807fe	P		Q1-002	2026-12-22
+subside	e24e9c43	P		Q1-002	2026-12-22
+laden	38f40111	P		Q1-002	2026-12-22
+meticulous	dc6ea4dc	P		Q1-002	2026-12-22
+uncanny	ba85b448	P		Q1-002	2026-12-22
+improbable	80dff819	P		Q1-002	2026-12-22
+bulge	e3b89f5b	P		Q1-002	2026-12-22
+hinge	3cecca56	P		Q1-002	2026-12-22
+extravagant	3452b003	P		Q1-002	2026-12-22
+rejoice	9aab3734	P		Q1-002	2026-12-22
+tack	f834db7e	L	“方针（抢风航行）”没接上小钉	Q1-002	2026-12-22
+repercussion	cd76b9b5	P		Q1-002	2026-12-22
+impart	dc6b933c	P		Q1-002	2026-12-22
+dugout	3bde7b56	P		Q1-002	2026-12-22
+villa	ae4a3552	P		Q1-002	2026-12-22
+commando	99c416d3	P		Q1-002	2026-12-22
+bustling	4b4cc898	P		Q1-002	2026-12-22
+vantage	8e2f8b99	P		Q1-002	2026-12-22
+teeter	97f63b5b	P		Q1-002	2026-12-22
+zest	00fa13ff	P		Q1-002	2026-12-22
+foray	d4f87dc7	P		Q1-002	2026-12-22
+scalp	4c579860	L	没讲“倒卖门票”怎么来的	Q1-002	2026-12-22
+hysteria	b6ff0cb5	P		Q1-002	2026-12-22
+affidavit	1029e627	P		Q1-002	2026-12-22
+ferocious	1416bcd4	P		Q1-002	2026-12-22
+protracted	dc021757	P		Q1-002	2026-12-22
+hitch	2da6ef89	P		Q1-002	2026-12-22
+lavish	68e5f1de	P		Q1-002	2026-12-22
+tuberculosis	de47a454	P		Q1-002	2026-12-22
+temperament	a30f4435	P		Q1-002	2026-12-22
+rash	4878d10a	P		Q1-002	2026-12-22
+purport	28360a2e	L	没讲“要旨”和声称的关系	Q1-002	2026-12-22
+horde	f485025a	P		Q1-002	2026-12-22
+perpetual	517103b0	P		Q1-002	2026-12-22
+casserole	375a57f3	P		Q1-002	2026-12-22
+hound	81529bae	P		Q1-002	2026-12-22
+dwelling	8b0b4a4f	P		Q1-002	2026-12-22
+bouquet	de903363	P		Q1-002	2026-12-22
+dismay	5cc7ebe7	P		Q1-002	2026-12-22
+puddle	c3519341	P		Q1-002	2026-12-22
+whim	2c0fc1ee	P		Q1-002	2026-12-22
+sprig	e3d49f44	P		Q1-002	2026-12-22
+sparse	dfe2a241	P		Q1-002	2026-12-22
+satire	90464c68	P		Q1-002	2026-12-22
+folly	dbf741c4	P		Q1-002	2026-12-22
+pilgrim	b01f4e1d	P		Q1-002	2026-12-22
+slit	cad159ad	R	只重复切口、划开	Q1-002	2026-12-22
+bask	959c58c0	P		Q1-002	2026-12-22
+shard	fe1aa459	P		Q1-002	2026-12-22
+abrupt	6f02f967	P		Q1-002	2026-12-22
+exquisite	e8f9981c	P		Q1-002	2026-12-22
+precarious	7f6a639a	P		Q1-002	2026-12-22
+havoc	aed38b8b	P		Q1-002	2026-12-22
+shriek	17f825d7	P		Q1-002	2026-12-22
+conducive	792c4287	P		Q1-002	2026-12-22
+petite	406d8e12	P		Q1-002	2026-12-22
+haze	4997a229	L	没讲“欺凌”是另一来源	Q1-002	2026-12-22
+ambivalent	a1158373	P		Q1-002	2026-12-22
+jolt	741cbbc3	P		Q1-002	2026-12-22
+squeal	951caf66	P		Q1-002	2026-12-22
+dissipate	88f2a46c	P		Q1-002	2026-12-22
+jagged	89e46480	P		Q1-002	2026-12-22
+trample	f54a9465	P		Q1-002	2026-12-22
+candid	38ae3de6	P		Q1-002	2026-12-22
+notwithstanding	bfe123fb	P		Q1-002	2026-12-22
+cramped	43ed59d8	P		Q1-002	2026-12-22
+anguish	7fce18e3	P		Q1-002	2026-12-22
+flare	deb31725	P		Q1-002	2026-12-22
+flurry	2c13b699	P		Q1-002	2026-12-22
+ingenuity	cb32813c	P		Q1-002	2026-12-22
+ensuing	692154da	P		Q1-002	2026-12-22
+lurch	c77eadb0	L	没讲“弃人于困境”的来历	Q1-002	2026-12-22
+avid	40d04a37	P		Q1-002	2026-12-22
+stench	a5e3c246	P		Q1-002	2026-12-22
+trek	e3644376	F	资料只说来自南非荷兰语	Q1-002	2026-12-22
+ornate	4b3b7b03	P		Q1-002	2026-12-22
+decree	40f68ee4	P		Q1-002	2026-12-22
+tart	5ab54393	P		Q1-002	2026-12-22
+contingent	22b9c494	L	“代表团”从“碰上”猜不到	Q1-002	2026-12-22
+churn	ba5fa82a	P		Q1-002	2026-12-22
+veer	85ad87e5	P		Q1-002	2026-12-22
+aspiring	9286acc6	P		Q1-002	2026-12-22
+precipitate	2fb99ddc	P		Q1-002	2026-12-22
+spree	fd480e56	P		Q1-002	2026-12-22
+alas	804aa60d	P		Q1-002	2026-12-22
+ubiquitous	aa251ed3	P		Q1-002	2026-12-22
+testament	cdd6f4d4	P		Q1-002	2026-12-22
+heed	f6810ef5	P		Q1-002	2026-12-22
+barrage	91523067	P		Q1-002	2026-12-22
+poignant	825b7c38	P		Q1-002	2026-12-22
+accompaniment	c5f0739a	P		Q1-002	2026-12-22
+crutch	b072914e	P		Q1-002	2026-12-22
+relish	d4ceac67	P		Q1-002	2026-12-22
+swoop	73f70c91	P		Q1-002	2026-12-22
+frivolous	a58dc6da	P		Q1-002	2026-12-22
+dwindle	baadbf29	P		Q1-002	2026-12-22
+glittering	2065a427	P		Q1-002	2026-12-22
+ascent	73f0f053	P		Q1-002	2026-12-22
+magnate	100c3980	P		Q1-003	2026-12-22
+denunciation	aac19d59	L	“告发”只用“或”并列，没讲通	Q1-003	2026-12-22
+audacious	3c8c07df	P		Q1-003	2026-12-22
+plurality	25bdd21b	P		Q1-003	2026-12-22
+gauze	c8c0cdfd	P		Q1-003	2026-12-22
+dreary	087b21d6	P		Q1-003	2026-12-22
+turret	31b88cb0	P		Q1-003	2026-12-22
+callous	d1411125	P		Q1-003	2026-12-22
+rivet	1a60aace	P		Q1-003	2026-12-22
+fuselage	9d77eea5	P		Q1-003	2026-12-22
+cede	2ecd8f9d	P		Q1-003	2026-12-22
+skylight	648ea61e	P		Q1-003	2026-12-22
+abet	5be6df1e	P		Q1-003	2026-12-22
+crippling	9abbb771	P		Q1-003	2026-12-22
+besiege	80d2dd16	P		Q1-003	2026-12-22
+inertia	a4950a1e	P		Q1-003	2026-12-22
+methodical	9f33fee6	P		Q1-003	2026-12-22
+forthright	ea026088	P		Q1-003	2026-12-22
+rescind	ffe30ce8	P		Q1-003	2026-12-22
+quintessential	c7c8333a	P		Q1-003	2026-12-22
+veneer	6ef55539	P		Q1-003	2026-12-22
+overture	981fa875	P		Q1-003	2026-12-22
+juxtaposition	84cfbf44	P		Q1-003	2026-12-22
+reservist	1bc1704a	P		Q1-003	2026-12-22
+genteel	7357a85f	P		Q1-003	2026-12-22
+exodus	33568c88	P		Q1-003	2026-12-22
+pheasant	830caa96	P		Q1-003	2026-12-22
+avail	73026e1c	P		Q1-003	2026-12-22
+pervade	02d8e67a	P		Q1-003	2026-12-22
+rout	44e99fb6	P		Q1-003	2026-12-22
+gratifying	dd908e46	P		Q1-003	2026-12-22
+grotesque	6156d71d	P		Q1-003	2026-12-22
+cosmopolitan	46421c5b	P		Q1-003	2026-12-22
+reek	44e3ca7f	P		Q1-003	2026-12-22
+obscenity	7ad97359	P		Q1-003	2026-12-22
+slur	c981d8a6	L	没讲“诋毁”和含糊的关系	Q1-003	2026-12-22
+nemesis	f28af383	P		Q1-003	2026-12-22
+sullen	b78b8f91	P		Q1-003	2026-12-22
+furor	1db636e3	P		Q1-003	2026-12-22
+lance	da84a5c5	P		Q1-003	2026-12-22
+earmark	64998140	P		Q1-003	2026-12-22
+clamber	57342033	P		Q1-003	2026-12-22
+incarcerate	1d113eb4	P		Q1-003	2026-12-22
+commemorative	36ba56ab	P		Q1-003	2026-12-22
+pretension	28b00c5c	P		Q1-003	2026-12-22
+spontaneity	669b6da9	P		Q1-003	2026-12-22
+riveting	d49f6d89	P		Q1-003	2026-12-22
+peat	d03c4717	P		Q1-003	2026-12-22
+gravitate	116e8208	P		Q1-003	2026-12-22
+instigate	1330da66	P		Q1-003	2026-12-22
+quirk	53a1ad76	P		Q1-003	2026-12-22
+fervent	75cc6d69	P		Q1-003	2026-12-22
+mischief	6e4e9d6b	L	没讲“伤害”怎么来的	Q1-003	2026-12-22
+fiasco	9b2085fa	P		Q1-003	2026-12-22
+whiff	ce28194b	L	没讲“挥空”怎么来的	Q1-003	2026-12-22
+purr	da6c301a	P		Q1-003	2026-12-22
+inexplicable	00adda59	P		Q1-003	2026-12-22
+pseudonym	96afefb5	P		Q1-003	2026-12-22
+soggy	09640cf5	P		Q1-003	2026-12-22
+bombard	441beb49	P		Q1-003	2026-12-22
+morbid	ce1b06a0	P		Q1-003	2026-12-22
+obligatory	d246a881	P		Q1-003	2026-12-22
+prodigious	e2a71394	P		Q1-003	2026-12-22
+whimsical	ad36824c	L	没讲“反复无常”怎么来的	Q1-003	2026-12-22
+mischievous	553ab2f2	P		Q1-003	2026-12-22
+crystalline	ac7360b0	P		Q1-003	2026-12-22
+feisty	b459af71	P		Q1-003	2026-12-22
+consummate	2049d204	P		Q1-003	2026-12-22
+unscathed	50e140c7	P		Q1-003	2026-12-22
+superfluous	44ac6535	P		Q1-003	2026-12-22
+intermittent	eba9da27	P		Q1-003	2026-12-22
+pelt	8bf67dae	L	没说“毛皮”是另一来源	Q1-003	2026-12-22
+reconnaissance	1c004656	P		Q1-003	2026-12-22
+wry	e28d5ad7	P		Q1-003	2026-12-22
+appalled	c509f67b	P		Q1-003	2026-12-22
+shrivel	def4aac4	P		Q1-003	2026-12-22
+retrace	96d32370	P		Q1-003	2026-12-22
+anesthesia	8b0e3b84	P		Q1-003	2026-12-22
+concise	782e9108	P		Q1-003	2026-12-22
+bohemian	1c5bc4ff	P		Q1-003	2026-12-22
+mishap	b3195f7b	P		Q1-003	2026-12-22
+grueling	366f9eba	P		Q1-003	2026-12-22
+watchful	eb99428f	P		Q1-003	2026-12-22
+insatiable	c4702165	P		Q1-003	2026-12-22
+manor	e08c4ec8	P		Q1-003	2026-12-22
+vandalism	2dc5fca7	P		Q1-003	2026-12-22
+pounce	53129ec0	P		Q1-003	2026-12-22
+strenuous	dea06f97	P		Q1-003	2026-12-22
+emancipation	33bdf06f	P		Q1-003	2026-12-22
+puny	07525ea0	P		Q1-003	2026-12-22
+wispy	dfe762cb	P		Q1-003	2026-12-22
+burly	c4cbbac6	P		Q1-003	2026-12-22
+motley	15cd5984	P		Q1-003	2026-12-22
+drench	950ad1f6	P		Q1-003	2026-12-22
+arduous	624f1a94	P		Q1-003	2026-12-22
+chum	fd282b98	P		Q1-003	2026-12-22
+beleaguered	7f317792	P		Q1-003	2026-12-22
+disband	c54e6987	P		Q1-003	2026-12-22
+silo	21f430a1	P		Q1-003	2026-12-22
+indignant	20df337e	P		Q1-003	2026-12-22
+ephemeral	b536b0d3	P		Q1-003	2026-12-22
+turban	f8e65ab6	P		Q1-003	2026-12-22
+err	1145ab0d	P		Q1-003	2026-12-22
+lanky	31c3561f	P		Q1-003	2026-12-22
+vacate	93d821ff	P		Q1-003	2026-12-22
+amber	f4f2fa5b	P		Q1-003	2026-12-22
+orthopedic	b08739ad	P		Q1-003	2026-12-22
+rendezvous	07362109	P		Q1-003	2026-12-22
+stoke	501568dc	P		Q1-003	2026-12-22
+turnip	b50df3dc	P		Q1-003	2026-12-22
+canonical	37e801aa	P		Q1-003	2026-12-22
+slog	7e00c8c4	P		Q1-003	2026-12-22
+courteous	15ed01ea	P		Q1-003	2026-12-22
+barter	17bd26e8	P		Q1-003	2026-12-22
+hasty	c5f27db6	P		Q1-003	2026-12-22
+alluring	0b209c9b	P		Q1-003	2026-12-22
+inundate	427e02c1	P		Q1-003	2026-12-22
+nifty	702bffe2	P		Q1-003	2026-12-22
+swerve	587f1b39	P		Q1-003	2026-12-22
+standstill	d3694bfa	P		Q1-003	2026-12-22
+egalitarian	0a1a4348	P		Q1-003	2026-12-22
+perilous	4ad48602	P		Q1-003	2026-12-22
+gymnasium	1ef0dfca	P		Q1-003	2026-12-22
+tantamount	5f030040	P		Q1-003	2026-12-22
+tableau	84d73a49	P		Q1-003	2026-12-22
+posterior	3bbea8e6	P		Q1-003	2026-12-22
+gully	1de6cf76	P		Q1-003	2026-12-22
+unruly	0be37c17	P		Q1-003	2026-12-22
+congenial	7a922fcd	P		Q1-003	2026-12-22
+stipulation	99f7e605	P		Q1-003	2026-12-22
+barb	a05dfa58	P		Q1-003	2026-12-22
+slant	76556ad9	P		Q1-003	2026-12-22
+gondola	3dee7ecc	L	没讲“吊舱”怎么来的	Q1-003	2026-12-22
+shrapnel	fb930732	P		Q1-003	2026-12-22
+dreaded	ac09837c	P		Q1-003	2026-12-22
+aristocratic	9d877dc1	P		Q1-003	2026-12-22
+corollary	9acc9f59	P		Q1-003	2026-12-22
+unnerve	41e7751b	P		Q1-003	2026-12-22
+observance	a15679b1	P		Q1-003	2026-12-22
+proliferate	90f5da64	P		Q1-003	2026-12-22
+detonate	f1661ba6	P		Q1-003	2026-12-22
+universality	88ebedf9	R	只是“普遍性”的展开加例子	Q1-003	2026-12-22
+promenade	27be1b43	P		Q1-003	2026-12-22
+tumultuous	fc3735d4	P		Q1-003	2026-12-22
+syndicate	94d542fc	L	没讲“多家媒体发表”怎么来的	Q1-003	2026-12-22
+cunning	3c0735d6	P		Q1-003	2026-12-22
+sentry	912daa62	N	guard	Q1-003	2026-12-22
+mannequin	2abadfea	P		Q1-003	2026-12-22
+evocative	f3ff344e	P		Q1-003	2026-12-22
+respite	0f8f5a5f	P		Q1-003	2026-12-22
+masonry	e5cf9b4b	P		Q1-003	2026-12-22
+carnival	cce27a7f	P		Q1-003	2026-12-22
+prowl	f3d0836b	P		Q1-003	2026-12-22
+earshot	a96b506e	R	只重复“听力所及范围”	Q1-003	2026-12-22
+wistful	e58ec1fb	P		Q1-003	2026-12-22
+ravage	2cb705ed	P		Q1-003	2026-12-22
+shroud	bdbcb598	P		Q1-003	2026-12-22
+lull	42b2b81c	P		Q1-003	2026-12-22
+penthouse	c8556c20	P		Q1-003	2026-12-22
+befall	b73bcf1c	P		Q1-003	2026-12-22
+embellish	e66862b6	P		Q1-003	2026-12-22
+saber	8996924e	P		Q1-003	2026-12-22
+recuperate	c7db862b	P		Q1-003	2026-12-22
+munition	f3cb7fee	P		Q1-003	2026-12-22
+bereft	fb8500c3	P		Q1-003	2026-12-22
+pretext	05a7bab2	P		Q1-003	2026-12-22
+chronological	11f312fe	P		Q1-003	2026-12-22
+crusty	a8858d8b	P		Q1-003	2026-12-22
+entangle	0e76dbb6	P		Q1-003	2026-12-22
+incongruous	6ba12350	P		Q1-003	2026-12-22
+clandestine	ec525435	P		Q1-003	2026-12-22
+tarmac	b369c66e	P		Q1-003	2026-12-22
+glint	2855dce3	P		Q1-003	2026-12-22
+writhe	da289998	P		Q1-003	2026-12-22
+forlorn	2e82e035	P		Q1-003	2026-12-22
+yearning	741eef3e	P		Q1-003	2026-12-22
+astute	c75cca2c	P		Q1-003	2026-12-22
+conjecture	a1de0299	P		Q1-003	2026-12-22
+apprehensive	bac2706e	P		Q1-003	2026-12-22
+uproar	fc1f9b9f	P		Q1-003	2026-12-22
+aloof	4a8e0d19	P		Q1-003	2026-12-22
+rabid	2520bf09	P		Q1-003	2026-12-22
+boisterous	b0fe3b72	P		Q1-003	2026-12-22
+princely	e311f705	P		Q1-004	2026-12-22
+cobble	47cbc54e	L	没讲“鹅卵石”怎么来的	Q1-004	2026-12-22
+regale	a5fc74ec	P		Q1-004	2026-12-22
+sieve	d9ef0006	P		Q1-004	2026-12-22
+internment	1d9536b7	P		Q1-004	2026-12-22
+unintelligible	c31460a9	P		Q1-004	2026-12-22
+scornful	7351645a	P		Q1-004	2026-12-22
+harrowing	8c7cbabf	P		Q1-004	2026-12-22
+macabre	b7ceab3d	P		Q1-004	2026-12-22
+ostentatious	9732dc57	P		Q1-004	2026-12-22
+whiz	569b0a3a	P		Q1-004	2026-12-22
+profane	e5793142	P		Q1-004	2026-12-22
+atelier	f1b58cf1	P		Q1-004	2026-12-22
+brackish	4d27ab39	P		Q1-004	2026-12-22
+precipice	4113452c	P		Q1-004	2026-12-22
+dervish	5b49d006	P		Q1-004	2026-12-22
+disgorge	32c48dc8	P		Q1-004	2026-12-22
+armistice	29a006c2	P		Q1-004	2026-12-22
+impeachable	8f442308	L	没讲“可质疑”怎么来的	Q1-004	2026-12-22
+sinusitis	07c15402	P		Q1-004	2026-12-22
+demagogue	7a82c5c5	P		Q1-004	2026-12-22
+penitentiary	f7ebe62b	P		Q1-004	2026-12-22
+destitute	278844aa	P		Q1-004	2026-12-22
+countess	d12c4c7f	P		Q1-004	2026-12-22
+nightmarish	f019a111	P		Q1-004	2026-12-22
+wrenching	dbe7938d	P		Q1-004	2026-12-22
+swindle	7ff3cfcc	P		Q1-004	2026-12-22
+strobe	2b2e7687	P		Q1-004	2026-12-22
+cropped	715ae018	P		Q1-004	2026-12-22
+ruse	d04342d0	P		Q1-004	2026-12-22
+scruffy	ecd688c0	P		Q1-004	2026-12-22
+ardor	c557d65e	P		Q1-004	2026-12-22
+alimony	c64cad37	P		Q1-004	2026-12-22
+drowsy	826247c4	P		Q1-004	2026-12-22
+pontoon	e2c88f8f	P		Q1-004	2026-12-22
+pock	3a5ee382	P		Q1-004	2026-12-22
+sodden	ab846686	P		Q1-004	2026-12-22
+bronchitis	8deacff8	P		Q1-004	2026-12-22
+socialite	641a2d4f	P		Q1-004	2026-12-22
+berserk	c0d7d0b1	P		Q1-004	2026-12-22
+exasperate	4e86f6dc	P		Q1-004	2026-12-22
+dainty	db9acb87	P		Q1-004	2026-12-22
+nonchalant	b87c0010	P		Q1-004	2026-12-22
+hulk	3a5cb1bb	P		Q1-004	2026-12-22
+lob	b79c641d	P		Q1-004	2026-12-22
+abortive	ea6dd375	P		Q1-004	2026-12-22
+dapper	1eb9d798	P		Q1-004	2026-12-22
+singe	2f5f4055	P		Q1-004	2026-12-22
+contort	ada1ac48	P		Q1-004	2026-12-22
+mediocrity	010a2f4b	P		Q1-004	2026-12-22
+hedgerow	2d05163e	P		Q1-004	2026-12-22
+moldy	44e2af33	P		Q1-004	2026-12-22
+gregarious	4499c901	P		Q1-004	2026-12-22
+stratified	c4a76cce	P		Q1-004	2026-12-22
+dictum	e6741276	P		Q1-004	2026-12-22
+vicar	4c72b889	P		Q1-004	2026-12-22
+splay	a0febd33	P		Q1-004	2026-12-22
+clemency	28a8dbf1	P		Q1-004	2026-12-22
+unpretentious	c7ce091d	P		Q1-004	2026-12-22
+nape	455ad2bf	P		Q1-004	2026-12-22
+headscarf	5756908f	W	“比 turban 是包裹”是病句	Q1-004	2026-12-22
+disillusioned	98916f39	P		Q1-004	2026-12-22
+citadel	db9a0075	P		Q1-004	2026-12-22
+droll	0835f6b8	P		Q1-004	2026-12-22
+atrophy	ce54c9f4	P		Q1-004	2026-12-22
+taper	62314d9d	P		Q1-004	2026-12-22
+jubilant	14baa708	P		Q1-004	2026-12-22
+hothouse	2e342246	P		Q1-004	2026-12-22
+valise	963f8676	P		Q1-004	2026-12-22
+reverberation	e6a315fa	P		Q1-004	2026-12-22
+undertaker	31753746	P		Q1-004	2026-12-22
+suave	05ca1014	P		Q1-004	2026-12-22
+corkscrew	75b03d46	P		Q1-004	2026-12-22
+delirious	86fb7d95	P		Q1-004	2026-12-22
+personage	fab67816	P		Q1-004	2026-12-22
+derelict	7fecf02f	P		Q1-004	2026-12-22
+pompous	1bd32be3	P		Q1-004	2026-12-22
+pittance	09c41b74	P		Q1-004	2026-12-22
+duress	bdb505bc	P		Q1-004	2026-12-22
+retelling	a22ef928	R	只是重述释义加例子	Q1-004	2026-12-22
+slander	3ecbb41a	P		Q1-004	2026-12-22
+jibe	79c2305d	P		Q1-004	2026-12-22
+choppy	4d7749cf	P		Q1-004	2026-12-22
+intensification	c07f8ee6	R	只剩同义说法和搭配	Q1-004	2026-12-22
+patronizing	997c1c5e	P		Q1-004	2026-12-22
+hilt	3b6a90d0	P		Q1-004	2026-12-22
+amorous	98bb24cf	P		Q1-004	2026-12-22
+dossier	70895291	P		Q1-004	2026-12-22
+stalwart	e750d396	P		Q1-004	2026-12-22
+vivacious	f7744692	P		Q1-004	2026-12-22
+extricate	31d02e05	P		Q1-004	2026-12-22
+voyeur	36e12648	P		Q1-004	2026-12-22
+prance	0a3fc8c9	P		Q1-004	2026-12-22
+decadence	3f319cef	P		Q1-004	2026-12-22
+pandemonium	f776c331	P		Q1-004	2026-12-22
+emulsion	2ebbc229	L	没讲“乳胶漆”怎么来的	Q1-004	2026-12-22
+ruddy	708785d7	P		Q1-004	2026-12-22
+vehement	4cdf8cf3	P		Q1-004	2026-12-22
+omniscient	5b8dacf2	P		Q1-004	2026-12-22
+ramble	f379fc6a	P		Q1-004	2026-12-22
+scrawny	2d411ba9	P		Q1-004	2026-12-22
+desolation	9b4ae0d0	P		Q1-004	2026-12-22
+enviable	bf4246d8	P		Q1-004	2026-12-22
+unwitting	eb905397	P		Q1-004	2026-12-22
+strapping	155cf694	P		Q1-004	2026-12-22
+wily	6d799516	P		Q1-004	2026-12-22
+rambunctious	fccdb407	P		Q1-004	2026-12-22
+expedient	e8b60185	P		Q1-004	2026-12-22
+lithe	ec610026	P		Q1-004	2026-12-22
+rollicking	43a6ec6c	P		Q1-004	2026-12-22
+hacienda	8ef36e28	P		Q1-004	2026-12-22
+castrate	5c292627	P		Q1-004	2026-12-22
+swastika	3d2e80d1	P		Q1-004	2026-12-22
+elope	575e35fc	P		Q1-004	2026-12-22
+jovial	a0f6dd8f	P		Q1-004	2026-12-22
+repulse	1d9f76ed	P		Q1-004	2026-12-22
+tryst	f9297445	P		Q1-004	2026-12-22
+superstructure	5baf32f5	P		Q1-004	2026-12-22
+photogenic	c192f61a	W	“比 good-looking 只说”是病句	Q1-004	2026-12-22
+pout	5440fcfd	P		Q1-004	2026-12-22
+disdainful	2dd4e5c3	P		Q1-004	2026-12-22
+harmonica	612ab87a	P		Q1-004	2026-12-22
+emboss	76dfe1b6	P		Q1-004	2026-12-22
+satirical	c1c9fe94	P		Q1-004	2026-12-22
+amiss	1e81bfd5	P		Q1-004	2026-12-22
+intercede	fb6fd22a	P		Q1-004	2026-12-22
+swig	2d38e0e7	P		Q1-004	2026-12-22
+retainer	fafab90f	P		Q1-004	2026-12-22
+fortitude	648483c0	P		Q1-004	2026-12-22
+posturing	1b659984	P		Q1-004	2026-12-22
+plebiscite	dcde73ff	P		Q1-004	2026-12-22
+rampart	216ffafe	P		Q1-004	2026-12-22
+belated	8f541965	P		Q1-004	2026-12-22
+retrofit	38e1357d	P		Q1-004	2026-12-22
+tedium	bf5e089d	P		Q1-004	2026-12-22
+spaniel	2ce6497e	P		Q1-004	2026-12-22
+meddle	be8ced4a	P		Q1-004	2026-12-22
+exhilaration	832f59c8	P		Q1-004	2026-12-22
+careen	43a4c079	P		Q1-004	2026-12-22
+cordon	6cf2b0df	P		Q1-004	2026-12-22
+lark	3dae9714	P		Q1-004	2026-12-22
+chaise	ee081706	L	没讲“马车”怎么来的	Q1-004	2026-12-22
+armada	ad2ac875	P		Q1-004	2026-12-22
+goo	10241d18	P		Q1-004	2026-12-22
+haggard	541414b2	P		Q1-004	2026-12-22
+amphibious	5baaca3c	P		Q1-004	2026-12-22
+dike	99ecb1b8	L	没讲“沟渠”怎么来的	Q1-004	2026-12-22
+requiem	b90caa25	P		Q1-004	2026-12-22
+euphoric	2e987e23	P		Q1-004	2026-12-22
+jaunt	4e9b7d73	P		Q1-004	2026-12-22
+posterity	c73680aa	P		Q1-004	2026-12-22
+coronation	8ba09c2c	W	“比 inauguration 专指”是病句	Q1-004	2026-12-22
+hyperbolic	a5397237	P		Q1-004	2026-12-22
+naught	4258e9f6	P		Q1-004	2026-12-22
+gullible	d4ab8938	F	词源不确定，却说得肯定	Q1-004	2026-12-22
+nonchalance	9ca08fee	P		Q1-004	2026-12-22
+easement	3908bfb1	P		Q1-004	2026-12-22
+wanton	8cfc0a5c	P		Q1-004	2026-12-22
+omnipresent	5ae33ca9	P		Q1-004	2026-12-22
+mutilation	d74db530	P		Q1-004	2026-12-22
+catapult	5fbbf4e5	P		Q1-004	2026-12-22
+tantalizing	db74b384	P		Q1-004	2026-12-22
+rattling	c6bdfcde	L	没讲“使人不安”怎么来的	Q1-004	2026-12-22
+treachery	b82c01df	P		Q1-004	2026-12-22
+laconic	58b2a5c7	P		Q1-004	2026-12-22
+straggler	946736ca	P		Q1-004	2026-12-22
+acerbic	93f2b313	P		Q1-004	2026-12-22
+henceforth	a40ae992	P		Q1-004	2026-12-22
+dissension	c2a6957a	P		Q1-004	2026-12-22
+thatch	6d1e06d7	P		Q1-004	2026-12-22
+prodigal	3b604212	P		Q1-004	2026-12-22
+peculiarity	3ae8632c	P		Q1-004	2026-12-22
+disheveled	863b6dd6	P		Q1-004	2026-12-22
+stethoscope	2adb7c06	P		Q1-004	2026-12-22
+genial	20f69f49	P		Q1-004	2026-12-22
+subsist	ea3d4809	P		Q1-004	2026-12-22
+filial	40071053	P		Q1-004	2026-12-22
+mercurial	969af4cb	P		Q1-004	2026-12-22
+jittery	9774b16a	P		Q1-004	2026-12-22
+consort	e6d11acc	P		Q1-004	2026-12-22
+resound	f424785f	P		Q1-004	2026-12-22
+assuage	6bd77b2c	P		Q1-004	2026-12-22
+loath	c14cb424	P		Q1-004	2026-12-22
+dart	39b12836	P		Q1-001	2026-12-22
+wardrobe	ce47a9c3	P		Q1-001	2026-12-22
+clutch	19275366	P		Q1-001	2026-12-22
+parlor	7cb6f911	P		Q1-001	2026-12-22
+amid	e38194eb	P		Q1-001	2026-12-22
+offshore	7b49dac4	P		Q1-001	2026-12-22
+readily	b2c48c98	P		Q1-001	2026-12-22
+tomb	2dc2efde	P		Q1-001	2026-12-22
+inflict	ec77437b	P		Q1-001	2026-12-22
+immense	4e315414	P		Q1-001	2026-12-22
+lie	20741802	P		Q1-001	2026-12-22
+career	fa6f9780	P		Q1-001	2026-12-22
+sketch	fe27d7ff	P		Q1-001	2026-12-22
+reel	7e191bf4	P		Q1-001	2026-12-22
+coalition	98d12cf5	P		Q1-001	2026-12-22
+strain	80c6be2c	P		Q1-001	2026-12-22
+pounding	4370f653	P		Q1-001	2026-12-22
+agony	afdd5b33	P		Q1-001	2026-12-22
+prose	79da721d	P		Q1-001	2026-12-22
+gulf	028ae039	P		Q1-001	2026-12-22
+plummet	9e881b5c	P		Q1-001	2026-12-22
+withhold	6895dacf	P		Q1-001	2026-12-22
+sheer	708f8e7c	L	没讲“极薄透明”怎么来的	Q1-001	2026-12-22
+wade	f83b7ef8	P		Q1-001	2026-12-22
+straw	4be73532	P		Q1-001	2026-12-22
+neat	a79c5387	P		Q1-001	2026-12-22
+embody	17486a9f	L	没讲“包含”怎么来的	Q1-001	2026-12-22
+debut	02a6eaa2	P		Q1-001	2026-12-22
+fling	f9cd05eb	P		Q1-001	2026-12-22
+fuzzy	91d5abc7	P		Q1-001	2026-12-22
+confer	ee8e3c89	P		Q1-001	2026-12-22
+motif	68b5d0e0	P		Q1-001	2026-12-22
+corps	4730e93d	P		Q1-001	2026-12-22
+awe	0d12fe6d	P		Q1-001	2026-12-22
+exacerbate	eb9fd0dc	P		Q1-001	2026-12-22
+sway	cefae146	P		Q1-001	2026-12-22
+smack	46e37927	P		Q1-001	2026-12-22
+column	40490a4a	P		Q1-001	2026-12-22
+scoop	2631b947	P		Q1-001	2026-12-22
+wit	b854a949	P		Q1-001	2026-12-22
+heap	81cf2f3c	P		Q1-001	2026-12-22
+devise	043a61d9	P		Q1-001	2026-12-22
+boast	d624c5f0	P		Q1-001	2026-12-22
+count	7f43076a	P		Q1-001	2026-12-22
+enlist	2e253837	P		Q1-001	2026-12-22
+confide	45394c7e	P		Q1-001	2026-12-22
+tribute	1ea7e4f8	L	没讲“证明”怎么来的	Q1-001	2026-12-22
+cellar	5ba194fb	P		Q1-001	2026-12-22
+weary	12561d79	P		Q1-001	2026-12-22
+contend	5a47f271	P		Q1-001	2026-12-22
+ballot	ae773b8a	P		Q1-001	2026-12-22
+lucrative	837b996b	P		Q1-001	2026-12-22
+nucleus	00503b8b	P		Q1-001	2026-12-22
+prompt	81e6fb8c	P		Q1-001	2026-12-22
+ample	facf1473	P		Q1-001	2026-12-22
+peril	125d0549	P		Q1-001	2026-12-22
+compound	822dc4c5	F	大院义另有来源，硬凑“合”	Q1-001	2026-12-22
+disciple	369268e6	P		Q1-001	2026-12-22
+hail	244fddfb	L	没讲“来自”怎么来的	Q1-001	2026-12-22
+vegetation	59063e3d	P		Q1-001	2026-12-22
+regime	95e0032d	P		Q1-001	2026-12-22
+assurance	30c1bf0f	P		Q1-001	2026-12-22
+modest	f358c3a8	P		Q1-001	2026-12-22
+guerrilla	5866d945	P		Q1-001	2026-12-22
+chant	cfee7ff5	P		Q1-001	2026-12-22
+impose	be06371e	P		Q1-001	2026-12-22
+startling	f29a6b97	P		Q1-001	2026-12-22
+rigid	89b6f480	P		Q1-001	2026-12-22
+swirl	662ca97c	P		Q1-001	2026-12-22
+prospect	501bef0e	P		Q1-001	2026-12-22
+psyche	eee5620c	P		Q1-001	2026-12-22
+administer	ea0caf24	P		Q1-001	2026-12-22
+slate	2718054c	P		Q1-001	2026-12-22
+gown	5020c3a2	P		Q1-001	2026-12-22
+fabulous	7e913c77	P		Q1-001	2026-12-22
+glamorous	a7f63275	P		Q1-001	2026-12-22
+plaque	35ae1bba	P		Q1-001	2026-12-22
+induce	f82f570e	P		Q1-001	2026-12-22
+oblige	e2723df2	P		Q1-001	2026-12-22
+peer	389248ea	P		Q1-001	2026-12-22
+prevalent	fdcf8a09	P		Q1-001	2026-12-22
+premise	580bc7a8	L	没讲“房屋场所”怎么来的	Q1-001	2026-12-22
+sole	84817639	P		Q1-001	2026-12-22
+resignation	b022e4bb	P		Q1-001	2026-12-22
+parade	8d204437	P		Q1-001	2026-12-22
+reserve	4c9029e9	P		Q1-001	2026-12-22
+hurl	b088b324	P		Q1-001	2026-12-22
+nudge	f958a159	P		Q1-001	2026-12-22
+chuckle	9ea5e2d9	P		Q1-001	2026-12-22
+bore	9cac4f35	P		Q1-001	2026-12-22
+graze	9731433f	P		Q1-001	2026-12-22
+crest	30e9a218	P		Q1-001	2026-12-22
+despair	b1932872	P		Q1-001	2026-12-22
+slender	10d8f04d	P		Q1-001	2026-12-22
+hull	3ba8f3d7	P		Q1-001	2026-12-22
+avert	e628a27a	P		Q1-001	2026-12-22
+lily	359c8d49	P		Q1-001	2026-12-22
+columnist	ef9e0616	P		Q1-001	2026-12-22
+culminate	2d30a508	P		Q1-001	2026-12-22
+spectacular	35d7d7a9	P		Q1-001	2026-12-22
+exert	3ab60e6c	P		Q1-001	2026-12-22
+usher	7ee51074	P		Q1-001	2026-12-22
+oversight	ddc9aad3	P		Q1-001	2026-12-22
+partisan	87aec180	P		Q1-001	2026-12-22
+stagger	1471f07e	L	没讲“错开时间”怎么来的	Q1-001	2026-12-22
+pension	5ece0db6	R	只剩复述和另一个义项	Q1-001	2026-12-22
+disposition	3b3a343e	W	“天然”与“偏后天”前后矛盾	Q1-001	2026-12-22
+earnest	d3db8a0f	P		Q1-001	2026-12-22
+fasten	8dba7def	P		Q1-001	2026-12-22
+cockpit	b8a24e28	F	词源有争议，却说得肯定	Q1-001	2026-12-22
+discern	6b9ff91e	P		Q1-001	2026-12-22
+catalyst	718bedcc	P		Q1-001	2026-12-22
+wary	9af57fb3	P		Q1-001	2026-12-22
+squat	e861b50f	L	没讲“占用空屋”怎么来的	Q1-001	2026-12-22
+plight	7ad9b6ea	P		Q1-001	2026-12-22
+grove	5cb802f3	P		Q1-001	2026-12-22
+grim	6665b3ba	P		Q1-001	2026-12-22
+remark	bac7b6da	P		Q1-001	2026-12-22
+foster	90767212	P		Q1-001	2026-12-22
+plunge	f11e4be5	P		Q1-001	2026-12-22
+frenzy	4f682cc6	P		Q1-001	2026-12-22
+conceive	c0e88c01	P		Q1-001	2026-12-22
+acute	8f17a99e	P		Q1-001	2026-12-22
+atrocity	ee1f5fa4	P		Q1-001	2026-12-22
+ordeal	05747ad3	P		Q1-001	2026-12-22
+lump	967c666d	P		Q1-001	2026-12-22
+turmoil	80d07f2e	P		Q1-001	2026-12-22
+premier	6e435fdc	P		Q1-001	2026-12-22
+lumber	e856c552	L	没讲“木材”“推给”怎么来的	Q1-001	2026-12-22
+merry	e9fcd444	P		Q1-001	2026-12-22
+verge	94971e48	F	动词另有来源，硬归“边缘”	Q1-001	2026-12-22
+garment	80e73151	P		Q1-001	2026-12-22
+mandate	081b1726	P		Q1-001	2026-12-22
+spur	ba52ccb1	P		Q1-001	2026-12-22
+referendum	7b129c18	P		Q1-001	2026-12-22
+bleak	d3f32f55	P		Q1-001	2026-12-22
+manifest	91e15e6e	P		Q1-001	2026-12-22
+diversion	2c49bec0	P		Q1-001	2026-12-22
+displace	4bed4aea	P		Q1-001	2026-12-22
+plausible	fa2e1a5a	P		Q1-001	2026-12-22
+rattle	9430e622	P		Q1-001	2026-12-22
+shack	fb6ba0c4	P		Q1-001	2026-12-22
+arsenal	548319ec	P		Q1-001	2026-12-22
+deem	4db09625	P		Q1-001	2026-12-22
+strike	39eec9d6	P		Q1-001	2026-12-22
+municipal	378c595c	P		Q1-001	2026-12-22
+relentless	6d292c83	P		Q1-001	2026-12-22
+convene	4aa900bf	P		Q1-001	2026-12-22
+glare	73350127	P		Q1-001	2026-12-22
+scarcely	4dd31aa8	L	没讲“刚刚……就”怎么来的	Q1-001	2026-12-22
+formidable	01c1367f	P		Q1-001	2026-12-22
+dubious	f46e9c63	P		Q1-001	2026-12-22
+bout	657b9f79	P		Q1-001	2026-12-22
+manuscript	64509c78	P		Q1-001	2026-12-22
+aide	1d16803b	P		Q1-001	2026-12-22
+squint	019f6385	L	没讲“斜视”怎么来的	Q1-001	2026-12-22
+directive	b1e63c04	P		Q1-001	2026-12-22
+provision	1ee3269b	P		Q1-001	2026-12-22
+presume	4d7434d4	P		Q1-001	2026-12-22
+mourn	6b4fb697	P		Q1-001	2026-12-22
+miniature	21374b2d	P		Q1-001	2026-12-22
+slide	34f14aa1	P		Q1-001	2026-12-22
+stumble	24e0c505	P		Q1-001	2026-12-22
+militia	d0c304c5	P		Q1-001	2026-12-22
+secrecy	0ca6d30b	P		Q1-001	2026-12-22
+exclaim	94f75dcc	P		Q1-001	2026-12-22
+spring	a7762934	P		Q1-001	2026-12-22
+shiver	0a2f3139	P		Q1-001	2026-12-22
+shudder	125c3cba	P		Q1-001	2026-12-22
+aftermath	fd6ca1ab	P		Q1-001	2026-12-22
+anonymity	39dd5502	P		Q1-001	2026-12-22
+breed	aca27a82	P		Q1-001	2026-12-22
+scramble	8209ddb3	P		Q1-001	2026-12-22
+petty	ff3519bd	P		Q1-001	2026-12-22
+elusive	d00cc172	P		Q1-001	2026-12-22
+comic	3efba4a0	P		Q1-001	2026-12-22
+cling	054fd3fc	P		Q1-001	2026-12-22
+utterly	0ee00ff1	P		Q1-001	2026-12-22
+mutter	110984de	P		Q1-001	2026-12-22
+insurgent	763446f6	P		Q1-001	2026-12-22
+contest	65d4b70b	P		Q1-001	2026-12-22
+affiliate	8f645bd4	P		Q1-001	2026-12-22
+creel	df95ec79	P		Q1-005	2026-12-22
+swanky	c686286d	P		Q1-005	2026-12-22
+fliers	3e7d5246	P		Q1-005	2026-12-22
+rebuffed	640999d5	P		Q1-005	2026-12-22
+doldrums	d979c23f	P		Q1-005	2026-12-22
+cortege	19bf57ef	P		Q1-005	2026-12-22
+pillbox	a24f4fb8	P		Q1-005	2026-12-22
+conviviality	b6cf64d5	P		Q1-005	2026-12-22
+gratis	5dcb9a29	P		Q1-005	2026-12-22
+triceratops	e5408ad5	P		Q1-005	2026-12-22
+meritorious	333ac98a	P		Q1-005	2026-12-22
+draped	c507d367	P		Q1-005	2026-12-22
+wangle	72b75be9	P		Q1-005	2026-12-22
+tycoonish	06922eca	P		Q1-005	2026-12-22
+anarchism	31672d3e	P		Q1-005	2026-12-22
+profligate	f456f894	P		Q1-005	2026-12-22
+wheedle	a8c35322	P		Q1-005	2026-12-22
+pidgin	859ebc18	P		Q1-005	2026-12-22
+convulsive	b8c615ae	P		Q1-005	2026-12-22
+undebonair	a485bd57	P		Q1-005	2026-12-22
+deprave	61e05b58	P		Q1-005	2026-12-22
+disarming	ad9d0157	P		Q1-005	2026-12-22
+in sympathy with	21ee1407	P		Q1-005	2026-12-22
+stream into	49d86bbd	P		Q1-005	2026-12-22
+insouciance	9d0ad486	P		Q1-005	2026-12-22
+sublet	97b66abd	P		Q1-005	2026-12-22
+felt hat	74399527	P		Q1-005	2026-12-22
+streaked	2da34484	P		Q1-005	2026-12-22
+recuperative	d3d57294	P		Q1-005	2026-12-22
+oarsmen	cc46475e	P		Q1-005	2026-12-22
+impregnable	98f83ce4	P		Q1-005	2026-12-22
+demagogic	b6391f25	P		Q1-005	2026-12-22
+bombardier	7f566f92	L	没讲“炮兵下士”怎么来的	Q1-005	2026-12-22
+status quo	e38b6e9d	P		Q1-005	2026-12-22
+sciatic	789e0e68	P		Q1-005	2026-12-22
+maimed	af2a9e0a	P		Q1-005	2026-12-22
+burgeon	4f59d58f	P		Q1-005	2026-12-22
+postscript	a0d933d2	P		Q1-005	2026-12-22
+frolic	82eb497f	P		Q1-005	2026-12-22
+inauspicious	65343ba0	P		Q1-005	2026-12-22
+interment	7eca552a	P		Q1-005	2026-12-22
+diehard	7a35f554	P		Q1-005	2026-12-22
+drolly	2e35d9a7	P		Q1-005	2026-12-22
+berating	e9cf498c	P		Q1-005	2026-12-22
+pasty	1468e335	L	没讲“肉馅饼”是另一来源	Q1-005	2026-12-22
+mumps	4efa81d6	P		Q1-005	2026-12-22
+cobble together	7dadfce8	P		Q1-005	2026-12-22
+careening	9b57d6de	P		Q1-005	2026-12-22
+besmirch	a245ecca	P		Q1-005	2026-12-22
+codeine	e8c70de0	P		Q1-005	2026-12-22
+grandiloquent	a08b5437	P		Q1-005	2026-12-22
+anteroom	7aea57d7	P		Q1-005	2026-12-22
+packard	46e6bab0	P		Q1-005	2026-12-22
+tipple	e569bb62	R	只剩重复释义和英文例子	Q1-005	2026-12-22
+martyrs	e36de154	P		Q1-005	2026-12-22
+brandished	d4f08725	P		Q1-005	2026-12-22
+sterling	8f4c171b	P		Q1-005	2026-12-22
+for if	10e2b913	P		Q1-005	2026-12-22
+plowshare	77be6034	P		Q1-005	2026-12-22
+dereliction	a5b997e5	P		Q1-005	2026-12-22
+convivial	21087433	P		Q1-005	2026-12-22
+clingy	26ebe405	P		Q1-005	2026-12-22
+apocryphal	8e5eaf86	P		Q1-005	2026-12-22
+engrossing	1db894ad	F	gross 原义是“大”，不是抄录	Q1-005	2026-12-22
+cash in	fd435cab	P		Q1-005	2026-12-22
+soppy	b5916102	P		Q1-005	2026-12-22
+price in	17934aca	P		Q1-005	2026-12-22
+uproarious	6c868957	P		Q1-005	2026-12-22
+preempted	6a1b1a46	P		Q1-005	2026-12-22
+fasces	2738cfb9	P		Q1-005	2026-12-22
+collectivize	d7255e90	P		Q1-005	2026-12-22
+rheumatic	e81f3134	P		Q1-005	2026-12-22
+alter ego	2153073f	P		Q1-005	2026-12-22
+siesta	08fdbdf7	P		Q1-005	2026-12-22
+zestful	2120ef3f	P		Q1-005	2026-12-22
+fomenting	ef79720a	P		Q1-005	2026-12-22
+tamer	325f82de	P		Q1-005	2026-12-22
+prefiguration	4f474b64	P		Q1-005	2026-12-22
+blithe	314b9618	P		Q1-005	2026-12-22
+disheartening	274d7044	P		Q1-005	2026-12-22
+snob-appeal	3ea1f93b	P		Q1-005	2026-12-22
+foulard	0f6ad37c	P		Q1-005	2026-12-22
+beleaguer	c59e7fd3	P		Q1-005	2026-12-22
+ministration	e3cca174	P		Q1-005	2026-12-22
+braintrust	eee17b9f	F	罗斯福来历资料没有，没加据说	Q1-005	2026-12-22
+counseled	6f8d9a82	P		Q1-005	2026-12-22
+bedroll	7ba89975	P		Q1-005	2026-12-22
+overtones	e602277e	P		Q1-005	2026-12-22
+anticlimactic	157d9be7	P		Q1-005	2026-12-22
+cagey	44303892	P		Q1-005	2026-12-22
+ménage	2ded4ef7	P		Q1-005	2026-12-22
+placards	698e0f6c	P		Q1-005	2026-12-22
+nutter	5513bf5e	P		Q1-005	2026-12-22
+beakish	56dbe97d	P		Q1-005	2026-12-22
+egotistical	bd202d6d	P		Q1-005	2026-12-22
+lasso	aac97a10	P		Q1-005	2026-12-22
+filch	7472745b	P		Q1-005	2026-12-22
+ravishing	b3d4f679	P		Q1-005	2026-12-22
+bow door	b9c7902d	P		Q1-005	2026-12-22
+effervescence	2c221a45	P		Q1-005	2026-12-22
+lacerated	bf73a465	P		Q1-005	2026-12-22
+catch wind of	de2de362	P		Q1-005	2026-12-22
+ringmaster	465c5dc5	P		Q1-005	2026-12-22
+with bearing of	0649f9a7	P		Q1-005	2026-12-22
+helter-skelter	c5fd3c07	P		Q1-005	2026-12-22
+coolie	cd1bad78	P		Q1-005	2026-12-22
+untrammeled	67521f96	P		Q1-005	2026-12-22
+debonair	232614df	P		Q1-005	2026-12-22
+high-handed	645c78cb	P		Q1-005	2026-12-22
+granary	0189779e	P		Q1-005	2026-12-22
+proffering	7c03e1a4	P		Q1-005	2026-12-22
+outtakes	0b3390ed	P		Q1-005	2026-12-22
+shriveling	1e3da484	P		Q1-005	2026-12-22
+emaciate	72889208	P		Q1-005	2026-12-22
+hayseed	2987aee8	P		Q1-005	2026-12-22
+callus	36b89b2b	P		Q1-005	2026-12-22
+intoxicated	8408ba93	P		Q1-005	2026-12-22
+imitative	cdbc74a8	P		Q1-005	2026-12-22
+betroth	e10d04dd	P		Q1-005	2026-12-22
+philandering	83b1d869	P		Q1-005	2026-12-22
+commodore	11a21a30	P		Q1-005	2026-12-22
+convalescing	133e8160	P		Q1-005	2026-12-22
+improbability	8f2d0a76	P		Q1-005	2026-12-22
+prudish	e2826f3c	P		Q1-005	2026-12-22
+thresh	cfbe86c5	P		Q1-005	2026-12-22
+appendectomy	1c25e8b4	P		Q1-005	2026-12-22
+squabbles	ca75e9e6	P		Q1-005	2026-12-22
+zinger	d919e009	P		Q1-005	2026-12-22
+tit for tat	77c348a0	P		Q1-005	2026-12-22
+encumbering	816fab26	P		Q1-005	2026-12-22
+chummy	de0c023b	P		Q1-005	2026-12-22
+croft	68c4942e	P		Q1-005	2026-12-22
+strafe	66a2f92c	F	德军口号来历资料没有，没加据说	Q1-005	2026-12-22
+bedridden	801fee6d	P		Q1-005	2026-12-22
+pinochle	c7182c03	F	应是每花色每点数各两张	Q1-005	2026-12-22
+jeering	5416dddd	P		Q1-005	2026-12-22
+slangy	ddf63b2e	P		Q1-005	2026-12-22
+striplight	65f073e5	P		Q1-005	2026-12-22
+pictorialist	33a8ac18	P		Q1-005	2026-12-22
+triumvirate	5893dc52	P		Q1-005	2026-12-22
+matricide	f0cac958	P		Q1-005	2026-12-22
+picaresque	f3cb9d6b	P		Q1-005	2026-12-22
+doddering	d501b0dc	P		Q1-005	2026-12-22
+centimos	a5b62972	P		Q1-005	2026-12-22
+dysentery	e53f82af	P		Q1-005	2026-12-22
+cufflink	3e24159d	P		Q1-005	2026-12-22
+blackwater fever	6914229a	P		Q1-005	2026-12-22
+tarot	3e49e967	P		Q1-005	2026-12-22
+flippant	407b63ce	P		Q1-005	2026-12-22
+conjectural	5053e9a8	P		Q1-005	2026-12-22
+patrons	bb8cf973	P		Q1-005	2026-12-22
+comintern	64c37504	P		Q1-005	2026-12-22
+strewn	5903247e	P		Q1-005	2026-12-22
+jaundiced	11fed1da	P		Q1-005	2026-12-22
+in lieu	8718205f	P		Q1-005	2026-12-22
+impermanence	08e822d5	P		Q1-005	2026-12-22
+toehold	1988b184	P		Q1-005	2026-12-22
+shell out	de449da1	P		Q1-005	2026-12-22
+effrontery	4ab96af3	P		Q1-005	2026-12-22
+cogwheel	5f976530	P		Q1-005	2026-12-22
+protégé	2c79ef09	P		Q1-005	2026-12-22
+debilitate	9b02aa13	P		Q1-005	2026-12-22
+sideswipe	ed8dbb6f	P		Q1-005	2026-12-22
+rip up	58ef84f5	P		Q1-005	2026-12-22
+grippe	dd729947	P		Q1-005	2026-12-22
+clucking	0fcb7d75	P		Q1-005	2026-12-22
+parching	f9e66759	P		Q1-005	2026-12-22
+court martial	2bab8a4e	P		Q1-005	2026-12-22
+sciatica	1adc8d02	P		Q1-005	2026-12-22
+engram	678b37bd	P		Q1-005	2026-12-22
+catcall	0fc4d66a	P		Q1-005	2026-12-22
+garrulous	cebf6e05	P		Q1-005	2026-12-22
+undauntable	6fac9a98	P		Q1-005	2026-12-22
+monocle	c89039fb	P		Q1-005	2026-12-22
+gunk	0cc28dfb	P		Q1-005	2026-12-22
+shinny up	1919f69e	P		Q1-005	2026-12-22
+sangfroid	42a5b733	P		Q1-005	2026-12-22
+plucky	a878c803	P		Q1-005	2026-12-22
+potboiler	d5eb8f37	P		Q1-005	2026-12-22
+boulevardier	f9190271	P		Q1-005	2026-12-22
+amount to	ac22c0c7	P		Q1-005	2026-12-22
+scrub brush	9bff338d	P		Q1-005	2026-12-22
+femme fatale	2a39d881	P		Q1-005	2026-12-22
+bad luck	3d7d302d	P		Q2-001	2026-12-22
+at the same time	675d8fb3	P		Q2-001	2026-12-22
+as long as	f847e20e	L	没讲“既然”怎么来的	Q2-001	2026-12-22
+all eyes	e652fb12	P		Q2-001	2026-12-22
+be born	edcaf710	P		Q2-001	2026-12-22
+break through	83d790b6	P		Q2-001	2026-12-22
+break the back of	51df63e3	P		Q2-001	2026-12-22
+all around	ffe6e614	P		Q2-001	2026-12-22
+bring up	f014d4ba	R	只重复释义，raise 也没说区别	Q2-001	2026-12-22
+add up	013e21c7	P		Q2-001	2026-12-22
+blow out	a533aa11	L	没讲“爆胎”“大胜”怎么来的	Q2-001	2026-12-22
+be on to	fa2d79fd	L	没讲“联系”怎么来的	Q2-001	2026-12-22
+big boy	94036e61	P		Q2-001	2026-12-22
+blue book	b67a6337	P		Q2-001	2026-12-22
+blow up	d8554d5c	L	没讲“充气”怎么来的	Q2-001	2026-12-22
+back away	aa4ee700	P		Q2-001	2026-12-22
+black out	658fbc3f	P		Q2-001	2026-12-22
+attorney general	04d68c3a	P		Q2-001	2026-12-22
+answer to	c2a841bd	L	缺“符合（描述）”	Q2-001	2026-12-22
+break up	bece382b	R	只重复释义列表	Q2-001	2026-12-22
+act up	01041974	P		Q2-001	2026-12-22
+back number	fedfbf4a	P		Q2-001	2026-12-22
+apart from	19651646	P		Q2-001	2026-12-22
+burn off	53dbdb39	P		Q2-001	2026-12-22
+bear down on	9f55d374	P		Q2-001	2026-12-22
+bad boy	84b6cf36	P		Q2-001	2026-12-22
+a couple	deabb992	P		Q2-001	2026-12-22
+ball up	b68184b6	R	只重复释义，没讲联系	Q2-001	2026-12-22
+body blow	9520a45b	P		Q2-001	2026-12-22
+at once	e164841d	L	没讲“同时”怎么来的	Q2-001	2026-12-22
+aim at	e6bea14e	P		Q2-001	2026-12-22
+a bit	8ef8691b	P		Q2-001	2026-12-22
+all along	f9e7a77b	L	没讲“沿着一路”怎么来的	Q2-001	2026-12-22
+aside from	18c60b45	P		Q2-001	2026-12-22
+break down	9c7142e0	R	只重复释义列表	Q2-001	2026-12-22
+blow over	4227b64a	L	缺“吹倒”	Q2-001	2026-12-22
+behind the scenes	55dcc54c	P		Q2-001	2026-12-22
+all the same	f3c0a6ba	L	没讲“无所谓”怎么来的	Q2-001	2026-12-22
+back to back	6999896e	P		Q2-001	2026-12-22
+bad feeling	156903ea	L	没讲“预感”怎么来的	Q2-001	2026-12-22
+book club	9270ce83	P		Q2-001	2026-12-22
+a lot	8d33d6b4	P		Q2-001	2026-12-22
+bit player	35c7cdf7	P		Q2-001	2026-12-22
+break into	572d4f31	L	没讲“突然开始”怎么来的	Q2-001	2026-12-22
+big gun	056d4fd2	P		Q2-001	2026-12-22
+answer for	45c5ba15	P		Q2-001	2026-12-22
+bring out	bfdefb09	P		Q2-001	2026-12-22
+back up	0e7932cf	L	没讲“备份”怎么来的	Q2-001	2026-12-22
+break off	d2a7c086	P		Q2-001	2026-12-22
+break with	f0c7c3db	R	只重复释义列表	Q2-001	2026-12-22
+break out	2886f5ec	R	只重复释义列表	Q2-001	2026-12-22
+as of	ecb9caae	L	没讲“截至”怎么来的	Q2-001	2026-12-22
+as much	b29ff064	R	只有释义和例子翻译	Q2-001	2026-12-22
+ahead of	0054f236	R	只重复释义列表	Q2-001	2026-12-22
+bottom line	bf5b7fc9	P		Q2-001	2026-12-22
+about time	6cf7b682	L	缺“差不多到时候了”	Q2-001	2026-12-22
+act out	57d9963c	P		Q2-001	2026-12-22
+big time	59a0cb6a	R	只有释义和例子	Q2-001	2026-12-22
+box office	c68a136e	P		Q2-001	2026-12-22
+all clear	9b55b5dc	P		Q2-001	2026-12-22
+bomb out	7dc0746e	R	只重复释义，没讲联系	Q2-001	2026-12-22
+and all	1c6cdae5	W	中文句里夹了英文 also	Q2-001	2026-12-22
+back off	eadb36a1	P		Q2-001	2026-12-22
+ball and chain	bdd5fedd	P		Q2-001	2026-12-22
+bed and breakfast	aa955bee	P		Q2-001	2026-12-22
+bring home	a8252f1b	R	只重复释义列表	Q2-001	2026-12-22
+all set	8fd31f33	P		Q2-001	2026-12-22
+big brother	40c285a9	P		Q2-001	2026-12-22
+ancient history	778100d9	P		Q2-001	2026-12-22
+book in	2cbcdd02	P		Q2-001	2026-12-22
+a little	c6c0d190	P		Q2-001	2026-12-22
+all wet	f1496767	P		Q2-001	2026-12-22
+all in	ba78b157	R	只重复释义列表	Q2-001	2026-12-22
+bring down	67e953c2	R	只重复释义列表	Q2-001	2026-12-22
+black spot	97b3ee1d	R	只重复释义列表	Q2-001	2026-12-22
+act of congress	9d0f93c8	P		Q2-001	2026-12-22
+building block	cc4bf07f	P		Q2-001	2026-12-22
+bear down	1f6773df	P		Q2-001	2026-12-22
+build up	640b5033	P		Q2-001	2026-12-22
+age of reason	8fcc3264	P		Q2-001	2026-12-22
+blow away	f0437313	R	只重复释义，没讲联系	Q2-001	2026-12-22
+bring back	160723e6	R	只重复释义和例子	Q2-001	2026-12-22
+a good deal	38d006c3	P		Q2-001	2026-12-22
+black hole	d971d1a2	P		Q2-001	2026-12-22
+badly off	250a5335	P		Q2-001	2026-12-22
+bread and butter	0cb4f4c5	P		Q2-001	2026-12-22
+agree with	9e68428e	R	只重复释义列表	Q2-001	2026-12-22
+anything but	1499143a	P		Q2-001	2026-12-22
+block off	ffca76b9	P		Q2-001	2026-12-22
+back door	170b9172	P		Q2-001	2026-12-22
+break in	772a72ea	L	没讲“穿合脚、磨合”怎么来的	Q2-001	2026-12-22
+ask for	e8cac35e	P		Q2-001	2026-12-22
+block out	03a87b74	L	没讲“粗略勾画”怎么来的	Q2-001	2026-12-22
+bad news	6ae2933a	P		Q2-001	2026-12-22
+blood money	a2a62e57	R	只重复释义列表	Q2-001	2026-12-22
+bird dog	a974cdce	P		Q2-001	2026-12-22
+according to	8977e86f	L	缺“视……而定”	Q2-001	2026-12-22
+a great deal	bc7b7987	P		Q2-001	2026-12-22
+black art	1afcfb05	P		Q2-001	2026-12-22
+back room	090898a8	P		Q2-001	2026-12-22
+a few	68719893	P		Q2-001	2026-12-22
+attend to	b846a28e	L	缺“专心注意”	Q2-001	2026-12-22
+at all	ee332796	P		Q2-001	2026-12-22
+bring to life	e7df6e78	P		Q2-001	2026-12-22
+box in	9675dada	P		Q2-001	2026-12-22
+big hand	eb923f0f	L	没讲“分针”和掌声的联系	Q2-001	2026-12-22
+add up to	9b5109de	P		Q2-001	2026-12-22
+back street	c6d9895e	P		Q2-001	2026-12-22
+attack dog	e59cb2ae	P		Q2-001	2026-12-22
+big house	e3be5b70	P		Q2-001	2026-12-22
+balance of power	2b09d837	P		Q2-001	2026-12-22
+beat out	1211cfb7	L	没讲“扑灭”“敲出节奏”	Q2-001	2026-12-22
+bring forward	d0352992	P		Q2-001	2026-12-22
+as much as	6311177f	L	没讲“多达”“几乎”怎么来的	Q2-001	2026-12-22
+account for	f43527e1	L	没讲“占（比例）”怎么来的	Q2-001	2026-12-22
+bowl over	c88702c9	P		Q2-001	2026-12-22
+break ground	788aa4cf	P		Q2-001	2026-12-22
+border on	551b1324	P		Q2-001	2026-12-22
+as well	6c64d012	L	没讲“不妨”怎么来的	Q2-001	2026-12-22
+be going to	2f3c7a7f	P		Q2-001	2026-12-22
+add on	b759da29	P		Q2-001	2026-12-22
+as good as	9e64cfd6	P		Q2-001	2026-12-22
+all that	334f8771	L	没讲“诸如此类”怎么来的	Q2-001	2026-12-22
+all kinds of	9e21f4fb	P		Q2-001	2026-12-22
+back end	bdbf3a83	P		Q2-001	2026-12-22
+active service	1e12ec79	P		Q2-001	2026-12-22
+any more	82d825ee	P		Q2-001	2026-12-22
+as far as	72a80848	P		Q2-001	2026-12-22
+bring in	05476a62	R	只重复释义列表	Q2-001	2026-12-22
+blood sport	306026f9	P		Q2-001	2026-12-22
+blue moon	f97075fd	P		Q2-001	2026-12-22
+back out	b2df3099	P		Q2-001	2026-12-22
+bring on	c8866a4b	R	只重复释义和例子	Q2-001	2026-12-22
+big league	82a0ad63	P		Q2-001	2026-12-22
+air out	41402c0c	P		Q2-001	2026-12-22
+beauty spot	5a5b7d43	R	只重复释义列表	Q2-001	2026-12-22
+big deal	f6c0489e	P		Q2-001	2026-12-22
+all right	d6d026da	P		Q2-001	2026-12-22
+beat down	c1bbc50e	P		Q2-001	2026-12-22
+body count	0d630c30	L	没讲“性伴侣数量”怎么来的	Q2-001	2026-12-22
+be sick	c7b0d50a	P		Q2-001	2026-12-22
+around the corner	27f164f0	P		Q2-001	2026-12-22
+black and white	e6b62d3a	P		Q2-001	2026-12-22
+break away	1827174c	R	只重复释义和例子	Q2-001	2026-12-22
+be to	803889bf	R	只重复释义列表	Q2-001	2026-12-22
+allow for	94012141	L	缺“使……成为可能”	Q2-001	2026-12-22
+big business	0cb62878	P		Q2-001	2026-12-22
+beat up	276e9941	P		Q2-001	2026-12-22
+big man	cce26d6c	P		Q2-001	2026-12-22
+black box	48b67c9d	P		Q2-001	2026-12-22
+act on	4dac4d8b	R	只重复释义和例子	Q2-001	2026-12-22
+beat off	1cf16543	L	没讲“自慰”怎么来的	Q2-001	2026-12-22
+blow off	767d4807	L	没讲“爽约”怎么来的	Q2-001	2026-12-22
+back seat	c54fe5bc	P		Q2-001	2026-12-22
+as if	6fbc1b1a	P		Q2-001	2026-12-22
+bed down	1bffdee2	L	没讲“步入正轨”怎么来的	Q2-001	2026-12-22
+ad hoc	05c55958	P		Q2-001	2026-12-22
+blue screen	bf836ade	P		Q2-001	2026-12-22
+all of	c78bfc6f	P		Q2-001	2026-12-22
+ballot box	5eca1025	P		Q2-001	2026-12-22
+all but	9a48c845	P		Q2-001	2026-12-22
+as it is	84e84744	P		Q2-001	2026-12-22
+all at once	5195193f	P		Q2-001	2026-12-22
+as well as	a3275790	L	缺“和……一样好”	Q2-001	2026-12-22
+ball game	6e5c9197	P		Q2-001	2026-12-22
+all the way	ac613e02	R	只重复释义列表	Q2-001	2026-12-22
+be around	fecbdbe3	P		Q2-001	2026-12-22
+air rights	349d0342	P		Q2-001	2026-12-22
+all the time	b50069c2	P		Q2-001	2026-12-22
+at least	6c3fa940	P		Q2-001	2026-12-22
+black eye	44689c33	P		Q2-001	2026-12-22
+all over	a9542d9a	R	只重复释义列表	Q2-001	2026-12-22
+come back	4d7c7a95	R	只是复述四个义项	Q2-002	2026-12-22
+done for	971ab72b	R	只剩义项和例句	Q2-002	2026-12-22
+come to	9f7de763	R	只是复述义项加例句	Q2-002	2026-12-22
+carry through	413bb7ee	R	只是换词复述义项	Q2-002	2026-12-22
+come around	9971b7fd	R	只是复述义项加例句	Q2-002	2026-12-22
+come across	5d6aaa9b	R	只是复述义项加例句	Q2-002	2026-12-22
+come apart	783e8992	P		Q2-002	2026-12-22
+early days	138a6892	R	只是换词复述义项	Q2-002	2026-12-22
+dress up	a9c1b5f8	R	只是复述义项加例句	Q2-002	2026-12-22
+de facto	15bd6dbe	P		Q2-002	2026-12-22
+cast iron	f0dd87cc	P		Q2-002	2026-12-22
+check in	24957a02	R	只是复述义项	Q2-002	2026-12-22
+dead zone	f58b4d5c	L	没讲“缺氧死亡区”和盲区的联系	Q2-002	2026-12-22
+cut off	fa8a598e	R	只是复述义项	Q2-002	2026-12-22
+call up	15701f07	R	只是复述义项	Q2-002	2026-12-22
+do with	14a649fe	R	只是复述义项加例句	Q2-002	2026-12-22
+due to	15a1dfed	L	没讲“预定”怎么来的	Q2-002	2026-12-22
+draw back	26ee2cb0	P		Q2-002	2026-12-22
+cast away	818fe82a	R	只是复述义项	Q2-002	2026-12-22
+come over	2cd2adec	R	只是复述义项加例句	Q2-002	2026-12-22
+dead letter	2d54e1a3	L	没讲“死信”和空文的联系	Q2-002	2026-12-22
+cut out	cef0b720	R	只是复述义项加例句	Q2-002	2026-12-22
+drawing board	274999e7	P		Q2-002	2026-12-22
+by way of	e07cf080	L	没讲“作为”怎么来的	Q2-002	2026-12-22
+clean out	f24348ab	R	只是复述义项加例句	Q2-002	2026-12-22
+do away with	407279ca	P		Q2-002	2026-12-22
+cut across	a0dff0e9	P		Q2-002	2026-12-22
+come along	3b291453	R	只是复述义项加例句	Q2-002	2026-12-22
+down below	7ef11d6d	R	只是复述义项	Q2-002	2026-12-22
+catch fire	f3ecc87b	P		Q2-002	2026-12-22
+draw up	c20ed95f	L	没讲“车停下”怎么来的	Q2-002	2026-12-22
+come at	ec2c48d4	R	只是复述义项加例句	Q2-002	2026-12-22
+cool off	25c2a97a	P		Q2-002	2026-12-22
+dog days	1ac2bc2f	P		Q2-002	2026-12-22
+cash out	d002ef63	R	只是换词复述义项	Q2-002	2026-12-22
+cut up	27cfa78f	R	只是复述义项	Q2-002	2026-12-22
+calling card	b2c47f3a	L	没讲“电话卡”怎么来的	Q2-002	2026-12-22
+early bird	296618a1	P		Q2-002	2026-12-22
+close out	80dfb225	R	只是复述义项加例句	Q2-002	2026-12-22
+but for	e66083c5	L	没讲“除了”怎么来的	Q2-002	2026-12-22
+dark horse	2779b865	P		Q2-002	2026-12-22
+carry over	84ea5fe2	P		Q2-002	2026-12-22
+cup of tea	ba667b3b	R	只是复述义项	Q2-002	2026-12-22
+check out	2f512359	L	没讲“瞧瞧、核实”怎么来的	Q2-002	2026-12-22
+come round	db2b633a	R	只是复述义项	Q2-002	2026-12-22
+come home	48f3c746	R	只是复述义项加例句	Q2-002	2026-12-22
+double up	fc0348a8	R	只是复述义项	Q2-002	2026-12-22
+civil law	10f0caaa	L	没讲“大陆法”怎么来的	Q2-002	2026-12-22
+count out	5859a8c1	L	没讲“逐个数出”的联系	Q2-002	2026-12-22
+dead weight	0e1d78c1	P		Q2-002	2026-12-22
+do over	2d5c4a35	R	只是复述义项	Q2-002	2026-12-22
+close to	472f1fd1	R	只剩义项和例句	Q2-002	2026-12-22
+close up	54d266f1	R	只是复述义项	Q2-002	2026-12-22
+cut back	1149aeb4	P		Q2-002	2026-12-22
+crystal clear	a07b2842	P		Q2-002	2026-12-22
+call out	37454430	R	只是复述义项	Q2-002	2026-12-22
+dead wood	3e3aadd5	P		Q2-002	2026-12-22
+face value	db37ce21	P		Q2-002	2026-12-22
+drop dead	ed6f17ce	R	只是复述义项加例句	Q2-002	2026-12-22
+do in	aa8d8ddb	R	只是复述义项加例句	Q2-002	2026-12-22
+cover story	f5e142ce	L	没讲“编造的说法”和封面的联系	Q2-002	2026-12-22
+current account	a4d593a6	L	没讲“经常账户”怎么来的	Q2-002	2026-12-22
+evil eye	e1b9c323	P		Q2-002	2026-12-22
+draw in	863cd2ac	P		Q2-002	2026-12-22
+engine room	421f9101	P		Q2-002	2026-12-22
+dress down	dcffb337	R	只是复述义项加例句	Q2-002	2026-12-22
+call for	d707aa09	R	只是复述义项加例句	Q2-002	2026-12-22
+city hall	7390203c	P		Q2-002	2026-12-22
+come in	a7f27fac	R	只是复述义项加例句	Q2-002	2026-12-22
+cut through	e876f3ab	P		Q2-002	2026-12-22
+come from	c8dfb095	R	只是复述义项	Q2-002	2026-12-22
+charge up	213c7aef	R	只是换词复述义项	Q2-002	2026-12-22
+come through	0c040e01	R	只是复述义项	Q2-002	2026-12-22
+cry out	b079675c	P		Q2-002	2026-12-22
+come for	1e4d1f06	R	只是复述义项加例句	Q2-002	2026-12-22
+cross over	e053c02d	P		Q2-002	2026-12-22
+buy in	ac9aa817	R	只是换词复述义项	Q2-002	2026-12-22
+critical mass	06ce1cba	P		Q2-002	2026-12-22
+carry on	3affdb65	L	没讲“吵闹”怎么来的	Q2-002	2026-12-22
+changing room	2456176d	P		Q2-002	2026-12-22
+catch up	b6a93fb0	R	只是复述义项加例句	Q2-002	2026-12-22
+clear out	d513c620	R	只是复述义项加例句	Q2-002	2026-12-22
+drink to	92be737a	R	只是复述义项	Q2-002	2026-12-22
+face time	c5ce2a5c	R	只是换词复述义项	Q2-002	2026-12-22
+come by	1ab0502b	R	只是复述义项加例句	Q2-002	2026-12-22
+down with	54731166	R	只是复述义项加例句	Q2-002	2026-12-22
+dead loss	bac8743d	R	只是复述义项加例句	Q2-002	2026-12-22
+cast down	66857925	P		Q2-002	2026-12-22
+come off	56d401f3	R	只是复述义项加例句	Q2-002	2026-12-22
+dead end	70c53772	P		Q2-002	2026-12-22
+burn up	8ae393d0	P		Q2-002	2026-12-22
+every other	a3d886d2	R	只是复述义项加例句	Q2-002	2026-12-22
+do up	13a49e90	R	只是复述义项	Q2-002	2026-12-22
+enter into	1c966a0c	R	只是复述义项加例句	Q2-002	2026-12-22
+cold call	7fdd886a	P		Q2-002	2026-12-22
+come out with	2da063dd	R	只是换词复述义项	Q2-002	2026-12-22
+check into	5a55c7a4	R	只是复述义项加例句	Q2-002	2026-12-22
+carry forward	8b42a6ae	R	只是换词复述义项	Q2-002	2026-12-22
+caught up	23fa86cb	P		Q2-002	2026-12-22
+call in	cb0e612f	R	只是复述义项	Q2-002	2026-12-22
+cut down	4d977a05	R	只是复述义项加例句	Q2-002	2026-12-22
+drop out	fbc81289	P		Q2-002	2026-12-22
+come up with	361fbb95	P		Q2-002	2026-12-22
+call on	76bab974	L	没讲“号召、点名回答”怎么来的	Q2-002	2026-12-22
+car crash	fd8df7f9	P		Q2-002	2026-12-22
+come first	39b45723	R	只是复述义项加例句	Q2-002	2026-12-22
+ever since	62c7b678	P		Q2-002	2026-12-22
+check through	b320f3d2	L	没讲“托运直达”怎么来的	Q2-002	2026-12-22
+come together	f885a32b	R	只是换词复述义项	Q2-002	2026-12-22
+cool down	00a11094	R	只是复述义项	Q2-002	2026-12-22
+dry up	4ec5ac5c	R	只是复述义项	Q2-002	2026-12-22
+eat up	a5d7dbbb	R	只是复述义项	Q2-002	2026-12-22
+cook up	60344aed	P		Q2-002	2026-12-22
+drop off	d1c0024b	R	只是复述义项	Q2-002	2026-12-22
+clear up	97eadbad	R	只是复述义项	Q2-002	2026-12-22
+come down	3ea6329c	R	只是复述义项	Q2-002	2026-12-22
+catch out	e0f8fa6a	P		Q2-002	2026-12-22
+come up	72fe4e3e	R	只是复述义项加例句	Q2-002	2026-12-22
+eat into	cd3cfcf2	P		Q2-002	2026-12-22
+clean up	a7a2f04c	R	只是复述义项加例句	Q2-002	2026-12-22
+cast off	cb84a1d1	R	只是复述义项	Q2-002	2026-12-22
+carry away	d1daba9e	R	只是换词复述义项	Q2-002	2026-12-22
+buy into	30dca5b8	P		Q2-002	2026-12-22
+come out	c1796eb6	R	只是复述义项	Q2-002	2026-12-22
+down to	149e343f	R	只是复述义项	Q2-002	2026-12-22
+cash in hand	3279f4a0	R	只是换词复述义项	Q2-002	2026-12-22
+every time	67c7cb95	R	只是复述义项加例句	Q2-002	2026-12-22
+cut short	51e93efc	R	只是复述义项	Q2-002	2026-12-22
+draw blood	6d01f2a3	P		Q2-002	2026-12-22
+do well	016a3868	R	只是复述义项加例句	Q2-002	2026-12-22
+call box	4210c1c6	P		Q2-002	2026-12-22
+care for	eda8e0a4	L	没讲“喜欢、想要”怎么来的	Q2-002	2026-12-22
+cross section	cc6f237b	P		Q2-002	2026-12-22
+close in	2c2069d3	R	只是复述义项加例句	Q2-002	2026-12-22
+come up to	2d2c7a83	R	只是复述义项加例句	Q2-002	2026-12-22
+drive time	1fb66453	P		Q2-002	2026-12-22
+drive home	fba50f88	L	没讲“开车回家”是字面义	Q2-002	2026-12-22
+cover up	56ae6498	P		Q2-002	2026-12-22
+call back	bce17cc1	R	只是复述义项	Q2-002	2026-12-22
+come of age	3b582a9b	P		Q2-002	2026-12-22
+draw on	17052bb0	L	没讲“时间渐渐过去”怎么来的	Q2-002	2026-12-22
+closed book	bf5357cc	P		Q2-002	2026-12-22
+double check	4948a414	P		Q2-002	2026-12-22
+clean house	6e610fb8	P		Q2-002	2026-12-22
+come into	2b564c6c	R	只是复述义项加例句	Q2-002	2026-12-22
+door to door	6a94f873	R	只是复述义项加例句	Q2-002	2026-12-22
+deal in	c0d64c1f	L	没讲“让某人入伙”怎么来的	Q2-002	2026-12-22
+double time	54998bc1	R	只是复述义项	Q2-002	2026-12-22
+cover ground	5e802de3	P		Q2-002	2026-12-22
+face to face	09e8c640	P		Q2-002	2026-12-22
+deal with	d5d06570	L	没讲“涉及、打交道”怎么来的	Q2-002	2026-12-22
+clean bill of health	6ecd69b1	P		Q2-002	2026-12-22
+carry off	28a559dc	L	没讲“夺奖、掳走”怎么来的	Q2-002	2026-12-22
+drive off	cafa220e	L	没讲“开车离去”怎么来的	Q2-002	2026-12-22
+buy it	4edb4940	R	只是复述义项加例句	Q2-002	2026-12-22
+easy money	f4e74474	L	没讲“宽松货币”怎么来的	Q2-002	2026-12-22
+draw out	5b453246	L	没讲“引人开口、取钱”怎么来的	Q2-002	2026-12-22
+excuse me	ee927091	P		Q2-002	2026-12-22
+end of the world	cccbdf12	P		Q2-002	2026-12-22
+day release	a55dc132	L	没讲两个义项怎么相通	Q2-002	2026-12-22
+draw fire	11b20d36	P		Q2-002	2026-12-22
+cut in	39efe72b	R	只是复述义项	Q2-002	2026-12-22
+chief of staff	0a6be49b	P		Q2-002	2026-12-22
+face down	ade1b774	L	没讲“慑服”怎么来的	Q2-002	2026-12-22
+camp out	8c784956	P		Q2-002	2026-12-22
+catch on	04d3524b	L	没讲“明白”怎么来的	Q2-002	2026-12-22
+dry out	ee0de64d	P		Q2-002	2026-12-22
+due date	88ea1402	R	只是换词复述义项	Q2-002	2026-12-22
+come under	943fec22	R	只是复述义项加例句	Q2-002	2026-12-22
+call off	1c54a7a5	L	没讲“喝住狗”怎么来的	Q2-002	2026-12-22
+come on	a7af74d4	L	没讲“启动、开始”怎么来的	Q2-002	2026-12-22
+burn out	ca591b9b	P		Q2-002	2026-12-22
+get into	6a4f1840	R	只罗列释义	Q2-003	2026-12-22
+finish off	b2027331	P		Q2-003	2026-12-22
+field day	94b3e71e	P		Q2-003	2026-12-22
+far from	1310006c	P		Q2-003	2026-12-22
+full stop	c8ad1e24	P		Q2-003	2026-12-22
+get down	275e4d82	R	只罗列释义和搭配	Q2-003	2026-12-22
+go with	4d689375	R	只罗列释义	Q2-003	2026-12-22
+go against	6939221e	R	只重复释义加例子	Q2-003	2026-12-22
+fight to the finish	71adbc5c	P		Q2-003	2026-12-22
+go mad	5bc7df11	R	只重复释义加例子	Q2-003	2026-12-22
+false friend	21f39d79	L	没讲“不可靠的朋友”的联系	Q2-003	2026-12-22
+get over	c67848b9	L	没讲“使明白”怎么来的	Q2-003	2026-12-22
+fall into	edb54375	L	没讲“可分为”怎么来的	Q2-003	2026-12-22
+fall down	9db0643e	P		Q2-003	2026-12-22
+find out	2cd3f01f	P		Q2-003	2026-12-22
+going over	dd210f7a	R	只重复释义	Q2-003	2026-12-22
+go on	126dd62b	L	没讲“发生”怎么来的	Q2-003	2026-12-22
+fact of life	5af6cd7a	L	没讲“性知识”怎么来的	Q2-003	2026-12-22
+go away	b744d111	P		Q2-003	2026-12-22
+firm up	83e124b3	P		Q2-003	2026-12-22
+get through	48bee8ae	R	只罗列释义	Q2-003	2026-12-22
+follow through	66ebf806	P		Q2-003	2026-12-22
+finish up	69d177ef	R	只重复释义	Q2-003	2026-12-22
+fall out	fe66617f	L	没讲“吵翻”怎么来的	Q2-003	2026-12-22
+go through	4fff0dbe	R	只罗列释义	Q2-003	2026-12-22
+get around	17dba9ed	L	没讲“四处走动”的联系	Q2-003	2026-12-22
+go about	bd498488	R	只重复释义加例子	Q2-003	2026-12-22
+fill up	9367cf94	P		Q2-003	2026-12-22
+fuck up	11de4201	P		Q2-003	2026-12-22
+front man	ddaacb61	P		Q2-003	2026-12-22
+forget it	2a8a3999	L	没讲“想都别想”怎么来的	Q2-003	2026-12-22
+go after	787758b7	P		Q2-003	2026-12-22
+go over	130682ab	R	只罗列释义	Q2-003	2026-12-22
+fault line	70f27cc9	P		Q2-003	2026-12-22
+founding father	4738678f	P		Q2-003	2026-12-22
+free pass	fe01cefb	P		Q2-003	2026-12-22
+go far	4f986e2a	P		Q2-003	2026-12-22
+fair play	0b85d237	L	没讲“值得称赞”怎么来的	Q2-003	2026-12-22
+fly by	c5e1eb1f	P		Q2-003	2026-12-22
+go all the way	9835a394	P		Q2-003	2026-12-22
+get away	efc5bdb1	R	只罗列释义	Q2-003	2026-12-22
+free up	2cdc1a42	P		Q2-003	2026-12-22
+get wrong	3fdb4925	P		Q2-003	2026-12-22
+fill out	096d29ed	L	没讲“长胖”怎么来的	Q2-003	2026-12-22
+fall in with	b6f6231d	L	没讲“同意，顺从”怎么来的	Q2-003	2026-12-22
+go along	175da8ea	R	只重复释义和搭配	Q2-003	2026-12-22
+fast forward	c82c0937	P		Q2-003	2026-12-22
+follow up	593a8c35	P		Q2-003	2026-12-22
+get back	62d0ffdc	R	只重复释义	Q2-003	2026-12-22
+fight back	53173641	L	没讲“忍住”怎么来的	Q2-003	2026-12-22
+go wild	3705f7db	R	只重复释义加例子	Q2-003	2026-12-22
+far off	59469ca9	R	只重复释义	Q2-003	2026-12-22
+give away	4762b0e2	R	只罗列释义	Q2-003	2026-12-22
+fucked up	ac6a6c79	P		Q2-003	2026-12-22
+farm out	1043058b	P		Q2-003	2026-12-22
+get along	ac46c7ed	R	只重复释义加例子	Q2-003	2026-12-22
+get going	a60622b7	R	只重复释义	Q2-003	2026-12-22
+false start	8219a0d7	P		Q2-003	2026-12-22
+fall in	eb591b65	L	没讲“列队”怎么来的	Q2-003	2026-12-22
+go soft	5e458a53	P		Q2-003	2026-12-22
+give out	62d98349	R	只罗列释义	Q2-003	2026-12-22
+get about	4e8e3878	P		Q2-003	2026-12-22
+go in	24fb688f	R	只重复释义	Q2-003	2026-12-22
+get by	679df84b	R	只重复释义加例子	Q2-003	2026-12-22
+first floor	2a0cc718	P		Q2-003	2026-12-22
+go for	f49915ca	R	只罗列释义	Q2-003	2026-12-22
+give up	f1c4606e	R	只罗列释义	Q2-003	2026-12-22
+get back to	82c1efa4	R	只重复释义加例子	Q2-003	2026-12-22
+get there	a88565e2	P		Q2-003	2026-12-22
+go to the wall	7f1d926e	L	没讲“全力以赴”怎么来的	Q2-003	2026-12-22
+free of charge	5017ad84	P		Q2-003	2026-12-22
+get behind	dfc1ffd7	P		Q2-003	2026-12-22
+go bad	9d99fdd9	P		Q2-003	2026-12-22
+give in	170d6db7	L	没讲“上交”怎么来的	Q2-003	2026-12-22
+focal point	3852a301	P		Q2-003	2026-12-22
+get on with	dbf94b0a	L	没讲“相处融洽”怎么来的	Q2-003	2026-12-22
+fall behind	2a9cfe79	P		Q2-003	2026-12-22
+go in for	4c5d6e88	R	只重复释义加例子	Q2-003	2026-12-22
+get hold of	58bf4c74	R	只重复释义加例子	Q2-003	2026-12-22
+get to	133a019f	R	只罗列释义	Q2-003	2026-12-22
+give off	a7d44abb	R	只重复释义加例子	Q2-003	2026-12-22
+god knows	a1b99d8e	P		Q2-003	2026-12-22
+feed into	c4c76293	P		Q2-003	2026-12-22
+get out	1fc547f8	L	没讲“不会吧”怎么来的	Q2-003	2026-12-22
+fall guy	6c656922	L	缺“容易上当的人”	Q2-003	2026-12-22
+fit in	9514052a	P		Q2-003	2026-12-22
+fall apart	fd7cb3de	P		Q2-003	2026-12-22
+far out	c437cbad	P		Q2-003	2026-12-22
+go up in smoke	50780ebf	P		Q2-003	2026-12-22
+for one	c2971e88	L	没讲“举例”怎么来的	Q2-003	2026-12-22
+gold mine	3ec9a5a9	P		Q2-003	2026-12-22
+fix up	196a56a5	R	只罗列释义	Q2-003	2026-12-22
+full house	5f645c60	L	没讲“葫芦”怎么来的	Q2-003	2026-12-22
+fall on	4376d37d	R	只罗列释义	Q2-003	2026-12-22
+go around	273203a1	R	只罗列释义	Q2-003	2026-12-22
+free agent	42f5bf8a	P		Q2-003	2026-12-22
+false step	608e16f5	P		Q2-003	2026-12-22
+get into trouble	17bef989	P		Q2-003	2026-12-22
+go back	816c73e9	R	只重复释义和搭配	Q2-003	2026-12-22
+feed on	09d948ab	P		Q2-003	2026-12-22
+go off	fe0d3914	R	只罗列释义	Q2-003	2026-12-22
+get on	7e7606be	R	只罗列释义	Q2-003	2026-12-22
+go public	a9b08e41	P		Q2-003	2026-12-22
+fresh out of	02a88c3c	R	只重复释义加例子	Q2-003	2026-12-22
+first class	45328fb0	P		Q2-003	2026-12-22
+go a long way	760c0ed8	P		Q2-003	2026-12-22
+follow on	291590f5	R	只重复释义	Q2-003	2026-12-22
+get away with	34eeb76b	R	只罗列释义	Q2-003	2026-12-22
+get lost	b20123aa	L	没讲“滚开”怎么来的	Q2-003	2026-12-22
+funny money	a00795c8	P		Q2-003	2026-12-22
+get across	3af7a81c	L	没讲与“穿过”的联系	Q2-003	2026-12-22
+fall under	10a851ab	R	只重复释义加例子	Q2-003	2026-12-22
+fall back	aeab9a34	P		Q2-003	2026-12-22
+for real	612a40d5	P		Q2-003	2026-12-22
+fight off	3121171d	P		Q2-003	2026-12-22
+first lady	7c6b0c1a	R	只重复释义加例子	Q2-003	2026-12-22
+fuck around	e5d7ac99	L	没讲“耍弄”怎么来的	Q2-003	2026-12-22
+give credit	73b6a5f9	R	只重复释义加例子	Q2-003	2026-12-22
+fixed income	d2d484cc	P		Q2-003	2026-12-22
+go into	9bc64e2d	R	只罗列释义	Q2-003	2026-12-22
+feel like	2d1f7ae2	R	只重复释义加例子	Q2-003	2026-12-22
+fall away	5a2e0476	P		Q2-003	2026-12-22
+get together	203811f3	R	只重复释义	Q2-003	2026-12-22
+front office	634ca38e	L	没讲两个义项的联系	Q2-003	2026-12-22
+go by	2d3da72f	R	只罗列释义	Q2-003	2026-12-22
+get ahead	c575d5d4	R	只重复释义	Q2-003	2026-12-22
+go up	5dcf34e2	R	只罗列释义	Q2-003	2026-12-22
+go out	c95069ae	R	只罗列释义	Q2-003	2026-12-22
+fall off	5c654a52	P		Q2-003	2026-12-22
+go easy	48f2ef41	R	只重复释义加例子	Q2-003	2026-12-22
+give ground	f91e8886	P		Q2-003	2026-12-22
+for nothing	afc0eb4e	L	没讲“无缘无故”怎么来的	Q2-003	2026-12-22
+get out of	b9415f97	R	只重复释义加例子	Q2-003	2026-12-22
+fall to pieces	bbcfc97a	P		Q2-003	2026-12-22
+go ahead	d536334d	R	只罗列释义	Q2-003	2026-12-22
+finish with	503f9f79	R	只重复释义加例子	Q2-003	2026-12-22
+go to sleep	a220b545	L	没讲“发麻”怎么来的	Q2-003	2026-12-22
+give back	49f887e9	P		Q2-003	2026-12-22
+fill in	1c5dad43	R	只罗列释义	Q2-003	2026-12-22
+fall for	cef12a4e	P		Q2-003	2026-12-22
+get up	99b1d79e	R	只罗列释义	Q2-003	2026-12-22
+go to hell	1c6aae1a	R	只重复释义	Q2-003	2026-12-22
+give notice	eb4256a7	R	只重复释义加例子	Q2-003	2026-12-22
+go to work	bff2a31c	P		Q2-003	2026-12-22
+go to war	3684d038	P		Q2-003	2026-12-22
+get up to	437e0dd5	L	没讲“达到，进行到”的联系	Q2-003	2026-12-22
+first base	f5c4d8b8	P		Q2-003	2026-12-22
+fly into	ee7f9d42	P		Q2-003	2026-12-22
+get in	1409b295	R	只罗列释义	Q2-003	2026-12-22
+figure out	a7cac239	P		Q2-003	2026-12-22
+gain ground	285d3885	P		Q2-003	2026-12-22
+go wrong	249bffe6	P		Q2-003	2026-12-22
+get off	1d9cd0a6	R	只罗列释义	Q2-003	2026-12-22
+feed off	ceb1bb7d	P		Q2-003	2026-12-22
+give way	e80110e6	P		Q2-003	2026-12-22
+fire up	a63631b6	P		Q2-003	2026-12-22
+go down on	d314e23d	L	没讲两个义项的联系	Q2-003	2026-12-22
+go back to	6888470f	P		Q2-003	2026-12-22
+flat out	706984b4	L	没讲“直截了当”怎么来的	Q2-003	2026-12-22
+get at	68525e51	R	只罗列释义和例子	Q2-003	2026-12-22
+fire off	dcd976a6	P		Q2-003	2026-12-22
+go together	ab129b20	R	只重复释义	Q2-003	2026-12-22
+full-court press	8878e3fc	P		Q2-003	2026-12-22
+get the better of	2f0a8e1f	R	只重复释义加例子	Q2-003	2026-12-22
+food chain	51ef7a05	P		Q2-003	2026-12-22
+front line	65f1767d	P		Q2-003	2026-12-22
+feel for	f6b72983	L	没讲“摸索着找”的联系	Q2-003	2026-12-22
+fairy tale	58e46524	P		Q2-003	2026-12-22
+go under	bd9bd1e5	P		Q2-003	2026-12-22
+forget about	be913437	R	只重复释义	Q2-003	2026-12-22
+give birth	04fd79ed	P		Q2-003	2026-12-22
+go down	b537cec3	R	只罗列释义	Q2-003	2026-12-22
+inside out	eb2b0606	L	没讲“透彻”怎么来的	Q2-004	2026-12-22
+home office	bdc807c9	L	没讲“内政部、总公司”怎么来的	Q2-004	2026-12-22
+hang over	722cefcb	P		Q2-004	2026-12-22
+hang together	03e1778a	P		Q2-004	2026-12-22
+keep company	95dafe6d	R	只重复列表两义	Q2-004	2026-12-22
+hold onto	3bba8bba	P		Q2-004	2026-12-22
+hit up	a2c956a5	R	只重复列表义项	Q2-004	2026-12-22
+in between	3b7b308c	R	只重复列表加例子	Q2-004	2026-12-22
+in question	48400534	L	没讲“受质疑”怎么来的	Q2-004	2026-12-22
+house of cards	a67e72d2	P		Q2-004	2026-12-22
+grand slam	46f41f42	L	没讲“满垒本垒打”怎么来的	Q2-004	2026-12-22
+high tea	9d62493e	P		Q2-004	2026-12-22
+in a hurry	e2097e7c	R	只重复列表加例子	Q2-004	2026-12-22
+in the face of	0c79149d	P		Q2-004	2026-12-22
+hang back	c2b0bdcb	P		Q2-004	2026-12-22
+in effect	ea6ed289	R	只重复列表加例子	Q2-004	2026-12-22
+golden years	588a1950	L	没讲“鼎盛时期”怎么来的	Q2-004	2026-12-22
+have to	f059c741	L	没讲“推测”怎么来的	Q2-004	2026-12-22
+hold fast	35d2fc66	P		Q2-004	2026-12-22
+hot water	225399f6	P		Q2-004	2026-12-22
+jump on	f2ceea33	R	只重复列表义项	Q2-004	2026-12-22
+in kind	708ca07d	L	没讲“以同样方式”怎么来的	Q2-004	2026-12-22
+have it	7d82cae9	R	只重复列表加例子	Q2-004	2026-12-22
+hands down	c77f06e6	F	资料说“据说”，句子说得肯定	Q2-004	2026-12-22
+keep at	a566cbb8	R	只重复列表义项	Q2-004	2026-12-22
+keep on	01de712f	L	没讲“继续雇用”怎么来的	Q2-004	2026-12-22
+keep from	1417b737	R	只重复列表义项	Q2-004	2026-12-22
+hang up	8a1cec46	P		Q2-004	2026-12-22
+grand tour	77233e29	P		Q2-004	2026-12-22
+hit the mark	cd6f0f2d	P		Q2-004	2026-12-22
+in order	b84bfc3f	R	只重复列表加例子	Q2-004	2026-12-22
+ground floor	5565117d	P		Q2-004	2026-12-22
+heat up	2f21091c	P		Q2-004	2026-12-22
+jump out	005ce781	R	只重复列表义项	Q2-004	2026-12-22
+hold off	76492707	R	只重复列表加例子	Q2-004	2026-12-22
+hit on	ced27d36	R	只重复列表加例子	Q2-004	2026-12-22
+keep time	50740cc5	R	只重复列表义项	Q2-004	2026-12-22
+in place	20c4b1c7	R	只重复列表义项	Q2-004	2026-12-22
+hang fire	141bff04	P		Q2-004	2026-12-22
+insurance policy	7f99cf40	P		Q2-004	2026-12-22
+keep going	33d94b02	R	只重复列表义项	Q2-004	2026-12-22
+hand out	50066790	P		Q2-004	2026-12-22
+gold standard	ea92d5b3	P		Q2-004	2026-12-22
+just a minute	01a0ec6f	R	只重复列表义项	Q2-004	2026-12-22
+grow out of	764d7d84	R	只重复列表义项	Q2-004	2026-12-22
+hit home	7200673b	P		Q2-004	2026-12-22
+have a fit	ed9b8f79	L	没讲“发作”与发脾气的联系	Q2-004	2026-12-22
+if you like	36d75745	R	只重复列表加例子	Q2-004	2026-12-22
+jump the gun	34b70717	P		Q2-004	2026-12-22
+keep down	86650339	R	只重复列表义项	Q2-004	2026-12-22
+hear of	59fb69a8	R	只重复列表义项	Q2-004	2026-12-22
+gun for	baac7a45	P		Q2-004	2026-12-22
+home front	3c050b41	P		Q2-004	2026-12-22
+hot spot	cc3c6001	R	只重复列表义项	Q2-004	2026-12-22
+hand over	588bfd95	P		Q2-004	2026-12-22
+in common	f78ecabd	R	只重复列表加例子	Q2-004	2026-12-22
+in line	c6e2e7a5	R	只重复列表义项	Q2-004	2026-12-22
+hang about	c7209651	L	没讲“等一下”怎么来的	Q2-004	2026-12-22
+hold up	4fc3bfd4	L	没讲“耽搁、抢劫”怎么来的	Q2-004	2026-12-22
+grab at	da9788c8	P		Q2-004	2026-12-22
+have got	531df10b	L	没讲“必须”怎么来的	Q2-004	2026-12-22
+high ground	7c01b863	P		Q2-004	2026-12-22
+good old boy	9022dc97	L	没讲“圈内老伙计”怎么来的	Q2-004	2026-12-22
+join hands	8610519a	P		Q2-004	2026-12-22
+in the way of	7bd2b692	R	只重复列表加例子	Q2-004	2026-12-22
+good for	31b9fa23	R	只重复列表加例子	Q2-004	2026-12-22
+hands up	791dff02	P		Q2-004	2026-12-22
+in doubt	0abdb25b	R	只重复列表加例子	Q2-004	2026-12-22
+grammar school	e116ae5f	L	没讲美国“小学”怎么来的	Q2-004	2026-12-22
+jesus christ	f0fbe9b0	P		Q2-004	2026-12-22
+high tech	b4e19f91	P		Q2-004	2026-12-22
+high road	3e30646a	P		Q2-004	2026-12-22
+grow up	4b980e29	R	只重复列表义项	Q2-004	2026-12-22
+just in case	5b9111e3	P		Q2-004	2026-12-22
+heavy metal	e61e68da	L	没讲摇滚与金属两义的联系	Q2-004	2026-12-22
+in favor of	12385cc0	R	只重复列表义项	Q2-004	2026-12-22
+home in	b48e4ad8	P		Q2-004	2026-12-22
+just cause	c5693fcf	L	没讲“正义的事业”怎么来的	Q2-004	2026-12-22
+hot stuff	3636d863	L	没讲“了不起的人或物”怎么来的	Q2-004	2026-12-22
+heads up	4507aa65	R	只重复列表义项	Q2-004	2026-12-22
+guinea pig	62ba374c	P		Q2-004	2026-12-22
+keep fit	1b565c5d	R	只重复列表加例子	Q2-004	2026-12-22
+hang around	4d1c2274	P		Q2-004	2026-12-22
+in case	bb356114	R	只重复列表义项	Q2-004	2026-12-22
+in business	d8bbc18f	R	只重复列表加例子	Q2-004	2026-12-22
+human resources	dc19394d	P		Q2-004	2026-12-22
+have on	6d4c0abe	R	只重复列表加例子	Q2-004	2026-12-22
+keep out of	390598c6	R	只重复列表加例子	Q2-004	2026-12-22
+home base	bc6caf33	P		Q2-004	2026-12-22
+keep sight of	a1dc5b53	P		Q2-004	2026-12-22
+have been around	da421853	L	没讲“存在已久”怎么来的	Q2-004	2026-12-22
+in general	9dc02dee	R	只重复列表义项	Q2-004	2026-12-22
+inside of	81bab7d6	R	只重复列表加例子	Q2-004	2026-12-22
+involved in	f80626de	P		Q2-004	2026-12-22
+in and out	cf207a0c	R	只重复列表义项	Q2-004	2026-12-22
+hold back	9fc25735	P		Q2-004	2026-12-22
+inside track	8668719f	P		Q2-004	2026-12-22
+grow into	61f2fd6a	R	只重复列表义项	Q2-004	2026-12-22
+hold to	52981cb2	R	只重复列表义项	Q2-004	2026-12-22
+just as well	8d1f0f6e	L	没讲“还不如”怎么来的	Q2-004	2026-12-22
+here you are	9f949cc2	L	没讲“你终于到了”怎么来的	Q2-004	2026-12-22
+iron out	7e41a2ef	P		Q2-004	2026-12-22
+hand in	ddfe9bab	P		Q2-004	2026-12-22
+have nothing on	120401a5	R	只重复列表加例子	Q2-004	2026-12-22
+in case of	220e10fb	L	漏了“以防”	Q2-004	2026-12-22
+in the name of	0ea5d8f2	L	没讲“究竟”怎么来的	Q2-004	2026-12-22
+high-water mark	82852c54	P		Q2-004	2026-12-22
+hard time	6a8a63c3	R	只重复列表义项	Q2-004	2026-12-22
+just the same	0440a9fe	L	没讲“完全一样”怎么来的	Q2-004	2026-12-22
+high and dry	731c1589	P		Q2-004	2026-12-22
+heart and soul	1b50932a	P		Q2-004	2026-12-22
+in love with	6dd86b63	R	只重复列表加例子	Q2-004	2026-12-22
+keep in	ea452dd9	R	只重复列表义项	Q2-004	2026-12-22
+hold on	76728a8b	P		Q2-004	2026-12-22
+just now	8781d20f	L	没讲“此刻”怎么来的	Q2-004	2026-12-22
+hear from	e05d625c	R	只重复列表加例子	Q2-004	2026-12-22
+hold out	a3dceb87	R	只重复列表义项	Q2-004	2026-12-22
+in aid of	dfc4063c	R	只重复列表加例子	Q2-004	2026-12-22
+hands off	728657ec	P		Q2-004	2026-12-22
+join up	908d1858	R	只重复列表义项	Q2-004	2026-12-22
+how do you do	1988e33f	L	漏了“尴尬棘手的局面”	Q2-004	2026-12-22
+just about	aca6ee6b	P		Q2-004	2026-12-22
+keep back	948ef0b3	R	只重复列表义项	Q2-004	2026-12-22
+keep score	f2f6de24	P		Q2-004	2026-12-22
+ground zero	1b588c98	P		Q2-004	2026-12-22
+high street	7e529c72	P		Q2-004	2026-12-22
+hold fire	80e16422	P		Q2-004	2026-12-22
+in time	23ac10a3	L	没讲“最终、合拍”怎么来的	Q2-004	2026-12-22
+hold over	60868d63	R	只重复列表义项	Q2-004	2026-12-22
+in front of	907c8238	L	漏了“当着……的面”	Q2-004	2026-12-22
+indian summer	39ef94aa	P		Q2-004	2026-12-22
+hard sell	6ae7478f	P		Q2-004	2026-12-22
+in the middle of	2d2803d9	P		Q2-004	2026-12-22
+green light	65e9debd	P		Q2-004	2026-12-22
+jack up	94acf82b	P		Q2-004	2026-12-22
+hit out	7a0f6d6a	R	只重复列表加例子	Q2-004	2026-12-22
+hang on	8938d2b1	R	只重复列表加例子	Q2-004	2026-12-22
+in front	3254ce27	P		Q2-004	2026-12-22
+how about	28e0fc6e	R	只重复列表加例子	Q2-004	2026-12-22
+hot money	3e655719	L	没讲“赃款”怎么来的	Q2-004	2026-12-22
+keep quiet	36deec5c	R	只重复列表义项	Q2-004	2026-12-22
+high profile	e4bb3545	P		Q2-004	2026-12-22
+if you will	c85ea4b0	L	漏了“请（想象等）”	Q2-004	2026-12-22
+in advance of	60b796e6	P		Q2-004	2026-12-22
+good faith	5178390b	P		Q2-004	2026-12-22
+hand in hand	d831cd84	P		Q2-004	2026-12-22
+hard up	59510a11	P		Q2-004	2026-12-22
+horse race	28a185d3	P		Q2-004	2026-12-22
+home straight	5f45bd02	P		Q2-004	2026-12-22
+keep off	846743f7	R	只重复列表加例子	Q2-004	2026-12-22
+hold down	061ee02a	R	只重复列表义项	Q2-004	2026-12-22
+here and now	fbd024b9	R	只重复列表加例子	Q2-004	2026-12-22
+in character	11252fc6	L	没讲“入戏”怎么来的	Q2-004	2026-12-22
+hand down	bdda3b63	L	没讲“宣布判决”怎么来的	Q2-004	2026-12-22
+jump off	46f7587a	R	只重复列表义项	Q2-004	2026-12-22
+if you please	dd5520f2	R	只重复列表义项	Q2-004	2026-12-22
+hold together	87a19355	P		Q2-004	2026-12-22
+jump in	7fb640ed	R	只重复列表义项	Q2-004	2026-12-22
+home run	49090356	P		Q2-004	2026-12-22
+hat trick	639ceacc	P		Q2-004	2026-12-22
+hard luck	f4f0b448	P		Q2-004	2026-12-22
+hold the line	c49c2b52	L	没讲“别挂断”怎么来的	Q2-004	2026-12-22
+head off	28cd88f6	L	没讲“出发”与“阻止”的联系	Q2-004	2026-12-22
+have had it	3fbaa423	R	只重复列表加例子	Q2-004	2026-12-22
+hard core	28895369	L	没讲“赤裸露骨”怎么来的	Q2-004	2026-12-22
+have no use for	df90070b	R	只重复列表加例子	Q2-004	2026-12-22
+in the teeth of	b8d781b1	P		Q2-004	2026-12-22
+keep faith	650fafc6	R	只重复列表义项	Q2-004	2026-12-22
+hit list	8b4425e3	P		Q2-004	2026-12-22
+grass roots	ac58ad7d	P		Q2-004	2026-12-22
+hand off	6693b55d	R	只重复列表义项	Q2-004	2026-12-22
+hang out	5a26ce67	L	没讲“晾晒”与闲逛的联系	Q2-004	2026-12-22
+level off	5f767582	P		Q2-005	2026-12-22
+make good	4f67640c	L	没讲“补偿”“兑现”怎么来的	Q2-005	2026-12-22
+land mine	2dcaa2cf	P		Q2-005	2026-12-22
+lie with	e5bb39f8	R	只重复列表义项加例句	Q2-005	2026-12-22
+kick around	f1118b00	R	只重复列表义项	Q2-005	2026-12-22
+leave off	a07e31c4	R	只重复列表义项加例句	Q2-005	2026-12-22
+no contest	ee3026ef	P		Q2-005	2026-12-22
+light on	1a8f67eb	R	只重复列表义项加例句	Q2-005	2026-12-22
+move along	4df42de5	P		Q2-005	2026-12-22
+of all	90d803a6	L	没讲通“在所有当中”	Q2-005	2026-12-22
+mark down	cbfb8b17	L	没讲“记下”怎么来的	Q2-005	2026-12-22
+not exactly	711249c4	P		Q2-005	2026-12-22
+never mind	4b045590	L	没讲“更别提”怎么来的	Q2-005	2026-12-22
+let alone	4789270b	L	没讲“不打扰”和“何况”的联系	Q2-005	2026-12-22
+measure up	484ce464	R	只重复列表义项加例句	Q2-005	2026-12-22
+let off	9f226f12	R	只重复列表义项	Q2-005	2026-12-22
+last word	a5e686c2	L	没讲“最新最好”怎么来的	Q2-005	2026-12-22
+move over	6082a32f	P		Q2-005	2026-12-22
+look on	b64de34b	L	没讲“把……看作”怎么来的	Q2-005	2026-12-22
+mess around	fd9c3c80	R	只重复列表义项	Q2-005	2026-12-22
+more or less	1ac7b9b4	R	只重复列表义项加例句	Q2-005	2026-12-22
+master class	45650f9c	P		Q2-005	2026-12-22
+meet with	cb6f14d9	R	只重复列表义项加例句	Q2-005	2026-12-22
+look after	9965063d	P		Q2-005	2026-12-22
+laugh at	45fe576d	P		Q2-005	2026-12-22
+nothing like	d10ea072	R	只重复列表义项	Q2-005	2026-12-22
+kick about	ed97eddc	R	只重复列表义项	Q2-005	2026-12-22
+lay off	db124b5b	L	没讲“停止”“别烦”怎么来的	Q2-005	2026-12-22
+leave alone	b8a93279	R	只重复列表义项加例句	Q2-005	2026-12-22
+middle name	238859a9	P		Q2-005	2026-12-22
+kick ass	dc226515	R	只重复列表义项	Q2-005	2026-12-22
+keep to	c302d6ed	R	只重复列表义项加例句	Q2-005	2026-12-22
+last minute	0f379bc2	R	只重复列表义项	Q2-005	2026-12-22
+leading edge	4304809e	P		Q2-005	2026-12-22
+milk run	ca0d01d2	P		Q2-005	2026-12-22
+low blow	b8ff38cf	P		Q2-005	2026-12-22
+kick in	6197e605	R	只重复列表义项	Q2-005	2026-12-22
+new wave	d58c47ce	P		Q2-005	2026-12-22
+museum piece	2bddf38a	P		Q2-005	2026-12-22
+let in	f2e51d60	P		Q2-005	2026-12-22
+lay down	b0e8e669	R	只重复列表义项	Q2-005	2026-12-22
+lead the way	a2d0a38d	P		Q2-005	2026-12-22
+look through	078922b3	L	没讲“翻阅”和“透过”的联系	Q2-005	2026-12-22
+next door	5205b0b7	R	只重复列表义项加例句	Q2-005	2026-12-22
+mess up	c341d63a	P		Q2-005	2026-12-22
+lead to	ee7c9f70	P		Q2-005	2026-12-22
+look at	6f4129d8	P		Q2-005	2026-12-22
+live off	07b94607	P		Q2-005	2026-12-22
+mark up	731c995e	L	没讲“批改、标注”怎么来的	Q2-005	2026-12-22
+not half	a8b93450	L	没讲“远不如”怎么来的	Q2-005	2026-12-22
+mixed up	babb84d8	R	只重复列表义项加例句	Q2-005	2026-12-22
+larger than life	251dc3c2	P		Q2-005	2026-12-22
+keep up	aeedff34	R	只重复列表义项	Q2-005	2026-12-22
+lay up	ead20c1a	R	只重复列表义项	Q2-005	2026-12-22
+mess about	0274bfdc	R	只重复列表义项	Q2-005	2026-12-22
+look up	9fb23367	R	只重复列表义项加例句	Q2-005	2026-12-22
+kill off	ff157e54	P		Q2-005	2026-12-22
+not at all	508bd814	L	没讲“不客气”怎么来的	Q2-005	2026-12-22
+listen in	1e06e6ae	R	只重复列表义项	Q2-005	2026-12-22
+lay low	982f71b0	L	没讲“使病倒”怎么来的	Q2-005	2026-12-22
+let fly	f5d50f46	P		Q2-005	2026-12-22
+no problem	142d6851	P		Q2-005	2026-12-22
+make away with	8cbd4eb0	L	没讲“除掉、杀死”怎么来的	Q2-005	2026-12-22
+lie in	bd63cb0b	L	没讲“在于”怎么来的	Q2-005	2026-12-22
+live on	556126e6	L	没讲“流传下去”怎么来的	Q2-005	2026-12-22
+no good	ffa4e2d4	R	只重复列表义项加例句	Q2-005	2026-12-22
+make a point	da97ddf1	R	只重复列表义项	Q2-005	2026-12-22
+kick back	b6a3b694	L	没讲“付回扣”怎么来的	Q2-005	2026-12-22
+move in on	d643e787	R	只重复列表义项	Q2-005	2026-12-22
+make sure	61701439	R	只重复列表义项加例句	Q2-005	2026-12-22
+no less	0934895b	R	只重复列表义项加例句	Q2-005	2026-12-22
+let up	1f3dceef	R	只重复列表义项加例句	Q2-005	2026-12-22
+missing link	db60aad8	P		Q2-005	2026-12-22
+line of fire	f43d3c88	P		Q2-005	2026-12-22
+kiss of life	6c0ddd12	P		Q2-005	2026-12-22
+light up	a547d6c2	P		Q2-005	2026-12-22
+kick up	d07ce1d7	L	没讲“引起麻烦”“风变强”怎么来的	Q2-005	2026-12-22
+level up	1ec6fe9f	P		Q2-005	2026-12-22
+lay hands on	3ee2c13a	L	没讲“动手伤害”怎么来的	Q2-005	2026-12-22
+look down on	bd6fde89	P		Q2-005	2026-12-22
+next to	3a0f28b2	R	只重复列表义项加例句	Q2-005	2026-12-22
+match up	90b871ad	R	只重复列表义项加例句	Q2-005	2026-12-22
+left field	f8c6a999	R	只重复列表义项	Q2-005	2026-12-22
+make a move	4b16b38b	R	只重复列表义项	Q2-005	2026-12-22
+make a difference	2d7459de	R	只重复列表义项加例句	Q2-005	2026-12-22
+make sth up	e297561c	R	只重复列表义项加例句	Q2-005	2026-12-22
+light year	d3ead954	P		Q2-005	2026-12-22
+lay open	7a25b2f3	P		Q2-005	2026-12-22
+make for	fd38d9e3	R	只重复列表义项加例句	Q2-005	2026-12-22
+look around	10b810bc	P		Q2-005	2026-12-22
+lay out	d181bb28	R	只重复列表义项	Q2-005	2026-12-22
+live out	0e1d1604	R	只重复列表义项加例句	Q2-005	2026-12-22
+lock up	a11e7ee2	R	只重复列表义项	Q2-005	2026-12-22
+make over	c4a8436b	R	只重复列表义项	Q2-005	2026-12-22
+make nothing of	afd3e8fd	R	只重复列表义项	Q2-005	2026-12-22
+kick start	a36bf7ac	P		Q2-005	2026-12-22
+mess with	04ff4451	R	只重复列表义项加例句	Q2-005	2026-12-22
+lay on	aa2cf3b4	R	只重复列表义项加例句	Q2-005	2026-12-22
+no matter what	7aae5a3e	P		Q2-005	2026-12-22
+leg up	d756e776	P		Q2-005	2026-12-22
+life support	cd9a1002	P		Q2-005	2026-12-22
+leave behind	eb441e4b	R	只重复列表义项	Q2-005	2026-12-22
+north star	a6c95a5e	P		Q2-005	2026-12-22
+lay to rest	0a70ab04	P		Q2-005	2026-12-22
+moving target	250d5eb3	P		Q2-005	2026-12-22
+long shot	3c5dba91	L	没讲“远景镜头”怎么来的	Q2-005	2026-12-22
+keep up with	72ad3d56	R	只重复列表义项	Q2-005	2026-12-22
+kind of	4697b017	L	没讲“一种”和“有点”的联系	Q2-005	2026-12-22
+look to	63b04c20	R	只重复列表义项加例句	Q2-005	2026-12-22
+lay on the line	6f3cbcd5	L	没讲“把话挑明”怎么来的	Q2-005	2026-12-22
+look for	1551b85a	R	只重复列表义项加例句	Q2-005	2026-12-22
+mix up	bdcb5bab	R	只重复列表义项加例句	Q2-005	2026-12-22
+lose it	5e72783a	R	只重复列表义项加例句	Q2-005	2026-12-22
+middle distance	6b0a3331	P		Q2-005	2026-12-22
+move in	fe3670ad	R	只重复列表义项	Q2-005	2026-12-22
+native american	5e1cef1f	P		Q2-005	2026-12-22
+minor league	eeff24c3	P		Q2-005	2026-12-22
+miss out	60180120	R	只重复列表义项加例句	Q2-005	2026-12-22
+make peace	f50c000a	R	只重复列表义项加例句	Q2-005	2026-12-22
+lay away	3e06d5b5	P		Q2-005	2026-12-22
+major league	93b84d7b	P		Q2-005	2026-12-22
+let into	58d6749b	R	只重复列表义项加例句	Q2-005	2026-12-22
+magic number	dd0af061	L	没讲编程“硬编码数字”怎么来的	Q2-005	2026-12-22
+lead up to	b45c1119	P		Q2-005	2026-12-22
+move on	78258281	R	只重复列表义项	Q2-005	2026-12-22
+make it	9fcad053	R	只重复列表义项加例句	Q2-005	2026-12-22
+let go	bdad97f7	R	只重复列表义项加例句	Q2-005	2026-12-22
+left wing	a5ad79e9	F	来历资料没有，又没加“据说”	Q2-005	2026-12-22
+no matter	04e1c7c6	P		Q2-005	2026-12-22
+miss the mark	b5ab8823	P		Q2-005	2026-12-22
+no shit	624c9fb6	R	只重复列表义项	Q2-005	2026-12-22
+number one	bf9eb88d	R	只重复列表义项加例句	Q2-005	2026-12-22
+make love	91618541	P		Q2-005	2026-12-22
+mark off	34d2ddd1	R	只重复列表义项	Q2-005	2026-12-22
+let down	0680fb6a	P		Q2-005	2026-12-22
+last mile	49f3d595	P		Q2-005	2026-12-22
+lie around	01683bf3	R	只重复列表义项	Q2-005	2026-12-22
+meat market	c6e0b06d	P		Q2-005	2026-12-22
+kingdom come	1cb56ee8	L	没讲“世界末日、很久很久”	Q2-005	2026-12-22
+lock in	9d1463a7	R	只重复列表义项加例句	Q2-005	2026-12-22
+long march	06bf8164	P		Q2-005	2026-12-22
+near miss	f8904c89	P		Q2-005	2026-12-22
+kiss off	9d30da6a	R	只重复列表义项	Q2-005	2026-12-22
+main street	abd00855	P		Q2-005	2026-12-22
+no joke	062f8c15	R	只重复列表义项加例句	Q2-005	2026-12-22
+numbers game	4bc78098	L	没讲“非法彩票”怎么来的	Q2-005	2026-12-22
+number two	ab302b9c	L	没讲“大便”怎么来的	Q2-005	2026-12-22
+leave out	f7a89786	R	只重复列表义项加例句	Q2-005	2026-12-22
+make a statement	9cfbfb88	R	只重复列表义项加例句	Q2-005	2026-12-22
+life cycle	4d691a38	P		Q2-005	2026-12-22
+make out	622f5afc	R	只重复列表义项	Q2-005	2026-12-22
+move up	d6bba7f7	R	只重复列表义项	Q2-005	2026-12-22
+no way	f571d9e5	R	只重复列表义项	Q2-005	2026-12-22
+look back	637ba574	R	只重复列表义项	Q2-005	2026-12-22
+last call	55bdad4b	R	只重复列表义项	Q2-005	2026-12-22
+kick off	8dbcb1f7	P		Q2-005	2026-12-22
+live with	ef4940b0	R	只重复列表义项加例句	Q2-005	2026-12-22
+look out	7d2f87d1	R	只重复列表义项	Q2-005	2026-12-22
+march on	d8ba3e6b	P		Q2-005	2026-12-22
+nose out	da50181a	P		Q2-005	2026-12-22
+lock out	dd5cd307	P		Q2-005	2026-12-22
+nothing doing	523b14ca	R	只重复列表义项	Q2-005	2026-12-22
+no more	c9adeb59	R	只重复列表义项	Q2-005	2026-12-22
+link up	a88a7b3f	P		Q2-005	2026-12-22
+line up	3a0400d4	R	只重复列表义项	Q2-005	2026-12-22
+mark time	2850de8d	P		Q2-005	2026-12-22
+make sense	dfef8756	R	只重复列表义项	Q2-005	2026-12-22
+look into	13c3700c	P		Q2-005	2026-12-22
+let out	162d7596	R	只重复列表义项	Q2-005	2026-12-22
+land on	a28fa3b4	P		Q2-005	2026-12-22
+league table	a580f12a	P		Q2-005	2026-12-22
+mark out	e3bd0e63	R	只重复列表义项加例句	Q2-005	2026-12-22
+no end	19afe8fd	R	只重复列表义项加例句	Q2-005	2026-12-22
+race card	0277c02a	L	没讲“赛程表”是另一回事	Q2-006	2026-12-22
+out of	b9ba2e17	R	只罗列已有释义和例子	Q2-006	2026-12-22
+out of hand	fc1de538	R	只重复两个释义和搭配	Q2-006	2026-12-22
+question mark	a10d67ca	P		Q2-006	2026-12-22
+open out	0d7cfd72	R	只重复展开、变宽	Q2-006	2026-12-22
+pass by	87140d4f	R	全是释义列表里的说法	Q2-006	2026-12-22
+pass away	c5892d26	P		Q2-006	2026-12-22
+one up	810e3417	R	只是换词重复释义	Q2-006	2026-12-22
+open fire	89e730fe	R	只重复开火和炉火	Q2-006	2026-12-22
+point of contact	970d3f37	L	缺“接触点”	Q2-006	2026-12-22
+pick off	90a96117	L	没讲“摘掉”怎么来的	Q2-006	2026-12-22
+old boy	31e47aee	R	只重复三个释义	Q2-006	2026-12-22
+rank and file	30cb0aee	P		Q2-006	2026-12-22
+play on	c360a6d3	R	只罗列已有释义	Q2-006	2026-12-22
+on the order of	b602e7ad	L	没讲“类似于”怎么来的	Q2-006	2026-12-22
+put together	b09aa3da	R	只重复释义和例子	Q2-006	2026-12-22
+put forward	3c21c978	R	只罗列已有释义	Q2-006	2026-12-22
+run down	a8a7c9ae	R	只罗列已有释义	Q2-006	2026-12-22
+play along	08358d28	R	只重复两个释义	Q2-006	2026-12-22
+partner in crime	5c86123c	P		Q2-006	2026-12-22
+pay for	64dcb079	R	只重复释义加例句	Q2-006	2026-12-22
+open season	0deaf10d	P		Q2-006	2026-12-22
+piece of work	bdfba030	R	只重复释义和贬义标签	Q2-006	2026-12-22
+played out	1d4dc5da	R	只重复两个释义	Q2-006	2026-12-22
+pick at	990f28f3	R	只罗列已有释义	Q2-006	2026-12-22
+roll up	cd57bc9b	R	只罗列已有释义	Q2-006	2026-12-22
+one way or another	9cba6ecc	R	只重复两个释义	Q2-006	2026-12-22
+run after	12bc3306	P		Q2-006	2026-12-22
+rest on	929768f6	P		Q2-006	2026-12-22
+pay back	9171aa47	R	只重复还钱、报复、回报	Q2-006	2026-12-22
+power play	21cd2b7d	L	没讲“以多打少”怎么来的	Q2-006	2026-12-22
+play out	a80f3fde	R	只罗列已有释义	Q2-006	2026-12-22
+roll over	d3cbe1d9	R	只罗列已有释义	Q2-006	2026-12-22
+one-man band	cd862262	P		Q2-006	2026-12-22
+prep school	c3735e5a	P		Q2-006	2026-12-22
+or else	10556817	L	缺“或者”	Q2-006	2026-12-22
+other half	b6cd1ada	P		Q2-006	2026-12-22
+put to bed	d5c827db	R	只罗列已有释义	Q2-006	2026-12-22
+port of call	496c44e8	P		Q2-006	2026-12-22
+pick out	3471e4cb	R	只罗列已有释义	Q2-006	2026-12-22
+put aside	6e5487aa	R	只罗列已有释义	Q2-006	2026-12-22
+pack away	901c75bf	R	只重复两个释义	Q2-006	2026-12-22
+road trip	f8db41a4	R	只重复两个释义	Q2-006	2026-12-22
+round about	05c64763	L	没讲“在周围”怎么来的	Q2-006	2026-12-22
+put down	181b1519	R	只罗列已有释义	Q2-006	2026-12-22
+outside of	e6743b7e	R	只重复释义和例子	Q2-006	2026-12-22
+pop up	e3d778de	P		Q2-006	2026-12-22
+own goal	4bdd6c5c	P		Q2-006	2026-12-22
+pocket money	965d9213	P		Q2-006	2026-12-22
+pull out	cc0ca502	R	只罗列已有释义	Q2-006	2026-12-22
+right to work	d038d435	L	缺“工作权”	Q2-006	2026-12-22
+on the up-and-up	91dca01e	R	只重复英美两个释义	Q2-006	2026-12-22
+pick up	d932fd75	R	只罗列已有释义	Q2-006	2026-12-22
+right on	7fe2619e	P		Q2-006	2026-12-22
+pass over	44018987	R	只罗列已有释义	Q2-006	2026-12-22
+pole position	52b9ef48	P		Q2-006	2026-12-22
+run at	6c520ed4	R	只重复释义加例句	Q2-006	2026-12-22
+pass off	fd390950	L	缺“转手，推给别人”	Q2-006	2026-12-22
+roll out	a3a768af	P		Q2-006	2026-12-22
+out of sight	6f77c9ee	L	没讲“棒极了”怎么来的	Q2-006	2026-12-22
+phone in	2d166171	P		Q2-006	2026-12-22
+pull off	3d82cfac	R	只罗列已有释义	Q2-006	2026-12-22
+rain check	3f465986	P		Q2-006	2026-12-22
+office hours	15e5c57e	P		Q2-006	2026-12-22
+put in	9c553499	R	只罗列已有释义	Q2-006	2026-12-22
+red flag	05f5c907	P		Q2-006	2026-12-22
+open house	20cbd727	P		Q2-006	2026-12-22
+pass on	7efd2937	R	只罗列已有释义	Q2-006	2026-12-22
+point man	8fc4ce78	P		Q2-006	2026-12-22
+pull back	af7e3375	R	只罗列已有释义	Q2-006	2026-12-22
+push through	45cdddde	R	只罗列已有释义	Q2-006	2026-12-22
+pay off	a748a280	R	只罗列已有释义	Q2-006	2026-12-22
+put through	7c73b7d5	R	只罗列已有释义	Q2-006	2026-12-22
+play around	f8e22dfb	R	只重复释义和例子	Q2-006	2026-12-22
+push back	19357927	R	只罗列已有释义	Q2-006	2026-12-22
+rather than	d53174f1	P		Q2-006	2026-12-22
+out of time	d75a0974	R	只重复两个释义	Q2-006	2026-12-22
+play with	8e12e255	R	只罗列已有释义	Q2-006	2026-12-22
+on board	1b2066ad	R	只罗列已有释义	Q2-006	2026-12-22
+order of the day	526c3c00	R	只重复释义加例句	Q2-006	2026-12-22
+quite a few	5ac4cda2	P		Q2-006	2026-12-22
+quite a bit	d24fb0b1	P		Q2-006	2026-12-22
+put away	8b5bec17	R	只罗列已有释义	Q2-006	2026-12-22
+pull down	5e9b65b0	R	只罗列已有释义	Q2-006	2026-12-22
+open up	047f2dd8	R	只罗列已有释义	Q2-006	2026-12-22
+run away	98f3ecab	R	只罗列已有释义	Q2-006	2026-12-22
+plan on	731ddbd9	R	只重复两个释义	Q2-006	2026-12-22
+piece together	dce702ee	P		Q2-006	2026-12-22
+pull apart	bbe414f8	R	只罗列已有释义	Q2-006	2026-12-22
+play a part	7f01e8d8	R	只重复两个释义	Q2-006	2026-12-22
+refer to	4c501918	R	只罗列已有释义	Q2-006	2026-12-22
+put on	f1051716	L	没讲“打开”“长胖”怎么来的	Q2-006	2026-12-22
+price tag	b3e59b86	P		Q2-006	2026-12-22
+pull away	d0655f28	R	只罗列已有释义	Q2-006	2026-12-22
+pull together	4b799acf	L	没讲“振作起来”怎么来的	Q2-006	2026-12-22
+play off	7eea9958	R	只罗列已有释义	Q2-006	2026-12-22
+put about	b4571c16	R	只重复两个释义	Q2-006	2026-12-22
+pick over	9ecf8847	R	只重复两个释义	Q2-006	2026-12-22
+point out	0afafaaf	P		Q2-006	2026-12-22
+push off	fa639c55	P		Q2-006	2026-12-22
+pretty well	99cda150	L	没讲“相当好”怎么来的	Q2-006	2026-12-22
+play at	843cb45a	R	只罗列已有释义	Q2-006	2026-12-22
+pull in	29c192e8	R	只罗列已有释义	Q2-006	2026-12-22
+roll around	a41f9e28	R	只重复两个释义	Q2-006	2026-12-22
+one day	eb60dfa9	P		Q2-006	2026-12-22
+out of the way	51f719f4	R	只罗列已有释义	Q2-006	2026-12-22
+rely on	523072fb	R	只重复释义和例子	Q2-006	2026-12-22
+one and only	0af4940e	P		Q2-006	2026-12-22
+on guard	aa235d04	R	只重复两个释义	Q2-006	2026-12-22
+run dry	cd08a1fd	R	只重复干涸、枯竭	Q2-006	2026-12-22
+point of view	d79ea216	P		Q2-006	2026-12-22
+play up	06fc4bca	L	没讲“调皮、出毛病”怎么来的	Q2-006	2026-12-22
+pay out	a39d0660	R	只重复两个释义	Q2-006	2026-12-22
+put back	085aa358	R	只罗列已有释义	Q2-006	2026-12-22
+run away with	b723d340	L	没讲“轻松赢得”怎么来的	Q2-006	2026-12-22
+per capita	eb2bd587	P		Q2-006	2026-12-22
+pick on	2b4d0c32	P		Q2-006	2026-12-22
+pack up	34de38f6	R	只罗列已有释义	Q2-006	2026-12-22
+round up	9e25ce4c	L	没讲“向上取整”怎么来的	Q2-006	2026-12-22
+old man	91c9da59	P		Q2-006	2026-12-22
+put to sleep	a64b852d	R	只重复两个释义	Q2-006	2026-12-22
+roll in	c36d2363	L	没讲“晚到”怎么来的	Q2-006	2026-12-22
+playing field	199bbf1a	P		Q2-006	2026-12-22
+out of touch	a75411ab	R	只重复两个释义	Q2-006	2026-12-22
+one-way street	455c5b12	P		Q2-006	2026-12-22
+put up	f54f172c	R	只罗列已有释义	Q2-006	2026-12-22
+run around	8e98eadc	R	只重复两个释义	Q2-006	2026-12-22
+out to lunch	96eca5b8	P		Q2-006	2026-12-22
+only too	d1a4af9a	P		Q2-006	2026-12-22
+on top of	54460cb9	R	只罗列已有释义	Q2-006	2026-12-22
+pull up	f0041354	R	只罗列已有释义	Q2-006	2026-12-22
+pull through	0e560401	P		Q2-006	2026-12-22
+on top	8e02e692	R	只罗列已有释义	Q2-006	2026-12-22
+reach out	d55cfa24	R	只罗列已有释义	Q2-006	2026-12-22
+rubber stamp	8b82e453	P		Q2-006	2026-12-22
+right now	e5595add	P		Q2-006	2026-12-22
+press home	2af5525d	P		Q2-006	2026-12-22
+pass out	1ec4437b	R	只罗列已有释义	Q2-006	2026-12-22
+pull over	4c52ca98	R	只重复两个释义	Q2-006	2026-12-22
+ought to	7ebd7beb	P		Q2-006	2026-12-22
+put out	a969ea59	R	只罗列已有释义	Q2-006	2026-12-22
+raise hell	f938d74f	R	只重复两个释义	Q2-006	2026-12-22
+right of way	4fce64bc	R	只重复两个释义	Q2-006	2026-12-22
+on the edge of	55597443	P		Q2-006	2026-12-22
+ring in	ab1bf85a	R	只重复两个释义	Q2-006	2026-12-22
+pack in	6ecfd867	R	只重复两个释义	Q2-006	2026-12-22
+reach for	2b2f7f2c	P		Q2-006	2026-12-22
+opposed to	9115e33e	P		Q2-006	2026-12-22
+pick apart	67644c13	P		Q2-006	2026-12-22
+other than	42d0db48	P		Q2-006	2026-12-22
+ring up	17e269a7	R	只罗列已有释义	Q2-006	2026-12-22
+party line	ba9b188c	L	没讲“合用电话线”是另一回事	Q2-006	2026-12-22
+roll back	e38e57f8	R	只罗列已有释义	Q2-006	2026-12-22
+of course	b3613517	P		Q2-006	2026-12-22
+run against	18e703f5	R	只重复两个释义	Q2-006	2026-12-22
+ride or die	6f286142	P		Q2-006	2026-12-22
+pick up on	ed64c263	R	只罗列已有释义	Q2-006	2026-12-22
+pop off	67280ea7	R	只重复两个释义	Q2-006	2026-12-22
+off day	e4da7afe	R	只重复两个释义	Q2-006	2026-12-22
+roll call	fe2c146b	P		Q2-006	2026-12-22
+one-night stand	6b27726f	P		Q2-006	2026-12-22
+old lady	5fafe6c1	P		Q2-006	2026-12-22
+play ball	8a1558f8	L	没讲“合作”怎么来的	Q2-006	2026-12-22
+rule out	5d889b5b	P		Q2-006	2026-12-22
+road map	cc5fdc0e	P		Q2-006	2026-12-22
+round off	5a1ca6f3	R	只罗列已有释义	Q2-006	2026-12-22
+put straight	f4593197	R	只重复两个释义	Q2-006	2026-12-22
+public school	0d41663a	P		Q2-006	2026-12-22
+push forward	85560ad9	R	只罗列已有释义	Q2-006	2026-12-22
+old school	8b563380	F	资料说来自“学派”，不是母校	Q2-006	2026-12-22
+only just	aecafd48	P		Q2-006	2026-12-22
+put off	807368ae	L	没讲“使反感”怎么来的	Q2-006	2026-12-22
+sit on	52012ce7	L	没讲“是委员会成员”怎么来的	Q2-007	2026-12-22
+take apart	aeaa02bf	R	只是复述三个义项	Q2-007	2026-12-22
+second class	a2d0e9cf	R	只是复述义项加例子	Q2-007	2026-12-22
+sit with	29863138	R	只是复述义项加例子	Q2-007	2026-12-22
+set back	4381b345	R	只是复述三个义项	Q2-007	2026-12-22
+see about	3823f55e	L	没讲“考虑一下，再说”	Q2-007	2026-12-22
+stop short	77b1d421	R	只是复述两个义项	Q2-007	2026-12-22
+see out	2c14dbed	R	只是复述义项加例子	Q2-007	2026-12-22
+shut off	460a5d52	R	只是复述两个义项	Q2-007	2026-12-22
+sell out	2a1c931c	R	只是复述三个义项	Q2-007	2026-12-22
+speak up	54b47024	R	只是复述义项加例子	Q2-007	2026-12-22
+square up	d3023a67	R	只是复述两个义项	Q2-007	2026-12-22
+staying power	2b0818f3	P		Q2-007	2026-12-22
+step into	36f4dc4a	R	只剩同义说法和例子	Q2-007	2026-12-22
+sell short	6faa146f	L	没讲“卖空”怎么来的	Q2-007	2026-12-22
+take a breath	1325963e	R	只是复述两个义项	Q2-007	2026-12-22
+strike gold	3c39016b	P		Q2-007	2026-12-22
+run wild	451f5a3c	R	只是复述三个义项	Q2-007	2026-12-22
+sound out	53d9b80b	F	“试探”来自测水深，不是听声音	Q2-007	2026-12-22
+send up	e43dba4d	R	只是复述两个义项	Q2-007	2026-12-22
+stand for	2cc52e6f	R	只是复述义项加例子	Q2-007	2026-12-22
+start off	2865cfd6	P		Q2-007	2026-12-22
+sign on	579f38bf	R	只是复述两个义项	Q2-007	2026-12-22
+switch off	9e3a10ee	P		Q2-007	2026-12-22
+send on	bf381d3b	R	只是复述两个义项	Q2-007	2026-12-22
+set piece	5936e30b	L	没讲“定位球”怎么来的	Q2-007	2026-12-22
+short sale	2f2395aa	L	没讲“房屋短售”怎么来的	Q2-007	2026-12-22
+set against	7bdab7c9	R	只是复述三个义项	Q2-007	2026-12-22
+run over	f278129c	R	只是复述四个义项	Q2-007	2026-12-22
+set the scene	6c4ffeaa	P		Q2-007	2026-12-22
+stand up to	b288e5a9	R	只是复述义项加例子	Q2-007	2026-12-22
+run into	5de7cd13	R	只是复述四个义项	Q2-007	2026-12-22
+see the light	25369297	P		Q2-007	2026-12-22
+state school	0fc38b57	R	只是复述两个义项	Q2-007	2026-12-22
+stand down	26b2e231	R	只是复述两个义项	Q2-007	2026-12-22
+running water	19adbd35	P		Q2-007	2026-12-22
+stick out	068edbb8	R	只是复述义项加例子	Q2-007	2026-12-22
+stand out	efc2bd94	P		Q2-007	2026-12-22
+start out	47fc9919	R	只是复述义项加例子	Q2-007	2026-12-22
+standing order	95fe6edf	R	只是复述三个义项	Q2-007	2026-12-22
+shoot up	382a0ce0	R	只是复述四个义项	Q2-007	2026-12-22
+stand up	82742763	R	只是复述三个义项	Q2-007	2026-12-22
+stick together	fddcb189	R	只是复述两个义项	Q2-007	2026-12-22
+smoke out	a0549ddb	P		Q2-007	2026-12-22
+run with	673a325d	R	只是复述义项加例子	Q2-007	2026-12-22
+split up	0aed2985	P		Q2-007	2026-12-22
+see off	5df06934	R	只是复述两个义项	Q2-007	2026-12-22
+serve out	a5397a36	R	只是复述两个义项	Q2-007	2026-12-22
+sort out	7b934d7a	L	没讲“教训某人”怎么来的	Q2-007	2026-12-22
+shoot off	4c7eb55d	R	只是复述两个义项	Q2-007	2026-12-22
+sure thing	608fda3a	P		Q2-007	2026-12-22
+shop window	38a29cc7	R	只是复述义项加例子	Q2-007	2026-12-22
+take away	d176ca53	R	只是罗列五个义项	Q2-007	2026-12-22
+sudden death	b4f3e17f	P		Q2-007	2026-12-22
+ship out	e501be21	R	只是复述义项加例子	Q2-007	2026-12-22
+speak to	a81b062c	R	只是复述义项加例子	Q2-007	2026-12-22
+sign in	9594964e	P		Q2-007	2026-12-22
+run on	bea2b88c	R	只是复述义项加例子	Q2-007	2026-12-22
+run out	aad87691	R	只是复述义项加例子	Q2-007	2026-12-22
+set off	389f5c4a	R	只是罗列五个义项	Q2-007	2026-12-22
+so much as	6e2312c2	R	只是复述义项加例子	Q2-007	2026-12-22
+store up	443ea04c	R	只是复述义项加例子	Q2-007	2026-12-22
+so long	755e5d54	L	没讲“那么久”	Q2-007	2026-12-22
+sell-by date	b11ae74d	R	只是复述两个义项	Q2-007	2026-12-22
+service charge	6b107ef5	R	只是复述两个义项	Q2-007	2026-12-22
+steam up	6fa8fe08	P		Q2-007	2026-12-22
+strike off	7dc97d77	P		Q2-007	2026-12-22
+screen out	64158ef4	P		Q2-007	2026-12-22
+send in	f58c26a8	R	只是复述两个义项	Q2-007	2026-12-22
+send down	a53e42a4	R	只是复述两个义项	Q2-007	2026-12-22
+son of a bitch	c5b52c05	P		Q2-007	2026-12-22
+set on	b0a72420	R	只是复述三个义项	Q2-007	2026-12-22
+service station	9bddd8ce	P		Q2-007	2026-12-22
+sit back	790d969a	P		Q2-007	2026-12-22
+short cut	a5e745a3	R	只是复述义项加例子	Q2-007	2026-12-22
+run off	f6693729	R	只是复述三个义项	Q2-007	2026-12-22
+sweet spot	c3651cf2	P		Q2-007	2026-12-22
+sell off	065db5a0	R	只是复述两个义项	Q2-007	2026-12-22
+short of	e237524e	R	只是复述义项加例子	Q2-007	2026-12-22
+show the way	074cbd01	R	只是复述两个义项	Q2-007	2026-12-22
+single file	cd8fd9a6	P		Q2-007	2026-12-22
+set down	1a6408d8	R	只是罗列四个义项	Q2-007	2026-12-22
+something else	b196ad70	R	只是复述义项加例子	Q2-007	2026-12-22
+shoot down	05f4d224	R	只是复述两个义项	Q2-007	2026-12-22
+shut out	db5f6561	R	只是复述三个义项	Q2-007	2026-12-22
+stuff up	afb5250f	R	只是复述两个义项	Q2-007	2026-12-22
+sign out	6294596a	R	只是复述三个义项	Q2-007	2026-12-22
+strong point	146e2e12	R	只是复述两个义项	Q2-007	2026-12-22
+social engineering	80f61137	L	没讲“骗取信息”怎么来的	Q2-007	2026-12-22
+speak for	abf94cd6	R	只是复述义项加例子	Q2-007	2026-12-22
+strike down	f6a07bc9	L	没讲“判法律无效”怎么来的	Q2-007	2026-12-22
+set to work	d8113c55	R	只是复述两个义项	Q2-007	2026-12-22
+send off	0778523c	R	只是复述三个义项	Q2-007	2026-12-22
+swear by	ae930f03	P		Q2-007	2026-12-22
+set out	18328633	R	只是复述四个义项	Q2-007	2026-12-22
+set aside	7899ba95	R	只是复述三个义项	Q2-007	2026-12-22
+straight up	b451a449	R	只是复述两个义项	Q2-007	2026-12-22
+stay out	6600fd75	R	只是复述义项加例子	Q2-007	2026-12-22
+sit up	d0778e6a	R	只是复述义项加例子	Q2-007	2026-12-22
+spring clean	d99e2e3f	R	只是复述“大扫除”	Q2-007	2026-12-22
+stand by	fb865754	R	只是复述四个义项	Q2-007	2026-12-22
+shut up	f2923859	L	没讲“关起来”“关闭”怎么来的	Q2-007	2026-12-22
+sit down	792ce2b6	R	只是复述义项加例子	Q2-007	2026-12-22
+stand back	228abe9d	R	只是复述义项加例子	Q2-007	2026-12-22
+so that	d2a0fe2d	R	只是复述两个义项	Q2-007	2026-12-22
+see through	e0b4e7e6	R	只是复述三个义项	Q2-007	2026-12-22
+shock wave	1ce52b89	P		Q2-007	2026-12-22
+take back	7a6f9637	R	只是罗列五个义项	Q2-007	2026-12-22
+soul brother	498b64d2	P		Q2-007	2026-12-22
+shut down	ff1219cc	R	只是复述四个义项	Q2-007	2026-12-22
+sort of	8fd012da	L	没讲“一种，……之类的”	Q2-007	2026-12-22
+so far	1eaf5e74	R	只是复述义项加例子	Q2-007	2026-12-22
+shape up	37fc7747	R	只是复述三个义项	Q2-007	2026-12-22
+so much	4390e4f0	R	只是复述义项加例子	Q2-007	2026-12-22
+step on	5b301007	R	只是复述义项加例子	Q2-007	2026-12-22
+shop floor	cfc4ff00	L	没讲“商店营业区”怎么来的	Q2-007	2026-12-22
+small change	412eddc9	P		Q2-007	2026-12-22
+speak of	3cf23fa2	R	只是复述义项加例子	Q2-007	2026-12-22
+space out	e985bc9c	R	只是复述两个义项	Q2-007	2026-12-22
+sit out	286622a0	L	没讲“耐着性子等结束”怎么来的	Q2-007	2026-12-22
+set apart	31a3ec5a	R	只是复述义项加例子	Q2-007	2026-12-22
+take a walk	3869bd67	R	只是复述两个义项	Q2-007	2026-12-22
+slow down	82dce97f	R	只是复述义项加例子	Q2-007	2026-12-22
+set up	27594ed5	R	只是罗列五个义项	Q2-007	2026-12-22
+stick up	73e8df0f	R	只是复述三个义项	Q2-007	2026-12-22
+secretary of state	db16f4d7	P		Q2-007	2026-12-22
+stone cold	80c7d432	L	没讲“完全地”怎么来的	Q2-007	2026-12-22
+step back	5efc7d21	P		Q2-007	2026-12-22
+side effect	a6adbc9d	P		Q2-007	2026-12-22
+stick with	e8b4b06f	R	只是复述义项加例子	Q2-007	2026-12-22
+second best	a4ffb4bb	P		Q2-007	2026-12-22
+social security	86e07ad8	R	只是复述两个义项	Q2-007	2026-12-22
+take advantage of	4c257a54	R	只是复述两个义项	Q2-007	2026-12-22
+side by side	637bf6a8	R	只是复述义项加例子	Q2-007	2026-12-22
+sign off	cd7d3383	P		Q2-007	2026-12-22
+safety net	b0e7c51c	P		Q2-007	2026-12-22
+stick by	3045830a	R	只是复述义项加例子	Q2-007	2026-12-22
+take after	cf089f3b	L	没讲“追赶”	Q2-007	2026-12-22
+run up	7b42d921	R	只是复述四个义项	Q2-007	2026-12-22
+stress test	093e1283	P		Q2-007	2026-12-22
+send for	1d96c4de	R	只是复述义项加例子	Q2-007	2026-12-22
+so many	312ce73a	R	只是复述两个义项	Q2-007	2026-12-22
+strike up	e9b9e2b3	R	只是复述义项加例子	Q2-007	2026-12-22
+stand still	800a216c	R	只是复述义项加例子	Q2-007	2026-12-22
+show off	b4dbcc79	R	只是复述三个义项	Q2-007	2026-12-22
+strike oil	d866337f	R	只是复述两个义项	Q2-007	2026-12-22
+strong language	9b302464	P		Q2-007	2026-12-22
+spread out	5fc67b46	R	只是复述三个义项	Q2-007	2026-12-22
+step up	f0120cb6	P		Q2-007	2026-12-22
+send away	b9e43513	R	只是复述两个义项	Q2-007	2026-12-22
+show up	85aff8fa	L	没讲“使难堪、比下去”怎么来的	Q2-007	2026-12-22
+run through	6131caea	R	只是复述四个义项	Q2-007	2026-12-22
+score points	3ee07206	R	只是复述义项加例子	Q2-007	2026-12-22
+strike out	55e40af8	R	只是复述四个义项	Q2-007	2026-12-22
+sense of direction	023c0937	P		Q2-007	2026-12-22
+stuck on	882aba4a	R	只是复述义项加例子	Q2-007	2026-12-22
+second home	c4af20e0	R	只是复述义项加例子	Q2-007	2026-12-22
+run to	2248f895	R	只是复述三个义项	Q2-007	2026-12-22
+stick to	ae797120	P		Q2-007	2026-12-22
+sit in	72fc1fa0	F	民权运动来历资料没有，没加据说	Q2-007	2026-12-22
+sign up	70f87841	R	只是复述两个义项	Q2-007	2026-12-22
+stepping stone	ee701f9d	P		Q2-007	2026-12-22
+serve up	b3292c82	P		Q2-007	2026-12-22
+space age	8b9863a4	R	只是复述义项加例子	Q2-007	2026-12-22
+run in	2b8159f8	R	只是复述两个义项	Q2-007	2026-12-22
+start up	68c114fb	R	只是复述两个义项	Q2-007	2026-12-22
+song and dance	f5b2d7b6	R	只是复述两个义项	Q2-007	2026-12-22
+send out	b7276fd2	R	只是复述两个义项	Q2-007	2026-12-22
+run into the ground	a1203b06	R	只是复述两个义项	Q2-007	2026-12-22
+secret service	94833633	P		Q2-007	2026-12-22
+set about	6d617ae7	P		Q2-007	2026-12-22
+short order	ecbf84fb	P		Q2-007	2026-12-22
+kick it	b678580d	R	只重复两个义项加例子	Q2-009	2026-12-22
+rise above	329f5d6b	P		Q2-009	2026-12-22
+made man	c89995a4	L	没讲“功成名就”怎么来的	Q2-009	2026-12-22
+print money	a423f9f7	P		Q2-009	2026-12-22
+head south	263b5fcd	P		Q2-009	2026-12-22
+get out of here	274d0b96	L	没讲“不会吧”怎么来的	Q2-009	2026-12-22
+driving seat	7fc95487	R	全是释义列表已有的说法	Q2-009	2026-12-22
+way in	91439a53	P		Q2-009	2026-12-22
+you said it	b9bc2804	R	只重复两个义项	Q2-009	2026-12-22
+another story	638e3a84	P		Q2-009	2026-12-22
+missing in action	1e2f4512	P		Q2-009	2026-12-22
+middle of the road	da990be1	P		Q2-009	2026-12-22
+way to go	2d93d20f	R	只重复两个义项	Q2-009	2026-12-22
+play to	731bc5c7	R	只重复三个义项	Q2-009	2026-12-22
+magic word	32dad4ae	P		Q2-009	2026-12-22
+lose touch	e14d7df1	R	只重复两个义项加例子	Q2-009	2026-12-22
+let's go	a5376338	P		Q2-009	2026-12-22
+starting gun	8955ef17	R	发令枪、开始的信号都已有	Q2-009	2026-12-22
+go their separate ways	5c3cb1d5	P		Q2-009	2026-12-22
+screen name	fadbe429	R	只重复两个义项	Q2-009	2026-12-22
+leave for dead	01ade375	L	没讲“甩在后面”怎么来的	Q2-009	2026-12-22
+walk the line	59fed874	F	因歌流行无资料，没加据说	Q2-009	2026-12-22
+hot on	1165b38c	R	只重复各义项加例子	Q2-009	2026-12-22
+leave on the table	d58a23f1	L	缺“搁置，留待考虑”	Q2-009	2026-12-22
+lie of the land	8e921819	P		Q2-009	2026-12-22
+go crazy	9392e1a0	R	只重复两个义项加例子	Q2-009	2026-12-22
+miles away	3f4a6374	P		Q2-009	2026-12-22
+i rest my case	2d9c3287	R	只重复两个义项	Q2-009	2026-12-22
+young adult	7c77204d	R	只重复两个义项加缩写	Q2-009	2026-12-22
+circle back	9a311bb7	P		Q2-009	2026-12-22
+gun show	49e23033	P		Q2-009	2026-12-22
+oh yeah	e6c5188e	L	没讲“当然”怎么来的	Q2-009	2026-12-22
+next level	916ce8ae	R	只重复两个义项	Q2-009	2026-12-22
+truly yours	4ebf4988	R	只重复两个义项	Q2-009	2026-12-22
+other side	34d1de26	P		Q2-009	2026-12-22
+not so much	8e4ac8b2	R	只重复两个义项	Q2-009	2026-12-22
+come on to	0061eb49	R	只重复两个义项	Q2-009	2026-12-22
+alive and well	c552b170	R	只重复两个义项加例子	Q2-009	2026-12-22
+force of nature	19da5552	R	只重复两个义项	Q2-009	2026-12-22
+be all about	5cf289ba	R	只重复两个义项加例子	Q2-009	2026-12-22
+fight to the death	a1e37dbd	P		Q2-009	2026-12-22
+warm over	8af7a0ee	P		Q2-009	2026-12-22
+have a thing	43a59d91	R	只重复两个义项加例子	Q2-009	2026-12-22
+eat someone alive	59ac100b	P		Q2-009	2026-12-22
+have it bad	54b775b6	R	只重复两个义项	Q2-009	2026-12-22
+dead in the water	01ea0532	P		Q2-009	2026-12-22
+as of now	9539641e	R	只重复两个义项加例子	Q2-009	2026-12-22
+straight as a die	2b263609	R	只重复两个义项	Q2-009	2026-12-22
+line of attack	2fb94c12	P		Q2-009	2026-12-22
+turn inside-out	4d1d4aa2	P		Q2-009	2026-12-22
+at the bottom of	3a476662	P		Q2-009	2026-12-22
+the business	38e6e3d2	R	只重复两个义项	Q2-009	2026-12-22
+walk all over	5759a879	P		Q2-009	2026-12-22
+standard issue	52b75088	P		Q2-009	2026-12-22
+and company	b9efa8d1	R	只重复两个义项	Q2-009	2026-12-22
+one-way ticket	6251f9fb	R	只重复两个义项加例子	Q2-009	2026-12-22
+what now	cad5782d	P		Q2-009	2026-12-22
+give someone a hand	729212da	L	没讲“鼓掌”怎么来的	Q2-009	2026-12-22
+the wrong side of	f13ec771	R	只重复两个义项加例子	Q2-009	2026-12-22
+hit with	888ca93f	R	只重复两个义项加例子	Q2-009	2026-12-22
+warning shot	34d36a63	P		Q2-009	2026-12-22
+bought and paid for	0228a741	P		Q2-009	2026-12-22
+this is it	576b18e0	R	只重复两个义项	Q2-009	2026-12-22
+at the feet of	a0ebb5bc	L	没讲“归责”怎么来的	Q2-009	2026-12-22
+good job	3e91c6eb	R	只重复两个义项	Q2-009	2026-12-22
+try on for size	fa8d7e6f	R	只重复两个义项	Q2-009	2026-12-22
+do you mind	d0f93572	R	只重复两个义项	Q2-009	2026-12-22
+famous last words	41578d3c	L	缺“临终名言”	Q2-009	2026-12-22
+way off	5a2976ac	R	只重复两个义项	Q2-009	2026-12-22
+as you were	7b8f806d	R	只重复两个义项	Q2-009	2026-12-22
+the other place	a63bc739	L	没讲“地狱”怎么来的	Q2-009	2026-12-22
+get to the point	eb2f1499	L	没讲“到……地步”怎么来的	Q2-009	2026-12-22
+give someone a break	5c9f6315	R	只重复三个义项	Q2-009	2026-12-22
+lights out	952c8edb	P		Q2-009	2026-12-22
+close of play	3f53ca0c	P		Q2-009	2026-12-22
+i'll tell you what	b1c0604e	R	只重复两个义项	Q2-009	2026-12-22
+see in	3d7f4547	R	只重复三个义项	Q2-009	2026-12-22
+head fake	5da0af5d	P		Q2-009	2026-12-22
+talk around	b0ba3a04	P		Q2-009	2026-12-22
+talk through	65468ea0	R	只重复两个义项	Q2-009	2026-12-22
+get the idea	c492d55f	R	只重复两个义项加例子	Q2-009	2026-12-22
+coming of age	709adf6b	L	缺“事物进入成熟期”	Q2-009	2026-12-22
+lost soul	cdec3e03	R	只重复两个义项	Q2-009	2026-12-22
+let's say	c413e3b8	R	只重复两个义项加例子	Q2-009	2026-12-22
+deep end	06c69400	R	只重复三个义项	Q2-009	2026-12-22
+full on	adf96b0e	P		Q2-009	2026-12-22
+below the line	02d0e800	L	没讲营销“线下”怎么来的	Q2-009	2026-12-22
+and a half	99a3163b	L	没讲“非同一般”怎么来的	Q2-009	2026-12-22
+hot minute	3f11e161	R	只重复两个义项加例子	Q2-009	2026-12-22
+run out of gas	02ca0776	R	只重复两个义项	Q2-009	2026-12-22
+start in on	ec2445d0	R	只重复两个义项加例子	Q2-009	2026-12-22
+go at it	39bc95b5	R	只重复两个义项	Q2-009	2026-12-22
+rules of the road	5c0b3429	P		Q2-009	2026-12-22
+see coming	6d64da05	P		Q2-009	2026-12-22
+the thing	b80b2c70	R	只重复两个义项	Q2-009	2026-12-22
+who's who	e2adc56f	P		Q2-009	2026-12-22
+eat shit	4b4a1979	R	只重复两个义项	Q2-009	2026-12-22
+son of a gun	e64b8029	R	只重复两个义项	Q2-009	2026-12-22
+red eye	f86458b7	P		Q2-009	2026-12-22
+little black book	df05c3d2	P		Q2-009	2026-12-22
+make quick work of	1e01b67e	R	只重复两个义项	Q2-009	2026-12-22
+second act	08af14a5	R	只重复两个义项	Q2-009	2026-12-22
+go nuclear	93441db3	P		Q2-009	2026-12-22
+that's it	41c70678	P		Q2-009	2026-12-22
+hit and run	8726558d	P		Q2-009	2026-12-22
+above and beyond	82d4681c	R	只重复两个义项	Q2-009	2026-12-22
+have the time	4408e7e3	P		Q2-009	2026-12-22
+big up	972d499b	P		Q2-009	2026-12-22
+the bomb	1313a53d	R	只重复两个义项	Q2-009	2026-12-22
+running battle	694f07e4	R	只重复两个义项	Q2-009	2026-12-22
+eat away at	1dfb9daa	P		Q2-009	2026-12-22
+put to rest	2f7e9a8c	P		Q2-009	2026-12-22
+sugar high	103996cf	P		Q2-009	2026-12-22
+front and center	45375bbf	P		Q2-009	2026-12-22
+the man	9e4febf1	L	没讲“当权者”怎么来的	Q2-009	2026-12-22
+nine to five	463caee6	R	只是朝九晚五的同义说法	Q2-009	2026-12-22
+meant to	d903e55c	R	只重复两个义项加例子	Q2-009	2026-12-22
+run off with	4e898889	P		Q2-009	2026-12-22
+yours truly	3bc12589	R	只重复两个义项	Q2-009	2026-12-22
+north of	8131b662	P		Q2-009	2026-12-22
+worse for wear	807f4eb1	R	只重复两个义项	Q2-009	2026-12-22
+talk shit	1c58c3df	R	只重复两个义项	Q2-009	2026-12-22
+brown bag	b3041ad5	P		Q2-009	2026-12-22
+thank you very much	73c7441e	R	只重复两个义项加例子	Q2-009	2026-12-22
+shit talk	4a20d4b2	R	只重复两个义项	Q2-009	2026-12-22
+king of the hill	507a9498	P		Q2-009	2026-12-22
+best of	53050ccc	R	只重复两个义项	Q2-009	2026-12-22
+have an accident	5eb2d567	R	只重复两个义项	Q2-009	2026-12-22
+stand apart	c9266cda	P		Q2-009	2026-12-22
+draw into	a2799334	L	没讲“火车驶入”怎么来的	Q2-009	2026-12-22
+eye of the storm	ce11187c	P		Q2-009	2026-12-22
+in bed with	6a8a4e16	R	只重复两个义项加例子	Q2-009	2026-12-22
+art house	28b5afc3	P		Q2-009	2026-12-22
+out there	04a0ff9b	R	只重复两个义项	Q2-009	2026-12-22
+bad hair day	dd9b8289	R	只重复两个义项	Q2-009	2026-12-22
+best-kept secret	c97a021f	R	只重复两个义项加例子	Q2-009	2026-12-22
+big day	fde044b9	R	只重复两个义项加例子	Q2-009	2026-12-22
+tell you what	12c47a58	R	只重复两个义项	Q2-009	2026-12-22
+mix it up	8ddddf76	R	只重复两个义项	Q2-009	2026-12-22
+roll on	702e3de0	P		Q2-009	2026-12-22
+act of faith	d4a8ec6d	R	只重复两个义项	Q2-009	2026-12-22
+be like	c3652353	L	没讲“说，心想”怎么来的	Q2-009	2026-12-22
+dead man walking	d8eb77f2	P		Q2-009	2026-12-22
+funny business	5a34e730	P		Q2-009	2026-12-22
+here we go	60b5dc3c	P		Q2-009	2026-12-22
+high note	2f7695cd	R	只重复两个义项	Q2-009	2026-12-22
+zero in	a25b88c8	P		Q2-009	2026-12-22
+your man	03df51a5	R	只重复两个义项	Q2-009	2026-12-22
+fair share	51ccdd22	L	没讲“经历不少”怎么来的	Q2-009	2026-12-22
+cold reading	60f39582	L	没讲“试读”与冷读的关系	Q2-009	2026-12-22
+go dark	5e24e465	P		Q2-009	2026-12-22
+blow through	42058534	P		Q2-009	2026-12-22
+along the way	7a61210c	R	只重复两个义项加例子	Q2-009	2026-12-22
+what the hell	a409d695	R	只重复两个义项	Q2-009	2026-12-22
+real talk	e6419835	P		Q2-009	2026-12-22
+get out of town	72fdd6f7	L	没讲“不会吧”怎么来的	Q2-009	2026-12-22
+just because	357a6e77	R	只重复两个义项	Q2-009	2026-12-22
+drug of choice	80ab9b46	R	只重复两个义项加例子	Q2-009	2026-12-22
+think fast	18d053a2	R	只重复两个义项	Q2-009	2026-12-22
+do someone proud	e014043d	R	只重复两个义项	Q2-009	2026-12-22
+you got it	851d2143	R	只重复两个义项	Q2-009	2026-12-22
+some kind of	fcca1afe	R	只重复两个义项加例子	Q2-009	2026-12-22
+double down	0dc9b8cf	P		Q2-009	2026-12-22
+be done with	18fc0703	R	只重复义项加例子	Q2-009	2026-12-22
+chain of thought	a6a9b760	P		Q2-009	2026-12-22
+sit still	453c4e77	P		Q2-009	2026-12-22
+golden hour	dcf590f1	L	没讲“抢救黄金一小时”的联系	Q2-009	2026-12-22
+spirit animal	257151ce	P		Q2-009	2026-12-22
+angry young man	e5d206c5	P		Q2-009	2026-12-22
+drive someone crazy	c6ed2d66	R	只重复两个义项	Q2-009	2026-12-22
+in the business of	b280feff	R	只重复两个义项加例子	Q2-009	2026-12-22
+ready or not	6fd94411	P		Q2-009	2026-12-22
+caught short	381345c3	L	没讲“钱不够、措手不及”的联系	Q2-009	2026-12-22
+all along	62ddff60	P		batch-Q1-001-002	2026-12-22
+about time	4ae1fc26	P		batch-Q1-001-002	2026-12-22
+account for	c5731b61	P		batch-Q1-001-002	2026-12-22
+ahead of	23da7b5f	P		batch-Q1-001-002	2026-12-22
+bed down	6bac5cb6	P		batch-Q1-001-002	2026-12-22
+beauty spot	d1cf0dc0	P		batch-Q1-001-002	2026-12-22
+be on to	1846280a	P		batch-Q1-001-002	2026-12-22
+and all	36891b39	P		batch-Q1-001-002	2026-12-22
+as much	304200f1	P		batch-Q1-001-002	2026-12-22
+attend to	e5038598	P		batch-Q1-001-002	2026-12-22
+all that	83664493	P		batch-Q1-001-002	2026-12-22
+act on	ee53bb9c	P		batch-Q1-001-002	2026-12-22
+big time	e3d52f09	P		batch-Q1-001-002	2026-12-22
+as long as	863fbbe4	P		batch-Q1-001-002	2026-12-22
+back up	4273b0fd	P		batch-Q1-001-002	2026-12-22
+blow out	b4f02a82	P		batch-Q1-001-002	2026-12-22
+according to	fe5bdcda	P		batch-Q1-001-002	2026-12-22
+block out	a9a9de58	P		batch-Q1-001-002	2026-12-22
+all over	77e8fc4e	P		batch-Q1-001-002	2026-12-22
+all the same	59385826	P		batch-Q1-001-002	2026-12-22
+blow off	2573b9df	P		batch-Q1-001-002	2026-12-22
+answer to	7a2e8ccf	P		batch-Q1-001-002	2026-12-22
+as well as	467ee642	P		batch-Q1-001-002	2026-12-22
+as much as	32b33e19	P		batch-Q1-001-002	2026-12-22
+beat off	56dd9d0a	P		batch-Q1-001-002	2026-12-22
+all in	5eee500c	P		batch-Q1-001-002	2026-12-22
+blow away	81e8c208	P		batch-Q1-001-002	2026-12-22
+blood money	4bbec76a	P		batch-Q1-001-002	2026-12-22
+ball up	521a9c4d	P		batch-Q1-001-002	2026-12-22
+bad feeling	4fa73ced	P		batch-Q1-001-002	2026-12-22
+as of	ad9eb17d	P		batch-Q1-001-002	2026-12-22
+at once	e2642461	P		batch-Q1-001-002	2026-12-22
+beat out	ae246abe	P		batch-Q1-001-002	2026-12-22
+agree with	4dfdf819	P		batch-Q1-001-002	2026-12-22
+be to	74cb837a	P		batch-Q1-001-002	2026-12-22
+big hand	dbc4eda2	P		batch-Q1-001-002	2026-12-22
+allow for	393516d6	P		batch-Q1-001-002	2026-12-22
+as well	0e6c5619	P		batch-Q1-001-002	2026-12-22
+black spot	78ce3cc2	P		batch-Q1-001-002	2026-12-22
+all the way	4e1a3c1f	P		batch-Q1-001-002	2026-12-22
+scarcely	040c6015	P		batch-Q1-001-001	2026-12-22
+photogenic	c67a7031	P		batch-Q1-001-001	2026-12-22
+engrossing	f1add472	P		batch-Q1-001-001	2026-12-22
+pelt	f7ba2245	P		batch-Q1-001-001	2026-12-22
+slur	aae36c69	P		batch-Q1-001-001	2026-12-22
+squat	e0ee15d1	P		batch-Q1-001-001	2026-12-22
+lurch	36304d2c	P		batch-Q1-001-001	2026-12-22
+retelling	89fab000	P		batch-Q1-001-001	2026-12-22
+tributary	fa549f8e	P		batch-Q1-001-001	2026-12-22
+dike	dd07e214	P		batch-Q1-001-001	2026-12-22
+wad	2670d7a3	P		batch-Q1-001-001	2026-12-22
+syndicate	ceb0e80c	P		batch-Q1-001-001	2026-12-22
+mischief	9fc7b7e0	P		batch-Q1-001-001	2026-12-22
+gullible	9b973868	P		batch-Q1-001-001	2026-12-22
+pension	b9a80a5d	P		batch-Q1-001-001	2026-12-22
+braintrust	20fd05a5	P		batch-Q1-001-001	2026-12-22
+squint	792a8b5e	P		batch-Q1-001-001	2026-12-22
+monastery	3961e348	P		batch-Q1-001-001	2026-12-22
+famine	a9d97453	P		batch-Q1-001-001	2026-12-22
+hunch	6c04b812	P		batch-Q1-001-001	2026-12-22
+whiff	56955838	P		batch-Q1-001-001	2026-12-22
+slit	b54b4c50	P		batch-Q1-001-001	2026-12-22
+tipple	9816dbf7	P		batch-Q1-001-001	2026-12-22
+tribute	e73806b4	P		batch-Q1-001-001	2026-12-22
+lumber	b4d31d41	P		batch-Q1-001-001	2026-12-22
+tack	41be2116	P		batch-Q1-001-001	2026-12-22
+coronation	19db4a65	P		batch-Q1-001-001	2026-12-22
+cobble	f341392f	P		batch-Q1-001-001	2026-12-22
+sentry	e73d388a	P		batch-Q1-001-001	2026-12-22
+bombardier	069e098d	P		batch-Q1-001-001	2026-12-22
+verge	ac688a90	P		batch-Q1-001-001	2026-12-22
+denunciation	d823c966	P		batch-Q1-001-001	2026-12-22
+premise	8903a2a3	P		batch-Q1-001-001	2026-12-22
+intensification	6d316311	P		batch-Q1-001-001	2026-12-22
+rattling	f072ec9e	P		batch-Q1-001-001	2026-12-22
+earshot	262ed62e	P		batch-Q1-001-001	2026-12-22
+contingent	c0aa3c5f	P		batch-Q1-001-001	2026-12-22
+impeachable	872d6418	P		batch-Q1-001-001	2026-12-22
+sheer	bdf63871	P		batch-Q1-001-001	2026-12-22
+strafe	7dd9074e	P		batch-Q1-001-001	2026-12-22
+hamper	0619fe90	P		batch-Q1-001-001	2026-12-22
+trek	b4b6d39e	P		batch-Q1-001-001	2026-12-22
+stagger	c5a4b0d4	P		batch-Q1-001-001	2026-12-22
+gondola	58fec004	P		batch-Q1-001-001	2026-12-22
+cockpit	8c02a529	P		batch-Q1-001-001	2026-12-22
+scalp	8dd15cfe	P		batch-Q1-001-001	2026-12-22
+compound	2b978e65	P		batch-Q1-001-001	2026-12-22
+embody	e554b42b	P		batch-Q1-001-001	2026-12-22
+hail	d76814f0	P		batch-Q1-001-001	2026-12-22
+universality	1bbc049f	P		batch-Q1-001-001	2026-12-22
+emulsion	6a49b117	P		batch-Q1-001-001	2026-12-22
+pasty	86cf9584	P		batch-Q1-001-001	2026-12-22
+headscarf	d7ff10c1	P		batch-Q1-001-001	2026-12-22
+purport	c90b6482	P		batch-Q1-001-001	2026-12-22
+whimsical	89380abd	P		batch-Q1-001-001	2026-12-22
+mortar	f0cce635	P		batch-Q1-001-001	2026-12-22
+haze	6e904ecd	N	mist，没说清和它的区别	batch-Q1-001-001	2026-12-22
+pinochle	1a478a27	P		batch-Q1-001-001	2026-12-22
+disposition	a118d891	P		batch-Q1-001-001	2026-12-22
+chaise	7a4a033b	P		batch-Q1-001-001	2026-12-22
+haze	2bf44b99	P		batch-Q1-001-003	2026-12-22
