@@ -123,7 +123,7 @@ class ReworkTests(unittest.TestCase):
 
     def states(self):
         gists, verdicts, hard = definitions.load_gists(), definitions.load_verdicts(), definitions.load_hard()
-        return {w: definitions.state_of(w, gists, verdicts, hard) for w in WORDS}
+        return {w: definitions.state_of(w, gists, verdicts, hard) for w in gists}
 
     def test_review_file_shows_everything_the_reviewer_needs_and_no_hint_of_the_controls(self):
         self.run_tool('gist-review', '--queue', 'Q3')
@@ -253,6 +253,16 @@ class ReworkTests(unittest.TestCase):
         self.assertIn('gist-apply', self.run_tool('gist-progress'))
         self.run_tool('gist-apply', str(path))
         self.assertEqual(self.states()['word001'], '合格')
+
+    def test_word_controls_of_the_triage_are_settled_and_never_sent(self):
+        controls = {c['word']: c['answer'] for c in definitions.load_controls()['分拣-单词']}
+        yes, no = next(w for w in controls if controls[w] == 'Y'), next(w for w in controls if controls[w] == 'N')
+        self.dump('core.json', {w: {'text': t, 'batch': 't'} for w, t in WORDS.items()} | {w: {'text': '【常用】名词：东西', 'batch': 't'} for w in (yes, no)})
+        definitions.save_gists(definitions.load_gists() | {w: {'text': '-', 'batch': 'cleanup'} for w in (yes, no, 'word001')})
+        (self.root / 'queues.tsv').write_text(f'{yes}\tQ4\t1\n{no}\tQ4\t2\nword001\tQ4\t3\n', encoding='utf-8')
+        self.assertEqual((self.states()[yes], self.states()[no], self.states()['word001']), ('待重写', '合格', '未审'))
+        self.run_tool('gist-review', '--triage')
+        self.assertEqual([r['word'] for r in self.key('triage-001')['rows'] if 'answer' not in r], ['word001'])
 
     def test_a_sample_counts_only_failures_a_second_reviewer_confirms(self):
         definitions.QUEUES.write_text(definitions.QUEUES.read_text(encoding='utf-8').replace('Q3', 'Q6D'), encoding='utf-8')

@@ -948,8 +948,12 @@ def load_queues():
 
 
 def load_verdicts():
-    """(word, hash) -> [(code, reason, review file)] in the order they were given; the last one counts."""
-    found = {}
+    """(word, hash) -> [(code, reason, review file)] in the order they were given; the last one counts.
+
+    The word controls of the triage are hidden entries themselves, and too few to leave ten for a file that
+    also asks about them. Their answers are settled, so they count as verdicts and are never sent out."""
+    found = {(c['word'], text_hash(HIDE)): [(WRITE if c['answer'] == 'Y' else SKIP, '答案已定', CONTROLS.name)]
+             for c in load_controls()['分拣-单词']} if CONTROLS.exists() else {}
     if VERDICTS.exists():
         for line in VERDICTS.read_text(encoding='utf-8').splitlines():
             if line and not line.startswith('#'):
