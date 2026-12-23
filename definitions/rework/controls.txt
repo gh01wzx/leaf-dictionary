@@ -195,8 +195,8 @@ Y|talk through one's hat|★动词：（口）信口胡说，不懂装懂
 Y|what's good for the goose is good for the gander|★短语：对一方适用，对另一方也应适用
 Y|cut and thrust|★名词：（英）（辩论、竞争的）唇枪舌剑，激烈交锋
 Y|take sth in stride|★动词：（美）从容应对，泰然处之
-Y|within a hair's breadth|★副词：差一点就，险些（of）
-Y|like a lamb|★副词：温顺地，乖乖地
+Y|birthday suit|★名词：（口，幽默）一丝不挂（in one's birthday suit）
+Y|black sheep|★名词：害群之马，（家族或团体中的）异类
 Y|on the chopping block|★形容词：面临裁撤的
 Y|armchair critic|★名词：只会空谈的批评者
 Y|there's no love lost between|★短语：……之间毫无好感
@@ -205,17 +205,17 @@ Y|have sth taped|★动词：（英口）对…了如指掌，应付自如
 Y|ride the bench|★动词：（美）（球员）坐冷板凳
 Y|in the year dot|★副词：（英，口）很久很久以前
 Y|old goat|★名词：（口）老色鬼；讨厌的老头
-Y|twinkling of an eye|★名词：一瞬间（in the twinkling of an eye）
+Y|bete noire|★名词：最讨厌的人或事，眼中钉
 Y|cat's got one's tongue|★短语：（口）哑巴了，一言不发
 Y|wet behind the ears|★形容词：乳臭未干的，没经验的
-Y|see which way the wind blows|★动词：观望风向，见机行事
+Y|beg to differ|★动词：（正式）恕不同意，不敢苟同
 Y|blow off steam|★动词：（美，口）发泄情绪，释放精力
 Y|knock sideways|★动词：（英）（口）使大为震惊，使不知所措
 Y|split a gut|★动词：（口）笑破肚皮｜动词：拼命干
-Y|in a hole|★形容词：（口）陷入困境
+Y|black tie|★名词：（男士）黑领结礼服｜形容词：须穿晚礼服的
 Y|joe bloggs|★名词：（英）普通人，老百姓
 Y|through thick and thin|★副词：同甘共苦，不论顺境逆境
-Y|with an iron hand|★副词：以铁腕（统治）
+Y|belly up|★形容词：（口）破产的，垮掉的（go belly up）
 Y|at the eleventh hour|★副词：在最后关头
 Y|make one's skin crawl|★动词：令人起鸡皮疙瘩，令人厌恶
 Y|pregnant pause|★名词：意味深长的停顿
@@ -227,7 +227,7 @@ N|back of|★介词：（美）在…后面
 N|for the better|★副词：好转，向好的方向（change for the better）
 N|never a dull moment|★短语：总有新鲜事，从不无聊
 N|diminishing returns|★名词：收益递减
-N|parking ticket|★名词：违停罚单
+N|at a glance|★副词：看一眼（就），一目了然
 N|and no wonder|★短语：难怪，不足为奇
 N|go abroad|★动词：出国
 N|leveraged buyout|★名词：杠杆收购（主要靠借款收购公司）
@@ -238,9 +238,9 @@ N|plead not guilty|★动词：不认罪
 N|on the premises|★副词：在店内，在场所内
 N|earn a living|★动词：谋生
 N|never hurts to ask|★短语：问问又何妨（it never hurts to ask）
-N|speak the same language|★动词：有共同语言，想法一致
+N|as a whole|★副词：整体上，总的来看
 N|or thereabouts|★副词：左右，上下
-N|conventional wisdom|★名词：普遍看法，传统观念
+N|be responsible for|★短语：对……负责｜短语：是……的原因
 N|happen to|★动词：发生在…身上｜动词：碰巧（happen to do sth）
 N|be rich in|★短语：富含，盛产
 N|ever so much|★副词：（口）非常，……得多
@@ -248,21 +248,21 @@ N|glory in|★动词：为…而得意，沾沾自喜于
 N|all rights reserved|★短语：版权所有
 N|burn to the ground|★动词：烧成平地
 N|oil rig|★名词：石油钻井平台
-N|by one's own hand|★副词：（正式）亲手（die by one's own hand 自杀）
+N|be proud of|★短语：为……感到骄傲
 # [分拣-单词] 同上，E 层单词。
 [分拣-单词]
 Y|entomological|★形容词：昆虫学的
 Y|polychromatic|★形容词：多色的
 Y|butterfingered|★形容词：手滑的，常拿不住东西的
 Y|ambulate|★动词：行走，走动（正式或医学用语）
-Y|anesthesiology|★名词：麻醉学
+Y|epidermal|★形容词：表皮的
 Y|ornithological|★形容词：鸟类学的
 Y|hypodermis|★名词：皮下组织
-Y|deject|★动词：使沮丧，使灰心
+Y|impartiality|★名词：公正，不偏不倚
 Y|psychopathic|★形容词：精神变态的，冷血无情的
 Y|especial|★形容词：特别的，格外的（正式）
-Y|echocardiogram|★名词：超声心动图
-Y|sanitarium|★名词：疗养院（= sanatorium）
+Y|hallucinatory|★形容词：幻觉的，引起幻觉的
+Y|persecutor|★名词：迫害者
 N|greenish|★形容词：略带绿色的，浅绿的
 N|flagpole|★名词：旗杆
 N|chessboard|★名词：（国际象棋）棋盘
