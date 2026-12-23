@@ -52,8 +52,8 @@
   "batch": "rework2-Q4-012"
  },
  "a bit rich": {
-  "text": "自己也一样还批评人，可笑（英口）。",
-  "batch": "2026-12-20-round-15"
+  "text": "他天天迟到，倒说你不准时：你听了想笑又想气，That's a bit rich, coming from you；跟有钱没关系；英国人说得轻，其实是顶回去。",
+  "batch": "rework2-Q6P2-005"
  },
  "a bit steep": {
   "text": "-",
@@ -852,8 +852,8 @@
   "batch": "rework2-Q4-013"
  },
  "a stopped clock is right twice a day": {
-  "text": "停了的钟一天也有两次是对的：再糊涂的人偶尔也会说中。",
-  "batch": "repair-P2-011"
+  "text": "他瞎猜了十年，这回猜中了：别急着夸，钟不走，指针也总有碰上的时候；说人时带刺，承认他这次对，又不承认他有本事。",
+  "batch": "rework2-Q6P2-005"
  },
  "a straw in the wind": {
   "text": "想知道风向，扔根草看风往哪吹：一家店关门不算什么，可它说明整条街要冷了；小事，看出大势头。",
@@ -8728,8 +8728,8 @@
   "batch": "repair-P2-011"
  },
  "as smooth as silk": {
-  "text": "像丝绸一样光滑：表面顺滑；事情进行得非常顺利。",
-  "batch": "repair-P2-011"
+  "text": "手指滑过去，没一点毛刺：婴儿的脸、好酒、新车换挡；事情办得一路没卡壳也这么说，go as smooth as silk；说人嘴滑只用 smooth。",
+  "batch": "rework2-Q6P2-005"
  },
  "as snug as a bug in a rug": {
   "text": "-",
@@ -9660,8 +9660,8 @@
   "batch": "cleanup-2026-12-20"
  },
  "at a snail's pace": {
-  "text": "像蜗牛爬一样：慢吞吞地，进展极慢。",
-  "batch": "repair-P2-011"
+  "text": "车堵在桥上，走路的都超过你了：网页一点一点往下出，装修半年才刷完一面墙；snail 是蜗牛；带着不耐烦，慢得舒服不用它。",
+  "batch": "rework2-Q6P2-005"
  },
  "at a squeeze": {
   "text": "-",
@@ -9960,8 +9960,8 @@
   "batch": "cleanup-2026-12-20"
  },
  "at one's own expense": {
-  "text": "自掏腰包；开玩笑时拿自己当笑料。",
-  "batch": "repair-P2-011"
+  "text": "expense 是花费，核心是“这一笔算在自己头上”：机票自己买，公司不报；讲笑话，笑的也是自己的秃头；at my expense，就是拿我开心。",
+  "batch": "rework2-Q6P2-006"
  },
  "at one's own pace": {
   "text": "-",
@@ -13436,8 +13436,8 @@
   "batch": "rework2-Q4-014"
  },
  "bat an eye": {
-  "text": "美式：连眼睛都没眨一下：not bat an eye 面不改色，毫不吃惊。",
-  "batch": "repair-P2-012"
+  "text": "账单一万块，他照样喝汤：听见这种事，别人早瞪眼了；总和 not、without 一起用，didn't bat an eye；英国多说 bat an eyelid。",
+  "batch": "rework2-Q6P2-006"
  },
  "bat an eyelid": {
   "text": "英式说法，眼皮都没动一下：not bat an eyelid 面不改色，毫不吃惊。",
@@ -15140,8 +15140,8 @@
   "batch": "repair-P1-002"
  },
  "beat black and blue": {
-  "text": "打得浑身青一块紫一块，形容下手极狠。",
-  "batch": "repair-P2-012"
+  "text": "掀开袖子，全是瘀伤：英语看见的是黑和蓝，中文说青和紫；人放中间，beat him black and blue；自己撞的只说 be black and blue。",
+  "batch": "rework2-Q6P2-006"
  },
  "beat down": {
   "text": "阳光毒辣地直射、雨猛烈地砸下来；买东西时把对方的价钱压下来；把人打垮。",
@@ -15788,8 +15788,8 @@
   "batch": "rework2-Q5-001"
  },
  "beginner's luck": {
-  "text": "新手第一次玩就赢，常被当成一种运气说法。",
-  "batch": "repair-P2-012"
+  "text": "头一回钓鱼，拉上来最大的，老手一条没有：旁边的人酸溜溜说一句；赢的人也拿它谦虚，“碰上的”；下回多半就没了。",
+  "batch": "rework2-Q6P2-006"
  },
  "beginning of the end": {
   "text": "走向终结的开始，事情从这一刻开始衰落。",
@@ -15876,12 +15876,12 @@
   "batch": "cleanup-2026-12-20"
  },
  "behind every great man there's a great woman": {
-  "text": "俗语：每个成功男人背后都有一位了不起的女性在支持。",
-  "batch": "repair-P2-012"
+  "text": "他上台领奖，她在家改稿子、带三个孩子：本来是夸她；如今不少人听了不舒服，凭什么她在后面；常有人改着词开玩笑。",
+  "batch": "rework2-Q6P2-006"
  },
  "behind one's back": {
-  "text": "在某人背后：背着他议论或做事，不让他知道。",
-  "batch": "repair-P2-012"
+  "text": "他一出门，屋里就开始说他：当面还笑着夸；说人坏话、偷偷办事都用它，带着不光彩；反过来是 to his face；只说位置用 behind him。",
+  "batch": "rework2-Q6P2-006"
  },
  "behind schedule": {
   "text": "-",
@@ -15908,8 +15908,8 @@
   "batch": "cleanup-2026-12-20"
  },
  "behind the wheel": {
-  "text": "人坐在方向盘后面：正在开车，也泛指掌控局面，如 get behind the wheel 坐上驾驶座。",
-  "batch": "repair-P2-012"
+  "text": "wheel 是方向盘，手握方向盘，眼睛看路：睡着了还握着，就出事了；get behind the wheel 是坐上去开；中文说在前面，英语说在后头。",
+  "batch": "rework2-Q6P2-006"
  },
  "behold": {
   "text": "be + hold：书面、文学里看、看见（Behold! 看哪，圣经腔调）；Beauty is in the eye of the beholder 是情人眼里出西施。",
@@ -16516,8 +16516,8 @@
   "batch": "rework2-Q2-008"
  },
  "best of a bad bunch": {
-  "text": "英式：一堆坏的里挑一个最不坏的：矮子里拔高个。",
-  "batch": "repair-P2-012"
+  "text": "一筐蔫苹果，挑个还能吃的：来面试的五个都不行，就要了他；不是夸人，是没得挑；bunch 是一伙、一把；也说 the best of a bad lot。",
+  "batch": "rework2-Q6P2-006"
  },
  "best of a bad job": {
   "text": "-",
@@ -22136,8 +22136,8 @@
   "batch": "repair-P1-004"
  },
  "bring out in": {
-  "text": "英式：bring sb out in a rash 让人起疹子；也指激发出某人某种特质。",
-  "batch": "repair-P2-012"
+  "text": "核心是“从里头叫出来”：一吃虾，身上就叫出一片红点，It brings me out in a rash，英国说法；一遇上难处，他身上好的那面也给叫了出来。",
+  "batch": "rework2-Q6P2-006"
  },
  "bring out of one's shell": {
   "text": "把乌龟从壳里引出来：让害羞的人放开、变得开朗。",
@@ -23032,8 +23032,8 @@
   "batch": "rework2-Q4-022"
  },
  "bug out": {
-  "text": "美式俚语：慌慌张张地逃走；也指眼睛惊得瞪出来。",
-  "batch": "repair-P2-002"
+  "text": "核心是“眼看不对，吓着了”：看见价钱，眼珠子鼓出来，像虫子的眼睛；吓慌了，撒腿就跑，据说美国兵打仗时先这么说；年轻人说 bugging out，是有点抓狂。",
+  "batch": "rework2-Q6P2-002"
  },
  "bugaboo": {
   "text": "让人无端害怕或长期头疼的事（数学是他的老大难）；比 bogeyman 更口语。",
@@ -100120,8 +100120,8 @@
   "batch": "repair-P1-015"
  },
  "lord knows": {
-  "text": "天知道，没人知道；也用来强调“确实”，如 Lord knows I tried。",
-  "batch": "repair-P2-014"
+  "text": "核心是“老天爷看着呢”：他去哪儿了？只有老天爷知道，我可不知道；我试过了，老天爷作证，真试过，Lord knows I tried；前一个是没人知道，后一个是千真万确。",
+  "batch": "rework2-Q6P2-006"
  },
  "lord mayor": {
   "text": "英国伦敦金融城等大城市的市长，多为礼仪性职务，与大伦敦市长不同。",
@@ -115692,8 +115692,8 @@
   "batch": "repair-P1-017"
  },
  "off color": {
-  "text": "美式：笑话、言辞有颜色：低俗、黄色；也指脸色不好、身体不适。",
-  "batch": "repair-P2-007"
+  "text": "核心是“颜色不对”：饭桌上讲个荤笑话，奶奶放下了筷子；人的脸色也不对，发灰，没胃口，可还没到真病，feel off color；英国拼 off colour。",
+  "batch": "rework2-Q6P2-004"
  },
  "off colour": {
   "text": "英式：脸色不对：身体有点不舒服；也指笑话低俗。",
@@ -117248,8 +117248,8 @@
   "batch": "rework2-Q4-034"
  },
  "on principle": {
-  "text": "出于原则、信念而这样做（或拒绝做），不为利益所动。",
-  "batch": "repair-P2-007"
+  "text": "核心是“心里有条线”：老板骂过人，这家店我再不进，不是钱的事；拿这条线量一量，大体说得过去，也用它，不过那样更常说 in principle。",
+  "batch": "rework2-Q6P2-004"
  },
  "on probation": {
   "text": "-",
@@ -118048,8 +118048,8 @@
   "batch": "cleanup-2026-12-20"
  },
  "on the up and up": {
-  "text": "美式口语指诚实、合法；英式指一路向上、越来越好。",
-  "batch": "repair-P2-007"
+  "text": "核心是“一直往亮处走”：生意、身体一天比一天好，英国人这么说；美国人说的是事情摆在亮处，没有底下的勾当，干净合法，Is he on the up and up?。",
+  "batch": "rework2-Q6P2-004"
  },
  "on the up-and-up": {
   "text": "up 接着 up，字面是“一路向上”：英国人说生意、身体一路向上，是蒸蒸日上；美国人说的是做事正派，光明正大、合法可靠，来历说不清，大概因为 up 也有“坦荡、不藏着”的味道。",
@@ -144192,8 +144192,8 @@
   "batch": "rework2-Q4-028"
  },
  "sail into": {
-  "text": "像船顺风驶入：从容自信地走进来；口语里指猛烈抨击某人。",
-  "batch": "repair-P2-008"
+  "text": "核心是“扯满帆直冲过去”：她昂着头进门，裙子拖着，谁也不看；冲着人去，就是劈头盖脸一顿骂，sail into him，像战船撞上来。",
+  "batch": "rework2-Q6P2-004"
  },
  "sail through": {
   "text": "像顺风的船，一路没停：别人哭着出考场，她半小时写完还拿满分；后头直接接考试、面试；险险过关不能用。",
@@ -147404,8 +147404,8 @@
   "batch": "2026-12-20-round-02"
  },
  "seize on": {
-  "text": "一把抓住：急切地抓住某个机会、借口、话柄加以利用。",
-  "batch": "repair-P2-009"
+  "text": "seize 是抓，核心是“扑上去一把抓住”：机会露个头就不放；记者就等他说错，第二天全是这句；抓的多是话柄、借口，听着有点急，有点狠。",
+  "batch": "rework2-Q6P2-004"
  },
  "seize the day": {
   "text": "-",
@@ -156856,8 +156856,8 @@
   "batch": "rework2-Q4-030"
  },
  "spoken word": {
-  "text": "口头说出来的语言；也指一种配着节奏朗诵诗歌的表演形式。",
-  "batch": "repair-P2-009"
+  "text": "核心是“说出来的，不是写的”：一句玩笑，写下来就不好笑了；小酒吧里，一个人对着话筒，有节奏地说自己的事，不唱，也不照着念，是一种表演。",
+  "batch": "rework2-Q6P2-005"
  },
  "spokesman": {
   "text": "代表政府、公司对外发言的发言人；现在常用中性的 spokesperson。",
@@ -157076,8 +157076,8 @@
   "batch": "rework2-Q2-008"
  },
  "spread over": {
-  "text": "蔓延覆盖到某处；把工作、付款分散在一段时间里。",
-  "batch": "repair-P2-009"
+  "text": "核心是“摊开来”：果酱摊满面包，水漫过整块地；钱也能摊开，电视分十二个月付，一个月没多少；疫情、笑容也这么铺开。",
+  "batch": "rework2-Q6P2-005"
  },
  "spread the word": {
   "text": "像撒种子一样把消息传给更多人：广而告之，常用于呼吁大家帮忙宣传。",
@@ -157468,12 +157468,12 @@
   "batch": "rework2-Q4-037"
  },
  "squeeze in": {
-  "text": "挤进狭小空间；在满满的日程里硬挤出时间安排某事。",
-  "batch": "repair-P2-009"
+  "text": "硬塞进去：车里坐了四个，再挤一个；医生今天排满了，可以在三点前给你塞十分钟；预约时常说 Can you squeeze me in?。",
+  "batch": "rework2-Q6P2-005"
  },
  "squeeze out": {
-  "text": "挤出牙膏、榨出果汁；把人或企业排挤出去。",
-  "batch": "repair-P2-009"
+  "text": "使劲一捏，出来了：牙膏最后那点，海绵里的水；大超市一开，街角小店也让人给挤出去；一滴眼泪、一句实话，也得挤。",
+  "batch": "rework2-Q6P2-005"
  },
  "squeezebox": {
   "text": "squeeze 挤 + box：口语里的手风琴，一挤一拉就出声。",
@@ -157596,8 +157596,8 @@
   "batch": "rework2-Q4-037"
  },
  "stack up": {
-  "text": "一摞摞堆起来，工作积压；口语 how does it stack up 是和别的比怎么样。",
-  "batch": "repair-P2-009"
+  "text": "一个摞一个：脏碗堆到水龙头；飞机在天上一圈圈排着等降落；两样东西摞起来比比高矮，How does it stack up against 旧的？，就是比得上比不上。",
+  "batch": "rework2-Q6P2-005"
  },
  "stack up against": {
   "text": "两摞硬币并排，看谁高：新手机跟去年那款比，到底怎么样；多用在问句里；说放一起比高低，不是堆起来靠着。",
@@ -157756,8 +157756,8 @@
   "batch": "cleanup-2026-12-20"
  },
  "stake out": {
-  "text": "淘金者打木桩圈地：标明占有；警察蹲点监视；明确表明立场。",
-  "batch": "repair-P2-009"
+  "text": "stake 是木桩，打几根木桩：淘金的围住一块地，说这是我的；话也说死，立场在这儿；警察把一栋楼也这么围住，坐在车里吃三明治，盯一整夜。",
+  "batch": "rework2-Q6P2-005"
  },
  "stakeholder": {
   "text": "跟一个项目、公司的成败有利益关系的各方（股东、员工、客户、社区）。",
@@ -158740,8 +158740,8 @@
   "batch": "cleanup-2026-12-20"
  },
  "stay off": {
-  "text": "远离某地；戒掉烟酒；英式指请假不去上班上学。",
-  "batch": "repair-P2-009"
+  "text": "off 是离开，核心是“别挨着”：牌子上写着别踩草地；医生说酒别碰；孩子发烧，今天别去学校，stay off school，英国说法；stay away from 不分地方和人。",
+  "batch": "rework2-Q6P2-005"
  },
  "stay on": {
   "text": "到期后继续留下来工作、读书，stay on at school。",
@@ -158800,8 +158800,8 @@
   "batch": "repair-P1-023"
  },
  "stay with": {
-  "text": "在某人家暂住；坚持某事、跟随某人；印象一直留在心里。",
-  "batch": "repair-P2-009"
+  "text": "核心是“没走开”：去巴黎，在姑姑家住三天；讲题讲到一半，老师说别走神，跟着我；一部电影看完十年，那个镜头还在脑子里，也没走。",
+  "batch": "rework2-Q6P2-005"
  },
  "stay-at-home": {
   "text": "stay + at + home：不出去工作、在家带孩子的，stay-at-home mom。",
@@ -159068,8 +159068,8 @@
   "batch": "rework2-Q3-002"
  },
  "step aside": {
-  "text": "往旁边让一步；比喻主动让位、辞职。",
-  "batch": "repair-P2-009"
+  "text": "往旁边迈一步：担架过来了，让一让；老队长也迈一步，让年轻人来，没人赶他，自己让的；step down 只说离任，没说让给谁。",
+  "batch": "rework2-Q6P2-005"
  },
  "step back": {
   "text": "后退一步；跳出局面冷静地看问题，比 reflect 更有画面感。",
@@ -159472,8 +159472,8 @@
   "batch": "repair-P1-023"
  },
  "stick up to": {
-  "text": "英式口语：不畏惧，敢于和强者对着干。",
-  "batch": "repair-P2-009"
+  "text": "小个子仰着头，没往后退：校门口有人要钱，他说不给；英国口语，stand up to 到处都用；stick up for 是替别人说话，别弄混。",
+  "batch": "rework2-Q6P2-005"
  },
  "stick with": {
   "text": "stick 是“粘”，核心是“粘住不换”：老牌子、老办法粘住不换，是坚持使用、继续做；人群里粘住一个人，是紧跟、陪着；一句话粘在脑子里掉不了，是留在记忆中。",
@@ -159768,8 +159768,8 @@
   "batch": "repair-B-059"
  },
  "stitch up": {
-  "text": "缝合伤口；英式口语指设局陷害、栽赃某人。",
-  "batch": "repair-P2-009"
+  "text": "一针一针缝住：额头磕破，缝了五针；英国人说让人缝了，是给他设套，凶器塞进他抽屉，他有嘴说不清；生意缝好，是谈妥了。",
+  "batch": "rework2-Q6P2-005"
  },
  "stitchery": {
   "text": "-",
@@ -160232,8 +160232,8 @@
   "batch": "repair-B-071"
  },
  "stow away": {
-  "text": "把东西收好藏起来；偷偷藏进船、飞机里偷渡。",
-  "batch": "repair-P2-009"
+  "text": "塞到看不见的地方：飞机起飞前，包放进头顶的柜子；人把自己塞进货舱，没票，藏着过海，被抓住的叫 stowaway；put away 收在家里就行。",
+  "batch": "rework2-Q6P2-005"
  },
  "stowage": {
   "text": "stow（收放）+age：船舱、飞机里装载、码放货物、行李的方式和空间，汽车的储物空间也叫 stowage。",
@@ -160344,8 +160344,8 @@
   "batch": "repair-P2-009"
  },
  "straighten up": {
-  "text": "弯着的腰直起来；美式指整理房间；人改邪归正。",
-  "batch": "repair-P2-009"
+  "text": "核心是“弄直了”：坐直，别驼背；歪的画、乱的屋子，客人来前弄整齐，美国说法；儿子打架逃学，爸爸说再不走正道，送你去军校。",
+  "batch": "rework2-Q6P2-005"
  },
  "straightforward": {
   "text": "straight + forward：直来直去、不复杂、一看就懂的（a straightforward process 简单的流程）；人说话坦率直爽的，比 frank 更温和。",
@@ -160568,8 +160568,8 @@
   "batch": "2026-12-20-round-02"
  },
  "street cred": {
-  "text": "在街头年轻人中有威信、被认为够酷。",
-  "batch": "repair-P2-009"
+  "text": "street（街头）+ cred（可信，credibility 截短的）：说唱歌手真在那条街上长大，孩子们才服他；穿校服戴牙套，一下子全没了；学校的奖状换不来。",
+  "batch": "rework2-Q6P2-005"
  },
  "street smarts": {
   "text": "美式：在城市街头摸爬滚打练出来的生存智慧，和书本知识相对。",
@@ -160680,8 +160680,8 @@
   "batch": "rework2-Q4-030"
  },
  "stretch out": {
-  "text": "伸出手臂、伸展身体；躺下舒展开；道路绵延，时间拖长。",
-  "batch": "repair-P2-009"
+  "text": "核心是“拉长”：手拉长去够架子上的糖；在草地上躺平，胳膊腿都伸开；一条路拉长到天边，会从一小时拉到三小时；床小，长个子伸不开。",
+  "batch": "rework2-Q6P2-005"
  },
  "stretch the rules": {
   "text": "-",
@@ -160796,8 +160796,8 @@
   "batch": "cleanup-2026-12-20"
  },
  "strike at": {
-  "text": "朝某目标出击；strike at the heart of 直击要害、动摇根本。",
-  "batch": "repair-P2-009"
+  "text": "冲着打过去，打没打着不一定：蛇头一窜，咬了个空；一条新法律冲着根子来，strike at the heart of，不是小修小补；strike 单用就是打着了。",
+  "batch": "rework2-Q6P2-005"
  },
  "strike at the heart of": {
   "text": "一拳打在心脏上：直击问题核心，动摇根本。",
@@ -160944,8 +160944,8 @@
   "batch": "repair-P2-016"
  },
  "string up": {
-  "text": "把东西挂起来；口语里指把人吊起来绞死。",
-  "batch": "repair-P2-009"
+  "text": "string 是绳子，拿绳子吊上去：彩灯、小旗子挂满院子；西部片里一群人不等法官，把偷马的吊在树上；气话也说，该把他吊起来。",
+  "batch": "rework2-Q6P2-005"
  },
  "stringed": {
   "text": "-",
@@ -160980,8 +160980,8 @@
   "batch": "repair-P2-009"
  },
  "strip down": {
-  "text": "脱得只剩某件衣服；把机器拆开；把东西精简到最基本。",
-  "batch": "repair-P2-009"
+  "text": "核心是“一层层拆到底”：天热，脱到只剩背心；摩托拆成一地零件，擦干净再装；歌不要鼓、不要合唱，一把吉他就够，stripped-down。",
+  "batch": "rework2-Q6P2-005"
  },
  "strip mall": {
   "text": "公路边，停车场后头一长排小店：洗衣店、披萨店、指甲店，车停在门口就进；strip 是长条，跟脱衣服无关；美国郊区到处是。",
@@ -160992,8 +160992,8 @@
   "batch": "repair-P2-009"
  },
  "strip off": {
-  "text": "脱掉衣服；把墙纸、外皮撕下来。",
-  "batch": "repair-P2-009"
+  "text": "一把扒下来：泥裤子扒在门口，跳进河里；旧墙纸泡湿了，一长条撕下来；军官犯了事，肩章也这么摘掉；take off 慢慢脱就行。",
+  "batch": "rework2-Q6P2-005"
  },
  "strip search": {
   "text": "-",
@@ -161128,8 +161128,8 @@
   "batch": "2026-12-20-round-02"
  },
  "struggle with": {
-  "text": "和难题较劲、为某事苦恼；也指和人扭打。",
-  "batch": "repair-P2-009"
+  "text": "扭成一团：警察和小偷在地上滚；数学、体重、分手以后的日子，也和你扭着，今天你占上风，明天它占；没说输赢，只说很吃力。",
+  "batch": "rework2-Q6P2-005"
  },
  "strum": {
   "text": "手指随意地扫吉他弦、弹拨（strum a guitar 拨弄吉他，营火边弹唱），比 play 更随意轻松；名词扫弦声。",
@@ -161312,8 +161312,8 @@
   "batch": "cleanup-2026-12-20"
  },
  "stumble over": {
-  "text": "脚被东西绊了一下；说话、念稿时结结巴巴。",
-  "batch": "repair-P2-009"
+  "text": "脚底下一绊：黑屋子里踢着玩具；念稿子念到外国人名，舌头也绊一下，重来；stumble upon 是碰巧撞见好东西，差一个词。",
+  "batch": "rework2-Q6P2-005"
  },
  "stumbling block": {
   "text": "路上绊脚的石头：妨碍进展的障碍，比 obstacle 更形象。",
@@ -161684,8 +161684,8 @@
   "batch": "repair-B-051"
  },
  "subscribe to": {
-  "text": "订阅报刊、服务；正式语里指赞同某种观点；英式也指定期捐款。",
-  "batch": "repair-P2-009"
+  "text": "拉丁语是在底下签了名：签了名，杂志每月来；看频道点一下，也叫它；一种说法你也肯签名，是信这套，多用否定，I don't subscribe to that view。",
+  "batch": "rework2-Q6P2-005"
  },
  "subscriber": {
   "text": "subscribe 是“在底下签名”，核心是“签了名，月月都要”：报纸、杂志、视频频道一出新的就送来，是订户；电话、宽带月月交钱用着，是用户；reader 借来看看也算。",
@@ -161988,8 +161988,8 @@
   "batch": "repair-B-050"
  },
  "succumb to": {
-  "text": "抵挡不住压力、诱惑而屈服；也指死于某种疾病。",
-  "batch": "repair-P2-009"
+  "text": "顶不住，倒下去：说好不吃，还是拿了蛋糕；孩子求了一晚上，爸爸松口了；和病扛了三年，最后倒下，是死了，报纸上的客气话；yield to 不会死。",
+  "batch": "rework2-Q6P2-005"
  },
  "such": {
   "text": "“这样的、如此的”，后接名词（such a nice day）；修饰形容词单独用 so。",
@@ -162036,8 +162036,8 @@
   "batch": "cleanup-2026-12-20"
  },
  "suck in": {
-  "text": "吸进去，收腹；被卷进某件事里出不来（be sucked in）。",
-  "batch": "repair-P2-009"
+  "text": "吸进去：照相了，肚子收一收；吸尘器把袜子吃了；一部连续剧、一场别人的吵架，也把你吸进去，一抬头三点了，be sucked in。",
+  "batch": "rework2-Q6P2-005"
  },
  "suck it and see": {
   "text": "英式口语：像尝糖果一样，含一下才知道：试试看才知道行不行。",
@@ -162048,8 +162048,8 @@
   "batch": "repair-P2-016"
  },
  "suck up": {
-  "text": "吸走液体；口语里讨好、拍马屁（suck up to）；suck it up 硬着头皮忍着。",
-  "batch": "repair-P2-009"
+  "text": "一口吸上来：吸管插进奶茶；围着老板转，“您说得太对了”，后面加 to，是拍马屁；教练说 Suck it up!，疼也咽下去，接着跑。",
+  "batch": "rework2-Q6P2-005"
  },
  "suck up to": {
   "text": "像吸盘一样贴着老板：天天替他买咖啡，他打个喷嚏也说好听；口语，骂人的，比 flatter 粗；to 后头接被巴结的人。",
@@ -162104,8 +162104,8 @@
   "batch": "rework2-Q3-006"
  },
  "sue for": {
-  "text": "为索赔打官司；正式语里请求，如 sue for peace 求和。",
-  "batch": "repair-P2-009"
+  "text": "sue 本来是求，核心是“开口要”：让狗咬了，上法庭要五万块；打不动了，派人举着白旗去要和平，sue for peace；告谁直接说 sue him。",
+  "batch": "rework2-Q6P2-005"
  },
  "sue the pants off": {
   "text": "告到他连裤子都赔掉：他偷了我的歌！美国口语，说要狠狠告、要一大笔；多是气头上放话；打赢没打赢另说。",
@@ -163144,8 +163144,8 @@
   "batch": "repair-B-029"
  },
  "surrender to": {
-  "text": "向敌人投降；屈服于情绪、诱惑，任其支配。",
-  "batch": "repair-P2-009"
+  "text": "举起手，不打了：士兵把枪放在地上；小偷自己走进警察局；人也对困、对甜食、对一段感情举手，由它去；give in to 口语里更常用。",
+  "batch": "rework2-Q6P2-005"
  },
  "surreptitious": {
   "text": "偷偷摸摸、怕被发现的（偷瞄手表、暗中拍照）；比 secret 更强调鬼祟。",
@@ -163228,8 +163228,8 @@
   "batch": "rework2-Q3-004"
  },
  "suspect of": {
-  "text": "怀疑某人做了某种坏事（suspect sb of sth）。",
-  "batch": "repair-P2-009"
+  "text": "钱不见了，眼睛落在他身上，可还没证据：警察怀疑司机，suspect him of stealing；of 后面跟的都是坏事；accuse of 是已经说出口了。",
+  "batch": "rework2-Q6P2-005"
  },
  "suspend": {
   "text": "sus 下 + pend 挂：吊在半空中，即悬挂；引申为让事情悬着暂停；罚人暂时停职、停学（suspended from school）。",
@@ -163592,8 +163592,8 @@
   "batch": "cleanup-2026-12-20"
  },
  "sweep away": {
-  "text": "洪水把东西冲走；彻底扫除旧制度；被某事深深打动（be swept away）。",
-  "batch": "repair-P2-009"
+  "text": "sweep 是扫，一扫帚扫光：洪水过来，桥和车都没了；新总统上台，旧规矩一条不留；一段恋爱、一首歌也把人卷走，站不稳脚，be swept away。",
+  "batch": "rework2-Q6P2-005"
  },
  "sweep someone off their feet": {
   "text": "把人一下抱离地面：让人一见倾心、神魂颠倒。",
@@ -163688,8 +163688,8 @@
   "batch": "repair-P1-024"
  },
  "sweet tooth": {
-  "text": "特别爱吃甜食的嘴：have a sweet tooth 嗜甜。",
-  "batch": "repair-P2-009"
+  "text": "吃饱了还有地方装蛋糕，抽屉里藏着巧克力：好像嘴里有颗牙专管甜的；用单数，have a sweet tooth；爱吃咸的没有对应的说法。",
+  "batch": "rework2-Q6P2-005"
  },
  "sweet-talk": {
   "text": "sweet + talk：嘴上抹蜜、说好话把人哄得心甘情愿。",
@@ -163848,8 +163848,8 @@
   "batch": "2026-12-20-round-02"
  },
  "swing around": {
-  "text": "猛地转过身来；车辆急转方向；观点突然转变。",
-  "batch": "repair-P2-009"
+  "text": "背后有人喊你名字，你一下子转过去：椅子、车头、风向也这么忽然一转；turn around 快慢都行，这个带着甩劲，像门绕着合页甩开。",
+  "batch": "rework2-Q6P2-005"
  },
  "swing both ways": {
   "text": "像扇门，往里往外都能推：男的女的都喜欢；口语，有点轻佻；说自己随便，说别人用 bisexual 更尊重。",
@@ -164792,8 +164792,8 @@
   "batch": "cleanup-2026-12-20"
  },
  "take a hike": {
-  "text": "去远足；美式口语里不客气地叫人走开、滚蛋。",
-  "batch": "repair-P2-010"
+  "text": "hike 是走长路，核心是“走远点”：周末背着水上山，是真走；推销的缠着不放，回他一句 Take a hike!，叫他走得越远越好，不客气，可没脏字。",
+  "batch": "rework2-Q6P2-005"
  },
  "take a hint": {
   "text": "-",
@@ -164892,12 +164892,12 @@
   "batch": "cleanup-2026-12-20"
  },
  "take a shot": {
-  "text": "投篮、射门、开枪；口语里指试一试；也指喝一小杯烈酒。",
-  "batch": "repair-P2-010"
+  "text": "shot 是出手一次：球投出去，枪打一发，进不进另说；没做过的菜，也出手试一回；酒吧里一仰脖，一小杯烈酒下去，也算一个 shot。",
+  "batch": "rework2-Q6P2-005"
  },
  "take a shot at": {
-  "text": "朝某人开一枪；试着做某事；话里带刺地挖苦、抨击某人。",
-  "batch": "repair-P2-010"
+  "text": "朝那儿来一下：猎人朝鹿开了一枪；没修过水管，也朝它来一下，试试看；演讲里也朝对手来一下，刺他一句；at 后面就是那个目标。",
+  "batch": "rework2-Q6P2-005"
  },
  "take a shot in the dark": {
   "text": "在漆黑中朝看不见的目标放一枪：毫无把握地瞎猜一下、碰碰运气。",
@@ -165284,8 +165284,8 @@
   "batch": "rework2-Q2-010"
  },
  "take leave of": {
-  "text": "正式语：向人告别；take leave of one's senses 是丧失理智、疯了。",
-  "batch": "repair-P2-010"
+  "text": "核心是“客客气气道个别”：在门口鞠个躬，跟主人说声告辞，老派话；开玩笑说人跟自己的脑子道了别，就是疯了，Have you taken leave of your senses?。",
+  "batch": "rework2-Q6P2-005"
  },
  "take leave of one's senses": {
   "text": "take leave 是告别，像向脑子道了别，走了：大冬天穿短裤去爬山？多用问句，你疯了吗；说得文绉绉，比 crazy 多点好笑。",
@@ -165432,8 +165432,8 @@
   "batch": "cleanup-2026-12-20"
  },
  "take one's place": {
-  "text": "走到自己的位置上入座；也指取代某人的位置。",
-  "batch": "repair-P2-010"
+  "text": "站到那个位子上：灯暗了，乐手一个个坐好；他病了，换个人站到他的位子上；take the place of 只剩后一层；take place 没有 one's，是发生。",
+  "batch": "rework2-Q6P2-005"
  },
  "take one's seat": {
   "text": "-",
@@ -165772,8 +165772,8 @@
   "batch": "rework2-Q4-038"
  },
  "take the piss out of": {
-  "text": "英式粗口：取笑、拿人开涮，常是戏弄式的嘲讽。",
-  "batch": "repair-P2-010"
+  "text": "学他走路，学他口音，全桌人笑翻：英国朋友之间天天这样，被笑的也跟着笑；粗，正式场合说 make fun of；过了头就伤人。",
+  "batch": "rework2-Q6P2-005"
  },
  "take the place of": {
   "text": "取代某人或某物的位置，比 replace 更强调位置。",
@@ -166524,8 +166524,8 @@
   "batch": "rework2-Q6P2-007"
  },
  "tap out": {
-  "text": "用手指轻敲出节奏、打出文字；格斗中拍地认输。",
-  "batch": "repair-P2-010"
+  "text": "tap 是轻敲，核心是“一下一下敲”：手指在桌上敲拍子，在手机上敲短信；摔跤让人锁住脖子，手在垫子上敲几下，是认输，现在不行了也这么说。",
+  "batch": "rework2-Q6P2-005"
  },
  "tapas": {
   "text": "西班牙语 tapa 盖子，据说原是盖在酒杯上防虫的面包片：一小碟一小碟的下酒菜。",
@@ -166640,8 +166640,8 @@
   "batch": "2026-12-19-collection"
  },
  "tart up": {
-  "text": "英式口语：把人或地方打扮得花哨俗气，或草草装点一下门面。",
-  "batch": "repair-P2-010"
+  "text": "破酒馆刷层粉漆，挂串彩灯：里头还是老样子；人抹得太浓也这么说；瞧不起的英国话，do up 是好好翻修，没这股酸味。",
+  "batch": "rework2-Q6P2-005"
  },
  "tartan": {
   "text": "苏格兰高地每个家族都有自己专属配色的彩色方格子花纹（风笛手穿的格子裙、Burberry 那种格纹围巾）；带这种格纹的。",
@@ -166828,8 +166828,8 @@
   "batch": "cleanup-2026-12-20"
  },
  "tax write-off": {
-  "text": "可以从应税收入中扣除的开支，等于少交税。",
-  "batch": "repair-P2-010"
+  "text": "老板请客户吃饭，饭钱留着发票，年底从收入里减掉：不是白吃，钱还是花了，只是少交一点税；write off 本来是从账上划掉。",
+  "batch": "rework2-Q6P2-005"
  },
  "taxable": {
   "text": "到了年底得向税务局申报、交一部分出去的（工资、利息算收入要交税，部分福利免税）。",
@@ -166988,8 +166988,8 @@
   "batch": "rework2-Q4-038"
  },
  "tear apart": {
-  "text": "撕成碎片；让家庭、国家四分五裂；也指让人心如刀割。",
-  "batch": "repair-P2-010"
+  "text": "从中间撕成两半：狗把枕头撕开，羽毛满屋；一场仗、一份遗产，把一家人撕成两边；听见孩子哭，自己心里也撕开了。",
+  "batch": "rework2-Q6P2-005"
  },
  "tear at": {
   "text": "用爪子、手撕扯；比喻某事像撕扯一样刺痛内心。",
@@ -167012,8 +167012,8 @@
   "batch": "cleanup-2026-12-20"
  },
  "tear off": {
-  "text": "撕下一张纸；口语里指飞奔而去。",
-  "batch": "repair-P2-010"
+  "text": "核心是“一把扯开”：礼物纸扯下来扔一地，本子上扯下一页；人也像从原地扯开，跳上摩托就没影了；tear up 是撕成碎片，不能用了。",
+  "batch": "rework2-Q6P2-005"
  },
  "tear one's hair": {
   "text": "两只手抓着头发往外扯：丢了孩子的护照，明早就飞；说急得、气得没办法；多加 out；真秃了是另一回事。",
@@ -167036,8 +167036,8 @@
   "batch": "repair-P2-016"
  },
  "tear up": {
-  "text": "撕碎；毁路面；眼泪涌出（美）。",
-  "batch": "2026-12-20-round-15"
+  "text": "两个来源，读音也不同：读 /teə/ 是撕，信撕碎扔了，坦克把路面撕烂；读 /tɪə/ 是眼泪，婚礼上他说到妈妈，眼圈红了，美国说法。",
+  "batch": "rework2-Q6P2-005"
  },
  "tear-jerker": {
   "text": "tear + jerker 拽的东西：硬把眼泪拽出来的催泪片。",
@@ -167196,8 +167196,8 @@
   "batch": "repair-B-038"
  },
  "tee off": {
-  "text": "高尔夫在发球台开球；口语里指开始；美式也指惹恼某人。",
-  "batch": "repair-P2-010"
+  "text": "tee 是垫球的小木钉，核心是“头一杆”：球放上去，挥出头一杆；会也这么开了头；美国人说 he teed me off，是把我惹火了，这层只能硬记。",
+  "batch": "rework2-Q6P2-005"
  },
  "tee up": {
   "text": "高尔夫把球放上球座准备开打：口语里指把事情安排好、做好准备。",
@@ -167456,8 +167456,8 @@
   "batch": "repair-P1-024"
  },
  "tell from": {
-  "text": "分辨两样东西的不同（tell A from B）；也指从迹象上看出来。",
-  "batch": "repair-P2-010"
+  "text": "核心是“看得出来”：双胞胎站一起，妈妈看得出谁是谁，tell one from the other；看你脸，我就看得出你没睡；多和 can、can't 一起用。",
+  "batch": "rework2-Q6P2-005"
  },
  "tell it like it is": {
   "text": "口语：照实说，不粉饰不委婉，直言不讳。",
@@ -167692,8 +167692,8 @@
   "batch": "2026-12-20-round-02"
  },
  "tend to": {
-  "text": "往往会、倾向于；tend to sb 是照料、照顾某人。",
-  "batch": "repair-P2-010"
+  "text": "tend 有伸过去的意思，核心是“往那边靠过去”：一紧张话就多，总往那边靠；护士也靠到床边，换药、喂水；说习惯时后面跟动词，说照看时跟人。",
+  "batch": "rework2-Q6P2-005"
  },
  "tendency": {
   "text": "tend 的名词：自然而然朝某方向的倾向（have a tendency to forget 爱忘事）；事物发展的趋势，比 trend 更偏个人习性。",
@@ -168564,8 +168564,8 @@
   "batch": "cleanup-2026-12-20"
  },
  "the cream of the crop": {
-  "text": "一茬庄稼里最好的那一层奶油：最优秀的精英。",
-  "batch": "repair-P2-010"
+  "text": "一千个人报名，只留下五个：cream 是牛奶上最肥的那层，crop 是这一茬收成，两个比方叠在一块；多说人，学生、球员、新歌手。",
+  "batch": "rework2-Q6P2-005"
  },
  "the customer is always right": {
   "text": "顾客永远是对的，据说是百货业先驱塞尔福里奇等人提出的经营口号。",
@@ -170868,8 +170868,8 @@
   "batch": "rework2-Q2-010"
  },
  "throw up one's hands": {
-  "text": "无奈地举起双手：表示没辙了、放弃了。",
-  "batch": "repair-P2-010"
+  "text": "两手一扬，不管了：讲了三遍还是不听，电脑又死机；不是投降，是又气又没办法；投降说 put one's hands up；throw up 单用是吐。",
+  "batch": "rework2-Q6P2-005"
  },
  "throwaway": {
   "text": "throw + away：用完就扔的一次性物品（throwaway culture 一次性消费文化）；随口一说、没当回事的（a throwaway line 随口一句）。",
@@ -171092,8 +171092,8 @@
   "batch": "repair-P2-010"
  },
  "tick off": {
-  "text": "英式：在清单上一项项打钩；英式口语也指训斥人；美式口语指惹恼。",
-  "batch": "repair-P2-010"
+  "text": "tick 是小钩，画一个小钩：牛奶买了，鸡蛋买了，单子上一样一样勾；英国老师训学生，give him a ticking off；到了美国，ticked off 是一肚子火。",
+  "batch": "rework2-Q6P2-005"
  },
  "tick over": {
   "text": "英式：发动机怠速空转：事情维持最低限度运转，不好也不坏。",
@@ -171792,8 +171792,8 @@
   "batch": "repair-P1-025"
  },
  "tip sheet": {
-  "text": "提供股票、赛马等内幕消息和投注建议的小报。",
-  "batch": "repair-P2-010"
+  "text": "赛马场门口卖的那张纸：“第三场，押七号”，信不信由你；tip 是悄悄告诉你的消息；股票也有；要是真准，他自己早发财了。",
+  "batch": "rework2-Q6P2-005"
  },
  "tip the balance": {
   "text": "天平两头一样，再放一粒豆，就歪了：两份工作差不多，离家近那份赢了；说最后那一点小东西定了结果。",
@@ -172004,8 +172004,8 @@
   "batch": "repair-P2-010"
  },
  "to all intents and purposes": {
-  "text": "从各方面实际效果看：实际上就等于，几乎就是。",
-  "batch": "repair-P2-010"
+  "text": "证还没领，早就像夫妻了：同住十年，一起还房贷；纸上还差一步，过起来没分别；常放在句子中间，不是 intensive purposes。",
+  "batch": "rework2-Q6P2-005"
  },
  "to and fro": {
   "text": "-",
@@ -172088,8 +172088,8 @@
   "batch": "cleanup-2026-12-20"
  },
  "to death": {
-  "text": "字面是到死；口语里夸张表示“极度”：bored to death 无聊死了。",
-  "batch": "repair-P2-010"
+  "text": "核心是“一直到死”：冬天冻死，挨打打死，都是真的；平常多半是夸大，笑死，吓死，这首歌听得烦死；跟在动词或形容词后面，scared to death。",
+  "batch": "rework2-Q6P2-005"
  },
  "to die for": {
   "text": "口语：好到值得为之去死：棒极了、让人特别想要，a dress to die for。",
@@ -172196,8 +172196,8 @@
   "batch": "cleanup-2026-12-20"
  },
  "to oneself": {
-  "text": "独自享用整个空间；在心里默默想；把事情憋着不告诉别人。",
-  "batch": "repair-P2-010"
+  "text": "核心是“只给自己”：家里人都出门了，整间屋子归你；嘴里嘟囔，只说给自己听；他的事谁也没说，keep it to oneself，留在自己肚子里。",
+  "batch": "rework2-Q6P2-005"
  },
  "to order": {
   "text": "-",
@@ -172208,8 +172208,8 @@
   "batch": "cleanup-2026-12-20"
  },
  "to pieces": {
-  "text": "摔成碎片；口语里表示程度深：love sb to pieces 爱死了。",
-  "batch": "repair-P2-010"
+  "text": "piece 是一块，碎成一块一块：杯子掉在地上，旧书一翻就散；人也能碎，go to pieces，哭得话都说不成；疼孩子疼得心都碎了，love him to pieces。",
+  "batch": "rework2-Q6P2-005"
  },
  "to put it another way": {
   "text": "换句话说，用另一种说法解释刚才的话，比 in other words 更口语。",
@@ -172256,8 +172256,8 @@
   "batch": "cleanup-2026-12-20"
  },
  "to spare": {
-  "text": "多出来、用不完的：with ten minutes to spare 还剩十分钟富余。",
-  "batch": "repair-P2-010"
+  "text": "赶到车站，还能买杯咖啡：车十点开，九点五十到，ten minutes to spare；一定放在后面；没有富余，是 no time to spare。",
+  "batch": "rework2-Q6P2-005"
  },
  "to speak of": {
   "text": "值得一提的，多用否定 no money to speak of 是几乎没钱。",
@@ -172300,8 +172300,8 @@
   "batch": "rework2-Q4-031"
  },
  "to the bone": {
-  "text": "冷得彻骨；工作累到极点（work oneself to the bone）；削减到最低。",
-  "batch": "repair-P2-010"
+  "text": "bone 是骨头，一直到骨头：雨里站一小时，冷透了；手上的活干到皮都磨没了；公司裁人，肉割完了，再割就是骨头，cut to the bone。",
+  "batch": "rework2-Q6P2-005"
  },
  "to the contrary": {
   "text": "-",
@@ -172344,12 +172344,12 @@
   "batch": "cleanup-2026-12-20"
  },
  "to the full": {
-  "text": "满满当当地：尽情享受、充分利用，如 live life to the full。",
-  "batch": "repair-P2-010"
+  "text": "像杯子倒到快溢出来：放假一天不浪费，海也下了，夜市也逛了；多跟 enjoy、live 一起；美国多说 to the fullest。",
+  "batch": "rework2-Q6P2-005"
  },
  "to the good": {
-  "text": "账上多出来：净赚、盈余；all to the good 是有好处、对大家都有利。",
-  "batch": "repair-P2-010"
+  "text": "核心是“往好的那边多出一点”：打完牌一数，多了二十块，twenty pounds to the good；雨停了，路上也不堵，更好，all to the good。",
+  "batch": "rework2-Q6P2-005"
  },
  "to the hilt": {
   "text": "hilt 是剑柄，剑捅进去，只剩剑柄在外头：她帮你就帮到底，房子也押给了银行；多接 support、back、mortgaged；说到了头。",
@@ -172404,8 +172404,8 @@
   "batch": "repair-P2-010"
  },
  "to the tune of": {
-  "text": "和着某首曲子；口语里强调金额“高达”多少。",
-  "batch": "repair-P2-010"
+  "text": "tune 是调子，跟着那个调子：生日歌的调，换上自己编的词；账单也有个调子，唱得很高，罚了 to the tune of two million，嫌多才这么说。",
+  "batch": "rework2-Q6P2-005"
  },
  "to the utmost": {
   "text": "-",
@@ -173372,8 +173372,8 @@
   "batch": "repair-B-004"
  },
  "total recall": {
-  "text": "能把过去的事一点不漏、完完整整地回忆起来的能力。",
-  "batch": "repair-P2-010"
+  "text": "十年前的星期三，哪天穿什么、吃什么，全说得出：recall 是叫回来；真有这本事的人极少；拍照一样记画面的，叫 photographic memory。",
+  "batch": "rework2-Q6P2-005"
  },
  "totalitarian": {
   "text": "total 的形容词：国家控制一切、不允许任何异见的极权主义的（a totalitarian state 极权国家，如《1984》里的大洋国）。",
@@ -174028,8 +174028,8 @@
   "batch": "2026-12-20-round-02"
  },
  "traffic in": {
-  "text": "做非法买卖：贩毒、贩卖人口、走私武器。",
-  "batch": "repair-P2-010"
+  "text": "货藏在夹层里过边境：象牙、枪、人；trade in 是正当买卖，这个见不得光；写文章也说谁 traffic in 谣言，靠它吃饭；过去式要加 k，trafficked。",
+  "batch": "rework2-Q6P2-005"
  },
  "traffic island": {
   "text": "马路中央供行人过马路时停留的安全岛。",
@@ -174180,8 +174180,8 @@
   "batch": "2026-12-19-collection"
  },
  "trample on": {
-  "text": "用脚践踏；比喻无视、践踏别人的权利和感情。",
-  "batch": "repair-P2-010"
+  "text": "一脚一脚踩上去：球迷冲进场，草全烂了；老板当着大家撕了他的画，心也这么被踩；step on 可能是不小心，这个是不当回事。",
+  "batch": "rework2-Q6P2-005"
  },
  "trample underfoot": {
   "text": "-",
@@ -175604,8 +175604,8 @@
   "batch": "repair-P1-038"
  },
  "true to": {
-  "text": "忠于诺言、信念；和原样相符，如 true to life 逼真。",
-  "batch": "repair-P2-010"
+  "text": "核心是“没走样”：说了要来，下大雨也来了，true to his word；电影照着书拍，一点没走样；他又迟到了，也说 true to form，老样子，带点笑。",
+  "batch": "rework2-Q6P2-005"
  },
  "true to form": {
   "text": "一如既往、不出所料，常用于说人老毛病又犯，True to form, he was late。",
@@ -175972,8 +175972,8 @@
   "batch": "cleanup-2026-12-20"
  },
  "tug of war": {
-  "text": "拔河比赛；比喻双方为争夺某物来回拉锯。",
-  "batch": "repair-P2-010"
+  "text": "一根绳子，两头拉：运动会上脚蹬着地，绳子中间系块红布；离婚的爸妈抢孩子，孩子就成了那根绳子；中间不停挪，谁也没赢。",
+  "batch": "rework2-Q6P2-005"
  },
  "tug-of-war": {
   "text": "两队拉一根绳子、看谁把对方拉过中线的拔河；比喻两方为争夺某人某物相持不下的拉锯战，如离婚夫妻争孩子。",
@@ -176252,8 +176252,8 @@
   "batch": "rework2-Q2-010"
  },
  "turn away from": {
-  "text": "转身背过脸去；比喻放弃某种做法，不再支持。",
-  "batch": "repair-P2-010"
+  "text": "把脸转过去：伤口太吓人，不敢看；年轻人也把脸转过去，不看电视了，不抽烟了；turn away 后面直接跟人，是把人拦在门外。",
+  "batch": "rework2-Q6P2-005"
  },
  "turn back": {
   "text": "字面是“掉头往回”：雪太大，走到半路是折返；边境的兵叫人掉头，是把人挡回去；婚都订了，不能掉头了，是没法反悔（no turning back）。",
@@ -176292,8 +176292,8 @@
   "batch": "repair-P1-026"
  },
  "turn loose": {
-  "text": "把动物、人放开，让他们自由；也指放任不管。",
-  "batch": "repair-P2-010"
+  "text": "解开狗链子，让狗满公园跑：孩子放进玩具店也这样，一眨眼没影；loose 是松；let go 是手松开，这个多了“随便你闯”的味道。",
+  "batch": "rework2-Q6P2-005"
  },
  "turn nasty": {
   "text": "刚才还笑着，酒瓶举起来了：说人、人群、天气、争论，由好转坏，还很快；get worse 是慢慢变差，这个让人往后退一步。",
@@ -177628,8 +177628,8 @@
   "batch": "repair-P2-010"
  },
  "uncle tom": {
-  "text": "对白人卑躬屈膝的黑人（冒犯）。",
-  "batch": "2026-12-20-round-15"
+  "text": "对白人点头哈腰，回头训自己人：据说名字来自 1852 年的小说《汤姆叔叔的小屋》，书里的汤姆其实有骨气；黑人之间骂人的重话，外人别用。",
+  "batch": "rework2-Q6P2-005"
  },
  "unclear": {
   "text": "un- 加 clear，核心是“像隔着一层雾”：原因、话、照片叫人看不清，是不清楚的；人自己脑子里有雾，没弄懂，是不确定的，后面接 about；vague 多说人故意不讲细。",
@@ -177884,12 +177884,12 @@
   "batch": "cleanup-2026-12-20"
  },
  "under fire": {
-  "text": "处在敌人火力之下；比喻受到猛烈的批评。",
-  "batch": "repair-P2-010"
+  "text": "fire 是开火，核心是“火力正冲着你”：士兵趴在沟里，子弹从头上过；部长说错一句话，第二天报纸、网上全朝他来，come under fire。",
+  "batch": "rework2-Q6P2-005"
  },
  "under glass": {
-  "text": "在温室玻璃下栽培；或放在玻璃罩、展柜里保护起来。",
-  "batch": "repair-P2-010"
+  "text": "外面下雪，冬天里头长着黄瓜：一整片玻璃房子，英国种菜的这么说；老手表、蝴蝶标本扣在罩子底下，也是它，看得见，摸不着。",
+  "batch": "rework2-Q6P2-005"
  },
  "under house arrest": {
   "text": "-",
@@ -178080,8 +178080,8 @@
   "batch": "repair-P1-026"
  },
  "under the influence of": {
-  "text": "受某人某事影响；特指喝了酒、吸了毒之后，如酒驾。",
-  "batch": "repair-P2-010"
+  "text": "核心是“手让别人牵着”：跟坏朋友混，说话都像他们；喝了酒，方向盘就不全归你管了；警察只说 under the influence，不说完，大家都懂是酒或毒。",
+  "batch": "rework2-Q6P2-005"
  },
  "under the jurisdiction of": {
   "text": "-",
@@ -178740,8 +178740,8 @@
   "batch": "repair-C-002"
  },
  "unfinished business": {
-  "text": "没办完的事；也指旧恩怨、心结没了结。",
-  "batch": "repair-P2-010"
+  "text": "走到门口又回头：“咱俩还没完”；西部片里的枪手，鬼片里不肯走的鬼，都因为这个；开会时说，就是上次没谈完的那几条，没火气。",
+  "batch": "rework2-Q6P2-005"
  },
  "unfit": {
   "text": "fit 是合适，也是身体好，核心是“条件差了一截，够不上”：醉着酒开车、打孩子的爹，是不胜任的、不合适的；爬两层楼就喘，身体也够不上，是体能差的、不健康的；ill 是真有病。",
@@ -180468,8 +180468,8 @@
   "batch": "rework-D-001"
  },
  "ups and downs": {
-  "text": "一会儿上一会儿下：人生、事业的起起落落、顺境逆境。",
-  "batch": "repair-P2-011"
+  "text": "像坐过山车，只是慢一点：去年升职，今年住院；问老夫妻五十年怎么过来的，都说 We've had our ups and downs；都用复数。",
+  "batch": "rework2-Q6P2-005"
  },
  "upscale": {
   "text": "美式：面向有钱顾客的高档的（高档餐厅、高端商场）；英式多说 upmarket。",
@@ -182560,8 +182560,8 @@
   "batch": "repair-B-003"
  },
  "visit with": {
-  "text": "美式：和人坐下来聊聊天，或去看望某人。",
-  "batch": "repair-P2-011"
+  "text": "在门廊上坐一下午，喝冰茶，说说谁家孩子结婚了：美国说法，重在坐着说话，电话里也能 visit with；光说 visit，不一定聊天。",
+  "batch": "rework2-Q6P2-005"
  },
  "visitation": {
   "text": "visit 是看望，核心是“郑重其事地来看一趟”：主教、上级下来看，是视察；离了婚，周六来看孩子，是探视权；鬼神也来人间看一趟，是显灵；美国人葬礼前来看死者最后一眼，是吊唁。",
@@ -183248,8 +183248,8 @@
   "batch": "rework2-Q2-010"
  },
  "wait up for": {
-  "text": "熬夜不睡等某人回家；美式也指停下脚步等一等。",
-  "batch": "repair-P2-011"
+  "text": "门没锁，灯还亮着：儿子去跳舞，妈妈在沙发上打瞌睡；up 是没去睡；在街上喊 Wait up!，是叫前头的人慢点，美国说法。",
+  "batch": "rework2-Q6P2-005"
  },
  "wait-and-see": {
   "text": "先等等看：先观望、不急着出手的态度或策略。",
@@ -183496,8 +183496,8 @@
   "batch": "repair-P1-026"
  },
  "walking wounded": {
-  "text": "还能自己走的伤员；比喻心理上受了伤却硬撑着正常生活的人。",
-  "batch": "repair-P2-011"
+  "text": "腿还能走的伤号：头上缠着布，自己走去帐篷，担架留给更重的；离了婚、丢了工作，照样上班微笑的人，也是，伤在里头，看不见。",
+  "batch": "rework2-Q6P2-005"
  },
  "walkman": {
   "text": "索尼推出的随身听，八九十年代年轻人戴着耳机听磁带的标志。",
@@ -183732,8 +183732,8 @@
   "batch": "cleanup-2026-12-20"
  },
  "war paint": {
-  "text": "原住民出战前在脸上涂的彩绘；幽默地指女人化的浓妆。",
-  "batch": "repair-P2-011"
+  "text": "脸上画好了再上阵：北美原住民打仗前抹红抹黑，给自己壮胆；女人约会前对着镜子说 put on my war paint，是自己笑自己，别人说就不大客气。",
+  "batch": "rework2-Q6P2-005"
  },
  "war room": {
   "text": "军队指挥作战的作战室；竞选团队、公司处理危机的指挥中心。",
@@ -183948,12 +183948,12 @@
   "batch": "repair-B-009"
  },
  "wash away": {
-  "text": "水把东西冲走；也比喻洗去罪孽、痛苦。",
-  "batch": "repair-P2-011"
+  "text": "水一冲，没了：沙滩上的脚印，河边的土路；教堂里说罪也能冲掉；下了班站在热水底下，一天的烦也跟着流走；wash off 是洗掉身上的脏。",
+  "batch": "rework2-Q6P2-005"
  },
  "wash down": {
-  "text": "用饮料把食物、药片送下去；用水冲洗车、甲板。",
-  "batch": "repair-P2-011"
+  "text": "核心是“一股水冲下去”：药片卡在嗓子眼，喝口水；汉堡配啤酒，也是冲下去，wash it down with a beer；拿水管从上往下冲洗卡车，也叫它。",
+  "batch": "rework2-Q6P2-005"
  },
  "wash one's dirty linen in public": {
   "text": "脏床单晾在大街上洗：两口子在节目里互揭老底；说家里的丑事不该讲给外人；英国说 linen，美国说 laundry；多用 don't。",
@@ -183964,16 +183964,16 @@
   "batch": "repair-P2-011"
  },
  "wash out": {
-  "text": "洗掉污渍；洪水冲毁道路；比赛、活动因雨取消（名词 washout 指惨败）。",
-  "batch": "repair-P2-011"
+  "text": "核心是“水把它弄没了”：酒渍泡一夜，洗掉了；一场暴雨，桥下的路空了；球赛也让雨下没了；人累得脸上没颜色，是 washed out。",
+  "batch": "rework2-Q6P2-005"
  },
  "wash over": {
   "text": "像浪头从身上漫过：一阵情绪涌上心头；话从耳边过，没被放在心上。",
   "batch": "repair-P2-011"
  },
  "wash up": {
-  "text": "英式指刷碗，美式指洗手洗脸；东西被海浪冲上岸；washed-up 是过气的。",
-  "batch": "repair-P2-011"
+  "text": "核心是“水边的事”：吃完饭，英国人说是刷碗，美国人说是洗手，别会错意；鲸鱼、瓶子让浪推到沙滩上；人也搁在岸上，没人要了，washed up。",
+  "batch": "rework2-Q6P2-005"
  },
  "washbasin": {
   "text": "-",
@@ -184620,8 +184620,8 @@
   "batch": "2026-12-20-round-02"
  },
  "wear a long face": {
-  "text": "脸拉得长长的：愁眉苦脸、闷闷不乐。",
-  "batch": "repair-P2-011"
+  "text": "嘴角往下掉，整张脸像拉长了：考砸了，球输了，一句话不说；朋友问 Why the long face?，多半想逗你笑；不是说人脸型长。",
+  "batch": "rework2-Q6P2-005"
  },
  "wear and tear": {
   "text": "穿戴磨、扯拉损：东西正常使用造成的磨损，租房、保险常用。",
@@ -184912,8 +184912,8 @@
   "batch": "cleanup-2026-12-20"
  },
  "weigh in": {
-  "text": "拳击手赛前过磅；口语里在讨论中插进来发表意见。",
-  "batch": "repair-P2-011"
+  "text": "weigh 是称，核心是“把自己的分量放上去”：打拳前一天站上秤；两人争得正凶，专家也插进来一句，weigh in on 某件事，话有分量才这么说。",
+  "batch": "rework2-Q6P2-005"
  },
  "weigh on": {
   "text": "-",
@@ -185236,8 +185236,8 @@
   "batch": "rework2-Q4-012"
  },
  "wet dream": {
-  "text": "梦中遗精；口语里指某人梦寐以求的东西。",
-  "batch": "repair-P2-011"
+  "text": "核心是“夜里梦来的”：男孩早上醒来，床单湿了，生理课会讲；粗着说，谁见了都流口水的东西，a gamer's wet dream，别在长辈面前用。",
+  "batch": "rework2-Q6P2-005"
  },
  "wet nurse": {
   "text": "这个 wet 是有奶水，替别人的孩子喂奶；只看孩子不喂奶的叫 dry nurse；今天说“我不是你奶妈”，是嫌人什么都要照顾。",
@@ -186320,8 +186320,8 @@
   "batch": "rework2-Q4-042"
  },
  "whole shebang": {
-  "text": "美式口语：整件事、全部东西，一股脑都算上。",
-  "batch": "repair-P2-011"
+  "text": "锅碗瓢盆一起搬走：婚礼要乐队、要白马、要喷泉，全都来；前面总有 the；shebang 单独没人说，来历不清楚；the whole nine yards 差不多。",
+  "batch": "rework2-Q6P2-005"
  },
  "wholegrain": {
   "text": "-",
@@ -186996,8 +186996,8 @@
   "batch": "repair-B-006"
  },
  "wine and dine": {
-  "text": "请人喝酒吃饭：用丰盛的宴请款待、拉拢对方。",
-  "batch": "repair-P2-011"
+  "text": "龙虾、好酒，他抢着买单：想拿下这个客户，或者想追这个人；两个词押着韵，都当动词用；吃完了，他总有事要开口。",
+  "batch": "rework2-Q6P2-005"
  },
  "wineglass": {
   "text": "-",
@@ -187068,8 +187068,8 @@
   "batch": "2026-12-20-round-04"
  },
  "wink at": {
-  "text": "朝人眨眼示意；比喻对错误、违规睁一只眼闭一只眼。",
-  "batch": "repair-P2-011"
+  "text": "wink 是闭上一只眼：隔着桌子逗你，“别告诉她”；保安看见学生翻墙，也闭上一只眼，当没看见，这层是书面话；blink 是两只眼一起眨。",
+  "batch": "rework2-Q6P2-005"
  },
  "winkle": {
   "text": "一种小小的可食用滨螺（海边用针挑螺肉吃）；英式动词像挑螺肉一样费劲地抠出、套出（winkle the truth out of him 好不容易从他嘴里撬出真相）。",
@@ -187140,8 +187140,8 @@
   "batch": "cleanup-2026-12-20"
  },
  "wipe off": {
-  "text": "把灰尘、污渍擦掉；股价“蒸发”掉多少市值；把债务一笔勾销。",
-  "batch": "repair-P2-011"
+  "text": "核心是“一抹就没了”：桌上的水、嘴边的奶油；一天之内，股票抹掉十亿，wiped off；欠的钱也抹掉，不用还了；Wipe that smile off your face，别笑了。",
+  "batch": "rework2-Q6P2-005"
  },
  "wipe off the map": {
   "text": "-",
@@ -187232,8 +187232,8 @@
   "batch": "cleanup-2026-12-20"
  },
  "wise guy": {
-  "text": "美式口语：自作聪明、爱耍嘴皮子的人；也指黑手党成员。",
-  "batch": "repair-P2-011"
+  "text": "核心是“他觉得自己最聪明”：老师说一句，他顶一句，全班笑；OK, wise guy，是要发火了；纽约黑帮里的人也这么叫自己，电影里听得到。",
+  "batch": "rework2-Q6P2-005"
  },
  "wise to": {
   "text": "-",
@@ -187244,8 +187244,8 @@
   "batch": "repair-P1-027"
  },
  "wise up to": {
-  "text": "口语：终于开窍：认清真相，意识到自己被骗。",
-  "batch": "repair-P2-011"
+  "text": "第三次借钱，她摇头了，这回看穿他了：wise 是明白，up 是一下子醒过来；后面跟骗局、把戏；单说 Wise up!，是叫人别傻了。",
+  "batch": "rework2-Q6P2-005"
  },
  "wiseass": {
   "text": "粗俗口语：自作聪明、爱顶嘴抖机灵的人，同 smart aleck 但更粗。",
@@ -187276,8 +187276,8 @@
   "batch": "repair-P1-027"
  },
  "wish on": {
-  "text": "对着流星许愿；I wouldn't wish it on anyone 这种苦我不希望任何人遭遇。",
-  "batch": "repair-P2-011"
+  "text": "核心是“朝它许个愿”：流星划过去，闭上眼；愿也能是坏的，愿别人倒霉，I wouldn't wish it on my worst enemy，苦得连仇人都不忍心给。",
+  "batch": "rework2-Q6P2-005"
  },
  "wish someone well": {
   "text": "祝某人好运顺利，常在分手、离职时说，表示没有怨恨。",
@@ -187508,12 +187508,12 @@
   "batch": "cleanup-2026-12-20"
  },
  "with impunity": {
-  "text": "不受惩罚地：干了坏事却没人能把他怎样，肆无忌惮。",
-  "batch": "repair-P2-011"
+  "text": "天天停在消防栓前，没人罚：有后台，警察装没看见；拉丁语里 poena 是罚，前头加否定，就是没有罚；新闻里说军阀、大公司，带着气。",
+  "batch": "rework2-Q6P2-005"
  },
  "with interest": {
-  "text": "感兴趣地；连本带利地还，比喻报复得更狠（return the favor with interest）。",
-  "batch": "repair-P2-011"
+  "text": "interest 是兴趣，也是利息，就是多出来的一点：听得眼睛发亮，是前一个；借一百还一百一，是后一个；他打你一拳，你还两拳，也算连利息一起还了。",
+  "batch": "rework2-Q6P2-005"
  },
  "with it": {
   "text": "核心是“跟得上那一拍”：没睡好，今天脑子跟不上，就是不太清醒，多说 not with it；六十年代说人衣着时髦，也是跟上了拍子。",
@@ -187848,8 +187848,8 @@
   "batch": "repair-P2-011"
  },
  "without prejudice to": {
-  "text": "法律用语：在不损害某项权利的前提下。",
-  "batch": "repair-P2-011"
+  "text": "先赔你三千，官司照打：收了这笔钱，该有的权利一样没少；prejudice 平常是偏见，这里是损害；只在合同、判决书里见。",
+  "batch": "rework2-Q6P2-005"
  },
  "without qualification": {
   "text": "qualification 在这儿不是资格，是话后头补的“不过”：我完全支持她，后头没跟着“不过”；看上下文，也可能真是“没有文凭”。",
@@ -187900,8 +187900,8 @@
   "batch": "repair-B-008"
  },
  "witness to": {
-  "text": "亲眼看见某事的证人；比喻是某事的见证（be witness to history）。",
-  "batch": "repair-P2-011"
+  "text": "核心是“当时他在场”：车撞上时，他就在路边等灯；结婚时在旁边签字；墙上的弹孔当时也在场，替那场仗说话，bear witness to，书面话。",
+  "batch": "rework2-Q6P2-005"
  },
  "witted": {
   "text": "-",
@@ -189208,8 +189208,8 @@
   "batch": "rework2-Q2-011"
  },
  "write off as": {
-  "text": "把某人某事看作失败、没用，从此不再当回事。",
-  "batch": "repair-P2-011"
+  "text": "画个叉，不看了：第一次见面，他迟到又打嗝，就把人归到“没戏”那一堆；多半判早了，后来打脸；as 后面跟那个标签，a failure、a joke。",
+  "batch": "rework2-Q6P2-005"
  },
  "write one's own ticket": {
   "text": "像空白票递来，去哪随你填：会修那台机器的只有她，工资、假期都由她开；说人抢手，不是真买票。",
@@ -190068,8 +190068,8 @@
   "batch": "repair-P1-039"
  },
  "young turk": {
-  "text": "源自 20 世纪初土耳其的“青年土耳其党”：组织里锐意改革的激进少壮派。",
-  "batch": "repair-P2-011"
+  "text": "三十岁，进门就要改规矩，老头们直皱眉：据说来自二十世纪初想推翻苏丹旧制的那批土耳其年轻人；T 要大写，多用复数；如今说公司、政党里的新人。",
+  "batch": "rework2-Q6P2-005"
  },
  "youngish": {
   "text": "-",
