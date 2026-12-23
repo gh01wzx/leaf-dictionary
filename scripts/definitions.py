@@ -1144,10 +1144,15 @@ def cmd_gist_review(args):
     elif args.queue:
         if args.queue == 'Q4' or args.queue not in FULL_QUEUES + SAMPLE_QUEUES + (NEW_QUEUE,):
             raise SystemExit('--queue 可以是 Q1 Q2 Q3 Q5 Q6C Q6D Q6E Q6P1 Q6P2 QN；Q4 用 --triage。')
-        stem = args.queue
+        stem = f'again-{args.queue}' if args.again else args.queue
+        if args.again:      # a group that missed its final sample is read again, passed or not, once per wording
+            read = {key for key, given in verdicts.items() if any(v[2].startswith('again-') for v in given)}
+            due = lambda w: (w, text_hash(gists[w]['text'])) not in read   # noqa: E731
+        else:
+            due = lambda w: state_of(w, gists, verdicts, hard) == '未审'   # noqa: E731
         only = {l.strip() for l in Path(args.words).read_text(encoding='utf-8').splitlines() if l.strip() and not l.startswith('#')} if args.words else None
         rows = [(w, gists[w]['text']) for w in in_queue(args.queue) if gists[w]['text'] != HIDE and (only is None or w in only)
-                and state_of(w, gists, verdicts, hard) == '未审' and idle(w)]
+                and due(w) and idle(w)]
     elif args.batch_file:
         stem, rows = 'batch', []
         for path in args.batch_file:
@@ -1555,6 +1560,7 @@ def main(argv=None):
     p = sub.add_parser('gist-source'); p.add_argument('words', nargs='*'); p.add_argument('--build', action='store_true')
     p = sub.add_parser('gist-queues'); p.add_argument('--freeze', action='store_true')
     p = sub.add_parser('gist-review'); p.add_argument('--queue'); p.add_argument('--count', type=int); p.add_argument('--batch-file', nargs='+')
+    p.add_argument('--again', action='store_true', help='with --queue: read entries that passed before once more')
     p.add_argument('--sample', metavar='GROUP:N'); p.add_argument('--seed', type=int, default=1); p.add_argument('--dispute')
     p.add_argument('--words', help='with --queue: only the words in this file, one per line'); p.add_argument('--unreviewed', action='store_true', help='with --sample: draw only from entries nobody has reviewed')
     for flag in ('facts', 'triage', 'exam'):

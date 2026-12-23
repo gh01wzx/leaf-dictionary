@@ -189,6 +189,18 @@ class ReworkTests(unittest.TestCase):
         self.run_tool('gist-review', '--sample', 'Q3:50', '--seed', '3', '--unreviewed')
         self.assertEqual({r['word'] for r in self.key('sample-Q3-s3-001')['rows'] if 'answer' not in r}, set(WORDS) - {'word001', 'word002'})
 
+    def test_a_group_that_missed_its_sample_is_read_again_once(self):
+        self.run_tool('gist-review', '--queue', 'Q3')
+        self.answer('Q3-001')
+        self.run_tool('gist-verdict', 'Q3-001')
+        self.assertIn('没有需要送审', self.run_tool('gist-review', '--queue', 'Q3'))
+        self.run_tool('gist-review', '--queue', 'Q3', '--again')
+        self.assertEqual(sum('answer' not in r for r in self.key('again-Q3-001')['rows']), len(WORDS))
+        self.answer('again-Q3-001', fail=('word002',))
+        self.run_tool('gist-verdict', 'again-Q3-001')
+        self.assertEqual({w for w, s in self.states().items() if s == '待重写'}, {'word002'})
+        self.assertIn('没有需要送审', self.run_tool('gist-review', '--queue', 'Q3', '--again'))
+
     def test_the_cards_never_give_away_a_control(self):
         controls = definitions.load_controls()
         cards = definitions.plan_card('判定') + definitions.plan_card('分拣') + definitions.REVIEW_FORMAT
