@@ -1132,7 +1132,9 @@ def cmd_gist_review(args):
         if args.queue == 'Q4' or args.queue not in FULL_QUEUES + SAMPLE_QUEUES:
             raise SystemExit('--queue 可以是 Q1 Q2 Q3 Q5 Q6C Q6D Q6E Q6P1 Q6P2；Q4 用 --triage。')
         stem = args.queue
-        rows = [(w, gists[w]['text']) for w in in_queue(args.queue) if gists[w]['text'] != HIDE and state_of(w, gists, verdicts, hard) == '未审' and idle(w)]
+        only = {l.strip() for l in Path(args.words).read_text(encoding='utf-8').splitlines() if l.strip() and not l.startswith('#')} if args.words else None
+        rows = [(w, gists[w]['text']) for w in in_queue(args.queue) if gists[w]['text'] != HIDE and (only is None or w in only)
+                and state_of(w, gists, verdicts, hard) == '未审' and idle(w)]
     elif args.batch_file:
         stem, rows = 'batch', []
         for path in args.batch_file:
@@ -1145,8 +1147,10 @@ def cmd_gist_review(args):
         group, _, count = args.sample.partition(':')
         tiers = load_tiers()
         pool = [w for w, e in gists.items() if e['text'] != HIDE and (queues.get(w, ('',))[0] if group.startswith('Q') else tier_of(w, tiers)) == group]
+        if args.unreviewed:
+            pool = [w for w in pool if state_of(w, gists, verdicts, hard) == '未审' and idle(w)]
         if not pool:
-            raise SystemExit(f'没有叫 {group} 的组。')
+            raise SystemExit(f'没有叫 {group} 的组，或者已经全审过了。')
         stem = f'sample-{group}-s{args.seed}'
         rows = [(w, gists[w]['text']) for w in random.Random(args.seed).sample(sorted(pool), min(int(count or GATE_SIZE), len(pool)))]
     elif args.dispute:
@@ -1526,6 +1530,7 @@ def main(argv=None):
     p = sub.add_parser('gist-queues'); p.add_argument('--freeze', action='store_true')
     p = sub.add_parser('gist-review'); p.add_argument('--queue'); p.add_argument('--count', type=int); p.add_argument('--batch-file', nargs='+')
     p.add_argument('--sample', metavar='GROUP:N'); p.add_argument('--seed', type=int, default=1); p.add_argument('--dispute')
+    p.add_argument('--words', help='with --queue: only the words in this file, one per line'); p.add_argument('--unreviewed', action='store_true', help='with --sample: draw only from entries nobody has reviewed')
     for flag in ('facts', 'triage', 'exam'):
         p.add_argument(f'--{flag}', action='store_true')
     p = sub.add_parser('gist-verdict'); p.add_argument('name')
