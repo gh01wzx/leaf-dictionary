@@ -137,6 +137,58 @@ class ReworkTests(unittest.TestCase):
         for hint in ('对照', 'controls', '联想', '已知答案', '生词本'):
             self.assertNotIn(hint, text)
 
+    def test_a_new_collection_word_needs_an_independent_pass_before_it_shows(self):
+        ledger = json.loads((self.root / 'core.json').read_text(encoding='utf-8'))
+        self.dump('core.json', ledger | {'newword': {'text': '【常用】名词：绳子\n动词：做事', 'batch': 't'}})
+        with patch.object(definitions, 'use_data_dir'), patch.object(definitions.app, 'connect', lambda: contextlib.nullcontext()), \
+                patch.object(definitions, 'collection', lambda db: {'newword': {}, 'word001': {}, 'bareword': {}}):
+            pending = lambda: self.run_tool('gist-pending', '--scope', 'collection')   # noqa: E731
+            said = pending()
+            self.assertIn('1 个词待写', said)
+            self.assertIn('bareword', said)         # no core definition yet: that comes first
+            chunk = (self.root / 'inbox/gist-repair/rework2-QN-001.txt').read_text(encoding='utf-8')
+            self.assertIn('词|抓手|一句话', chunk)
+            self.assertIn('一问：事实对吗', chunk)
+            self.assertIn('newword|★名词：绳子｜动词：做事|旧：（原来没有）|毛病：新词，还没写|资料：无', chunk.replace(' ｜ ', '｜'))
+
+            path = self.root / 'gist-batches/rework2-QN-001.txt'
+            path.write_text(f'newword|核:一根绳子|{NEW.format("七")}\n', encoding='utf-8')
+            self.assertIn('还没审 1 条', self.run_tool('gist-progress'))
+            self.assertIn('0 个词待写', pending())
+            self.run_tool('gist-apply', str(path))
+            self.assertNotIn('newword', definitions.load_gists())
+            self.run_tool('gist-review', '--batch-file', str(path))
+            self.assertTrue(self.key('batch-QN-001-001')['ask_n'])      # the rules of Q1
+            self.answer('batch-QN-001-001', fail=('newword',))
+            self.run_tool('gist-verdict', 'batch-QN-001-001')
+            self.assertIn('1 个词待写', pending())      # refused: it comes back with the reason
+            self.assertIn('没过：L 缺“做事”', (self.root / 'inbox/gist-repair/rework2-QN-002.txt').read_text(encoding='utf-8'))
+
+        path = self.root / 'gist-batches/rework2-QN-002.txt'
+        path.write_text(f'newword|核:一根绳子|{NEW.format("八")}\n', encoding='utf-8')
+        self.run_tool('gist-review', '--batch-file', str(path))
+        self.answer('batch-QN-002-001')
+        self.run_tool('gist-verdict', 'batch-QN-002-001')
+        self.assertIn('gist-apply', self.run_tool('gist-progress'))
+        self.run_tool('gist-apply', str(path))
+        self.assertEqual(definitions.load_gists()['newword']['text'], NEW.format('八'))
+        self.assertIn('还没审 0 条（冻结队列以后加的 1 条，合格 1）', self.run_tool('gist-progress'))
+
+    def test_a_batch_that_nobody_reviewed_cannot_be_applied(self):
+        path = self.root / 'gist-batches/new-words.txt'
+        path.write_text('word001|' + NEW.format('九') + '\n', encoding='utf-8')
+        with self.assertRaises(SystemExit):
+            self.run_tool('gist-apply', str(path))
+        self.assertEqual(definitions.load_gists()['word001']['text'], OLD.format(1))
+
+    def test_review_of_a_word_list_and_a_sample_of_what_nobody_has_read(self):
+        listed = self.root / 'pick.txt'
+        listed.write_text('# note\nword001\nword002\n', encoding='utf-8')
+        self.run_tool('gist-review', '--queue', 'Q3', '--words', str(listed))
+        self.assertEqual({r['word'] for r in self.key('Q3-001')['rows'] if 'answer' not in r}, {'word001', 'word002'})
+        self.run_tool('gist-review', '--sample', 'Q3:50', '--seed', '3', '--unreviewed')
+        self.assertEqual({r['word'] for r in self.key('sample-Q3-s3-001')['rows'] if 'answer' not in r}, set(WORDS) - {'word001', 'word002'})
+
     def test_the_cards_never_give_away_a_control(self):
         controls = definitions.load_controls()
         cards = definitions.plan_card('判定') + definitions.plan_card('分拣') + definitions.REVIEW_FORMAT

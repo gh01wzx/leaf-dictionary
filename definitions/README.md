@@ -49,24 +49,25 @@ python scripts/definitions.py words --count 1000      # 按词频取下一批未
 
 释义列表下面的义项告诉你“有哪些意思”，一句话释义告诉你“这个词到底在描绘什么、什么时候用它而不用近义词”。台账是 `gist.json`（`{词: {"text", "batch"}}`），打包进 Leaf.exe，查词和复习时显示在释义列表上方，标签“一句话释义”；它和个人改写的释义并存，不进数据库，拼写题不显示。
 
-**标准以 [GIST-REPAIR.md](GIST-REPAIR.md) §2 为准**（分层：常用词完整标准，低频单义词做词形拆解或隐藏，短语讲字面画面）。`gist-check` 除了格式还有质量门槛：一句话里要有足够多释义列表没有的新内容、不能大段复述释义、不能短于本层下限；完整标准的一块中位长度低于 35 字会报“漂移报警”。写成 `词|-` 表示这个词不需要一句话（只有低频层允许），App 里不显示。`!词 问题` 这样的行会收进 `inbox/core-flags.txt`，用来记释义列表本身的问题。
+**标准只有一份：[GIST-REWORK.md](GIST-REWORK.md) §3（判定四问）和 §6（写法、范例）。** 写和审用同一套规则，生成的文件头里都带着，读文件要连文件头一起读。
 
-各词的层级和“义项多源”标记在 `gist-tiers.json`（`gist-repair --rebuild-tiers` 重建）。
+**没有独立审查者的“合格”，就应用不了。** `gist-apply` 只收 `rework2-` 开头的批次，而且逐条查 `gist-review.tsv`：判定按文字记，改一个字就要重审。审的人不能是写的人，提示词在 GIST-REWORK.md §4.1；每份审查文件混了 10 条已知答案，抓不出来整份作废。
 
-流程：
+生词本加了新词以后：
 
 ```bash
-python scripts/definitions.py gist-repair --tier B            # 本层没达标的词，按词频写成 inbox/gist-repair/B-NNN.txt（每块 100）
-python scripts/definitions.py gist-repair --tier B --count 0  # 只统计本层还剩多少，不写块文件
-python scripts/definitions.py gist-check definitions/gist-batches/repair-B-001.txt
-python scripts/definitions.py gist-apply definitions/gist-batches/repair-B-001.txt
-python scripts/definitions.py gist-check --calibrate          # 按轮次统计门槛通过率
-python scripts/definitions.py gist-sample --count 40 --seed 3  # 各层随机抽样，写成 inbox/review/ 下的审查文件（文件头是评分卡），交给独立审查者
-python scripts/definitions.py gist-sample --batch-file definitions/gist-batches/rework-P1-001.txt  # 把写好的一块整理成审查文件
-python scripts/definitions.py gist-pending --scope collection # 生词本里新加、还没有一句话的词
+python scripts/definitions.py gist-pending --scope collection   # 还没有一句话的词，写成 inbox/gist-repair/rework2-QN-NNN.txt
+# 每行写成“词|抓手|一句话”，存成 definitions/gist-batches/rework2-QN-NNN.txt
+python scripts/definitions.py gist-check definitions/gist-batches/rework2-QN-001.txt --chunk definitions/inbox/gist-repair/rework2-QN-001.txt
+python scripts/definitions.py gist-review --batch-file definitions/gist-batches/rework2-QN-001.txt   # 审查文件写到 inbox/review/，每个文件交给一个新的审查者
+python scripts/definitions.py gist-verdict batch-QN-001-001     # 收审；没过的改了再送
+python scripts/definitions.py gist-apply definitions/gist-batches/rework2-QN-001.txt
+python scripts/definitions.py gist-progress                     # 各队列的进度，“生词本新词，还没审”单独一行，最后一行是下一步该跑的命令
 ```
 
-**读块文件要连文件头一起读**：文件头就是本层的标准卡和好坏示例。写好后 `gist-check` 通过再 `gist-apply`，提交 `gist.json`、批次文件和 `LOG.md`，重新打包生效。词库里查不到的英文片段（多是词根）会出“提示”，核对即可。
+没过审又还没应用的新词，再跑一次 `gist-pending` 会带着审查者的理由重新列出来。词要先有核心释义（`core.json`）才能写一句话，没有的会单独提醒。做完提交 `gist.json`、`gist-review.tsv`、批次文件和 `LOG.md`，重新打包生效。
+
+想抽查现有的：`gist-review --sample A:303 --seed <没用过的数>`（层或队列都行，加 `--unreviewed` 只抽没审过的），过关标准见 GIST-REWORK.md §8。各词的层级和“多个来源”标记在 `gist-tiers.json`，冻结的队列在 `rework/queues.tsv`，写了三次都没过的词记在 `rework/hard.txt`。写成 `词|-` 表示这个词不需要一句话，App 里不显示。`!词 问题` 这样的行会收进 `inbox/core-flags.txt`，用来记释义列表本身的问题。以前的做法和分层标准的来历见 [GIST-REPAIR.md](GIST-REPAIR.md)，已不再使用。
 
 ## 释义写法（必须遵守，`check` 会检查）
 

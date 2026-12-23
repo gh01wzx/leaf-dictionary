@@ -392,11 +392,9 @@ def cmd_convert(args):
     print('接着用 apply 写入这些原形的释义（例如 definitions/batches/2026-11-27-base-forms.txt）。')
 
 
-
 # ------------------------------------------------------------------ one-sentence gists (definitions/gist.json)
 
 GIST = DEFS / 'gist.json'
-GIST_INBOX = INBOX / 'gist'
 GIST_MAX = 90
 # The writing standard for each tier lives in TIER_CARDS below (full text: definitions/GIST-REPAIR.md §2).
 
@@ -406,23 +404,35 @@ def load_gists():
 
 
 def cmd_gist_pending(args):
-    """Words without a gist, as chunk files: the collection first, then the ledger by frequency."""
-    ledger, gists = load_ledger(), load_gists()
+    """Words without a gist, as chunk files in the format and under the rules of GIST-REWORK.md §3 and §6.
+
+    They join the queue QN: like the owner's first words (Q1), every one of them needs an independent pass."""
+    ledger, gists, queues = load_ledger(), load_gists(), load_queues()
     if args.scope == 'collection':
         use_data_dir(args.data_dir)
         with app.connect() as db:
             words = sorted(collection(db))
     else:
-        rank = lambda w: (' ' in w, app.frequency_rank(w), w)
-        words = sorted(ledger, key=rank)
-    todo = [w for w in words if w not in gists and w in ledger][:args.count or None]
-    GIST_INBOX.mkdir(parents=True, exist_ok=True)
-    name = args.name or f'{args.scope}-{datetime.now():%Y-%m-%d}'
-    for part, start in enumerate(range(0, len(todo), args.chunk), 1):
-        chunk = todo[start:start + args.chunk]
-        lines = [tier_card('A' if args.scope == 'collection' else 'B')] + [f"{w}|{' ｜ '.join(l.replace(MARK, '') for l in ledger[w]['text'].splitlines())}" for w in chunk]
-        (GIST_INBOX / f'{name}-{part:02d}.txt').write_text('\n'.join(lines) + '\n', encoding='utf-8', newline='\n')
-    print(f'{len(todo)} 个词待写一句话释义，已写入 {GIST_INBOX}（每块 {args.chunk} 个）。')
+        words = sorted(ledger, key=lambda w: (' ' in w, app.frequency_rank(w), w))
+    missing = [w for w in words if w not in gists]
+    verdicts, last = load_verdicts(), {w: t for path in rework_batches() for w, _, t in batch_rows(path)}
+    refused = {w: v for w, t in last.items() if (v := verdict_of(w, t, verdicts)) and v[0] != 'P'}
+    waiting = [w for w in missing if w in last and w not in refused]        # with a reviewer, or on its way there
+    todo = [w for w in missing if w in ledger and w not in waiting][:args.count or None]
+    REPAIR_INBOX.mkdir(parents=True, exist_ok=True)
+    for old in REPAIR_INBOX.glob(f'{REWORK_PREFIX}{NEW_QUEUE}-*.txt'):
+        old.unlink()
+    source = load_source()
+    fault = lambda w: f'毛病：上次写的“{last[w]}”没过：{" ".join(refused[w]).strip()}' if w in refused else '毛病：新词，还没写'   # noqa: E731
+    rows = ['|'.join((w, stars(ledger[w]['text']), '旧：（原来没有）', fault(w), f'资料：{source_note(w, source, hook=True) or "无"}')) for w in todo]
+    names = write_chunks(NEW_QUEUE, rows, args.chunk)
+    print(f'{len(todo)} 个词待写一句话释义' + (f'，写到 {REPAIR_INBOX}：{"、".join(names)}' if names else '。'))
+    if waiting:
+        print(f'另有 {len(waiting)} 个写好了还没应用，看 gist-progress。')
+    if bare := [w for w in missing if w not in ledger]:
+        print(f'还有 {len(bare)} 个词连核心释义都没有，先走 pending → check → apply：{"、".join(bare[:20])}')
+    if names:
+        print(CHUNK_HELP)
 
 
 def parse_gists(path):
@@ -522,15 +532,15 @@ def cmd_gist_apply(args):
     if problems:
         print('\n'.join(problems))
         raise SystemExit('没有通过检查，没有应用。')
+    if not Path(args.file).name.startswith(REWORK_PREFIX):
+        raise SystemExit(f'批次文件名要以 {REWORK_PREFIX} 开头、每行写“词|抓手|一句话”，并且先送审。没有应用。')
     batch = args.batch or Path(args.file).stem
-    gists = load_gists()
-    if Path(args.file).name.startswith(REWORK_PREFIX):     # only wordings an independent reviewer passed
-        verdicts = load_verdicts()
-        held = [w for w, t in entries.items() if t != HIDE and (verdict_of(w, t, verdicts) or ('',))[0] != 'P']
-        entries = {w: t for w, t in entries.items() if w not in held}
-        print(f'没有合格判定，不应用 {len(held)} 条：{held}' if held else '全部有合格判定。')
-        if not entries:
-            return
+    gists, verdicts = load_gists(), load_verdicts()        # only wordings an independent reviewer passed
+    held = [w for w, t in entries.items() if t != HIDE and (verdict_of(w, t, verdicts) or ('',))[0] != 'P']
+    entries = {w: t for w, t in entries.items() if w not in held}
+    print(f'没有合格判定，不应用 {len(held)} 条：{held}' if held else '全部有合格判定。')
+    if not entries:
+        return
     replaced = sum(word in gists for word in entries)
     gists.update({word:{'text':text, 'batch':batch} for word, text in entries.items()})
     save_gists(gists)
@@ -812,6 +822,7 @@ ARCHIVE = ROOT / 'downloads' / 'open-dictionary-v2' / 'distribution.jsonl.gz'
 
 FULL_QUEUES = ('Q1', 'Q2', 'Q3', 'Q4', 'Q5')
 SAMPLE_QUEUES = ('Q6C', 'Q6D', 'Q6E', 'Q6P1', 'Q6P2')
+NEW_QUEUE = 'QN'     # words added after the queues were frozen; every one is reviewed, under the rules of Q1
 GATE_SIZE, GATE_FAILURES = 303, 4     # 303 read, at most 4 confirmed failures: 95% sure that fewer than 3% are bad
 CODES = ('P', 'F', 'R', 'L', 'W', 'N')
 FACT_OK, WRITE, SKIP = '事实可', '要写', '不写'
@@ -944,7 +955,9 @@ def load_queues():
     if not QUEUES.exists():
         raise SystemExit('队列还没有冻结，先运行 python scripts/definitions.py gist-queues --freeze')
     rows = (l.split('\t') for l in QUEUES.read_text(encoding='utf-8').splitlines() if l and not l.startswith('#'))
-    return {word: (queue, int(order)) for word, queue, order in rows}
+    found = {word: (queue, int(order)) for word, queue, order in rows}
+    late = {w for w in load_gists() if w not in found} | {w for path in rework_batches() for w, _, _ in batch_rows(path) if w not in found}
+    return found | {word: (NEW_QUEUE, order) for order, word in enumerate(sorted(late), 1)}
 
 
 def load_verdicts():
@@ -1003,7 +1016,7 @@ def open_rewrites(gists, verdicts):
             newest[word] = (path, text)
     for word, (path, text) in newest.items():
         settled = word in gists and text == gists[word]['text'] and (text != HIDE or gists[word]['batch'].startswith(REWORK_PREFIX))
-        if word not in gists or settled:
+        if settled:
             continue
         verdict = verdict_of(word, text, verdicts)
         step = 'apply' if text == HIDE or (verdict and verdict[0] == 'P') else None if verdict else 'review'
@@ -1129,8 +1142,8 @@ def cmd_gist_review(args):
         kind, size, stem = 'triage', 1000, 'triage'
         rows = [(w, HIDE) for w in in_queue('Q4') if gists[w]['text'] == HIDE and state_of(w, gists, verdicts, hard) == '未审' and idle(w)]
     elif args.queue:
-        if args.queue == 'Q4' or args.queue not in FULL_QUEUES + SAMPLE_QUEUES:
-            raise SystemExit('--queue 可以是 Q1 Q2 Q3 Q5 Q6C Q6D Q6E Q6P1 Q6P2；Q4 用 --triage。')
+        if args.queue == 'Q4' or args.queue not in FULL_QUEUES + SAMPLE_QUEUES + (NEW_QUEUE,):
+            raise SystemExit('--queue 可以是 Q1 Q2 Q3 Q5 Q6C Q6D Q6E Q6P1 Q6P2 QN；Q4 用 --triage。')
         stem = args.queue
         only = {l.strip() for l in Path(args.words).read_text(encoding='utf-8').splitlines() if l.strip() and not l.startswith('#')} if args.words else None
         rows = [(w, gists[w]['text']) for w in in_queue(args.queue) if gists[w]['text'] != HIDE and (only is None or w in only)
@@ -1177,7 +1190,7 @@ def cmd_gist_review(args):
         print('没有需要送审的条目。')
         return
     # The extra question for the owner's own words needs its own files; phrases and words are triaged apart.
-    asks = lambda w: queues.get(w, ('',))[0] == 'Q1'   # noqa: E731
+    asks = lambda w: queues.get(w, ('',))[0] in ('Q1', NEW_QUEUE)   # noqa: E731
     groups = [[r for r in rows if ' ' in r[0]], [r for r in rows if ' ' not in r[0]]] if kind == 'triage' else [[r for r in rows if asks(r[0])], [r for r in rows if not asks(r[0])]]
     print(f'{len(rows)} 条，每个文件交给一个新的审查者（提示词见 GIST-REWORK.md §4.1）：')
     for group in filter(None, groups):
@@ -1346,12 +1359,14 @@ def gate_of(group, verdicts):
 
 def cmd_gist_progress(args):
     gists, queues, verdicts, hard = load_gists(), load_queues(), load_verdicts(), load_hard()
-    counts = {q: Counter() for q in FULL_QUEUES + SAMPLE_QUEUES}
+    counts = {q: Counter() for q in FULL_QUEUES + SAMPLE_QUEUES + (NEW_QUEUE,)}
     for word, (queue, _) in queues.items():
         if word in gists:
             counts[queue][state_of(word, gists, verdicts, hard)] += 1
     print('队列\t总数\t合格\t待重写\t未审\t难词')
     for queue, c in counts.items():
+        if queue == NEW_QUEUE:
+            continue
         gate = ''
         if queue in SAMPLE_QUEUES and (g := gate_of(queue, verdicts))[0]:
             gate = f'\t抽 {g[0]}，等二审 {g[1]}，确认不合格 {g[2]}（最多 {GATE_FAILURES}）'
@@ -1359,6 +1374,8 @@ def cmd_gist_progress(args):
     for tier in TIER_RULES:
         if (g := gate_of(tier, verdicts))[0]:
             print(f'终验 {tier} 层：抽 {g[0]}，等二审 {g[1]}，确认不合格 {g[2]}（最多 {GATE_FAILURES}）')
+    new, unwritten = counts[NEW_QUEUE], sum(q == NEW_QUEUE and w not in gists for w, (q, _) in queues.items())
+    print(f'生词本新词，还没审 {new["未审"] + new["待重写"] + new["难词"] + unwritten} 条（冻结队列以后加的 {sum(new.values()) + unwritten} 条，合格 {new["合格"]}）')
     print('下一步：' + next_step(counts, gists, verdicts))
 
 
@@ -1376,7 +1393,7 @@ def next_step(counts, gists, verdicts):
         if names:
             paths = [f'definitions/gist-batches/{n}.txt' for n in names]
             return f'{tool}{command} {" ".join(paths) if step == "review" else paths[0]}'
-    for stage in (('Q1', 'Q2'), ('Q3',), ('Q4',), ('Q5',)):
+    for stage in ((NEW_QUEUE,), ('Q1', 'Q2'), ('Q3',), ('Q4',), ('Q5',)):
         unread = [q for q in stage if counts[q]['未审']]
         rewrite = [q for q in stage if counts[q]['待重写']]
         read_first = stage in (('Q1', 'Q2'), ('Q4',))      # small, or cheap to sort: judge everything, then rewrite
@@ -1460,6 +1477,24 @@ def check_rework(path, entries, chunk):
     return problems
 
 
+CHUNK_HELP = '一次读一块、写一块，存成 definitions/gist-batches/<同名>.txt，再 gist-check <批次文件> --chunk <块文件>，然后 gist-review --batch-file 送审、gist-apply。'
+
+
+def write_chunks(queue, rows, size):
+    """rework2-<queue>-NNN.txt files with the writing card, the examples and the review rules on top."""
+    examples = plan_card('范例').strip('`\n').splitlines()
+    picked = [re.sub(r'\s+（[^（）]*）$', '', l) for l in examples if l.split('|')[0] in ('vent', 'obscurity', 'mint', 'box office', 'essentially', 'pay through the nose')]
+    head = '\n\n'.join(('每行：词|释义（★ = 常用义）|旧：原来的句子|毛病：审查者的代码和理由|资料。每行写成“词|抓手|一句话”，要隐藏的写“词|-”。',
+                        plan_card('写法'), '范例：\n' + '\n'.join(picked), '写完会由另一个人按下面的规则审：\n\n' + plan_card('判定') + '\n\n' + plan_card('加问')))
+    taken = [int(m[1]) for p in rework_batches() if (m := re.fullmatch(rf'{REWORK_PREFIX}{queue}-(\d+)', p.stem))]
+    names = []
+    for part, first in enumerate(range(0, len(rows), size), max(taken, default=0) + 1):
+        path = REPAIR_INBOX / f'{REWORK_PREFIX}{queue}-{part:03d}.txt'
+        path.write_text('\n'.join([head, '', '=' * 20] + rows[first:first + size]) + '\n', encoding='utf-8', newline='\n')
+        names.append(path.name)
+    return names
+
+
 def failed_chunks(args):
     """Chunk files of refused gists: full senses, the old sentence, what the reviewer objected to, the sources."""
     ledger, gists, queues, verdicts, hard, source = load_ledger(), load_gists(), load_queues(), load_verdicts(), load_hard(), load_source()
@@ -1468,7 +1503,7 @@ def failed_chunks(args):
     for path in rework_batches():
         for word, _, text in batch_rows(path):
             attempts[word] = text
-    wanted = args.queue.split(',') if args.queue else FULL_QUEUES + SAMPLE_QUEUES
+    wanted = args.queue.split(',') if args.queue else (NEW_QUEUE,) + FULL_QUEUES + SAMPLE_QUEUES
     names = {q: i for i, q in enumerate(wanted)}
     todo = sorted((w for w, (q, _) in queues.items() if q in names and w in gists and w not in busy and state_of(w, gists, verdicts, hard) == '待重写'),
                   key=lambda w: (names[queues[w][0]], queues[w][1]))
@@ -1476,27 +1511,18 @@ def failed_chunks(args):
     REPAIR_INBOX.mkdir(parents=True, exist_ok=True)
     for old in REPAIR_INBOX.glob(f'{REWORK_PREFIX}*.txt'):
         old.unlink()
-    examples = plan_card('范例').strip('`\n').splitlines()
-    picked = [re.sub(r'\s+（[^（）]*）$', '', l) for l in examples if l.split('|')[0] in ('vent', 'obscurity', 'mint', 'box office', 'essentially', 'pay through the nose')]
-    head = '\n\n'.join(('每行：词|释义（★ = 常用义）|旧：原来的句子|毛病：审查者的代码和理由|资料。每行写成“词|抓手|一句话”，要隐藏的写“词|-”。',
-                        plan_card('写法'), '范例：\n' + '\n'.join(picked), '写完会由另一个人按下面的规则审：\n\n' + plan_card('判定') + '\n\n' + plan_card('加问')))
     written = []
     for queue in wanted:
-        words = [w for w in todo if queues[w][0] == queue]
-        taken = [int(m[1]) for p in rework_batches() if (m := re.fullmatch(rf'{REWORK_PREFIX}{queue}-(\d+)', p.stem))]
-        for part, first in enumerate(range(0, len(words), args.chunk), max(taken, default=0) + 1):
-            lines = [head, '', '=' * 20]
-            for w in words[first:first + args.chunk]:
-                text = gists[w]['text']
-                row = [w, stars(ledger[w]['text']), '旧：（原来没有）' if text == HIDE else f'旧：{text}', '毛病：' + ' '.join(verdict_of(w, text, verdicts)).strip()]
-                if w in attempts and attempts[w] != text and (refused := verdict_of(w, attempts[w], verdicts)):
-                    row.append(f'上次重写：{attempts[w]}（没过：{" ".join(refused).strip()}）')
-                lines.append('|'.join(row + [f'资料：{source_note(w, source, hook=True) or "无"}']))
-            path = REPAIR_INBOX / f'{REWORK_PREFIX}{queue}-{part:03d}.txt'
-            path.write_text('\n'.join(lines) + '\n', encoding='utf-8', newline='\n')
-            written.append(path.name)
+        rows = []
+        for w in (w for w in todo if queues[w][0] == queue):
+            text = gists[w]['text']
+            row = [w, stars(ledger[w]['text']), '旧：（原来没有）' if text == HIDE else f'旧：{text}', '毛病：' + ' '.join(verdict_of(w, text, verdicts)).strip()]
+            if w in attempts and attempts[w] != text and (refused := verdict_of(w, attempts[w], verdicts)):
+                row.append(f'上次重写：{attempts[w]}（没过：{" ".join(refused).strip()}）')
+            rows.append('|'.join(row + [f'资料：{source_note(w, source, hook=True) or "无"}']))
+        written += write_chunks(queue, rows, args.chunk)
     print(f'待重写 {total} 条，写出 {len(todo)} 条到 {REPAIR_INBOX}：{"、".join(written)}')
-    print('一次读一块、写一块，存成 definitions/gist-batches/<同名>.txt，再 gist-check <批次文件> --chunk <块文件>。')
+    print(CHUNK_HELP)
 
 
 def main(argv=None):
@@ -1518,7 +1544,7 @@ def main(argv=None):
     p.add_argument('--chunk', type=int, default=250); p.add_argument('--name', default=f'dictionary-{datetime.now():%Y-%m-%d}')
     p = sub.add_parser('audit'); p.add_argument('file')
     p = sub.add_parser('gist-pending'); p.add_argument('--scope', choices=('collection', 'ledger'), default='ledger')
-    p.add_argument('--count', type=int, default=3000); p.add_argument('--chunk', type=int, default=300); p.add_argument('--name'); p.add_argument('--data-dir')
+    p.add_argument('--count', type=int, default=3000); p.add_argument('--chunk', type=int, default=100); p.add_argument('--data-dir')
     p = sub.add_parser('gist-check'); p.add_argument('file', nargs='?'); p.add_argument('--calibrate', action='store_true')
     p.add_argument('--chunk', help='the gist-repair chunk this batch answers: report missing and extra words')
     p = sub.add_parser('gist-repair'); p.add_argument('--tier', default='B'); p.add_argument('--count', type=int, default=None)

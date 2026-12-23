@@ -20,6 +20,8 @@ Curated core definitions are tracked in **`definitions/`** — read **`definitio
 
 Words the owner edited by hand in the app are kept unless `--force` is given.
 
+**One-sentence gists** (`definitions/gist.json`, shown above the senses): the only standard is `definitions/GIST-REWORK.md` §3 (what passes) and §6 (how to write). An independent reviewer, never the writer, must pass the exact wording before `gist-apply` accepts it. New collection words: `python scripts/definitions.py gist-pending --scope collection`, then write, `gist-check`, `gist-review --batch-file`, `gist-verdict`, `gist-apply`; `gist-progress` says what is next.
+
 The ledger is bundled into the exe and shown for every word it covers, collected or not (personal edits win). Common dictionary words not yet curated: `python scripts/definitions.py words --count N` writes 250-word chunks with hints to `definitions/inbox/`; write the batch, `check`, `audit`, `apply`.
 
 ## Layout
