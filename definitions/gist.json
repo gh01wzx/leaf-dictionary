@@ -1024,8 +1024,8 @@
   "batch": "repair-B-060"
  },
  "abase": {
-  "text": "书面：让自己低三下四、自贬身份（卑躬屈膝 abase oneself）。",
-  "batch": "repair-C-047"
+  "text": "膝盖弯下去，头碰到地：base 是底；多接 oneself，自己把自己放低；humiliate 是别人让你丢脸；debase 说东西变差、变贱。",
+  "batch": "rework2-Q5-011"
  },
  "abasement": {
   "text": "a- + base 低下：把自己或别人降到低贱的地位，self-abasement 是自轻自贱。",
@@ -5556,8 +5556,8 @@
   "batch": "repair-E-031"
  },
  "ampere": {
-  "text": "电流的单位安培，以法国物理学家安培命名，常简写 amp。",
-  "batch": "repair-C-046"
+  "text": "像水管：volt 说水压多大，这个说一秒流过多少；家里插座写着 10A，就是它；据说来自法国科学家 Ampère；平常只说 amp。",
+  "batch": "rework2-Q5-011"
  },
  "ampersand": {
   "text": "源自学童背字母表时念的 and per se and：& 符号，其形是拉丁语 et 的连写。",
@@ -6120,8 +6120,8 @@
   "batch": "repair-C-001"
  },
  "anhydrous": {
-  "text": "化学用语：不含水分的（无水乙醇、无水硫酸铜）。",
-  "batch": "repair-C-046"
+  "text": "an- 是没有，hydr 是水，像消防栓 hydrant 里那个：蓝色硫酸铜烤干，变成白粉；化学瓶子上才见；平常说 dry。",
+  "batch": "rework2-Q5-011"
  },
  "anima": {
   "text": "拉丁语“灵魂、气息”：生命的本源，animal、animate 都由此来；荣格心理学里男人潜意识中的女性形象，与 animus 相对。",
@@ -6456,8 +6456,8 @@
   "batch": "repair-E-003"
  },
  "antecedence": {
-  "text": "书面：在时间先后或顺序排列上处于前面。",
-  "batch": "repair-C-048"
+  "text": "鸡和蛋，到底谁在前头：ante 是前，ced 是走；论证先后因果时用；precedence 说谁更要紧、先办谁；平常说 comes before。",
+  "batch": "rework2-Q5-011"
  },
  "antecedent": {
   "text": "ante 前 + ced 走：走在前面的前身、先例、前因（the antecedents of modern jazz 现代爵士的前身）；语法里代词指代的先行词；复数祖先家世。",
@@ -11224,8 +11224,8 @@
   "batch": "repair-C-038"
  },
  "avocational": {
-  "text": "与正职之外的业余爱好有关的（业余爱好）。",
-  "batch": "repair-C-046"
+  "text": "vocational 是靠它吃饭的手艺，前头加个 a-，就成了下班后玩的：周末养蜂、修钟；很书面；平常说 a hobby；别跟 vacation 混。",
+  "batch": "rework2-Q5-011"
  },
  "avoid": {
   "text": "核心是“绕开走”，事先就躲着：路上看见他，绕开，是避开；早点小心，坏事没发生，是避免，后面接 doing；escape 是已经落进去了再逃出来，prevent 是动手拦住。",
@@ -15468,8 +15468,8 @@
   "batch": "repair-E-010"
  },
  "bedizen": {
-  "text": "古旧用语：把人打扮得花里胡哨、俗不可耐。",
-  "batch": "repair-C-048"
+  "text": "大红大绿，金链子挂了五条：说人、说屋子，多用 bedizened；笑话人没品味；adorn 是打扮得好看，这个是过了头；老词。",
+  "batch": "rework2-Q5-011"
  },
  "bedlam": {
   "text": "吵吵嚷嚷、乱成一锅粥的场面（演唱会散场时一片混乱），源自伦敦一家疯人院的名字。",
@@ -22492,8 +22492,8 @@
   "batch": "rework2-Q4-009"
  },
  "broken-down": {
-  "text": "坏掉不能用了，或破败不堪的（抛锚的旧车、破旧的房子）。",
-  "batch": "repair-C-048"
+  "text": "路边冒烟，盖子掀着的那辆车：说机器不走了，也说房子、人老得散架；放名词前；broken 杯子碎了也行，这个得原来会动或像样。",
+  "batch": "rework2-Q5-011"
  },
  "brokenhearted": {
   "text": "broken + hearted：心碎了的，多因失恋或丧亲。",
@@ -26032,8 +26032,8 @@
   "batch": "repair-P1-029"
  },
  "captaincy": {
-  "text": "担任队长、船长的职位或任期（他执掌队长袖标期间）。",
-  "batch": "repair-C-046"
+  "text": "胳膊上那圈袖标，换人戴了：说这个位子，或坐在上头的那几年；多见足球、板球新闻；带队的本事，是 leadership。",
+  "batch": "rework2-Q5-011"
  },
  "caption": {
   "text": "照片、漫画下面的说明文字；电视、视频的字幕（closed captions 隐藏式字幕）；动词给图配文字。",
@@ -26572,8 +26572,8 @@
   "batch": "rework2-Q4-033"
  },
  "carriageway": {
-  "text": "英式：公路上供车辆行驶的车道（双向分隔车道 dual carriageway）。",
-  "batch": "repair-C-048"
+  "text": "中间一道草，两边车不碰头：多说 dual carriageway；当中又分几条 lane；人走的是 pavement；美国说 divided highway。",
+  "batch": "rework2-Q5-011"
  },
  "carried away": {
   "text": "被情绪卷走：兴奋得忘乎所以、做过了头，Don't get carried away。",
@@ -30640,8 +30640,8 @@
   "batch": "repair-C-046"
  },
  "circumlocutory": {
-  "text": "说话拐弯抹角、啰里啰唆不直说的（迂回的官方回答）。",
-  "batch": "repair-C-048"
+  "text": "circum 是绕一圈，locut 是说，围着正题转就是不进去：问他有没有拿钱，他从小时候讲起；wordy 只是字多，不一定在躲。",
+  "batch": "rework2-Q5-011"
  },
  "circumnavigate": {
   "text": "circum（环绕）+navigate（航行）：绕着地球、岛屿开船走一整圈，麦哲伦船队最早完成环球航行；比喻巧妙绕开难题、规定。",
@@ -31276,8 +31276,8 @@
   "batch": "rework2-Q2-002"
  },
  "clear-cut": {
-  "text": "界限分明、毫不含糊的（是非分明的答案，棱角清晰的五官）。",
-  "batch": "repair-C-048"
+  "text": "刀一切，两边齐齐整整：对就是对，没有灰的；说答案、赢、区别；clear 只是看得懂；林子砍得一棵不剩，也叫它。",
+  "batch": "rework2-Q5-011"
  },
  "clear-eyed": {
   "text": "clear + eyed：眼睛不被情绪蒙蔽、看问题清醒现实的。",
@@ -32840,8 +32840,8 @@
   "batch": "repair-E-003"
  },
  "colliery": {
-  "text": "英式：包括矿井和地面建筑在内的煤矿（威尔士的老煤矿）。",
-  "batch": "repair-C-048"
+  "text": "升降机上来，满脸黑，只有牙是白的：coal 变来的；连井带地面的楼都算；英国北边、威尔士多，如今大多关了；mine 挖什么都行。",
+  "batch": "rework2-Q5-011"
  },
  "collision": {
   "text": "collide 的名词，核心是“迎头撞上”：车、船撞上，是碰撞，两边至少一边在动；两个人的主意、两国的好处撞上，是冲突；crash 重在撞坏了、响得大，它重在两样东西碰到一处。",
@@ -34428,8 +34428,8 @@
   "batch": "rework2-Q3-005"
  },
  "complaisance": {
-  "text": "书面：殷勤顺从、乐意讨好别人的态度。",
-  "batch": "repair-C-048"
+  "text": "你说往东，他笑着就往东：怕扫人兴，什么都依；书面；complacence 念着差不多，却是对自己太满意，别写错。",
+  "batch": "rework2-Q5-011"
  },
  "complaisant": {
   "text": "书面：一味顺从、讨好别人的（对丈夫过于顺从的妻子）；别和 complacent 混。",
@@ -34860,8 +34860,8 @@
   "batch": "2026-12-19-collection"
  },
  "conciseness": {
-  "text": "用最少的字把意思说得明明白白、毫无废话。",
-  "batch": "repair-C-048"
+  "text": "电报按字收钱，一个字也不多：cis 是剪，多的剪掉；夸写作；brevity 只是短，可能没说全，这个短而且全。",
+  "batch": "rework2-Q5-011"
  },
  "conclave": {
   "text": "con + clave 钥匙：锁上门开的秘密会议、闭门会议；红衣主教们关在西斯廷礼拜堂里选教皇（烟囱冒白烟表示选出新教皇）。",
@@ -34992,8 +34992,8 @@
   "batch": "repair-E-005"
  },
  "condign": {
-  "text": "书面：惩罚与罪行相当、罪有应得的（应得的惩罚）。",
-  "batch": "repair-C-048"
+  "text": "偷鸡的，罚他给人喂一年鸡：dign 是配得上；几乎只接 punishment；轻重正好；harsh 是太重；平常说 well-deserved。",
+  "batch": "rework2-Q5-011"
  },
  "condiment": {
   "text": "吃饭时自己加的调味品（番茄酱、芥末、酱油）；比 seasoning 更多指桌上现加的。",
@@ -35624,8 +35624,8 @@
   "batch": "2026-12-20-round-06"
  },
  "connubial": {
-  "text": "书面：与婚姻、夫妻生活有关的（夫妻之乐）。",
-  "batch": "repair-C-047"
+  "text": "老两口，一条毯子盖两双脚：nub 是嫁娶；文绉绉，多说 connubial bliss，常带笑；平常说 married、marital。",
+  "batch": "rework2-Q5-011"
  },
  "conquer": {
   "text": "“征服”（武力占领）；克服战胜恐惧困难。defeat 偏打败对手。",
@@ -35860,8 +35860,8 @@
   "batch": "repair-C-001"
  },
  "conspectus": {
-  "text": "书面：对一个题目的概要、综述（研究领域概览）。",
-  "batch": "repair-C-048"
+  "text": "站在山顶，一眼看全整座城：spect 是看，con- 是一起；说一门学问的全貌；summary 是把一篇缩短，这个是把一大片摆给你看。",
+  "batch": "rework2-Q5-011"
  },
  "conspicuous": {
   "text": "con + spic 看：一眼就能看到、显眼的（a conspicuous sign 醒目的标志）；conspicuous consumption 是为了炫富的炫耀性消费。",
@@ -36460,8 +36460,8 @@
   "batch": "repair-B-106"
  },
  "contumely": {
-  "text": "书面：骄横地当众羞辱人、出言不逊（忍受权贵的冷眼和羞辱）。",
-  "batch": "repair-C-048"
+  "text": "当着满屋人，把酒泼在他脸上：看样子像副词，其实是名词；哈姆雷特那段独白里有；insult 一句就行，这个带着骄横；很老。",
+  "batch": "rework2-Q5-011"
  },
  "contusion": {
   "text": "拉丁语 contundere 击打：撞击造成的挫伤、淤青，医学说法。",
@@ -37504,8 +37504,8 @@
   "batch": "cleanup-2026-12-20"
  },
  "cost-effective": {
-  "text": "花的钱少、效果好的、划算的（性价比高的方案）。",
-  "batch": "repair-C-048"
+  "text": "贵五十块，却能用十年：花出去的都值；不等于便宜，cheap 可能用两天就坏；公司、政府报告爱用；economical 多说省。",
+  "batch": "rework2-Q5-011"
  },
  "costly": {
   "text": "cost 的形容词：花钱多的、昂贵的；代价大、损失惨重的（a costly mistake 代价沉重的错误），后一用法更常见。",
@@ -38192,8 +38192,8 @@
   "batch": "rework2-Q3-021"
  },
  "cozen": {
-  "text": "文学用语：用花言巧语哄骗、诱骗（骗走钱财）。",
-  "batch": "repair-C-048"
+  "text": "一口一个好兄弟，钱就没了：甜话骗；念起来跟 cousin 一样，有人说就是从假认亲戚来的；老戏里用；平常说 trick、con。",
+  "batch": "rework2-Q5-011"
  },
  "cozy": {
   "text": "小而温暖舒适、让人放松的（a cozy little café 温馨的小咖啡馆），英式拼 cosy；关系亲密融洽；贬义是关系太近、互相利用的；茶壶保温罩。",
@@ -40408,8 +40408,8 @@
   "batch": "rework2-Q4-023"
  },
  "cut-price": {
-  "text": "英式：降价销售、打折的（打折机票、廉价商品）。",
-  "batch": "repair-C-048"
+  "text": "红笔划掉原价，写个小的：英国人说票、超市、货；常带点“质量也打折”；美国说 cut-rate；half-price 是整整一半。",
+  "batch": "rework2-Q5-011"
  },
  "cut-rate": {
   "text": "-",
@@ -42020,8 +42020,8 @@
   "batch": "rework2-Q3-007"
  },
  "declivity": {
-  "text": "书面：地面一路往下倾斜的坡面、下坡路。",
-  "batch": "repair-C-046"
+  "text": "cliv 是坡，de- 是往下，站在顶上看是它；从底下往上看，同一道坡叫 acclivity；很书面，平常说 slope；慢慢变差是 decline。",
+  "batch": "rework2-Q5-011"
  },
  "deco": {
   "text": "法语 décoratif：二三十年代流行的装饰艺术风格 art deco，几何线条、对称、金属光泽，纽约克莱斯勒大厦是代表。",
@@ -42248,8 +42248,8 @@
   "batch": "repair-E-032"
  },
  "deep-seated": {
-  "text": "扎根很深、难以改变的（根深蒂固的偏见、深层的恐惧）。",
-  "batch": "repair-C-048"
+  "text": "像个人坐在最里头，请不出来：说怕、恨、偏见，多年了；常被错写成 deep-seeded，跟种子没关系；deep-rooted 差不多。",
+  "batch": "rework2-Q5-011"
  },
  "deepen": {
   "text": "deep 的动词：把坑、河挖深；比喻加深理解、感情（deepen understanding）；危机加剧、颜色变深、声音变低沉。",
@@ -42896,8 +42896,8 @@
   "batch": "rework2-Q3-025"
  },
  "demagnetize": {
-  "text": "去掉物体原有的磁性（给磁带、螺丝刀消磁）。",
-  "batch": "repair-C-048"
+  "text": "银行卡贴着磁铁，再刷没反应：de- 是去掉；烧热、猛敲也能让磁铁没劲；倒过来是 magnetize；电池没电，用 drain。",
+  "batch": "rework2-Q5-011"
  },
  "demagogic": {
   "text": "像煽动家那样利用民众情绪、偏见来争取支持的；重点是“煽动情绪”而非讲道理，带强烈贬义。",
@@ -43228,8 +43228,8 @@
   "batch": "repair-C-038"
  },
  "denunciate": {
-  "text": "当众点名指责、公开抨击，一般写 denounce。",
-  "batch": "repair-C-048"
+  "text": "站上台，指着名字骂：查得到，可几乎没人写，写 denounce 就好；名词倒是 denunciation；enunciate 是咬字清楚，别混。",
+  "batch": "rework2-Q5-011"
  },
  "denunciation": {
   "text": "核心是“把罪状说出来”：对着公众说是公开谴责，话说得很重，比 criticism 严厉得多；对着当局说，让人来抓他，就是告发。",
@@ -43744,8 +43744,8 @@
   "batch": "repair-E-018"
  },
  "desideratum": {
-  "text": "书面：迫切需要、非常渴望拥有的东西（复数 desiderata）。",
-  "batch": "repair-C-047"
+  "text": "单子上空着，还缺的那一样：desire 的亲戚，大家都想要，还没有；学者爱用；已经有的不算；平常说 a must、what we need。",
+  "batch": "rework2-Q5-011"
  },
  "design": {
   "text": "核心是“事先画出来的方案”：设计、构思、图案；背后的意图（by design 故意地）。",
@@ -43856,8 +43856,8 @@
   "batch": "rework2-Q5-008"
  },
  "despoiler": {
-  "text": "抢夺别人财物、肆意破坏自然环境的人。",
-  "batch": "repair-C-047"
+  "text": "推土机开过，鸟都飞走了：说抢光、毁光的那个人；多骂毁山毁林的；spoiler 是提前告诉你结局，同一个 spoil，别混。",
+  "batch": "rework2-Q5-011"
  },
  "despond": {
   "text": "-",
@@ -43944,8 +43944,8 @@
   "batch": "repair-D-037"
  },
  "desuetude": {
-  "text": "书面：长期不用而被废弃（这条法律早已名存实亡 fall into desuetude）。",
-  "batch": "repair-C-048"
+  "text": "法律书里还写着，没人照办：没人废它，只是慢慢不用了；几乎只说 fall into desuetude；abolition 是正式取消。",
+  "batch": "rework2-Q5-011"
  },
  "desultory": {
   "text": "书面：东一下西一下、没有目的和条理的（漫不经心的闲聊）；比 random 更带散漫意味。",
@@ -45192,8 +45192,8 @@
   "batch": "repair-E-031"
  },
  "dipsomania": {
-  "text": "一阵阵控制不住、疯狂想喝酒的嗜酒症。",
-  "batch": "repair-C-048"
+  "text": "dipso 是渴，mania 是疯，隔一阵就非喝到倒不可：老医书的说法；今天说 alcoholism；偷东西停不住的，是 kleptomania。",
+  "batch": "rework2-Q5-011"
  },
  "dipstick": {
   "text": "插进发动机油箱再抽出来、看油痕到哪一格的量油尺；美国俚语里骂人“笨蛋”，语气不重。",
@@ -46816,8 +46816,8 @@
   "batch": "repair-E-029"
  },
  "disunite": {
-  "text": "让原本团结的人或国家闹分裂、离心离德（内斗使党分裂）。",
-  "batch": "repair-C-049"
+  "text": "一根绳上的人，各拉各的：unite 是合成一个，dis- 又拆开；说党、家、国；divide 分蛋糕也行，这个只说人心散了。",
+  "batch": "rework2-Q5-011"
  },
  "disunity": {
   "text": "-",
@@ -48720,8 +48720,8 @@
   "batch": "2026-12-19-collection"
  },
  "draper": {
-  "text": "英式旧称：经营布料、窗帘等纺织品的布商。",
-  "batch": "repair-C-046"
+  "text": "一卷卷布，拿木尺量着剪：drape 是布垂下来；英国老街上的铺子，今天难找了；给你做成衣服的，是 tailor、dressmaker。",
+  "batch": "rework2-Q5-011"
  },
  "drapery": {
   "text": "drape 的名词：从高处垂下、带着褶皱的布幔、帷幔（舞台幕布、雕塑上衣服的褶皱）；美式里厚重的落地窗帘。",
@@ -51124,8 +51124,8 @@
   "batch": "repair-D-024"
  },
  "educable": {
-  "text": "通过教导能够学会知识技能、可以培养的。",
-  "batch": "repair-C-049"
+  "text": "摔过一回，下回他就绕着走：说能学进去，不说已经学了；educated 才是读过书的；从前拿来给孩子分等，今天少用。",
+  "batch": "rework2-Q5-011"
  },
  "educate": {
   "text": "e- 出 + duc 引：把人引导出来：通过教学培养人；让人了解某问题（educate the public about health 健康宣教）；比 teach 更强调长期塑造。",
@@ -51276,8 +51276,8 @@
   "batch": "2026-12-19-collection"
  },
  "effulgent": {
-  "text": "文学用语：光芒四射、灿烂夺目的（灿烂的朝阳）。",
-  "batch": "repair-C-049"
+  "text": "门一开，光涌出来，睁不开眼：ful 是闪亮，ef- 是往外；说太阳、神、笑脸；诗里才有；平常说 radiant、bright。",
+  "batch": "rework2-Q5-011"
  },
  "effuse": {
   "text": "ef（向外）+fuse（倒）：液体、光、香气往外流淌、散发；说话热情洋溢、滔滔不绝，effusive praise 是溢美之词。",
@@ -52504,12 +52504,12 @@
   "batch": "repair-P2-013"
  },
  "empty-handed": {
-  "text": "两手空空、什么收获也没有的（空手而归 come back empty-handed）。",
-  "batch": "repair-C-049"
+  "text": "排了一夜队，轮到他卖完了：多接 come、go、leave；去做客没带礼，也这么说；手里真没东西，也行。",
+  "batch": "rework2-Q5-011"
  },
  "empyreal": {
-  "text": "文学用语：天空的、天界最高处的（九霄云外）。",
-  "batch": "repair-C-049"
+  "text": "pyre 是火堆，古人想最高那层天全是火和光，神住那儿：弥尔顿的诗里用；imperial 是帝国的，念着像，别混；平常说 heavenly。",
+  "batch": "rework2-Q5-011"
  },
  "empyrean": {
   "text": "empyr 火：古人以为天穹最高处由纯净火焰构成的最高天，神住的地方；文学里浩瀚的苍穹、九霄云外；形容词天空的。",
@@ -53004,8 +53004,8 @@
   "batch": "repair-P1-007"
  },
  "endue": {
-  "text": "书面：赋予某种品质或才能（天生具有 be endued with）。",
-  "batch": "repair-C-049"
+  "text": "像给他披上一件衣服，带着本事：多用被动，接 with，后头是智慧、力量；圣经味；endow 更常用，还能说捐钱办学。",
+  "batch": "rework2-Q5-011"
  },
  "endurance": {
   "text": "endure 的名词：长时间坚持下去的耐力（endurance sports 马拉松这类耐力运动）；咬牙忍受痛苦的忍耐力。",
@@ -54656,8 +54656,8 @@
   "batch": "rework2-Q4-033"
  },
  "eulogistic": {
-  "text": "充满溢美之词、歌功颂德的（颂扬的悼词）。",
-  "batch": "repair-C-049"
+  "text": "eu 是好，log 是话，一篇全是好话：多在葬礼、颁奖上；critical 会说坏的，它一句不提；悼词本身是 eulogy。",
+  "batch": "rework2-Q5-011"
  },
  "eulogize": {
   "text": "大力颂扬，尤指在葬礼上称颂逝者（致悼词）。",
@@ -54684,8 +54684,8 @@
   "batch": "rework2-Q4-039"
  },
  "euphonious": {
-  "text": "书面：发音悦耳、和谐动听的（好听的名字）。",
-  "batch": "repair-C-047"
+  "text": "eu 是好，phon 是声音，像 phone，念着舌头舒服：说名字、词、句子；melodious 要有调子；反面 cacophonous，刺耳。",
+  "batch": "rework2-Q5-011"
  },
  "euphony": {
   "text": "书面：声音、词语组合起来悦耳和谐（诗句的音韵之美）；与 cacophony 相对。",
@@ -54888,8 +54888,8 @@
   "batch": "repair-E-032"
  },
  "even-tempered": {
-  "text": "性情平和、不轻易发火的（脾气稳定的老师）。",
-  "batch": "repair-C-049"
+  "text": "汤洒了一身，他说没事：even 是平，脾气像水面不起浪；夸人；calm 可以只是这会儿；一点就着的是 quick-tempered。",
+  "batch": "rework2-Q5-011"
  },
  "evenhanded": {
   "text": "对各方一视同仁、不偏不倚的（公平的裁判）；比 fair 更强调对待双方一致。",
@@ -55504,8 +55504,8 @@
   "batch": "rework-D-004"
  },
  "excogitate": {
-  "text": "书面：苦思冥想后想出（计划、办法）。",
-  "batch": "repair-C-049"
+  "text": "关门三天，出来说，有了：cogit 是想，ex- 是出来；故意用大词时才写；平常说 think up、work out；随口蹦出来的不算。",
+  "batch": "rework2-Q5-011"
  },
  "excommunicate": {
   "text": "ex- + communicate 共享圣餐：把教徒逐出教会、不准领圣餐。",
@@ -55896,8 +55896,8 @@
   "batch": "repair-D-022"
  },
  "expatiate": {
-  "text": "书面：滔滔不绝地详细阐述（大谈特谈他的理论 expatiate on）。",
-  "batch": "repair-C-048"
+  "text": "问一句好吗，他讲了一小时：本义是到处走，话也到处走；接 on、upon；书面，带点烦；expiate 是赎罪，差两个字母。",
+  "batch": "rework2-Q5-011"
  },
  "expatriate": {
   "text": "ex + patria 祖国：长期旅居国外的人，口语 expat（expats in Shanghai 在上海工作的老外）；形容词旅居国外的；动词把人驱逐出国。",
@@ -56200,8 +56200,8 @@
   "batch": "rework2-Q5-008"
  },
  "expostulate": {
-  "text": "书面：据理力争地劝诫、表示反对（向他力陈利害）。",
-  "batch": "repair-C-047"
+  "text": "摊着手说，你听我讲，这样不行：急，可还是为你好；接 with 人；argue 是两边争，这个多是一边劝；小说里用。",
+  "batch": "rework2-Q5-011"
  },
  "exposure": {
   "text": "expose 的名词，核心是“外头的东西直接碰上你”，没有遮挡：碰上太阳、毒气，是接触；碰上冷风，是受冻；丑事见了光，是揭露；胶片见光是曝光；人见报是宣传；钱没遮拦，是风险敞口。",
@@ -56324,8 +56324,8 @@
   "batch": "repair-B-007"
  },
  "extenuate": {
-  "text": "书面：减轻罪责、为过错开脱（有可从轻处理的情节 extenuating circumstances）。",
-  "batch": "repair-C-047"
+  "text": "偷了面包，可孩子三天没吃：tenu 是薄，把罪说薄一点；几乎只见 extenuating circumstances；没说他没错；完全说没事是 excuse。",
+  "batch": "rework2-Q5-011"
  },
  "extenuating circumstances": {
   "text": "-",
@@ -56632,8 +56632,8 @@
   "batch": "repair-P1-030"
  },
  "eye-catching": {
-  "text": "一眼就能吸引人注意的（醒目的广告牌、抢眼的穿搭）。",
-  "batch": "repair-C-049"
+  "text": "满架灰盒子，就它是亮黄的：抓住的是眼睛，好不好另说；说广告、衣服、标题；beautiful 是真美，这个是先看见。",
+  "batch": "rework2-Q5-011"
  },
  "eye-opener": {
   "text": "eye + opener：让人眼界大开、恍然大悟的经历。",
@@ -56944,8 +56944,8 @@
   "batch": "repair-C-047"
  },
  "factitious": {
-  "text": "书面：人为制造、虚假不自然的（人为制造的紧张气氛）。",
-  "batch": "repair-C-047"
+  "text": "掌声响得很，是有人举牌子叫拍：fact 在这儿是做，做出来的热闹；fictitious 是编出来的人和事，差几个字母；artificial 花也行。",
+  "batch": "rework2-Q5-011"
  },
  "factoid": {
   "text": "fact+oid（类似的）：作家梅勒造的词，原指被媒体反复传播、大家信以为真的伪事实；现在常被用来指一条有趣的小知识，两层意思几乎相反。",
@@ -56980,8 +56980,8 @@
   "batch": "repair-B-009"
  },
  "factotum": {
-  "text": "书面：什么杂事都管的打杂总管、万能助手。",
-  "batch": "repair-C-046"
+  "text": "修灯、接电话、喂猫，全是他：拉丁语 fac 是做，totum 是全部；老派、好玩；butler 只管家里体面事；如今说 handyman、odd-job man。",
+  "batch": "rework2-Q5-011"
  },
  "factsheet": {
   "text": "-",
@@ -57072,8 +57072,8 @@
   "batch": "2026-12-20-round-03"
  },
  "fainthearted": {
-  "text": "胆子小、遇事退缩的（不适合胆小的人 not for the fainthearted）。",
-  "batch": "repair-C-049"
+  "text": "过山车门口，腿一软又退回来：faint 是没力气；最常说 not for the fainthearted，提醒你这事吓人；careful 是小心，不是怕。",
+  "batch": "rework2-Q5-011"
  },
  "faintly": {
   "text": "faint 的副词：轻得几乎察觉不到地（若隐若现，嘴角淡淡一笑）；略微、有那么点（faintly ridiculous 多少有点可笑）。",
@@ -57840,8 +57840,8 @@
   "batch": "repair-E-033"
  },
  "far-reaching": {
-  "text": "影响波及很广、很深远的（影响深远的改革）。",
-  "batch": "repair-C-049"
+  "text": "石头扔进湖，波纹到了对岸：reach 是够得着；说改革、决定、发明；important 眼下要紧就行，这个以后、别处都受影响。",
+  "batch": "rework2-Q5-011"
  },
  "faraway": {
   "text": "far + away：隔着千山万水、要坐很久飞机才到的（faraway lands 天涯海角的国度）；眼神飘走、人在心不在的（a faraway look 望着窗外发呆）。",
@@ -58176,8 +58176,8 @@
   "batch": "repair-D-038"
  },
  "faultfinder": {
-  "text": "整天专门挑别人毛病、鸡蛋里挑骨头的人。",
-  "batch": "repair-C-049"
+  "text": "满桌好菜，他说盐多了半粒：fault 是毛病，专找；带嫌弃；critic 是正经评好坏的人；动作叫 find fault with。",
+  "batch": "rework2-Q5-011"
  },
  "faultfinding": {
   "text": "同 fault-finding：爱挑剔、找茬；技术上排查故障也叫 fault finding。",
@@ -59492,8 +59492,8 @@
   "batch": "rework2-Q3-021"
  },
  "finable": {
-  "text": "违反规定可以被处以罚款的（可罚款的违规行为）。",
-  "batch": "repair-C-049"
+  "text": "随地吐口痰，罚单就来了：fine 在这儿是罚钱，不是好；只掏钱，不坐牢；够坐牢的是 imprisonable；法规里用。",
+  "batch": "rework2-Q5-011"
  },
  "final": {
   "text": "最后的、最终的；比赛最后一场是决赛；不能再改的就是决定性的（The decision is final）；比 last 更强调“定局”。",
@@ -62072,8 +62072,8 @@
   "batch": "repair-C-042"
  },
  "foppish": {
-  "text": "男人过分讲究打扮、爱臭美的（花花公子派头）。",
-  "batch": "repair-C-046"
+  "text": "手帕、香水、镜子照三遍才出门：说男的，带笑话；fop 就是这种人，老小说里多；dapper 也讲究，却是夸他精神。",
+  "batch": "rework2-Q5-011"
  },
  "for": {
   "text": "核心是“为了、对应着”：为某人某目的，换取、对应某段时间（for two hours），因为；leave for 是朝某地出发。",
@@ -64660,12 +64660,12 @@
   "batch": "repair-E-033"
  },
  "full-blown": {
-  "text": "发展到完全成熟、全面爆发的（演变成一场全面危机，确诊艾滋病）。",
-  "batch": "repair-C-049"
+  "text": "花开足了，一瓣不剩地张着：blow 从前是开花；多说坏事闹到最大：危机、战争、大病；刚冒头的是 incipient。",
+  "batch": "rework2-Q5-011"
  },
  "full-bodied": {
-  "text": "酒、咖啡口感醇厚浓郁的（醇厚的红酒）。",
-  "batch": "repair-C-049"
+  "text": "一口红酒，像嘴里含了块绒布：有分量，不像水；说酒、咖啡、汤；light 是清爽的那头；说人胖瘦，不用它。",
+  "batch": "rework2-Q5-011"
  },
  "full-court press": {
   "text": "篮球里全场紧逼防守；比喻全力以赴、多方施压，美国政治常用。",
@@ -64680,8 +64680,8 @@
   "batch": "repair-E-033"
  },
  "full-scale": {
-  "text": "全面的、大规模的，或与原物一样大小的（全面战争、等比例模型）。",
-  "batch": "repair-C-049"
+  "text": "飞机模型，跟真的一样大：scale 是比例，一点不缩；所以也说打仗、调查全力开动，不是小打小闹；缩小做的是 scaled-down。",
+  "batch": "rework2-Q5-011"
  },
  "full-throated": {
   "text": "full + throated：扯开嗓子的，比喻毫无保留的全力支持。",
@@ -64908,8 +64908,8 @@
   "batch": "2026-12-19-collection"
  },
  "furore": {
-  "text": "英式拼法：一件事引发的公众愤怒或轩然大波（丑闻引发舆论哗然）。",
-  "batch": "repair-C-048"
+  "text": "一句话登出去，全国都在骂：fur 是发狂；说丑闻、电影、球场判罚，接 over；过几天多半就散；美国写 furor；uproar 可以只是一屋子吵。",
+  "batch": "rework2-Q5-011"
  },
  "furrow": {
   "text": "拖拉机、犁在田里翻出的一道道沟；比喻额头上一道道的皱纹（furrows on his brow）；动词皱起眉头（furrow one's brow 眉头紧锁地思考）。",
@@ -65528,8 +65528,8 @@
   "batch": "repair-B-104"
  },
  "garrulity": {
-  "text": "书面：一开口就停不下来、东拉西扯的唠叨毛病。",
-  "batch": "repair-C-049"
+  "text": "剪个头，他从儿子讲到孙子：多说老人、理发的、开车的；形容词 garrulous；fluency 是讲得顺，这个是停不住；书面。",
+  "batch": "rework2-Q5-011"
  },
  "garrulous": {
   "text": "喋喋不休，尤其爱说些琐碎无关的话；比 talkative 更带贬义，让人厌烦。",
@@ -66364,8 +66364,8 @@
   "batch": "repair-E-033"
  },
  "germicide": {
-  "text": "能杀死细菌、病菌的杀菌剂（消毒液里的成分）。",
-  "batch": "repair-C-049"
+  "text": "germ 是病菌，icide 是杀，像 pesticide 杀虫：医院地板、游泳池都用；antibiotic 是吃进身体的药；抹伤口的多说 antiseptic。",
+  "batch": "rework2-Q5-011"
  },
  "germinate": {
   "text": "germ 胚芽：种子吸水后冒出嫩芽（beans germinate in a few days 豆子几天就发芽，发豆芽）；比喻想法慢慢在心里萌生成形。",
@@ -66380,8 +66380,8 @@
   "batch": "cleanup2-2026-12-22"
  },
  "gerontocracy": {
-  "text": "由一群年迈老人掌权的统治（老人政治）。",
-  "batch": "repair-C-047"
+  "text": "geront 是老人，cracy 是掌权，开会一屋子白头发：多是笑话、批评；民主 democracy 也是这个尾巴；只嫌人老，是 ageism。",
+  "batch": "rework2-Q5-011"
  },
  "gerontologist": {
   "text": "geron 老人 + -logist：研究衰老过程和老年问题的学者。",
@@ -70656,8 +70656,8 @@
   "batch": "repair-D-038"
  },
  "good-natured": {
-  "text": "天性和善、不爱计较的（好脾气的大狗）。",
-  "batch": "repair-C-049"
+  "text": "踩了他脚，他先笑：nature 是天生的性子；说人、狗，也说不伤和气的玩笑；kind 是肯帮忙，这个是不易恼。",
+  "batch": "rework2-Q5-011"
  },
  "goodby": {
   "text": "goodbye 的另一种拼法，源自 God be with you（愿上帝与你同在）：分手时挥挥手说的那句话；名词离别时刻（站台上火车开动、拥抱落泪的送别）。",
@@ -72792,8 +72792,8 @@
   "batch": "repair-B-062"
  },
  "gynaecocracy": {
-  "text": "英式拼法：由女性掌握统治权的政体，较罕见。",
-  "batch": "repair-C-049"
+  "text": "gynaeco 是女人，像妇科 gynaecology，cracy 是掌权：多在讲古代、讲传说的书里；matriarchy 常用得多，家里女人当家也行。",
+  "batch": "rework2-Q5-011"
  },
  "gynaecology": {
   "text": "英式拼法：专看女性生殖系统疾病的妇科。",
@@ -73200,8 +73200,8 @@
   "batch": "repair-E-033"
  },
  "half-hearted": {
-  "text": "没有全力投入、敷衍了事的（三心二意的尝试）。",
-  "batch": "repair-C-049"
+  "text": "手在拍，眼睛看着表：心只来了一半；说努力、道歉、掌声；lazy 是不想动，这个动了，没使劲；反面 wholehearted。",
+  "batch": "rework2-Q5-011"
  },
  "half-truth": {
   "text": "half + truth：只说一半真话、故意让人误解的话。",
@@ -74108,8 +74108,8 @@
   "batch": "repair-E-033"
  },
  "hard-hitting": {
-  "text": "批评、报道一针见血、毫不留情的（犀利的社论）。",
-  "batch": "repair-C-049"
+  "text": "一拳打在桌上，名字全点了：说报道、片子、广告，难听的真话照登；rude 是没礼貌，这个是有料；打拳的也能这么说。",
+  "batch": "rework2-Q5-011"
  },
  "hard-luck story": {
   "text": "为博取同情、借钱而讲的倒霉经历，常被怀疑是编的。",
@@ -76236,12 +76236,12 @@
   "batch": "repair-P2-013"
  },
  "heavy-duty": {
-  "text": "特别结实耐用、能承受重负的（重型卡车、加厚垃圾袋）。",
-  "batch": "repair-C-049"
+  "text": "砖头装满一袋，底也不破：duty 在这儿是干的活，不是责任；说靴子、胶带、机器；口语也说事情很重、很硬；strong 谁都行。",
+  "batch": "rework2-Q5-011"
  },
  "heavy-handed": {
-  "text": "手段强硬粗暴、不讲分寸的（警方高压执法），也指笨手笨脚。",
-  "batch": "repair-C-049"
+  "text": "撒盐，手一重倒了半罐：分寸没了；说警察、管孩子，也说笑话讲得太露；firm 是坚定，不讨厌；反面 light touch。",
+  "batch": "rework2-Q5-011"
  },
  "heavyweight": {
   "text": "heavy + weight：拳击、摔跤的重量级；比喻某领域举足轻重的大人物、大公司（a political heavyweight 政坛重量级人物）。",
@@ -76572,8 +76572,8 @@
   "batch": "repair-C-014"
  },
  "helpline": {
-  "text": "遇到困难时可以打电话求助的热线（心理援助热线）。",
-  "batch": "repair-C-046"
+  "text": "半夜拨过去，有人肯听你说：line 是电话线；心里难受、家里挨打、电脑坏了，都有专门的；救命的急事打 999、911，不打它。",
+  "batch": "rework2-Q5-011"
  },
  "helter": {
   "text": "-",
@@ -76584,8 +76584,8 @@
   "batch": "2026-12-19-collection"
  },
  "helve": {
-  "text": "斧头、锤子、锄头上供手握持的那根木柄。",
-  "batch": "repair-C-049"
+  "text": "斧头掉了，手里还握着那根木头：只说斧、镐、锤这类；老词，乡下、诗里用；平常说 handle，杯子、门的把手也行；shaft 更长。",
+  "batch": "rework2-Q5-011"
  },
  "hem": {
   "text": "两个来源：一个是“折起来缝住的边”，裙子的是下摆，这么缝是缝边，四面都给这道边围住，是包围、困住；另一个是“清嗓子的声音”，哼哼哈哈不肯说，是支支吾吾。",
@@ -76684,8 +76684,8 @@
   "batch": "repair-D-019"
  },
  "henpecked": {
-  "text": "被老婆管得死死的、怕老婆的（妻管严）。",
-  "batch": "repair-C-049"
+  "text": "母鸡一口口啄，公鸡缩着脖子：peck 是啄；拿男人开玩笑，今天有人嫌它看不起女人；疼老婆疼过头的，是 uxorious。",
+  "batch": "rework2-Q5-011"
  },
  "heparin": {
   "text": "希腊语 hēpar 肝，因最早从肝中提取：防止血液凝固的抗凝药。",
@@ -77192,8 +77192,8 @@
   "batch": "repair-E-004"
  },
  "hie": {
-  "text": "古旧用语：赶紧去、匆匆前往（hie thee hence 速速离去）。",
-  "batch": "repair-C-046"
+  "text": "老戏里，信使跳上马就走：莎士比亚那会儿的“快去”；今天只有逗趣才说 hie thee；平常说 hurry；念起来跟 hi、high 一样。",
+  "batch": "rework2-Q5-011"
  },
  "hierarch": {
   "text": "戴着高冠，坐在最高那把椅子：hier- 是神圣，arch 是掌管；多说东正教的主教，也说大权在手的人；级别本身叫 hierarchy。",
@@ -77416,8 +77416,8 @@
   "batch": "repair-D-039"
  },
  "high-powered": {
-  "text": "有权有势的，或功率大的（高层管理人员、大功率激光）。",
-  "batch": "repair-C-049"
+  "text": "三部手机一起响，司机在楼下等：说律师、经理这些人；power 又是马力，所以枪、激光、望远镜也行；powerful 更宽。",
+  "batch": "rework2-Q5-011"
  },
  "high-pressure": {
   "text": "-",
@@ -81412,8 +81412,8 @@
   "batch": "repair-B-105"
  },
  "idolatrize": {
-  "text": "把某人或某物奉若神明、不加思考地盲目崇拜。",
-  "batch": "repair-C-049"
+  "text": "墙上全是他，连他打喷嚏都好：idol 本是木头石头的神像；很少见，平常写 idolize；admire 是佩服，眼睛还睁着。",
+  "batch": "rework2-Q5-011"
  },
  "idolatry": {
   "text": "宗教上崇拜木头、石像等偶像，被一神教视为大罪；引申为对明星、金钱、权力的盲目崇拜。",
@@ -82352,8 +82352,8 @@
   "batch": "repair-C-045"
  },
  "impermeability": {
-  "text": "水、气体渗不进去的防渗性（防水布料的不透水性）。",
-  "batch": "repair-C-048"
+  "text": "水珠在雨衣上滚，就是不进去：perme 是穿过，im- 是不；说黏土、膜、布；waterproof 只管水，这个气也不让过；论文里用。",
+  "batch": "rework2-Q5-011"
  },
  "impermeable": {
   "text": "水或气体渗不过去的（防水面料、不透水的岩层）。",
@@ -82564,8 +82564,8 @@
   "batch": "cleanup-2026-12-20"
  },
  "imposture": {
-  "text": "书面：冒充别人身份或假装专家来行骗的行为。",
-  "batch": "repair-C-046"
+  "text": "白大褂是借的，他根本不是医生：说冒充这回事；干这事的人是 impostor；posture 是姿势，别看混；只是编瞎话，用 lie。",
+  "batch": "rework2-Q5-011"
  },
  "impotence": {
   "text": "impotent 的名词：干着急却使不上劲、无能为力（a feeling of impotence 无力感，眼睁睁看着亲人生病）；男性阳痿。",
@@ -82612,8 +82612,8 @@
   "batch": "repair-C-044"
  },
  "imprecate": {
-  "text": "书面：诅咒，祈求灾祸降临到别人身上。",
-  "batch": "repair-C-049"
+  "text": "指着天喊，让雷劈了他：prec 是求；求来的是灾；书面、少见，平常说 curse；implicate 是把人牵连进去，别看错。",
+  "batch": "rework2-Q5-011"
  },
  "imprecation": {
   "text": "咬着牙说，叫你不得好死：prec 是祈求，求神把祸降给人；多用复数，小说里用；光说脏话是 swearing；求好事的是 prayer。",
@@ -82784,8 +82784,8 @@
   "batch": "rework2-Q4-039"
  },
  "impuissance": {
-  "text": "文学用语：有心无力、软弱无能的状态。",
-  "batch": "repair-C-049"
+  "text": "手伸出去，够不着，又垂下来：im- 是没有，puiss 是能；诗里的词；平常说 weakness、powerlessness；impotence 多说男人那事。",
+  "batch": "rework2-Q5-012"
  },
  "impulse": {
   "text": "pel 推：心里一下子冒出来的冲动（on impulse 一时冲动，impulse buy 冲动消费）；神经、电的脉冲。",
@@ -86044,8 +86044,8 @@
   "batch": "repair-E-019"
  },
  "inappreciable": {
-  "text": "小到几乎察觉不出、可以忽略不计的（肉眼看不出的差别）。",
-  "batch": "repair-C-049"
+  "text": "海里加一杯水：appreciate 在这儿是察觉，不是感谢；说差别、数量；invaluable 才是贵得没法估，别往那边想；平常说 negligible。",
+  "batch": "rework2-Q5-012"
  },
  "inappropriate": {
   "text": "in 不 + appropriate：在这种场合、对这种人不合适的（inappropriate behaviour 不当行为），常委婉指言行越界。",
@@ -86212,8 +86212,8 @@
   "batch": "repair-D-039"
  },
  "incertitude": {
-  "text": "书面：对结果心里没底、拿不准主意的不确定状态。",
-  "batch": "repair-C-049"
+  "text": "站在路口，两边路牌都掉了：cert 是确定，像 certain；比 uncertainty 文，也更像心里的感觉；doubt 是不信，这个是不知道。",
+  "batch": "rework2-Q5-012"
  },
  "incessant": {
   "text": "一刻不停、没完没了的（不停的雨、没完没了的抱怨）；比 constant 更带厌烦。",
@@ -86528,8 +86528,8 @@
   "batch": "repair-C-009"
  },
  "incorrigibility": {
-  "text": "坏习惯怎么教都改不掉、无可救药的程度。",
-  "batch": "repair-C-049"
+  "text": "罚过二十回，转身又偷一颗糖：corrig 是改正，改不过来；说孩子、坏蛋，常带无奈的笑；incurable 说病；形容词 incorrigible 常用。",
+  "batch": "rework2-Q5-012"
  },
  "incorrigible": {
   "text": "屡教不改、没救了的（屡教不改的惯犯），也可调侃地用于爱开玩笑的人。",
@@ -86892,8 +86892,8 @@
   "batch": "repair-C-028"
  },
  "indiscrimination": {
-  "text": "不分好坏是非、一律照单全收（乱用抗生素，滥杀无辜）。",
-  "batch": "repair-C-049"
+  "text": "一网下去，大鱼小鱼全捞：discriminate 本来是分得清；不挑，不看；跟“不歧视”不是一回事，那是 non-discrimination。",
+  "batch": "rework2-Q5-012"
  },
  "indispensability": {
   "text": "她请一天假，全公司停摆：dispense with 是省掉，这个省不掉；importance 只说要紧，少了还能凑合；有人故意让自己这样，好不被裁。",
@@ -86992,8 +86992,8 @@
   "batch": "repair-C-001"
  },
  "indubitable": {
-  "text": "书面：证据确凿、没有一丝怀疑余地的（铁一般的事实）。",
-  "batch": "repair-C-047"
+  "text": "指纹、录像、他自己也认了：dub 是疑，跟 doubt 一家，没处可疑；比 certain 书面；福尔摩斯式的口气；副词 indubitably 常拿来逗趣。",
+  "batch": "rework2-Q5-011"
  },
  "induce": {
   "text": "核心是“引着它发生”：引起睡意、病症；劝诱某人去做；医学上用药物引发分娩就是催产。",
@@ -87120,8 +87120,8 @@
   "batch": "repair-C-033"
  },
  "ineffaceable": {
-  "text": "书面：抹不掉、永远留在心里的（难以磨灭的记忆）。",
-  "batch": "repair-C-049"
+  "text": "刻在石头上，手擦不掉：face 是面，efface 是把面抹平；说印象、伤痛；indelible 更常用，本说墨水洗不掉；很书面。",
+  "batch": "rework2-Q5-012"
  },
  "ineffective": {
   "text": "in + effective：措施、药物不起作用、没效果的（an ineffective treatment 无效的疗法）；人能力不足、不称职的。",
@@ -87236,8 +87236,8 @@
   "batch": "repair-B-089"
  },
  "inexpedient": {
-  "text": "书面：在当时不明智、不合时宜的（此时提加薪是失策）。",
-  "batch": "repair-C-049"
+  "text": "话没错，可今天老板正发火：不是不对，是这会儿做了吃亏；政客、公文里用；wrong 是错；反面 expedient，只图方便。",
+  "batch": "rework2-Q5-012"
  },
  "inexpensive": {
   "text": "in 不 + expensive：不贵、价格实惠的，比 cheap 更委婉，不带“便宜没好货”的意思。",
@@ -87248,8 +87248,8 @@
   "batch": "repair-C-026"
  },
  "inexpiable": {
-  "text": "书面：罪过深重、怎么也无法弥补的（不可饶恕的罪行）。",
-  "batch": "repair-C-049"
+  "text": "人已经死了，拿什么还：expiate 是把罪还清，这个还不清；说罪、仇；unforgivable 是人不肯原谅，这个是没法补；很书面。",
+  "batch": "rework2-Q5-012"
  },
  "inexplicable": {
   "text": "怎么也解释不通、找不到原因的；比 mysterious 更强调“没有道理可讲”。",
@@ -87368,8 +87368,8 @@
   "batch": "rework2-Q4-012"
  },
  "infelicitous": {
-  "text": "书面：措辞、时机用得不得体的（不恰当的比喻）。",
-  "batch": "repair-C-049"
+  "text": "婚礼上，他祝人早日解脱：felic 是幸福、合适；说话、翻译、起名字没挑好；不是坏心；offensive 是真伤了人；书面。",
+  "batch": "rework2-Q5-012"
  },
  "infelicity": {
   "text": "felic 是“幸福、正好”，in 是不，核心是“没碰上好的”：命里没碰上好的，是不幸，书面老话；说话没碰上合适的词，婚礼上提起前任，是不恰当、不得体，文章里别扭的一处也算。",
@@ -88244,8 +88244,8 @@
   "batch": "rework-D-002"
  },
  "insentient": {
-  "text": "书面：没有知觉和感情的（无生命的石头）。",
-  "batch": "repair-C-049"
+  "text": "你踢石头，它不喊疼：sent 是感觉；谈动物、机器人有没有心时用；unconscious 是本来有，暂时没了；反面 sentient。",
+  "batch": "rework2-Q5-012"
  },
  "inseparable": {
   "text": "in + separable：密不可分的（Freedom and responsibility are inseparable 自由与责任分不开）；朋友形影不离、整天黏在一起的。",
@@ -88392,8 +88392,8 @@
   "batch": "repair-P1-013"
  },
  "insolate": {
-  "text": "书面：把东西放在阳光下曝晒（晒干药材）。",
-  "batch": "repair-C-049"
+  "text": "葡萄摊在竹席上，晒成葡萄干：sol 是太阳；很少见，名词 insolation 说地面收到多少日光；insulate 是隔热，isolate 是隔开，都别混。",
+  "batch": "rework2-Q5-012"
  },
  "insole": {
   "text": "-",
@@ -89696,8 +89696,8 @@
   "batch": "repair-C-021"
  },
  "intumescence": {
-  "text": "医学用语：膨胀、肿大，或肿起的包块。",
-  "batch": "repair-C-049"
+  "text": "手指被门夹了，胖成胡萝卜：tum 是肿，像 tumour；老医书用，平常说 swelling；防火漆遇热鼓起一层泡，也叫它。",
+  "batch": "rework2-Q5-012"
  },
  "inuit": {
   "text": "因纽特语“人们”：生活在加拿大、格陵兰、阿拉斯加北极地区的民族及其语言，他们更愿被这样称呼，而不是旧称 Eskimo。",
@@ -91248,8 +91248,8 @@
   "batch": "repair-C-017"
  },
  "jeweller": {
-  "text": "英式拼法：卖珠宝、打造首饰的珠宝商或珠宝匠。",
-  "batch": "repair-C-048"
+  "text": "眼睛上夹个小镜筒，看钻石：卖的、做的、修的都算；店叫 jeweller's；美国写 jeweler；首饰统称是 jewellery。",
+  "batch": "rework2-Q5-011"
  },
  "jewellery": {
   "text": "英式拼法：项链、戒指、耳环等首饰的总称；美式写 jewelry。",
@@ -95472,8 +95472,8 @@
   "batch": "rework2-Q2-005"
  },
  "last-ditch": {
-  "text": "走投无路时做的最后一搏的（最后的挽救努力）。",
-  "batch": "repair-C-050"
+  "text": "退到最后一条沟，身后没地方了：ditch 是沟；几乎只接 effort、attempt；final 只说排在末尾，这个还带着“眼看要输”。",
+  "batch": "rework2-Q5-012"
  },
  "last-gasp": {
   "text": "last + gasp 喘气：最后一口气时的，last-gasp goal 是终场前绝杀。",
@@ -96876,8 +96876,8 @@
   "batch": "repair-B-038"
  },
  "leisureliness": {
-  "text": "不慌不忙、慢悠悠的从容（悠闲地散步）。",
-  "batch": "repair-C-050"
+  "text": "一杯茶，从两点喝到四点：leisure 是闲；不赶，还挺舒服；slowness 可能是笨、是堵车；平常说 at a leisurely pace。",
+  "batch": "rework2-Q5-012"
  },
  "leisurely": {
   "text": "leisure 是空闲，核心是“有的是工夫”：星期天的早饭吃到十一点，河边走走停停看鸭子，是悠闲的、从容的；slow 可能是走不动、路上堵，叫人着急；它是自己愿意慢，心里一点不急。",
@@ -97420,8 +97420,8 @@
   "batch": "repair-E-034"
  },
  "levelheaded": {
-  "text": "遇事沉着冷静、头脑清醒的（危机时刻保持冷静的领导）。",
-  "batch": "repair-C-050"
+  "text": "锅着火，她把盖子盖上，关了煤气：level 是平，头端得平；危急时想得清；calm 可能只是坐着不动，这个还做对了。",
+  "batch": "rework2-Q5-012"
  },
  "lever": {
   "text": "撬东西的杠杆、撬棍；机器上的操纵杆（gear lever 变速杆）；比喻施加影响的手段、筹码；动词撬开。",
@@ -97464,8 +97464,8 @@
   "batch": "repair-C-034"
  },
  "lexicographer": {
-  "text": "编纂词典的人（《牛津英语词典》的编者），约翰逊博士是著名一位。",
-  "batch": "repair-C-046"
+  "text": "一辈子，跟一个个词打交道：lexi 是词，graph 是写；约翰逊编词典时，把这行写成“不害人的苦工”；研究语言的人是 linguist。",
+  "batch": "rework2-Q5-011"
  },
  "lexicography": {
   "text": "lexicon 词汇 + -graphy：编纂词典的学问，约翰逊博士的英语词典是里程碑。",
@@ -97972,8 +97972,8 @@
   "batch": "repair-E-034"
  },
  "light-hearted": {
-  "text": "心情轻松愉快、不严肃沉重的（轻松的玩笑、无忧无虑的心情）。",
-  "batch": "repair-C-050"
+  "text": "心像没装东西，走路都带跳：说人、电影、玩笑，逗你一乐就好；反面 heavy-hearted，心沉；half-hearted 是不上心，别混。",
+  "batch": "rework2-Q5-012"
  },
  "lighted": {
   "text": "点着的、被照亮的（lighted candle 点着的蜡烛）；比 lit 更多作定语。",
@@ -99724,12 +99724,12 @@
   "batch": "repair-C-050"
  },
  "long-suffering": {
-  "text": "长期默默忍受别人折磨、麻烦的（任劳任怨的妻子）。",
-  "batch": "repair-C-050"
+  "text": "他又忘了钥匙，她叹口气去开门：多接 wife、fans，常带打趣；patient 夸人能等，这个是一直在受，还没走。",
+  "batch": "rework2-Q5-012"
  },
  "long-winded": {
-  "text": "说话写文章又长又啰唆的（冗长乏味的讲话）。",
-  "batch": "repair-C-050"
+  "text": "一口气真长，听的人睡着了：wind 是气；说人、信、报告，绕半天才到正题；long 只说长，可能很好看；反面 concise。",
+  "batch": "rework2-Q5-012"
  },
  "longboat": {
   "text": "大帆船上携带的最大一艘划桨小艇，靠岸、救生用；维京人那种细长、船头翘起、可划可帆的长船。",
@@ -102792,8 +102792,8 @@
   "batch": "repair-C-018"
  },
  "malodor": {
-  "text": "美式拼法：令人作呕的恶臭、难闻气味。",
-  "batch": "repair-C-050"
+  "text": "mal 是坏，odor 是气味：多在除臭剂、化工的文字里，比 stink 冷静；平常说 bad smell；身上的汗味，客气点说 body odor；英国写 malodour。",
+  "batch": "rework2-Q5-012"
  },
  "malpractice": {
   "text": "医生、律师等专业人员的失职、过失（医疗事故）；比 negligence 更专指职业失误。",
@@ -103320,8 +103320,8 @@
   "batch": "repair-B-016"
  },
  "manumit": {
-  "text": "书面：正式解除奴隶身份、使其获得自由。",
-  "batch": "repair-C-050"
+  "text": "manu 是手，mit 是放，主人把手松开，你自由了：古罗马、美国南方，一个一个地放；emancipate 是一道令，放所有人。",
+  "batch": "rework2-Q5-012"
  },
  "manure": {
   "text": "牛粪马粪堆起来发酵、撒到地里当肥料的粪肥，闻起来很冲（spread manure on the fields）；动词施粪肥。",
@@ -104128,8 +104128,8 @@
   "batch": "repair-B-014"
  },
  "mathematic": {
-  "text": "与数学有关的，较少见，一般说 mathematical（数学计算、数学般精确）。",
-  "batch": "repair-C-048"
+  "text": "书里写成这样，多半是老书：今天形容词都加 -al；带 s 的 mathematics 才是那门课；自己写，两个里头总有一个是对的，别用它。",
+  "batch": "rework2-Q5-011"
  },
  "mathematical": {
   "text": "mathematics 的形容词：跟数字、公式、计算有关的（数学公式）；像算题一样一丝不差的（with mathematical precision 分毫不差）。",
@@ -104148,8 +104148,8 @@
   "batch": "repair-B-023"
  },
  "maths": {
-  "text": "英式口语：学校里的数学课；美式说 math。",
-  "batch": "repair-C-046"
+  "text": "英国孩子书包里，那本带格子的作业本：mathematics 缩短，留着末尾的 s；美国去掉 s；带 s 也当单数，maths is hard。",
+  "batch": "rework2-Q5-011"
  },
  "matinee": {
   "text": "法语 matin 早晨：原指上午的演出，现在指下午场，票价往往较低。",
@@ -104452,8 +104452,8 @@
   "batch": "2026-12-19-collection"
  },
  "meagre": {
-  "text": "英式拼法：少得可怜、不够用的（微薄的工资、寒酸的晚餐）。",
-  "batch": "repair-C-046"
+  "text": "一碗汤，数得清几粒米：本义是瘦；说工资、饭、收成，少得让人可怜；scarce 是东西难找，这个是给的不够；美国写 meager。",
+  "batch": "rework2-Q5-011"
  },
  "meal": {
   "text": "一顿饭（早午晚餐）；另一个来源是谷物的粗粉（oatmeal）。",
@@ -105800,8 +105800,8 @@
   "batch": "repair-B-094"
  },
  "mettlesome": {
-  "text": "书面：精神饱满、勇猛无畏的（烈马、勇敢的年轻人）。",
-  "batch": "repair-C-050"
+  "text": "马刨着蹄子，等不及要跑：mettle 是骨气，跟 metal 本是一个词；说马、年轻人；meddlesome 是爱管闲事，念着像，千万别写错。",
+  "batch": "rework2-Q5-012"
  },
  "mew": {
   "text": "拟声：小猫细声细气的“喵”，比 meow 更弱；海鸥等鸟的尖细鸣叫也可以这么说。",
@@ -106956,8 +106956,8 @@
   "batch": "repair-B-102"
  },
  "mischance": {
-  "text": "书面：不幸、倒霉的意外（不幸地 by mischance）。",
-  "batch": "repair-C-047"
+  "text": "只差一步，花盆掉在他头上：mis- 是坏，chance 是碰巧；没人有错；mistake 是你弄错了，这个是运气坏；平常说 bad luck。",
+  "batch": "rework2-Q5-011"
  },
  "mischief": {
   "text": "古法语原义是“坏结果”：严重的坏结果就是伤害、损害，多见于法律和旧用法；轻的，像小孩惹出来让人哭笑不得的那种，就是淘气、恶作剧。",
@@ -108072,8 +108072,8 @@
   "batch": "repair-B-062"
  },
  "monomania": {
-  "text": "对某一件事痴迷到偏执的程度（偏执狂）。",
-  "batch": "repair-C-050"
+  "text": "mono 是一个，mania 是疯：船长一辈子只追那头白鲸；十九世纪的病名，今天多说 obsession；什么都收、什么都迷，不算它。",
+  "batch": "rework2-Q5-012"
  },
  "monomer": {
   "text": "mono- 单 + meros 部分：能连成长链变成聚合物的小分子，如乙烯之于聚乙烯。",
@@ -108508,8 +108508,8 @@
   "batch": "repair-B-010"
  },
  "mores": {
-  "text": "书面：一个社会公认的风俗习惯和道德规范（社会风俗），读作 /ˈmɔːreɪz/。",
-  "batch": "repair-C-050"
+  "text": "没写进法律，可做了大家就瞪你：跟 moral 一家；永远复数，两个音节，不是 more 加 s；manners 是小礼节，这个关乎对错。",
+  "batch": "rework2-Q5-012"
  },
  "morgue": {
   "text": "医院或警方停放尸体等待辨认、尸检的停尸房；比 mortuary 更常用于美式。",
@@ -109632,8 +109632,8 @@
   "batch": "repair-B-054"
  },
  "munificence": {
-  "text": "书面：极其慷慨的赠予（富豪的慷慨捐助）。",
-  "batch": "repair-C-046"
+  "text": "一出手，就是一座医院：mun 是礼物，给得又大又体面；说富人、国王；generosity 谁都行，分你半个苹果也算；形容词 munificent。",
+  "batch": "rework2-Q5-011"
  },
  "munificent": {
   "text": "书面：出手极其大方的（慷慨的捐赠者、丰厚的礼物）；比 generous 更强调大手笔。",
@@ -110840,8 +110840,8 @@
   "batch": "repair-C-007"
  },
  "necessitous": {
-  "text": "书面：贫困窘迫、生活所需匮乏的（贫困家庭）。",
-  "batch": "repair-C-050"
+  "text": "冬天到了，炉子里没有煤：necessity 是必需的东西，缺的就是它；从前济贫的文书用；necessary 是必要的，差很远；平常说 needy。",
+  "batch": "rework2-Q5-012"
  },
  "necessity": {
   "text": "necessary 的名词，核心是“没有它就不行”：水、饭没有就不行，是必需品，可数；这件事不做就不行，是必要、必要性，不可数；luxury 正相反，有了更好、没有也行。",
@@ -111316,8 +111316,8 @@
   "batch": "rework2-Q4-033"
  },
  "nethermost": {
-  "text": "书面：最底下、最深处的（地狱的最底层）。",
-  "batch": "repair-C-050"
+  "text": "井底再往下那一层：nether 是下头，most 是最；老诗里说地狱、海底；荷兰 Netherlands 就是低的地；平常说 lowest。",
+  "batch": "rework2-Q5-012"
  },
  "netherworld": {
   "text": "nether（下面的）+world：神话里死者去的阴间、冥界；比喻社会底层见不得光的地下世界，毒品、黑帮出没，比 underworld 更带幽暗的文学味。",
@@ -111992,8 +111992,8 @@
   "batch": "repair-E-034"
  },
  "niggard": {
-  "text": "书面：一毛不拔的吝啬鬼，形容词 niggardly（吝啬的）。",
-  "batch": "repair-C-050"
+  "text": "一根火柴，劈成两半用：跟骂黑人那个词来源无关，可听着太像，早没人敢用；说 miser、cheapskate；frugal 是省，不讨厌。",
+  "batch": "rework2-Q5-012"
  },
  "nigger": {
   "text": "一出口，对方的脸就变了：奴隶制留下来的骂人话，最伤人的一个；引用时人们只说 the N-word；黑人之间的叫法是另一回事，外人别学。",
@@ -112752,8 +112752,8 @@
   "batch": "repair-E-034"
  },
  "no-nonsense": {
-  "text": "不说废话、务实干练的（雷厉风行的经理）。",
-  "batch": "repair-C-050"
+  "text": "坐下，三句话说完，散会：不许胡闹，也不跟你客套；说人、鞋子、做法，多是夸；strict 是管得严，这个是图管用。",
+  "batch": "rework2-Q5-012"
  },
  "no-show": {
   "text": "no + show 露面：订了座却没来的人，酒店餐厅常为此超额预订。",
@@ -113048,8 +113048,8 @@
   "batch": "rework2-Q5-008"
  },
  "nonesuch": {
-  "text": "书面：天下找不到第二个、独一无二的人或物。",
-  "batch": "repair-C-050"
+  "text": "none 是没有，such 是这样的，再没有这样的了：从前给宫殿、花、苹果起名；今天难见；平常说 one of a kind；念 none 不念 non。",
+  "batch": "rework2-Q5-012"
  },
  "nonetheless": {
   "text": "none + the + less：尽管如此、但仍然，用法同 nevertheless，表示让步后的转折，书面语。",
@@ -113104,8 +113104,8 @@
   "batch": "repair-B-020"
  },
  "nonradioactive": {
-  "text": "不含放射性、不会释放辐射的（非放射性同位素）。",
-  "batch": "repair-C-050"
+  "text": "探测器凑上去，一声不响，说明它不放射线：radioactive 是有放射性，前头加 non- 就是没有；身边的东西大多是这样；只说没有射线，不保证没有毒。",
+  "batch": "rework2-Q5-012"
  },
  "nonreturnable": {
   "text": "-",
@@ -114632,12 +114632,12 @@
   "batch": "repair-C-043"
  },
  "numismatic": {
-  "text": "与钱币、纪念章收藏和研究有关的（钱币学、钱币收藏）。",
-  "batch": "repair-C-046"
+  "text": "拿放大镜，看硬币边上的字：说收藏、研究钱币这一行；numismatic value 是藏家肯出的价，常比面值高得多；说钱本身的，用 monetary。",
+  "batch": "rework2-Q5-011"
  },
  "numismatist": {
-  "text": "研究或收藏古钱币、纪念章的钱币学家、收藏家。",
-  "batch": "repair-C-048"
+  "text": "一枚硬币，他能讲一下午：nomisma 是希腊语的钱；懂行、讲来历；只是攒着的，说 coin collector；集邮的是 philatelist。",
+  "batch": "rework2-Q5-011"
  },
  "numskull": {
   "text": "numb 麻木 + skull 头骨：脑袋木木的笨蛋，同 numbskull。",
@@ -114728,8 +114728,8 @@
   "batch": "repair-B-027"
  },
  "nutriment": {
-  "text": "书面：维持生命和生长所需的营养物、养料。",
-  "batch": "repair-C-050"
+  "text": "根扎进土里，慢慢吸：说能养活人、动物、花草的东西；书面、老派；nutrient 是一样样的，像钙、铁；nutrition 说吃得好不好。",
+  "batch": "rework2-Q5-012"
  },
  "nutrition": {
   "text": "nutri 喂养：身体从食物里获得的营养（good nutrition 营养均衡）；研究饮食营养的营养学，形容词 nutritional。",
@@ -114800,8 +114800,8 @@
   "batch": "repair-E-017"
  },
  "oafishness": {
-  "text": "笨手笨脚、说话做事又粗鲁冒失的样子。",
-  "batch": "repair-C-050"
+  "text": "踩了脚，撞翻花瓶，还咧嘴笑：oaf 从前是妖精换来的傻孩子；大块头、没眼色；clumsiness 只是手脚笨，人可以很有礼貌。",
+  "batch": "rework2-Q5-012"
  },
  "oak": {
   "text": "橡树，结橡果（acorn）；结实耐用的橡木（oak furniture）；Great oaks from little acorns grow 是万丈高楼平地起。",
@@ -115164,8 +115164,8 @@
   "batch": "repair-C-038"
  },
  "obtrude": {
-  "text": "书面：不受欢迎地闯入、把意见强加于人（不想让个人情绪干扰工作）。",
-  "batch": "repair-C-047"
+  "text": "正聊着，他硬挤进来插一句：trud 是推，像 intrude；不请自来，还碍眼；说人、想法、难看的高楼；形容词 obtrusive 常用得多。",
+  "batch": "rework2-Q5-011"
  },
  "obtrusion": {
   "text": "-",
@@ -116076,8 +116076,8 @@
   "batch": "repair-E-006"
  },
  "offish": {
-  "text": "口语：态度冷淡、拒人千里的，同 standoffish。",
-  "batch": "repair-C-050"
+  "text": "你走近一步，他退一步：off 是离开，不想靠近；口语，如今多说 standoffish；shy 是怕生，这个让你觉得他看不上你。",
+  "batch": "rework2-Q5-012"
  },
  "offline": {
   "text": "off + line：没联网、离线的（work offline 离线工作）；take it offline 是会后私下再谈；设备停止运行的。",
@@ -118524,8 +118524,8 @@
   "batch": "repair-B-107"
  },
  "one-sided": {
-  "text": "只看一面的片面的，或实力悬殊一边倒的（一边倒的比赛）。",
-  "batch": "repair-C-050"
+  "text": "只听哥哥说，没问妹妹：说报道、吵架，也说球赛十比零；biased 是心里偏，这个是摆出来的只有一边；爱得一头热也行。",
+  "batch": "rework2-Q5-012"
  },
  "one-size-fits-all": {
   "text": "-",
@@ -120692,8 +120692,8 @@
   "batch": "repair-E-009"
  },
  "outskirt": {
-  "text": "城市边缘的郊区，常用复数（住在城郊 on the outskirts of）。",
-  "batch": "repair-C-050"
+  "text": "像裙子的边，楼越来越矮：skirt 是边；几乎总说 on the outskirts of，带 s；suburb 是住人的一片区，这个只说城的边上。",
+  "batch": "rework2-Q5-012"
  },
  "outskirts": {
   "text": "城市边缘、快到郊外的地带（on the outskirts of town）；比 suburbs 更偏城边而非居住区。",
@@ -122072,8 +122072,8 @@
   "batch": "repair-E-026"
  },
  "pantechnicon": {
-  "text": "英式旧称：搬家时装家具用的大型厢式货车。",
-  "batch": "repair-C-047"
+  "text": "搬家那天，停在门口的大箱子车：本是伦敦一家什么都卖的大铺子的名字，运货的车沾了它；老派英国话；今天说 removal van。",
+  "batch": "rework2-Q5-011"
  },
  "pantheism": {
   "text": "pan- 全 + theos 神：认为神就是整个自然宇宙本身的泛神论，斯宾诺莎是代表。",
@@ -123012,8 +123012,8 @@
   "batch": "repair-B-080"
  },
  "passerby": {
-  "text": "碰巧路过、在旁边经过的行人（复数 passersby）。",
-  "batch": "repair-C-050"
+  "text": "你摔倒了，扶你的那个陌生人：pass by 是走过；复数加在前头，passersby；bystander 是站在旁边看见了事的，没在走。",
+  "batch": "rework2-Q5-012"
  },
  "passion": {
   "text": "核心是“承受强烈感受”：激情、热情；酷爱的事物（a passion for）；强烈情感；耶稣受难（the Passion）。比 enthusiasm 更深更炽热。",
@@ -124292,8 +124292,8 @@
   "batch": "repair-C-028"
  },
  "pent-up": {
-  "text": "长期压抑、憋在心里没发泄出来的（压抑已久的怒火）。",
-  "batch": "repair-C-050"
+  "text": "汽水摇了半天，盖子还没开：pent 是关着；说气、眼泪、力气，早晚要冲出来；放名词前；hidden 是藏着，不一定要爆。",
+  "batch": "rework2-Q5-012"
  },
  "pentacle": {
   "text": "-",
@@ -124596,8 +124596,8 @@
   "batch": "repair-B-011"
  },
  "perfervid": {
-  "text": "书面：热情过头、近乎狂热的（狂热的爱国演说）。",
-  "batch": "repair-C-050"
+  "text": "讲到国旗，他嗓子都喊破了：ferv 是烧、滚，per- 是烧过了头；说演讲、文章，带笑；fervent 是真心热，不带贬；书面。",
+  "batch": "rework2-Q5-012"
  },
  "perfidious": {
   "text": "一起发过誓，夜里开了城门：fid 是信，信就这样卖掉了；老小说、骂国家时用，法国人骂英国就这么骂；treacherous 还能说冰面。",
@@ -125512,8 +125512,8 @@
   "batch": "repair-C-017"
  },
  "philatelist": {
-  "text": "收集、研究各国邮票的集邮爱好者、集邮家。",
-  "batch": "repair-C-050"
+  "text": "拿镊子夹，手指绝不碰：phil 是爱，后半截是“不用再付钱”，说贴了邮票；懂齿孔、水印；孩子随手攒的，说 stamp collector。",
+  "batch": "rework2-Q5-012"
  },
  "philately": {
   "text": "收集、研究邮票的集邮爱好，源自希腊语。",
@@ -125792,8 +125792,8 @@
   "batch": "repair-E-021"
  },
  "photosensitive": {
-  "text": "对光敏感、见光会起反应的（感光胶片、光敏性皮肤）。",
-  "batch": "repair-C-046"
+  "text": "photo 是光，sensitive 是一碰就有反应：胶卷见光就黑，有人吃了药一晒就起疹；怕闪灯发癫痫的也算；照片好看是 photogenic。",
+  "batch": "rework2-Q5-011"
  },
  "photoshoot": {
   "text": "-",
@@ -126880,8 +126880,8 @@
   "batch": "repair-B-098"
  },
  "pithiness": {
-  "text": "话虽不多、却句句说到点子上的简洁有力。",
-  "batch": "repair-C-050"
+  "text": "一句话，刻在碑上正好：pith 是木头、果子的芯，只留芯；谚语就这样；brevity 只是短，这个短还有劲；形容词 pithy。",
+  "batch": "rework2-Q5-012"
  },
  "pithy": {
   "text": "话不多却一针见血、很有分量的（精辟的评论）；比 concise 更强调有内涵。",
@@ -127092,8 +127092,8 @@
   "batch": "repair-E-035"
  },
  "plainspoken": {
-  "text": "说话直来直去、不绕弯子的（心直口快的老农）。",
-  "batch": "repair-C-050"
+  "text": "问他好看吗，他说，不好看：plain 是没花样，说大白话；多夸乡下人、老兵；blunt 就有点伤人；会说漂亮话的是 smooth-talking。",
+  "batch": "rework2-Q5-012"
  },
  "plaintiff": {
   "text": "在民事诉讼中起诉对方的原告，与 defendant（被告）相对；比 complainant 更正式。",
@@ -130428,8 +130428,8 @@
   "batch": "rework2-Q5-003"
  },
  "preeminent": {
-  "text": "在所有人中最杰出、首屈一指的（当代顶尖的物理学家）。",
-  "batch": "repair-C-047"
+  "text": "站成一排，他高出一个头：emin 是突出来，pre- 是在前；说学者、城市在一行里排第一；prominent 只是有名，好多人都能算。",
+  "batch": "rework2-Q5-011"
  },
  "preempt": {
   "text": "pre + empt 买：抢先一步，让对方计划落空（先把批评堵住）；美式里临时插播取代原定节目；preemptive strike 是先发制人。",
@@ -130680,8 +130680,8 @@
   "batch": "rework2-Q5-009"
  },
  "preponderate": {
-  "text": "书面：在数量、分量上占优势、超过（女生人数超过男生）。",
-  "batch": "repair-C-050"
+  "text": "天平慢慢歪过去，不动了：pond 是重，pre- 是超过；不接东西，比谁用 over；书面；predominate 更常用，压着别人也算。",
+  "batch": "rework2-Q5-012"
  },
  "preposition": {
   "text": "放在名词前表示位置、时间等关系的介词（in、on、under）。",
@@ -131120,8 +131120,8 @@
   "batch": "repair-B-010"
  },
  "prevision": {
-  "text": "书面：事情还没发生就能预料到的先见之明。",
-  "batch": "repair-C-050"
+  "text": "pre- 是先，vision 是看，像提前看见一张照片：说预感、神话；foresight 是想得远、早备好，夸人；provision 是供应，别看错。",
+  "batch": "rework2-Q5-012"
  },
  "prewar": {
   "text": "战争爆发之前的，在英美语境里通常默认指二战前，prewar building 是战前老建筑，带年代感。",
@@ -132092,8 +132092,8 @@
   "batch": "repair-C-050"
  },
  "prolixity": {
-  "text": "书面：文章或讲话拖沓冗长、废话连篇。",
-  "batch": "repair-C-050"
+  "text": "三页信，说的是明天不来：lix 是流水，字哗哗往外流；书面，说作者；verbosity 是用大词废词，这个是拖得太长；反面 brevity。",
+  "batch": "rework2-Q5-012"
  },
  "prolly": {
   "text": "-",
@@ -132656,8 +132656,8 @@
   "batch": "repair-B-011"
  },
  "protend": {
-  "text": "古旧用语：把手臂等向外伸出、在空间时间上延伸。",
-  "batch": "repair-C-050"
+  "text": "pro- 是往前，tend 是伸：老诗里，手、长矛往前递；今天几乎不用，写 extend；pretend 是假装，只差一个字母，看见它先想是不是印错。",
+  "batch": "rework2-Q5-012"
  },
  "protest": {
   "text": "核心是“公开声明”：抗议、抗议活动（protest against）；坚决声明自己无辜（protest innocence）。",
@@ -133408,8 +133408,8 @@
   "batch": "rework2-Q3-037"
  },
  "puissant": {
-  "text": "古旧或文学用语：强大有权势的（强大的君主）。",
-  "batch": "repair-C-048"
+  "text": "puiss 是法语“能”，跟 power 一家：只在骑士、国王的老诗里；今天谁这么说，就是在演戏；平常说 powerful、mighty。",
+  "batch": "rework2-Q5-011"
  },
  "puke": {
   "text": "口语、略粗：呕吐、吐出来（puke up），比 vomit 随便、比 throw up 更粗；名词指吐出来的东西。",
@@ -136120,8 +136120,8 @@
   "batch": "repair-B-048"
  },
  "raillery": {
-  "text": "书面：朋友之间善意地拿对方开玩笑、打趣逗乐。",
-  "batch": "repair-C-050"
+  "text": "你笑我秃，我笑你胖，都乐了：没人真生气；书面，多接 good-natured；ridicule 是存心让你难堪；跟铁路 rail 没关系。",
+  "batch": "rework2-Q5-012"
  },
  "railroad": {
   "text": "美式的铁路（英式 railway）；动词是像火车一样不容分说地推进，即强迫人做、草草通过议案（railroad a bill through）。",
@@ -137120,8 +137120,8 @@
   "batch": "repair-P1-036"
  },
  "ready-made": {
-  "text": "现成的、买来就能用的（成衣、现成的借口）。",
-  "batch": "repair-C-050"
+  "text": "架上取下，穿上就走：不用等人做；说衣服、窗帘，也说借口、答案；反面 made-to-measure，照着你量；homemade 是自己做的。",
+  "batch": "rework2-Q5-012"
  },
  "ready-to-wear": {
   "text": "ready + to + wear：直接买来就能穿的成衣，与高级定制相对，法语 prêt-à-porter。",
@@ -137336,8 +137336,8 @@
   "batch": "repair-B-032"
  },
  "rebarbative": {
-  "text": "书面：让人反感、难以亲近的（令人生厌的态度）。",
-  "batch": "repair-C-050"
+  "text": "barb 是胡子，像满脸胡茬蹭过来，你往后躲：说人、文章、楼难看得让人不想靠近；书面；boring 是没劲，这个是刺人。",
+  "batch": "rework2-Q5-012"
  },
  "rebate": {
   "text": "re 回 + bate 打：买东西后商家返还的一部分钱、退款（a tax rebate 退税，cash rebate 现金返还），常要事后申请。",
@@ -138328,8 +138328,8 @@
   "batch": "repair-B-061"
  },
  "reflexion": {
-  "text": "英式旧拼法：反射、倒影或沉思，现一般写 reflection。",
-  "batch": "repair-C-050"
+  "text": "re- 是回来，flex 是弯，光弯回来就是倒影：法语今天还这么拼；英文老书里见到，就当 reflection 读；自己写别用；膝跳那种是 reflex。",
+  "batch": "rework2-Q5-012"
  },
  "reflexive": {
   "text": "reflex（反射）：像膝跳反射一样不假思索、本能的（a reflexive response）；语法上动作返回自身的（himself 是反身代词）；指向自身的、自我反思的。",
@@ -138448,8 +138448,8 @@
   "batch": "repair-B-012"
  },
  "refulgent": {
-  "text": "文学用语：光辉灿烂、闪闪发亮的（耀眼的盔甲）。",
-  "batch": "repair-C-050"
+  "text": "盔甲上，太阳一跳一跳：ful 是亮，re- 是返回来；多是照上去又射回来的光；诗里用；effulgent 是自己往外发；平常说 shining。",
+  "batch": "rework2-Q5-012"
  },
  "refund": {
   "text": "re 是“回”，fund 本来是“倒水”，核心是“钱倒回来”：鞋买小了拿去退，店里把钱给你，那笔钱是退款，这么做是退还；换一双叫 exchange，一开始就少收是打折。",
@@ -139336,8 +139336,8 @@
   "batch": "repair-P1-020"
  },
  "rentable": {
-  "text": "可以租出去或租进来的（有空房可出租，会议室可按小时租用）。",
-  "batch": "repair-C-050"
+  "text": "空屋贴了条，交钱就能住：rent 加 -able；说房、车、西装；rentable area 是楼里能收租的那部分面积；rental 说租来的、租金的。",
+  "batch": "rework2-Q5-012"
  },
  "rental": {
   "text": "rent 的名词：按天、按月付钱借用（car rental 租车公司，rental income 房租收入）；美式里租来的车也叫 a rental。",
@@ -139492,8 +139492,8 @@
   "batch": "repair-B-061"
  },
  "repine": {
-  "text": "书面：心怀不满、暗自抱怨（对命运怨天尤人）。",
-  "batch": "repair-C-050"
+  "text": "坐在窗边，怨命不好：pine 是憔悴、想念，不是松树；闷着怨，接 at；complain 是说出来、去投诉；老书里用。",
+  "batch": "rework2-Q5-012"
  },
  "replace": {
   "text": "“代替、替换”：用新的换掉旧的；把东西放回原处（re- 回 + place）。",
@@ -139832,8 +139832,8 @@
   "batch": "2026-12-19-collection"
  },
  "rescission": {
-  "text": "法律用语：合同、法令的撤销、解除（撤销合同）。",
-  "batch": "repair-C-046"
+  "text": "合同撕掉，钱和货各回各家：当它从没签过；动词 rescind；律师才用；termination 是到此为止，前头的还算数，这个连前头也抹掉。",
+  "batch": "rework2-Q5-011"
  },
  "rescript": {
   "text": "re + script：古罗马皇帝、教皇对请示的书面答复、诏书敕令；重写、改写的稿子。",
@@ -140580,8 +140580,8 @@
   "batch": "repair-C-002"
  },
  "retrospection": {
-  "text": "书面：回顾往事、反思过去（回首往昔）。",
-  "batch": "repair-C-047"
+  "text": "摇椅上，把日子倒着翻一遍：retro 是往后，spect 是看；安静地想从前；一个画家的回顾展，叫 retrospective；往心里看是 introspection。",
+  "batch": "rework2-Q5-011"
  },
  "retrospective": {
   "text": "retro 回 + spect 看：回顾过去的（in retrospect 回想起来）；艺术家生平作品的回顾展；法律有追溯效力的。",
@@ -143700,8 +143700,8 @@
   "batch": "rework2-Q3-012"
  },
  "runner-up": {
-  "text": "比赛中仅次于冠军的第二名、亚军，常用复数 runners-up。",
-  "batch": "repair-C-051"
+  "text": "站在旁边低一级，脖子上是银的：离第一只差一点；选美、招标也说；复数 s 加在中间；loser 不好听，这个还算体面。",
+  "batch": "rework2-Q5-012"
  },
  "running battle": {
   "text": "running 是“跑着的、不停的”，核心是“一路打，停不下来”：警察和闹事的人从这条街追到那条街，是边移动边打的战斗；和邻居、市政府吵了好几年，是持久战、长期争斗。",
@@ -144348,8 +144348,8 @@
   "batch": "repair-C-004"
  },
  "saliferous": {
-  "text": "地质用语：岩层中含有盐分的（含盐地层）。",
-  "batch": "repair-C-051"
+  "text": "sali 是盐，ferous 是带着，地底下夹着一层白：只有地质书用；海水、汤咸，说 salty；水里含盐说 saline；carboniferous 是带煤的。",
+  "batch": "rework2-Q5-012"
  },
  "saline": {
   "text": "sal 盐：尝起来咸的、含盐的（saline lakes 青海湖那种咸水湖）；医院挂在架子上一滴滴输的生理盐水（a saline drip 吊盐水，洗鼻子）。",
@@ -145552,12 +145552,12 @@
   "batch": "repair-C-048"
  },
  "sceptical": {
-  "text": "英式拼法：对说法、承诺心存怀疑、不轻易相信的（对减肥药效果持怀疑态度）。",
-  "batch": "repair-C-046"
+  "text": "推销的说三天见效，他眉毛一挑，真的吗：先不信，拿证据来；接 of、about；suspicious 是觉得你使坏，这个只是不买账；美国写 skeptical。",
+  "batch": "rework2-Q5-011"
  },
  "scepticism": {
-  "text": "英式拼法：对说法不轻信的怀疑态度，也指哲学上的怀疑论。",
-  "batch": "repair-C-046"
+  "text": "先放一边，等证据来：不是说你错，是还不信；cynicism 是认定人都只为自己，更灰；科学家拿它当好习惯；美国写 skepticism。",
+  "batch": "rework2-Q5-011"
  },
  "schedule": {
   "text": "古时是“一张纸条”，核心是“写着几点干什么的单子”：是日程、时间表，车站的是时刻表；把事写上去，是安排、预定；附在合同后面的单子，是附表；on schedule 是照单子来，没晚。",
@@ -147044,8 +147044,8 @@
   "batch": "repair-E-021"
  },
  "sedulity": {
-  "text": "书面：日复一日埋头苦干、孜孜不倦的勤勉劲头。",
-  "batch": "repair-C-051"
+  "text": "天天五点，灯准时亮：不声不响，一天不落；很书面，形容词 sedulous 稍常见；diligence 平常；事多得团团转，只是 busy。",
+  "batch": "rework2-Q5-012"
  },
  "sedulous": {
   "text": "书面：做事细致勤勉、一丝不苟的（勤勉的学者）；比 diligent 更强调持久用心。",
@@ -147224,8 +147224,8 @@
   "batch": "repair-P1-021"
  },
  "see-through": {
-  "text": "薄得能透过去看见里面的（透视装、透明塑料袋）。",
-  "batch": "repair-C-051"
+  "text": "窗帘薄得，外头看见人影：多说衣服、塑料，常有点尴尬；transparent 玻璃也行，更正式；see through 分开写，是看穿谁。",
+  "batch": "rework2-Q5-012"
  },
  "seed": {
   "text": "种子；坏事的根源、开端（the seeds of conflict）；体育比赛里被预先排好位置的种子选手；动词是播种。",
@@ -147644,8 +147644,8 @@
   "batch": "repair-B-108"
  },
  "semimolten": {
-  "text": "处于半熔化、半固半液状态的（半熔的岩浆）。",
-  "batch": "repair-C-051"
+  "text": "像刚离火的奶酪，拉得动，不会流：semi- 是一半，molten 是化成水的；说岩石、玻璃、铁；frozen 的东西化一半，说 half-melted。",
+  "batch": "rework2-Q5-012"
  },
  "seminal": {
   "text": "semen 种子：像种子一样开创先河、影响深远的（a seminal work 开山之作，a seminal paper 奠基性论文）；精液的。",
@@ -148068,8 +148068,8 @@
   "batch": "repair-B-055"
  },
  "sequela": {
-  "text": "医学用语：疾病或受伤痊愈后留下的后遗症（复数 sequelae）。",
-  "batch": "repair-C-051"
+  "text": "病好了，耳朵却再没听见：sequ 是跟着，跟在病后头来的；医生写复数 sequelae；side effect 是药带来的，这个是病留下的。",
+  "batch": "rework2-Q5-012"
  },
  "sequence": {
   "text": "sequ 跟随：一个接一个跟着的顺序（in sequence 按顺序）；一连串事件；电影里一组镜头构成的段落。",
@@ -148084,8 +148084,8 @@
   "batch": "rework2-Q3-034"
  },
  "sequestrate": {
-  "text": "法律用语：依法扣押、查封财产（法院冻结资产）。",
-  "batch": "repair-C-048"
+  "text": "门上贴了封条，椅子也不许搬：欠债打官司，先由法院看着，还没判给谁；苏格兰说破产也用；sequester 更常用，也说把陪审团隔开。",
+  "batch": "rework2-Q5-011"
  },
  "sequestration": {
   "text": "sequester（隔离、扣押）：把二氧化碳封存到地下（carbon sequestration）；把陪审团隔离起来；法院扣押财产；美国政府预算的自动削减。",
@@ -150140,8 +150140,8 @@
   "batch": "repair-E-036"
  },
  "short-lived": {
-  "text": "存在时间很短的（昙花一现的流行、短命的政府）。",
-  "batch": "repair-C-051"
+  "text": "烟花亮一下，天又黑了：说高兴、和平、流行，好景不长；brief 只说时间短，开个会也行，这个带可惜；反面 long-lived。",
+  "batch": "rework2-Q5-012"
  },
  "short-sighted": {
   "text": "short + sighted：英式里近视的（只看得清近处，得戴眼镜）；比喻只顾眼前利益、目光短浅的（a short-sighted policy 杀鸡取卵的短视政策）。",
@@ -150412,8 +150412,8 @@
   "batch": "rework2-Q2-007"
  },
  "show-off": {
-  "text": "口语：爱在人前炫耀、出风头的人（爱显摆的人）。",
-  "batch": "repair-C-051"
+  "text": "双手放开车把，看我看我：要有人看才来劲；说孩子可以笑着说；braggart 靠嘴吹，这个是做给你看；动词分开写。",
+  "batch": "rework2-Q5-012"
  },
  "show-stopper": {
   "text": "演出中精彩到观众掌声不停、演出不得不暂停的节目；IT 项目里严重到让整个项目卡住的致命问题，两义一褒一贬。",
@@ -150932,8 +150932,8 @@
   "batch": "repair-D-037"
  },
  "sidesplitting": {
-  "text": "好笑得让人笑破肚皮、捧腹大笑的（爆笑的喜剧）。",
-  "batch": "repair-C-051"
+  "text": "笑得捂着肚子，腰直不起来：side 是身子两侧，笑得要裂开；说笑话、戏；funny 微微一笑也行，这个止不住；老派点。",
+  "batch": "rework2-Q5-012"
  },
  "sidestep": {
   "text": "side + step：横跨一步躲开迎面来的人、拳头；比喻巧妙回避问题、责任（sidestep the question 避而不答）。",
@@ -151548,8 +151548,8 @@
   "batch": "repair-B-108"
  },
  "single-minded": {
-  "text": "只专注于一个目标、一门心思的（一心一意追求梦想）。",
-  "batch": "repair-C-051"
+  "text": "马戴了眼罩，只看前头：single 是一个，眼里就一件事；多是佩服，也嫌他别的都不管；stubborn 是不听劝；narrow-minded 是心眼窄。",
+  "batch": "rework2-Q5-012"
  },
  "singlehanded": {
   "text": "一只手、一个人：没有任何帮助、单枪匹马完成的，singlehanded sailing 是单人驾船环球，比 alone 更强调“全靠自己做成”。",
@@ -156996,8 +156996,8 @@
   "batch": "repair-P1-022"
  },
  "spot-on": {
-  "text": "英式口语：说得完全正确、分毫不差的（你说得太对了）。",
-  "batch": "repair-C-051"
+  "text": "飞镖正中红心：spot 是那个点；英国人说猜测、模仿、天气预报，准极了；correct 太正经；美国多说 right on the money。",
+  "batch": "rework2-Q5-012"
  },
  "spotless": {
   "text": "spot + less：干净得找不到一个污点的（锃亮的厨房，酒店白床单）；名声清清白白、无可挑剔的（a spotless record 零污点）。",
@@ -158128,8 +158128,8 @@
   "batch": "repair-E-036"
  },
  "stand-off": {
-  "text": "双方互不让步、相持不下的僵局、对峙（警匪对峙）。",
-  "batch": "repair-C-051"
+  "text": "两边枪都举着，谁也不动：站着，隔开一段；说警察、国家、谈判；stalemate 是下棋走不动，不一定吓人；打起来就不是它了。",
+  "batch": "rework2-Q5-012"
  },
  "stand-offish": {
   "text": "派对上，抱着胳膊站在墙边，问一句答一字：stand off 是站远点；说人冷冷的、不好亲近；有时其实只是害羞。",
@@ -158532,8 +158532,8 @@
   "batch": "rework2-Q2-008"
  },
  "state-of-the-art": {
-  "text": "采用当前最新技术、最先进的（尖端设备）。",
-  "batch": "repair-C-051"
+  "text": "这门手艺，眼下就到这一步：state 是状况，art 是技术，不是美术；说设备、手术室；广告爱用；过两年就旧；modern 宽得多。",
+  "batch": "rework2-Q5-012"
  },
  "statecraft": {
   "text": "state + craft 技艺：治理国家、处理外交的本领。",
@@ -160216,8 +160216,8 @@
   "batch": "repair-B-075"
  },
  "stouthearted": {
-  "text": "书面：面对危险毫不退缩、勇敢坚毅的。",
-  "batch": "repair-C-051"
+  "text": "浪比船高，他还握着舵：stout 今天说胖，从前是结实、勇敢；老派，歌里、故事里用；brave 平常；反面 fainthearted。",
+  "batch": "rework2-Q5-012"
  },
  "stove": {
   "text": "做饭的灶台（gas stove 燃气灶，美式，英式说 cooker）；烧木头、煤取暖的铁炉子（wood stove）。",
@@ -161664,8 +161664,8 @@
   "batch": "repair-B-059"
  },
  "suborn": {
-  "text": "书面：用钱收买或唆使别人作伪证、干违法的事（收买证人）。",
-  "batch": "repair-C-046"
+  "text": "信封塞过去，明天你就说没看见：sub- 是底下，暗里来；多接 perjury、witness，法庭上用；bribe 给钱办什么都算，这个是叫人犯法、说假话。",
+  "batch": "rework2-Q5-011"
  },
  "subpoena": {
   "text": "拉丁语“在惩罚之下”：法院强制出庭作证的传票（be subpoenaed to testify 被传唤作证）；动词传唤。",
@@ -163100,8 +163100,8 @@
   "batch": "repair-B-042"
  },
  "surpassingly": {
-  "text": "书面：超乎寻常地、极其（美得出奇）。",
-  "batch": "repair-C-047"
+  "text": "站在她旁边，花都显得淡：surpass 是超过，把别的都比下去；接 beautiful、strange；诗里、老书里用；平常说 incredibly。",
+  "batch": "rework2-Q5-011"
  },
  "surplus": {
   "text": "sur 超 + plus 多：用完还剩下的余量（a trade surplus 贸易顺差），与 deficit（赤字）相对；形容词过剩的（surplus food 多余的食物）。",
@@ -164376,8 +164376,8 @@
   "batch": "rework2-Q3-015"
  },
  "systematical": {
-  "text": "有系统、有条理的，现在一般用 systematic。",
-  "batch": "repair-C-051"
+  "text": "比平常那个 systematic，多拖了个尾巴，意思一样：老书里见到不用查；自己写用短的；副词倒是 systematically，中间有 al。",
+  "batch": "rework2-Q5-012"
  },
  "systematically": {
   "text": "systematic 的副词：按一套方法、有条不紊地（一片一片地搜）；有计划、成体系地（长期系统性虐待）。",
@@ -167288,8 +167288,8 @@
   "batch": "repair-B-028"
  },
  "telecommuter": {
-  "text": "不去公司、在家通过网络远程办公的人。",
-  "batch": "repair-C-051"
+  "text": "commuter 天天挤车上班，tele 是远，他只走到书桌边：老一点的叫法，今天多说 remote worker；自己当老板的，是 freelancer。",
+  "batch": "rework2-Q5-012"
  },
  "telecoms": {
   "text": "-",
@@ -170432,8 +170432,8 @@
   "batch": "rework2-Q3-024"
  },
  "thriftless": {
-  "text": "书面：有钱就花、大手大脚、从不攒钱的。",
-  "batch": "repair-C-051"
+  "text": "发工资那天请客，第三天借钱：thrift 是会省，-less 是没有；书面；extravagant 是买贵的，这个是不会打算；反面 thrifty。",
+  "batch": "rework2-Q5-012"
  },
  "thrifty": {
   "text": "会过日子、精打细算不乱花钱的（勤俭持家）；比 stingy 是褒义。",
@@ -171704,8 +171704,8 @@
   "batch": "repair-D-026"
  },
  "tined": {
-  "text": "叉子、耙子等带尖齿的（三齿叉 a three-tined fork）。",
-  "batch": "repair-C-051"
+  "text": "叉子前头，一根根尖的：tine 是那根尖；前头加数字，three-tined；鹿角的分叉也叫 tine；跟 tin（锡）没关系；木桩的尖用 pointed。",
+  "batch": "rework2-Q5-012"
  },
  "tinfoil": {
   "text": "tin 锡 + foil 箔：包食物、烤东西用的锡纸，现多为铝箔；tinfoil hat 讽刺阴谋论者。",
@@ -177232,8 +177232,8 @@
   "batch": "2026-12-19-collection"
  },
  "ulcerate": {
-  "text": "皮肤或黏膜破溃形成溃疡（胃壁溃疡）。",
-  "batch": "repair-C-051"
+  "text": "嘴里那块白的，喝口橙汁就疼：破了一直不合口；说胃、腿、嘴，医生用；ulcer 是那个口子；割一刀的新伤，是 wound。",
+  "batch": "rework2-Q5-012"
  },
  "ulceration": {
   "text": "-",
@@ -177288,8 +177288,8 @@
   "batch": "repair-E-015"
  },
  "ultramundane": {
-  "text": "书面：超出这个尘世、凡人世界之外的。",
-  "batch": "repair-C-051"
+  "text": "ultra 是越过，mundane 是人间的、平常的：说灵魂、神的那一头；很少见；extraterrestrial 是外星来的，还在这个宇宙里。",
+  "batch": "rework2-Q5-012"
  },
  "ultrasonic": {
   "text": "频率高于人耳能听到范围的超声波的（超声波清洗、蝙蝠回声定位）。",
@@ -178516,8 +178516,8 @@
   "batch": "repair-B-084"
  },
  "undistorted": {
-  "text": "没有被扭曲、保持原样的（不失真的音质、未经歪曲的事实）。",
-  "batch": "repair-C-046"
+  "text": "镜子平，脸就不歪：tort 是拧，没被拧过；说声音、图像、事实；哈哈镜里的那种，正是 distorted；accurate 是量得准，不管变没变形。",
+  "batch": "rework2-Q5-011"
  },
  "undisturbed": {
   "text": "un + disturbed：没人来打扰的（一觉睡到天亮）；东西原封不动、没人碰过的（几百年没人动过的古墓）。",
@@ -178648,8 +178648,8 @@
   "batch": "repair-E-005"
  },
  "unexceptionable": {
-  "text": "书面：挑不出任何毛病、无可指摘的（中规中矩的表现）。",
-  "batch": "repair-C-047"
+  "text": "老师从头看到尾，没画一道红：take exception 是有意见，这个叫人提不出意见；不是说出色；unexceptional 是平平常常，差几个字母。",
+  "batch": "rework2-Q5-011"
  },
  "unexceptional": {
   "text": "平常的。unexceptionable 是无可指摘的。",
@@ -178968,8 +178968,8 @@
   "batch": "rework2-Q5-002"
  },
  "unimpassioned": {
-  "text": "不带激情、冷静克制的（平静地陈述事实）。",
-  "batch": "repair-C-051"
+  "text": "念自己的判决，像念菜单：passion 是激情，一点没有；说讲话、口气，不褒不贬；dispassionate 是故意放开感情，好公平；书面。",
+  "batch": "rework2-Q5-012"
  },
  "unimpeachable": {
   "text": "查了三遍，一根头发也挑不出：impeach 是弹劾、质疑，动不了他；说人品、证据、来源；比 reliable 重得多，正式。",
@@ -179388,8 +179388,8 @@
   "batch": "repair-B-041"
  },
  "unpremeditated": {
-  "text": "事先没有计划、一时冲动的（非预谋的过失）。",
-  "batch": "repair-C-047"
+  "text": "吵着吵着，顺手抄起瓶子：pre- 是先，没先想过；法庭上能轻判；说一句好话、一首诗脱口而出也行；随口编的多说 impromptu。",
+  "batch": "rework2-Q5-011"
  },
  "unprepared": {
   "text": "老师叫到你，书都没翻过：说事前没做功课，也说心里没料到；ill-prepared 是准备了，可不够；后头接 for；临时发挥得好，那叫 improvise。",
@@ -179492,8 +179492,8 @@
   "batch": "repair-E-036"
  },
  "unregenerate": {
-  "text": "书面：不思悔改、顽固守旧的（死不悔改的老顽固）。",
-  "batch": "repair-C-046"
+  "text": "神父劝了三十年，他照样喝：regenerate 是重生，他没重生；老式、带点打趣；接 smoker、sinner；unrepentant 说一件错事，这个说一辈子。",
+  "batch": "rework2-Q5-011"
  },
  "unregulated": {
   "text": "没有政府或机构管着、想怎么来就怎么来的（无人监管的市场、野蛮生长的行业）。",
@@ -179604,12 +179604,12 @@
   "batch": "repair-C-025"
  },
  "unscrupulously": {
-  "text": "毫无道德顾忌、不择手段地（不择手段地敛财）。",
-  "batch": "repair-C-051"
+  "text": "老太太的养老钱，照样骗：scruple 是心里那点过不去，他没有；illegally 只说犯法，这个钻空子没犯法也算；反面 scrupulously，一丝不苟。",
+  "batch": "rework2-Q5-012"
  },
  "unscrupulousness": {
-  "text": "为了捞好处什么道德底线都不顾的作风。",
-  "batch": "repair-C-051"
+  "text": "踩着人往上走，头都不回：scruple 本是尖石子，像在鞋里硌着你，他没这感觉；说商人、政客；dishonesty 是撒谎，这个手段更多。",
+  "batch": "rework2-Q5-012"
  },
  "unseasonably": {
   "text": "跟季节不相称、反常地（十二月却反常地温暖 unseasonably warm）。",
@@ -180008,8 +180008,8 @@
   "batch": "repair-C-015"
  },
  "unwonted": {
-  "text": "书面：不同寻常、不常见的（他罕见的沉默）。",
-  "batch": "repair-C-047"
+  "text": "话最多的那个，今天一声不吭：wont 是老词，习惯；跟平时的他对不上；放名词前；不是 unwanted（没人要），差一个字母。",
+  "batch": "rework2-Q5-011"
  },
  "unworkable": {
   "text": "图纸很漂亮，门却推不开：说计划、规矩、法律，一到真做就卡住；impossible 是根本没门，这个是纸上还说得通；反面 workable。",
@@ -180780,8 +180780,8 @@
   "batch": "repair-B-008"
  },
  "user-friendly": {
-  "text": "设计得让普通用户一看就会用的（操作简单的界面）。",
-  "batch": "repair-C-051"
+  "text": "没看说明书，奶奶也点开了：对用的人客气；说软件、表格、网站；easy 只说不难，这个是替你想过；反面常说 clunky。",
+  "batch": "rework2-Q5-012"
  },
  "username": {
   "text": "-",
@@ -180892,8 +180892,8 @@
   "batch": "repair-E-027"
  },
  "uxorious": {
-  "text": "书面：过分宠爱妻子、对她百依百顺的（宠妻狂魔）。",
-  "batch": "repair-C-051"
+  "text": "uxor 是拉丁语的“妻子”，她一皱眉，他就去倒茶：只说丈夫，笑他过头；书面；henpecked 是怕，这个是爱；loving 是正好。",
+  "batch": "rework2-Q5-012"
  },
  "v sign": {
   "text": "手心朝外竖起食指中指是胜利手势；在英国手背朝外做这个手势是侮辱人。",
@@ -181796,8 +181796,8 @@
   "batch": "repair-B-032"
  },
  "versemonger": {
-  "text": "贬义：专写蹩脚诗、打油诗凑数的三流诗人。",
-  "batch": "repair-C-051"
+  "text": "verse 是诗，monger 是小贩，像鱼贩 fishmonger，论斤卖：为生日、广告凑韵脚；挖苦话；正经写诗的是 poet。",
+  "batch": "rework2-Q5-012"
  },
  "version": {
   "text": "来自拉丁语“转”，核心是“换一个样子的同一个”：软件改了几回，是版本；同一件事从他嘴里出来，是他的说法；同一本书转成别的话，是译本，转成电影，是改编版。",
@@ -181920,8 +181920,8 @@
   "batch": "repair-D-029"
  },
  "vesture": {
-  "text": "文学用语：衣服、服装，或覆盖在表面的东西。",
-  "batch": "repair-C-051"
+  "text": "老画里，袍子一直拖到地：vest 是穿，圣经、老诗里的衣服；也说地上盖的草、雪；平常说 clothes；教士做礼拜那身，是 vestments。",
+  "batch": "rework2-Q5-012"
  },
  "vet": {
   "text": "两个来源，都是长词剪短的：一个是 veterinarian，给猫狗看病的，是兽医，像兽医查马那样把人的底细查一遍，是审查、核查；另一个是 veteran，美国口语里的退伍军人。",
@@ -182640,8 +182640,8 @@
   "batch": "repair-B-019"
  },
  "vitamine": {
-  "text": "维生素的旧拼法，现在写 vitamin。",
-  "batch": "repair-C-051"
+  "text": "vit 是生命，amine 是一类化学物，起名的人以为都是这一类：后来发现不是，就去掉了 e；今天写 vitamin。",
+  "batch": "rework2-Q5-012"
  },
  "vitiate": {
   "text": "vitium 缺陷：削弱、损害质量效果（vitiated by errors 被错误削弱，一颗老鼠屎坏了一锅粥）；让合同、协议失效作废。",
@@ -182668,8 +182668,8 @@
   "batch": "repair-E-037"
  },
  "vituperate": {
-  "text": "书面：用尖酸恶毒的言语破口大骂、痛骂别人。",
-  "batch": "repair-C-051"
+  "text": "脸涨红，一个难听字接一个：骂个没完，存心伤人；很书面，常见的是 vituperation；criticize 讲道理，scold 是大人说孩子。",
+  "batch": "rework2-Q5-012"
  },
  "vituperative": {
   "text": "书面：充满谩骂、言辞恶毒的（破口大骂的评论）；比 abusive 更书面。",
@@ -188700,8 +188700,8 @@
   "batch": "repair-P1-027"
  },
  "world-class": {
-  "text": "放在全球范围比也排得上顶尖的（奥运冠军级运动员、国际顶级酒店）。",
-  "batch": "repair-C-051"
+  "text": "拿到哪国比，都站得上台：说球员、医院、大学；广告里用滥了，听着打点折；world-famous 是出名，不一定真好。",
+  "batch": "rework2-Q5-012"
  },
  "world-weary": {
   "text": "world + weary 厌倦：看透世事、对什么都提不起兴趣的。",
@@ -189360,8 +189360,8 @@
   "batch": "repair-E-037"
  },
  "xenophobe": {
-  "text": "一看到外国人就害怕或敌视、极端排外的人。",
-  "batch": "repair-C-051"
+  "text": "xeno 是外人，phobe 是怕的人：听见别国话，就说滚回去；racist 看肤色，他看是不是外来的；这种心理是 xenophobia。",
+  "batch": "rework2-Q5-012"
  },
  "xenophobia": {
   "text": "xeno 是外人，phobia 是怕，怕着怕着就成了恨：骂移民、赶外国人；racism 看肤色，这个看你是不是外头来的；不是真的病。",
@@ -189528,8 +189528,8 @@
   "batch": "repair-P1-039"
  },
  "year-round": {
-  "text": "一年到头都有的、常年的（四季开放的景区）。",
-  "batch": "repair-C-051"
+  "text": "冬天泳池也冒着热气开着：从一月转一圈到十二月，不停；说景点、工作、水果；annual 是一年一回，差得远；反面 seasonal。",
+  "batch": "rework2-Q5-012"
  },
  "yearbook": {
   "text": "year + book：美国高中毕业纪念册，印着每个人的照片和留言（sign my yearbook 给我的纪念册签名）；年鉴。",
