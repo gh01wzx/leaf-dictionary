@@ -258,11 +258,11 @@ Y|ambulate|★动词：行走，走动（正式或医学用语）
 Y|epidermal|★形容词：表皮的
 Y|ornithological|★形容词：鸟类学的
 Y|hypodermis|★名词：皮下组织
-Y|impartiality|★名词：公正，不偏不倚
+Y|transubstantiate|★动词：（宗教）使变体（成圣体圣血）；使变质
 Y|psychopathic|★形容词：精神变态的，冷血无情的
 Y|especial|★形容词：特别的，格外的（正式）
-Y|hallucinatory|★形容词：幻觉的，引起幻觉的
-Y|persecutor|★名词：迫害者
+Y|eulogist|★名词：致悼词者；颂扬者
+Y|straitlaced|★形容词：古板拘谨的，道德上过于严格的
 N|greenish|★形容词：略带绿色的，浅绿的
 N|flagpole|★名词：旗杆
 N|chessboard|★名词：（国际象棋）棋盘
