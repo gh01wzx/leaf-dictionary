@@ -1776,8 +1776,8 @@
   "batch": "repair-B-011"
  },
  "accomplice": {
-  "text": "协助犯罪的同伙、帮凶（望风的同伙）；比 partner 带犯罪含义。",
-  "batch": "repair-C-014"
+  "text": "他进去抢，那人在车里等着：没动手也算一份；法庭和新闻里的词；partner 做生意、过日子都行，这个只在坏事里；玩笑也用，说一起偷吃的人。",
+  "batch": "rework2-Q6C-003"
  },
  "accomplish": {
   "text": "把定下的事情完成、做到（accomplish a goal）；比 finish 更强调成就感，形容词 accomplished 是“有造诣的”。",
@@ -4116,8 +4116,8 @@
   "batch": "rework2-Q3-025"
  },
  "airy-fairy": {
-  "text": "叠韵词：英国口语，空想、不切实际的。",
-  "batch": "repair-E-031"
+  "text": "计划写着改变世界，没写钱：像仙女，脚不沾地；两半押着韵，听着就轻飘；说计划、说人都行，是嫌；美国人少说。",
+  "batch": "rework2-Q6E-002"
  },
  "aisle": {
   "text": "飞机、教堂、超市座位或货架之间的过道（aisle seat 靠过道的座位）；walk down the aisle 是结婚；s 不发音。",
@@ -5240,8 +5240,8 @@
   "batch": "repair-C-037"
  },
  "amaze": {
-  "text": "让人惊讶到赞叹的（魔术让观众惊叹）；比 surprise 更强、更带佩服。",
-  "batch": "repair-C-002"
+  "text": "魔术师掏出鸽子，全场“哇”：主语是叫人吃惊的那件事；人自己吃惊，要说 be amazed；surprise 只是没想到，这个嘴都合不上，还带佩服。",
+  "batch": "rework2-Q6C-002"
  },
  "amazed": {
   "text": "amaze 的形容词：人感到惊奇、不敢相信的，比 surprised 更强，形容人；让人惊奇的东西用 amazing。",
@@ -5560,8 +5560,8 @@
   "batch": "rework2-Q5-011"
  },
  "ampersand": {
-  "text": "源自学童背字母表时念的 and per se and：& 符号，其形是拉丁语 et 的连写。",
-  "batch": "repair-E-027"
+  "text": "像个扭着身子的 8，店招牌上写 Smith & Son：替 and 省地方；据说小学生背字母背到它，念 and per se and，念糊了就成了这个词；写作文别用。",
+  "batch": "rework2-Q6E-002"
  },
  "amphetamine": {
   "text": "让人亢奋、不困不饿的苯丙胺类兴奋剂，易成瘾，冰毒也属这一类。",
@@ -6252,8 +6252,8 @@
   "batch": "rework2-Q3-025"
  },
  "annoyed": {
-  "text": "被小事惹得有点恼火、不耐烦的；比 angry 轻，比 irritated 差不多。",
-  "batch": "repair-C-002"
+  "text": "闹钟响第三遍，他翻个白眼：小火苗，过会儿就灭；angry 是真发火了，会摔门；人用 -ed，烦人的那件事用 annoying。",
+  "batch": "rework2-Q6C-002"
  },
  "annual": {
   "text": "每年一次的、年度的（annual report 年报）；名词是年刊；植物学里一年生的植物也叫 annual。",
@@ -7024,8 +7024,8 @@
   "batch": "repair-B-100"
  },
  "apothegm": {
-  "text": "美式拼法：简短精辟的格言、警句；比 aphorism 同义更少见。",
-  "batch": "repair-C-048"
+  "text": "刻在石头上，一句就够，“知识就是力量”那种：短，硬，像命令；很少见，拼法英国还多两个字母；同类里 aphorism 常见，proverb 是老百姓口里传的。",
+  "batch": "rework2-Q6C-002"
  },
  "apotheosis": {
   "text": "apo + theos 神：把人捧成神、神化（罗马皇帝死后被封神）；比喻某种东西发展到最高峰、最完美的典范（the apotheosis of elegance 优雅的极致）。",
@@ -7504,8 +7504,8 @@
   "batch": "repair-C-003"
  },
  "arbitrator": {
-  "text": "双方争执不下时被请来做出裁决的仲裁人；比 mediator 有权做裁决。",
-  "batch": "repair-C-024"
+  "text": "两家公司吵完，听他念那张纸：他写什么，两边都得照办，像个请来的法官；只劝、不能定的，是 mediator；球场上吹哨的是 referee。",
+  "batch": "rework2-Q6C-002"
  },
  "arbor": {
   "text": "花园里让藤蔓攀爬、形成一片阴凉的拱形棚架或凉亭，英式拼作 arbour。",
@@ -9172,8 +9172,8 @@
   "batch": "cleanup-2026-12-20"
  },
  "ass-kisser": {
-  "text": "粗俗口语，拍马屁的人，同 brown-noser。",
-  "batch": "repair-E-031"
+  "text": "老板刚咳一声，他水已经递上：背后骂的；粗，照字面想就够难听；英国 arse-licker；干净一点，suck-up；正经写 sycophant。",
+  "batch": "rework2-Q6E-002"
  },
  "assail": {
   "text": "as + sail 跳：猛烈抨击（遭评论家猛批），比 attack 更书面；疑虑、恐惧缠扰（assailed by doubts 疑虑重重）。",
@@ -9248,8 +9248,8 @@
   "batch": "repair-B-067"
  },
  "assertiveness": {
-  "text": "敢于表达自己的观点和需求、不卑不亢（学会拒绝的自信）；比 aggressiveness 不冒犯人。",
-  "batch": "repair-C-026"
+  "text": "“这个时间不行，我周三可以”：话说清楚，不吼，也不道歉；公司花钱请人教这个；吼着抢着，就成了 aggressiveness；闷着不说是 passive。",
+  "batch": "rework2-Q6C-002"
  },
  "assess": {
   "text": "“评估”（判断价值、质量、程度）；估算费用。比 evaluate 常用于正式评定。",
@@ -9428,8 +9428,8 @@
   "batch": "repair-B-072"
  },
  "astonished": {
-  "text": "惊讶得说不出话的（对他的才华大吃一惊）；比 surprised 强，比 shocked 少负面。",
-  "batch": "repair-C-009"
+  "text": "杯子举在半空，忘了喝：听说哑孩子忽然会唱歌那种；surprised 轻得多，来个电话也算；shocked 多半是坏消息；人用 -ed，那件事用 astonishing。",
+  "batch": "rework2-Q6C-003"
  },
  "astonishing": {
   "text": "astonish 的形容词：让人惊得目瞪口呆的（an astonishing achievement 惊人的成就），比 surprising 强得多。",
@@ -10560,8 +10560,8 @@
   "batch": "repair-B-032"
  },
  "attendee": {
-  "text": "出席会议、活动的人（与会者、参会人员）；比 participant 不一定积极参与。",
-  "batch": "repair-C-012"
+  "text": "脖子上挂牌子，领一只布袋：人到了就算，坐后排睡觉也算；participant 得动手、得开口；会议的邮件里常见；婚礼上来的人叫 guest。",
+  "batch": "rework2-Q6C-002"
  },
  "attent": {
   "text": "古旧用语：专心的、注意的，现代用 attentive。",
@@ -10860,8 +10860,8 @@
   "batch": "repair-C-024"
  },
  "aureole": {
-  "text": "圣像头部或全身周围的光环，也指日月周围的光晕。",
-  "batch": "repair-C-041"
+  "text": "老画里，圣人头后面一圈金：有时连身子也围住；太阳、月亮外面那一圈也叫它；平常说 halo 就够；乳头周围那圈是 areola，拼法差不多，别写错。",
+  "batch": "rework2-Q6C-002"
  },
  "aureus": {
   "text": "拉丁语“金色的”：古罗马的金币就叫 aureus；医学里金黄色葡萄球菌因菌落呈金黄色得名，常简称 S. aureus。",
@@ -11260,8 +11260,8 @@
   "batch": "repair-B-096"
  },
  "avuncular": {
-  "text": "像慈祥的叔伯一样和蔼亲切、爱照顾晚辈的。",
-  "batch": "repair-C-039"
+  "text": "老主播松松领带，像邻居大伯：慢声慢气，听着踏实；多说上了年纪的男人；词里头就藏着“舅舅”；父亲那种管着你的，是 paternal。",
+  "batch": "rework2-Q6C-002"
  },
  "aw": {
   "text": "看到小猫小狗时的“哎呀”（Aww, so cute! 好可爱）；失望、撒娇抗议时的“哎”（Aw, come on! 哎呀，别这样嘛）。",
@@ -12400,8 +12400,8 @@
   "batch": "repair-E-020"
  },
  "balaclava": {
-  "text": "源自克里米亚战争的巴拉克拉瓦战役，英军在严寒中戴这种头套：只露眼睛或脸的毛线头罩。",
-  "batch": "repair-E-022"
+  "text": "银行监控里，只看得见两只眼：滑雪的也戴，暖和；据说得名于克里米亚的一个镇，英国兵在那儿冻着打过仗；只遮口鼻的是 mask。",
+  "batch": "rework2-Q6E-002"
  },
  "balance": {
   "text": "拉丁语字面是“两只秤盘”，想成“两只秤盘一样重”：是平衡，人站得稳是平衡能力，东西就是天平；两头放上去比比，是权衡；进账和出账一比，多出来的那点，是余额、结余。",
@@ -12576,8 +12576,8 @@
   "batch": "rework2-Q4-013"
  },
  "balls-up": {
-  "text": "英国粗俗口语：把事情彻底搞砸，make a balls-up of it。",
-  "batch": "repair-E-031"
+  "text": "婚礼请帖，日子印错了，两百张：是人弄的，不是运气；英国粗话；动词分开写，balls up；美国说 screw-up，不粗的 mix-up。",
+  "batch": "rework2-Q6E-002"
  },
  "ballsy": {
   "text": "balls 俚语指睾丸 + -y：有种的、胆大敢拼的，口语，略粗。",
@@ -13396,8 +13396,8 @@
   "batch": "repair-E-020"
  },
  "bassinet": {
-  "text": "法语 berceau 摇篮的小称：带罩篷、放新生儿睡的小篮床。",
-  "batch": "repair-E-015"
+  "text": "床边一只小篮子，盖着半个篷，里头睡着刚生的：几个月就睡不下了，得换 crib；飞机上也能要一个，挂在前排墙上。",
+  "batch": "rework2-Q6E-002"
  },
  "bassist": {
   "text": "-",
@@ -13688,8 +13688,8 @@
   "batch": "repair-B-084"
  },
  "bazooka": {
-  "text": "源自美国喜剧演员伯恩斯自制的一种管状乐器：二战美军的肩扛式反坦克火箭筒。",
-  "batch": "repair-E-018"
+  "text": "一根管子扛在肩上，后头喷火，打坦克：二战美国兵用；据说名字来自一个喜剧演员自己做的怪喇叭；美国还有种泡泡糖也叫它。",
+  "batch": "rework2-Q6E-002"
  },
  "be": {
   "text": "英语里最基本的“连接号”：把主语和身份、状态、位置连起来（是、在、存在）；当助动词时撑起进行时和被动语态。",
@@ -15472,8 +15472,8 @@
   "batch": "rework2-Q5-011"
  },
  "bedlam": {
-  "text": "吵吵嚷嚷、乱成一锅粥的场面（演唱会散场时一片混乱），源自伦敦一家疯人院的名字。",
-  "batch": "repair-C-038"
+  "text": "三十个孩子，一只跑进来的狗：叫的、跳上桌的都有；据说本来是伦敦一家疯人院的名字；chaos 可以不出声，这个一定吵。",
+  "batch": "rework2-Q6C-002"
  },
  "bedouin": {
   "text": "阿拉伯语“沙漠居民”：赶着骆驼在沙漠中逐水草而居的阿拉伯游牧民族。",
@@ -15796,8 +15796,8 @@
   "batch": "rework2-Q6P1-005"
  },
  "begonia": {
-  "text": "以法国殖民地官员贝贡命名：叶片常不对称、花色艳丽的秋海棠。",
-  "batch": "repair-E-012"
+  "text": "叶子一边大一边小，花像揉过的纸：阴凉的窗台也开；据说得名于一个叫贝贡的法国官员；中文叫秋海棠，跟苹果那家的海棠不是一家。",
+  "batch": "rework2-Q6E-002"
  },
  "begotten": {
   "text": "beget 生育的过去分词：文学或圣经用语，his only begotten son 是独生子。",
@@ -16024,8 +16024,8 @@
   "batch": "rework2-Q4-008"
  },
  "belladonna": {
-  "text": "意大利语“美丽的女人”：旧时女人用它的汁液放大瞳孔显得美，其实有剧毒。",
-  "batch": "repair-E-026"
+  "text": "黑果子亮得像樱桃，有剧毒：意大利语“漂亮女人”；据说从前的小姐往眼里滴它，瞳孔变大，看着美；眼科药水里还有它的成分。",
+  "batch": "rework2-Q6E-002"
  },
  "bellboy": {
   "text": "-",
@@ -16748,8 +16748,8 @@
   "batch": "rework2-Q4-014"
  },
  "betwixt": {
-  "text": "古英语：between 的古体，betwixt and between 是不上不下、两头不靠。",
-  "batch": "repair-E-021"
+  "text": "莎士比亚戏里才听得见，两棵树中间，他说 betwixt；如今只剩 betwixt and between，不上不下，像十四岁；平时说 between 就好。",
+  "batch": "rework2-Q6E-002"
  },
  "betwixt and between": {
   "text": "-",
@@ -17952,8 +17952,8 @@
   "batch": "repair-D-036"
  },
  "biro": {
-  "text": "得名于匈牙利发明者比罗：英国口语里泛指圆珠笔。",
-  "batch": "repair-E-001"
+  "text": "填表时借来的那支圆珠笔：据说得名于匈牙利发明者比罗；本是牌子，叫着叫着成了通名；美国人听不懂，他们说 ballpoint 或 pen。",
+  "batch": "rework2-Q6E-002"
  },
  "birth": {
   "text": "出生；事物的诞生、起源（the birth of a nation）；生在什么家庭就是出身（by birth 就出身而言）；give birth to 是生孩子。",
@@ -18496,8 +18496,8 @@
   "batch": "repair-B-064"
  },
  "blarney": {
-  "text": "源自爱尔兰布拉尼城堡的石头，传说亲吻它就能口吐莲花：甜言蜜语、哄人的话。",
-  "batch": "repair-E-028"
+  "text": "“你比你女儿还年轻”：听着假，心里还是美；据说爱尔兰有块石头，倒挂着亲一口，嘴就甜了；逗人开心的多，flattery 可能真想要你什么。",
+  "batch": "rework2-Q6E-002"
  },
  "blase": {
   "text": "法语 blasé“厌倦了的”：见多了而对什么都无所谓的，比 indifferent 带一点世故。",
@@ -18744,8 +18744,8 @@
   "batch": "repair-B-090"
  },
  "blissfully": {
-  "text": "幸福地；blissfully unaware 是浑然不知。",
-  "batch": "2026-12-20-round-07"
+  "text": "背上贴着纸条，还哼着歌走：什么都不知道，所以开心；最常跟 unaware、ignorant；说安静也行，blissfully quiet，孩子刚睡着那种。",
+  "batch": "rework2-Q6E-002"
  },
  "blister": {
   "text": "新鞋磨脚、烫伤后皮肤鼓起的水泡（get blisters 起泡）；油漆起泡；药片的泡罩包装；blistering 是酷热的、猛烈的（blistering pace 飞快的速度）。",
@@ -19228,8 +19228,8 @@
   "batch": "repair-D-029"
  },
  "blowjob": {
-  "text": "粗俗俚语，口交的说法，正式场合不用。",
-  "batch": "repair-E-024"
+  "text": "黄片里、更衣室里才听见的词：用嘴；blow 照字面是吹，其实不吹；看医生、上课说 oral sex；对不熟的人说，是骚扰。",
+  "batch": "rework2-Q6E-002"
  },
  "blowout": {
   "text": "一下子爆开：车胎在路上爆，油井喷上天；比分也能炸开，赢三十分就是大胜；钱包炸开，大吃大喝一顿；吹风机把头发吹得蓬起来，是吹风造型。",
@@ -19688,8 +19688,8 @@
   "batch": "cleanup-2026-12-20"
  },
  "bog-standard": {
-  "text": "来历不明的英国口语：毫无特色、再普通不过的。",
-  "batch": "repair-E-032"
+  "text": "白墙，铁架床，一盏灯，该有的有，多的没有：不坏，也没法夸；英国人的口气，有点嫌；bog 又是厕所又是泥塘，怎么来的没人说得准。",
+  "batch": "rework2-Q6E-002"
  },
  "bogey": {
   "text": "核心是“躲在暗处的讨厌鬼”：吓小孩的，是妖怪；雷达上来路不明的，是敌机；据说从前打高尔夫想象有个鬼陪着比，输它一杆，是高于标准杆一杆；藏在鼻孔里的那块，也像小讨厌鬼，是鼻屎。",
@@ -20744,8 +20744,8 @@
   "batch": "cleanup-2026-12-20"
  },
  "bowdlerize": {
-  "text": "删去书中不雅内容使其“干净”，源自删改莎剧的鲍德勒博士，常带贬义。",
-  "batch": "repair-C-048"
+  "text": "莎士比亚剧本，脏话全换成“哎呀”：怕教坏孩子，剪得没了味；据说得名于干过这事的英国医生鲍德勒；censor 是官方不让看，这个是替你弄干净。",
+  "batch": "rework2-Q6C-002"
  },
  "bowel": {
   "text": "核心是“肚子最里头那一截”：弯弯绕绕的，是肠，医生问你大便好不好就用它；大船、大楼、地球也有这么个又深又黑、一般人进不去的地方，是内部、深处；gut 口语得多。",
@@ -20908,8 +20908,8 @@
   "batch": "repair-P1-029"
  },
  "boysenberry": {
-  "text": "以美国果农博伊森命名：黑莓、覆盆子、罗甘莓杂交出的紫黑色大浆果。",
-  "batch": "repair-E-032"
+  "text": "像胖了一圈的黑莓，紫得发黑，一碰就破：所以店里少见鲜的，多做成果酱、冰淇淋；几种莓子杂交出来的；据说得名于加州的果农博伊森。",
+  "batch": "rework2-Q6E-002"
  },
  "bozo": {
   "text": "来历不明的美国俚语，因电视小丑博佐流行：傻瓜、笨蛋，带嘲弄。",
@@ -20964,8 +20964,8 @@
   "batch": "repair-C-001"
  },
  "braggadocio": {
-  "text": "书面：空洞的大话、吹牛（虚张声势的狂言），源自斯宾塞史诗中的吹牛人物。",
-  "batch": "repair-C-042"
+  "text": "拳击手赛前指着镜头，“三十秒！”：嗓门大，手势大，里头多半是空的；据说出自一首英国长诗里一个爱吹的人；bragging 天天听，这个像演戏。",
+  "batch": "rework2-Q6C-002"
  },
  "braggart": {
   "text": "总爱吹嘘自己的人、吹牛大王；比 boaster 更带贬义。",
@@ -21172,8 +21172,8 @@
   "batch": "rework2-Q3-028"
  },
  "brattish": {
-  "text": "像被惯坏的熊孩子一样任性、没规矩的。",
-  "batch": "repair-C-048"
+  "text": "超市地上打滚，要那块糖：不给就尖叫；说大人也行，三十岁还摔门；brat 就是这种孩子；naughty 有时还可爱，这个只剩讨厌。",
+  "batch": "rework2-Q6C-002"
  },
  "bratty": {
   "text": "brat 小屁孩 + -y：被宠坏、任性没规矩的。",
@@ -21184,8 +21184,8 @@
   "batch": "repair-E-019"
  },
  "bravado": {
-  "text": "故作勇敢、虚张声势的逞强（嘴上不怕，心里发虚）；比 courage 是装出来的。",
-  "batch": "repair-C-018"
+  "text": "腿在抖，嘴上说“就这？”：演给别人看的；courage 是真不怕，或者怕也去做；多说年轻男的，一群人里最容易犯；不能加 s。",
+  "batch": "rework2-Q6C-002"
  },
  "brave": {
   "text": "敢面对危险、痛苦的勇敢（a brave firefighter），比 courageous 口语；动词顶着恶劣条件去做（brave the storm 冒着暴风雨）。",
@@ -23008,8 +23008,8 @@
   "batch": "rework2-Q3-021"
  },
  "buffoon": {
-  "text": "举止可笑、像小丑一样的人（政坛上的小丑）。",
-  "batch": "repair-C-035"
+  "text": "总统演讲，裤子拉链开着，自己还得意：人笑他，不是跟他笑；多骂有权有势的；clown 可以是正经职业，有时还是夸，这个只有贬。",
+  "batch": "rework2-Q6C-002"
  },
  "buffoonery": {
   "text": "意大利语 buffone 小丑：插科打诨、出洋相的胡闹。",
@@ -25412,8 +25412,8 @@
   "batch": "repair-B-043"
  },
  "camellia": {
-  "text": "以耶稣会传教士植物学家卡梅尔命名：冬春开花、花瓣层叠的山茶花。",
-  "batch": "repair-E-008"
+  "text": "冬天开，掉就整朵掉，不是一瓣瓣：叶子油亮，喝的茶是它的近亲；据说得名于一位叫卡梅尔的传教士；香奈儿爱用的白花就是它。",
+  "batch": "rework2-Q6E-002"
  },
  "cameo": {
   "text": "核心是“小小一块却很抢眼”：贝壳、玛瑙上雕出一个侧脸，别在领口，是浮雕宝石；电影里大明星只露脸几秒，观众却都认得，是客串，也指短暂露面。",
@@ -25748,8 +25748,8 @@
   "batch": "repair-C-026"
  },
  "cannibalistic": {
-  "text": "cannibal 源自哥伦布对加勒比人 Carib 的称呼：吃同类的。",
-  "batch": "repair-E-018"
+  "text": "母螳螂回过头，把公的吃了：自己吃自己那一类；据说是哥伦布听岔了加勒比人的名字；说公司出新货抢自家旧货，也用它。",
+  "batch": "rework2-Q6E-002"
  },
  "canning": {
   "text": "can 罐头 + -ing：把食物装罐、密封杀菌保存的工艺。",
@@ -25800,8 +25800,8 @@
   "batch": "2026-12-19-collection"
  },
  "canoodle": {
-  "text": "来历不明的口语：搂搂抱抱、卿卿我我。",
-  "batch": "repair-E-028"
+  "text": "电影院后排，爆米花没人吃：搂着，蹭着，亲两下，到此为止；小报说明星爱用它，带点逗；真上床不是它；make out 是一直亲。",
+  "batch": "rework2-Q6E-002"
  },
  "canopy": {
   "text": "床、摊位上方撑起的顶篷；雨林最上层连成一片的树冠层；战斗机的座舱罩。",
@@ -25832,8 +25832,8 @@
   "batch": "repair-D-018"
  },
  "cantina": {
-  "text": "西班牙语：墨西哥或美国西南部的小酒馆。",
-  "batch": "repair-E-013"
+  "text": "推开弹簧门，吉他，龙舌兰，赌牌的抬了下头：西部片里总在这儿打起来；《星球大战》里外星人喝酒的那间也叫它；学校、厂里吃饭的是 canteen。",
+  "batch": "rework2-Q6E-002"
  },
  "canto": {
   "text": "但丁《神曲》、拜伦长诗这类长篇叙事诗分成的篇章。",
@@ -27568,8 +27568,8 @@
   "batch": "rework2-Q3-022"
  },
  "catharsis": {
-  "text": "通过哭泣、艺术把压抑的情绪释放出来（看完悲剧后的情感宣泄），源自亚里士多德。",
-  "batch": "repair-C-029"
+  "text": "电影散场，哭了一鼻子，轻松了：憋着的倒出来，心里像洗过；据说亚里士多德说悲剧就靠这个；光是发脾气叫 venting，倒完不一定舒服。",
+  "batch": "rework2-Q6C-002"
  },
  "cathartic": {
   "text": "catharsis（希腊语“净化”）：像大哭一场一样把压抑的情绪宣泄出来、让人释怀的（a cathartic experience）；医学上导泻的、泻药。",
@@ -32660,8 +32660,8 @@
   "batch": "repair-E-009"
  },
  "coli": {
-  "text": "E. coli 是 Escherichia coli 的缩写，以德国医生埃舍里希命名，coli 指“结肠的”：大肠杆菌。",
-  "batch": "repair-E-003"
+  "text": "汉堡没煎熟，第二天拉肚子，多半怪它：coli 是“大肠的”，住在肠子里，大多不害人；前头总有个 E.，E 据说来自一位德国医生的姓。",
+  "batch": "rework2-Q6E-002"
  },
  "colic": {
   "text": "希腊语 kolon 结肠：婴儿无缘无故长时间哭闹的肠绞痛。",
@@ -32984,8 +32984,8 @@
   "batch": "rework2-Q3-032"
  },
  "coltish": {
-  "text": "像小马驹一样活泼好动又有点笨手笨脚的（手长脚长的少女）。",
-  "batch": "repair-C-047"
+  "text": "腿长得太快，跑起来像要散架：colt 是小公马，刚学会站；多说十几岁的姑娘，带着喜欢；只嫌笨是 clumsy，这个还有股撒欢的劲。",
+  "batch": "rework2-Q6C-002"
  },
  "columbine": {
   "text": "耧斗菜，花瓣像一群鸽子聚在一起（拉丁语“鸽子”）；它是科罗拉多州州花，1999 年发生枪击案的中学以此地名命名。",
@@ -34432,8 +34432,8 @@
   "batch": "rework2-Q5-011"
  },
  "complaisant": {
-  "text": "书面：一味顺从、讨好别人的（对丈夫过于顺从的妻子）；别和 complacent 混。",
-  "batch": "repair-C-047"
+  "text": "他说往东，她就笑着往东：怕人不高兴，什么都依；书里才用；看着像 complacent，那是自己得意、懒得动；平常说 obliging。",
+  "batch": "rework2-Q6C-002"
  },
  "complement": {
   "text": "com + ple 满：把缺的补满，两者搭配得相得益彰（酒和菜很配）；别和 compliment（称赞）混；语法上的补语。",
@@ -37776,8 +37776,8 @@
   "batch": "repair-B-088"
  },
  "countermand": {
-  "text": "书面：撤销已经下达的命令（上级收回成命）；比 cancel 专指命令。",
-  "batch": "repair-C-044"
+  "text": "“开火！”话音没落，“停！”：下了的命令，又一道命令收回来；多是军队、上级；cancel 什么都能取消，约会也行，这个只管命令。",
+  "batch": "rework2-Q6C-002"
  },
  "counterpart": {
   "text": "counter 对 + part：在另一方处于对应位置的人或物（the minister met his French counterpart 部长会见法国同级官员）。",
@@ -38400,8 +38400,8 @@
   "batch": "rework2-Q3-033"
  },
  "cranny": {
-  "text": "墙或岩石上的小裂缝，every nook and cranny 是每个角落。",
-  "batch": "repair-E-004"
+  "text": "硬币滚进墙缝，抠不出来：又细又暗，蜘蛛住的那种；几乎只跟 nook 一起说，nook 是能坐人的小角落，这个只塞得进手指。",
+  "batch": "rework2-Q6E-002"
  },
  "crap": {
   "text": "古时是筛下来的谷糠，核心是“没用，该扔的”：身子里排出来的，是屎；东西是垃圾、劣质的；话是废话，活是蹩脚的；事情坏了喊一声，是糟了；都粗，rubbish 干净些。",
@@ -38472,8 +38472,8 @@
   "batch": "repair-C-039"
  },
  "craw": {
-  "text": "嗉囊；stick in sb's craw 是难以接受。",
-  "batch": "2026-12-20-round-09"
+  "text": "鸡脖子底下鼓鼓一包，全是谷子：先存着，慢慢磨；咽不下去的气，也卡在这儿，sticks in my craw；鸟的这一包，crop 更常说。",
+  "batch": "rework2-Q6E-002"
  },
  "crawfish": {
   "text": "由法语 écrevisse 按英语音近改造而来：美国南方说法的淡水小龙虾，同 crayfish。",
@@ -38624,8 +38624,8 @@
   "batch": "rework2-Q3-024"
  },
  "credenza": {
-  "text": "意大利语“相信”，因旧时在餐边柜上先试吃以防下毒：靠墙放的矮柜。",
-  "batch": "repair-E-017"
+  "text": "老板身后那排矮柜，摆着奖杯：没有长腿，门是推的；据说从意大利语“信得过”来，从前主人喝之前，先叫人尝有没有毒；餐厅里装碗的叫 sideboard。",
+  "batch": "rework2-Q6E-002"
  },
  "credibility": {
   "text": "cred 是“相信”，核心是“说出来有人信”：专家、报纸、证人最看重它，撒一次谎就丢了，多少年都挣不回来；reliability 说出不出错，机器也能有，它主要说人和话。",
@@ -46560,8 +46560,8 @@
   "batch": "rework2-Q4-039"
  },
  "dissimulate": {
-  "text": "书面：掩饰真实的感情或意图（强颜欢笑）；比 dissemble 同义。",
-  "batch": "repair-C-046"
+  "text": "牌烂透了，脸上还笑眯眯：把有的藏起来；simulate 正好反着，没有的装成有；书面；平常说 hide your feelings；dissemble 也是这一类，同样少见。",
+  "batch": "rework2-Q6C-002"
  },
  "dissimulation": {
   "text": "dis- + simulate 假装：掩盖真实想法，装作没有；simulation 是装作有。",
@@ -47396,8 +47396,8 @@
   "batch": "2026-12-19-collection"
  },
  "doddle": {
-  "text": "英国口语：轻而易举的事，It's a doddle 是小菜一碟。",
-  "batch": "repair-E-008"
+  "text": "五分钟就考完，出来还在笑：英国人说一件事太容易；前面用 a，跟 piece of cake 一样；形容词用 easy；不是涂鸦，那是 doodle，只差一个字母。",
+  "batch": "rework2-Q6E-002"
  },
  "dodge": {
   "text": "“闪开躲避”（快速侧身）；逃避问题责任；口语逃避的伎俩。avoid 更泛。",
@@ -47584,8 +47584,8 @@
   "batch": "rework2-Q3-034"
  },
  "dolomite": {
-  "text": "以法国地质学家多洛米厄命名：白云石，意大利的多洛米蒂山脉主要由它构成。",
-  "batch": "repair-E-024"
+  "text": "阿尔卑斯那片山，傍晚变粉红，就是这种石头堆的：长得像石灰石，滴上酸却不怎么冒泡；据说得名于法国地质学家多洛米厄。",
+  "batch": "rework2-Q6E-002"
  },
  "dolorous": {
   "text": "文学用语：悲伤凄凉的（哀伤的旋律）；比 sorrowful 更古雅。",
@@ -50800,8 +50800,8 @@
   "batch": "repair-E-001"
  },
  "eavesdrop": {
-  "text": "躲在门后、墙边偷听别人说话（eavesdrop on 偷听谈话）；比 overhear 是有意的。",
-  "batch": "repair-C-021"
+  "text": "耳朵贴着门，大气不敢出：存心听的；公交车上无意飘进耳朵的，是 overhear；后面跟 on；用机器装在电话里听，叫 wiretap。",
+  "batch": "rework2-Q6C-002"
  },
  "eavesdropper": {
   "text": "-",
@@ -51288,8 +51288,8 @@
   "batch": "repair-D-015"
  },
  "effusive": {
-  "text": "热情洋溢、过分夸的（effusive praise）。",
-  "batch": "2026-12-20-round-07"
+  "text": "一进门先抱，夸了你十分钟：像水从锅沿漫出来，收不住；你有点不好意思；warm 刚刚好，这个多了点；冷淡、话少的是 reserved。",
+  "batch": "rework2-Q6E-002"
  },
  "eg": {
   "text": "“例如”（e.g.），拉丁 exempli gratia 缩写，用于列举；i.e. 是“即、也就是”。",
@@ -52760,8 +52760,8 @@
   "batch": "repair-C-007"
  },
  "encyclopedic": {
-  "text": "美式拼法：知识像百科全书一样包罗万象的（渊博的学识）。",
-  "batch": "repair-C-031"
+  "text": "问他哪年的球赛，比分都背得出：脑子像一整排厚书；多跟 knowledge、memory；learned 是书读得深，这个是什么都知道一点；英国多写 ae。",
+  "batch": "rework2-Q6C-002"
  },
  "end": {
   "text": "核心是“尽头”：末尾、尽头、一端；结束；行动想达到的终点就是目的；end up 是最终落得。",
@@ -53388,8 +53388,8 @@
   "batch": "repair-E-007"
  },
  "ensnare": {
-  "text": "像设陷阱一样诱捕、使落入圈套（被诈骗团伙引入圈套）。",
-  "batch": "repair-C-034"
+  "text": "兔子脚上缠了一圈铁丝：越挣越紧；骗子、债、官司也这么缠人；多用被动，ensnared in；trap 是一下子关住，这个是绕着绕着就出不去。",
+  "batch": "rework2-Q6C-002"
  },
  "ensue": {
   "text": "紧接着发生，通常作为结果（ensuing chaos 随之而来的混乱）；比 follow 更书面。",
@@ -54320,8 +54320,8 @@
   "batch": "repair-C-028"
  },
  "esoteric": {
-  "text": "只有少数内行才懂的冷门深奥知识（小众爱好、玄学）；比 obscure 更带“圈内”色彩。",
-  "batch": "repair-C-018"
+  "text": "一桌人聊两百年前的邮票水印，你只好喝茶：门外人听不进去；obscure 是没几个人听过，这个是得先进了那个圈子才懂；多说学问、爱好。",
+  "batch": "rework2-Q6C-002"
  },
  "especial": {
   "text": "意思和 special 几乎一样，只是老派、更正式：今天写成 of especial interest 才顺口；变成 especially 倒是天天用。",
@@ -56776,8 +56776,8 @@
   "batch": "repair-E-004"
  },
  "fabliaux": {
-  "text": "中世纪法国韵文滑稽故事（复数）。",
-  "batch": "2026-12-20-round-06"
+  "text": "财主钻进面粉桶，太太和神父在笑：酒馆里念的荤笑话，押着韵；中世纪法国人写的；单数 fabliau；fable 是动物讲道理的，别混。",
+  "batch": "rework2-Q6E-003"
  },
  "fabric": {
   "text": "织出来的布料、织物（cotton fabric）；比喻社会、组织像布一样交织的结构（the fabric of society 社会结构）。",
@@ -57496,8 +57496,8 @@
   "batch": "2026-12-20-round-08"
  },
  "fallopian": {
-  "text": "以十六世纪意大利解剖学家法洛皮奥命名：fallopian tube 是输卵管。",
-  "batch": "repair-E-012"
+  "text": "卵子从卵巢走到子宫的那条细路，左右各一条：几乎只跟 tube 连用；据说得名于头一个画清楚它的意大利医生；堵了，就难怀上。",
+  "batch": "rework2-Q6E-002"
  },
  "fallout": {
   "text": "fall out 的名词：核爆后从天上落下的放射性尘埃；比喻事件引发的不良后果、余波（the political fallout 政治余波）。",
@@ -57592,8 +57592,8 @@
   "batch": "repair-B-026"
  },
  "famed": {
-  "text": "因某样东西而远近闻名（famed for its cuisine）；比 famous 更书面，多放在名词前。",
-  "batch": "repair-C-001"
+  "text": "就一碗面，有人坐三小时火车来吃：多说地方、菜、手艺；后面跟 for 说凭什么；famous 说明星最顺口，这个多见于旅游册子，说出来有点文气。",
+  "batch": "rework2-Q6C-002"
  },
  "familial": {
   "text": "family 的形容词：家族、家庭的（familial ties 家族纽带）；遗传病在家族里代代出现的（familial cancer 家族性癌症）。",
@@ -61308,8 +61308,8 @@
   "batch": "repair-D-021"
  },
  "flummox": {
-  "text": "来历不明：把人难住、弄得手足无措，口语。",
-  "batch": "repair-E-024"
+  "text": "老师问完，他张着嘴，没声：题不一定难，就是没料到；多用被动，I was flummoxed；puzzle 还在想，这个是脑子停了；带点好笑。",
+  "batch": "rework2-Q6E-002"
  },
  "flummoxed": {
   "text": "来历不明的口语：被难住、完全不知怎么办的，比 confused 更带抓狂感。",
@@ -61668,8 +61668,8 @@
   "batch": "repair-D-038"
  },
  "folic": {
-  "text": "拉丁语 folium 叶子，因最早从菠菜叶中提取：folic acid 是叶酸，孕妇常需补充。",
-  "batch": "repair-E-004"
+  "text": "怀孕了，大夫先开一瓶小药片，folic acid：folium 是拉丁语的叶子，菠菜那类绿叶里多；几乎只跟 acid 连用；缺了它，宝宝的脊柱可能长不好。",
+  "batch": "rework2-Q6E-002"
  },
  "folio": {
   "text": "拉丁语“叶子”：一张大纸对折一次印成的对开本大书（莎士比亚第一对开本）；书、手稿的一张、一页，以及页码。",
@@ -62728,8 +62728,8 @@
   "batch": "repair-C-011"
  },
  "foreshadow": {
-  "text": "事先暗示后来会发生的事（小说开头埋下伏笔）；比 predict 是不明说的暗示。",
-  "batch": "repair-C-023"
+  "text": "头一章墙上挂着一把枪，最后一章响了：影子先到，事后才明白；主语是东西、情节，不是人；人开口说以后怎样，是 predict。",
+  "batch": "rework2-Q6C-002"
  },
  "foreshore": {
   "text": "涨潮时淹没、退潮时露出的那片海滩，即潮间带，英国法律上常属王室所有。",
@@ -62996,12 +62996,12 @@
   "batch": "rework2-Q3-018"
  },
  "fornicate": {
-  "text": "拉丁语 fornix 拱门，古罗马妓女常在拱廊下拉客：未婚的人之间发生性关系，带宗教谴责意味。",
-  "batch": "repair-E-023"
+  "text": "神父不肯直说，用了这个词：没结婚的两人上了床；一出口就是在训人；平常说 sleep together；拿来开玩笑，是装老古板。",
+  "batch": "rework2-Q6E-002"
  },
  "fornication": {
-  "text": "拉丁语 fornix 拱顶，古罗马妓女在拱形地下室营生：未婚者之间的性行为，宗教用语。",
-  "batch": "repair-E-014"
+  "text": "牧师拍着桌子，说的就是这个：没结婚就上床，教堂里才算罪；据说从罗马人的拱廊来，那底下有妓女；结了婚的人在外头，叫 adultery。",
+  "batch": "rework2-Q6E-002"
  },
  "fornicator": {
   "text": "-",
@@ -63016,8 +63016,8 @@
   "batch": "rework2-Q3-036"
  },
  "forsythia": {
-  "text": "以苏格兰园艺家福赛思命名：早春先开满枝黄花、后长叶的连翘。",
-  "batch": "repair-E-013"
+  "text": "三月，叶子还没影，满枝都黄了：常被认成迎春花，它的枝子站着，迎春的趴着；据说得名于一位叫福赛思的园艺家。",
+  "batch": "rework2-Q6E-002"
  },
  "fort": {
   "text": "驻军防守的堡垒、要塞（Fort Knox 诺克斯堡，美国黄金储备地）；hold the fort 是别人不在时代为照管。",
@@ -64804,8 +64804,8 @@
   "batch": "rework2-Q4-006"
  },
  "funereal": {
-  "text": "像葬礼一样阴沉、肃穆、沉重的（死气沉沉的气氛）。",
-  "batch": "repair-C-040"
+  "text": "走得慢，都穿黑，没人说话：其实只是开个会；常跟 pace、silence，说慢、说闷；真说葬礼的事，用 funeral 当形容词就行。",
+  "batch": "rework2-Q6C-002"
  },
  "fungal": {
   "text": "由霉菌、酵母这类真菌引起的（脚气、灰指甲这种真菌感染）。",
@@ -65356,8 +65356,8 @@
   "batch": "repair-D-026"
  },
  "gangling": {
-  "text": "个子瘦高、手脚细长、动作笨拙的（青春期瘦高的少年）；比 gangly 同义。",
-  "batch": "repair-C-046"
+  "text": "一个夏天长了十公分，手没处放：多说十几岁的男孩；lanky 只是又高又瘦，这个还得有点笨；也写 gangly，意思一样。",
+  "batch": "rework2-Q6C-002"
  },
  "ganglion": {
   "text": "神经细胞体在中枢神经外聚成的结节；手腕上常冒出的一个软软的小鼓包也叫它，即腱鞘囊肿。",
@@ -66408,8 +66408,8 @@
   "batch": "rework-D-004"
  },
  "gestational": {
-  "text": "gestation 妊娠：怀孕期间的，gestational diabetes 是妊娠糖尿病。",
-  "batch": "repair-E-014"
+  "text": "怀孕才得的糖，生完多半就好，gestational diabetes：说的是肚子里那九个月；医院里才用；平常人说 pregnant；gestation 说大象，是快两年。",
+  "batch": "rework2-Q6E-002"
  },
  "gesticulate": {
   "text": "说话时激动地挥手比划（意大利人说话手舞足蹈）；比 gesture 更夸张。",
@@ -67860,8 +67860,8 @@
   "batch": "rework2-Q6D-001"
  },
  "gimpy": {
-  "text": "口语里说人瘸，带冒犯，最好别用。",
-  "batch": "repair-E-024"
+  "text": "老狗走路，一条腿不敢着地：说自己的膝盖还行，my gimpy knee；说别人就伤人，换成 limping；gimp 更难听，千万别当面叫。",
+  "batch": "rework2-Q6E-002"
  },
  "gin": {
   "text": "两个来源：一个是“杜松子”，拿它泡出香味的烈酒，像水一样透明，是杜松子酒，加冰加汤力水喝；另一个是“巧机器”，把棉花和籽分开的，是轧棉机。",
@@ -71880,8 +71880,8 @@
   "batch": "rework2-Q3-027"
  },
  "grindstone": {
-  "text": "磨刀石；keep your nose to the grindstone 是埋头苦干。",
-  "batch": "2026-12-20-round-09"
+  "text": "石轮子转着，刀贴上去冒火星：鼻子也快贴上去了，nose to the grindstone，就是低头干个没完；手里拿着磨的小块叫 whetstone。",
+  "batch": "rework2-Q6E-002"
  },
  "gringo": {
   "text": "据说来自西班牙语 griego“希腊人”，即说话听不懂的外人：拉美人对美国佬的称呼，常带贬义。",
@@ -72596,8 +72596,8 @@
   "batch": "repair-C-003"
  },
  "gung-ho": {
-  "text": "源自汉语“工合”，二战美军一支突击队拿来当口号：干劲冲天、甚至头脑发热的。",
-  "batch": "repair-E-033"
+  "text": "头一天上班，要连夜把仓库搬空：劲太足，旁人有点怕；据说从中文“工合”来，二战时美国兵拿它喊口号；keen 是想做，这个是冲。",
+  "batch": "rework2-Q6E-002"
  },
  "gunk": {
   "text": "口语，黏糊糊、油腻的脏东西，如管道、机器里的污垢。",
@@ -72664,8 +72664,8 @@
   "batch": "repair-E-009"
  },
  "guppy": {
-  "text": "以英国博物学家古比命名：色彩鲜艳、繁殖极快的小型热带观赏鱼孔雀鱼。",
-  "batch": "repair-E-019"
+  "text": "玻璃缸里，尾巴像小扇子，下个月缸里就多了三十条：直接生小鱼，不下蛋；据说得名于送标本去伦敦的古比；头一回养鱼多半养它。",
+  "batch": "rework2-Q6E-002"
  },
  "gurgle": {
   "text": "拟声：水流过管道、下水道时咕噜咕噜的声音（小溪潺潺）；婴儿开心时咯咯地笑、咕噜咕噜地发声。",
@@ -74484,8 +74484,8 @@
   "batch": "cleanup-2026-12-20"
  },
  "hatter": {
-  "text": "hat + -er：做帽子的人；旧时制毡帽用水银易中毒，于是有 mad as a hatter。",
-  "batch": "repair-E-018"
+  "text": "量你的头，拿蒸汽把毡子烫圆：做帽子的，也卖帽子；《爱丽丝》里那个疯帽匠就是这行；据说从前做毡帽用水银，熏久了手抖人疯，才有 mad as a hatter。",
+  "batch": "rework2-Q6E-003"
  },
  "haughty": {
   "text": "haut 高：鼻孔朝天、看不起人的（a haughty princess 高傲的公主），比 arrogant 更带贵族式的冷淡和居高临下。",
@@ -77720,8 +77720,8 @@
   "batch": "repair-E-033"
  },
  "histamine": {
-  "text": "组胺。antihistamine 是抗过敏药。",
-  "batch": "2026-12-20-round-09"
+  "text": "花粉一吸，鼻子痒，眼睛红，就是它在身子里放哨，喊错了敌人；蚊子包也是；吃的过敏药叫 antihistamine，就是去拦它。",
+  "batch": "rework2-Q6E-002"
  },
  "histogram": {
   "text": "histo- 竖立 + -gram 图：用一排竖条表示各区间数据频数的直方图。",
@@ -78136,8 +78136,8 @@
   "batch": "repair-E-033"
  },
  "hodgepodge": {
-  "text": "美式：东拼西凑、乱七八糟混在一起的大杂烩；英式叫 hotchpotch。",
-  "batch": "repair-C-030"
+  "text": "抽屉里，螺丝、药片、旧钥匙：谁也没打算让它们待一块；听着像在笑；英国写 hotchpotch；挑过、配过的叫 selection，就好听了。",
+  "batch": "rework2-Q6C-002"
  },
  "hoe": {
   "text": "长柄、刃口横着的锄头（锄禾日当午）；动词用锄头松土、锄草（hoe the garden）；a tough row to hoe 是一件难办的差事。",
@@ -79020,8 +79020,8 @@
   "batch": "repair-B-104"
  },
  "hooch": {
-  "text": "源自阿拉斯加特林吉特部落 Hoochinoo 酿的私酒：劣质烈酒、私酿酒。",
-  "batch": "repair-E-018"
+  "text": "地窖里一只桶，插着管子往下滴：禁酒那些年，偷着酿，喝瞎了眼的都有；据说来自阿拉斯加一个部落的名字；如今说它，是笑酒差。",
+  "batch": "rework2-Q6E-002"
  },
  "hood": {
   "text": "几个来源：“罩在头上的”，衣服后面是兜帽，车头上是引擎盖，炉子上是罩；另两个是长词掐短：hoodlum 剩下它，即暴徒，neighborhood 也剩下它，即街坊。",
@@ -79836,8 +79836,8 @@
   "batch": "rework2-Q4-019"
  },
  "hove": {
-  "text": "hove into view 是出现在视野中。",
-  "batch": "2026-12-20-round-06"
+  "text": "海平线上冒出一根桅杆，船就 hove into view 了：慢慢、大大地进了眼里；船用 hove；搬重东西、恶心想吐，过去式是 heaved。",
+  "batch": "rework2-Q6E-002"
  },
  "hovel": {
   "text": "又矮又破、四处漏风、脏兮兮的简陋小屋。",
@@ -80144,8 +80144,8 @@
   "batch": "rework2-Q6D-003"
  },
  "humdinger": {
-  "text": "美国口语，来历不明：特别出色、了不起的人或事。",
-  "batch": "repair-E-030"
+  "text": "最后一秒进球，全场都疯了：好得要吹口哨；球赛、暴风雨、吵架都能是一场；前面用 a；老派，爷爷爱说；年轻人说 banger。",
+  "batch": "rework2-Q6E-002"
  },
  "humdrum": {
   "text": "日复一日、平淡无奇的（单调的通勤生活）；比 boring 更强调平庸重复。",
@@ -80476,8 +80476,8 @@
   "batch": "repair-E-033"
  },
  "hyacinth": {
-  "text": "源自希腊神话里被阿波罗铁饼误杀的少年雅辛托斯，血中长出此花：香气浓郁的风信子。",
-  "batch": "repair-E-007"
+  "text": "一根粗茎，挤满小铃铛，满屋子香：窗台上拿水就能养；据说是希腊神话里一个少年的血变的，花就叫他的名字；过年常见的水仙不是它。",
+  "batch": "rework2-Q6E-002"
  },
  "hybrid": {
   "text": "两种东西混在一起的混合体；动植物的杂交品种；汽油加电力的混合动力车（hybrid car）；线上加线下的混合办公。",
@@ -80656,8 +80656,8 @@
   "batch": "rework2-Q6E-001"
  },
  "hymen": {
-  "text": "源自希腊婚姻之神许门：处女膜。",
-  "batch": "repair-E-022"
+  "text": "阴道口一圈薄薄的膜，各人长得不一样，骑车运动也会变：凭它看不出有没有过性事；医学用词；据说跟希腊的婚姻之神同名，不过不一定有关。",
+  "batch": "rework2-Q6E-002"
  },
  "hymn": {
   "text": "教堂里大家一起唱的赞美诗、圣歌（sing a hymn）；比喻对某事的赞歌（a hymn to freedom 自由的颂歌）。",
@@ -81652,8 +81652,8 @@
   "batch": "repair-C-041"
  },
  "ignoramus": {
-  "text": "拉丁语“我们不知道”，原是陪审团驳回诉状的批语，后因一部同名戏剧变成：无知的人。",
-  "batch": "repair-E-027"
+  "text": "问牛顿是谁，他说卖苹果的：不是笨，是没学过还开口；据说本是法庭上写的一句拉丁语，“我们不知道”，后来进了戏里，骂起人来。",
+  "batch": "rework2-Q6E-002"
  },
  "ignorance": {
   "text": "没人教过、没听说过，所以不知道，学了就好；stupidity 是教了也不会；说它不等于天真，常带着批评，后面接 of。",
@@ -86560,8 +86560,8 @@
   "batch": "rework2-Q5-007"
  },
  "incredulous": {
-  "text": "一脸“这怎么可能”的不敢相信（瞪大眼睛、半信半疑）；比 doubtful 更强烈。",
-  "batch": "repair-C-019"
+  "text": "眉毛抬老高，“你？中奖？”：说人，还常说表情、语气；故事太离谱、叫人没法信，那是 incredible，说的是事；doubtful 只是心里打鼓。",
+  "batch": "rework2-Q6C-002"
  },
  "increment": {
   "text": "in + cre 增长：每次增加的一小步、增量（in small increments 一点一点地）；每年按资历的定期加薪（salary increment）。",
@@ -88716,8 +88716,8 @@
   "batch": "rework2-Q4-019"
  },
  "insuperable": {
-  "text": "书面：大到怎么也克服不了的（不可逾越的障碍）；比 insurmountable 同义更书面。",
-  "batch": "repair-C-042"
+  "text": "墙太高，梯子也够不着顶：说的是难处，不是真墙；语言不通、钱差太多；写文章才用；insurmountable 差不多，常见一点；还有办法的，只叫 difficult。",
+  "batch": "rework2-Q6C-002"
  },
  "insupportable": {
   "text": "压在身上撑不住的：痛苦、负担到了无法忍受的地步；论点没有证据支撑、站不住脚，比 unbearable 更书面。",
@@ -88988,8 +88988,8 @@
   "batch": "rework2-Q3-028"
  },
  "interchangeable": {
-  "text": "换着用也没区别的（通用零件、两个可互换的词）。",
-  "batch": "repair-C-022"
+  "text": "这把椅子的腿，装那把也行：拆了混着装，看不出；说两个词，是随便用哪个；说人，就难听了，谁来都一样；similar 只是像，不能换。",
+  "batch": "rework2-Q6C-002"
  },
  "intercom": {
   "text": "楼门口按铃通话、或办公室之间对话用的对讲系统（单元门对讲机）。",
@@ -90244,8 +90244,8 @@
   "batch": "repair-B-034"
  },
  "irremediable": {
-  "text": "书面：坏到无法补救的（无可挽回的损害）；比 irreparable 同义。",
-  "batch": "repair-C-045"
+  "text": "老画泡了水，颜色全流了：请谁来也没用；词里藏着 remedy，药，没有药可救；东西坏了修不好，更常说 irreparable；写文章才用。",
+  "batch": "rework2-Q6C-002"
  },
  "irreparable": {
   "text": "坏到无法修补、挽回的（无法弥补的损失）；比 permanent 更强调损害。",
@@ -90692,8 +90692,8 @@
   "batch": "rework2-Q6D-005"
  },
  "italics": {
-  "text": "因最早由意大利印刷商使用而得名：向右倾斜的字体，用来强调或标书名。",
-  "batch": "repair-E-004"
+  "text": "字像被风吹歪，往右倒：书名、外国话、要加重的词才这么排；据说头一批这种字是意大利人印的；用复数，in italics；粗的那种叫 bold。",
+  "batch": "rework2-Q6E-002"
  },
  "itch": {
   "text": "蚊子咬了、皮肤发痒；比喻心痒痒、很想做（itching to travel）；名词强烈的冲动（the seven-year itch 七年之痒）。",
@@ -90792,8 +90792,8 @@
   "batch": "repair-B-099"
  },
  "jabberwocky": {
-  "text": "源自刘易斯·卡罗尔《爱丽丝镜中奇遇》里的胡话诗：故意没意义的胡言乱语。",
-  "batch": "repair-E-034"
+  "text": "读得有腔有调，一个字也不懂：句子像英语，词是编的；据说出自《爱丽丝镜中奇遇》里一首讲怪兽的诗，诗名就是它；gibberish 连调都没有。",
+  "batch": "rework2-Q6E-002"
  },
  "jack": {
   "text": "Jack 是最常见的名字，核心是“随便使唤的那个小子”：牌里那个侍从，是 J；替人使力气顶车的，是千斤顶，也说抬高；老式电话房里替人接线的孔，是插孔；他一文不值，是什么也没有。",
@@ -91292,8 +91292,8 @@
   "batch": "repair-E-034"
  },
  "jiffy": {
-  "text": "来历不明的口语：一转眼工夫，in a jiffy 是马上。",
-  "batch": "repair-E-016"
+  "text": "锅还烧着，人喊“马上来！”，in a jiffy：说几秒，其实几分钟；轻松，哄人等一等；前面总有 a；正经约时间，用 in five minutes。",
+  "batch": "rework2-Q6E-002"
  },
  "jig": {
   "text": "来历说不清，核心是“一蹦一蹦地跳”：爱尔兰人脚底下飞快的那种，是吉格舞，人高兴得上下颠，是蹦跳；夹住木头、领着钻头走的，是夹具；从前也指耍把戏，把戏完了，就是给拆穿了。",
@@ -91640,8 +91640,8 @@
   "batch": "repair-P2-005"
  },
  "joule": {
-  "text": "以英国物理学家焦耳命名：能量和功的单位，食品标签上的千焦即此。",
-  "batch": "repair-E-030"
+  "text": "把一个苹果举高一米，就这么多：一点点，所以食品袋上印的是千焦；据说得名于英国啤酒厂家的儿子焦耳；一千卡是四千多个它。",
+  "batch": "rework2-Q6E-002"
  },
  "journal": {
   "text": "来自“一天”，核心是“一天天记下来”：自己写，是日记、日志；据说后来按日子出、记新消息的报刊也叫它，如今多指学术期刊；消遣看的用 magazine；写私事的日记多用 diary。",
@@ -91680,8 +91680,8 @@
   "batch": "2026-12-19-collection"
  },
  "joviality": {
-  "text": "源自罗马主神 Jove，占星认为木星使人快活：爽朗愉快的亲切劲儿。",
-  "batch": "repair-E-026"
+  "text": "胖叔叔，笑声隔着墙都听见，见谁都拍肩膀：据说从木星来，老辈人信那颗星让人快活；cheerful 自己乐就行，这个要带着一屋子人乐。",
+  "batch": "rework2-Q6E-002"
  },
  "jowl": {
   "text": "下巴两侧、脖子上松垂的肉（常用复数 jowls，像斗牛犬那样）；cheek by jowl 是脸颊挨着下巴——紧挨着、挤在一起。",
@@ -91716,8 +91716,8 @@
   "batch": "cleanup2-2026-12-22"
  },
  "jr": {
-  "text": "Junior 的缩写：放在与父亲同名的儿子名字后，如 Martin Luther King Jr。",
-  "batch": "cleanup2-2026-12-22"
+  "text": "爸爸和儿子，信封上同一个名字，儿子后头加 Jr：不加就分不清；爸爸那边写 Sr；孙子还叫这名，写 III；只传名字，不是说人年纪小。",
+  "batch": "rework2-Q6E-002"
  },
  "jubilant": {
   "text": "因为胜利或成功而欢欣鼓舞、喜形于色；比 happy 更强烈，常是一群人庆祝。",
@@ -92376,8 +92376,8 @@
   "batch": "repair-B-092"
  },
  "kaleidoscopic": {
-  "text": "像万花筒一样色彩斑斓、千变万化的（瞬息万变的城市生活）。",
-  "batch": "repair-C-039"
+  "text": "一转筒子，碎玻璃又拼成新花：颜色多，还一直在变；说夜市、狂欢节正好；colorful 站着不动也行，这个得动。",
+  "batch": "rework2-Q6C-002"
  },
  "kamikaze": {
   "text": "日语“神风”：传说吹翻元军船队的台风；二战末日本飞行员驾着装满炸药的飞机撞向美舰；形容词引申为不顾死活、自取灭亡式的冒险。",
@@ -93476,8 +93476,8 @@
   "batch": "rework2-Q4-010"
  },
  "kick-ass": {
-  "text": "粗俗口语：猛得厉害、酷毙了的，也指强悍敢打。",
-  "batch": "repair-E-034"
+  "text": "她一脚踢开门，救出全队，观众嗷嗷叫：能打，还帅；电影、曲子、鞋都能夸；粗，写信别用；kick ass 分开写，是把人打趴下。",
+  "batch": "rework2-Q6E-002"
  },
  "kickback": {
   "text": "kick back 的名词：暗中塞给经手人的回扣、贿赂（take kickbacks 吃回扣）；工具、枪的反冲力；kick back 是放松休息。",
@@ -94304,8 +94304,8 @@
   "batch": "rework2-Q4-020"
  },
  "knockoff": {
-  "text": "knock off 快速仿造：模仿名牌外观、价格低廉的山寨货，比 fake 未必冒用商标。",
-  "batch": "repair-E-007"
+  "text": "包上写的是 Guccy：远看一样，近看少一针；便宜，买的人多半心里有数；fake 是冒充真的来骗你，这个可以只是照着样子做。",
+  "batch": "rework2-Q6E-002"
  },
  "knockout": {
   "text": "knock out 的名词：拳击里一拳把对手打倒、读秒起不来的 KO；淘汰赛；口语里漂亮得惊人的美人、极出色的东西（She's a knockout 她美得惊人）。",
@@ -94584,8 +94584,8 @@
   "batch": "repair-C-017"
  },
  "kook": {
-  "text": "美国口语：古怪疯癫的人，形容词 kooky。",
-  "batch": "repair-E-010"
+  "text": "屋顶装满锅盖，等外星人来接：怪得没边，多半没恶意，邻居绕着走；美国说法；冲浪的人说它，是笑你刚学还装会；厨师是 cook，字母不一样。",
+  "batch": "rework2-Q6E-002"
  },
  "kookaburra": {
   "text": "来自澳大利亚原住民语：叫声像人哈哈大笑的澳洲笑翠鸟。",
@@ -96380,8 +96380,8 @@
   "batch": "rework2-Q4-010"
  },
  "leary": {
-  "text": "leery 的另一拼法：对人或事心存戒备的，be leary of。",
-  "batch": "repair-E-027"
+  "text": "他太热情，你把钱包往里塞了塞：没证据，就是不放心；同 leery，多数字典先写 leery；后面跟 of；weary 是累，看着像，别混。",
+  "batch": "rework2-Q6E-002"
  },
  "lease": {
   "text": "租房、租地、租车的租约（sign a lease 签租约）；动词租用或出租，比 rent 更正式、期限更长；a new lease of life 是焕发新生。",
@@ -96988,8 +96988,8 @@
   "batch": "repair-C-012"
  },
  "leotard": {
-  "text": "以十九世纪法国空中飞人莱奥塔尔命名：舞蹈、体操穿的紧身连体衣。",
-  "batch": "repair-E-009"
+  "text": "跳芭蕾的小姑娘，光着两条腿，从肩包到大腿根的那件：据说得名于一位法国空中飞人；料子能扯；连腿也包上的叫 unitard；游泳的是 swimsuit。",
+  "batch": "rework2-Q6E-002"
  },
  "leper": {
   "text": "麻风病人，古时被隔离驱逐；比喻被大家排斥、避之不及的人（social leper）。",
@@ -97376,8 +97376,8 @@
   "batch": "repair-E-012"
  },
  "levee": {
-  "text": "沿河修筑、防止洪水漫出的堤坝（密西西比河大堤）；比 dam 是拦河而 levee 是沿河。",
-  "batch": "repair-C-006"
+  "text": "河两边两道长长的土坡，人在上面骑车：水涨了，拦着不让漫进城；沿着河走；横在河中间、把水截住的是 dam；美国密西西比河最多。",
+  "batch": "rework2-Q6C-002"
  },
  "level": {
   "text": "核心是“水平面”：平的、齐平的；高度、层级、程度、游戏关卡；动词是弄平；把枪口、指责对准（level at）。",
@@ -98360,8 +98360,8 @@
   "batch": "repair-C-004"
  },
  "limey": {
-  "text": "源自英国水手为防坏血病喝青柠汁：美国人对英国人的蔑称，带冒犯。",
-  "batch": "repair-E-030"
+  "text": "美国水兵冲英国水兵喊的那声：据说英国船上发青柠汁，怕牙出血；老电影里多，如今听着像玩笑，也可能招人生气；平常说 Brit。",
+  "batch": "rework2-Q6E-002"
  },
  "limit": {
   "text": "界限、限度；限制在某范围内。比 restrict 更中性，指划定上限。",
@@ -101116,8 +101116,8 @@
   "batch": "2026-12-19-collection"
  },
  "macadamia": {
-  "text": "以苏格兰裔澳大利亚化学家麦克亚当命名：壳极硬、果仁香脆的澳洲坚果，又叫夏威夷果。",
-  "batch": "repair-E-012"
+  "text": "圆壳硬得要拿扳手撬，里头又白又油：烤饼干最常放；老家在澳洲，夏威夷种得出了名；据说得名于一位叫麦克亚当的化学家。",
+  "batch": "rework2-Q6E-002"
  },
  "macaque": {
   "text": "经葡萄牙语来自非洲班图语：猕猴、日本雪猴都属此类，屁股常是红的。",
@@ -101156,8 +101156,8 @@
   "batch": "repair-E-001"
  },
  "machiavellism": {
-  "text": "源自马基雅维利《君主论》：为达目的不择手段的权术。",
-  "batch": "repair-E-034"
+  "text": "先笑着敬酒，明天就换掉你：事成了就行，手段不论；据说得名于写《君主论》的马基雅维利；更常拼作 Machiavellianism。",
+  "batch": "rework2-Q6E-002"
  },
  "machination": {
   "text": "几个人关着门，压低声音：跟 machine 同根，像暗里装机关；多说宫里、公司、政客，用复数；plot 可以是一个，这个一环套一环。",
@@ -101192,8 +101192,8 @@
   "batch": "repair-C-025"
  },
  "mackintosh": {
-  "text": "英式：防水橡胶布做的雨衣，简称 mac，源自发明者麦金托什。",
-  "batch": "repair-C-032"
+  "text": "英国侦探穿的那件长雨衣：布里夹了橡胶，不透水；据说得名于发明它的麦金托什；英国人省成 mac；美国说 raincoat；苹果电脑拼作 Macintosh。",
+  "batch": "rework2-Q6E-004"
  },
  "macro": {
   "text": "来自希腊语，核心是“往大里看”：不看一家店，看整个国家，是宏观的；镜头把蚂蚁拍得占满画面，是微距的；吃得多的那几样养分，是宏量营养素；一条命令顶一大串，是宏。",
@@ -102664,8 +102664,8 @@
   "batch": "repair-B-083"
  },
  "malapropism": {
-  "text": "把发音相近的词用错而闹出笑话（把 allegory 说成 alligator），源自剧中人物马拉普罗普夫人。",
-  "batch": "repair-C-046"
+  "text": "想说 allegory，说成了 alligator：音差不多，意思跑到鳄鱼那儿去了，自己还不知道；据说得名于一出老戏里爱用大词的太太；说漏嘴不算。",
+  "batch": "rework2-Q6C-002"
  },
  "malaria": {
   "text": "由蚊子叮咬传播寄生虫、让人忽冷忽热打摆子的疟疾，热带地区高发。",
@@ -103732,8 +103732,8 @@
   "batch": "rework-D-001"
  },
  "marshy": {
-  "text": "地面湿软、积水像沼泽一样的（芦苇丛生的湿地）。",
-  "batch": "repair-C-034"
+  "text": "一脚下去，鞋让泥吸住了：草长得高，底下全是水；多跟 ground、land；下过雨的泥地只是 muddy，过两天就干，这个一年到头湿。",
+  "batch": "rework2-Q6C-002"
  },
  "marsupial": {
   "text": "marsupium 育儿袋：肚子上有育儿袋、小崽在袋里长大的有袋动物（袋鼠、考拉、袋熊，几乎都在澳洲）；有袋类的。",
@@ -103760,8 +103760,8 @@
   "batch": "repair-B-057"
  },
  "martinet": {
-  "text": "书面：纪律极严、一点不容违抗的人（铁面无私的教官），源自法国军官马蒂内。",
-  "batch": "repair-C-045"
+  "text": "被子没叠成方块，全排跑圈：规矩比人要紧；据说得名于法国一个练兵的军官；strict 可以是为你好，这个只剩下吓人；老师、老板也行。",
+  "batch": "rework2-Q6C-002"
  },
  "martini": {
   "text": "用金酒加味美思调成、插一颗橄榄的经典鸡尾酒；007 要的是“摇匀，不要搅拌”。",
@@ -103844,8 +103844,8 @@
   "batch": "rework2-Q6D-004"
  },
  "masochistic": {
-  "text": "源自奥地利作家萨克-马索克：从受虐、受苦中得到快感的。",
-  "batch": "repair-E-015"
+  "text": "冬天跳冰湖，还要再跳一次：越难受越来劲；据说得名于奥地利作家马索克，他写过这种人；多半是笑话人自找罪受；爱折磨别人的是 sadistic。",
+  "batch": "rework2-Q6E-002"
  },
  "mason": {
   "text": "核心是“砌石头的人”：盖教堂、垒墙的，是石匠、泥瓦匠；从前石匠有自己的行会，懂行话、守秘密，后来不砌石头的人照着样子结成一个会，是共济会会员，要大写。",
@@ -104404,8 +104404,8 @@
   "batch": "repair-E-034"
  },
  "mccoy": {
-  "text": "来历众说纷纭：the real McCoy 是货真价实的正品。",
-  "batch": "repair-E-014"
+  "text": "咬一口金子，“真的！”，the real McCoy：只有这一句用得上；是哪个 McCoy，说法有好几种，谁也没证据；前头总有 the real。",
+  "batch": "rework2-Q6E-002"
  },
  "mdma": {
   "text": "-",
@@ -104716,8 +104716,8 @@
   "batch": "repair-B-046"
  },
  "mediation": {
-  "text": "中立的第三方居中调停，帮争执双方谈出结果（劳资纠纷、离婚）；比 arbitration 不强制裁决。",
-  "batch": "repair-C-001"
+  "text": "三把椅子，中间那位听两边说：分家产、闹罢工，都能请人来劝；他不能替你们定，谈不拢就散；arbitration 里中间那位说了算。",
+  "batch": "rework2-Q6C-002"
  },
  "mediational": {
   "text": "medi 是中间，站在两头当中传话：吵架的两家找人说和；学术文章里，压力怎么经过睡不好才让人生病，那中间一环也叫它。",
@@ -105732,8 +105732,8 @@
   "batch": "rework2-Q3-020"
  },
  "methodological": {
-  "text": "跟研究方法有关的（研究方法上的缺陷）；比 methodical 有条理的不同。",
-  "batch": "repair-C-009"
+  "text": "结论先不说，问卷只发给了熟人：毛病出在怎么研究，不在答案；论文里常见；methodical 是人做事一步一步来，两个词长得像。",
+  "batch": "rework2-Q6C-002"
  },
  "methodology": {
   "text": "method + ology：做研究、做事所用的一整套方法（research methodology 研究方法），比 method 更系统；也指研究方法本身的方法论。",
@@ -106120,8 +106120,8 @@
   "batch": "repair-E-009"
  },
  "middling": {
-  "text": "口语：中等的、马马虎虎的，fair to middling 是还过得去。",
-  "batch": "repair-E-008"
+  "text": "饭馆不难吃，也不会再去：正卡在中间，不上不下；问身体，答一句 Fair to middling，凑合；mediocre 听着是嫌，这个只是平平。",
+  "batch": "rework2-Q6E-002"
  },
  "midfield": {
   "text": "球场中间那片区域，进攻和防守的枢纽；也指在那里组织、拦截的一群中场球员。",
@@ -106888,8 +106888,8 @@
   "batch": "repair-B-057"
  },
  "miraculously": {
-  "text": "像奇迹一样不可思议地（奇迹般地生还）。",
-  "batch": "repair-C-011"
+  "text": "车撞扁了，人自己爬了出来：照理不该有这种好事；多放在句子开头，后头跟个逗号；不信神的人也这么说；只能是好事，不说坏事。",
+  "batch": "rework2-Q6C-002"
  },
  "mirage": {
   "text": "法语“照镜子”：沙漠、柏油路上因光线折射出现的海市蜃楼（远处好像有一汪水，走近却没有）；比喻看着诱人却永远够不着的幻想。",
@@ -107048,8 +107048,8 @@
   "batch": "repair-D-032"
  },
  "mishmash": {
-  "text": "叠韵造词：毫无章法、乱七八糟的大杂烩，比 mixture 更带贬义。",
-  "batch": "repair-E-011"
+  "text": "中式椅子，美式灯，塑料花，挤在一间屋：谁也不搭谁；mish 和 mash 只换了个元音，听着就乱；多半是嫌；拼得好看的叫 blend。",
+  "batch": "rework2-Q6E-002"
  },
  "misinform": {
   "text": "告诉别人不对的消息、误导（被告知了错误的开会时间，媒体报道失实）。",
@@ -107724,8 +107724,8 @@
   "batch": "repair-B-027"
  },
  "molehill": {
-  "text": "鼹鼠丘；make a mountain out of a molehill 是小题大做。",
-  "batch": "2026-12-20-round-09"
+  "text": "草坪上，一夜冒出个小土包，下头有鼹鼠：矮得一脚能踩平；把它说成山，make a mountain out of a molehill，就是一点小事闹翻天。",
+  "batch": "rework2-Q6E-002"
  },
  "moleskin": {
   "text": "一种厚实耐磨、表面像鼹鼠皮一样柔软的棉布，做裤子、笔记本封面；美国药店卖的贴在脚上防磨泡的软垫布。",
@@ -109668,8 +109668,8 @@
   "batch": "repair-B-066"
  },
  "murk": {
-  "text": "昏暗浑浊。murky 是浑浊可疑的。",
-  "batch": "2026-12-20-round-08"
+  "text": "潜下去，手伸直就看不见了：不是全黑，是脏、是雾，东西只剩个影子；说一桩案子越查越浑，也行；gloom 只是暗，还带点丧气。",
+  "batch": "rework2-Q6E-002"
  },
  "murky": {
   "text": "水浑浊得看不到底的（murky water 浑水）；天色昏暗阴沉的；比喻来龙去脉含糊、见不得光的（a murky past 不清不白的过去）。",
@@ -110948,8 +110948,8 @@
   "batch": "repair-P1-016"
  },
  "need-to-know": {
-  "text": "只告诉必要者的（on a need-to-know basis）。",
-  "batch": "2026-12-20-round-11"
+  "text": "“你只管开车，别问箱子”：间谍片里的规矩；多说 on a need-to-know basis，用不着的就不告诉你；朋友拿来逗，是不想说。",
+  "batch": "rework2-Q6E-002"
  },
  "needful": {
   "text": "-",
@@ -111784,8 +111784,8 @@
   "batch": "repair-E-009"
  },
  "newspeak": {
-  "text": "源自奥威尔《一九八四》中的“新话”：官方颠倒黑白、刻意模糊的宣传语言。",
-  "batch": "repair-E-031"
+  "text": "裁员叫优化，打仗叫维和：词变了，事没变，叫你想反对都没词；据说出自奥威尔的《一九八四》；骂官话用；行话是 jargon，不一定骗人。",
+  "batch": "rework2-Q6E-002"
  },
  "newsprint": {
   "text": "news + print：印报纸用的廉价薄纸，容易发黄；也指报纸上的油墨，摸了会染黑手。",
@@ -111824,8 +111824,8 @@
   "batch": "repair-E-005"
  },
  "newt": {
-  "text": "古英语 an ewt 被误分成 a newt：身体细长、在水陆两栖的蝾螈。",
-  "batch": "repair-E-013"
+  "text": "像壁虎，可皮是湿的，住在池塘边：跟青蛙是亲戚，不是爬行动物；本来是 an ewt，n 粘错了边，成了 a newt；英国人说醉得 pissed as a newt。",
+  "batch": "rework2-Q6E-002"
  },
  "newton": {
   "text": "力的单位牛顿，以物理学家艾萨克·牛顿（Isaac Newton）命名，符号 N。",
@@ -112796,8 +112796,8 @@
   "batch": "repair-E-007"
  },
  "noblesse": {
-  "text": "noblesse oblige 是位高则任重。",
-  "batch": "2026-12-20-round-09"
+  "text": "老爷家有钱，村里修桥他得出：从法语来，多见于 noblesse oblige，身份高就得多担一点；单用很少；现在说它，带点笑话有钱人摆谱。",
+  "batch": "rework2-Q6E-002"
  },
  "noblesse oblige": {
   "text": "法语“贵族身份即义务”：地位高的人理应慷慨待人、承担责任，有时带讽刺。",
@@ -114416,8 +114416,8 @@
   "batch": "cleanup-2026-12-20"
  },
  "nowt": {
-  "text": "英格兰北部方言的 nothing：There's nowt so queer as folk 是“人最古怪”。",
-  "batch": "repair-E-002"
+  "text": "“你手里啥？”“没啥”：英格兰北边人这么说 nothing，押着 out 的韵；反过来有东西，说 owt；电视剧里一开口，就知道他是约克郡的。",
+  "batch": "rework2-Q6E-002"
  },
  "noxious": {
   "text": "nox 伤害：吸进去伤肺、闻着就头晕的（noxious fumes 化工厂烟囱冒出的毒烟，汽车尾气）；让人讨厌、恶劣的（a noxious person）。",
@@ -118768,8 +118768,8 @@
   "batch": "cleanup2-2026-12-22"
  },
  "opalescence": {
-  "text": "像蛋白石那样泛出乳白色、带柔和虹彩的光泽。",
-  "batch": "repair-C-050"
+  "text": "肥皂泡那种，奶白里透粉透绿：换个角度，颜色就跑了；从 opal 来，蛋白石；贝壳里那层也是；颜色更亮、更像彩虹的，说 iridescence。",
+  "batch": "rework2-Q6C-002"
  },
  "opalescent": {
   "text": "opal 蛋白石 + -escent：像蛋白石一样乳白中泛着彩虹光的。",
@@ -119840,8 +119840,8 @@
   "batch": "repair-B-100"
  },
  "ostracize": {
-  "text": "集体排斥、孤立某人（被同学排挤）；源自古希腊用陶片投票放逐。",
-  "batch": "repair-C-028"
+  "text": "他一坐下，那桌人端着饭走了：大家商量好似的不理他；据说从古希腊来，在碎陶片上写名字，票多就赶走；ignore 一个人就能做。",
+  "batch": "rework2-Q6C-002"
  },
  "ostrich": {
   "text": "跑得飞快、不会飞的鸵鸟；传说遇险就把头埋进沙子，所以比喻不敢面对现实、自欺欺人的人（an ostrich attitude 鸵鸟心态）。",
@@ -121748,8 +121748,8 @@
   "batch": "repair-B-067"
  },
  "palatial": {
-  "text": "像宫殿一样宽敞奢华的（富丽堂皇的豪宅）。",
-  "batch": "repair-C-035"
+  "text": "厕所比我家客厅还大：说房子、酒店，一进门先抬头看；不一定真是宫殿；luxurious 说的是舒服、贵，沙发也行，这个先得大。",
+  "batch": "rework2-Q6C-002"
  },
  "palatine": {
   "text": "两个来源：palace 来自罗马的帕拉蒂尼山（Palatine），由此有宫廷的、享有王权的领主（count palatine）；解剖上来自 palate（腭），指腭的。",
@@ -121992,8 +121992,8 @@
   "batch": "repair-B-065"
  },
  "panegyric": {
-  "text": "书面：公开发表的长篇颂词、赞美文章；比 eulogy 不限于悼词。",
-  "batch": "repair-C-046"
+  "text": "台上念了二十分钟，全是好话：听的人开始看表；书面，活人死人都能夸；eulogy 多是葬礼上的；criticism 一句也没有，就有点假。",
+  "batch": "rework2-Q6C-002"
  },
  "panel": {
   "text": "原是“一块布”，核心是“分出来的一块方片”：墙上、门上是嵌板，画面上是漫画的一格，装满按钮的是控制面板；据说陪审员的名字写在一块布片上，于是一组评审、专家也叫 panel。",
@@ -122068,8 +122068,8 @@
   "batch": "rework2-Q6D-006"
  },
  "pantaloons": {
-  "text": "源自意大利即兴喜剧里穿紧身裤的老头潘塔洛内：旧时男式长裤，美式 pants 由此缩来。",
-  "batch": "repair-E-026"
+  "text": "小丑那条裤子，腿上鼓两个包：老式，松垮，脚口收紧；据说得名于意大利老喜剧里一个老头；截短了，就是美国人说的 pants。",
+  "batch": "rework2-Q6E-002"
  },
  "pantechnicon": {
   "text": "搬家那天，停在门口的大箱子车：本是伦敦一家什么都卖的大铺子的名字，运货的车沾了它；老派英国话；今天说 removal van。",
@@ -122140,8 +122140,8 @@
   "batch": "rework2-Q6E-001"
  },
  "paparazzo": {
-  "text": "源自费里尼电影《甜蜜的生活》里的摄影记者帕帕拉佐：追拍明星的狗仔。",
-  "batch": "repair-E-028"
+  "text": "趴在树上，镜头对着泳池：一个人这么叫，一群叫 paparazzi；据说出自费里尼电影里一个摄影师的名字；请来拍照的是 photographer。",
+  "batch": "rework2-Q6E-002"
  },
  "papaya": {
   "text": "-",
@@ -127264,8 +127264,8 @@
   "batch": "repair-E-003"
  },
  "platelike": {
-  "text": "形状像薄板、扁平片状的（片状晶体）。",
-  "batch": "repair-C-050"
+  "text": "掰开云母，一片一片像薄盘子：plate 是盘子、板子，like 是像；讲矿石、鳞片、细胞的书里用；一根根的叫 needle-like。",
+  "batch": "rework2-Q6C-002"
  },
  "platform": {
   "text": "核心是“高出来的平面”：讲台、舞台；火车站台；网络平台；政党纲领；厚底鞋。",
@@ -128344,8 +128344,8 @@
   "batch": "2026-12-19-collection"
  },
  "poinsettia": {
-  "text": "以把它从墨西哥引入美国的外交官波因塞特命名：圣诞季常见的红叶盆花一品红。",
-  "batch": "repair-E-011"
+  "text": "圣诞节，超市门口摆满红叶子：红的不是花，是叶子，花是中间那几粒黄的；据说得名于把它带回美国的外交官波因塞特。",
+  "batch": "rework2-Q6E-002"
  },
  "point": {
   "text": "核心是“尖的一点”：尖头、点、时间点；指向（point at）；说话的要点、意义（What's the point?）；比赛中的一分。",
@@ -128960,8 +128960,8 @@
   "batch": "repair-P2-015"
  },
  "pompadour": {
-  "text": "以路易十五情妇蓬巴杜夫人命名：额前头发高高梳起的发型，猫王的飞机头即此。",
-  "batch": "repair-E-020"
+  "text": "额头上一个浪，抹着发油：猫王那样的；女的梳也叫它；据说得名于法国国王的情人蓬巴杜夫人；两边剃短、顶上留长的是 undercut。",
+  "batch": "rework2-Q6E-002"
  },
  "pompom": {
   "text": "帽子顶上、拖鞋上的毛线绒球；啦啦队员手里挥舞的一团团彩带球，也写 pompon。",
@@ -129388,8 +129388,8 @@
   "batch": "rework2-Q3-005"
  },
  "portraitist": {
-  "text": "擅长为人画肖像或拍人像的画家、摄影师。",
-  "batch": "repair-C-038"
+  "text": "坐着别动，他眯着眼画你的鼻子：专画人脸，也有拿相机的；画山画水的是 landscape painter；街头给游客画大头的，多叫 caricaturist。",
+  "batch": "rework2-Q6C-002"
  },
  "portraiture": {
   "text": "为人画像或拍人像照的艺术（伦勃朗的肖像画、证件照之外的人像摄影）。",
@@ -130492,8 +130492,8 @@
   "batch": "repair-C-008"
  },
  "preferably": {
-  "text": "如果可以的话最好（最好是今天，preferably today）；比 ideally 更口语。",
-  "batch": "repair-C-004"
+  "text": "订座时补一句，最好靠窗：没有也来，有就更好；多加在句尾，或夹在中间；ideally 说的是心里最理想的样子，知道不一定成；比 must 松得多。",
+  "batch": "rework2-Q6C-002"
  },
  "preference": {
   "text": "prefer 的名词：两者相比更喜欢哪个的偏好（have a preference for）；给某方的优先照顾；软件里的偏好设置。",
@@ -131232,8 +131232,8 @@
   "batch": "cleanup2-2026-12-22"
  },
  "prig": {
-  "text": "自以为道德高尚、爱教训别人的一本正经的人；比 prude 不限于性方面。",
-  "batch": "repair-C-045"
+  "text": "别人讲个笑话，他说“这不好笑”：爱教人，觉得自己最规矩；prude 只在男女那点事上脸红，这个什么都要管；老派，英国人说得多。",
+  "batch": "rework2-Q6C-002"
  },
  "prim": {
   "text": "一本正经、规规矩矩、看不得一点不雅的（prim and proper 正经古板，老派的女教师）；穿着整洁端正的。",
@@ -132560,8 +132560,8 @@
   "batch": "repair-C-017"
  },
  "prostaglandin": {
-  "text": "因最早在前列腺 prostate 中发现而得名：参与炎症、疼痛、分娩的激素样物质。",
-  "batch": "repair-E-012"
+  "text": "痛经吃的止痛药，压的就是它：哪里受了伤，哪里就地做一点，又红又烫；据说头一回是在前列腺附近找着的，名字就这么起错了地方。",
+  "batch": "rework2-Q6E-002"
  },
  "prostate": {
   "text": "男性膀胱下面的前列腺（prostate cancer 前列腺癌），注意别和 prostrate（俯卧的）混淆。",
@@ -133296,8 +133296,8 @@
   "batch": "repair-P2-015"
  },
  "publicize": {
-  "text": "通过媒体宣传、让大众知道（宣传新书、公布消息）；比 advertise 不一定是推销。",
-  "batch": "repair-C-005"
+  "text": "电影上映前，演员跑遍十个城市：让人都知道有这么回事；丑闻也能被 publicize；advertise 是花钱买地方卖东西；publish 是印出来。",
+  "batch": "rework2-Q6C-002"
  },
  "publicly": {
   "text": "public 是“大家的”，核心是“在大家那一边”：当着大家的面，是公开地、当众；用大家交的税、替大家办，是由政府、公共地；反面是 privately。",
@@ -133964,8 +133964,8 @@
   "batch": "cleanup2-2026-12-22"
  },
  "puritanical": {
-  "text": "源自十六十七世纪主张清除享乐的英国清教徒：道德上极端严苛、反对一切享乐的。",
-  "batch": "repair-E-009"
+  "text": "跳舞不行，涂口红也不行：看见人快活，他就皱眉；从英国的清教徒来，那群人想把教会洗干净；说人用它，是嫌他管得太宽。",
+  "batch": "rework2-Q6E-002"
  },
  "purity": {
   "text": "核心是“一点别的都没掺”：黄金、水、毒品里有多少是真货，是纯度，一点杂的没有，是纯净；心里没有脏念头，没沾过坏事，是纯洁；cleanness 是外头不脏，它是里头不杂。",
@@ -135228,8 +135228,8 @@
   "batch": "repair-C-021"
  },
  "quandary": {
-  "text": "左也不是右也不是、拿不定主意的两难处境（in a quandary 进退两难）。",
-  "batch": "repair-C-023"
+  "text": "一边是妈妈，一边是媳妇，看谁：站在中间，脚不知往哪迈；多用 in a quandary；dilemma 是两条路都坏，这个重在人发愣、拿不准。",
+  "batch": "rework2-Q6C-002"
  },
  "quanta": {
   "text": "-",
@@ -135548,8 +135548,8 @@
   "batch": "rework2-Q4-027"
  },
  "quiescent": {
-  "text": "书面：暂时安静、处于休眠状态的（休眠的火山、病情稳定期）；比 inactive 暗示随时可能再活跃。",
-  "batch": "repair-C-039"
+  "text": "火山上长了草，羊在吃：眼下不动，不等于死了；病、市场、闹事的人都能这样静着；书面；quiet 只是没声音，dormant 说火山更常用。",
+  "batch": "rework2-Q6C-002"
  },
  "quiet": {
   "text": "“安静的”（没有声音）；平静清静、生意清淡；人文静话少；动词是使安静。calm 偏情绪不激动。",
@@ -135684,8 +135684,8 @@
   "batch": "rework2-Q3-026"
  },
  "quixote": {
-  "text": "堂吉诃德式空想家。quixotic 是不切实际的。",
-  "batch": "2026-12-20-round-09"
+  "text": "骑瘦马，举长矛，冲着风车去：把风车当巨人的那位；说谁是个 Quixote，是心好、傻、停不下来；从小说来，多半大写；形容词 quixotic 更常用。",
+  "batch": "rework2-Q6E-002"
  },
  "quixotic": {
   "text": "像堂吉诃德一样理想主义却不切实际的（大战风车般的空想）。",
@@ -137368,8 +137368,8 @@
   "batch": "repair-B-067"
  },
  "reborn": {
-  "text": "像重新出生一样获得新生的（浴火重生、宗教上的重生）。",
-  "batch": "repair-C-023"
+  "text": "大病一场，回来连走路都带劲：命还是那条，像换了个人；只当形容词，不说 rebear；老厂房改成美术馆，也说它 reborn。",
+  "batch": "rework2-Q6C-002"
  },
  "rebound": {
   "text": "re 回 + bound 跳：球碰到东西后弹回；价格、数字回升；篮球的篮板球；on the rebound 是刚失恋、急着找下一任的状态。",
@@ -137632,8 +137632,8 @@
   "batch": "repair-D-012"
  },
  "recluse": {
-  "text": "独自隐居、很少和人来往的人（隐居的作家）；比 hermit 不一定出于宗教。",
-  "batch": "repair-C-032"
+  "text": "信箱塞满了，窗帘十年没拉开：邻居没见过他的脸；自己不想见人，没谁关他；hermit 常是为了修行，住山里；loner 天天照样上班，只是独来独往。",
+  "batch": "rework2-Q6C-002"
  },
  "reclusive": {
   "text": "recluse 隐士：躲着人群、独自隐居的，常形容名人、富豪。",
@@ -141028,8 +141028,8 @@
   "batch": "repair-E-035"
  },
  "ribald": {
-  "text": "书面：讲黄段子、粗俗下流却逗乐的（酒馆里的荤笑话）；比 bawdy 相近。",
-  "batch": "repair-C-040"
+  "text": "酒馆里唱到第三段，大家拍桌子，词越来越荤：拿床上那点事逗乐，粗，可是好笑；书里的词；obscene 是只叫人恶心，没人笑得出。",
+  "batch": "rework2-Q6C-002"
  },
  "ribbon": {
   "text": "系礼物、扎头发的丝带、缎带；带状的东西；cut the ribbon 是剪彩。",
@@ -144044,8 +144044,8 @@
   "batch": "repair-D-015"
  },
  "sadistic": {
-  "text": "以折磨、虐待他人为乐的（虐待狂般的）；源自萨德侯爵。",
-  "batch": "repair-C-022"
+  "text": "看人哭，他嘴角翘起来：不图钱，就图看人疼；据说得名于写这种书的法国萨德侯爵；cruel 可以只是心硬，这个是乐在里头；反过来是 masochistic。",
+  "batch": "rework2-Q6E-004"
  },
  "sadly": {
   "text": "句首表示遗憾：可惜的是（Sadly, he died last year 遗憾的是他去年去世了）；带着悲伤（smile sadly 苦笑）。",
@@ -144064,8 +144064,8 @@
   "batch": "repair-E-035"
  },
  "sadomasochistic": {
-  "text": "萨德侯爵 + 马索克：通过施加或承受痛苦获得性快感的。",
-  "batch": "repair-E-017"
+  "text": "一个拿鞭子，一个愿意挨：sado 爱打，maso 爱挨，拼在一起；据说两头各来自一个作家的名字；缩写就是 S&M；说两人吵了又缠着不放，也用。",
+  "batch": "rework2-Q6E-004"
  },
  "safari": {
   "text": "在非洲坐吉普车看野生动物的旅行（看狮子、大象），从前也指狩猎远征。",
@@ -144236,8 +144236,8 @@
   "batch": "repair-E-010"
  },
  "saintly": {
-  "text": "像圣人一样善良无私的（圣徒般的耐心）。",
-  "batch": "repair-C-030"
+  "text": "他骂了一下午，她还替他倒水：好得不像凡人；常跟 patience；有时是笑，装得太好；真被教会封了的那位是 saint，前面写 St。",
+  "batch": "rework2-Q6C-002"
  },
  "sake": {
   "text": "只在 for the sake of / for sb's sake 里用：为了某人某事好；for God's sake 是不耐烦的“看在老天份上”；日本清酒另读 sake。",
@@ -144864,8 +144864,8 @@
   "batch": "repair-B-057"
  },
  "satiny": {
-  "text": "像缎子一样光滑柔亮的（缎面般的肌肤、光滑的花瓣）。",
-  "batch": "repair-C-040"
+  "text": "手指滑过去，一点不挂，还有层软软的光：说皮肤、花瓣、睡衣；silky 重在滑，这个多了那层光；东西真是缎子做的，直接说 satin。",
+  "batch": "rework2-Q6C-002"
  },
  "satire": {
   "text": "用夸张、讽刺、嘲弄来揭露社会或人性缺点的手法，也指这类作品；比 humor 更带批判。",
@@ -146200,8 +146200,8 @@
   "batch": "rework-D-002"
  },
  "scrimp": {
-  "text": "能省则省、抠抠搜搜地过日子，scrimp and save 是省吃俭用攒钱。",
-  "batch": "repair-E-014"
+  "text": "茶包泡三回，灯随手关：抠一点，再抠一点，攒着交学费；多跟 save 一起；对自己抠是它，save 只是存钱；stingy 是对别人小气。",
+  "batch": "rework2-Q6E-002"
  },
  "scrimp and save": {
   "text": "-",
@@ -146404,8 +146404,8 @@
   "batch": "rework2-Q3-027"
  },
  "scuttlebutt": {
-  "text": "源自船上供水手喝水的水桶，水手常围着它闲聊：小道消息、流言。",
-  "batch": "repair-E-021"
+  "text": "茶水间，两个人凑着头，“听说要裁人”：美国海军里先说开的；据说从前船上有个水桶，喝水的都在那儿扯闲话；没谱，也可能是真的。",
+  "batch": "rework2-Q6E-002"
  },
  "scythe": {
   "text": "长长的木柄、弯月形大刀片的大镰刀（死神手里拿的那把）；动词用大镰刀割草；比喻像镰刀横扫一样迅速穿过（scythe through the defence 一路杀穿防线）。",
@@ -146916,8 +146916,8 @@
   "batch": "repair-C-025"
  },
  "secretive": {
-  "text": "习惯对事情遮遮掩掩、不愿透露的（对自己的私生活讳莫如深）；比 secret 是形容人的性格。",
-  "batch": "repair-C-010"
+  "text": "手机一响，他就走到门外接：说人，什么都不肯讲；东西、计划不让人知道，是 secret；shy 是怕说，这个是不想让你知道。",
+  "batch": "rework2-Q6C-002"
  },
  "secretly": {
   "text": "不想让人知道，怕被发现：偷偷录音、瞒着家里结婚、心里悄悄盼着；privately 只是不当着外人，说了也不怕；反面是 openly。",
@@ -147588,8 +147588,8 @@
   "batch": "repair-D-026"
  },
  "semblance": {
-  "text": "看上去像那么回事的样子（恢复了一点正常生活的样子 some semblance of normality）。",
-  "batch": "repair-C-016"
+  "text": "地震过后，学校支起帐篷上课，a semblance of normality：只有个大概的样子，底下还乱着；多跟 some；similarity 是两样东西像。",
+  "batch": "rework2-Q6C-002"
  },
  "semen": {
   "text": "男性或雄性动物射出的、含有大量精子的精液。",
@@ -148120,8 +148120,8 @@
   "batch": "repair-B-095"
  },
  "serendipitous": {
-  "text": "源自沃波尔据寓言《锡兰三王子》造的 serendipity：歪打正着、意外收获的。",
-  "batch": "repair-E-009"
+  "text": "找钥匙，翻出丢了三年的戒指：没找它，它自己来；据说是一个英国作家照波斯故事造的词；lucky 只说运气，这个还得正好找着别的。",
+  "batch": "rework2-Q6E-002"
  },
  "serendipity": {
   "text": "无意间撞见美好事物的好运气（青霉素的发现就是意外之喜）；比 luck 更强调意外发现。",
@@ -150892,8 +150892,8 @@
   "batch": "rework-D-003"
  },
  "sideburn": {
-  "text": "由美国内战将军伯恩赛德 Burnside 的大络腮胡前后颠倒而来：耳朵前的鬓角。",
-  "batch": "repair-E-007"
+  "text": "耳朵前面那两撮，猫王有：从头发一路长下来，胡子没连上；常用复数；据说美国有位将军叫 Burnside，留得特别大，名字倒过来就成了它。",
+  "batch": "rework2-Q6E-002"
  },
  "sidecar": {
   "text": "摩托车旁边挂的小斗，一个轮子，坐一个人、一条狗；白兰地、橙酒、柠檬汁调的那杯酒也叫它，据说一战时有位军官坐着边斗来酒吧，点的就是它。",
@@ -151624,8 +151624,8 @@
   "batch": "rework2-Q6P2-004"
  },
  "sinner": {
-  "text": "在宗教意义上违背神的诫命、犯了罪孽的人；比 criminal 是宗教道德而非法律层面。",
-  "batch": "repair-C-009"
+  "text": "跪在小格子里，隔着帘子认错：犯的是神的规矩，警察不管；教堂里说人人都是；犯了法的人是 criminal，要坐牢。",
+  "batch": "rework2-Q6C-003"
  },
  "sinuous": {
   "text": "sinus 弯：像蛇爬过沙地一样左扭右拐的（a sinuous river 九曲十八弯的河）；身段柔软、像水一样流动的（舞者的腰肢）。",
@@ -152424,8 +152424,8 @@
   "batch": "cleanup-2026-12-20"
  },
  "slap-bang": {
-  "text": "slap + bang 啪嗒一声：英国口语，不偏不倚正好落在，slap-bang in the middle。",
-  "batch": "repair-E-036"
+  "text": "飞镖，咚，扎在红心上：slap 是一巴掌，bang 是一声响，合起来就是一点没偏；英国人说；多跟 in the middle；美国说 smack-dab。",
+  "batch": "rework2-Q6E-002"
  },
  "slap-up": {
   "text": "发了奖金，烤鸭龙虾摆一桌：英国口语，几乎只跟 meal、dinner 连用，说又多又好、放开吃；跟扇耳光没有关系。",
@@ -155620,12 +155620,12 @@
   "batch": "rework2-Q3-027"
  },
  "spammer": {
-  "text": "spam 源自英国喜剧剧团蒙提·派森满嘴 Spam 的小品：狂发垃圾邮件的人。",
-  "batch": "repair-E-011"
+  "text": "你没中奖，他发了一百万封：有一个人上当就赚；邮件、短信、评论区都有他；据说 spam 这么用，出自英国一出喜剧，满桌都是午餐肉。",
+  "batch": "rework2-Q6E-002"
  },
  "spamming": {
-  "text": "源自 Monty Python 小品里反复喊“午餐肉”：狂发垃圾邮件或刷屏。",
-  "batch": "repair-E-036"
+  "text": "三分钟，刷了五十个“哈哈”：群里就看见他一个；发广告、连着按同一个键都算；据说从英国一出喜剧来，“午餐肉”喊个没完。",
+  "batch": "rework2-Q6E-002"
  },
  "span": {
   "text": "一段时间的跨度（attention span 注意力持续时间，life span 寿命）；桥梁横跨两岸、跨越几十年；桥墩之间的跨度；原指张开手掌的宽度。",
@@ -157232,12 +157232,12 @@
   "batch": "cleanup-2026-12-20"
  },
  "spry": {
-  "text": "上了年纪却依然腿脚灵活、精神矍铄的，常说 a spry 80-year-old。",
-  "batch": "repair-E-016"
+  "text": "八十岁，自己爬梯子摘苹果：说老人才用，夸里有一点没想到；说小伙子反倒奇怪，那是 agile；脑子还灵，是 sharp。",
+  "batch": "rework2-Q6E-002"
  },
  "spud": {
-  "text": "原指挖土豆的窄铲：口语里的土豆，couch potato 之外还有 spud 这个俏皮说法。",
-  "batch": "repair-E-013"
+  "text": "一麻袋，带着泥，等着削皮：说 potato 太正经，菜场里、饭桌上说这个；据说本来是挖它用的小铲子；烤的叫 jacket spud，英国人当午饭。",
+  "batch": "rework2-Q6E-002"
  },
  "spunk": {
   "text": "从前指引火用的火绒，核心是“一点就着的火绒”：小个子敢跟大个子顶嘴，是有胆量、有劲头，夸人用；英国粗话也用它说男人身上那股劲，是精液，所以在英国当心别说错场合。",
@@ -158628,8 +158628,8 @@
   "batch": "repair-B-013"
  },
  "statuary": {
-  "text": "一处地方的雕像群的总称（花园里的雕塑群）。",
-  "batch": "repair-C-034"
+  "text": "花园里，十几个白石头人站着：一整批一起说，不加 s；单个的叫 statue；教堂、墓地、老花园里才用得上这个词。",
+  "batch": "rework2-Q6C-002"
  },
  "statue": {
   "text": "用石头、金属雕成的人像、塑像（the Statue of Liberty 自由女神像），比 sculpture 更特指立体人像。",
@@ -159060,8 +159060,8 @@
   "batch": "cleanup2-2026-12-22"
  },
  "stentorian": {
-  "text": "书面：声音洪亮如钟的（洪亮的嗓门），源自荷马史诗中嗓门极大的传令官斯滕托尔。",
-  "batch": "repair-C-044"
+  "text": "不用话筒，最后一排也听清了：据说希腊故事里有个传令的，一嗓子顶五十个人；说嗓门，不说音乐；loud 可以只是吵，这个有派头。",
+  "batch": "rework2-Q6C-002"
  },
  "step": {
   "text": "核心是“抬脚挪一下”：一下是一步，踩上去也是；一级一级要抬脚的，是台阶；一件事一下一下做，是步骤、措施（take steps）；从台上往下挪，是 step down 辞职下台。",
@@ -159308,8 +159308,8 @@
   "batch": "2026-12-19-collection"
  },
  "stetson": {
-  "text": "以美国制帽商斯泰森命名：宽帽檐高帽顶的牛仔帽。",
-  "batch": "repair-E-027"
+  "text": "牛仔片里，先看见那顶帽子：檐宽挡太阳，顶高装空气；据说得名于做它的费城帽匠斯泰森；本是牌子；墨西哥那种更大的，叫 sombrero。",
+  "batch": "rework2-Q6E-002"
  },
  "stew": {
   "text": "肉和菜一起慢慢炖的炖菜（beef stew 炖牛肉）；动词炖、焖；比喻在一件事上焦虑、闷着生闷气（let him stew 让他自己干着急）。",
@@ -161028,8 +161028,8 @@
   "batch": "repair-A-001"
  },
  "stroganoff": {
-  "text": "以俄国贵族斯特罗加诺夫家族命名：酸奶油蘑菇炖牛肉片，常配米饭或面条。",
-  "batch": "repair-E-025"
+  "text": "牛肉条，蘑菇，浇一勺酸奶油，盖在宽面上：颜色发粉，暖和；据说得名于俄国一家贵族；冷冻柜里那种，跟莫斯科的差远了。",
+  "batch": "rework2-Q6E-002"
  },
  "stroke": {
   "text": "核心是“一击、一下”：一笔笔画；游泳划水、击球；轻轻抚摸；突然的一击就是中风；a stroke of luck 是意外好运。",
@@ -161348,8 +161348,8 @@
   "batch": "cleanup-2026-12-20"
  },
  "stunk": {
-  "text": "stink 的过去式或分词：口语里 That movie stunk 是那部电影烂透了。",
-  "batch": "repair-E-031"
+  "text": "冰箱停电三天，一开门，人往后退：stink、stank、stunk，跟 sing 一个样儿变；have 后面准用它；说电影 stunk，是烂得没法看。",
+  "batch": "rework2-Q6E-002"
  },
  "stunned": {
   "text": "stun 的形容词：惊得呆住、说不出话的（a stunned silence 震惊得鸦雀无声），比 surprised 强得多；被打晕的。",
@@ -164060,8 +164060,8 @@
   "batch": "cleanup-2026-12-20"
  },
  "sybarite": {
-  "text": "书面：贪图奢华享乐的人，源自古希腊以奢靡著称的锡巴里斯城。",
-  "batch": "repair-C-046"
+  "text": "丝被子里吃葡萄，嫌皮没剥干净：据说得名于古希腊一座出名会享福的城；书里才用；hedonist 图的是快活，这个图的是舒服、讲究。",
+  "batch": "rework2-Q6C-002"
  },
  "sybaritic": {
   "text": "躺在池边，有人剥好葡萄递来：古希腊有座 Sybaris 城，据说人人会享福；说日子、酒店；luxurious 只说东西贵，这个说人泡在里头。",
@@ -164096,8 +164096,8 @@
   "batch": "repair-C-022"
  },
  "syllogism": {
-  "text": "希腊语“一起推算”：由大前提、小前提推出结论的三段论，如人皆有死、苏格拉底是人。",
-  "batch": "repair-E-017"
+  "text": "人都会死，他是人，所以他会死：两句垫底，第三句自己掉下来；头一句要是错的，走得再顺也白搭；平常讲理，用 argument 就够。",
+  "batch": "rework2-Q6E-002"
  },
  "sylvan": {
   "text": "拉丁语 silva 森林：文学用语，林木葱郁的，Pennsylvania 即“宾的森林”。",
@@ -166008,8 +166008,8 @@
   "batch": "rework2-Q6P1-004"
  },
  "take-it-or-leave-it": {
-  "text": "要就拿走，不要拉倒：不容讨价还价的。",
-  "batch": "repair-E-037"
+  "text": "手一摊，就这个价，后头还有人排队：一个字也不改；连着写，放在 offer、price 前面；说态度也行，那就是嫌对方架子大；能讲价的是 negotiable。",
+  "batch": "rework2-Q6E-003"
  },
  "take-no-prisoners": {
   "text": "不留俘虏：毫不留情、一路杀到底的。",
@@ -166488,8 +166488,8 @@
   "batch": "repair-E-008"
  },
  "tantalize": {
-  "text": "拿得不到的东西吊人胃口（诱人的香味飘过来却吃不到），源自希腊神话坦塔罗斯。",
-  "batch": "repair-C-024"
+  "text": "面包店的香味飘出来，门锁着：看得见闻得着，就是不给；据说从希腊神话来，坦塔罗斯站在水里，一低头水就退；tease 是逗着玩。",
+  "batch": "rework2-Q6C-002"
  },
  "tantalizing": {
   "text": "摆在眼前却够不着，让人心痒难耐的（来自希腊神话坦塔罗斯，水果和水总是够不到）；比 tempting 多了“可望不可即”。",
@@ -167656,8 +167656,8 @@
   "batch": "repair-E-019"
  },
  "tempura": {
-  "text": "据说来自葡萄牙传教士斋戒期吃炸鱼的拉丁语 tempora：裹薄面糊油炸的日本天妇罗。",
-  "batch": "repair-E-021"
+  "text": "虾裹一层薄糊，下锅滋啦一声：糊薄得透亮，不是炸鸡那种厚壳；据说是葡萄牙人把炸鱼带去日本的；蘸淡淡的酱汁，配萝卜泥。",
+  "batch": "rework2-Q6E-002"
  },
  "ten": {
   "text": "数字十；ten to one 是“十有八九”，tens of 是“几十”。",
@@ -170212,8 +170212,8 @@
   "batch": "cleanup2-2026-12-22"
  },
  "thither": {
-  "text": "与 hither 成对的古语：hither and thither 是东奔西走、到处。",
-  "batch": "repair-E-022"
+  "text": "老剧本里，手往那边一指：过那边去，今天说 there 就完了；还活着的只有 hither and thither，跑来跑去；往这边来是 hither。",
+  "batch": "rework2-Q6E-002"
  },
  "thong": {
   "text": "古英语“皮带条”：一根窄窄的带子——后面只剩一根带子的丁字裤；脚趾夹着一根带子的人字拖（美澳说法，英国叫 flip-flops）。",
@@ -170436,8 +170436,8 @@
   "batch": "rework2-Q5-012"
  },
  "thrifty": {
-  "text": "会过日子、精打细算不乱花钱的（勤俭持家）；比 stingy 是褒义。",
-  "batch": "repair-C-033"
+  "text": "剩菜第二天变成炒饭：会花钱，是夸；stingy 是该花的也不肯，是骂；美国的 thrift shop，就是给这种人逛的旧货店。",
+  "batch": "rework2-Q6C-002"
  },
  "thrill": {
   "text": "一阵激动、兴奋得发抖的感觉（the thrill of victory 胜利的激动）；动词使激动（be thrilled 高兴坏了）；thriller 是惊悚片。",
@@ -171916,8 +171916,8 @@
   "batch": "repair-D-022"
  },
  "titian": {
-  "text": "源自意大利画家提香笔下女子的发色：金红色、赤褐色的头发。",
-  "batch": "repair-E-015"
+  "text": "老画里女人那头发，红里透金：据说得名于画家提香，他老爱画这种头发；只说头发；带着夸，听着像画；平常说 red hair，像胡萝卜的是 ginger。",
+  "batch": "rework2-Q6E-002"
  },
  "titillate": {
   "text": "用暧昧、刺激的内容挑逗人的兴趣（八卦小报的挑逗性标题）。",
@@ -174512,8 +174512,8 @@
   "batch": "repair-B-062"
  },
  "transmogrification": {
-  "text": "戏谑造词，仿 transform：变得面目全非的怪异变形，漫画《凯文与虎伯》里有变形机。",
-  "batch": "repair-E-036"
+  "text": "扔进纸箱，按一下，出来是老虎：变得又怪又好笑；词长得故意，像魔术师念的咒；怎么造出来的，没人说得准；正经地变，说 transformation。",
+  "batch": "rework2-Q6E-003"
  },
  "transmutation": {
   "text": "从一种东西彻底变成另一种：炼金术士梦想把铅点成金；物理里一种元素经核反应变成另一种的嬗变；比 transformation 更带神秘或本质变化。",
@@ -175552,8 +175552,8 @@
   "batch": "repair-B-101"
  },
  "truce": {
-  "text": "交战双方约定暂时停火的休战（圣诞节休战）；比 ceasefire 也可指争吵中的和解。",
-  "batch": "repair-C-009"
+  "text": "两边都累了，先把枪放下：没和好，说不定明天又打；夫妻吵架、孩子抢玩具也能 call a truce；peace 才是真的不打了。",
+  "batch": "rework2-Q6C-003"
  },
  "truck": {
   "text": "两个来源：一是卡车、货车（美式，英式 lorry），动词是用卡车运；另一个是古义“交易”，have no truck with 是绝不与……打交道。",
@@ -176688,8 +176688,8 @@
   "batch": "repair-B-077"
  },
  "tweedle": {
-  "text": "Tweedledum and Tweedledee 是一模一样的两人。",
-  "batch": "2026-12-20-round-11"
+  "text": "两个胖子，一样的帽子，一样的话：Tweedledum 和 Tweedledee，《爱丽丝》里那一对；骂两个党没差别，最爱拿它；单用这半截很少见。",
+  "batch": "rework2-Q6E-003"
  },
  "tweedledum and tweedledee": {
   "text": "《爱丽丝镜中奇遇》里一模一样的双胞胎：难分彼此的两人或两样东西。",
@@ -178492,8 +178492,8 @@
   "batch": "repair-E-036"
  },
  "undifferentiated": {
-  "text": "看不出区别、没有分化的（未分化的干细胞、千篇一律的产品）。",
-  "batch": "repair-C-030"
+  "text": "细胞还没想好当皮还是当骨头：全一个样，以后才分；商店里几百种牌子分不出谁是谁，也用它；多在医学、市场的文章里；平常说 all the same。",
+  "batch": "rework2-Q6C-002"
  },
  "undirected": {
   "text": "un + directed：没有方向、没人指引的（undirected anger 无处发泄的怒火，漫无目的的游荡）；数学里边没有方向的无向图。",
@@ -178632,8 +178632,8 @@
   "batch": "repair-C-021"
  },
  "unethical": {
-  "text": "违反道德或职业伦理的（违背职业道德的做法）；比 illegal 未必违法。",
-  "batch": "repair-C-014"
+  "text": "记者收了钱，把坏话删了：不一定犯法，可行里人会戳他脊梁；多说大夫、律师、公司；illegal 是法律不许；immoral 骂得更重，说做人。",
+  "batch": "rework2-Q6C-002"
  },
  "uneven": {
   "text": "un + even：路面坑坑洼洼、不平的（uneven ground）；分布、质量参差不齐、时好时坏的（uneven performance 表现不稳定）。",
@@ -180352,8 +180352,8 @@
   "batch": "repair-B-031"
  },
  "upholster": {
-  "text": "给沙发、椅子填软垫、蒙上布面或皮面，upholstery 是装饰软包。",
-  "batch": "repair-E-006"
+  "text": "旧沙发剥了皮，换上绿绒布：里头塞海绵，外头绷紧，钉一圈小钉；只动软的那层，木头架子不管；做这行的人叫 upholsterer。",
+  "batch": "rework2-Q6E-002"
  },
  "upholstery": {
   "text": "upholster 的名词：沙发、汽车座椅外面包的软垫和面料（leather upholstery 真皮座椅）；家具软包手艺。",
@@ -180808,8 +180808,8 @@
   "batch": "repair-B-084"
  },
  "usurpation": {
-  "text": "usurp 篡夺：不合法地夺取王位、权力或别人的位置。",
-  "batch": "repair-E-013"
+  "text": "趁侄子年幼，叔叔坐上了龙椅：椅子不是他的，硬坐上去；说公司、法院伸手管不该管的，也用；succession 是名正言顺接过来。",
+  "batch": "rework2-Q6E-002"
  },
  "usury": {
   "text": "以极高利息放贷的高利贷，旧时被宗教视为罪过。",
@@ -182504,16 +182504,16 @@
   "batch": "repair-C-029"
  },
  "viscera": {
-  "text": "拉丁语：腹腔里的内脏，visceral 引申为发自本能、肺腑的。",
-  "batch": "repair-E-017"
+  "text": "鱼肚子一划，掏出来的那一堆：肠、肝、胃都算；医生和恐怖片说得多，本身就是复数；做菜的说 offal；粗一点的说 guts。",
+  "batch": "rework2-Q6E-002"
  },
  "visceral": {
   "text": "viscera（内脏）的形容词：发自肚子里、本能而强烈的（a visceral reaction，visceral fear 骨子里的恐惧），不经大脑思考；内脏的。",
   "batch": "repair-B-075"
  },
  "viscid": {
-  "text": "书面：黏稠、黏糊糊的（树脂黏液）；比 viscous 同义。",
-  "batch": "repair-C-051"
+  "text": "手指按上去，拉出丝来：树脂、蛇胆汁、没干的胶；书面，生物书里多；viscous 说的是流得慢，像蜂蜜，这个说的是粘手；平常说 sticky。",
+  "batch": "rework2-Q6C-002"
  },
  "viscose": {
   "text": "拉丁语 viscum 黏胶：用木浆制成的人造丝，摸起来像丝绸。",
@@ -182984,8 +182984,8 @@
   "batch": "cleanup2-2026-12-22"
  },
  "vulcanization": {
-  "text": "源自罗马火神伏尔甘：生橡胶加硫加热变得结实耐用，固特异发明。",
-  "batch": "repair-E-037"
+  "text": "生胶夏天黏，加硫一烤就好：车胎、鞋底全靠这一步；据说得名于罗马的火神；补车胎也有人这么叫；跟火山 volcano 是一家子的词。",
+  "batch": "rework2-Q6E-003"
  },
  "vulcanize": {
   "text": "固特异把软塌塌的胶加硫黄一烤，不粘也不裂了：Vulcan 是罗马火神；轮胎都靠它；塑料加热变软不算。",
@@ -185264,8 +185264,8 @@
   "batch": "rework2-Q3-026"
  },
  "whacky": {
-  "text": "wacky 的另一拼法：古怪疯癫又好笑的，口语。",
-  "batch": "repair-E-029"
+  "text": "头发染绿，鞋子一红一黄：怪得让人笑，不吓人；同 wacky，不带 h 的那个常见得多；whack 是啪地打一下，跟这个意思已经没关系。",
+  "batch": "rework2-Q6E-002"
  },
  "whale": {
   "text": "核心是“海里最大的家伙”：是鲸，样子像鱼，其实生小崽、要浮上来喘气；赌场里一把押上百万的，个头也最大，是豪客；a whale of a time 就是大大地快活一场。",
@@ -187312,8 +187312,8 @@
   "batch": "2026-12-19-collection"
  },
  "wisteria": {
-  "text": "以美国解剖学家威斯塔命名：春天垂下一串串紫色花穗的紫藤。",
-  "batch": "repair-E-011"
+  "text": "架子底下抬头，全是紫的，一串串往下挂：爬得快，能把房子缠住；据说得名于一位叫威斯塔的美国医生；日剧里常走过的就是这种花廊。",
+  "batch": "rework2-Q6E-002"
  },
  "wistful": {
   "text": "带着淡淡的惆怅，怀念过去或渴望得不到的东西（a wistful smile）；比 sad 更轻柔、更有怀旧感。",
@@ -189472,8 +189472,8 @@
   "batch": "repair-B-067"
  },
  "yarrow": {
-  "text": "开平顶白色小花的蓍草，拉丁学名取自阿喀琉斯；中国古人用蓍草茎占卜。",
-  "batch": "repair-E-016"
+  "text": "路边一把小白伞，叶子像羽毛：揉碎了有药味，从前拿来敷刀口；中国古人用它的杆子算卦；据说学名取自希腊的阿喀琉斯，他拿它给兵治伤。",
+  "batch": "rework2-Q6E-002"
  },
  "yaw": {
   "text": "船、飞机的头左右偏摆、偏离航向（the plane yawed in the wind 飞机被侧风吹得偏航），与 pitch 俯仰、roll 翻滚合称三个转动方向；名词偏航角。",
@@ -189752,8 +189752,8 @@
   "batch": "repair-B-085"
  },
  "yokel": {
-  "text": "贬义：没见过世面的乡下人、土包子；比 bumpkin 相近。",
-  "batch": "repair-C-044"
+  "text": "城里人笑他，头一回见扶梯：嘴里叼根草，那是笑话里的样子；说出来是看不起人；自己人逗着说 country boy 就好听；用它的人，多半自己显得小气。",
+  "batch": "rework2-Q6C-002"
  },
  "yolk": {
   "text": "鸡蛋里黄色的蛋黄；蛋白是 egg white。",
@@ -190392,8 +190392,8 @@
   "batch": "repair-E-029"
  },
  "zirconium": {
-  "text": "一种耐腐蚀的金属锆，人造钻石“锆石”cubic zirconia 就用它的氧化物。",
-  "batch": "repair-E-021"
+  "text": "核电站里，燃料棒外面那层皮：不怕锈，中子也拦不住；婚戒上那颗便宜的“钻”，cubic zirconia，就是它的氧化物；天然的矿石叫 zircon。",
+  "batch": "rework2-Q6E-002"
  },
  "zit": {
   "text": "美国口语：青春痘，比 pimple 更随便。",
