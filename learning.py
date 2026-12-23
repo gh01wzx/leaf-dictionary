@@ -117,6 +117,13 @@ def duration(value):
     return int(min(600_000,value))
 
 
+def choose_common(rows, count, rank, exclude=()):
+    """Extra words the learner asks for: the most common first."""
+    excluded = set(exclude)
+    available = [row for row in rows if row['id'] not in excluded]
+    return [row['id'] for row in sorted(available, key=lambda row:(rank(row['word']),row['id']))[:count]]
+
+
 def choose_new(rows, count, cutoff, exclude=()):
     excluded = set(exclude)
     available = [row for row in rows if row['id'] not in excluded]
@@ -193,7 +200,7 @@ class StudyService:
         last_attempt = {ident:max(row['id'] for row in history if row['outcome']!='skipped')
                         for ident,history in events.items() if any(row['outcome']!='skipped' for row in history)}
         recent_attempts = sorted(last_attempt.values())
-        active = db.execute(f"""SELECT c.id,c.created,c.due,json_extract(c.card_json,'$.last_review') IS NOT NULL AS seen,
+        active = db.execute(f"""SELECT c.id,c.word,c.created,c.due,json_extract(c.card_json,'$.last_review') IS NOT NULL AS seen,
             s.spell_day,s.repair_day,s.deferred_day FROM cards c LEFT JOIN study_state s ON s.card_id=c.id
             WHERE c.deleted_at IS NULL AND c.paused=0 ORDER BY c.due,c.id""")
         groups = {kind:[] for kind in ('repeat','meaning_due','spelling_check','meaning_practice','new')}
@@ -289,7 +296,7 @@ class StudyService:
             requests = json.loads(plan['requests']) if plan else []
             if request not in requests:
                 queue = self.queue(db,now)
-                ids = queue['ids']+choose_new(queue['new'],count,queue['cutoff'],set(queue['ids']))
+                ids = queue['ids']+choose_common(queue['new'],count,self.app.learning_rank,queue['ids'])
                 db.execute("""INSERT INTO study_plans VALUES(?,?,?,?,?) ON CONFLICT(day) DO UPDATE SET
                               ids=excluded.ids,requests=excluded.requests""",
                            (day,json.dumps(ids),json.dumps(queue['pace']),json.dumps(requests+[request]),
@@ -361,6 +368,8 @@ class StudyService:
         prompt = cloze or app.build_spelling(word,forms,text or '写出之前收录的英文词')
         prompt.setdefault('alone',False)
         prompt['hint'] = app.hide_word(app.mask_answer(prompt['hint'],forms),word)
+        prompt['full_gist'] = card['explanation'].get('gist','')   # stays on the server until the answer is in
+        prompt['gist'] = app.hide_gist(prompt['full_gist'],word,forms)
         return prompt
 
     def next(self, *, focus=None, manual=False):
@@ -396,7 +405,7 @@ class StudyService:
                   'mode':'cloze' if spelling else 'recognize'}
         if spelling:
             answer = prompt['answer']
-            public = {name:prompt[name] for name in ('hint','alone','source')}
+            public = {name:prompt[name] for name in ('hint','gist','alone','source')}
             public.update(placeholder=masked(answer,int(prompt['alone'])),letters=sum(ch.isalpha() for ch in answer),
                           segments=[{'blank':s['blank'],'text':'' if s['blank'] else s['text']} for s in prompt['segments']])
             card = {**common,'cloze':public}
@@ -474,6 +483,14 @@ class StudyService:
         return 'wrong','no_match'
 
     def submit(self, data):
+        receipt = self.record(data)
+        with self.lock:
+            item = self.questions.get(data.get('question_id'))
+        if 'answer' in receipt and item and item['prompt']:
+            return {**receipt,'gist':item['prompt']['full_gist']}
+        return receipt
+
+    def record(self, data):
         app = self.app
         request = uuid_arg(data.get('request_uuid'))
         moment = app.now()

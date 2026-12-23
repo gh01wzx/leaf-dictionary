@@ -409,6 +409,11 @@ blockquote cite { display: block; margin-top: 4px; font: 12px var(--font); color
 .done-progress > strong { font: 700 48px/1 var(--font-en); font-variant-numeric: tabular-nums; }
 .done-progress > span { text-align: left; }
 .done-progress .small { display: block; margin-top: 4px; }
+.undo-last { display: flex; width: fit-content; margin: 0 0 12px auto; font-size: 14px; }
+.undo-last[hidden] { display: none; }
+.undo-last strong { font-family: var(--font-en); }
+.cloze-meaning + .gist { margin-top: 12px; }
+.extra-stepper { min-height: 48px; padding: 4px 6px; }
 .done-actions { display: flex; align-items: center; justify-content: center; gap: 12px; flex-wrap: wrap; margin-top: 8px; }
 .continue-learning { min-height: 48px; padding-inline: 26px; }
 .next-review { display: flex; align-items: flex-start; gap: 9px; text-align: left; max-width: 550px; border-top: 1px solid var(--hairline); padding-top: 18px; margin-top: 12px; font-size: 13px; line-height: 1.7; color: var(--text-2); }

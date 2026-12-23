@@ -768,6 +768,7 @@ document.addEventListener('click', async event => {
     if (el.dataset.close) return $('#' + el.dataset.close).close();
     if (el.dataset.filter) { clearTimeout(libraryTimer); libraryFilter = el.dataset.filter; $$('#library-filter [data-filter]').forEach(b => b.setAttribute('aria-selected', String(b === el))); return loadLibrary(); }
     if (el.dataset.adjust) return await changeSetting(adjustedSetting(el.dataset.adjust, (settings?.[el.dataset.adjust] ?? 0) + Number(el.dataset.by)));
+    if (el.dataset.extraBy) return setExtraCount(Number($('#extra-count').value) + Number(el.dataset.extraBy));
     if (el.dataset.extraNew) return await continueLearning(Number(el.dataset.extraNew));
     if (el.dataset.retention) return changeSetting({retention:Number(el.dataset.retention)});
     if (el.dataset.themeChoice) { themeChoice = el.dataset.themeChoice; try { localStorage.setItem('leaf-theme', themeChoice); } catch {} return applyTheme(themeChoice); }
@@ -814,8 +815,7 @@ document.addEventListener('click', async event => {
       case 'study-report': return studySubmit('report', {reason:'ambiguous'});
       case 'study-report-feedback':
         await api('study-report-feedback', lastRated);
-        lastRated = null;
-        $('#undo-review').hidden = true;
+        setLastRated(null);
         toast('已标记为题目有歧义');
         return loadReview();
       case 'study-next': return finishSpelling();
@@ -912,8 +912,7 @@ $('#import-file').addEventListener('change', async event => {
       : `${counts} 新增 ${preview.new} 个词，${preview.existing} 个词已有记录，保留本机进度与设置。`;
     if (!await confirmAction(restore ? '用备份完整恢复？' : '合并这份备份？', message, restore ? '完整恢复' : '合并')) return;
     const result = await api('apply-backup', {token:preview.token, restore});
-    lastRated = null;
-    $('#undo-review').hidden = true;
+    setLastRated(null);
     clearLookup();
     await loadSettings();
     await refreshStats({force:true});

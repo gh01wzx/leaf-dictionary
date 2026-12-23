@@ -106,6 +106,41 @@ class SeparatedStudyTests(helpers.TempData, unittest.TestCase):
         self.assertTrue(prompt['audio'])
         self.assertNotEqual(self.task()['id'],first['id'],'a word spelled right is done for the day')
 
+    def test_spelling_question_shows_the_gist_without_giving_the_word_away(self):
+        gist = 'epi 是“在上面”，derm 是皮：和 dermal 比，epidermal 只说最外层。'
+        with patch.dict(app.GISTS,{'epidermal':gist}):
+            self.spelling_day('epidermal')
+            q = self.task()
+            self.assertEqual(q['task_kind'],'spelling_check')
+            self.assertIn('最外层',q['cloze']['gist'])
+            self.assertNotRegex(q['cloze']['gist'],'epi|derm')
+            self.assertNotIn(gist,json.dumps(q,ensure_ascii=False))
+            answer = self.payload(q,typed_answer='epidermal')
+            receipt = self.study.submit(answer)
+            self.assertEqual((receipt['outcome'],receipt['gist']),('exact',gist))
+            self.assertEqual(self.study.submit(answer),receipt,'a retry returns the same answer')
+        self.assertIn('basically',app.hide_gist('比 basically 更书面',"essentially",['essentially']))
+        self.assertNotIn('obscure',app.hide_gist('来自 obscure',"obscurity",['obscurity']))
+
+    def test_extra_words_come_most_common_first_in_the_number_asked_for(self):
+        for word in ('reluctant','house','epidermal','water'):
+            helpers.collect(word)
+        with app.collection_write() as db:
+            db.execute("INSERT INTO settings VALUES('new_per_day','0') ON CONFLICT(key) DO UPDATE SET value='0'")
+        self.assertIsNone(self.task())
+        def ask(count):
+            return self.study.add_new({'count':count,'day':self.today.isoformat(),'request_id':str(uuid4())})
+        ranked = sorted(('reluctant','house','epidermal','water'),key=app.learning_rank)
+        self.assertEqual(ranked[2:],['reluctant','epidermal'])
+        self.assertEqual(ask(3)['queue']['new_left'],3)
+        self.assertEqual(ask(5)['queue']['new_left'],4,'only words that exist are added')
+        seen = []
+        for _ in ranked:
+            q = self.task()
+            seen.append(q['word'])
+            self.study.submit(self.payload(q,recall_rating=3))
+        self.assertEqual(seen,ranked)
+
     def test_repeat_waits_for_distinct_words_and_survives_a_day(self):
         helpers.collect('field')
         q = self.task()

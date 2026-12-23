@@ -1286,6 +1286,17 @@ def hide_word(text, word):
     return re.sub(r"[A-Za-z][A-Za-z'-]*", hide, text)
 
 
+def hide_gist(text, word, forms):
+    """The one-sentence gist for a spelling question. Beyond the word itself, hide the pieces it spells
+    out (derm in epidermal) and close relatives (obscure for obscurity)."""
+    answer = word.lower()
+    def hide(match):
+        token = match[0].lower()
+        shared = len(os.path.commonprefix([token, answer]))
+        return '___' if len(token) > 2 and (token in answer or shared >= max(5, .6 * len(answer))) else match[0]
+    return re.sub(r"[A-Za-z][A-Za-z'-]*", hide, hide_word(mask_answer(text, forms), word))
+
+
 def build_spelling(word, forms, core):
     """Spell a word from its meaning alone, when no sentence fits it.
 

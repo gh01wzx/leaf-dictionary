@@ -27,6 +27,21 @@ function questionBody(card) {
   return {question_id:card.question_id, state_version:card.state_version, collection_epoch:card.collection_epoch};
 }
 
+// The last answer stays in reach above the card, named, so a mistaken rating is easy to spot and take back.
+function setLastRated(receipt) {
+  lastRated = receipt;
+  const button = $('#undo-review');
+  button.hidden = !receipt;
+  if (!receipt) return;
+  const rated = RATINGS.find(([n]) => n === receipt.rating);
+  const done = rated ? rated[1] : receipt.outcome === 'skipped' ? '已放下' : '拼写';
+  button.innerHTML = `撤销上一个 · <strong lang="en">${escapeHTML(receipt.word)}</strong> · ${done}`;
+}
+
+function gistHTML(gist) {
+  return gist ? `<p class="gist"><span class="gist-tag">一句话释义</span>${escapeHTML(gist)}</p>` : '';
+}
+
 async function loadReview({focus = null, manual = false} = {}) {
   stopSpeech();
   clearTimeout(waitTimer);
@@ -81,6 +96,7 @@ function renderReviewCard(card) {
         aria-label="填入单词" maxlength="160" size="${Math.min(20, Math.max(5, cloze.letters+2))}" placeholder="${escapeHTML(cloze.placeholder)}">`;
     }).join('');
     prompt = `<p class="cloze-meaning"><span class="label">意思</span> <span>${senseLinesHTML(cloze.hint)}</span></p>
+        ${gistHTML(cloze.gist)}
         <div class="cloze-tools">${questionSpeechControls()}<span class="muted small">可以先听读音 <kbd>Alt</kbd>+<kbd>P</kbd></span></div>
         <p class="cloze-sentence" lang="en">${sentence}</p>
         ${cloze.alone ? `<p class="muted small">${cloze.letters} 个字母 · 已给首字母</p>` : ''}
@@ -116,6 +132,9 @@ function revealAnswer() {
   bindFolds(section);
   $('#reveal').remove();
   $('#rating-dock').hidden = false;
+  // Hear the word with its meaning. A device without a voice stays quiet; a sound already playing goes on.
+  const speaker = $('#review-content .speech-button:not(.speech-slow)');
+  if (speaker && speechButton !== speaker && speechInfo?.available !== false) speakWord(card.word, false, speaker);
 }
 
 async function studySubmit(action, values = {}) {
@@ -147,8 +166,7 @@ async function studySubmit(action, values = {}) {
       }
       return;
     }
-    lastRated = {...receipt, word:card.word};
-    $('#undo-review').hidden = false;
+    setLastRated({...receipt, word:card.word || receipt.answer || '拼写题'});
     session.saved = true;
     if (currentView !== 'review' || review !== session) return;
     if (card.mode === 'cloze' && action === 'answer') {
@@ -160,6 +178,8 @@ async function studySubmit(action, values = {}) {
       $('#study-disposition').hidden = true;
       session.answer = receipt.answer;
       $('#cloze-feedback').innerHTML = spellingFeedbackHTML(receipt, session.typed);
+      const gist = $('.cloze-meaning + .gist');   // now with the words that would have given the answer away
+      if (gist && receipt.gist) gist.outerHTML = gistHTML(receipt.gist);
       ($('#retype-input') || $('#study-next')).focus({preventScroll:true});
       const speaker = $('#cloze-feedback .speech-button:not(.speech-slow)');
       if (speaker) speakWord(receipt.answer, false, speaker);
@@ -246,7 +266,14 @@ function playReviewAudio() {
   ($('#cloze-feedback .speech-button:not(.speech-slow)') || $('#review-content .speech-button:not(.speech-slow)'))?.click();
 }
 
+document.addEventListener('keydown', event => {
+  if (event.target.id === 'extra-count' && event.key === 'Enter' && !event.repeat) $('[data-extra-new]')?.click();
+});
+document.addEventListener('change', event => {
+  if (event.target.id === 'extra-count') setExtraCount(event.target.value);
+});
 document.addEventListener('input', event => {
+  if (event.target.id === 'extra-count') setExtraCount(event.target.value, true);
   if (event.target.id === 'cloze-input') event.target.classList.remove('near');
   if (event.target.id === 'retype-input') {
     event.target.classList.remove('bad', 'ok');
@@ -277,13 +304,12 @@ async function undoLastRating() {
   const target = lastRated;
   try {
     await api('study-undo', target);
-    lastRated = null;
-    $('#undo-review').hidden = true;
+    setLastRated(null);
     if (currentView !== 'review') await navigate('review', {focus:target.card_id});
     else await loadReview({focus:target.card_id});
     toast('已撤销最近一次练习');
   } catch (error) {
-    if (error.status === 409) { lastRated = null; $('#undo-review').hidden = true; }
+    if (error.status === 409) setLastRated(null);
     throw error;
   } finally { undoBusy = false; }
 }
@@ -307,18 +333,19 @@ function scheduleIdleReview(stats) {
   clearTimeout(waitTimer);
   waitTimer = setTimeout(() => {
     if (currentView !== 'review' || review.card || review.loading || review.busy) return;
-    if (document.hidden || anyDialogOpen() || extraBusy || undoBusy) { scheduleIdleReview(stats); return; }
+    if (document.hidden || anyDialogOpen() || extraBusy || undoBusy || document.activeElement?.id === 'extra-count') { scheduleIdleReview(stats); return; }
     loadReview();
   }, Study.nextRefreshDelay(stats));
 }
 function renderReviewDone(stats) {
-  const q = stats.queue, g = stats.goal, plan = Study.reviewPlan(stats);
+  const q = stats.queue, g = stats.goal, plan = Study.reviewPlan(stats, wantedExtra());
   const ready = plan.ready > 0;
   const pending = (q.deferred_words || 0) + (q.blocked_spelling_words || 0);
   const action = !stats.total ? '<button class="button primary" data-view="lookup">去查词</button>'
     : !stats.active ? '<button class="button primary" data-view="library">查看生词本</button>'
     : ready ? '<button class="button primary" id="retry-review">继续学习</button>'
-    : plan.batch ? `<button class="button primary continue-learning" data-extra-new="${plan.batch}">${icon('plus')}再学 ${plan.batch} 个新词</button>`
+    : plan.batch ? `<div class="stepper extra-stepper"><button class="icon-button" data-extra-by="-5" aria-label="少加 5 个">−</button><input id="extra-count" type="number" min="1" max="${plan.available}" step="1" value="${plan.batch}" aria-label="要加学的新词数"><button class="icon-button" data-extra-by="5" aria-label="多加 5 个">＋</button></div>
+      <button class="button primary continue-learning" data-extra-new="${plan.batch}">${icon('plus')}<span>再学 ${plan.batch} 个新词</span></button>`
     : '<button class="button primary" data-view="lookup">继续阅读</button>';
   const tomorrow = Object.values(stats.forecast || {})[0] || 0;
   const next = !ready && stats.active ? (tomorrow ? `明天约有 ${tomorrow} 个词到期。` : q.next_due ? `下一次复习：${dateLabel(q.next_due)}。` : '') : '';
@@ -327,10 +354,23 @@ function renderReviewDone(stats) {
     <h2>${!ready && pending ? '当前可做任务已结束' : plan.title}</h2><p class="muted done-description">${!ready && pending ? '还有词留待后续巩固。' : plan.description}</p>
     ${stats.total ? `<div class="done-progress"><strong>${g.done}</strong><span>个词今天已学<span class="muted small">每日目标 ${g.target} 个 · 最低 ${g.minimum} 个</span></span>${g.met_goal ? '<span class="pill ok">目标达成</span>' : ''}</div>` : ''}
     <div class="done-actions">${action}${q.manual_tasks ? '<button class="button secondary" id="practice-one">再练一个</button>' : ''}${stats.total && stats.active && (plan.batch || ready) ? '<button class="button ghost" data-view="lookup">回到阅读</button>' : ''}</div>
-    ${plan.batch && stats.active ? `<p class="muted small">还有 ${q.new_total} 个未学新词 · 每轮学完可继续添加</p>` : ''}
+    ${plan.batch && stats.active ? `<p class="muted small">还有 ${q.new_total} 个未学新词 · 从最常用的开始加，一次最多 ${plan.available} 个</p>` : ''}
     ${next ? `<div class="next-review">${icon('clock')}<span>${next}</span></div>` : ''}
   </div>`;
   scheduleIdleReview(stats);
+}
+function wantedExtra() {
+  try { return Number(localStorage.getItem('leaf-extra-new')) || 10; } catch { return 10; }
+}
+// Clamp the chosen number, remember it, and keep the button saying what it will do.
+function setExtraCount(value, typing = false) {
+  const field = $('#extra-count'), button = $('[data-extra-new]');
+  if (!field || !button || extraBusy) return;
+  const count = Study.extraCount(value, Number(field.max));
+  if (!typing) field.value = count;
+  button.dataset.extraNew = count;
+  button.querySelector('span').textContent = `再学 ${count} 个新词`;
+  try { localStorage.setItem('leaf-extra-new', count); } catch {}
 }
 async function continueLearning(count) {
   if (extraBusy || review.busy || review.loading) return;

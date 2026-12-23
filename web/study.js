@@ -77,12 +77,20 @@ globalThis.LeafStudy = (() => {
   }
 
   // Goals describe progress; they never restrict the next learning session.
-  function reviewPlan(stats) {
+  const EXTRA_LIMIT = 100;
+  function extraCount(value, available) {
+    const most = Math.min(EXTRA_LIMIT, Math.max(0, available));
+    const wanted = Math.round(Number(value));
+    return Math.min(most, Math.max(1, Number.isFinite(wanted) && wanted > 0 ? wanted : 10));
+  }
+
+  function reviewPlan(stats, wanted = 10) {
     const q = stats.queue, g = stats.goal;
     const ready = q.remaining ?? q.due ?? 0;
-    const batch = Math.min(10, Math.max(0, q.new_total - q.new_left));
+    const available = Math.min(EXTRA_LIMIT, Math.max(0, q.new_total - q.new_left));
+    const batch = extraCount(wanted, available);
     return {
-      ready, batch,
+      ready, batch, available,
       title: !stats.total ? '从阅读里带回第一个词'
         : !stats.active ? '生词都已暂停'
         : ready ? '继续学习'
@@ -148,5 +156,5 @@ globalThis.LeafStudy = (() => {
     return value.length > 120 || words >= 9 || (words > 1 && /[.!?;:。！？\n]/.test(value));
   }
 
-  return {clean, distance, letterDiff, checkAnswer, spellingOutcome, suggestedRating, hint, daysUntil, intervalLabel, reviewPlan, nextRefreshDelay, tokens, looksLikePassage};
+  return {clean, distance, letterDiff, checkAnswer, spellingOutcome, suggestedRating, hint, daysUntil, intervalLabel, extraCount, reviewPlan, nextRefreshDelay, tokens, looksLikePassage};
 })();

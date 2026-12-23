@@ -87,6 +87,9 @@ test('goals never hide continuation; only the available word pool limits a batch
   assert.match(Study.reviewPlan(stats).description, /目标也已达成/);
   stats.goal.met_goal = false;
   assert.equal(Study.reviewPlan(stats).batch, 10);
+  assert.equal(Study.reviewPlan(stats, 35).batch, 35, 'the learner picks the number');
+  assert.equal(Study.reviewPlan(stats).available, 100);
+  assert.deepEqual([0, -5, 'x', 3.4, 500].map(value => Study.extraCount(value, 854)), [10, 10, 10, 3, 100]);
   stats.queue.new_total = 4;
   assert.equal(Study.reviewPlan(stats).batch, 4);
   stats.queue.new_left = 4;
