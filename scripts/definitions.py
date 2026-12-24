@@ -1359,7 +1359,7 @@ def gate_of(group, verdicts):
             continue
         read += 1
         if given[index][0] != 'P':
-            second = [v[0] for v in given[index + 1:] if v[2].startswith(SECOND)]
+            second = [v[0] for v in given if v[2].startswith(SECOND)]      # a wording settled in an earlier sample is not disputed again
             waiting += not second
             confirmed += bool(second) and second[-1] != 'P'
     return read, waiting, confirmed

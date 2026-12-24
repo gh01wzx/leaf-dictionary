@@ -6,6 +6,7 @@
 # 2026-12-22 owner 同意，把 peripatetic、attrition 换成 realize、concern：前两条一条讲了没加“据说”的故事（被判不合格 3/3），一条没讲“人员流失”怎么来的（4/8），答案标错了；后两条被四个审查者一致判合格。
 # 2026-12-22 owner 同意，把 prong、dictate 换成 brighten、kindness：前两条一条只重复释义和例子（被判不合格 3/6），一条没讲“决定、支配”怎么来的（4/12），答案标错了；后两条被四个审查者一致判合格。
 # 2026-12-24 owner 同意，把 wade in、port of call 换成 sock puppet、on the rebound：前两条只是把两个义项各说一遍，答案标错了（被判不合格 12/33、22/32，Q6P2 复审里 5/5 都不合格），后两条被三个审查者一致判合格。同日 owner 同意：该抓的 5 条都抓到，只因某条“合格”对照反复被判成只重复释义而作废时，执行者可以自己换，换了写在这里。
+# 2026-12-24 owner 同意，把 vitrify、catwalk 换成 fabliaux、scruff，inspire、plethora 换成 scroll、clarification：前四条答案标错或两可（vitrify 被判合格 41 次比 5 次，catwalk 20 次比 22 次，inspire 在同一文件里 3/3、plethora 共 5 次被判不合格），后四条各被两到三个审查者一致判定。
 # [审查] 每行：答案|词|一句话|释义列表（★=常用义）|理由。答案 P=合格；F/R/L=不合格。标 * 的句子是故意造的错例。
 [审查]
 P|evoke|e- 出 + voke 叫：把藏在心底的记忆、情绪“叫”出来（The smell evoked memories of home 这味道勾起了思乡之情）。|★动词：唤起，引起（记忆、感情）|
@@ -35,7 +36,7 @@ P|pneumatic|pneuma 空气：靠压缩空气推动的（pneumatic drill 修马路
 P|mistrust|mis + trust：凭直觉对人不放心（a deep mistrust of politicians），比 distrust 更偏感觉；动词怀疑。|★名词：不信任，猜疑｜★动词：不信任，怀疑|
 P|cooker|cook 的东西：英式里的灶台、炉具（gas cooker 燃气灶）；锅具（rice cooker 电饭煲，pressure cooker 高压锅）；注意 cooker 不是厨师。|★名词：（英）炉灶｜★名词：炊具，锅（rice cooker）|
 P|disease|“疾病”，有明确病因和症状的病；illness 偏患病状态。|★名词：疾病|
-P|inspire|核心是“吹入一口气”：激励鼓舞（inspire sb to do）；给人灵感启发；激起某种情感。比 encourage 更深、带灵感。|★动词：激励，鼓舞（inspire sb to do）｜★动词：给……灵感，启发｜动词：引起，激起（情感）|
+P|scroll|核心是“一头卷，一头展”：古人的书是长长一条，读一段卷一段，是卷轴；石柱、小提琴头上雕的那个卷，是涡卷形装饰；手机上手指一推，上头卷走，下头展开，是滚动。|★动词：滚动（屏幕）（scroll down）｜★名词：卷轴，纸卷｜名词：涡卷形装饰｜名词：（屏幕）滚动|
 P|board|核心是“木板”：板、黑板、布告板；围着大桌子开会的董事会、委员会；上船（踏上甲板）、上车；旧时饭桌上的伙食，所以有膳食、寄宿。|★名词：木板；板｜★名词：董事会；委员会｜★动词：上（车、船、飞机）（on board）｜名词：黑板；布告板｜名词：膳食｜动词：寄宿，寄膳（boarding school）|
 P|spread|核心是“向四周铺开”：展开、铺开、涂抹；消息疾病扩散传播；可涂的酱；摆开的一桌饭菜。|★动词：传播，扩散（spread-spread-spread）｜★动词：展开，铺开｜★动词：涂，抹｜★名词：传播，扩散｜名词：（可涂抹的）酱｜名词：丰盛的一桌饭菜|
 P|solid|核心是“实心、硬实”：固体的；坚固结实；可靠扎实的；实心、纯的；时间连续不断的（two solid hours）。|★形容词：固体的｜★形容词：坚固的，结实的｜★名词：固体｜形容词：可靠的，扎实的｜形容词：实心的；纯的｜形容词：（时间）连续不断的（two solid hours）|
@@ -62,7 +63,7 @@ P|coterminous|co + termin 边界：两地共用一条边界、接壤的（coterm
 P|simultaneous|在同一时刻发生的（同声传译 simultaneous interpretation）；比 at the same time 更书面。|★形容词：同时发生的，同步的|
 P|calamity|突如其来的大灾难（地震、饥荒）；比 disaster 更书面、更带不幸色彩。|★名词：灾难，灾祸|
 P|zucchini|美式：形似黄瓜的绿皮西葫芦；英式叫 courgette。|★名词：西葫芦|
-P|plethora|多到有点泛滥的大量（a plethora of options 选择多到挑花眼）；比 many 更书面。|★名词：过多，大量（a plethora of）|
+P|clarification|你说的下周五，是哪个周五？原话有点模糊，再说清楚一点：clar- 是清、亮；explanation 是从头讲明白，这个只补不清楚的地方。|★名词：澄清，说明，解释清楚|
 P|eerie|安静得诡异、让人后背发凉的（深夜空荡荡的医院走廊）；比 scary 更偏说不清的怪异。|★形容词：怪异的，阴森可怕的|
 P|retaliate|遭到攻击后还手报复（对加征关税进行反制）；比 revenge 更强调对等回击。|★动词：报复，反击（retaliate against）|
 P|monotonous|一成不变、单调到让人犯困的（流水线上的重复劳动、平板的声音）；比 boring 更强调重复。|★形容词：单调乏味的，一成不变的|
@@ -133,7 +134,7 @@ P|level the score|把记分牌两边拉平：比赛中扳平比分；比喻对�
 P|high road|走高处的大道：在冲突中选择高尚、不报复的做法，take the high road；英国也指主干道。|★名词：高尚的做法（take the high road）｜名词：（英）主干道|
 L|hat|帽子；担任的角色身份（wear two hats 身兼两职）。cap 是有帽檐的便帽。|★名词：帽子｜名词：（担任的）角色，身份（wear two hats）|帽子怎么变成“角色、身份”没讲
 L|mint|清凉的薄荷，薄荷糖；造硬币的铸币厂；动词铸币，newly minted 是新鲜出炉的；in mint condition 是全新完好的。|★名词：薄荷｜★名词：薄荷糖｜★名词：铸币厂｜★动词：铸造（硬币）；使新产生（newly minted）｜形容词：崭新的，完好的（in mint condition）｜名词：（口语）一大笔钱（make a mint）|薄荷和铸币是两个来源，没说明；“崭新”怎么来的也没讲
-L|catwalk|cat + walk：模特走秀的 T 台（strut down the catwalk 在 T 台上走猫步）；高处只容一人通过的窄走道、检修通道。|★名词：（时装表演的）T 台｜名词：（高处的）狭窄走道|T 台和高处的窄走道之间没有关联
+L|scruff|后脖颈那块松皮：母猫叼小猫、人揪住闹事者都抓这里，by the scruff of the neck；英国口语也指邋里邋遢的人，或几天没刮的胡茬。|★名词：后颈，颈背（by the scruff of the neck 揪住后颈）｜名词：（英，非正式）邋遢的人｜名词：胡茬|没讲“邋遢的人”和后颈的关系
 L|canteen|学校、工厂、单位里的食堂（staff canteen 员工食堂，打饭排长队）；行军、露营时挂在腰上的水壶；英式成套餐具盒。|★名词：（工厂、学校等的）食堂｜★名词：（军人、旅行者的）水壶｜名词：成套餐具盒（英）|食堂、水壶、餐具盒只是并排列出
 L|obscurity|obscure 的名词：没人听说过、默默无闻（rise from obscurity 从小透明一夜成名）；文字晦涩得读不懂；昏暗。|★名词：默默无闻，无人知晓｜★名词：晦涩，难懂｜名词：昏暗|默默无闻、晦涩、昏暗都来自“看不清”，没讲
 L|motion|运动、移动（in motion）；动作手势、打手势示意；会议上的提议动议；go through the motions 是走过场。movement 更具体。|★名词：运动，移动（in motion）｜★名词：动作，手势｜名词：提议，动议｜动词：打手势示意（motion sb to do）｜短语：go through the motions 敷衍了事，走过场|运动、手势、提议只是列出
@@ -178,7 +179,7 @@ R|doctrinal|跟宗教教义、政治学说有关的（教义之争）。|★形�
 R|technologically|从技术水平、科技手段来说（技术上领先的国家，科技上可行）。|★副词：在技术上|只是“在技术上”换个说法
 R|plumage|鸟类身上的全部羽毛（孔雀华丽的羽毛）。|★名词：（鸟的）全身羽毛|和释义列表一样
 R|sentimentalism|过分沉溺于情感、多愁善感的倾向或文风。|★名词：感伤主义，多愁善感|只是换个说法
-R|vitrify|高温下熔融后变成玻璃一样的物质（核废料玻璃固化）。|★动词：（使）玻璃化，（使）变成玻璃状|只是换个说法
+R|fabliaux|中世纪法国韵文滑稽故事（复数）。|★名词：（中世纪法国的）韵文滑稽故事（fabliau 的复数）|只是换个说法
 R|rely on|依靠、依赖某人某物，rely on public transport；信任、指望，You can rely on me。|★动词：依靠，依赖｜动词：信任，指望|两个义项都是换个说法，没有画面或对比
 F|hooker|hook 的人：口语里站街拉客的妓女（比 prostitute 更俚俗）；英式橄榄球里争球时用脚钩球的钩球队员。|★名词：妓女（非正式）｜名词：（橄榄球）钩球队员|写成都来自 hook；资料说“妓女”义来历不明，和 hook 无关
 F|salary|按月或年固定发的薪水，多指白领；按小时或周给的工钱是 wage；来自拉丁“盐钱”。|★名词：薪水，工资（月薪或年薪）|“盐钱”说法资料标明没有证据，没加“据说”
