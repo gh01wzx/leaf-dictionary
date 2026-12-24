@@ -1165,6 +1165,9 @@ def cmd_gist_review(args):
         group, _, count = args.sample.partition(':')
         tiers = load_tiers()
         pool = [w for w, e in gists.items() if e['text'] != HIDE and (queues.get(w, ('',))[0] if group.startswith('Q') else tier_of(w, tiers)) == group]
+        if args.words:      # what is left of a group after the entries sharing a feature were all read again
+            only = {l.strip() for l in Path(args.words).read_text(encoding='utf-8').splitlines() if l.strip() and not l.startswith('#')}
+            pool = [w for w in pool if w in only]
         if args.unreviewed:
             pool = [w for w in pool if state_of(w, gists, verdicts, hard) == '未审' and idle(w)]
         if not pool:
@@ -1562,7 +1565,7 @@ def main(argv=None):
     p = sub.add_parser('gist-review'); p.add_argument('--queue'); p.add_argument('--count', type=int); p.add_argument('--batch-file', nargs='+')
     p.add_argument('--again', action='store_true', help='with --queue: read entries that passed before once more')
     p.add_argument('--sample', metavar='GROUP:N'); p.add_argument('--seed', type=int, default=1); p.add_argument('--dispute')
-    p.add_argument('--words', help='with --queue: only the words in this file, one per line'); p.add_argument('--unreviewed', action='store_true', help='with --sample: draw only from entries nobody has reviewed')
+    p.add_argument('--words', help='with --queue or --sample: only the words in this file, one per line'); p.add_argument('--unreviewed', action='store_true', help='with --sample: draw only from entries nobody has reviewed')
     for flag in ('facts', 'triage', 'exam'):
         p.add_argument(f'--{flag}', action='store_true')
     p = sub.add_parser('gist-verdict'); p.add_argument('name')
