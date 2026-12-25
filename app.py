@@ -26,8 +26,6 @@ from http.server import BaseHTTPRequestHandler, ThreadingHTTPServer
 import json
 import logging
 from logging.handlers import RotatingFileHandler
-import learning
-import study_backup
 from math import isfinite
 import os
 from pathlib import Path
@@ -51,7 +49,11 @@ from paths import BUNDLE, DEFAULT_DATA_DIR, FROZEN, HOME, LEGACY_DATA_DIR, data_
 
 sys.path.insert(0, str(BUNDLE / 'vendor'))
 from fsrs import Card, Rating, Scheduler, State  # noqa: E402
+from fsrs.scheduler import DEFAULT_PARAMETERS  # noqa: E402
 
+import learning  # noqa: E402
+import memory_model  # noqa: E402
+import study_backup  # noqa: E402
 from dictionary_engine import PRESENTATION_VERSION, make_result  # noqa: E402
 from learner_dictionary import forms as learner_forms  # noqa: E402
 from learner_dictionary import get_entry as learner_entry  # noqa: E402
@@ -153,31 +155,46 @@ def day_start(day):
 
 
 @lru_cache(maxsize=8)
-def scheduler(retention):
+def scheduler(retention, parameters=DEFAULT_PARAMETERS):
     # No minute-level learning steps: every graded answer is scheduled in days,
     # so the queue never empties and refills during a session. Same-day
     # repetition is handled by the in-session repeat queue instead.
     # Fuzzing spreads words collected together over neighbouring days, which
     # avoids review spikes without changing the expected retention.
-    return Scheduler(desired_retention=retention, learning_steps=(), relearning_steps=(), enable_fuzzing=True)
+    return Scheduler(parameters=parameters, desired_retention=retention, learning_steps=(), relearning_steps=(), enable_fuzzing=True)
 
 
-def in_study_days(card, moment):
-    """The card as FSRS should see it at `moment`: elapsed time in whole study days.
+def model_report(db):
+    """The last monthly check of the memory model (learning.refresh_model), or {}."""
+    row = db.execute("SELECT value FROM settings WHERE key='memory_model'").fetchone()
+    return json.loads(row[0]) if row else {}
+
+
+def current_scheduler(db, settings=None):
+    """FSRS with the learner's own parameters when a check has shown they predict better."""
+    parameters = model_report(db).get('parameters')
+    return scheduler((settings or get_settings(db))['retention'],
+                     tuple(parameters) if memory_model.valid(parameters) else DEFAULT_PARAMETERS)
+
+
+def in_study_days(card, moment, seen=None):
+    """The card as FSRS should see it at `moment`: elapsed time in whole study days,
+    counted from the last review or from `seen`, a later day the word was looked up.
 
     py-fsrs counts completed 24-hour periods, so a word answered at 22:00 and again at
     16:00 the next day would look like a same-day repeat and hardly gain any strength."""
     if card.last_review is None:
         return card
-    days = (study_day(moment) - study_day(card.last_review)).days
+    last = study_day(card.last_review)
+    days = (study_day(moment) - (max(last, seen) if seen else last)).days
     shifted = Card.from_json(card.to_json())
     shifted.last_review = moment - timedelta(days=max(0, days))
     return shifted
 
 
-def graded_review(card, rating, moment, retention, duration=None, *, model=None):
+def graded_review(card, rating, moment, model, duration=None, *, seen=None):
     """FSRS's answer to a review, counted and due in study days."""
-    updated, log = (model or scheduler(retention)).review_card(in_study_days(card, moment), rating, review_datetime=moment, review_duration=duration)
+    updated, log = model.review_card(in_study_days(card, moment, seen), rating, review_datetime=moment, review_duration=duration)
     due_day = study_day(moment) + timedelta(days=(updated.due - moment).days)
     if study_day(updated.due) != due_day:
         # Close to 04:00 a daylight-saving change would move the word to a neighbouring day.
@@ -185,9 +202,8 @@ def graded_review(card, rating, moment, retention, duration=None, *, model=None)
     return updated, log
 
 
-def recall_chance(card, moment, retention, *, model=None):
-    probability = (model or scheduler(retention)).get_card_retrievability(in_study_days(card, moment), moment)
-    return probability if model else round(probability, 3)
+def recall_chance(card, moment, model):
+    return round(model.get_card_retrievability(in_study_days(card, moment), moment), 3)
 
 
 class ClosingConnection(sqlite3.Connection):
@@ -415,7 +431,7 @@ def first_answers(history):
 
 def replay_cards(db, card_ids):
     """Recompute these cards' current state by replaying their own review history."""
-    retention = get_settings(db)['retention']
+    model = current_scheduler(db)
     for card_id in card_ids:
         answers = first_answers(db.execute('SELECT rating,created,mode,prev_card_json FROM reviews WHERE card_id=? AND archived=0', (card_id,)))
         if not answers:
@@ -425,7 +441,7 @@ def replay_cards(db, card_ids):
         card.card_id = Card.from_json(db.execute('SELECT card_json FROM cards WHERE id=?', (card_id,)).fetchone()[0]).card_id
         for answer in answers:
             moment = datetime.fromisoformat(answer['created']).astimezone(timezone.utc)
-            card, _ = graded_review(card, Rating(answer['rating']), moment, retention)
+            card, _ = graded_review(card, Rating(answer['rating']), moment, model)
         db.execute('UPDATE cards SET card_json=?,due=? WHERE id=?', (card.to_json(), card.due.isoformat(), card_id))
 
 
@@ -1437,14 +1453,14 @@ def example_pool(card, encounters, explanation):
     return pool
 
 
-def card_progress(fs, history, current, retention, typing=True):
+def card_progress(fs, history, current, model, typing=True):
     graded = [r for r in history if r.get('mode') != 'practice']
     seen = fs.last_review is not None
     study = study_progress(history)
     return {'is_new':not seen, 'state':STATE_NAMES.get(fs.state, 'learning') if seen else 'new',
         'reviews':len(graded),
         'stability':round(fs.stability, 1) if fs.stability else None,
-        'retrievability':recall_chance(fs, current, retention) if seen else None,
+        'retrievability':recall_chance(fs, current, model) if seen else None,
         'leech':study['failures'] >= LEECH_FAILURES, **study, 'learned':is_learned(study, typing)}
 
 
@@ -1456,6 +1472,7 @@ def review_payload(row, repeat=False, *, include_legacy_spelling=True):
         encounters = [dict(r) for r in db.execute('SELECT context,source,created FROM encounters WHERE card_id=? ORDER BY created DESC,id DESC', (card['id'],))]
         custom = db.execute('SELECT * FROM definition_overrides WHERE word=?', (card['word'],)).fetchone()
         settings = get_settings(db)
+        model = current_scheduler(db, settings)
     stored = None
     if card.get('explanation_json'):
         try:
@@ -1483,7 +1500,7 @@ def review_payload(row, repeat=False, *, include_legacy_spelling=True):
     card.update(explanation=explanation, phonetic=phonetic, encounters=[e for e in encounters if e['context']],
         repeat=repeat)
     fs = Card.from_json(card['card_json'])
-    card['progress'] = card_progress(fs, history, current, settings['retention'], settings['typing'])
+    card['progress'] = card_progress(fs, history, current, model, settings['typing'])
     # Receptive first, then productive. A repeat asks the same kind of question again.
     mode, cloze = 'recognize', None
     spelling = any(r['result'] for r in history[-1:]) if repeat else fs.last_review is not None and card['progress']['respell']
@@ -1565,8 +1582,7 @@ def rate(data):
                 raise ReviewConflict('今天的新词名额已经用完，已更新复习列表。')
             if previous.last_review is not None and row['due'] >= params['end']:
                 raise ReviewConflict('这个词还没到复习时间，系统会在到期后安排。')
-            retention = get_settings(db)['retention']
-            card, log = graded_review(previous, rating, reviewed_at, retention, duration)
+            card, log = graded_review(previous, rating, reviewed_at, current_scheduler(db), duration)
             log_json = log.to_json()
             db.execute('UPDATE cards SET card_json=?,due=?,updated=? WHERE id=?', (card.to_json(), card.due.isoformat(), stamp, card_id))
         review_id = db.execute('''INSERT INTO reviews(card_id,rating,created,log_json,prev_card_json,prev_due,mode,duration_ms,result)
@@ -1770,15 +1786,16 @@ def _read_library(q, status, brief, sort, limit, *, paged, cursor=''):
     with connect() as db:
         settings = get_settings(db)
         modern = study_service.activated(db)
-    retention, typing = settings['retention'], settings['typing']
+        model = current_scheduler(db, settings)
+    typing = settings['typing']
     params = {'end':today_params(current)['end'], 'limit':limit + int(paged), 'typing':int(typing)}
     filters = LIBRARY_FILTERS
-    learned = '(COALESCE(s.recall_streak,0)>=3 AND (COALESCE(s.clean_spelled,0)=1 OR :typing=0))'
+    learned = learning.LEARNED_SQL
     if modern:
         params['day'] = study_day(current).isoformat()
         filters = {**filters, 'mastered':f'c.paused=0 AND {learned}',
                    'learning':f'c.paused=0 AND {SEEN_SQL} AND NOT {learned}',
-                   'struggling':'MAX(c.failures,COALESCE(s.known_failures,0))>=3',
+                   'struggling':f'{learning.FAILURES_SQL}>=3',
                    'due':f'c.paused=0 AND {SEEN_SQL} AND (c.due<:end OR (:typing=1 AND s.spell_day<=:day))'}
     where = ['c.deleted_at IS NOT NULL' if status == 'trash' else 'c.deleted_at IS NULL', filters.get(status, '1')]
     if q:
@@ -1811,7 +1828,7 @@ def _read_library(q, status, brief, sort, limit, *, paged, cursor=''):
     columns = ','.join('c.' + k for k in dict.fromkeys(fields)) if brief else 'c.*'
     counts = '' if paged else f', (SELECT COUNT(*) FROM reviews r WHERE r.card_id=c.id AND r.archived=0 AND {GRADED_SQL}) AS reviews'
     if modern:
-        counts += f', {learned} AS modern_learned, s.spell_day, MAX(c.failures,COALESCE(s.known_failures,0)) AS shown_failures'
+        counts += f', {learned} AS modern_learned, s.spell_day, {learning.FAILURES_SQL} AS shown_failures'
     sql = (f'''SELECT {columns}, leaf_definition(c.word,d.meaning,c.meaning) AS effective_meaning {counts}
         {joined} WHERE {' AND '.join(where)}
         ORDER BY {', '.join(expr + ' ' + direction for expr in order)} LIMIT :limit''')
@@ -1830,7 +1847,7 @@ def _read_library(q, status, brief, sort, limit, *, paged, cursor=''):
         seen = fs.last_review is not None
         row['state'] = STATE_NAMES.get(fs.state, 'learning') if seen else 'new'
         row['stability'] = round(fs.stability, 1) if fs.stability else None
-        row['retrievability'] = recall_chance(fs, current, retention) if seen else None
+        row['retrievability'] = recall_chance(fs, current, model) if seen else None
         row['learned'] = bool(row.pop('modern_learned')) if modern else is_learned(row, typing)
         if modern:
             row['failures'] = row.pop('shown_failures')
@@ -1850,7 +1867,8 @@ def card_detail(card_id, include_explanation=False):
         settings = get_settings(db)
         epoch = collection_epoch(db)
         modern = study_service.activated(db)
-        progress = study_service.progress(db,card_id,settings['typing']) if modern else None
+        model = current_scheduler(db, settings)
+        progress = study_service.progress(db,row,settings['typing']) if modern else None
         if modern:
             history.extend(dict(event) for event in db.execute('''SELECT rating,created,kind AS mode,outcome AS result,
                 NULL AS prev_card_json,archived FROM study_events WHERE card_id=? AND reverted_at IS NULL
@@ -1858,10 +1876,11 @@ def card_detail(card_id, include_explanation=False):
     card = compact_card(row)
     card['collection_epoch'] = epoch
     legacy = [event for event in history if not event['archived'] and event['mode'] not in study_backup.KINDS]
-    card['progress'] = card_progress(Card.from_json(card['card_json']), legacy, now(), settings['retention'], settings['typing'])
+    card['progress'] = card_progress(Card.from_json(card['card_json']), legacy, now(), model, settings['typing'])
     if progress is not None:
         # The older ledger may establish a historical milestone without fresh measurements.
-        card['progress'].update(progress, legacy_learned=card['progress']['learned'])
+        older = card['progress']
+        older.update(progress, reviews=older['reviews'] + progress['reviews'], legacy_learned=older['learned'])
     for answer in history:
         del answer['prev_card_json']
     detail = {'card':card, 'encounters':encounters, 'history':sorted(history,key=lambda event:event['created'])}
@@ -2151,6 +2170,7 @@ def restore_backup_rows(db, payload):
 
 
 _import_lock = threading.Lock()
+_model_check = threading.Event()
 _pending_imports = {}
 
 
@@ -2213,6 +2233,7 @@ def apply_backup(data):
                                       payload.get('definition_overrides', []), archive_conflicts=not restore)
             if restore:
                 study_backup.restore(db,payload.get('learning'))
+                _model_check.set()   # the parameters are not in the backup; they are fitted again from its answers
             db.execute("INSERT INTO settings VALUES('collection_epoch',?) ON CONFLICT(key) DO UPDATE SET value=excluded.value",
                        (json.dumps(secrets.token_hex(12)),))
     return {**result, 'restored':restore, 'settings':settings if restore else get_settings()}
@@ -2237,9 +2258,21 @@ def asset(name):
     return raw.replace(b'__CSRF_TOKEN__', TOKEN.encode()).replace(b'__BUILD__', BUILD_ID.encode()).replace(b'__VERSION__', VERSION.encode())
 
 
+def model_summary():
+    with connect() as db:
+        report = model_report(db)
+    if not report:
+        return f'FSRS-6 · 通用参数（隔日复习满 {memory_model.MIN_EVENTS} 次后，按你的记录校准）'
+    checked = f"{report['day']} 按 {report['events']:,} 次隔日复习检验"
+    if 'parameters' in report:
+        default, personal = report['loss']
+        return f'FSRS-6 · 个人参数（{checked}，比通用参数准 {round((1 - personal / default) * 100)}%）'
+    return f'FSRS-6 · 通用参数（{checked}，个人参数没有更准）'
+
+
 def app_info():
     return {'entries':MANIFEST['entries'], 'data_dir':str(DATA_DIR), 'version':VERSION,
-        'algorithm':'FSRS-6', 'offline':True, 'settings':get_settings(),
+        'algorithm':model_summary(), 'offline':True, 'settings':get_settings(),
         'backup_file_limit':BACKUP_FILE_LIMIT,
         'dictionary':{'current':'开放学习词库修订版 + ECDICT 中文补充', 'learner':learner_info()}}
 
@@ -2614,6 +2647,21 @@ def alert(message):
         pass
 
 
+def keep_model_fresh():
+    """Check the memory model a little after launch, then a few times a day; it is fitted once a month."""
+    _model_check.wait(5)
+    while True:
+        _model_check.clear()
+        try:
+            study_service.refresh_model()
+        except Exception as error:   # the current parameters stay in use
+            try:
+                request_logger(DATA_DIR).error('memory model %s %s', type(error).__name__, error)
+            except OSError:
+                pass
+        _model_check.wait(6 * 3600)
+
+
 def main():
     global DATA_DIR
     parser = argparse.ArgumentParser()
@@ -2650,6 +2698,7 @@ def main():
     if not args.no_browser or args.exit_when_closed:
         # Closing the last window stops the service (see Presence).
         server.presence = Presence(lambda: threading.Thread(target=server.shutdown, daemon=True).start())
+    threading.Thread(target=keep_model_fresh, daemon=True).start()
     if not args.no_browser:
         threading.Timer(0.2, open_app, (url,)).start()
     try:

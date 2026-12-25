@@ -102,6 +102,28 @@ test('goals never hide continuation; only the available word pool limits a batch
   assert.equal(Study.reviewPlan(stats).title, '从阅读里带回第一个词');
 });
 
+test('reviews put off to later days are offered before more new words', () => {
+  const stats = {total:915, active:915, goal:{met_goal:true, remaining:0},
+    queue:{remaining:0, new_total:500, new_left:0, held_words:150, seconds:{new:15, review:9, upkeep:60}}};
+  let plan = Study.reviewPlan(stats, 20);
+  assert.deepEqual([plan.batch, plan.available, plan.held], [20, 100, 150]);
+  assert.equal(plan.title, '今天这份复习做完了');
+  assert.match(plan.description, /还有 150 个到期的词/);
+  assert.equal(Study.extraLabel(stats.queue, 20), '再复习 20 个');
+  assert.equal(Study.extraCost(stats.queue, 20), '约 3 分钟');
+  stats.queue.held_words = 0;
+  plan = Study.reviewPlan(stats, 20);
+  assert.equal(plan.title, '今日任务完成');
+  assert.equal(Study.extraLabel(stats.queue, 20), '再学 20 个新词');
+});
+
+test('adding new words says what they cost later, not only today', () => {
+  const q = {held_words:0, seconds:{new:15, review:9, upkeep:60}};
+  assert.equal(Study.extraCost(q, 4), '今天约 1 分钟；之后一个月平均每天多复习不到 1 分钟。');
+  assert.equal(Study.extraCost(q, 40), '今天约 10 分钟；之后一个月平均每天多复习约 1 分钟。如果天天加这么多，每天光复习就要约 40 分钟。');
+  assert.equal(Study.extraCost({}, 40), '');
+});
+
 test('idle refresh respects actual due time and the study-day boundary', () => {
   const stats = {as_of:'2026-11-20T10:00:00Z', queue:{next_due:'2026-11-20T10:00:20Z'}, day_ends_at:'2026-11-20T15:00:00Z'};
   assert.equal(Study.nextRefreshDelay(stats), 20250);

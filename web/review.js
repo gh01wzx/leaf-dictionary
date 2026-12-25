@@ -340,21 +340,22 @@ function scheduleIdleReview(stats) {
 function renderReviewDone(stats) {
   const q = stats.queue, g = stats.goal, plan = Study.reviewPlan(stats, wantedExtra());
   const ready = plan.ready > 0;
-  const pending = (q.deferred_words || 0) + (q.blocked_spelling_words || 0);
+  const pending = !plan.held && (q.deferred_words || 0) + (q.blocked_spelling_words || 0) - (q.looked_up_words || 0) > 0;
   const action = !stats.total ? '<button class="button primary" data-view="lookup">去查词</button>'
     : !stats.active ? '<button class="button primary" data-view="library">查看生词本</button>'
     : ready ? '<button class="button primary" id="retry-review">继续学习</button>'
-    : plan.batch ? `<div class="stepper extra-stepper"><button class="icon-button" data-extra-by="-5" aria-label="少加 5 个">−</button><input id="extra-count" type="number" min="1" max="${plan.available}" step="1" value="${plan.batch}" aria-label="要加学的新词数"><button class="icon-button" data-extra-by="5" aria-label="多加 5 个">＋</button></div>
-      <button class="button primary continue-learning" data-extra-new="${plan.batch}">${icon('plus')}<span>再学 ${plan.batch} 个新词</span></button>`
+    : plan.batch ? `<div class="stepper extra-stepper"><button class="icon-button" data-extra-by="-5" aria-label="少加 5 个">−</button><input id="extra-count" type="number" min="1" max="${plan.available}" step="1" value="${plan.batch}" aria-label="${plan.held ? '要再复习的词数' : '要加学的新词数'}"><button class="icon-button" data-extra-by="5" aria-label="多加 5 个">＋</button></div>
+      <button class="button primary continue-learning" data-extra-new="${plan.batch}">${icon('plus')}<span>${Study.extraLabel(q, plan.batch)}</span></button>`
     : '<button class="button primary" data-view="lookup">继续阅读</button>';
   const tomorrow = Object.values(stats.forecast || {})[0] || 0;
   const next = !ready && stats.active ? (tomorrow ? `明天约有 ${tomorrow} 个词到期。` : q.next_due ? `下一次复习：${dateLabel(q.next_due)}。` : '') : '';
   $('#review-content').innerHTML = `<div class="done glass strong">
     <div class="done-icon ${g.met_goal ? 'ok' : ''}">${icon(g.met_goal ? 'check' : q.next_due ? 'clock' : 'leaf')}</div>
-    <h2>${!ready && pending ? '当前可做任务已结束' : plan.title}</h2><p class="muted done-description">${!ready && pending ? '还有词留待后续巩固。' : plan.description}</p>
+    <h2>${!ready && pending ? '当前可做任务已结束' : plan.title}</h2><p class="muted done-description">${!ready && pending ? '还有词留待后续巩固。' : plan.description}${!ready && q.looked_up_words ? `<br>今天查过 ${q.looked_up_words} 个到期的词，刚看过答案不算数，留到明天再考。` : ''}</p>
     ${stats.total ? `<div class="done-progress"><strong>${g.done}</strong><span>个词今天已学<span class="muted small">每日目标 ${g.target} 个 · 最低 ${g.minimum} 个</span></span>${g.met_goal ? '<span class="pill ok">目标达成</span>' : ''}</div>` : ''}
     <div class="done-actions">${action}${q.manual_tasks ? '<button class="button secondary" id="practice-one">再练一个</button>' : ''}${stats.total && stats.active && (plan.batch || ready) ? '<button class="button ghost" data-view="lookup">回到阅读</button>' : ''}</div>
-    ${plan.batch && stats.active ? `<p class="muted small">还有 ${q.new_total} 个未学新词 · 从最常用的开始加，一次最多 ${plan.available} 个</p>` : ''}
+    ${plan.batch && stats.active ? `<p class="muted small" id="extra-cost">${Study.extraCost(q, plan.batch)}</p>
+      <p class="muted small">${plan.held ? '等得最久的先来' : `还有 ${q.new_total} 个未学新词，从最常用的开始加`} · 一次最多 ${plan.available} 个</p>` : ''}
     ${next ? `<div class="next-review">${icon('clock')}<span>${next}</span></div>` : ''}
   </div>`;
   scheduleIdleReview(stats);
@@ -369,7 +370,8 @@ function setExtraCount(value, typing = false) {
   const count = Study.extraCount(value, Number(field.max));
   if (!typing) field.value = count;
   button.dataset.extraNew = count;
-  button.querySelector('span').textContent = `再学 ${count} 个新词`;
+  button.querySelector('span').textContent = Study.extraLabel(statsData.queue, count);
+  $('#extra-cost').textContent = Study.extraCost(statsData.queue, count);
   try { localStorage.setItem('leaf-extra-new', count); } catch {}
 }
 async function continueLearning(count) {
@@ -378,7 +380,7 @@ async function continueLearning(count) {
   const session = review;
   clearTimeout(waitTimer);
   if (!extraRequest || extraRequest.day !== statsData.today || extraRequest.count !== count) {
-    extraRequest = {count, day:statsData.today, request_id:crypto.randomUUID()};
+    extraRequest = {count, day:statsData.today, held:Boolean(statsData.queue.held_words), request_id:crypto.randomUUID()};
   }
   $$('[data-extra-new]').forEach(button => { button.disabled = true; });
   try {

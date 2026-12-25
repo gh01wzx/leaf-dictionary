@@ -371,7 +371,7 @@ class StudyDayScheduleTests(Clock, unittest.TestCase):
             with patch('app.study_day', study_day), patch('app.day_start', day_start):
                 for minutes in range(0, 24 * 60, 15):
                     moment = base + timedelta(minutes=minutes)
-                    updated, _ = app.graded_review(card, Rating.Easy, moment, .9)   # 8 days: across the change
+                    updated, _ = app.graded_review(card, Rating.Easy, moment, app.scheduler(.9))   # 8 days: across the change
                     plain, _ = app.scheduler(.9).review_card(card, Rating.Easy, review_datetime=moment)
                     days = (study_day(updated.due) - study_day(moment)).days
                     self.assertIn(days, range(6, 12))

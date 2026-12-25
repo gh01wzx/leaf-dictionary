@@ -158,7 +158,7 @@ function renderStats(data) {
   $('#task-bar').setAttribute('aria-valuenow', String(q.finished));
   $('#task-bar').setAttribute('aria-valuetext', `今日任务已完成 ${q.finished} 个，共 ${q.task_total} 个`);
   $('#task-label').innerHTML = q.task_total ? `今日任务 已完成 <strong>${q.finished}</strong> / ${q.task_total}` : '今日任务 0';
-  $('#queue-pills').innerHTML = data.total ? `<span class="pill" title="今天到期、还没复习的词">复习 ${q.due_today}</span><span class="pill accent" title="今天安排的新词">新词 ${q.new_left}</span>${q.spelling_due ? `<span class="pill">拼写 ${q.spelling_due}</span>` : ''}${q.repeats ? `<span class="pill warn" title="今天可以继续巩固的词">再练 ${q.repeats}</span>` : ''}` : '';
+  $('#queue-pills').innerHTML = data.total ? `<span class="pill" title="今天到期、还没复习的词">复习 ${q.due_today}</span><span class="pill accent" title="今天安排的新词">新词 ${q.new_left}</span>${q.spelling_due ? `<span class="pill">拼写 ${q.spelling_due}</span>` : ''}${q.repeats ? `<span class="pill warn" title="今天可以继续巩固的词">再练 ${q.repeats}</span>` : ''}${q.held_words ? `<span class="pill" title="今天排不下、分到后面几天的词">积压 ${q.held_words}</span>` : ''}` : '';
   $('#review-sub').textContent = q.remaining ? `今日任务还剩 ${q.remaining} 个${q.minutes_left ? `，约 ${q.minutes_left} 分钟` : ''} · 先回忆，再看答案` : ((q.deferred_words || q.blocked_spelling_words) ? '当前可做任务已结束，有词留下次巩固' : q.task_total ? '今日任务完成' : '先回忆，再看答案');
   renderReviewOverview(data);
   // Week chart with the goal drawn as a dashed line.
@@ -326,7 +326,10 @@ async function searchWord(word) {
       return;
     }
     currentResult = result;
-    api('study-exposure', {word:result.query}).catch(() => {});
+    // Looking up "frenzies" while "frenzy" is the collected word shows what frenzy means.
+    const base = result.base_form;
+    const studied = !result.saved_card && base?.saved_id && base.primary && base.kind !== 'derivation' ? base.word : result.query;
+    api('study-exposure', {word:studied}).catch(() => {});
     renderResult();
     if (currentView === 'lookup' && !anyDialogOpen()) $('#search-result .headword')?.focus({preventScroll:true});
   } catch (error) {
@@ -663,9 +666,9 @@ function renderSheet(detail, result) {
   const facts = [
     p.is_new ? '还没开始复习' : `复习 ${p.reviews} 次 · 忘记 ${p.failures} 次`,
     card.deleted_at || card.paused || p.is_new ? '' : (Study.daysUntil(card.due) <= 0 ? '今天待复习' : `下次 ${dateLabel(card.due)}（${Study.intervalLabel(card.due)}）`),
-    p.is_new ? '' : p.learned ? '阶段达标' : `阶段进度：连续 ${Math.min(p.streak, 3)} / 3 天想起${p.spelled ? '，已拼对' : settings && !settings.typing ? '' : '，还没拼对'}`,
+    p.is_new ? '' : p.learned ? '阶段达标' : `阶段进度：预计能记住 ${Math.min(Math.floor(p.stability || 0), p.goal_days)} / ${p.goal_days} 天${p.spelled ? '，已拼对' : settings && !settings.typing ? '' : '，还没拼对'}`,
     p.retrievability != null ? `模型估计记忆强度 ${Math.round(p.retrievability * 100)}%` : '',
-    p.stability ? `记忆稳定性 ${p.stability} 天` : '',
+    p.learned && p.stability ? `预计能记住 ${Math.round(p.stability)} 天` : '',
     `${dateLabel(card.created, {year:'numeric'})} 收录`,
   ].filter(Boolean);
   if (detail.study?.spell_day && !card.paused) facts.push(`拼写检查 ${detail.study.spell_day}`);

@@ -12,6 +12,8 @@ import threading
 import unicodedata
 from uuid import UUID
 
+import memory_model
+
 PROTOCOL = 'separated-v2'
 MAX_ATTEMPTS = 3
 GAPS = {1: 3, 2: 5}
@@ -19,6 +21,15 @@ SPELL_GAP = 3   # a missed spelling comes back after this many other words
 PASS = ('exact','variant','corrected')   # corrected: fixed a near miss after "almost" with no other help
 INTERVALS = (3, 7, 14, 30, 60)
 PACE = {'new':24, 'meaning_due':9, 'spelling_check':20, 'meaning_practice':10}
+STRETCH = 1.25      # reviews may run this far past the daily minutes; the rest waits for the next days
+UPKEEP_DAYS = 30
+MODEL_DAYS = 30     # how often the memory model is fitted again
+STRONG_DAYS = 21    # 阶段达标: the word is expected to last this many days
+# The formula's estimate, the last formal answer recalled, and (with spelling on) one clean spelling.
+LEARNED_SQL = f'''(json_extract(c.card_json,'$.stability')>={STRONG_DAYS} AND COALESCE(s.recall_streak,0)>0
+    AND (COALESCE(s.clean_spelled,0)=1 OR :typing=0))'''
+# Words forgotten: the count kept before spelling was separated plus the one kept since.
+FAILURES_SQL = '(c.failures+COALESCE(s.known_failures,0))'
 LIVE = 'archived=0 AND reverted_at IS NULL'
 ACTIVE = 'deleted_at IS NULL AND paused=0'
 TABLES = {
@@ -27,7 +38,8 @@ TABLES = {
     'study_events': ('id','request_uuid','question_id','card_id','day','created','kind','rating','outcome',
                      'scheduled','eligible','assisted','exposed','archived','reverted_at','target_key','prompt',
                      'before','recall_ms','feedback_ms','copy_ms','receipt'),
-    'study_exposure': ('card_id','day'),
+    'study_exposure': ('card_id','day'),    # its meaning was on screen that day (kept two days)
+    'study_lookups': ('card_id','day'),     # looked up by the learner that day (kept)
     'study_plans': ('day','ids','pace','requests','automatic'),
 }
 SCHEMA = (
@@ -49,6 +61,9 @@ SCHEMA = (
     'CREATE INDEX IF NOT EXISTS study_events_day ON study_events(day,id)',
     'CREATE INDEX IF NOT EXISTS study_events_card ON study_events(card_id,id)',
     """CREATE TABLE IF NOT EXISTS study_exposure(
+        card_id INTEGER NOT NULL REFERENCES cards(id) ON DELETE CASCADE, day TEXT NOT NULL,
+        PRIMARY KEY(card_id,day)) WITHOUT ROWID""",
+    """CREATE TABLE IF NOT EXISTS study_lookups(
         card_id INTEGER NOT NULL REFERENCES cards(id) ON DELETE CASCADE, day TEXT NOT NULL,
         PRIMARY KEY(card_id,day)) WITHOUT ROWID""",
     """CREATE TABLE IF NOT EXISTS study_plans(
@@ -124,17 +139,16 @@ def choose_common(rows, count, rank, exclude=()):
     return [row['id'] for row in sorted(available, key=lambda row:(rank(row['word']),row['id']))[:count]]
 
 
-def choose_new(rows, count, cutoff, exclude=()):
-    excluded = set(exclude)
-    available = [row for row in rows if row['id'] not in excluded]
-    old = iter(sorted((r for r in available if r['created']<cutoff), key=lambda r:(r['created'],r['id'])))
-    fresh = iter(sorted((r for r in available if r['created']>=cutoff), key=lambda r:(r['created'],r['id']),reverse=True))
+def choose_new(rows, count, cutoff, rank):
+    """The day's automatic new words: collected this week first, with one place in four for older ones.
+    Within both groups the most common word comes first."""
+    ordered = sorted(rows, key=lambda row:(rank(row['word']),row['id']))
+    old = iter([row for row in ordered if row['created']<cutoff])
+    fresh = iter([row for row in ordered if row['created']>=cutoff])
     output = []
     for i in range(count):
         first, second = (old,fresh) if i%4 == 0 else (fresh,old)
-        row = next(first,None)
-        if row is None:
-            row = next(second,None)
+        row = next(first,None) or next(second,None)
         if row is None:
             break
         output.append(row['id'])
@@ -193,6 +207,7 @@ class StudyService:
         plan = db.execute('SELECT * FROM study_plans WHERE day=?',(today,)).fetchone()
         legacy = {r[0] for r in db.execute(f'WITH {app.TODAY_SQL} SELECT card_id FROM latest',params)}
         exposed = {r[0] for r in db.execute('SELECT card_id FROM study_exposure WHERE day=?',(today,))}
+        looked = {r[0] for r in db.execute('SELECT card_id FROM study_lookups WHERE day=?',(today,))}
         events = {}
         for row in db.execute(f"""SELECT id,card_id,kind,rating,scheduled,outcome,json_extract(receipt,'$.new') AS new
             FROM study_events WHERE day=? AND {LIVE} ORDER BY id""",(today,)):
@@ -204,7 +219,8 @@ class StudyService:
             s.spell_day,s.repair_day,s.deferred_day FROM cards c LEFT JOIN study_state s ON s.card_id=c.id
             WHERE c.deleted_at IS NULL AND c.paused=0 ORDER BY c.due,c.id""")
         groups = {kind:[] for kind in ('repeat','meaning_due','spelling_check','meaning_practice','new')}
-        new, waiting, blocked, deferred, finished = [], [], set(), set(), set()
+        new, waiting, held, seen_today = [], [], [], set()
+        blocked, deferred, finished = set(), set(), set()
         for row in active:
             ident = row['id']
             history = events.get(ident,[])
@@ -219,6 +235,8 @@ class StudyService:
                 blocked.add(ident)
             if row['deferred_day'] and row['deferred_day']>today:
                 deferred.add(ident)
+                if not history:   # put off by the plan, not by the learner
+                    held.append(ident)
             elif attempts>=MAX_ATTEMPTS:
                 (deferred if meaning and meaning['rating']<3 else finished).add(ident)
             elif missed:
@@ -229,6 +247,8 @@ class StudyService:
                 distinct = len(recent_attempts)-bisect_right(recent_attempts,meaning['id'])
                 distinct -= int(last_attempt[ident]>meaning['id'])
                 (groups['repeat'] if distinct>=GAPS[meaning['rating']] else waiting).append((ident,'meaning_practice'))
+            elif due and ident in looked:
+                seen_today.add(ident)   # the answer was just on screen, so the check waits for tomorrow
             elif due:
                 groups['meaning_due'].append((ident,'meaning_due'))
             elif spelling and ident not in blocked:
@@ -240,13 +260,26 @@ class StudyService:
             elif attempts:
                 finished.add(ident)
         pace = json.loads(plan['pace']) if plan else self.pace(db,moment)
+        budget = settings['daily_minutes']*60
+        if budget and not plan:
+            # After a break far more is due than a day holds: keep what fits, longest overdue first.
+            room = budget*STRETCH
+            for kind in ('meaning_due','spelling_check','meaning_practice'):
+                fits = []
+                for task in groups[kind]:
+                    if room>0:
+                        fits.append(task)
+                        room -= pace[kind]
+                    else:
+                        held.append(task[0])
+                groups[kind] = fits
+        deferred |= seen_today.union(held)
         cost = sum(len(group)*pace['meaning_practice' if kind=='repeat' else kind]
                    for kind,group in groups.items())+len(waiting)*pace['meaning_practice']
-        budget = settings['daily_minutes']*60
-        cap = settings['new_per_day']
+        cap = 0 if held else settings['new_per_day']
         count = cap if not budget else min(cap,max(0,int((budget-cost)//pace['new'])))
         cutoff = (moment-timedelta(days=7)).isoformat()
-        ids = json.loads(plan['ids']) if plan else choose_new(new,count,cutoff)
+        ids = json.loads(plan['ids']) if plan else choose_new(new,count,cutoff,app.learning_rank)
         available = {row['id'] for row in new}
         groups['new'] = [(ident,'meaning_due') for ident in ids if ident in available]
         ready = [task for group in groups.values() for task in group]
@@ -260,17 +293,39 @@ class StudyService:
         summary = {'ready_tasks':len(ready),'ready_words':len(ready_ids),'remaining':len(ready),
             'scheduled_words':len(finished|ready_ids|deferred|blocked|waiting_ids),'finished':len(finished),
             'finished_words':len(finished),'deferred_words':len(deferred|waiting_ids),
+            'held_words':len(held),'looked_up_words':len(seen_today),
             'blocked_spelling_words':len(blocked),'manual_tasks':len(manual),'due_today':len(groups['meaning_due']),
             'spelling_due':len(groups['spelling_check']),'repeats':len(groups['repeat'])+len(groups['meaning_practice']),
             'new_left':len(groups['new']),'new_today':new_today,'new_total':len(new),'can_add_new':len(available-set(ids)),
             'new_per_day':plan['automatic'] if plan else len(ids),'extra_new':len(ids)-plan['automatic'] if plan else 0,
             'minutes_left':round((cost+len(groups['new'])*pace['new'])/60),'due':len(ready),
-            'task_total':len(finished|ready_ids),'next_due':None}
-        return {'ready':ready,'manual':manual,'ids':ids,'pace':pace,'new':new,'cutoff':cutoff,'summary':summary}
+            'task_total':len(finished|ready_ids),'next_due':None,
+            'seconds':{'new':pace['new'],'review':pace['meaning_due'],'upkeep':self.upkeep(db,settings,pace)}}
+        return {'ready':ready,'manual':manual,'ids':ids,'pace':pace,'new':new,'cutoff':cutoff,'summary':summary,
+                'held':held,'looked':seen_today}
+
+    def upkeep(self, db, settings, pace):
+        """Seconds of review a new word brings over its first month when it is recalled from then on."""
+        parameters = self.app.current_scheduler(db,settings).parameters
+        day, history, seconds = 0, [(0,0,1)], 0
+        while True:
+            gap = memory_model.interval(parameters,memory_model.replay(parameters,history)[1],settings['retention'])
+            day += gap
+            if day>UPKEEP_DAYS:
+                break
+            history.append((day,gap,3))
+            seconds += pace['meaning_due']
+        if settings['typing']:
+            day = 2   # the day after the first successful recall
+            for gap in INTERVALS:
+                if day<=UPKEEP_DAYS:
+                    seconds += pace['spelling_check']
+                day += gap
+        return round(seconds)
 
     def plan(self, data):
         now = self.app.now()
-        day,_ = self.days(now)
+        day,tomorrow = self.days(now)
         with self.app.connect() as db:
             if db.execute('SELECT 1 FROM study_plans WHERE day=?',(day,)).fetchone():
                 return {'ok':True}
@@ -281,9 +336,16 @@ class StudyService:
                 if queue['new'] or queue['ready']:
                     db.execute('INSERT INTO study_plans VALUES(?,?,?,?,?)',
                                (day,json.dumps(queue['ids']),json.dumps(queue['pace']),'[]',len(queue['ids'])))
+                    self.hold(db,queue['held'],tomorrow)
         return {'ok':True}
 
+    def hold(self, db, idents, day):
+        for ident in idents:
+            ensure_state(db,ident)
+            db.execute('UPDATE study_state SET deferred_day=? WHERE card_id=?',(day,ident))
+
     def add_new(self, data):
+        """More for today, as many as the learner asks: words put off by the plan, or new words."""
         count, request = data.get('count'),uuid_arg(data.get('request_id'))
         if type(count) is not int or not 1<=count<=100:
             raise ValueError('请选择要加学的词数。')
@@ -296,7 +358,13 @@ class StudyService:
             requests = json.loads(plan['requests']) if plan else []
             if request not in requests:
                 queue = self.queue(db,now)
-                ids = queue['ids']+choose_common(queue['new'],count,self.app.learning_rank,queue['ids'])
+                ids = queue['ids']
+                if data.get('held') is True:
+                    if not plan:
+                        raise self.app.ReviewConflict('今天的计划还没排好，请重新加载。')
+                    self.hold(db,queue['held'][:count],None)
+                else:
+                    ids = ids+choose_common(queue['new'],count,self.app.learning_rank,ids)
                 db.execute("""INSERT INTO study_plans VALUES(?,?,?,?,?) ON CONFLICT(day) DO UPDATE SET
                               ids=excluded.ids,requests=excluded.requests""",
                            (day,json.dumps(ids),json.dumps(queue['pace']),json.dumps(requests+[request]),
@@ -432,17 +500,25 @@ class StudyService:
         if item and item['prompt']:
             return {'ok':True}
         word = item['word'] if item else self.app.normalize(self.app.text_field(data,'word',120))
+        tables = ('study_exposure',) if item else ('study_exposure','study_lookups')
         day,_ = self.days(self.app.now())
         with self.app.connect() as db:
-            row = db.execute("""SELECT id FROM cards WHERE word=? AND deleted_at IS NULL
-                AND NOT EXISTS(SELECT 1 FROM study_exposure WHERE card_id=cards.id AND day=?)""",(word,day)).fetchone()
-        if row:
+            known = db.execute('SELECT id FROM cards WHERE word=? AND deleted_at IS NULL',(word,)).fetchone()
+            missing = [table for table in tables if known and not db.execute(
+                f'SELECT 1 FROM {table} WHERE card_id=? AND day=?',(known['id'],day)).fetchone()]
+        if missing:
             with self.app.collection_write(backup=False) as db:
                 if item:
                     self.app.check_collection_epoch(db,data)
-                db.execute('INSERT OR IGNORE INTO study_exposure SELECT id,? FROM cards WHERE word=?',(day,word))
+                for table in missing:
+                    db.execute(f'INSERT OR IGNORE INTO {table} SELECT id,? FROM cards WHERE word=?',(day,word))
                 db.execute('DELETE FROM study_exposure WHERE day<?',((date.fromisoformat(day)-timedelta(days=2)).isoformat(),))
         return {'ok':True}
+
+    def last_lookup(self, db, ident, day):
+        """The day the word was last looked up, no later than `day`."""
+        found = db.execute('SELECT MAX(day) FROM study_lookups WHERE card_id=? AND day<=?',(ident,day)).fetchone()[0]
+        return date.fromisoformat(found) if found else None
 
     def spoken(self, data):
         """The form a spelling question asks for, for its pronunciation button, without sending it to the page."""
@@ -551,6 +627,9 @@ class StudyService:
             if kind=='meaning_due' and fs.last_review and (
                     row['due']>=end or self.app.study_day(fs.last_review).isoformat()==day):
                 raise app.ReviewConflict('词义排期已更新。')
+            looked = self.last_lookup(db,row['id'],day)
+            if kind=='meaning_due' and fs.last_review and looked and looked.isoformat()==day:
+                kind = 'meaning_practice'   # looked up while the question was open: the check waits for tomorrow
             rating,outcome,scheduled,eligible = None,None,False,False
             assisted = bool(item['assisted'] or item['hints'])
             is_new = fs.last_review is None
@@ -591,7 +670,8 @@ class StudyService:
                 if attempts+1>=MAX_ATTEMPTS and rating<3:
                     state['deferred_day'] = tomorrow
                 if scheduled:
-                    fs,_ = app.graded_review(fs,app.Rating(rating),moment,settings['retention'],duration(data.get('recall_ms')))
+                    fs,_ = app.graded_review(fs,app.Rating(rating),moment,app.current_scheduler(db,settings),
+                                             duration(data.get('recall_ms')),seen=looked)
                     if rating>=2:
                         state['recall_streak'] += 1
                     else:
@@ -713,7 +793,7 @@ class StudyService:
             with app.connect() as conn:
                 conn.execute('BEGIN')
                 return self.statistics(conn,moment,lightweight=lightweight)
-        day,_ = self.days(moment)
+        day,tomorrow = self.days(moment)
         settings = app.get_settings(db)
         queue = queue or self.queue(db,moment)
         counts = queue['summary']
@@ -742,22 +822,30 @@ class StudyService:
         base['forecast'] = {(today+timedelta(days=i)).isoformat():0 for i in range(1,8)}
         base['next_due'] = None
         mastered = 0
-        for row in db.execute('''SELECT c.due, json_extract(c.card_json,'$.last_review') AS seen,
-                s.spell_day,s.repair_day,s.recall_streak,s.clean_spelled FROM cards c
-                LEFT JOIN study_state s ON s.card_id=c.id WHERE c.deleted_at IS NULL AND c.paused=0'''):
+        held = set(queue['held'])
+        for row in db.execute(f'''SELECT c.id,c.due, json_extract(c.card_json,'$.last_review') AS seen,
+                s.spell_day,s.repair_day,s.deferred_day,{LEARNED_SQL} AS learned FROM cards c
+                LEFT JOIN study_state s ON s.card_id=c.id WHERE c.deleted_at IS NULL AND c.paused=0''',
+                {'typing':int(settings['typing'])}):
             if not row['seen']:
                 continue
             due = app.study_day(app.datetime.fromisoformat(row['due'])).isoformat()
-            future = [value for value in (due,row['repair_day'],row['spell_day'] if settings['typing'] else None)
+            future = [value for value in (due,row['repair_day'],row['spell_day'] if settings['typing'] else None,
+                                          tomorrow if row['id'] in queue['looked'] or row['id'] in held else row['deferred_day'])
                       if value and value>day]
             if future:
                 when = min(future)
-                if when in base['forecast']:
+                if when in base['forecast'] and row['id'] not in held:
                     base['forecast'][when] += 1
                 stamp = app.day_start(date.fromisoformat(when)).isoformat()
                 base['next_due'] = min(base['next_due'],stamp) if base['next_due'] else stamp
-            if (row['recall_streak'] or 0)>=3 and (row['clean_spelled'] or not settings['typing']):
-                mastered += 1
+            mastered += row['learned'] or 0
+        # Words put off fill the room left on the coming days, as the plan will do.
+        waiting,room = len(held),int(settings['daily_minutes']*60*STRETCH//queue['pace']['meaning_due'])
+        for label,count in base['forecast'].items():
+            added = min(waiting,max(0,room-count))
+            base['forecast'][label] += added
+            waiting -= added
         base['mastered'] = counts['mastered'] = mastered
         counts['next_due'] = base['next_due']
         days = [(today-timedelta(days=i)).isoformat() for i in reversed(range(7))]
@@ -798,9 +886,83 @@ class StudyService:
         base['streak'] = streak
         return base
 
-    def progress(self, db, ident, typing):
-        state = state_for(db,ident)
-        reviews = db.execute(f'SELECT COUNT(*) FROM study_events WHERE card_id=? AND scheduled=1 AND {LIVE}',(ident,)).fetchone()[0]
+    def progress(self, db, row, typing):
+        """The word's standing, counting the answers from before spelling was separated as well."""
+        state = state_for(db,row['id'])
+        reviews = db.execute(f'SELECT COUNT(*) FROM study_events WHERE card_id=? AND scheduled=1 AND {LIVE}',(row['id'],)).fetchone()[0]
         streak,spelled,failures = (state['recall_streak'],bool(state['clean_spelled']),state['known_failures']) if state else (0,False,0)
-        return {'streak':streak,'spelled':spelled,'failures':failures,'reviews':reviews,
-                'learned':streak>=3 and (spelled or not typing),'leech':failures>=5}
+        strength = self.app.Card.from_json(row['card_json']).stability or 0
+        return {'streak':streak,'spelled':spelled,'failures':failures+row['failures'],'reviews':reviews,
+                'learned':strength>=STRONG_DAYS and streak>0 and (spelled or not typing),'goal_days':STRONG_DAYS}
+
+    # ------------------------------------------------------------- memory model
+
+    def histories(self, db):
+        """Every word's formal answers, first one a day, for words whose record goes back to the start:
+        {card id: [(study day number, days since the word was last seen, rating)]}."""
+        app = self.app
+        answers = {}
+        for row in db.execute("""SELECT card_id,rating,created,mode,prev_card_json IS NULL
+                OR json_extract(prev_card_json,'$.last_review') IS NULL AS first FROM reviews WHERE archived=0"""):
+            if row['mode']!='practice':
+                created = app.datetime.fromisoformat(row['created'])
+                answers.setdefault(row['card_id'],[]).append((created,app.study_day(created),row['rating'],row['first']))
+        for row in db.execute(f"""SELECT card_id,rating,created,day,json_extract(receipt,'$.new') AS first
+                FROM study_events WHERE scheduled=1 AND {LIVE}"""):
+            answers.setdefault(row['card_id'],[]).append(
+                (app.datetime.fromisoformat(row['created']),date.fromisoformat(row['day']),row['rating'],row['first']))
+        lookups = {}
+        for row in db.execute('SELECT card_id,day FROM study_lookups ORDER BY day'):
+            lookups.setdefault(row['card_id'],[]).append(date.fromisoformat(row['day']).toordinal())
+        result = {}
+        for ident,rows in answers.items():
+            rows.sort(key=lambda row:row[0])
+            if not rows[0][3]:
+                continue
+            history = []
+            for _,day,rating,_ in rows:
+                number = day.toordinal()
+                if history and history[-1][0]>=number:
+                    continue
+                seen = max([history[-1][0] if history else number]+[d for d in lookups.get(ident,()) if d<number])
+                history.append((number,number-seen if history else 0,rating))
+            result[ident] = history
+        return result
+
+    def refresh_model(self):
+        """Once a month, fit the memory model to the learner's own answers and use it if it predicts better."""
+        app = self.app
+        today = app.study_day(app.now())
+        with app.connect() as db:
+            report = app.model_report(db)
+            if report and (today-date.fromisoformat(report['day'])).days<MODEL_DAYS:
+                return report
+            histories = self.histories(db)
+        report = memory_model.evaluate(histories.values())
+        if report['status']=='waiting':
+            return report
+        report['day'] = today.isoformat()
+        with app.collection_write() as db:
+            before = app.current_scheduler(db).parameters
+            db.execute("INSERT INTO settings VALUES('memory_model',?) ON CONFLICT(key) DO UPDATE SET value=excluded.value",
+                       (json.dumps(report),))
+            scheduler = app.current_scheduler(db)
+            if scheduler.parameters!=before:
+                self.reestimate(db,scheduler)
+        return report
+
+    def reestimate(self, db, scheduler):
+        """Each word's strength under new parameters, from its own answers. A review can come sooner
+        because of it (never today, whose plan is set), but is not pushed back."""
+        app = self.app
+        today = app.study_day(app.now()).toordinal()
+        for ident,history in self.histories(db).items():
+            row = db.execute('SELECT card_json FROM cards WHERE id=?',(ident,)).fetchone()
+            card = app.Card.from_json(row['card_json'])
+            if not card.last_review or app.study_day(card.last_review).toordinal()!=history[-1][0]:
+                continue
+            _,card.stability,card.difficulty = memory_model.replay(scheduler.parameters,history)
+            due = max(today+1,history[-1][0]+memory_model.interval(scheduler.parameters,card.stability,scheduler.desired_retention))
+            if due<app.study_day(card.due).toordinal():
+                card.due = app.day_start(date.fromordinal(due))+timedelta(hours=12)
+            db.execute('UPDATE cards SET card_json=?,due=? WHERE id=?',(card.to_json(),card.due.isoformat(),ident))

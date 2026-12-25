@@ -4,10 +4,10 @@ from unittest.mock import patch
 import json
 import unittest
 
-from fsrs import Card, Rating, State
-
 import app
 import helpers
+
+from fsrs import Card, Rating, State
 
 
 class StudyTests(helpers.TempData, unittest.TestCase):

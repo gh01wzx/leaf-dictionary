@@ -4,7 +4,9 @@ import json
 
 from learning import INTERVALS, PROTOCOL, TABLES, ensure_state, put_state, state_for, uuid_arg
 
-LIMITS = {'study_state':100_000,'study_events':500_000,'study_exposure':300_000,'study_plans':100_000}
+LIMITS = {'study_state':100_000,'study_events':500_000,'study_exposure':300_000,'study_lookups':500_000,
+          'study_plans':100_000}
+ADDED = {'study_lookups'}   # tables that backups made before them do not have
 KINDS = {'meaning_due','meaning_practice','spelling_check','spelling_practice'}
 OUTCOMES = {None,'exact','variant','corrected','inflection','typo','wrong','hint','skipped'}
 
@@ -35,7 +37,7 @@ def validate(payload, ids, backup_date, card_validator):
     seen = {table:set() for table in TABLES}
     requests,questions,grades = set(),set(),set()
     for table,fields in TABLES.items():
-        rows = payload.get(table)
+        rows = payload.get(table,[] if table in ADDED else None)
         if not isinstance(rows,list) or len(rows)>LIMITS[table]:
             raise ValueError('备份学习记录数量无效。')
         for row in rows:
@@ -94,7 +96,7 @@ def validate(payload, ids, backup_date, card_validator):
                 backup_date(before['card']['updated'])
                 if not set(TABLES['study_state'][2:]).issubset(before['state']):
                     raise ValueError('备份撤销状态无效。')
-            elif table=='study_exposure':
+            elif table in ('study_exposure','study_lookups'):
                 unique = row['card_id'],row['day']
             else:
                 unique = row['day']
@@ -126,7 +128,7 @@ def restore(db, payload):
         return
     for table,columns in TABLES.items():
         db.executemany(f"INSERT INTO {table} ({','.join(columns)}) VALUES ({','.join('?' for _ in columns)})",
-                       ([row[column] for column in columns] for row in payload[table]))
+                       ([row[column] for column in columns] for row in payload.get(table,[])))
     if payload['protocol']:
         db.execute("INSERT INTO settings VALUES('learning_protocol',?)",(json.dumps(payload['protocol']),))
 
@@ -151,5 +153,6 @@ def merge(db, payload, mapping, new_ids):
         row = {field:source[field] for field in TABLES['study_events'] if field!='id'}
         row.update(card_id=target,archived=int(bool(source['archived']) or target not in new_ids))
         insert(db,'study_events',row)
-    for source in payload['study_exposure']:
-        db.execute('INSERT OR IGNORE INTO study_exposure VALUES(?,?)',(mapping[source['card_id']],source['day']))
+    for table in ('study_exposure','study_lookups'):
+        for source in payload.get(table,[]):
+            db.execute(f'INSERT OR IGNORE INTO {table} VALUES(?,?)',(mapping[source['card_id']],source['day']))

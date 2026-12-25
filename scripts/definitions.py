@@ -358,8 +358,8 @@ def merge_card(db, surface, base):
         app.remember_encounter(db, keeper['id'], other['context'], other['source'], other['created'])
         db.execute('UPDATE reviews SET card_id=? WHERE card_id=?', (keeper['id'], other['id']))
         db.execute('UPDATE study_events SET card_id=?,archived=1 WHERE card_id=?',(keeper['id'],other['id']))
-        db.execute('INSERT OR IGNORE INTO study_exposure SELECT ?,day FROM study_exposure WHERE card_id=?',
-                   (keeper['id'],other['id']))
+        for table in ('study_exposure','study_lookups'):
+            db.execute(f'INSERT OR IGNORE INTO {table} SELECT ?,day FROM {table} WHERE card_id=?',(keeper['id'],other['id']))
         db.execute('DELETE FROM cards WHERE id=?', (other['id'],))
         db.execute('UPDATE cards SET word=?, lookups=?, created=?, explanation_json=?, state_version=state_version+1 WHERE id=?',
             (base, keeper['lookups'] + other['lookups'], min(keeper['created'], other['created']), '', keeper['id']))

@@ -84,19 +84,34 @@ globalThis.LeafStudy = (() => {
     return Math.min(most, Math.max(1, Number.isFinite(wanted) && wanted > 0 ? wanted : 10));
   }
 
+  const extraLabel = (q, count) => q.held_words ? `再复习 ${count} 个` : `再学 ${count} 个新词`;
+
+  // What more words cost: today, and for new words the reviews they bring over the next month.
+  function extraCost(q, count) {
+    const minutes = seconds => Math.max(1, Math.round(count * seconds / 60));
+    if (!q.seconds) return '';
+    if (q.held_words) return `约 ${minutes(q.seconds.review)} 分钟`;
+    const daily = count * q.seconds.upkeep / 60;
+    return `今天约 ${minutes(q.seconds.new)} 分钟；之后一个月平均每天多复习${daily / 30 < 1 ? '不到 1' : `约 ${Math.round(daily / 30)}`} 分钟。`
+      + (daily >= 10 ? `如果天天加这么多，每天光复习就要约 ${Math.round(daily)} 分钟。` : '');
+  }
+
   function reviewPlan(stats, wanted = 10) {
     const q = stats.queue, g = stats.goal;
     const ready = q.remaining ?? q.due ?? 0;
-    const available = Math.min(EXTRA_LIMIT, Math.max(0, q.new_total - q.new_left));
+    const held = q.held_words || 0;   // reviews put off to the next days come before more new words
+    const available = Math.min(EXTRA_LIMIT, held || Math.max(0, q.new_total - q.new_left));
     const batch = extraCount(wanted, available);
     return {
-      ready, batch, available,
+      ready, batch, available, held,
       title: !stats.total ? '从阅读里带回第一个词'
         : !stats.active ? '生词都已暂停'
         : ready ? '继续学习'
+        : held ? '今天这份复习做完了'
         : '今日任务完成',
       description: !stats.total ? '查词后点“加入生词本”，就能开始学习。'
         : !stats.active ? '在生词本恢复想学的词，它们就会重新进入安排。'
+        : held ? `还有 ${held} 个到期的词，已经分到后面几天，清完之前不会自动加新词。想多做，可以现在再复习一些。`
         : g.met_goal ? '今天到期的词和新词都学完了，每日目标也已达成。想多学，可以再加一组新词。'
         : batch ? `今天到期的词和新词都学完了。离每日目标还差 ${g.remaining} 个，可以再加一组新词。`
         : '今天到期的词和新词都学完了。'
@@ -156,5 +171,5 @@ globalThis.LeafStudy = (() => {
     return value.length > 120 || words >= 9 || (words > 1 && /[.!?;:。！？\n]/.test(value));
   }
 
-  return {clean, distance, letterDiff, checkAnswer, spellingOutcome, suggestedRating, hint, daysUntil, intervalLabel, extraCount, reviewPlan, nextRefreshDelay, tokens, looksLikePassage};
+  return {clean, distance, letterDiff, checkAnswer, spellingOutcome, suggestedRating, hint, daysUntil, intervalLabel, extraCount, extraLabel, extraCost, reviewPlan, nextRefreshDelay, tokens, looksLikePassage};
 })();
