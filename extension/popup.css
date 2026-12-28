@@ -1,5 +1,5 @@
-:root { color-scheme: light dark; --text: #1a211d; --soft: #64706a; --line: rgba(20, 30, 24, .12); --green: #157a4a; --solid: #157a4a; --on: #fff; --back: #fbfcf8; }
-@media (prefers-color-scheme: dark) { :root { --text: #f1f3f0; --soft: #b5bcb6; --line: rgba(255, 255, 255, .13); --green: #6ccf9b; --solid: #2b7a52; --on: #fff; --back: #1a1f1c; } }
+:root { color-scheme: light dark; --text: #1d1d1f; --soft: #606068; --line: rgba(20, 30, 24, .12); --green: #157a4a; --solid: #157a4a; --on: #fff; --back: #fbfcf8; }
+@media (prefers-color-scheme: dark) { :root { --text: #f5f5f7; --soft: #c0c0c7; --line: rgba(255, 255, 255, .13); --green: #4cd890; --solid: #2b7a52; --on: #fff; --back: #1b1d21; } }
 * { box-sizing: border-box; }
 [hidden] { display: none !important; }
 body { width: 296px; margin: 0; padding: 14px 16px 12px; background: var(--back); color: var(--text); font: 14px/1.5 "Segoe UI", "Microsoft YaHei UI", "PingFang SC", system-ui, sans-serif; }

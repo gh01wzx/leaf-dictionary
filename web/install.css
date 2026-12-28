@@ -25,7 +25,7 @@ body.guide { display: block; overflow: auto; min-height: 100vh; height: auto; ba
 @media (prefers-reduced-motion: reduce) { #waiting .dot { animation: none; } }
 .done-line { display: flex; align-items: center; gap: 12px; font-size: 18px; font-weight: 600; }
 .done-line span { width: 32px; height: 32px; border-radius: 50%; background: var(--solid); color: var(--on-solid); display: grid; place-items: center; flex: none; }
-.guide blockquote { margin: 18px 0; padding: 22px 26px; border: 1px solid var(--hairline); border-radius: 14px; background: var(--surface); font: 20px/1.75 var(--font-word); }
+.guide blockquote { margin: 18px 0; padding: 22px 26px; border: 1px solid var(--hairline); border-radius: 14px; background: var(--surface); font: 20px/1.75 var(--font-en); }
 .guide blockquote p { margin: 0; }
 .guide #done ul { margin: 0 0 20px; padding: 0; list-style: none; }
 .guide #done li { padding: 9px 0; border-bottom: 1px solid var(--hairline); color: var(--text-2); }

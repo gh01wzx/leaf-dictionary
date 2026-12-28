@@ -39,7 +39,7 @@ function setLastRated(receipt) {
 }
 
 function gistHTML(gist) {
-  return gist ? `<p class="gist"><span class="gist-tag">一句话释义</span>${escapeHTML(gist)}</p>` : '';
+  return gist ? `<p class="gist"><span class="sr-only">一句话释义：</span>${escapeHTML(gist)}</p>` : '';
 }
 
 async function loadReview({focus = null, manual = false} = {}) {

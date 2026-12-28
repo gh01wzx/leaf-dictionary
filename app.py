@@ -82,7 +82,7 @@ from learner_dictionary import info as learner_info  # noqa: E402
 from learner_dictionary import stored_explanation  # noqa: E402
 from offline_speech import SpeechUnavailable, pronounce, speech_status  # noqa: E402
 
-VERSION = '2.1.2'
+VERSION = '2.1.3'
 APP_ID = 'leaf-offline-dictionary-v1'
 TOKEN = secrets.token_urlsafe(32)
 # The browser extension gets this one instead: it opens the CAPTURE_ROUTES and nothing else.

@@ -6,16 +6,16 @@ globalThis.LeafCard = (() => {
   const CSS = `
 :host{all:initial}
 *{box-sizing:border-box}
-.card{--bg:var(--leaf-bg,#fff);--text:var(--leaf-text,#1c1f1d);--mid:var(--leaf-mid,#434843);--soft:var(--leaf-soft,#5f665f);--line:var(--leaf-line,rgba(28,34,30,.12));--fill:var(--leaf-fill,rgba(60,72,64,.06));--fill2:var(--leaf-fill2,rgba(21,122,74,.11));--accent:var(--leaf-accent,#157a4a);--solid:var(--leaf-solid,#157a4a);--on:var(--leaf-on,#fff);--lip:var(--leaf-lip,rgba(255,255,255,.28));--spot:var(--leaf-spot,#ffd54a);--ink:var(--leaf-ink,#221a00);--gloss:var(--leaf-gloss,linear-gradient(rgba(255,255,255,.15),rgba(255,255,255,0) 70%));--edge:rgba(255,255,255,.95);--bad:#b3261e;
+.card{--bg:var(--leaf-bg,#fff);--text:var(--leaf-text,#1d1d1f);--mid:var(--leaf-mid,#3c3c43);--gist:var(--leaf-gist,#14512f);--soft:var(--leaf-soft,#606068);--line:var(--leaf-line,rgba(28,34,30,.12));--fill:var(--leaf-fill,rgba(118,118,128,.10));--fill2:var(--leaf-fill2,rgba(21,122,74,.12));--accent:var(--leaf-accent,#157a4a);--solid:var(--leaf-solid,#157a4a);--on:var(--leaf-on,#fff);--lip:var(--leaf-lip,rgba(255,255,255,.28));--spot:var(--leaf-spot,#ffd54a);--ink:var(--leaf-ink,#221a00);--gloss:var(--leaf-gloss,linear-gradient(rgba(255,255,255,.15),rgba(255,255,255,0) 70%));--edge:rgba(255,255,255,.95);--bad:#b3261e;
  width:380px;max-width:100%;max-height:inherit;overflow:auto;scrollbar-width:thin;overscroll-behavior:contain;color:var(--text);background:var(--bg);border:1px solid var(--line);border-radius:14px;
  box-shadow:inset 0 1px 0 var(--edge),0 2px 6px rgba(20,28,24,.1),0 22px 48px -14px rgba(20,28,24,.4);
  font:400 14px/1.55 "Segoe UI Variable Text","Segoe UI",-apple-system,"PingFang SC","Microsoft YaHei UI","Microsoft YaHei",sans-serif;text-align:left;letter-spacing:normal;user-select:text}
-.card.dark{--edge:rgba(255,255,255,.11);--bg:var(--leaf-bg,#2a2f2c);--text:var(--leaf-text,#f1f3f0);--mid:var(--leaf-mid,#d3d8d3);--soft:var(--leaf-soft,#b5bcb6);--line:var(--leaf-line,rgba(255,255,255,.14));--fill:var(--leaf-fill,rgba(255,255,255,.07));--fill2:var(--leaf-fill2,rgba(108,207,155,.15));--accent:var(--leaf-accent,#6ccf9b);--solid:var(--leaf-solid,#2b7a52);--on:var(--leaf-on,#fff);--lip:var(--leaf-lip,rgba(255,255,255,.16));--gloss:var(--leaf-gloss,linear-gradient(rgba(255,255,255,.06),rgba(255,255,255,0) 70%));--spot:var(--leaf-spot,#ffcf48);--bad:#ffa29a}
+.card.dark{--edge:rgba(255,255,255,.11);--bg:var(--leaf-bg,#26282d);--text:var(--leaf-text,#f5f5f7);--mid:var(--leaf-mid,#d1d1d6);--gist:var(--leaf-gist,#c4ecd6);--soft:var(--leaf-soft,#c0c0c7);--line:var(--leaf-line,rgba(255,255,255,.14));--fill:var(--leaf-fill,rgba(120,120,128,.20));--fill2:var(--leaf-fill2,rgba(60,207,130,.16));--accent:var(--leaf-accent,#4cd890);--solid:var(--leaf-solid,#2b7a52);--on:var(--leaf-on,#fff);--lip:var(--leaf-lip,rgba(255,255,255,.16));--gloss:var(--leaf-gloss,linear-gradient(rgba(255,255,255,.06),rgba(255,255,255,0) 70%));--spot:var(--leaf-spot,#ffcf48);--bad:#ff9d95}
 .plain .card{width:100%;box-shadow:none;border:0;border-radius:0;background:transparent;font-size:15px}
 .plain .in{padding:2px 0 14px}
 .in{padding:16px 18px 14px}
 .head{display:flex;align-items:center;gap:4px}
-.word{font:600 24px/1.25 "Sitka Text",Charter,"Iowan Old Style",Georgia,Cambria,serif;margin:0 2px 0 0;overflow-wrap:anywhere;min-width:0;outline:none}
+.word{font:500 27px/1.2 Georgia,Cambria,"Times New Roman",serif;letter-spacing:-.015em;margin:0 2px 0 0;overflow-wrap:anywhere;min-width:0;outline:none}
 .space{flex:1}
 .sub{color:var(--soft);font-size:12.5px;margin-top:3px;display:flex;gap:4px 10px;flex-wrap:wrap}
 button{font:inherit;color:inherit;background:none;border:0;padding:0;margin:0;cursor:pointer;text-align:left}
@@ -23,7 +23,7 @@ button:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
 .icon{width:30px;height:30px;border-radius:50%;display:grid;place-items:center;color:var(--soft);flex:none}
 .icon:hover{background:var(--fill)}
 .icon svg{width:17px;height:17px}
-.gist{margin:13px 0 0;font-size:14.5px;color:var(--mid)}
+.gist{margin:14px 0 0;padding:9px 12px;border-radius:10px;background:var(--fill2);font-size:14.5px;line-height:1.65;color:var(--gist)}
 .act{display:flex;align-items:center;flex-wrap:wrap;gap:4px 14px;margin-top:11px;min-height:32px;font-size:13px}
 .add{display:inline-flex;align-items:center;gap:6px;height:32px;padding:0 14px 0 11px;border-radius:9px;background:var(--gloss),var(--solid);color:var(--on);font-weight:600;font-size:13.5px;white-space:nowrap;box-shadow:inset 0 1px 0 var(--lip),0 1px 2px rgba(0,0,0,.25)}
 .add svg{width:16px;height:16px;stroke-width:2.2}
@@ -33,10 +33,12 @@ button:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
 .senses{display:grid;gap:7px;margin:13px 0 0;padding:0;list-style:none;font-size:16px}
 .senses li{display:grid;grid-template-columns:15px 1fr;gap:6px}
 .senses li:only-child{grid-template-columns:1fr}
-.n{color:var(--soft);font-size:12.5px;line-height:23px}
+.senses li:first-child{font-weight:600}
+.pattern{font-size:.86em;font-weight:400;color:var(--soft)}
+.n{color:var(--soft);font-size:12.5px;font-weight:400;line-height:24px}
 .senses li:only-child .n{display:none}
-.pos{color:var(--soft);font-size:12.5px;margin-right:7px}
-.sentence{margin:15px 0 0;padding-left:10px;border-left:2px solid var(--line);font:400 14px/1.6 "Sitka Text",Charter,"Iowan Old Style",Georgia,Cambria,serif;overflow-wrap:anywhere}
+.pos{color:var(--soft);font-size:12.5px;font-weight:400;margin-right:7px}
+.sentence{margin:15px 0 0;padding-left:10px;border-left:2px solid var(--line);font:400 14px/1.6 "Segoe UI Variable Text","Segoe UI",-apple-system,BlinkMacSystemFont,system-ui,sans-serif;overflow-wrap:anywhere}
 .sentence mark{background:var(--spot);color:var(--ink);border-radius:3px;padding:0 2px}
 .source{color:var(--soft);font-size:12px;margin-top:4px;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
 .foot{margin-top:12px;font-size:13px}
@@ -191,6 +193,8 @@ button:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
       if (state.error) row.push(el('span', {class: 'error', role: 'alert', text: state.error.message || '没有完成，请重试。'}));
       return el('div', {class: 'act'}, ...row);
     }
+    // The Chinese is what is remembered: the English patterns in brackets behind it step back.
+    const meaning = text => text.split(/(（[^（）]*[A-Za-z][^（）]*）)/).map((part, i) => i % 2 ? el('span', {class: 'pattern', text: part}) : part).filter(Boolean);
     function draw() {
       const parts = [];
       const closer = place === 'plain' ? null : el('button', {class: 'icon', type: 'button', 'aria-label': '关闭', on: close}, icon('close'));
@@ -202,7 +206,7 @@ button:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
         if (data.phonetic || data.form || base) parts.push(el('div', {class: 'sub'}, data.phonetic ? el('span', {text: `/${data.phonetic}/`}) : null, data.form ? el('span', {text: data.form}) : null, own, base));
         parts.push(action());
         if (data.senses.length) parts.push(el('ol', {class: 'senses'}, ...data.senses.map((sense, i) => el('li', {}, el('span', {class: 'n', text: String(i + 1)}),
-          el('span', {}, sense.pos ? el('span', {class: 'pos', text: sense.pos}) : null, sense.text)))));
+          el('span', {}, sense.pos ? el('span', {class: 'pos', text: sense.pos}) : null, ...meaning(sense.text))))));
         if (data.gist) parts.push(el('p', {class: 'gist', text: data.gist}));
         parts.push(sentence());
       } else {

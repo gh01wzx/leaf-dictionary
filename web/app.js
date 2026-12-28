@@ -3,16 +3,23 @@ const $ = selector => document.querySelector(selector);
 const $$ = selector => [...document.querySelectorAll(selector)];
 const escapeHTML = value => String(value ?? '').replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 // Core definitions put each sense on its own line; compact lists show them on one line.
-// A line starting with 【常用】 is a common sense; it is listed first and shown with a tag.
+// A line starting with 【常用】 is a common sense; those come first and stand out, the others follow under a small label.
 const COMMON_MARK = '【常用】';
 const oneLine = value => String(value ?? '').split(/\n+/).map(part => part.trim().replace(COMMON_MARK, '')).filter(Boolean).join(' ｜ ');
+const senseLines = value => String(value ?? '').split(/\n+/).map(part => part.trim()).filter(Boolean).map(line => {
+  const common = line.startsWith(COMMON_MARK), text = common ? line.slice(COMMON_MARK.length) : line;
+  const [, pos, meaning] = text.match(/^([^：（）\s]{2,4})：(.+)$/) || [null, '', text];
+  return {common, pos, meaning};
+});
 function senseLinesHTML(value) {
-  const lines = String(value ?? '').split(/\n+/).map(part => part.trim()).filter(Boolean);
-  if (!lines.some(line => line.startsWith(COMMON_MARK))) return escapeHTML(value);
-  return lines.map(line => line.startsWith(COMMON_MARK)
-    ? `<span class="sense-line common"><span class="common-tag">常用</span>${escapeHTML(line.slice(COMMON_MARK.length))}</span>`
-    : `<span class="sense-line">${escapeHTML(line)}</span>`).join('');
+  const lines = senseLines(value), marked = lines.some(line => line.common);
+  if (!marked && !lines.every(line => line.pos)) return escapeHTML(value);      // the owner's own words, as written
+  return lines.map((line, i) => `${marked && !line.common && (!i || lines[i - 1].common) ? '<span class="sense-more">其他意思</span>' : ''}<span class="sense-line${line.common || !marked ? ' common' : ''}">${line.pos ? `<span class="sense-pos">${escapeHTML(line.pos)}<span class="sr-only">：</span></span>` : ''}<span>${meaningHTML(line.meaning)}</span></span>`).join('');
 }
+// The same on one line, for lists.
+const oneLineHTML = value => senseLines(value).map(line => `${line.pos ? `<i>${escapeHTML(line.pos)}</i>` : ''}${meaningHTML(line.meaning)}`).join('<i class="bar-between">｜</i>');
+// The Chinese is what is remembered: the English patterns in brackets behind it step back.
+const meaningHTML = value => escapeHTML(value).replace(/（[^（）]*[A-Za-z][^（）]*）/g, '<span class="pattern">$&</span>');
 const icons = {
   translate:'<path d="M4 6h9M8.5 4v2c0 4-2 7-5 9"/><path d="M6 9c1 3 3 5 6 6"/><path d="m12 20 4.5-10L21 20m-7.4-3.4h5.8"/>',
   leaf:'<path d="M5 19c0-8 5-14 15-14 0 10-6 15-14 15"/><path d="M5 19c3-4 6-7 10-9"/>',
@@ -175,7 +182,7 @@ function renderStats(data) {
   $('#task-bar').setAttribute('aria-valuenow', String(q.finished));
   $('#task-bar').setAttribute('aria-valuetext', `今日任务已完成 ${q.finished} 个，共 ${q.task_total} 个`);
   $('#task-label').innerHTML = q.task_total ? `今日任务 已完成 <strong>${q.finished}</strong> / ${q.task_total}` : '今日任务 0';
-  $('#queue-pills').innerHTML = data.total ? `<span class="pill" title="今天到期、还没复习的词">复习 ${q.due_today}</span><span class="pill accent" title="今天安排的新词">新词 ${q.new_left}</span>${q.spelling_due ? `<span class="pill">拼写 ${q.spelling_due}</span>` : ''}${q.repeats ? `<span class="pill warn" title="今天可以继续巩固的词">再练 ${q.repeats}</span>` : ''}${q.held_words ? `<span class="pill" title="今天排不下、分到后面几天的词">积压 ${q.held_words}</span>` : ''}` : '';
+  $('#queue-pills').innerHTML = data.total ? `<span class="pill" title="今天到期、还没复习的词">复习 ${q.due_today}</span>${q.new_left ? `<span class="pill accent" title="今天安排的新词">新词 ${q.new_left}</span>` : ''}${q.spelling_due ? `<span class="pill">拼写 ${q.spelling_due}</span>` : ''}${q.repeats ? `<span class="pill warn" title="今天可以继续巩固的词">再练 ${q.repeats}</span>` : ''}${q.held_words ? `<span class="pill" title="今天排不下、分到后面几天的词">积压 ${q.held_words}</span>` : ''}` : '';
   $('#review-sub').textContent = q.remaining ? `今日任务还剩 ${q.remaining} 个${q.minutes_left ? `，约 ${q.minutes_left} 分钟` : ''} · 先回忆，再看答案` : ((q.deferred_words || q.blocked_spelling_words) ? '当前可做任务已结束，有词留下次巩固' : q.task_total ? '今日任务完成' : '先回忆，再看答案');
   renderReviewOverview(data);
   // Week chart with the goal drawn as a dashed line.
@@ -192,7 +199,7 @@ function renderStats(data) {
     applySizes($('#week-chart'));
   }
   if (JSON.stringify(previous?.recent) !== JSON.stringify(data.recent)) {
-    $('#recent-list').innerHTML = data.recent?.length ? data.recent.map(row => `<button class="recent" data-open-card="${row.id}"><strong>${escapeHTML(row.word)}</strong><span>${escapeHTML(oneLine(row.meaning))}</span></button>`).join('')
+    $('#recent-list').innerHTML = data.recent?.length ? data.recent.map(row => `<button class="recent" data-open-card="${row.id}"><strong>${escapeHTML(row.word)}</strong><span class="one-line">${oneLineHTML(row.meaning)}</span></button>`).join('')
       : '<div class="empty"><strong>生词本还是空的</strong><p class="muted">查一个词，点“加入生词本”，它就会出现在这里。</p></div>';
   }
   if (!previous?.goal || previous.today !== data.today) return '';
@@ -370,7 +377,7 @@ function renderResult() {
   const meaning = result.explanation;
   const base = (result.lemma && result.lemma !== result.query && result.lemma) || meaning.related_lemma;
   const lemma = base && base !== result.query ? `<span>原形 <button class="link-button" data-search="${escapeHTML(base)}">${escapeHTML(base)}</button></span>` : '';
-  $('#search-result').innerHTML = `<article class="result">
+  $('#search-result').innerHTML = `<article class="result surface">
     <header class="result-head"><div>${wordHeaderHTML(result.query, result.phonetic, `${meaning.part_of_speech ? `<span>${escapeHTML(meaning.part_of_speech)}</span>` : ''}${lemma}`)}</div>
       <div class="result-actions">${saveButtonHTML(result)}</div></header>
     ${baseFormHTML(result)}
@@ -465,7 +472,7 @@ function senseHTML(sense, hideDefinition = false) {
 }
 function coreHTML(meaning, scope) {
   const source = meaning.definition_origin === 'unknown_legacy' ? '旧版保存的释义' : '我的释义';
-  return `<section class="core"><div class="core-head"><span class="label">${escapeHTML(meaning.core_label || '核心释义')}${meaning.custom_definition ? `<span class="pill accent tiny">${source}</span>` : ''}</span><button class="link-button" data-edit-definition="${scope}">${icon('edit')}用自己的话改写</button></div>${meaning.gist ? `<p class="gist"><span class="gist-tag">一句话释义</span>${escapeHTML(meaning.gist)}</p>` : ''}<p class="core-text">${senseLinesHTML(meaning.core_meaning)}</p></section>`;
+  return `<section class="core"><div class="core-head"><span class="label">${escapeHTML(meaning.core_label || '核心释义')}${meaning.custom_definition ? `<span class="pill accent tiny">${source}</span>` : ''}</span><button class="link-button" data-edit-definition="${scope}">${icon('edit')}用自己的话改写</button></div>${meaning.gist ? `<p class="gist"><span class="sr-only">一句话释义：</span>${escapeHTML(meaning.gist)}</p>` : ''}<p class="core-text">${senseLinesHTML(meaning.core_meaning)}</p></section>`;
 }
 function explanationHTML(meaning, hasContext, scope, word, includeCore = true) {
   const parts = includeCore ? [coreHTML(meaning, scope)] : [];
@@ -473,7 +480,7 @@ function explanationHTML(meaning, hasContext, scope, word, includeCore = true) {
   else if (meaning.explanation) parts.push(`<p class="note">${escapeHTML(meaning.explanation)}</p>`);
   if (meaning.word_family) parts.push(`<p class="note">${escapeHTML(meaning.word_family)}</p>`);
   if (meaning.learner_senses) {
-    parts.push(`<div class="senses">${meaning.learner_senses.map(s => senseHTML(s, meaning.learner_senses.length === 1)).join('')}</div>`);
+    parts.push(`<div class="senses"><span class="label">词典解释</span>${meaning.learner_senses.map(s => senseHTML(s, meaning.learner_senses.length === 1)).join('')}</div>`);
     if (meaning.more_main_senses?.length) parts.push(foldHTML('更多常用义', meaning.more_main_senses));
     if (meaning.supplementary_senses?.length) parts.push(foldHTML('专业、少见及专名用法', meaning.supplementary_senses));
   } else {
@@ -546,7 +553,7 @@ async function persistDefinition(reset = false) {
       if ($('#library-search').value.trim()) await loadLibrary();
       else {
         const row = [...$('#library-list').querySelectorAll('.word-row')].find(el => el.querySelector('strong').textContent === editor.word);
-        if (row) row.querySelector('.row-meaning').textContent = oneLine(change.meaning ?? $('#definition-original').textContent);
+        if (row) row.querySelector('.row-meaning').innerHTML = oneLineHTML(change.meaning ?? $('#definition-original').textContent);
       }
     }
     toast(reset ? '已恢复原释义' : '已保存，查词和复习都会用你的释义');
@@ -636,7 +643,7 @@ function strengthHTML(row) {
   return `<span class="strength" title="模型估计的记忆强度 ${r}%，不代表实际测试成绩"><span class="meter"><span data-w="${r}"></span></span>${due ? '<span class="due-now">待复习</span>' : `<span class="muted">${Study.intervalLabel(row.due)}</span>`}</span>`;
 }
 function libraryRowHTML(row) {
-  return `<button class="word-row" data-open-card="${row.id}"><span class="row-main"><strong>${escapeHTML(row.word)}</strong><span class="row-meaning">${escapeHTML(oneLine(row.meaning))}</span></span><span class="row-side">${strengthHTML(row)}${row.deleted_at ? '<span class="pill">回收站</span>' : row.failures >= 3 ? '<span class="pill warn">常忘</span>' : ''}</span></button>`;
+  return `<button class="word-row" data-open-card="${row.id}"><span class="row-main"><strong>${escapeHTML(row.word)}</strong><span class="row-meaning one-line">${oneLineHTML(row.meaning)}</span></span><span class="row-side">${strengthHTML(row)}${row.deleted_at ? '<span class="pill">回收站</span>' : row.failures >= 3 && libraryFilter !== 'struggling' ? '<span class="pill warn">常忘</span>' : ''}</span></button>`;
 }
 async function openCard(id) {
   const sheet = $('#card-sheet'), request = sheetRequest.start();
@@ -685,7 +692,7 @@ function studyTargetHTML(study) {
 function renderSheet(detail, result) {
   const card = detail.card, p = card.progress;
   $('#sheet-title').innerHTML = wordHeaderHTML(card.word, result.phonetic, `<span class="pill">${card.deleted_at ? '回收站' : card.paused ? '已暂停' : stateLabel(p)}</span>`);
-  const facts = [
+  const facts = [                                     // the first two above the meaning, the rest at the end
     p.is_new ? '还没开始复习' : `复习 ${p.reviews} 次 · 忘记 ${p.failures} 次`,
     card.deleted_at || card.paused || p.is_new ? '' : (Study.daysUntil(card.due) <= 0 ? '今天待复习' : `下次 ${dateLabel(card.due)}（${Study.intervalLabel(card.due)}）`),
     p.is_new ? '' : p.learned ? '阶段达标' : `阶段进度：预计能记住 ${Math.min(Math.floor(p.stability || 0), p.goal_days)} / ${p.goal_days} 天${p.spelled ? '，已拼对' : settings && !settings.typing ? '' : '，还没拼对'}`,
@@ -697,11 +704,12 @@ function renderSheet(detail, result) {
   if (p.legacy_learned) facts.push('旧版阶段达标');
   const spellingLabels = {exact:'拼对',variant:'拼写变体',corrected:'差一点后改对',inflection:'词形待巩固',typo:'拼写差一点',wrong:'拼写未通过',hint:'使用了提示'};
   const history = detail.history.length ? `<div class="history" aria-label="复习记录">${detail.history.slice(-30).map(h => `<span class="dot-r r${h.rating == null ? 2 : Math.min(h.rating, 3)}" title="${dateLabel(h.created)} · ${RATING_NAMES[h.rating] || spellingLabels[h.result] || ''}${h.archived ? ' · 合并历史' : ''}"></span>`).join('')}</div>` : '';
-  $('#sheet-body').innerHTML = `<div class="facts">${facts.map(f => `<span>${escapeHTML(f)}</span>`).join('')}</div>${history}
+  $('#sheet-body').innerHTML = `<div class="facts">${facts.splice(0, 2).map(f => `<span>${escapeHTML(f)}</span>`).join('')}</div>${history}
     ${result.found ? explanationHTML(result.explanation, false, 'sheet', card.word) : `<p class="core-text">${senseLinesHTML(card.meaning)}</p>`}
     ${studyTargetHTML(detail.study)}
     <div id="sheet-contexts">${encountersHTML(detail.encounters, card.word)}</div>
     ${card.deleted_at ? '' : `<form class="own-sentence" id="sheet-sentence"><label for="sheet-sentence-text">${icon('pen')}用它造个句子</label><div class="inline-field"><input id="sheet-sentence-text" maxlength="500" lang="en" placeholder="Write your own sentence…"><button class="button secondary" type="submit">保存</button></div></form>`}
+    <div class="facts more">${facts.map(f => `<span>${escapeHTML(f)}</span>`).join('')}</div>
     <div class="sheet-actions">${card.deleted_at ? `<button class="button primary" data-sheet-restore="${card.id}">恢复到生词本</button>` : `<button class="button secondary" data-sheet-toggle="${card.id}">${icon(card.paused ? "play" : "pause")}${card.paused ? "恢复复习" : "暂停复习"}</button><button class="button ghost danger" data-sheet-delete="${card.id}">${icon("trash")}移到回收站</button>`}</div>`;
   bindFolds($('#sheet-body'));
 }
