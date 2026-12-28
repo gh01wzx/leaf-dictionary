@@ -1,0 +1,50 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="leaf-guide" content="__CSRF_TOKEN__">
+  <meta name="color-scheme" content="light dark">
+  <title>把 Leaf 装进浏览器</title>
+  <link rel="icon" href="/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="/style.css?v=__BUILD__">
+  <link rel="stylesheet" href="/install.css?v=__BUILD__">
+  <script src="/install.js?v=__BUILD__" defer></script>
+</head>
+<body class="guide">
+  <main>
+    <header><img src="/favicon.svg" alt="" width="40" height="40"><div><h1 id="title">把 Leaf 装进浏览器</h1><p class="muted" id="lead">三步，大约一分钟，只要装一次。</p></div></header>
+    <ol id="steps">
+      <li>
+        <div><h2>打开扩展页</h2><p>点按钮复制地址，按 <kbd>Ctrl</kbd> <kbd>T</kbd> 开一个新标签页，粘贴，回车。</p>
+          <p class="act"><button class="button primary" id="copy-page">复制 <span id="page-name">edge://extensions</span></button></p></div>
+        <div class="pic pic-bar" aria-hidden="true"><i></i><i></i><i></i><span id="page-picture">edge://extensions</span></div>
+      </li>
+      <li>
+        <div><h2>打开“<span class="dev-name">开发人员模式</span>”</h2><p id="dev-where">开关在扩展页的左侧，窗口窄的时候要先点左上角的 ☰。</p></div>
+        <div class="pic pic-switch" aria-hidden="true"><span class="dev-name">开发人员模式</span><b></b></div>
+      </li>
+      <li>
+        <div><h2>把文件夹拖进扩展页</h2><p>点按钮会弹出一个窗口，里面选中的 <b>extension</b> 文件夹就是它。拖到扩展页上松手。</p>
+          <p class="act"><button class="button primary" id="show-folder">打开文件夹</button></p>
+          <p class="muted small">不想拖的话：在扩展页点“<span id="load-name">加载解压缩的扩展</span>”，<button class="link-button" id="copy-folder">复制文件夹路径</button>，粘贴到弹出的窗口里再点“选择文件夹”。</p></div>
+        <div class="pic pic-drag" aria-hidden="true"><svg viewBox="0 0 96 64" width="96" height="64"><path d="M8 16h16l5 6h27v26H8z"/><path class="arrow" d="M62 36h22m-7-7 7 7-7 7"/></svg></div>
+      </li>
+    </ol>
+    <p id="waiting" role="status"><span class="dot"></span>装好后，这一页会自己变。</p>
+    <section id="done" hidden>
+      <p class="done-line" role="status"><span aria-hidden="true">✓</span>装好了。现在双击下面任何一个词试试：</p>
+      <blockquote lang="en">
+        <p>The old lighthouse had been abandoned for years, yet every evening a faint glow appeared behind its shattered windows. The villagers pretended not to notice. Only Clara, who was stubborn by nature and curious by habit, decided to climb the narrow stairs and find out for herself.</p>
+      </blockquote>
+      <ul>
+        <li><b>点“加入生词本”</b>，这个词就连同这句话一起存下，到时候提醒你复习。</li>
+        <li><b>按住 Alt 再点</b>，能查链接和按钮上的词，比如 <a href="#done" lang="en">breaking headlines</a>。</li>
+        <li><b>看到长文章</b>，点右上角拼图图标里的 Leaf，选“在 Leaf 里读这一页”，或按 <kbd>Alt</kbd> <kbd>Shift</kbd> <kbd>L</kbd>。拼图里点一下图钉，Leaf 图标就一直在外面。</li>
+      </ul>
+      <p class="muted">这一页可以关掉了。</p>
+    </section>
+    <p id="problem" class="error-text" role="alert" hidden></p>
+  </main>
+</body>
+</html>

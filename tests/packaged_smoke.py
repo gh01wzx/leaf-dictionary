@@ -16,14 +16,65 @@ import wave
 ROOT = Path(__file__).resolve().parents[1]
 BASE = 'http://127.0.0.1:49186'
 
+def ask_host(program, temp):
+    """What the browser does for the extension: start the program with pipes and ask it for a running Leaf."""
+    link = '49187'
+    sys.path.insert(0, str(ROOT))
+    import browser_link
+    host = subprocess.Popen([*program, browser_link.EXTENSION_ORIGIN + '/', '--parent-window=0', '--port', link, '--data-dir', temp],
+                            stdin=subprocess.PIPE, stdout=subprocess.PIPE)
+    try:
+        browser_link.write_message(host.stdin, {'type':'wake'})
+        started = time.monotonic()
+        answer = browser_link.read_message(host.stdout)
+        assert answer['ok'] and str(answer['port']) == link, answer.get('error')
+        host.stdin.close()
+        assert host.wait(timeout=15) == 0
+        base = f'http://127.0.0.1:{link}'
+        # The server has to live on after the host that started it is gone.
+        time.sleep(1)
+        body = json.dumps({'word':'possessions'}).encode()
+        headers = {'Content-Type':'application/json', 'X-Leaf-Token':answer['token'], 'Origin':browser_link.EXTENSION_ORIGIN}
+        with urllib.request.urlopen(urllib.request.Request(base + '/api/capture-lookup', data=body, headers=headers), timeout=60) as response:
+            card = json.load(response)
+        assert card['word'] == 'possession' and len(card['senses']) > 1 and card['gist']
+        with urllib.request.urlopen(base + '/capture') as response:
+            page = response.read().decode()
+        assert '<title>Leaf 查词</title>' in page
+        print(f'Browser link PASS (cold start {time.monotonic() - started - 1:.1f} s)')
+        token = re.search(r'name="leaf-token" content="([^"]+)"', page)[1]
+        urllib.request.urlopen(urllib.request.Request(base + '/api/quit', data=b'{}', headers={'Content-Type':'application/json', 'X-Leaf-Token':token}), timeout=20).close()
+        for _ in range(60):
+            if not (Path(temp) / 'instance.json').exists():
+                break
+            time.sleep(.2)
+        time.sleep(1)
+    finally:
+        if host.poll() is None:
+            host.kill()
+        host.stdout.close()
+
+def check_bundle(program):
+    """The extension is used only when the owner connects a browser, so look for it inside the program."""
+    if sys.platform == 'win32':
+        from PyInstaller.archive.readers import CArchiveReader
+        names = {name.replace('\\', '/') for name in CArchiveReader(str(program)).toc}
+    else:
+        inside = program.parents[1] / 'Resources'
+        names = {path.relative_to(inside).as_posix() for path in inside.rglob('*')}
+    for path in (ROOT / 'extension').rglob('*'):
+        assert path.is_dir() or path.relative_to(ROOT).as_posix() in names, path
+    print('Browser extension bundled')
+
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument('--source', action='store_true')
     parser.add_argument('--allow-missing-voice', action='store_true')
+    parser.add_argument('--program', type=Path, help='a program somewhere else, such as an unpacked download')
     args = parser.parse_args()
     expected_version = re.search(r"^VERSION = '([^']+)'", (ROOT / 'app.py').read_text(encoding='utf-8'), re.M)[1]
     with tempfile.TemporaryDirectory(prefix='leaf-packaged-') as temp:
-        packaged = ROOT / 'Leaf.app' / 'Contents' / 'MacOS' / 'Leaf' if sys.platform == 'darwin' else ROOT / 'Leaf.exe'
+        packaged = args.program or (ROOT / 'Leaf.app' / 'Contents' / 'MacOS' / 'Leaf' if sys.platform == 'darwin' else ROOT / 'Leaf.exe')
         program = [sys.executable, str(ROOT / 'app.py')] if args.source else [str(packaged)]
         process = subprocess.Popen([*program, '--no-browser', '--port', '49186', '--data-dir', temp])
         token = None
@@ -54,9 +105,15 @@ def main():
             assert info['version']==expected_version and info['algorithm'].startswith('FSRS-6')
             assert re.search(r'id="context-panel"[^>]*hidden', html)
             assert 'id="definition-dialog"' in html and 'id="card-sheet"' in html
-            for asset, expected in (('requests.js','LatestRequest'),('speech.js','speakWord'),('study.js','checkAnswer'),('app.js','libraryPageSize'),('review.js','study-answer'),('style.css','prefers-reduced-motion')):
+            for asset, expected in (('requests.js','LatestRequest'),('speech.js','speakWord'),('study.js','checkAnswer'),('app.js','libraryPageSize'),('review.js','study-answer'),('style.css','prefers-reduced-motion'),
+                                    ('passage.js','LeafPassage'),('card.js','LeafCard'),('reader.js','TextMap'),('shelf.js','book-import'),('pages.js','pdf.min.mjs'),('translate.js','Translator'),('reader.css','.bubble'),('connect.js','browser-link'),('capture.js','capture-next'),('capture.css','.capture'),
+                                    ('install','leaf-guide'),('install.js','leafExtension'),('install.css','body'),('pdf/pdf.min.mjs','getDocument'),('pdf/pdf.worker.min.mjs','WorkerMessageHandler')):
                 with urllib.request.urlopen(BASE+'/'+asset) as response:
                     assert expected in response.read().decode('utf-8-sig')
+            # Small files for PDFs: from web/pdf in the source, from one archive in the program.
+            for part in ('cmaps/GBK-EUC-H.bcmap','standard_fonts/FoxitSerif.pfb'):
+                with urllib.request.urlopen(BASE+'/pdf/'+part) as response:
+                    assert response.read() == (ROOT/'web'/'pdf'/part).read_bytes(), part
             assert info['entries'] > 700000
             assert any(item['word']=='reluctant' for item in api('suggest?q=relu')['items'])
             went=api('explain', {'query':'went'})
@@ -158,6 +215,18 @@ def main():
                 assert args.allow_missing_voice, speech['message']
                 print('Local English voice unavailable: audio synthesis skipped')
 
+            links = api('connections')
+            assert not links['browser']['program'] and not links['hotkey']['on'] and not links['weread']['key']
+            book = 'Chapter 1\n\nShe had few possessions left.\n\nChapter 2\n\nThe end.'.encode()
+            request = urllib.request.Request(BASE+'/api/book-import?name=Smoke.txt', data=book, headers={'X-Leaf-Token':token})
+            with urllib.request.urlopen(request) as response:
+                shelf = json.load(response)
+            assert api(f"book-chapter?id={shelf['id']}&n=0")['blocks'][1]['h'] == 'She had few possessions left.'
+            read = api('capture-lookup', {'word':'possessions'})
+            kept = api('capture-save', {'word':read['word'], 'sentence':'She had few possessions left.',
+                                        'source':'Smoke · Chapter 1', 'url':f"leaf:book/{shelf['id']}/0/1"})
+            assert kept['new'] and api('card?id='+str(kept['saved']['id']))['encounters'][0]['url'].startswith('leaf:book/')
+
             api('settings', {'new_per_day':20, 'daily_minutes':0})
             study_card = api('explain',{'query':'reluctant','save':True})['saved_card']
             api('day-plan', {})
@@ -188,6 +257,10 @@ def main():
             except subprocess.TimeoutExpired:
                 process.terminate()
                 process.wait(timeout=5)
+        if not args.source:
+            check_bundle(packaged)
+        with tempfile.TemporaryDirectory(prefix='leaf-link-', ignore_cleanup_errors=True) as other:
+            ask_host(program, other)
 
 if __name__ == '__main__':
     main()

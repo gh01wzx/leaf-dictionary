@@ -30,7 +30,7 @@ if ($Test) {
   Write-Step 'Running unit tests'
   Invoke-Native 'Unit tests' { python -m unittest discover -s tests }
   Write-Step 'Running front-end tests'
-  Invoke-Native 'Front-end tests' { node --test tests/test_requests.cjs tests/test_study.cjs }
+  Invoke-Native 'Front-end tests' { node --test tests/test_requests.cjs tests/test_study.cjs tests/test_reading.cjs }
 }
 
 $exe = Join-Path $taskRoot 'Leaf.exe'
@@ -50,10 +50,11 @@ function Restore-Previous {
 try {
   Write-Step 'Packaging Leaf.exe'
   $env:PYTHONPATH = Join-Path $taskRoot 'vendor'
+  Invoke-Native 'Collecting the web files' { python scripts/pack_web.py }
   # Small files travel inside Leaf.exe. The two large dictionaries (about 180 MB)
   # stay in the data folder next to Leaf.exe, so launching does not unpack them
   # to a temporary folder every time.
-  $addData = foreach ($item in 'web;web', 'data\manifest.json;data', 'data\insights.json;data', 'licenses;licenses',
+  $addData = foreach ($item in 'build\web;web', 'extension;extension', 'data\manifest.json;data', 'data\insights.json;data', 'licenses;licenses',
                                'definitions\core.json;definitions', 'definitions\variants.json;definitions', 'definitions\gist.json;definitions') {
     $source, $target = $item -split ';'
     '--add-data'; ((Join-Path $taskRoot $source) + ';' + $target)

@@ -5,42 +5,85 @@
   <meta name="viewport" content="width=device-width,initial-scale=1">
   <meta name="leaf-token" content="__CSRF_TOKEN__">
   <meta name="color-scheme" content="light dark">
-  <title>Leaf · 阅读词典</title>
+  <meta name="theme-color" content="#f3f4f0">
+  <title>Leaf · 英文阅读</title>
   <link rel="icon" href="/favicon.svg" type="image/svg+xml">
   <link rel="stylesheet" href="/style.css?v=__BUILD__">
+  <link rel="stylesheet" href="/reader.css?v=__BUILD__">
   <script src="/requests.js?v=__BUILD__" defer></script>
   <script src="/study.js?v=__BUILD__" defer></script>
   <script src="/speech.js?v=__BUILD__" defer></script>
   <script src="/review.js?v=__BUILD__" defer></script>
+  <script src="/passage.js?v=__BUILD__" defer></script>
+  <script src="/card.js?v=__BUILD__" defer></script>
+  <script src="/translate.js?v=__BUILD__" defer></script>
+  <script src="/pages.js?v=__BUILD__" defer></script>
+  <script src="/reader.js?v=__BUILD__" defer></script>
+  <script src="/shelf.js?v=__BUILD__" defer></script>
+  <script src="/connect.js?v=__BUILD__" defer></script>
   <script src="/app.js?v=__BUILD__" defer></script>
 </head>
 <body>
-  <div class="backdrop" aria-hidden="true"></div>
   <a class="skip-link" href="#main">跳到主要内容</a>
 
-  <div class="shell">
-    <aside class="sidebar glass" aria-label="导航">
-      <a class="brand" href="#lookup" data-view="lookup" aria-label="Leaf 阅读词典">
-        <span class="brand-mark" data-icon="leaf"></span><span class="brand-name">Leaf</span>
-      </a>
-      <nav class="nav" aria-label="主导航">
-        <button class="nav-item" data-view="lookup"><span data-icon="search"></span><span class="nav-label">查词</span><kbd class="nav-key">/</kbd></button>
-        <button class="nav-item" data-view="review"><span data-icon="cards"></span><span class="nav-label">复习</span><span class="badge" id="nav-due" hidden>0</span></button>
-        <button class="nav-item" data-view="library"><span data-icon="book"></span><span class="nav-label">生词本</span><span class="count" id="nav-total">0</span></button>
-        <button class="nav-item" data-view="settings"><span data-icon="settings"></span><span class="nav-label">设置</span></button>
+  <div class="app">
+    <aside class="rail" aria-label="导航">
+      <button class="brand" data-view="read" aria-label="Leaf，回到书架"><span class="brand-mark" data-icon="leaf"></span></button>
+      <nav aria-label="主导航">
+        <button class="nav-item" data-view="read"><span class="nav-icon" data-icon="reader"></span><span class="nav-label">阅读</span></button>
+        <button class="nav-item" data-view="lookup"><span class="nav-icon" data-icon="search"></span><span class="nav-label">查词</span></button>
+        <button class="nav-item" data-view="review"><span class="nav-icon" data-icon="cards"></span><span class="nav-label">复习</span><span class="badge" id="nav-due" hidden>0</span></button>
+        <button class="nav-item" data-view="library"><span class="nav-icon" data-icon="book"></span><span class="nav-label">生词本</span></button>
       </nav>
-      <div class="sidebar-today" id="sidebar-today" aria-live="polite">
-        <div class="ring" id="today-ring" role="img" aria-label="今天练过的词"><svg viewBox="0 0 36 36"><circle class="ring-track" cx="18" cy="18" r="15.5"/><circle class="ring-value" id="ring-value" cx="18" cy="18" r="15.5"/></svg><span id="ring-text">0</span></div>
-        <div><strong id="today-summary">今天</strong><span id="today-detail" class="muted">正在加载</span></div>
+      <div class="rail-end">
+        <button class="ring-button" id="sidebar-today" data-view="review">
+          <span class="ring" id="today-ring" role="img" aria-label="今天练过的词"><svg viewBox="0 0 36 36"><circle class="ring-track" cx="18" cy="18" r="15.5"/><circle class="ring-value" id="ring-value" cx="18" cy="18" r="15.5"/></svg><span id="ring-text">0</span></span>
+        </button>
+        <button class="nav-item" data-view="settings"><span class="nav-icon" data-icon="settings"></span><span class="nav-label">设置</span></button>
       </div>
-      <div class="sidebar-foot muted"><span class="dot"></span>完全离线 · v__VERSION__</div>
     </aside>
 
     <main id="main" tabindex="-1">
+      <!-- Shelf: the first screen -->
+      <section id="view-read" class="view" aria-labelledby="read-title">
+        <header class="view-head">
+          <h1 id="read-title">阅读</h1>
+          <div class="head-actions">
+            <button class="button secondary" id="add-text"><span data-icon="link"></span>网址或文字</button>
+            <button class="button primary" id="add-book"><span data-icon="plus"></span>添加书</button>
+            <input type="file" id="book-file" multiple accept=".epub,.pdf,.mobi,.azw,.azw3,.prc,.fb2,.zip,.docx,.txt,.html,.htm,.xhtml,.md,.markdown" hidden>
+          </div>
+        </header>
+        <div class="now" id="now">
+          <div class="now-book" id="now-book"></div>
+          <section class="now-today" aria-label="今天">
+            <div class="today-line">
+              <div><strong id="home-due">复习</strong><p class="muted small" id="home-breakdown"></p></div>
+              <button class="button secondary" data-view="review">去复习</button>
+            </div>
+            <div class="today-line">
+              <div><strong id="home-minutes">今天还没读</strong><p class="muted small" id="home-week"></p></div>
+              <div class="mini-bars" id="reading-chart" role="img" aria-label="近 7 天每天读了多久"></div>
+            </div>
+            <div class="today-line" id="home-met" hidden>
+              <div><strong id="met-count"></strong><p class="muted small">读完了，挑几个值得记的</p></div>
+              <button class="button secondary" id="met-pick">去看看</button>
+            </div>
+          </section>
+        </div>
+        <div class="tabs" id="shelf-tabs" role="tablist" aria-label="阅读来源">
+          <button role="tab" data-shelf="books">书架</button><button role="tab" data-shelf="weread">微信读书划线</button>
+        </div>
+        <div id="book-list"></div>
+        <div id="weread-panel" hidden></div>
+      </section>
+
       <!-- Lookup -->
-      <section id="view-lookup" class="view" aria-labelledby="lookup-title">
-        <header class="view-head lookup-head"><h1 id="lookup-title">阅读查词</h1><span class="muted small"><kbd>/</kbd> 定位查词框</span></header>
-        <form id="search-form" class="search glass strong" autocomplete="off" role="search">
+      <section id="view-lookup" class="view" hidden aria-labelledby="lookup-title">
+        <div class="split">
+          <div class="split-main"><div class="column">
+            <h1 id="lookup-title" class="sr-only">查词</h1>
+            <form id="search-form" class="search" autocomplete="off" role="search">
           <div class="search-row">
             <span class="search-icon" data-icon="search"></span>
             <label class="sr-only" for="query">英文单词或短语</label>
@@ -52,7 +95,7 @@
           <ul id="suggestions" class="suggestions" role="listbox" aria-label="建议" hidden></ul>
           <div class="context-row">
             <button type="button" id="context-toggle" class="chip-button" aria-expanded="false" aria-controls="context-panel"><span data-icon="quote"></span>阅读原句<span id="context-state" class="muted"></span></button>
-            <span class="muted small hint-text">点「加入生词本」收录</span>
+
           </div>
           <div id="context-panel" class="context-panel" hidden>
             <label for="context" class="field-label">原句 <span class="muted">粘贴后点句中的词即可查</span></label>
@@ -62,59 +105,61 @@
             <input id="source" class="field" placeholder="书名、文章或章节" maxlength="200">
           </div>
         </form>
-        <div id="search-result" aria-live="polite"></div>
-        <div id="home">
-          <div class="home-grid">
-            <article class="glass today-card">
-              <div class="card-top"><div class="eyebrow">今日目标</div><span class="pill" id="goal-state" hidden></span></div>
-              <div class="today-big"><span id="goal-done">0</span><span class="goal-of">/ <span id="goal-target">30</span> 个已学</span></div>
-              <div class="goal-bar" id="home-goal-bar" role="progressbar" aria-label="今天练过的词" aria-valuemin="0"><span class="goal-fill"></span><span class="goal-min" title="最低目标"></span></div>
-              <p class="goal-mix" id="goal-mix"></p>
-              <p class="goal-text" id="goal-text"></p>
-              <div class="today-actions"><button class="button primary" data-view="review">开始复习 <kbd>R</kbd></button><span class="muted small" id="home-breakdown"></span></div>
-            </article>
-            <article class="glass stat-card">
-              <div class="eyebrow">近 7 天</div>
-              <div id="week-chart" class="week-chart" role="group" aria-label="近 7 天每天学过的不同单词数"></div>
-              <p class="muted small" id="week-note">每天学过的不同单词 · 虚线是每日目标</p>
-            </article>
-          </div>
-          <div class="section-head"><h2>最近收录</h2><button class="link-button" data-view="library">全部生词 →</button></div>
-          <div id="recent-list" class="recent-list"></div>
+            <div id="search-result" aria-live="polite"></div>
+          </div></div>
+          <aside class="split-side" id="home" aria-label="最近收录">
+            <div class="side-head"><h2>最近收录</h2><button class="link-button" data-view="library">全部生词</button></div>
+            <div id="recent-list" class="recent-list"></div>
+          </aside>
         </div>
       </section>
 
       <!-- Review -->
       <section id="view-review" class="view" hidden aria-labelledby="review-title">
-        <header class="view-head">
-          <div><h1 id="review-title">复习</h1><p class="muted" id="review-sub">先回忆，再看答案</p></div>
-          <div class="review-tools"><div class="queue-pills" id="queue-pills"></div></div>
-        </header>
-        <div class="goal-strip task-strip"><div class="goal-bar" id="task-bar" role="progressbar" aria-label="今日任务进度" aria-valuemin="0"><span class="goal-fill" id="task-fill"></span></div><span class="goal-label" id="task-label"></span></div>
-        <button class="button secondary undo-last" id="undo-review" title="撤销上一个（Ctrl+Z）" hidden></button>
-        <div id="review-content" aria-live="polite"></div>
-        <details class="review-overview glass" id="review-overview" hidden>
-          <summary>学习记录与安排 <span class="muted small" id="overview-summary"></span></summary>
-          <div class="overview-body">
-            <div class="practice-stats" id="review-today-stats"></div>
-            <p class="muted small" id="review-count-note"></p>
-            <div class="section-head"><h3>未来 7 天</h3><span class="muted small">按当前计划到期的词</span></div>
-            <div class="review-forecast" id="review-forecast" role="group" aria-label="未来七天到期的单词数"></div>
-            <p class="muted small">只统计学过的词，会随评分、加学和暂停变化。</p>
-            <p class="muted small" id="recall-note"></p>
-          </div>
-        </details>
+        <div class="split">
+          <div class="split-main"><div class="column">
+            <header class="view-head">
+              <div><h1 id="review-title">复习</h1><p class="muted" id="review-sub">先回忆，再看答案</p></div>
+              <div class="queue-pills" id="queue-pills"></div>
+            </header>
+            <div class="goal-strip task-strip"><div class="goal-bar" id="task-bar" role="progressbar" aria-label="今日任务进度" aria-valuemin="0"><span class="goal-fill" id="task-fill"></span></div><span class="goal-label" id="task-label"></span><button class="link-button undo-last" id="undo-review" title="撤销上一个（Ctrl+Z）" hidden></button></div>
+            <div id="review-content" aria-live="polite"></div>
+          </div></div>
+          <aside class="split-side review-side" aria-label="今日目标和安排">
+            <section class="today-card">
+              <div class="card-top"><h2>今日目标</h2><span class="pill" id="goal-state" hidden></span></div>
+              <div class="today-big"><span id="goal-done">0</span><span class="goal-of">/ <span id="goal-target">30</span> 个已学</span></div>
+              <div class="goal-bar" id="home-goal-bar" role="progressbar" aria-label="今天练过的词" aria-valuemin="0"><span class="goal-fill"></span><span class="goal-min" title="最低目标"></span></div>
+              <p class="goal-mix" id="goal-mix"></p>
+              <p class="goal-text" id="goal-text"></p>
+              <div id="week-chart" class="week-chart" role="group" aria-label="近 7 天每天学过的不同单词数"></div>
+              <p class="muted small" id="week-note">每天学过的不同单词，虚线是每日目标</p>
+            </section>
+            <details class="review-overview" id="review-overview" hidden>
+              <summary>学习记录与安排 <span class="muted small" id="overview-summary"></span></summary>
+              <div class="overview-body">
+                <div class="practice-stats" id="review-today-stats"></div>
+                <p class="muted small" id="review-count-note"></p>
+                <h3>未来 7 天到期的词</h3>
+                <div class="review-forecast" id="review-forecast" role="group" aria-label="未来七天到期的单词数"></div>
+                <p class="muted small">只统计学过的词，会随评分、加学和暂停变化。</p>
+                <p class="muted small" id="recall-note"></p>
+              </div>
+            </details>
+          </aside>
+        </div>
       </section>
 
       <!-- Library -->
       <section id="view-library" class="view" hidden aria-labelledby="library-title">
         <header class="view-head">
           <div><h1 id="library-title">生词本</h1><p class="muted" id="library-summary" role="status"></p></div>
-          <select id="library-sort" class="select" aria-label="排序"><option value="recent">最近收录</option><option value="due">下次复习</option><option value="alpha">按字母</option></select>
+          <div class="head-actions">
+            <label class="mini-search"><span data-icon="search"></span><input id="library-search" placeholder="搜索单词、释义或出处" aria-label="搜索生词"></label>
+            <select id="library-sort" class="select" aria-label="排序"><option value="recent">最近收录</option><option value="due">下次复习</option><option value="alpha">按字母</option></select>
+          </div>
         </header>
-        <div class="library-tools">
-          <label class="mini-search glass"><span data-icon="search"></span><input id="library-search" placeholder="搜索单词、释义或出处" aria-label="搜索生词"></label>
-          <div class="segmented" id="library-filter" role="tablist" aria-label="筛选">
+        <div class="library-tools"><div class="tabs" id="library-filter" role="tablist" aria-label="筛选">
             <button role="tab" data-filter="all" aria-selected="true">全部</button>
             <button role="tab" data-filter="due">待复习</button>
             <button role="tab" data-filter="new">新词</button>
@@ -123,18 +168,31 @@
             <button role="tab" data-filter="struggling">常忘</button>
             <button role="tab" data-filter="paused">已暂停</button>
             <button role="tab" data-filter="trash">回收站</button>
-          </div>
-        </div>
-        <div id="library-list" class="library-list glass"></div>
+          </div></div>
+        <div id="library-list" class="library-list"></div>
         <button class="button secondary wide" id="library-more" hidden>再显示 40 个</button>
       </section>
 
       <!-- Settings -->
       <section id="view-settings" class="view" hidden aria-labelledby="settings-title">
-        <header class="view-head"><div><h1 id="settings-title">设置</h1><p class="muted">所有数据只保存在这台电脑上</p></div></header>
-        <div class="settings-grid">
-          <article id="study-settings" class="glass panel" inert>
-            <h2>复习</h2>
+        <header class="view-head"><h1 id="settings-title">设置</h1></header>
+        <div class="settings">
+          <nav class="settings-nav" id="settings-nav" role="tablist" aria-label="设置分类">
+            <button role="tab" data-panel="connect">网页与收词</button>
+            <button role="tab" data-panel="study">复习计划</button>
+            <button role="tab" data-panel="look">外观与读音</button>
+            <button role="tab" data-panel="data">数据与备份</button>
+            <button role="tab" data-panel="keys">操作和快捷键</button>
+            <button role="tab" data-panel="how">复习怎样安排</button>
+          </nav>
+          <div class="settings-body">
+            <article class="panel" id="panel-connect">
+              <h2>在别处读到的词，也用 Leaf 查</h2>
+              <div id="connections"></div>
+            </article>
+            <article id="panel-study" class="panel" hidden>
+              <h2>复习计划</h2>
+              <div id="study-settings" inert>
             <div class="setting">
               <div><strong>每日目标</strong><p class="muted small">每天想学多少个不同的词。答过就计入，重复练不累加；达成后可以继续学。</p></div>
               <div class="stepper"><button class="icon-button" data-adjust="daily_goal" data-by="-5" aria-label="减少每日目标">−</button><input id="setting-goal" data-setting="daily_goal" type="number" min="1" max="500" step="1" aria-label="每日目标"><button class="icon-button" data-adjust="daily_goal" data-by="5" aria-label="增加每日目标">＋</button></div>
@@ -161,29 +219,66 @@
               <div><strong>拼写练习</strong><p class="muted small">独立检查能否写出单词，会增加练习时间。拼写结果用于安排下一次拼写。</p></div>
               <label class="switch"><input type="checkbox" id="setting-typing"><span></span><span class="sr-only">拼写练习</span></label>
             </div>
-          </article>
-          <article class="glass panel">
-            <h2>外观与读音</h2>
-            <div class="setting">
-              <div><strong>外观</strong></div>
-              <div class="segmented compact" id="setting-theme" role="radiogroup" aria-label="外观">
-                <button role="radio" data-theme-choice="auto">自动</button><button role="radio" data-theme-choice="light">浅色</button><button role="radio" data-theme-choice="dark">深色</button>
+          </div>
+            </article>
+            <article class="panel" id="panel-look" hidden>
+              <h2>外观与读音</h2>
+              <div class="setting">
+                <div><strong>外观</strong><p class="muted small">阅读时的纸张颜色在阅读页右上角的“Aa”里单独设置。</p></div>
+                <div class="segmented compact" id="setting-theme" role="radiogroup" aria-label="外观">
+                  <button role="radio" data-theme-choice="auto">自动</button><button role="radio" data-theme-choice="light">浅色</button><button role="radio" data-theme-choice="dark">深色</button>
+                </div>
               </div>
-            </div>
-            <div class="setting">
-              <div><strong>英语口音</strong><p class="muted small" id="speech-status">正在检查本机英语声音…</p></div>
-              <select id="speech-accent" class="select" aria-label="英语口音"><option value="en-US">美式英语</option></select>
-            </div>
-          </article>
-          <article class="glass panel">
-            <h2>复习是怎样安排的</h2>
-            <ul class="science">
+              <div class="setting">
+                <div><strong>英语口音</strong><p class="muted small" id="speech-status">正在检查本机英语声音…</p></div>
+                <select id="speech-accent" class="select" aria-label="英语口音"><option value="en-US">美式英语</option></select>
+              </div>
+            </article>
+            <article class="panel" id="panel-data" hidden>
+              <h2>数据与备份</h2>
+              <p class="muted">所有内容只保存在这台电脑上。备份包含生词、复习记录、阅读位置和划线，不包含书的文件；在新电脑上重新添加同一个文件，位置和划线会自己回来。</p>
+              <div class="button-row">
+                <a class="button secondary" href="/api/export?format=leafbackup" download>导出备份</a>
+                <button class="button secondary" id="import-button">合并备份</button>
+                <button class="button secondary" id="restore-button">完整恢复</button>
+                <input type="file" id="import-file" accept=".json,.leafbackup,application/json,application/gzip" hidden>
+              </div>
+              <div id="app-info" class="info-list"></div>
+              <div class="setting"><div><strong>退出 Leaf</strong><p class="muted small">关闭窗口就会退出。开着全局快捷键时，关掉窗口后 Leaf 会留在后台。</p></div><button class="button ghost danger" id="quit-button">退出</button></div>
+            </article>
+            <article class="panel" id="panel-keys" hidden>
+              <h2>怎么操作</h2>
+              <div class="key-groups">
+                <section class="key-wide"><h3>读书：鼠标三下，键盘三个键</h3><dl class="keys">
+                  <dt>左键点</dt><dd>查这个词。按住拖过几个词，查短语；拖过一句话，划线、翻译</dd>
+                  <dt>右键点</dt><dd>收起：释义、菜单、目录，谁在最上面就收谁</dd>
+                  <dt>右键拖</dt><dd>翻页：往左是下一页，往右是上一页。滚动模式和 PDF 里，也能抓着纸上下移动</dd>
+                  <dt><kbd>A</kbd> <kbd>S</kbd> <kbd>D</kbd></dt><dd>上一页 · 加入生词本 · 下一页</dd>
+                </dl><p class="muted small">滚轮、空格、方向键照样翻页，<kbd>Esc</kbd> 等于点右键，<kbd>Ctrl</kbd>+滚轮改字号，<kbd>Ctrl</kbd>+<kbd>F</kbd> 在书里搜索，<kbd>P</kbd> 朗读。</p></section>
+                <section><h3>复习</h3><dl class="keys">
+                  <dt><kbd>空格</kbd></dt><dd>翻开答案</dd>
+                  <dt><kbd>1</kbd>–<kbd>3</kbd></dt><dd>不记得 / 费力想起 / 记得</dd>
+                  <dt><kbd>↵</kbd></dt><dd>拼写时检查，看完反馈后进入下一词</dd>
+                  <dt><kbd>Alt</kbd>+<kbd>P</kbd></dt><dd>拼写时听读音</dd>
+                  <dt><kbd>Ctrl</kbd>+<kbd>Z</kbd></dt><dd>撤销刚才的评分</dd>
+                </dl></section>
+                <section><h3>其他页面</h3><dl class="keys">
+                  <dt><kbd>/</kbd></dt><dd>查词</dd>
+                  <dt><kbd>S</kbd></dt><dd>加入生词本（有原形时收录原形）</dd>
+                  <dt><kbd>R</kbd></dt><dd>开始复习</dd>
+                  <dt><kbd>P</kbd></dt><dd>朗读当前词</dd>
+                </dl></section>
+              </div>
+            </article>
+            <article class="panel" id="panel-how" hidden>
+              <h2>复习怎样安排</h2>
+              <ul class="science">
               <li><strong>先想再看。</strong>主动回忆比反复阅读记得牢得多（检索练习效应，Roediger &amp; Karpicke 2006）。</li>
               <li><strong>间隔重复。</strong>FSRS-6 按每天第一次的回答，把下次复习安排到合适的那一天。间隔按学习日计算，昨晚学、今天下午复习也算隔了一天。今天到期的词和新词组成今日任务，打开就能学完，不用等时间。</li>
               <li><strong>按时间安排新词。</strong>先排复习，再按你近两周的速度用新词补满每天的学习时间。最近 7 天收录的词优先，每四个留一个位置给更早收录的，都从常用到生僻。</li>
               <li><strong>积压慢慢清。</strong>停几天再回来，到期的词可能很多。每天最多排到设定时间的 1.25 倍，等得最久的先来，其余分到后面几天，清完再加新词。</li>
               <li><strong>按你的记忆校准。</strong>算法先用通用参数。隔日复习满 400 次后，每 30 天用你自己的记录重新计算一次，只有检验下来预测更准才换上。</li>
-              <li><strong>查过的词明天再考。</strong>到期的词当天在 Leaf 里查过，就不算正式复习，改到明天；间隔也从查词那天算起，免得高估记忆。</li>
+              <li><strong>查过的词明天再考。</strong>到期的词当天在 Leaf 或阅读小卡片里查过，就不算正式复习，改到明天；间隔也从查词那天算起，免得高估记忆。</li>
               <li><strong>当场再练。</strong>答“不记得”或“费力想起”的词，本轮隔几个词后再出现，同词当天最多提交三次。间隔不够或今天没练完，可以留待下一学习日。当天补练不改变 FSRS 到期日。</li>
               <li><strong>从认得到会用。</strong>词义和拼写分别练习。绑定了目标义项和例句时可以填空，否则按释义和首字母写。产出练习对产出测试有帮助，收益与任务和时间投入有关（Webb 2005；Yanagisawa 2016）。</li>
               <li><strong>拼错不算忘。</strong>查看正确形式，可以选抄写。拼写未通过时，下一学习日再检查。同一天看到答案后的练习单独记录。</li>
@@ -192,53 +287,90 @@
               <li><strong>自己造句。</strong>写出自己的句子是生成式学习，造的句子可以在生词本选作填空例句。</li>
               <li><strong>三档诚实评分。</strong>不记得 / 费力想起 / 记得。看了答案才想起来，请选“不记得”，否则会高估记忆，间隔会拉得太长。评分只影响复习安排；每日进度按学过的不同词数计算。</li>
             </ul>
-          </article>
-          <article class="glass panel">
-            <h2>数据</h2>
-            <div id="app-info" class="info-list"></div>
-            <div class="button-row">
-              <a class="button secondary" href="/api/export?format=leafbackup" download>导出备份</a>
-              <button class="button secondary" id="import-button">合并备份</button>
-              <button class="button secondary" id="restore-button">完整恢复</button>
-              <input type="file" id="import-file" accept=".json,.leafbackup,application/json,application/gzip" hidden>
-            </div>
-            <div class="button-row"><button class="button ghost danger" id="quit-button">退出 Leaf</button></div>
-            <p class="muted small">关闭 Leaf 窗口就会退出，下次双击打开的总是最新版本。“退出 Leaf”的作用相同。</p>
-          </article>
-          <article class="glass panel">
-            <h2>快捷键</h2>
-            <dl class="keys">
-              <dt><kbd>/</kbd></dt><dd>查词</dd>
-              <dt><kbd>S</kbd></dt><dd>加入生词本（有原形时收录原形）</dd>
-              <dt><kbd>R</kbd></dt><dd>开始复习</dd>
-              <dt><kbd>空格</kbd></dt><dd>复习时翻开答案</dd>
-              <dt><kbd>1</kbd>–<kbd>3</kbd></dt><dd>评分：不记得 / 费力想起 / 记得</dd>
-              <dt><kbd>↵</kbd></dt><dd>拼写时检查、看完反馈后进入下一词</dd>
-              <dt><kbd>P</kbd></dt><dd>朗读当前词</dd>
-              <dt><kbd>Ctrl</kbd>+<kbd>Z</kbd></dt><dd>撤销刚才的评分</dd>
-              <dt><kbd>Esc</kbd></dt><dd>关闭弹窗、停止读音</dd>
-            </dl>
-          </article>
+
+            </article>
+          </div>
         </div>
       </section>
     </main>
   </div>
 
-  <nav class="tabbar glass strong" aria-label="底部导航">
+  <nav class="tabbar" aria-label="底部导航">
+    <button data-view="read"><span data-icon="reader"></span>阅读</button>
     <button data-view="lookup"><span data-icon="search"></span>查词</button>
     <button data-view="review"><span data-icon="cards"></span>复习<span class="badge" id="tab-due" hidden></span></button>
     <button data-view="library"><span data-icon="book"></span>生词本</button>
     <button data-view="settings"><span data-icon="settings"></span>设置</button>
   </nav>
 
-  <div id="toast" class="toast glass strong" role="status" hidden><span id="toast-text"></span><button id="toast-action" class="link-button" hidden></button></div>
+  <!-- The reader covers the whole window -->
+  <div id="reader" class="reader" hidden>
+    <header class="reader-bar">
+      <button class="bar-button" id="reader-back" title="回到书架"><span data-icon="back"></span><span class="bar-label">书架</span></button>
+      <button class="bar-button" id="reader-contents" title="目录" aria-expanded="false" aria-controls="reader-drawer"><span data-icon="list"></span><span class="bar-label">目录</span></button>
+      <div class="reader-name"><strong id="reader-title" lang="en"></strong><span id="reader-chapter" class="muted" lang="en"></span></div>
+      <button class="bar-button" id="reader-find" title="在书里搜索（Ctrl+F）" aria-label="在书里搜索"><span data-icon="search"></span></button>
+      <button class="bar-button" id="reader-look" title="字体和版式" aria-label="字体和版式" aria-expanded="false" aria-controls="reader-options"><span class="aa" aria-hidden="true">Aa</span></button>
+      <button class="bar-button" id="reader-side" title="打开或收起右栏" aria-label="右栏" aria-expanded="true" aria-controls="reader-panel"><span data-icon="panel"></span></button>
+    </header>
+    <div class="reader-body">
+      <aside class="reader-drawer" id="reader-drawer" aria-label="目录和搜索" hidden>
+        <div class="tabs" role="tablist"><button role="tab" data-drawer="contents">目录</button><button role="tab" data-drawer="find">搜索</button><button class="icon-button" id="drawer-close" aria-label="收起" data-icon="close"></button></div>
+        <ol id="reader-toc" class="toc"></ol>
+        <div id="reader-search" hidden>
+          <form id="find-form" class="mini-search"><span data-icon="search"></span><input id="find-text" lang="en" placeholder="搜索这本书" aria-label="搜索这本书" maxlength="100" autocomplete="off" spellcheck="false"></form>
+          <p class="muted small" id="find-note"></p>
+          <ol id="find-hits" class="hits"></ol>
+        </div>
+      </aside>
+      <div class="reader-stage" id="reader-stage">
+        <button class="page-turn before" id="page-before" aria-label="上一页" tabindex="-1"><span data-icon="left"></span></button>
+        <div class="paper" id="paper"><article id="book-page" class="book-page" lang="en"></article></div>
+        <button class="page-turn after" id="page-after" aria-label="下一页" tabindex="-1"><span data-icon="right"></span></button>
+        <div class="bubble" id="bubble" role="dialog" aria-label="释义" hidden></div>
+        <div class="bubble toolbar" id="selection-bar" role="toolbar" aria-label="选中的文字" hidden></div>
+      </div>
+      <div class="reader-divider" id="reader-divider" role="separator" aria-orientation="vertical" aria-label="拖动调整右栏宽度" tabindex="0"></div>
+      <aside class="reader-panel" id="reader-panel" aria-label="查词和笔记">
+        <div class="tabs" role="tablist"><button role="tab" data-side="word">查词</button><button role="tab" data-side="words">生词<span class="count" id="side-words"></span></button><button role="tab" data-side="marks">划线<span class="count" id="side-marks"></span></button></div>
+        <div class="side-body" id="side-word">
+          <form id="side-search" class="mini-search" autocomplete="off"><span data-icon="search"></span><input id="side-query" lang="en" placeholder="查别的词" aria-label="查别的词" maxlength="120" spellcheck="false"></form>
+          <div id="side-card"></div>
+          <div id="side-zh"></div>
+          <div id="side-more"></div>
+          <div id="side-idle" class="side-idle"></div>
+        </div>
+        <div class="side-body" id="side-words-list" hidden></div>
+        <div class="side-body" id="side-marks-list" hidden></div>
+      </aside>
+    </div>
+    <footer class="reader-foot">
+      <span class="foot-start"><button class="link-button" id="reader-return" hidden>回到刚才的位置</button><span id="foot-left" class="muted"></span></span>
+      <input type="range" id="reader-slider" min="0" max="1000" value="0" aria-label="在书里的位置">
+      <span id="foot-right" class="muted"></span>
+    </footer>
+    <div class="reader-options popover" id="reader-options" hidden></div>
+  </div>
 
-  <dialog id="card-sheet" class="sheet glass strong" aria-labelledby="sheet-title">
+  <div id="drop-hint" class="drop-hint" hidden><strong>松开就添加到书架</strong></div>
+  <div id="toast" class="toast" role="status" hidden><span id="toast-text"></span><button id="toast-action" class="link-button" hidden></button></div>
+
+  <dialog id="card-sheet" class="sheet" aria-labelledby="sheet-title">
     <div class="sheet-head"><div id="sheet-title"></div><button class="icon-button" data-close="card-sheet" aria-label="关闭" data-icon="close"></button></div>
     <div id="sheet-body" class="sheet-body"></div>
   </dialog>
 
-  <dialog id="definition-dialog" class="dialog glass strong" aria-labelledby="definition-title">
+  <dialog id="add-dialog" class="dialog" aria-labelledby="add-title">
+    <form id="add-form">
+      <h2 id="add-title">读一篇网上的文章</h2>
+      <p class="muted small">粘贴网址，Leaf 会联网取一次正文；或者直接粘贴英文全文。</p>
+      <textarea id="add-source" rows="6" maxlength="4000000" lang="en" spellcheck="false" aria-label="网址或英文全文" placeholder="https://…"></textarea>
+      <p id="add-error" class="error-text" role="alert" hidden></p>
+      <div class="dialog-foot"><span class="spacer"></span><button type="button" class="button secondary" data-close="add-dialog">取消</button><button type="submit" class="button primary" id="add-go">开始读</button></div>
+    </form>
+  </dialog>
+
+  <dialog id="definition-dialog" class="dialog" aria-labelledby="definition-title">
     <form id="definition-form">
       <h2 id="definition-title">用自己的话写释义</h2>
       <div id="definition-word" class="definition-word"></div>
@@ -252,6 +384,6 @@
     </form>
   </dialog>
 
-  <dialog id="confirm-dialog" class="dialog glass strong small-dialog" aria-labelledby="confirm-title"><form method="dialog"><h2 id="confirm-title"></h2><p id="confirm-message" class="muted"></p><div class="dialog-foot"><span class="spacer"></span><button value="cancel" class="button secondary">取消</button><button value="ok" class="button primary" id="confirm-ok">确认</button></div></form></dialog>
+  <dialog id="confirm-dialog" class="dialog small-dialog" aria-labelledby="confirm-title"><form method="dialog"><h2 id="confirm-title"></h2><p id="confirm-message" class="muted"></p><div class="dialog-foot"><span class="spacer"></span><button value="cancel" class="button secondary">取消</button><button value="ok" class="button primary" id="confirm-ok">确认</button></div></form></dialog>
 </body>
 </html>

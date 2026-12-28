@@ -1,6 +1,6 @@
 # Leaf — notes for AI agents
 
-Leaf is an offline English → Chinese reading dictionary with FSRS vocabulary review, used by one person on Windows and macOS. Python standard-library HTTP server (`app.py`) + vanilla JS front end (`web/`), packaged into `Leaf.exe` (Windows) or `Leaf.app` (macOS) with PyInstaller. Replies and UI text are in Chinese.
+Leaf is an English reader (books, PDFs, web articles) with an offline English → Chinese dictionary and FSRS vocabulary review, used by one person on Windows and macOS. Python standard-library HTTP server (`app.py`) + vanilla JS front end (`web/`), packaged into `Leaf.exe` (Windows) or `Leaf.app` (macOS) with PyInstaller. Replies and UI text are in Chinese.
 
 ## Ground rules
 
@@ -32,13 +32,22 @@ The ledger is bundled into the exe and shown for every word it covers, collected
 | `dictionary_engine.py`, `learner_dictionary.py`, `learner_corrections.py` | Dictionary presentation from Open Dictionary (learner) + ECDICT |
 | `learning.py`, `study_backup.py` | Review protocol, queues, history, new-word plans, and portable review state |
 | `memory_model.py` | Personal FSRS-6 parameters in pure Python: replay, fit, and the held-out check that decides whether they are used |
-| `web/` | `index.html`, `app.js` (UI), `review.js` (study session), `study.js`, `requests.js`, `speech.js`, `style.css` |
+| `web/` | `index.html`, `app.js` (UI), `review.js` (study session), `study.js`, `requests.js`, `speech.js`, `style.css` (tokens, layout); `card.js` + `passage.js` (word card, sentence finding), `shelf.js` (first screen, WeRead highlights), `reader.js` + `reader.css`, `pages.js` (PDF pages), `translate.js` (the browser's own translator), `connect.js`, `capture.*` (the hotkey's window), `install.*` (the extension guide), `pdf/` (PDF.js, unmodified) |
+| `capture.py` | The word card for reading (`lookup`, `save`), cleaning of passages and links, table `source_links` |
+| `books.py`, `book_formats.py`, `kindle.py` | Shelf, reading place and time, highlights, search, looked-up words (tables `books`, `book_days`, `book_marks`, `book_lookups`; files in `books/` of the data folder); every format becomes the same plain blocks; MOBI/AZW3 |
+| `weread.py` | WeRead highlights through the official gateway (table `weread_done`) |
+| `browser_link.py`, `extension/` | Native-messaging host that starts Leaf for the browser; the unpacked Edge/Chrome extension |
+| `hotkey.py`, `connections.py` | Windows global hotkey, tray icon and small window; per-computer settings in `connections.json` |
+| `launch.py` | First moments of an ordinary start: takes the port and opens the window before the slow imports; `QUEUE`: how many requests may wait (the default 5 made pages stall for half a second or fail) |
 | `offline_speech.py`, `paths.py` | Offline speech (Windows System.Speech, macOS `say`); program / dictionary / personal-data locations (source and frozen) |
 | `definitions/` | Curated definitions: ledger `core.json`, `batches/`, `base-forms.json`, `LOG.md`, `history/` (text before the first rewrite) |
 | `scripts/definitions.py` | status / pending / check / apply / forms / convert |
+| `scripts/pack_web.py` | `build/web` for packaging: `pdf/cmaps` and `pdf/standard_fonts` become `pdf/parts.zip`, so the exe unpacks 180 files fewer (`pdf_part` reads either) |
+| `scripts/build_extension.py`, `docs/extension-store.md` | Zip and texts for the browsers' extension stores |
+| `docs/reading-experience.md` | How the reader's interactions were compared and chosen |
 | `scripts/build_learner.py`, `build_dictionary.py` | Rebuild `data/learner.sqlite3` / `data/dictionary.sqlite3` (not needed to run) |
 | `reviews/` | Audit records of the learner dictionary and the one-off word import |
-| `tests/` | `python -m unittest discover -s tests` and `node --test tests/test_requests.cjs tests/test_study.cjs`; `python tests/packaged_smoke.py` runs the built exe |
+| `tests/` | `python -m unittest discover -s tests` and `node --test tests/test_requests.cjs tests/test_study.cjs tests/test_reading.cjs`; `python tests/packaged_smoke.py` runs the built exe |
 
 ## Review model (keep consistent)
 
@@ -56,6 +65,30 @@ The ledger is bundled into the exe and shown for every word it covers, collected
 - Migrations, backups and imports preserve the older rows and current scheduler state. Additional tables are described in `study_backup.py`. Exercise data changes only on disposable copies.
 - Versioned assets (/app.js?v=<build>) are cached as immutable. Restart app.py after edits.
 
+## Collecting while reading (keep consistent)
+
+- One card for every place: `web/card.js` and `web/passage.js` are **copied** into `extension/` (a test compares them). Edit the `web/` files, then copy. Raise `version` in `extension/manifest.json` with every change to the extension: a loaded copy reloads itself once when the folder holds a newer version.
+- A card is a lookup (`study_lookups`). Looking up is only looking: the meanings are plain text, never buttons, and nothing asks the reader to choose one. One button 「加入生词本」 (key `S`) right under the word, and in the bubble, saves the word with its sentence; the reviews then go by the core meaning, and the word's sheet (`studyTargetHTML`) is the only place to pick one sense or bind its sentence. A word already collected keeps its schedule, and the card offers 「把这句话也存进去」.
+- `extension/` is bundled into the program; `browser_link.install` copies it to `extension/` in the data folder (on connect, and at launch while connected), and the browser loads it from there. Its ID is fixed by `key` in the manifest; Leaf accepts that origin and the store IDs in `browser_link.STORE` only. The extension gets `CAPTURE_TOKEN`, which opens `CAPTURE_ROUTES`, `/api/capture-speech` and `/api/capture-file` only; never give it the page token.
+- Browsers refuse `edge://extensions` from outside and never install an unpacked extension silently, so 装到 Edge opens the guide `/install?in=edge` in that browser. With a store page in `STORE`, it opens that page instead.
+- `browser_link.serve_host` runs before the heavy imports in `app.py` and must write nothing but messages to stdout. Leaf writes the registry entries only when the owner presses 连接浏览器, and removes them on 断开.
+- `Presence`: card activity keeps the server for 20 minutes (`HOLD`), the hotkey keeps it until quit.
+- WeRead's web reader draws text on a canvas: `weread-page.js` records the letters in the page's own world and rebuilds lines, paragraphs and punctuation. A double click on an English word is kept from WeRead's own dictionary panel; everything else stays WeRead's.
+- Network, only on the owner's action: `weread.py` (only `i.weread.qq.com`) and `books.fetch_page` (the address the owner typed). `translate.js` uses the browser's on-device translator and asks before its one download. The WeRead key is the owner's: stored with DPAPI in `connections.json`, never logged, exported or shown.
+- The new tables are additive and `SCHEMA_VERSION` is unchanged, so 1.6 can open the same data.
+
+## The reader (keep consistent)
+
+- A book is a list of chapters of blocks (`{k, h, …}`); `h` is escaped text with a few inline tags written by `book_formats.py`, never the file's own markup. A place is chapter, block and character offset; `TextMap` in `reader.js` and `books.py` count the same way (a line break is one character, a picture none). Raise `PARSER` when blocks change.
+- Marks, saved words and search hits are drawn with the CSS Custom Highlight API; the text itself does not change (except for hints). No underlines: the word being looked up is dark letters on amber (`--spot`, `--ink`), collected words are green (`--known`), on every paper; the owner's own marks therefore no longer offer green.
+- One lookup, two places: the bubble beside the word (short, above the word, leaves by itself after saving) follows the card in the right panel, which holds everything. A single click looks up in books; web pages use a double click.
+- Controls, three and three: left click looks up (drag selects); right click is `putAway()`, one layer at a time, and never leaves the book; the right button held and drawn sideways turns the page, which follows the hand (`take` / `pull` / `letGo`). Keys `A` `S` `D`: previous page, save, next page. Wheel, Space, arrows, PageUp/Down, Home/End and `Esc` (= right click) stay as silent conventions. Do not add letter keys: everything else has a button. While something is open, a click on the margin only closes it. `heldBack()` keeps the book open when Edge's own mouse gesture (right-drag = Back) fires during a drag.
+- The panel stays beside the page at every width until the owner closes it; below 640 px it lies under the page.
+- The paper reaches past its text to the edge of the sheet (padding in `layout()`), so a page drawn aside slides out there; the column gap must stay at least that wide or the next page peeks in. `--end` keeps the last page reachable.
+- Look: opaque sheets on a darker desk (`--desk`, `--sheet`, `--edge`, `--shadow`, `--gloss`; corners `--radius-l` / 14 / 11 / 9), no blur. Three greens, so that nothing glows on a dark page: `--accent` for words and thin lines, `--bar` for charts and progress, `--solid` with `--on-solid` for whole faces such as buttons. The bubble's shadow (`--fall`) falls away from the word, or it would dull the amber.
+- Words only looked up go to `book_lookups`; the first screen offers today's to pick from. Reading never forces a decision.
+- The page has a strict CSP: no inline scripts or style attributes; sizes are set from `data-w` / `data-h` by `applySizes`.
+
 ## Build and release
 
 ```powershell
@@ -64,5 +97,7 @@ The ledger is bundled into the exe and shown for every word it covers, collected
 ```
 
 On macOS `./pack.sh` (`--test`, `--no-smoke`) does the same for `Leaf.app`, with PyInstaller in `build/mac-venv`; `Leaf.command` starts the source version. This Windows machine cannot run them: the `macos` job in `.github/workflows/leaf-checks.yml` (pull requests, or run it by hand with `gh workflow run leaf-checks.yml`) runs the tests and builds and smoke-tests `Leaf.app`.
+
+**Release** (when the owner asks): raise `VERSION`, write `docs/releases/v<version>.md`, push `main`, then push the tag `v<version>`. `.github/workflows/release.yml` builds both programs from the tag, unpacks each download in an empty folder and smoke-tests it there, and prepares a draft; look at it, then `gh release edit v<version> --draft=false --latest`. The Windows zip holds `Leaf.exe` and `data/`; the Mac app carries the dictionaries inside (`pack.sh --with-data`), because macOS starts a fresh download from another place.
 
 `Leaf.exe` stops when its last window closes, and a newer build replaces an older running one on launch, so the owner only needs to close and reopen the window after a rebuild. `build.ps1` renames a running `Leaf.exe` aside (`Leaf.old-*.exe`, deleted on a later build once unlocked) and restores it if packaging or the smoke test fails. The onefile exe spawns a child process: stop test instances with `taskkill /T`, not just the parent.

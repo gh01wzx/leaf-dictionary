@@ -4,22 +4,44 @@
 
 ## 中文
 
-Leaf 是一款离线英汉阅读词典（Windows 和 macOS），支持 FSRS-6 生词复习。无需账号或网络。
+Leaf 是一款英文阅读器（Windows 和 macOS）：左边读书，点一下不认识的词，旁边就是中文意思；想记住就点“加入生词本”，词和原句一起存下，按 FSRS-6 提醒复习。词典、书和生词都在本机，无需账号。只有三件事会联网，而且都要你先动手：粘贴一个网址来读、第一次用整句翻译（浏览器下载一次模型）、打开“微信读书划线”。
 
+- **下载**：[Releases](https://github.com/gh01wzx/leaf-dictionary/releases/latest) 里有 Windows 和 Mac（Apple 芯片）的打包版，词库已经在里面。
 - **启动**：Windows 双击 `Leaf.exe`（用 `.\pack` 生成），Mac 双击 `Leaf.app`（用 `./pack.sh` 生成）或 `Leaf.command`；也可以在仓库目录运行 `python app.py`。需要 Python 3.11+，`data/` 词库要和程序放在同一目录。
-- 输入单词或粘贴原文后点词**查询**。按 `S` 收录，可保存原句、编辑释义，也可以按建议收录原形。
-- 按 `R` 开始**复习**，空格翻看词义并自动朗读，按 `1`–`3` 评分；点错了按卡片上方的“撤销上一个”或 `Ctrl+Z`。词义和拼写分别排期，先复习到期词，再按每日预算安排新词。隔几天没学、到期的词太多时，会分到后面几天，清完再加新词。学完后可以自己选数量再加新词，从最常用的开始，页面会提示以后每天多花多少时间。到期的词当天在 Leaf 里查过，改到明天再考。隔日复习满 400 次后，每 30 天用你自己的记录校准一次算法参数，检验更准才换上。拼写题同时给出词义和一句话释义，可按 `Alt+P` 听读音；差一个字母时先让你再看一眼，拼错的词隔几个词后再拼一次。学习日从本机凌晨 4 点开始。
+- **查词**：输入单词查询，按 `S` 收录，可保存原句、编辑释义，也可以按建议收录原形。
+- **读书**：把文件拖进窗口就能读。支持 EPUB、PDF、MOBI、AZW3、FB2、DOCX、TXT、HTML、Markdown，也可以粘贴网址或文字。有 DRM 的书打不开，扫描版 PDF 没有文字，点不了词。
+  - 点一个词，词旁出现两三条短释义，右侧三分之一的栏里是完整释义、原句和例句。想记住就点“加入生词本”（或按 `S`），不用选意思。正在查的词是黄底，生词本里的词是绿底。拖着选中几个词就查短语，选中一段可以划线、写笔记、翻译。
+  - **三个动作**：左键点词，查；右键点一下，收起；右键按住左右拖，翻页。**三个键**：`A` 上一页，`S` 加入生词本，`D` 下一页。滚轮、空格、方向键和 `Esc` 照常能用。
+  - `Aa` 里可以改字号、字体、行距、栏宽、纸张颜色，在翻页和滚动之间切换，关掉词旁小卡，或在难词上方直接标中文。中间的分隔线可以拖。右栏在小窗口里也一直在，右上角的按钮把它收起；窗口很窄时它在正文下面。
+  - 只查没加入的词记在“生词”里，按查过的次数排；读完回到首页再挑。
+  - 交互为什么这样选：[读一晚上书](docs/reading-experience.md)。
+- **在别处收词**：在“设置 → 网页与收词”里打开。
+  - **网页和微信读书网页版**（Edge / Chrome 扩展）：点“装到 Edge”，浏览器里会打开三步说明，约一分钟，只装一次。之后双击单词就能查和收，链接和按钮上的词按住 `Alt` 点；点工具栏的 Leaf 图标（或 `Alt+Shift+L`）把整篇文章送进阅读器。不用先打开 Leaf。
+  - **其他软件**（Windows，比如 WPS 里的 PDF）：打开全局快捷键，选中一个词或一整句，按 `Alt+Q`。Leaf 会留在后台，从托盘图标退出。
+  - **微信读书划线**：填入自己的微信读书 Key，读取手机上划的线。Key 加密保存在本机，不进备份。
+- 在书外按 `R` 开始**复习**，空格翻看词义并自动朗读，按 `1`–`3` 评分；点错了按卡片上方的“撤销上一个”或 `Ctrl+Z`。词义和拼写分别排期，先复习到期词，再按每日预算安排新词。隔几天没学、到期的词太多时，会分到后面几天，清完再加新词。学完后可以自己选数量再加新词，从最常用的开始，页面会提示以后每天多花多少时间。到期的词当天在 Leaf 里查过，改到明天再考。隔日复习满 400 次后，每 30 天用你自己的记录校准一次算法参数，检验更准才换上。拼写题同时给出词义和一句话释义，可按 `Alt+P` 听读音；差一个字母时先让你再看一眼，拼错的词隔几个词后再拼一次。学习日从本机凌晨 4 点开始。
 - 生词本、复习记录、个人释义、设置和自动备份保存在 `文档/tools data/Leaf/`（Windows：`C:\Users\用户名\Documents\tools data\Leaf`，Mac：`~/Documents/tools data/Leaf`），第一次启动时自动创建，以后直接读取。1.6 之前保存在程序旁的 `user_data/`，新版第一次启动时会自动复制过去，旧文件夹原样保留作备份。设置支持导出 `.leafbackup` **备份**和导入旧 JSON。合并保留本机已有词的排期、个人释义和设置。完整恢复用备份替换这些学习数据。
 
 词库以 Open Dictionary 为主，由 ECDICT 补充。参见[数据许可](licenses/)、[词库审校](reviews/README.md)和[核心释义维护](definitions/README.md)。
 
 ## English
 
-Leaf is an offline English–Chinese reading dictionary for Windows and macOS with FSRS-6 vocabulary review. It works without an account or an internet connection.
+Leaf is an English reader for Chinese speakers, on Windows and macOS. Read on the left, click a word you do not know, and its Chinese meaning appears beside it; press 加入生词本 and the word is saved with its sentence and scheduled for review with FSRS-6. The dictionary, the books, and the vocabulary stay on your computer, without an account. Three things go online, each only when you ask: opening a web address, the first whole-sentence translation (the browser downloads its model once), and WeRead highlights.
 
+- **Download** the packaged version for Windows or macOS (Apple silicon) from [Releases](https://github.com/gh01wzx/leaf-dictionary/releases/latest); the dictionaries are included.
 - **Start Leaf** with `Leaf.exe` on Windows (built by `.\pack`) or `Leaf.app` on a Mac (built by `./pack.sh`, or double-click `Leaf.command`), or run `python app.py` from the repository. Python 3.11+ is required, and the `data/` dictionary folder stays next to the program.
-- **Look up a word** by typing it or clicking it in a pasted passage. Press `S` to save it. You can keep the source sentence, edit the definition, or save the suggested base form.
-- **Review** with `R`, reveal the meaning with Space, rate recall with `1`–`3`, and undo with `Ctrl+Z`. Meaning recall and spelling have separate schedules. In spelling, `Alt+P` plays the word; a near miss gets one more look, and a missed word comes back a few words later. Due reviews come first, then new words based on the daily time budget. After a break the backlog is spread over the next days before new words resume. A due word you looked up in Leaf today is checked tomorrow instead. Once there are 400 delayed reviews, Leaf fits the FSRS parameters to your own answers every 30 days and uses them only if they predict better. The study day starts at 4 a.m. local time.
+- **Look up a word** by typing it. Press `S` to save it. You can keep the source sentence, edit the definition, or save the suggested base form.
+- **Read**: drop a file into the window. Leaf opens EPUB, PDF, MOBI, AZW3, FB2, DOCX, TXT, HTML, and Markdown, and also a web address or pasted text. Books with DRM cannot be opened, and a scanned PDF has no text to click.
+  - Click a word: a few short meanings appear beside it, and the panel on the right third shows the full entry, the sentence, and examples. Press 加入生词本 (or `S`) to save the word. The word being looked up is amber; saved words are green. Drag over a few words to look up a phrase, or over a passage to highlight, annotate, or translate it.
+  - **Three mouse moves**: left click looks up, right click puts away what is open, and holding the right button while dragging sideways turns the page. **Three keys**: `A` previous page, `S` save the word, `D` next page. The wheel, Space, arrows, and `Esc` work as usual.
+  - `Aa` changes size, font, spacing, width, and paper, switches between pages and scrolling, hides the card beside the word, or prints meanings above hard words. The divider can be dragged.
+  - Words you only looked up are kept under 生词, most looked-up first, to pick from after reading.
+  - How these interactions were chosen: [an evening of reading](docs/reading-experience.md) (Chinese).
+- **Collect words elsewhere**: switch these on under 设置 → 网页与收词.
+  - **Web pages and WeRead's web reader** (extension for Edge / Chrome): press 装到 Edge and follow the three steps that open in the browser; it takes about a minute, once. Then double-click any word, or hold `Alt` and click a word on a link or button. The Leaf toolbar icon (or `Alt+Shift+L`) sends the whole article to the reader. Leaf starts by itself.
+  - **Other programs** (Windows, for example a PDF in WPS): turn on the global hotkey, select a word or a sentence, and press `Alt+Q`. Leaf then stays in the background; quit it from its tray icon.
+  - **WeRead highlights**: enter your own WeRead key to read what you highlighted on your phone. The key is stored encrypted on this computer and is never part of a backup.
+- **Review** with `R` (outside a book), reveal the meaning with Space, rate recall with `1`–`3`, and undo with `Ctrl+Z`. Meaning recall and spelling have separate schedules. In spelling, `Alt+P` plays the word; a near miss gets one more look, and a missed word comes back a few words later. Due reviews come first, then new words based on the daily time budget. After a break the backlog is spread over the next days before new words resume. A due word you looked up in Leaf today is checked tomorrow instead. Once there are 400 delayed reviews, Leaf fits the FSRS parameters to your own answers every 30 days and uses them only if they predict better. The study day starts at 4 a.m. local time.
 - Vocabulary, review history, custom definitions, settings, and automatic backups stay in `Documents/tools data/Leaf/` (Windows: `C:\Users\<you>\Documents\tools data\Leaf`, Mac: `~/Documents/tools data/Leaf`), created on first launch. Builds before 1.6 kept them in `user_data/` next to the program; the first launch of 1.6 copies that folder over and leaves the original untouched as a backup. Use Settings to export a `.leafbackup` **backup** or import legacy JSON. Merging preserves local schedules, custom definitions, and settings. A full restore replaces the local learning data with the backup.
 
 Leaf uses Open Dictionary, with ECDICT as a fallback. See the [data licenses](licenses/), [dictionary audits](reviews/README.md), and [definition maintenance guide](definitions/README.md).
@@ -56,7 +78,7 @@ Run the regression tests on their own.
 
 ```powershell
 python -m unittest discover -s tests
-node --test tests/test_requests.cjs tests/test_study.cjs
+node --test tests/test_requests.cjs tests/test_study.cjs tests/test_reading.cjs
 ```
 
 [代码结构与约定 · Project layout and conventions](AGENTS.md)

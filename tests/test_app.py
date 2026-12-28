@@ -1,9 +1,12 @@
 import json
 from pathlib import Path
+import socket
 import sys
 import tempfile
 import threading
 import unittest
+from unittest import mock
+import zipfile
 import urllib.error
 import urllib.request
 sys.path.insert(0, str(Path(__file__).resolve().parents[1]))
@@ -126,6 +129,60 @@ class LearningTests(unittest.TestCase):
                 app.Server(('127.0.0.1', first.server_port), app.Handler).server_close()
         finally:
             first.server_close()
+
+    def test_an_ordinary_launch_opens_its_window_before_the_dictionaries_load(self):
+        import launch
+        with socket.socket() as free:
+            free.bind(('127.0.0.1', 0))
+            port = free.getsockname()[1]
+        opened, there = [], threading.Event()
+        with mock.patch.object(launch, 'PORT', port), mock.patch.object(launch, 'open_app', lambda url: (opened.append(url), there.set())):
+            self.assertIsNone(launch.head_start(['--no-browser']))      # with options main() decides
+            sock = launch.head_start([])
+            self.assertTrue(there.wait(5))
+            self.assertIsNone(launch.head_start([]))                    # a second Leaf leaves the port to the first
+        self.assertEqual(opened, [f'http://127.0.0.1:{port}'])
+        # A page that asked before the service was ready gets its answer.
+        with socket.create_connection(('127.0.0.1', port), timeout=5) as early:
+            early.sendall(f'GET /api/health HTTP/1.0\r\nHost: 127.0.0.1:{port}\r\n\r\n'.encode())
+            server = app.Server.on(sock, app.Handler)
+            threading.Thread(target=server.serve_forever, daemon=True).start()
+            try:
+                self.assertIn(b' 200 ', early.recv(200))
+            finally:
+                server.shutdown(); server.server_close()
+
+    def test_a_crowd_of_requests_waits_its_turn_and_a_refused_one_is_answered(self):
+        server = app.Server(('127.0.0.1', 0), app.Handler)
+        # Nobody takes them yet: all of these must fit in the queue (it was 5, and a page asks for more).
+        waiting = [socket.create_connection(('127.0.0.1', server.server_port), timeout=.4) for _ in range(40)]
+        threading.Thread(target=server.serve_forever, daemon=True).start()
+        try:
+            waiting.pop().close()               # a page that leaves is no error
+            for line in waiting:
+                line.settimeout(10)
+                body = b'x' * 60000             # refused by its token, before the body is needed
+                line.sendall(f'POST /api/rate HTTP/1.0\r\nHost: 127.0.0.1:{server.server_port}\r\nContent-Length: {len(body)}\r\n\r\n'.encode() + body)
+            for line in waiting:
+                answer = b''
+                while part := line.recv(4096):
+                    answer += part
+                self.assertIn(b' 403 ', answer)
+                line.close()
+        finally:
+            server.shutdown(); server.server_close()
+
+    def test_small_pdf_files_come_from_the_folder_or_the_archive(self):
+        whole = app.pdf_part('cmaps', 'GBK-EUC-H.bcmap')
+        self.assertTrue(whole)
+        with tempfile.TemporaryDirectory() as folder:
+            (Path(folder) / 'web' / 'pdf').mkdir(parents=True)
+            with mock.patch.object(app, 'BUNDLE', Path(folder)):
+                self.assertIsNone(app.pdf_part('cmaps', 'GBK-EUC-H.bcmap'))
+                with zipfile.ZipFile(Path(folder) / 'web' / 'pdf' / 'parts.zip', 'w') as archive:
+                    archive.writestr('cmaps/GBK-EUC-H.bcmap', whole)
+                self.assertEqual(app.pdf_part('cmaps', 'GBK-EUC-H.bcmap'), whole)
+                self.assertIsNone(app.pdf_part('cmaps', 'missing.bcmap'))
 
     def test_http_limits_csrf_and_full_flow(self):
         server = app.Server(('127.0.0.1',0), app.Handler)

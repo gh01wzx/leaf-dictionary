@@ -14,10 +14,12 @@ function senseLinesHTML(value) {
     : `<span class="sense-line">${escapeHTML(line)}</span>`).join('');
 }
 const icons = {
+  translate:'<path d="M4 6h9M8.5 4v2c0 4-2 7-5 9"/><path d="M6 9c1 3 3 5 6 6"/><path d="m12 20 4.5-10L21 20m-7.4-3.4h5.8"/>',
   leaf:'<path d="M5 19c0-8 5-14 15-14 0 10-6 15-14 15"/><path d="M5 19c3-4 6-7 10-9"/>',
   search:'<circle cx="10.5" cy="10.5" r="6.5"/><path d="m16 16 4.5 4.5"/>',
   speaker:'<path d="m11 5-6 4H2v6h3l6 4V5Z"/><path d="M15 8.5a5 5 0 0 1 0 7m3-10a9 9 0 0 1 0 13"/>',
   book:'<path d="M4 5.5A2.5 2.5 0 0 1 6.5 3H20v15H6.5A2.5 2.5 0 0 0 4 20.5v-15Z"/><path d="M4 20.5A2.5 2.5 0 0 0 6.5 23H20v-5"/>',
+  reader:'<path d="M12 6.5C10 5 7 4.5 3.5 4.5v13.5c3.5 0 6.5.5 8.5 2 2-1.5 5-2 8.5-2V4.5C17 4.5 14 5 12 6.5Z"/><path d="M12 6.5V20"/>',
   cards:'<rect x="7" y="6" width="13" height="15" rx="2.5"/><path d="M4 17V5a2 2 0 0 1 2-2h10"/>',
   settings:'<circle cx="12" cy="12" r="3"/><path d="M19.4 15a1.7 1.7 0 0 0 .3 1.8l.1.1a2 2 0 1 1-2.8 2.8l-.1-.1a1.7 1.7 0 0 0-1.8-.3 1.7 1.7 0 0 0-1 1.5V21a2 2 0 1 1-4 0v-.1a1.7 1.7 0 0 0-1.1-1.5 1.7 1.7 0 0 0-1.8.3l-.1.1a2 2 0 1 1-2.8-2.8l.1-.1a1.7 1.7 0 0 0 .3-1.8 1.7 1.7 0 0 0-1.5-1H3a2 2 0 1 1 0-4h.1a1.7 1.7 0 0 0 1.5-1.1 1.7 1.7 0 0 0-.3-1.8l-.1-.1a2 2 0 1 1 2.8-2.8l.1.1a1.7 1.7 0 0 0 1.8.3H9a1.7 1.7 0 0 0 1-1.5V3a2 2 0 1 1 4 0v.1a1.7 1.7 0 0 0 1 1.5 1.7 1.7 0 0 0 1.8-.3l.1-.1a2 2 0 1 1 2.8 2.8l-.1.1a1.7 1.7 0 0 0-.3 1.8V9a1.7 1.7 0 0 0 1.5 1H21a2 2 0 1 1 0 4h-.1a1.7 1.7 0 0 0-1.5 1Z"/>',
   close:'<path d="M6 6l12 12M18 6 6 18"/>',
@@ -30,6 +32,16 @@ const icons = {
   trash:'<path d="M4 7h16M10 11v6m4-6v6M6 7l1 13h10l1-13M9 7V4h6v3"/>',
   clock:'<circle cx="12" cy="12" r="8.5"/><path d="M12 7.5V12l3 2"/>',
   spark:'<path d="M12 3v4m0 10v4M3 12h4m10 0h4M6 6l2.5 2.5m7 7L18 18M6 18l2.5-2.5m7-7L18 6"/>',
+  back:'<path d="M15 5l-7 7 7 7"/>',
+  left:'<path d="M15 5l-7 7 7 7"/>',
+  right:'<path d="m9 5 7 7-7 7"/>',
+  list:'<path d="M9 6h11M9 12h11M9 18h11"/><path d="M4.5 6h.01M4.5 12h.01M4.5 18h.01" stroke-width="2.4"/>',
+  'mouse-left':'<rect x="6" y="3" width="12" height="18" rx="6"/><path d="M12 3v7H6"/><path d="M12 3a6 6 0 0 0-6 6v1h6z" fill="currentColor"/>',
+  'mouse-right':'<rect x="6" y="3" width="12" height="18" rx="6"/><path d="M12 3v7h6"/><path d="M12 3a6 6 0 0 1 6 6v1h-6z" fill="currentColor"/>',
+  'mouse-drag':'<rect x="7.5" y="4" width="9" height="14" rx="4.5"/><path d="M12 4a4.5 4.5 0 0 1 4.5 4.5V10H12z" fill="currentColor"/><path d="M4 9.5 1.8 12 4 14.500M20 9.500l2.200 2.500L20 14.500"/>',
+  panel:'<rect x="3.5" y="4.5" width="17" height="15" rx="2.5"/><path d="M14.5 4.5v15"/>',
+  link:'<path d="M10 14a4 4 0 0 0 5.7 0l3-3a4 4 0 0 0-5.7-5.7l-1 1"/><path d="M14 10a4 4 0 0 0-5.7 0l-3 3a4 4 0 0 0 5.7 5.7l1-1"/>',
+  copy:'<rect x="8" y="8" width="12" height="12" rx="2.5"/><path d="M4 15V6a2 2 0 0 1 2-2h9"/>',
   pen:'<path d="M12 20h9"/><path d="M16.5 3.5a2.1 2.1 0 0 1 3 3L7 19l-4 1 1-4 12.5-12.5Z"/>',
 };
 function icon(name) { return `<svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">${icons[name] || ''}</svg>`; }
@@ -56,7 +68,7 @@ const RATING_NAMES = {1:'不记得', 2:'费力想起', 3:'记得', 4:'记得'}; 
 const stateLabel = progress => progress.learned ? '阶段达标' : STATE_LABEL[progress.state] || '';
 const STATE_LABEL = {new:'新词', learning:'学习中', relearning:'重新学习', review:'复习中'};
 
-let currentView = 'lookup', currentResult = null, statsData = null, settings = null;
+let currentView = 'read', currentResult = null, statsData = null, settings = null;
 let review = {card:null, shown:false, busy:false, loading:false, startedAt:0, check:null, hintLevel:0, hintBase:0, suggested:null};
 let lastRated = null, waitTimer = null, undoBusy = false, extraBusy = false, extraRequest = null;
 let libraryFilter = 'all', libraryCursor = null, libraryBusy = false;
@@ -98,8 +110,15 @@ function highlightWord(text, word) {
 function applyTheme(choice) {
   if (choice === 'light' || choice === 'dark') document.documentElement.dataset.theme = choice;
   else delete document.documentElement.dataset.theme;
+  paintTitleBar();
   $$('#setting-theme [data-theme-choice]').forEach(b => b.setAttribute('aria-checked', String(b.dataset.themeChoice === (choice || 'auto'))));
 }
+// The app window's title bar takes the colour of what is under it.
+function paintTitleBar() {
+  const reading = !$('#reader').hidden;
+  $('meta[name="theme-color"]').content = getComputedStyle(reading ? $('#reader') : document.documentElement).getPropertyValue('--desk').trim();
+}
+matchMedia('(prefers-color-scheme: dark)').addEventListener('change', paintTitleBar);
 let themeChoice = 'auto';
 try { themeChoice = localStorage.getItem('leaf-theme') || 'auto'; } catch {}
 applyTheme(themeChoice);
@@ -130,15 +149,12 @@ function renderStats(data) {
   const q = data.queue, g = data.goal, summary = goalSummary(data);
   const level = g.met_goal ? 'goal' : g.met_minimum ? 'min' : 'below';
   for (const id of ['#nav-due', '#tab-due']) { const el = $(id); el.textContent = data.due; el.hidden = !data.due; }
-  $('#nav-total').textContent = data.total;
-  // Sidebar: progress toward today's goal.
+  // Rail: progress toward today's goal.
   $('#ring-value').style.strokeDashoffset = String(97.4 * (1 - Math.min(1, g.done / g.target)));
   $('#today-ring').className = 'ring ' + level;
   $('#today-ring').setAttribute('aria-label', `今日已学 ${g.done} 个不同的词，目标 ${g.target} 个`);
   $('#ring-text').textContent = g.done;
-  $('#today-summary').textContent = `已学 ${g.done} / ${g.target}`;
-  $('#today-detail').textContent = g.met_goal ? (data.streak > 1 ? `连续 ${data.streak} 天达标` : '今日目标完成')
-    : g.met_minimum ? `已达最低 · 还差 ${g.remaining} 个` : `最低 ${g.minimum} 个 · 还差 ${g.to_minimum} 个`;
+  $('#sidebar-today').title = `今天已学 ${g.done} / ${g.target} 个词` + (data.streak > 1 ? `，连续 ${data.streak} 天达标` : '');
   // Home card.
   $('#goal-done').textContent = g.done;
   $('#goal-target').textContent = g.target;
@@ -146,7 +162,8 @@ function renderStats(data) {
   $('#goal-state').hidden = !summary.label;
   $('#goal-state').className = 'pill ' + (summary.state === 'goal' ? 'ok' : summary.state === 'min' ? 'accent' : '');
   $('#goal-text').textContent = summary.text + (data.streak > 1 ? `已连续 ${data.streak} 天。` : '');
-  $('#home-breakdown').textContent = data.total ? (data.due ? `现在可学 ${data.due} 个` : q.new_total ? `还可加学 ${q.new_total} 个新词` : '当前没有到期的词') : '';
+  $('#home-due').textContent = !data.total ? '还没有生词' : q.remaining ? `${q.remaining} 个词该复习` : '今天的复习做完了';
+  $('#home-breakdown').textContent = !data.total ? '读书时查到的词，点“加入生词本”就在这里' : q.remaining ? (q.minutes_left ? `约 ${q.minutes_left} 分钟` : `今天已学 ${g.done} 个`) : `已学 ${g.done} 个词`;
   $('#goal-mix').innerHTML = g.done ? `<span class="mix r3">记得 ${g.good}</span><span class="mix r2">费力想起 ${g.hard}</span><span class="mix r1">不记得 ${g.forgot}</span>` : '';
   paintGoalBar($('#home-goal-bar'), g);
   // Review header: today's task, like a word app's daily list. A word is
@@ -175,8 +192,8 @@ function renderStats(data) {
     applySizes($('#week-chart'));
   }
   if (JSON.stringify(previous?.recent) !== JSON.stringify(data.recent)) {
-    $('#recent-list').innerHTML = data.recent?.length ? data.recent.map(row => `<button class="recent glass" data-open-card="${row.id}"><strong>${escapeHTML(row.word)}</strong><span>${escapeHTML(oneLine(row.meaning))}</span></button>`).join('')
-      : '<div class="empty glass"><strong>生词本还是空的</strong><p class="muted">查一个词，点“加入生词本”，它就会出现在这里。</p></div>';
+    $('#recent-list').innerHTML = data.recent?.length ? data.recent.map(row => `<button class="recent" data-open-card="${row.id}"><strong>${escapeHTML(row.word)}</strong><span>${escapeHTML(oneLine(row.meaning))}</span></button>`).join('')
+      : '<div class="empty"><strong>生词本还是空的</strong><p class="muted">查一个词，点“加入生词本”，它就会出现在这里。</p></div>';
   }
   if (!previous?.goal || previous.today !== data.today) return '';
   if (!previous.goal.met_goal && g.met_goal) return `今日目标完成，已学 ${g.done} 个词，还可以继续`;
@@ -211,17 +228,18 @@ function refreshStats({force = false} = {}) {
 }
 
 // ------------------------------------------------------------------ navigation
-const VIEWS = ['lookup', 'review', 'library', 'settings'];
+const VIEWS = ['read', 'lookup', 'review', 'library', 'settings'];
 async function navigate(view, {focus = null} = {}) {
-  if (!VIEWS.includes(view)) view = 'lookup';
+  if (!VIEWS.includes(view)) view = 'read';
   if (currentView !== view) { stopSpeech(); review.clock?.pause(); }
+  if (Reader.isOpen) Reader.close();
   libraryRequest.cancel(); libraryBusy = false; reviewRequest.cancel(); review.loading = false;
   hideSuggestions();
   clearTimeout(waitTimer); clearTimeout(libraryTimer);
   currentView = view;
   $$('.view').forEach(el => { el.hidden = el.id !== 'view-' + view; });
   $$('[data-view]').forEach(el => {
-    if (el.classList.contains('brand')) return;
+    if (!el.closest('nav') && !el.classList.contains('nav-item')) return;
     const active = el.dataset.view === view;
     el.classList.toggle('active', active);
     if (active) el.setAttribute('aria-current', 'page'); else el.removeAttribute('aria-current');
@@ -230,12 +248,12 @@ async function navigate(view, {focus = null} = {}) {
     if (location.hash && VIEWS.includes(location.hash.slice(1))) history.pushState(null, '', '#' + view);
     else history.replaceState(null, '', '#' + view);
   }
-  window.scrollTo({top:0, behavior:'instant'});
+  $('#main').scrollTo({top:0, behavior:'instant'});
   try {
     if (view === 'review') await loadReview({focus});
     else {
       if (view === 'lookup') $('#query').focus({preventScroll:true});
-      const work = view === 'library' ? loadLibrary() : view === 'settings' ? loadSettings() : Promise.resolve();
+      const work = view === 'library' ? loadLibrary() : view === 'settings' ? loadSettings() : view === 'read' ? Shelf.open() : Promise.resolve();
       await Promise.all([refreshStats(), work]);
     }
   } catch (error) { if (error.name !== 'AbortError') toast(error.message, true); }
@@ -274,9 +292,7 @@ function clearLookup() {
   panel.removeAttribute('aria-busy');
   $('#clear-query').hidden = !$('#query').value;
   hideSuggestions();
-  showHome(true);
 }
-function showHome(show) { $('#home').hidden = !show; }
 function hideSuggestions() {
   suggestRequest.cancel(); clearTimeout(suggestTimer);
   suggestions = []; suggestionIndex = -1;
@@ -315,14 +331,13 @@ async function searchWord(word) {
   currentResult = null;
   const panel = $('#search-result');
   panel.setAttribute('aria-busy', 'true');
-  panel.innerHTML = '<div class="skeleton glass"><span></span><span></span><span></span></div>';
-  showHome(false);
+  panel.innerHTML = '<div class="skeleton"><span></span><span></span><span></span></div>';
   updateContextState();
   try {
     const result = await api('explain', {query:word, context:$('#context').value, source:$('#source').value, save:false}, request.signal);
     if (!request.current()) return;
     if (!result.found) {
-      panel.innerHTML = `<div class="notice glass"><strong>没有找到「${escapeHTML(result.query)}」</strong><p class="muted">${escapeHTML(result.explanation?.warning || '检查一下拼写，或试试单词原形。')}</p></div>`;
+      panel.innerHTML = `<div class="notice"><strong>没有找到「${escapeHTML(result.query)}」</strong><p class="muted">${escapeHTML(result.explanation?.warning || '检查一下拼写，或试试单词原形。')}</p></div>`;
       return;
     }
     currentResult = result;
@@ -333,7 +348,7 @@ async function searchWord(word) {
     renderResult();
     if (currentView === 'lookup' && !anyDialogOpen()) $('#search-result .headword')?.focus({preventScroll:true});
   } catch (error) {
-    if (request.current() && error.name !== 'AbortError') panel.innerHTML = `<div class="notice glass"><strong>这次查询没有完成</strong><p class="muted">${escapeHTML(error.message)}</p><button class="button secondary" id="retry-query">重试</button></div>`;
+    if (request.current() && error.name !== 'AbortError') panel.innerHTML = `<div class="notice"><strong>这次查询没有完成</strong><p class="muted">${escapeHTML(error.message)}</p><button class="button secondary" id="retry-query">重试</button></div>`;
   } finally { if (request.current()) panel.removeAttribute('aria-busy'); }
 }
 function saveButtonHTML(result) {
@@ -355,7 +370,7 @@ function renderResult() {
   const meaning = result.explanation;
   const base = (result.lemma && result.lemma !== result.query && result.lemma) || meaning.related_lemma;
   const lemma = base && base !== result.query ? `<span>原形 <button class="link-button" data-search="${escapeHTML(base)}">${escapeHTML(base)}</button></span>` : '';
-  $('#search-result').innerHTML = `<article class="result glass strong">
+  $('#search-result').innerHTML = `<article class="result">
     <header class="result-head"><div>${wordHeaderHTML(result.query, result.phonetic, `${meaning.part_of_speech ? `<span>${escapeHTML(meaning.part_of_speech)}</span>` : ''}${lemma}`)}</div>
       <div class="result-actions">${saveButtonHTML(result)}</div></header>
     ${baseFormHTML(result)}
@@ -642,10 +657,17 @@ async function openCard(id) {
     if (request.current() && error.name !== 'AbortError') $('#sheet-body').innerHTML = `<p class="error-text">${escapeHTML(error.message)}</p>`;
   }
 }
+// Where a sentence was read; links back to the page or to the paragraph in Leaf's reader.
+function sourceHTML(e) {
+  if (!e.source) return '';
+  if (/^https?:\/\//.test(e.url || '')) return `<cite><a href="${escapeHTML(e.url)}" target="_blank" rel="noopener noreferrer">${escapeHTML(e.source)}</a></cite>`;
+  if (/^leaf:book\//.test(e.url || '')) return `<cite><button class="link-button" data-go-book="${escapeHTML(e.url)}">${escapeHTML(e.source)}</button></cite>`;
+  return `<cite>${escapeHTML(e.source)}</cite>`;
+}
 function encountersHTML(encounters, word) {
   const contexts = encounters.filter(e => e.context);
   if (!contexts.length) return '';
-  return `<details class="fold" open><summary>你遇到它的地方<span class="muted">${contexts.length}</span></summary><div class="fold-body">${contexts.map(e => `<blockquote>${highlightWord(e.context, word)}${e.source ? `<cite>${escapeHTML(e.source)}</cite>` : ''}</blockquote>`).join('')}</div></details>`;
+  return `<details class="fold" open><summary>你遇到它的地方<span class="muted">${contexts.length}</span></summary><div class="fold-body">${contexts.map(e => `<blockquote>${highlightWord(e.context, word)}${sourceHTML(e)}</blockquote>`).join('')}</div></details>`;
 }
 function studyTargetHTML(study) {
   if (!study?.options.length) return '';
@@ -703,9 +725,13 @@ document.addEventListener('change', async event => {
 let backupFileLimit = null, restoreBackup = false, importingBackup = false;
 let settingsRevision = 0, settingsQueue = Promise.resolve();
 async function loadSettings() {
+  let panel = 'connect';
+  try { panel = localStorage.getItem('leaf-settings') || panel; } catch {}
+  showPanel($('#panel-' + panel) ? panel : 'connect');
   const atEntry = settingsRevision;
   await settingsQueue;
   loadSpeechInfo().catch(() => { $('#speech-status').textContent = '本机语音暂时不可用。'; });
+  Connect.load().catch(error => toast(error.message, true));
   const info = await api('info');
   backupFileLimit = info.backup_file_limit;
   if (atEntry === settingsRevision) { settings = info.settings; renderSettings(); }
@@ -713,6 +739,11 @@ async function loadSettings() {
     ['词库', info.dictionary.current], ['中文学习词条', `${Number(info.dictionary.learner?.entries || 0).toLocaleString()} 条`],
     ['复习算法', info.algorithm], ['数据位置', info.data_dir], ['许可', 'Wiktionary / Open Dictionary · CC BY-SA 4.0'],
   ].map(([k, v]) => `<div><span class="muted">${k}</span><span>${escapeHTML(v)}</span></div>`).join('');
+}
+function showPanel(name) {
+  try { localStorage.setItem('leaf-settings', name); } catch {}
+  $$('#settings-nav [data-panel]').forEach(b => b.setAttribute('aria-selected', String(b.dataset.panel === name)));
+  $$('.settings-body .panel').forEach(panel => { panel.hidden = panel.id !== 'panel-' + name; });
 }
 function renderSettings() {
   if (!settings) return;
@@ -769,11 +800,13 @@ document.addEventListener('click', async event => {
     if (el.dataset.openCard) return openCard(el.dataset.openCard);
     if (el.dataset.rating) return await submitRating(el.dataset.rating);
     if (el.dataset.close) return $('#' + el.dataset.close).close();
+    if (el.dataset.goBook) { $('#card-sheet').close(); return await Reader.goTo(el.dataset.goBook); }
     if (el.dataset.filter) { clearTimeout(libraryTimer); libraryFilter = el.dataset.filter; $$('#library-filter [data-filter]').forEach(b => b.setAttribute('aria-selected', String(b === el))); return loadLibrary(); }
     if (el.dataset.adjust) return await changeSetting(adjustedSetting(el.dataset.adjust, (settings?.[el.dataset.adjust] ?? 0) + Number(el.dataset.by)));
     if (el.dataset.extraBy) return setExtraCount(Number($('#extra-count').value) + Number(el.dataset.extraBy));
     if (el.dataset.extraNew) return await continueLearning(Number(el.dataset.extraNew));
     if (el.dataset.retention) return changeSetting({retention:Number(el.dataset.retention)});
+    if (el.dataset.panel) return showPanel(el.dataset.panel);
     if (el.dataset.themeChoice) { themeChoice = el.dataset.themeChoice; try { localStorage.setItem('leaf-theme', themeChoice); } catch {} return applyTheme(themeChoice); }
     if (el.dataset.chartDay) { $('#week-note').textContent = el.title; return; }
     if (el.dataset.sheetToggle) {
@@ -838,7 +871,7 @@ document.addEventListener('click', async event => {
       case 'quit-button':
         if (await confirmAction('退出 Leaf？', '学习记录已自动保存。直接关闭窗口也会退出；下次双击 Leaf 即可重新打开。', '退出')) {
           await api('quit', {});
-          document.body.innerHTML = '<div class="farewell"><div class="glass strong done"><h2>学习记录已保存</h2><p class="muted">本地服务已停止，可以关闭这个窗口了。</p></div></div>';
+          document.body.innerHTML = '<div class="farewell"><div class="done"><h2>学习记录已保存</h2><p class="muted">本地服务已停止，可以关闭这个窗口了。</p></div></div>';
         }
         return;
     }
@@ -928,11 +961,11 @@ $('#import-file').addEventListener('change', async event => {
   }
 });
 window.addEventListener('pagehide', stopSpeech);
-window.addEventListener('hashchange', () => { const v = location.hash.slice(1); if (v !== currentView) navigate(v); });
+window.addEventListener('hashchange', () => { const v = location.hash.slice(1); if (v !== currentView || Reader.isOpen) navigate(v); });
 
 document.addEventListener('keydown', event => {
   if (event.key === 'Escape') stopSpeech();
-  if (event.repeat || anyDialogOpen()) return;
+  if (event.repeat || anyDialogOpen() || Reader.isOpen) return;
   const mod = event.ctrlKey || event.metaKey;
   if (mod && event.key.toLowerCase() === 'z' && lastRated && !inField()) { event.preventDefault(); undoLastRating().catch(e => toast(e.message, true)); return; }
   if (currentView === 'review' && review.card) {
@@ -955,14 +988,21 @@ document.addEventListener('keydown', event => {
 
 // ------------------------------------------------------------------ start
 decorate();
-navigate(location.hash.slice(1) || 'lookup');
+Reader.start(); Shelf.start(); Connect.start();
+{
+  // The browser extension opens a page it has sent over as /?book=<id>.
+  const asked = new URLSearchParams(location.search).get('book');
+  if (asked) history.replaceState(null, '', '/');
+  navigate(location.hash.slice(1) || 'read').then(() => { if (/^[0-9a-f]{16}$/.test(asked || '')) return Reader.open(asked); }).catch(error => toast(error.message, true));
+}
 setInterval(() => { if (!document.hidden && !review.busy && !(currentView === 'review' && !review.card)) refreshStats().catch(() => {}); }, 60000);
 $('#review-overview').addEventListener('toggle', event => {
   if (event.target.open) refreshStats().catch(() => {});
 });
 document.addEventListener('visibilitychange', () => {
-  if (document.hidden) return;
+  if (document.hidden || Reader.isOpen) return;
   if (currentView === 'review' && !review.card && !review.loading && !extraBusy && !anyDialogOpen()) loadReview();
+  else if (currentView === 'read' && !anyDialogOpen()) Shelf.open().catch(() => {});       // the extension may have added a page
   else refreshStats().catch(() => {});
 });
 

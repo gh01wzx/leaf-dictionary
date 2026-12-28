@@ -1,0 +1,15 @@
+/* The small window opened by the global hotkey. */
+.capture { min-height: 100vh; padding: 14px 16px 18px; background: var(--bg); }
+.capture #ask { display: flex; gap: 8px; }
+.capture #word { flex: 1; min-width: 0; font: 500 16px/1.3 var(--font-en); }
+.capture #passage { margin-top: 14px; display: grid; gap: 6px; }
+.capture #words { display: block; max-height: 30vh; overflow: auto; margin: 0; line-height: 1.8; }
+.capture #words span { white-space: pre-wrap; }
+.capture #hint { margin: 16px 2px 0; }
+.capture #hint:empty { display: none; }
+.capture #card { margin: 14px 2px 0; padding: 0; }
+.capture #more { margin-top: 4px; }
+.capture #more summary { display: flex; align-items: center; gap: 8px; cursor: pointer; color: var(--text-2); font-size: 13.5px; padding: 8px 2px; list-style: none; }
+.capture #more summary::-webkit-details-marker { display: none; }
+.capture #more summary::before { content: ""; width: 6px; height: 6px; border-right: 1.7px solid var(--text-3); border-bottom: 1.7px solid var(--text-3); transform: rotate(-45deg); margin: 0 3px 0 1px; }
+.capture #more[open] summary::before { transform: rotate(45deg); }

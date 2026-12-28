@@ -1,0 +1,20 @@
+<!doctype html>
+<html lang="zh-CN">
+<head><meta charset="utf-8"><meta name="color-scheme" content="light dark"><title>Leaf 英文阅读</title><link rel="stylesheet" href="popup.css"></head>
+<body>
+  <header><img src="icons/48.png" alt="" width="24" height="24"><h1>Leaf</h1><p id="status" role="status">正在联系…</p></header>
+  <button id="read" class="main" disabled>在 Leaf 里读这一页</button>
+  <p id="message" role="alert" hidden></p>
+  <section>
+    <label><span>双击单词显示释义</span><input type="checkbox" id="on"></label>
+    <label id="site-row" hidden><span>在 <b id="site-name"></b> 上使用</span><input type="checkbox" id="site"></label>
+  </section>
+  <ul>
+    <li><b>双击</b>一个词：看意思，一点就加入生词本</li>
+    <li><b>Alt + 点击</b>：查链接、按钮上的词</li>
+    <li>拖着选中<b>短语</b>：点旁边的叶子</li>
+  </ul>
+  <footer><button id="open" class="plain" disabled>打开 Leaf</button></footer>
+  <script src="popup.js"></script>
+</body>
+</html>

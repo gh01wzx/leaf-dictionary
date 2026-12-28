@@ -32,6 +32,9 @@ async function loadSpeechInfo() {
 function speakWord(word,slow,button) {
   return playSpeech(JSON.stringify([word,speechAccent,slow]),{word,accent:speechAccent,slow},button);
 }
+function speakPassage(text,button) {
+  return playSpeech(JSON.stringify(['passage',text,speechAccent]),{word:text,passage:true,accent:speechAccent,slow:false},button);
+}
 function speakQuestion(card,slow,button) {
   if (!card) return;
   const ask={question_id:card.question_id,state_version:card.state_version,collection_epoch:card.collection_epoch};

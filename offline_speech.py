@@ -162,6 +162,15 @@ def validate_word(word):
     return word
 
 
+def validate_passage(text):
+    """A sentence or a short paragraph from a book. `say` reads [[...]] as commands, so brackets go."""
+    if not isinstance(text,str):raise ValueError('请选择要朗读的英文。')
+    text=re.sub(r'[\[\]\x00-\x1f]+',' ',text)
+    text=' '.join(text.split())
+    if not re.search(r'[a-zA-Z]',text) or len(text)>1000:raise ValueError('一次最多朗读 1000 个字符的英文。')
+    return text
+
+
 @lru_cache(maxsize=128)
 def synthesize(word,voice,slow):
     with SYNTHESIS_SLOTS:
@@ -179,7 +188,7 @@ def synthesize(word,voice,slow):
 
 
 def pronounce(data):
-    word=validate_word(data.get('word'))
+    word=validate_passage(data.get('word')) if data.get('passage') is True else validate_word(data.get('word'))
     accent=data.get('accent')
     slow=data.get('slow',False)
     if accent is not None and not isinstance(accent,str):raise ValueError('请选择读音口音。')

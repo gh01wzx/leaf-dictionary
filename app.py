@@ -43,17 +43,38 @@ from time import monotonic
 import traceback
 import urllib.request
 from urllib.parse import parse_qs, urlsplit
-import webbrowser
+import zipfile
 
 from paths import BUNDLE, DEFAULT_DATA_DIR, FROZEN, HOME, LEGACY_DATA_DIR, data_file
+
+import browser_link
+import launch
+from launch import open_app
+
+if __name__ == '__main__' and browser_link.is_host_call(sys.argv[1:]):
+    # Started by the browser for the extension: answer it without loading the dictionaries.
+    host_parser = argparse.ArgumentParser()
+    host_parser.add_argument('--port', type=int, default=49183)
+    host_parser.add_argument('--data-dir')
+    host_args = host_parser.parse_known_args()[0]
+    browser_link.serve_host(Path(host_args.data_dir or DEFAULT_DATA_DIR), host_args.port,
+                            ('--data-dir', host_args.data_dir) if host_args.data_dir else ())
+    raise SystemExit
+
+_early = launch.head_start(sys.argv[1:]) if __name__ == '__main__' else None      # before the slow imports
 
 sys.path.insert(0, str(BUNDLE / 'vendor'))
 from fsrs import Card, Rating, Scheduler, State  # noqa: E402
 from fsrs.scheduler import DEFAULT_PARAMETERS  # noqa: E402
 
+import books  # noqa: E402
+import capture  # noqa: E402
+import connections  # noqa: E402
+import hotkey  # noqa: E402
 import learning  # noqa: E402
 import memory_model  # noqa: E402
 import study_backup  # noqa: E402
+import weread  # noqa: E402
 from dictionary_engine import PRESENTATION_VERSION, make_result  # noqa: E402
 from learner_dictionary import forms as learner_forms  # noqa: E402
 from learner_dictionary import get_entry as learner_entry  # noqa: E402
@@ -61,9 +82,11 @@ from learner_dictionary import info as learner_info  # noqa: E402
 from learner_dictionary import stored_explanation  # noqa: E402
 from offline_speech import SpeechUnavailable, pronounce, speech_status  # noqa: E402
 
-VERSION = '1.6.0'
+VERSION = '2.1.1'
 APP_ID = 'leaf-offline-dictionary-v1'
 TOKEN = secrets.token_urlsafe(32)
+# The browser extension gets this one instead: it opens the CAPTURE_ROUTES and nothing else.
+CAPTURE_TOKEN = secrets.token_urlsafe(32)
 CURATED = json.loads(data_file('insights.json').read_text(encoding='utf-8'))
 MANIFEST = json.loads(data_file('manifest.json').read_text(encoding='utf-8'))
 # Curated core definitions (definitions/core.json): shown for every word they cover,
@@ -341,6 +364,9 @@ def initialize_locked():
         if 'origin' not in {row[1] for row in db.execute('PRAGMA table_info(definition_overrides)')}:
             db.execute("ALTER TABLE definition_overrides ADD COLUMN origin TEXT NOT NULL DEFAULT 'unknown_legacy'")
         learning.initialize(db)
+        capture.initialize(db)
+        books.initialize(db)
+        weread.initialize(db)
         db.execute(f'PRAGMA user_version={SCHEMA_VERSION}')
     deduplicate_cards()
     replay_schedule()
@@ -930,6 +956,12 @@ def effective_meaning(word, personal, fallback):
         return resolve_definition(None, fallback, *definition_candidates(word))
     except ValueError:
         return fallback  # Preserve legacy cards with an unsupported headword.
+
+
+def plain_meaning(word):
+    """The meaning of one word as text: yours, the curated one, or the dictionary's."""
+    row = lexicon().execute('SELECT translation FROM words WHERE word=?', (word,)).fetchone()
+    return effective_meaning(word, None, row['translation'] if row else '')
 
 
 def register_definition_resolver(db):
@@ -1862,7 +1894,8 @@ def card_detail(card_id, include_explanation=False):
         row = db.execute('SELECT * FROM cards WHERE id=?', (card_id,)).fetchone()
         if not row:
             return {'card':None, 'encounters':[], 'history':[]}
-        encounters = [dict(r) for r in db.execute('SELECT * FROM encounters WHERE card_id=? ORDER BY created DESC,id DESC', (card_id,))]
+        encounters = [dict(r) for r in db.execute('''SELECT e.*,l.url FROM encounters e LEFT JOIN source_links l ON l.source=e.source
+            WHERE e.card_id=? ORDER BY e.created DESC,e.id DESC''', (card_id,))]
         history = [dict(r) for r in db.execute('SELECT rating,created,mode,result,prev_card_json,archived FROM reviews WHERE card_id=? ORDER BY created,id', (card_id,))]
         settings = get_settings(db)
         epoch = collection_epoch(db)
@@ -1900,6 +1933,8 @@ def export_backup(version=1):
         if version == 2:
             payload['schema'] = SCHEMA_VERSION
             payload['learning'] = study_backup.read(db)
+            payload['source_links'] = capture.links(db)
+            payload['reading'] = books.export(db)
             row = db.execute("SELECT value FROM settings WHERE key='extra_new'").fetchone()
             payload['extra_new'] = json.loads(row[0]) if row else None
         for table in BACKUP_TABLES:
@@ -1974,6 +2009,8 @@ def merge_backup(db, data, cards, encounters, reviews, definitions, *, archive_c
         db.execute('INSERT OR IGNORE INTO definition_overrides(word,meaning,updated,origin) VALUES(?,?,?,?)',
                    (word, meaning, stamp, row.get('origin', 'unknown_legacy')))
     study_backup.merge(db, data.get('learning'), mapping, new_ids)
+    capture.merge_links(db, data.get('source_links', []))
+    books.merge(db, data.get('reading'))
     if study_service.activated(db):
         tomorrow = (study_day(now())+timedelta(days=1)).isoformat()
         for ident in new_ids:
@@ -2141,6 +2178,8 @@ def validate_backup(data):
         words.add(word)
         backup_date(row['updated'])
     study_backup.validate(data.get('learning'), ids, backup_date, validated_backup_card)
+    capture.validate_links(data.get('source_links', []))
+    books.validate(data.get('reading'))
     return settings
 
 
@@ -2233,6 +2272,8 @@ def apply_backup(data):
                                       payload.get('definition_overrides', []), archive_conflicts=not restore)
             if restore:
                 study_backup.restore(db,payload.get('learning'))
+                capture.merge_links(db, payload.get('source_links', []))
+                books.merge(db, payload.get('reading'))
                 _model_check.set()   # the parameters are not in the backup; they are fitted again from its answers
             db.execute("INSERT INTO settings VALUES('collection_epoch',?) ON CONFLICT(key) DO UPDATE SET value=excluded.value",
                        (json.dumps(secrets.token_hex(12)),))
@@ -2242,18 +2283,43 @@ def apply_backup(data):
 # --------------------------------------------------------------------- HTTP
 
 study_service = learning.StudyService(sys.modules[__name__])
+capture_service = capture.CaptureService(sys.modules[__name__])
+bookshelf = books.Bookshelf(sys.modules[__name__])
+weread_service = weread.Highlights(sys.modules[__name__])
 
-ASSETS = {'/':('index.html', 'text/html; charset=utf-8'), '/app.js':('app.js', 'text/javascript; charset=utf-8'),
+SCRIPT = 'text/javascript; charset=utf-8'
+ASSETS = {'/':('index.html', 'text/html; charset=utf-8'), '/app.js':('app.js', SCRIPT),
+    '/capture':('capture.html', 'text/html; charset=utf-8'), '/capture.js':('capture.js', SCRIPT), '/capture.css':('capture.css', 'text/css; charset=utf-8'),
+    '/passage.js':('passage.js', SCRIPT), '/card.js':('card.js', SCRIPT), '/reader.js':('reader.js', SCRIPT),
+    '/connect.js':('connect.js', SCRIPT), '/pages.js':('pages.js', SCRIPT), '/shelf.js':('shelf.js', SCRIPT), '/translate.js':('translate.js', SCRIPT),
+    '/reader.css':('reader.css', 'text/css; charset=utf-8'),
+    '/install':('install.html', 'text/html; charset=utf-8'), '/install.js':('install.js', SCRIPT), '/install.css':('install.css', 'text/css; charset=utf-8'),
+    '/pdf/pdf.min.mjs':('pdf/pdf.min.mjs', SCRIPT), '/pdf/pdf.worker.min.mjs':('pdf/pdf.worker.min.mjs', SCRIPT),
     '/review.js':('review.js', 'text/javascript; charset=utf-8'),
     '/requests.js':('requests.js', 'text/javascript; charset=utf-8'), '/speech.js':('speech.js', 'text/javascript; charset=utf-8'),
     '/study.js':('study.js', 'text/javascript; charset=utf-8'), '/style.css':('style.css', 'text/css; charset=utf-8'),
     '/favicon.svg':('favicon.svg', 'image/svg+xml')}
 
 
-@lru_cache(maxsize=16)
+PDF_PART = re.compile(r'/pdf/(cmaps|standard_fonts)/([\w.-]+)')     # character maps and fonts for PDFs without their own
+
+
+def pdf_part(kind, name):
+    """From web/pdf, or from the one archive scripts/pack_web.py makes of them for the packaged program."""
+    folder = BUNDLE / 'web' / 'pdf'
+    if (folder / kind / name).is_file():
+        return (folder / kind / name).read_bytes()
+    try:
+        with zipfile.ZipFile(folder / 'parts.zip') as archive:
+            return archive.read(f'{kind}/{name}')
+    except (OSError, KeyError):
+        return None
+
+
+@lru_cache(maxsize=48)
 def asset(name):
     raw = (BUNDLE / 'web' / name).read_bytes()
-    if name != 'index.html':
+    if not name.endswith('.html'):
         return raw
     return raw.replace(b'__CSRF_TOKEN__', TOKEN.encode()).replace(b'__BUILD__', BUILD_ID.encode()).replace(b'__VERSION__', VERSION.encode())
 
@@ -2288,6 +2354,148 @@ def request_logger(directory):
     return logger
 
 
+class CaptureInbox:
+    """The latest text the hotkey picked up, for the small window. The window waits here for the next one."""
+    WAIT = 25
+
+    def __init__(self):
+        self.changed = threading.Condition()
+        self.item = {'id':0, 'text':'', 'source':''}
+
+    def put(self, text, source):
+        with self.changed:
+            self.item = {'id':self.item['id'] + 1, 'text':capture.clean_passage(text)[:6000], 'source':source}
+            self.changed.notify_all()
+
+    def after(self, data):
+        seen = data.get('after')
+        with self.changed:
+            if seen is not None:
+                self.changed.wait_for(lambda: self.item['id'] != seen, self.WAIT)
+            return self.item
+
+
+inbox = CaptureInbox()
+_server = None    # the running server, for the routes and the tray icon
+
+
+def desktop_helper():
+    global _desktop
+    if _desktop is None and hotkey.AVAILABLE:
+        _desktop = hotkey.Helper(icon=(BUNDLE / 'web' / 'icon-32.png').read_bytes(), on_text=inbox.put,
+            open_card=lambda: open_app(app_url('/capture'), hotkey.WINDOW_SIZE), open_leaf=lambda: open_app(app_url()),
+            quit_leaf=lambda: _server.shutdown())
+    return _desktop
+
+
+_desktop = None
+
+
+def app_url(path=''):
+    return f'http://127.0.0.1:{_server.server_port}{path}'
+
+
+def program_command(*arguments):
+    """This program with these arguments, as a command line for Windows."""
+    if FROZEN:
+        return hotkey.login_command([str(Path(sys.executable).resolve())], arguments)
+    quiet = Path(sys.executable).with_name('pythonw.exe')
+    return hotkey.login_command([str(quiet if quiet.exists() else sys.executable), str(BUNDLE / 'app.py')], arguments)
+
+
+def connection_info(_data=None):
+    """What the settings page shows about the browser, the hotkey and WeRead."""
+    saved = connections.read(DATA_DIR)
+    keys = saved.get('hotkey') or {}
+    active = _desktop.key if _desktop else None
+    return {
+        'browser':{'program':browser_link.registered(DATA_DIR), 'folder':str(browser_link.extension_folder(DATA_DIR)),
+                   'version':browser_link.extension_version(DATA_DIR), 'seen':saved.get('extension'),
+                   'browsers':[{'id':name, 'name':browser_link.NAMES[name], 'store':bool(browser_link.STORE[name]['page'])} for name in browser_link.browsers()]},
+        'hotkey':{'available':hotkey.AVAILABLE, 'on':bool(keys.get('on')), 'key':keys.get('key', hotkey.DEFAULT_KEY),
+                  'active':active, 'error':_desktop.error if _desktop else '', 'login':bool(hotkey.starts_at_login()),
+                  'choices':[{'id':ident, 'label':label} for ident, (label, _, _) in hotkey.KEYS.items()]},
+        'weread':{'key':bool(saved.get('weread_key'))},
+    }
+
+
+def write_instance():
+    """Tell a later launch and the browser's host which Leaf is running, and how to reach it."""
+    instance = {'pid':os.getpid(), 'port':_server.server_port, 'build':BUILD_ID, 'version':VERSION, 'token':TOKEN, 'capture_token':CAPTURE_TOKEN}
+    try:
+        instance_file().write_text(json.dumps(instance), encoding='utf-8')
+    except OSError:
+        pass
+
+
+def connect_browser(data):
+    global CAPTURE_TOKEN
+    if data.get('on') is True:
+        browser = data.get('browser')
+        if browser is not None and browser not in browser_link.browsers():
+            raise ValueError('这台电脑上没有找到这个浏览器。')
+        browser_link.install(DATA_DIR)
+        browser_link.connect(DATA_DIR, _server.server_port if _server else 49183)
+        if browser:
+            browser_link.open_page(browser, browser_link.STORE[browser]['page'] or app_url('/install?in=' + browser))
+    elif data.get('on') is False:
+        browser_link.disconnect(DATA_DIR)
+        connections.change(DATA_DIR, extension=None)
+        CAPTURE_TOKEN = secrets.token_urlsafe(32)    # what the extension still holds stops working now
+        if _server:
+            write_instance()
+    else:
+        raise ValueError('连接选项格式不正确。')
+    return connection_info()
+
+
+def show_extension(_data):
+    browser_link.install(DATA_DIR)
+    browser_link.show_folder(browser_link.extension_folder(DATA_DIR))
+    return {'folder':str(browser_link.extension_folder(DATA_DIR))}
+
+
+def change_hotkey(data):
+    if not hotkey.AVAILABLE:
+        raise ValueError('全局快捷键目前只支持 Windows。')
+    current = {'on':False, 'key':hotkey.DEFAULT_KEY, **(connections.read(DATA_DIR).get('hotkey') or {})}
+    if 'on' in data and type(data['on']) is not bool or 'login' in data and type(data['login']) is not bool \
+            or data.get('key', current['key']) not in hotkey.KEYS:
+        raise ValueError('快捷键选项格式不正确。')
+    wanted = {'on':data.get('on', current['on']), 'key':data.get('key', current['key'])}
+    if wanted['on']:
+        error = desktop_helper().start(wanted['key'])
+        if error:
+            if current['on']:
+                desktop_helper().start(current['key'])
+            raise ValueError(error)
+    elif _desktop:
+        _desktop.stop()
+    connections.change(DATA_DIR, hotkey=wanted)
+    if not wanted['on'] or 'login' in data:
+        hotkey.set_login(program_command('--background') if wanted['on'] and data.get('login') else '')
+    return connection_info()
+
+
+def capture_ping(data):
+    """The extension says hello after it found Leaf; the settings page shows that it works."""
+    version = browser_link.clean_version(data.get('version'))
+    browser = data.get('browser') if data.get('browser') in browser_link.NAMES else None
+    seen = connections.read(DATA_DIR).get('extension') or {}
+    where = {**(seen.get('in') or {}), **({browser:version} if browser else {})}
+    latest = {'version':version, 'day':now().astimezone().date().isoformat(), 'in':where}
+    if version and seen != latest:
+        connections.change(DATA_DIR, extension=latest)
+    return {'ok':True, 'version':VERSION, 'extension':browser_link.extension_version(DATA_DIR)}
+
+
+CAPTURE_ROUTES = {
+    '/api/capture-lookup':capture_service.lookup, '/api/capture-save':capture_service.save,
+    '/api/capture-undo':undo_collection,
+    '/api/capture-ping':capture_ping, '/api/capture-page':bookshelf.add_page,
+}
+
+
 class Handler(BaseHTTPRequestHandler):
     server_version = 'Leaf/' + VERSION
 
@@ -2305,8 +2513,38 @@ class Handler(BaseHTTPRequestHandler):
         if attachment:
             extension = 'leafbackup' if mime == 'application/gzip' else 'json'
             self.send_header('Content-Disposition', f'attachment; filename="leaf-backup-{now():%Y%m%d}.{extension}"')
+        try:
+            self.end_headers()
+            self.wfile.write(raw)
+        except ConnectionError:
+            self.close_connection = True       # the page was closed or reloaded meanwhile: nobody to answer, nothing wrong
+
+    def send_file(self, path):
+        """A book's own file, whole or the part asked for (PDF pages are read piece by piece)."""
+        size = path.stat().st_size
+        wanted = re.fullmatch(r'bytes=(\d+)-(\d*)', self.headers.get('Range') or '')
+        start = int(wanted[1]) if wanted else 0
+        stop = min(size, int(wanted[2]) + 1) if wanted and wanted[2] else size
+        if start >= stop:
+            self.send_response(416)
+            self.send_header('Content-Range', f'bytes */{size}')
+            self.send_header('Content-Length', '0')
+            return self.end_headers()
+        self.send_response(206 if wanted else 200)
+        for name, value in (('Content-Type', 'application/pdf' if path.suffix == '.pdf' else 'application/octet-stream'), ('Accept-Ranges', 'bytes'),
+                            ('Content-Length', str(stop - start)), ('Cache-Control', 'no-store'), ('X-Content-Type-Options', 'nosniff')):
+            self.send_header(name, value)
+        if wanted:
+            self.send_header('Content-Range', f'bytes {start}-{stop - 1}/{size}')
         self.end_headers()
-        self.wfile.write(raw)
+        with path.open('rb') as stream:
+            stream.seek(start)
+            while start < stop:
+                part = stream.read(min(1 << 18, stop - start))
+                if not part:
+                    break
+                self.wfile.write(part)
+                start += len(part)
 
     def trusted_host(self):
         return self.headers.get('Host') in (f'127.0.0.1:{self.server.server_port}', f'localhost:{self.server.server_port}')
@@ -2323,7 +2561,12 @@ class Handler(BaseHTTPRequestHandler):
                              '/api/library', '/api/suggest', '/api/export', '/api/import', '/api/import-file', '/api/apply-backup',
                              '/api/explain', '/api/rate', '/api/undo', '/api/undo-collection', '/api/sentence',
                              '/api/same-meaning', '/api/definition', '/api/delete', '/api/restore', '/api/toggle',
-                             '/api/speech', '/api/presence', '/api/extra-new'}:
+                             '/api/speech', '/api/presence', '/api/extra-new', '/api/connections', '/api/browser-link', '/api/browser-folder',
+                             '/api/hotkey', '/api/capture-next', '/api/capture-speech', '/api/capture-file', '/api/books', '/api/book-chapter',
+                             '/api/book-image', '/api/book-import', '/api/book-place', '/api/book-delete', '/api/weread',
+                             '/api/book', '/api/book-cover', '/api/book-file', '/api/book-search', '/api/book-words', '/api/book-details',
+                             '/api/book-url', '/api/book-text', '/api/book-mark', '/api/book-lookup', '/api/text-words',
+                             *CAPTURE_ROUTES}:
                 route = '/other'
             try:
                 request_logger(DATA_DIR).error('%s %s %s %s %s', request_id, self.command, route, type(cause).__name__, frames)
@@ -2348,6 +2591,23 @@ class Handler(BaseHTTPRequestHandler):
                 return self.send(get_settings())
             if path == '/api/speech':
                 return self.send(speech_status())
+            if path == '/api/connections':
+                return self.send(connection_info())
+            if path == '/api/books':
+                return self.send(bookshelf.shelf())
+            if path == '/api/book-chapter':
+                return self.send(bookshelf.chapter(arg('id'), int(arg('n', '0'))))
+            if path == '/api/book':
+                return self.send(bookshelf.open(arg('id')))
+            if path in ('/api/book-image', '/api/book-cover'):
+                raw, mime = bookshelf.image(arg('id'), arg('path')) if path == '/api/book-image' else bookshelf.cover(arg('id'))
+                return self.send(raw, mime=mime, cache='private, max-age=86400')
+            if path == '/api/book-file':
+                return self.send_file(bookshelf.file(bookshelf.row(arg('id'))))
+            if path == '/api/book-search':
+                return self.send(bookshelf.search(arg('id'), arg('q')[:200]))
+            if path == '/api/book-words':
+                return self.send(bookshelf.words(arg('id')))
             if path == '/api/suggest':
                 return self.send({'items':suggest(arg('q')[:60])})
             if path == '/api/card':
@@ -2378,26 +2638,55 @@ class Handler(BaseHTTPRequestHandler):
                                           422, 'backup_not_exportable')
                     return self.send(compressed, mime='application/gzip', attachment=True)
                 return self.send(export_backup(), attachment=True)
+            part = PDF_PART.fullmatch(path)
+            piece = part and pdf_part(part[1], part[2])
+            if piece:
+                return self.send(piece, mime='application/octet-stream', cache='max-age=31536000, immutable')
             if path not in ASSETS:
                 return self.send({'error':'Not found'}, 404)
             name, mime = ASSETS[path]
             # index.html links each asset with ?v=<build>, so those URLs never change content.
-            cache = 'no-store' if name == 'index.html' else ('max-age=31536000, immutable' if 'v' in qs else 'no-cache')
+            cache = 'no-store' if name.endswith('.html') else ('max-age=31536000, immutable' if 'v' in qs else 'no-cache')
             self.send(asset(name), mime=mime, cache=cache)
         except (ValueError, TypeError):
             self.error('查询条件无效，请重新选择。', 400, 'invalid_input')
         except Exception as error:
             self.error('读取失败，请重试。', 500, 'internal_error', error)
 
+    def refuse(self, reason):
+        """Refuse a request. Closing with its body unread would reset the connection, and the page would never see the answer."""
+        try:
+            left = min(int(self.headers.get('Content-Length', '0')), 1 << 20)
+        except ValueError:
+            left = 0
+        self.connection.settimeout(2)
+        try:
+            while left > 0 and (part := self.rfile.read(min(left, 1 << 16))):
+                left -= len(part)
+        except OSError:
+            pass
+        self.send({'error':reason}, 403)
+
     def do_POST(self):
-        if not self.trusted_host() or self.headers.get('X-Leaf-Token') != TOKEN:
-            return self.send({'error':'页面已过期，请刷新。'}, 403)
-        origin = self.headers.get('Origin')
-        if origin and origin not in (f'http://127.0.0.1:{self.server.server_port}', f'http://localhost:{self.server.server_port}'):
-            return self.send({'error':'Invalid origin'}, 403)
+        path = urlsplit(self.path).path
+        origin, token = self.headers.get('Origin'), self.headers.get('X-Leaf-Token') or ''
+        extension = origin in browser_link.ORIGINS
+        if not self.trusted_host() or not secrets.compare_digest(token.encode(), (CAPTURE_TOKEN if extension else TOKEN).encode()):
+            return self.refuse('页面已过期，请刷新。')
+        if extension and path not in CAPTURE_ROUTES and path not in ('/api/capture-speech', '/api/capture-file'):
+            return self.refuse('Not allowed')
+        if origin and not extension and origin not in (f'http://127.0.0.1:{self.server.server_port}', f'http://localhost:{self.server.server_port}'):
+            return self.refuse('Invalid origin')
+        if extension and self.server.presence:
+            self.server.presence.hold()
         try:
             size = int(self.headers.get('Content-Length', '0'))
-            path = urlsplit(self.path).path
+            if path in ('/api/book-import', '/api/capture-file'):
+                if not 0 < size <= books.FILE_LIMIT:
+                    raise ValueError(f'请选择不超过 {books.FILE_LIMIT >> 20} MB 的文件。')
+                self.connection.settimeout(60)
+                name = parse_qs(urlsplit(self.path).query).get('name', [''])[0]
+                return self.send(bookshelf.add(self.rfile, size, name[:300]))
             if path == '/api/import-file':
                 if not 0 < size <= BACKUP_FILE_LIMIT:
                     raise ValueError('请选择不超过 64 MiB 的 Leaf 备份文件。')
@@ -2419,10 +2708,15 @@ class Handler(BaseHTTPRequestHandler):
                 '/api/study-hint':study_service.letter, '/api/study-exposure':study_service.expose,
                 '/api/study-target':study_service.set_target, '/api/study-extra-new':study_service.add_new,
                 '/api/study-timing':study_service.feedback, '/api/study-report-feedback':study_service.report_feedback,
+                '/api/browser-link':connect_browser, '/api/browser-folder':show_extension, '/api/hotkey':change_hotkey, '/api/capture-next':inbox.after,
+                '/api/book-place':bookshelf.place, '/api/book-delete':bookshelf.delete, '/api/book-details':bookshelf.details,
+                '/api/book-url':bookshelf.add_url, '/api/book-text':bookshelf.add_text, '/api/book-mark':bookshelf.mark,
+                '/api/book-lookup':bookshelf.looked_up, '/api/text-words':bookshelf.text_words, '/api/weread':weread_service.answer,
+                **CAPTURE_ROUTES,
             }
             if path in routes:
                 return self.send(routes[path](data))
-            if path == '/api/speech':
+            if path in ('/api/speech', '/api/capture-speech'):
                 if data.get('question_id'):   # a spelling question's own form, never sent to the page
                     data = {**data, 'word':study_service.spoken(data)}
                 return self.send(pronounce(data), mime='audio/wav')
@@ -2458,6 +2752,8 @@ class Handler(BaseHTTPRequestHandler):
             self.send({'error':'Not found'}, 404)
         except SpeechUnavailable as e:
             self.error(str(e), 503, 'speech_unavailable')
+        except weread.Unavailable as e:
+            self.error(str(e), 502, 'weread_unavailable')
         except BackupFailure as e:
             self.error(str(e), 503, 'backup_failed', e)
         except (ReviewConflict, DefinitionConflict) as e:
@@ -2469,7 +2765,7 @@ class Handler(BaseHTTPRequestHandler):
 
 
 class Presence:
-    """Stop the local service once no Leaf window is open.
+    """Stop the local service once nothing uses it any more.
 
     Each page reports itself open on load and every 20 seconds, and closed when
     it is closed (a keepalive request on pagehide). A reload closes and reopens
@@ -2477,15 +2773,24 @@ class Presence:
     vanishes without saying goodbye (crash, killed browser) the service stops
     after STALE seconds without a heartbeat. Closing the window therefore
     really closes Leaf, and the next double-click starts the current build.
+
+    Two things keep it running without a window: the browser extension, for HOLD
+    seconds after each card, and the global hotkey (`resident`) as long as it is on.
     """
     GRACE = 6
     STALE = 30 * 60
     FIRST_PAGE = 3 * 60
+    HOLD = 20 * 60
 
-    def __init__(self, stop):
-        self.stop, self.clients, self.lock = stop, {}, threading.Lock()
-        self.started, self.timer = monotonic(), None
+    def __init__(self, stop, resident=lambda: False):
+        self.stop, self.resident, self.clients, self.lock = stop, resident, {}, threading.Lock()
+        self.first_page = self.until = monotonic() + self.FIRST_PAGE   # time for the first page to open
+        self.timer = None
         threading.Thread(target=self._watch, daemon=True).start()
+
+    def hold(self, seconds=None):
+        with self.lock:
+            self.until = max(self.until, monotonic() + (seconds or self.HOLD))
 
     def update(self, client, state):
         with self.lock:
@@ -2493,18 +2798,25 @@ class Presence:
                 self.timer.cancel()
                 self.timer = None
             if state == 'open':
+                if not self.clients and self.until <= self.first_page:
+                    self.until = 0    # the first page is here: from now on it decides
                 self.clients[client] = monotonic()
             else:
                 self.clients.pop(client, None)
                 if not self.clients:
-                    self.timer = threading.Timer(self.GRACE, self._stop_if_empty)
+                    self.timer = threading.Timer(self.GRACE, self._stop_if_unused)
                     self.timer.daemon = True
                     self.timer.start()
 
-    def _stop_if_empty(self):
+    def _unused(self):
+        """No page, no recent card and no hotkey. Call with the lock held."""
+        return not self.clients and monotonic() >= self.until and not self.resident()
+
+    def _stop_if_unused(self):
         with self.lock:
-            empty = not self.clients
-        if empty:
+            self.timer = None
+            unused = self._unused()
+        if unused:
             self.stop()
 
     def _watch(self):
@@ -2512,12 +2824,10 @@ class Presence:
             threading.Event().wait(30)
             with self.lock:
                 cutoff = monotonic() - self.STALE
-                stale = [c for c, seen in self.clients.items() if seen < cutoff]
-                for client in stale:
+                for client in [c for c, seen in self.clients.items() if seen < cutoff]:
                     del self.clients[client]
-                never_opened = not self.clients and not stale and monotonic() - self.started > self.FIRST_PAGE and self.timer is None
-                lost = bool(stale) and not self.clients
-            if lost or never_opened:
+                unused = self.timer is None and self._unused()
+            if unused:
                 self.stop()
                 return
 
@@ -2595,42 +2905,27 @@ def bind_after_handover(port, attempts=40):
 class Server(ThreadingHTTPServer):
     daemon_threads = True
     presence = None
-    # HTTPServer enables SO_REUSEADDR, which on Windows lets a second Leaf bind
-    # the same port instead of failing, leaving idle duplicate servers behind.
-    # Claim the port exclusively so a second launch hands over to the first.
-    allow_reuse_address = False
+    allow_reuse_address = False        # launch.claim says why
+    request_queue_size = launch.QUEUE
+
+    @classmethod
+    def on(cls, sock, handler):
+        """A server on a port that launch.head_start has taken already."""
+        server = cls(sock.getsockname(), handler, bind_and_activate=False)
+        server.socket.close()
+        server.socket = sock
+        server.server_name, server.server_port = server.server_address = sock.getsockname()
+        return server
+
+    def handle_error(self, request, client_address):
+        if not isinstance(sys.exception(), ConnectionError):       # a page that left in the middle
+            super().handle_error(request, client_address)
 
     def server_bind(self):
-        if hasattr(socket, 'SO_EXCLUSIVEADDRUSE'):
-            self.socket.setsockopt(socket.SOL_SOCKET, socket.SO_EXCLUSIVEADDRUSE, 1)
-        elif os.name == 'posix':
-            # On macOS and Linux SO_REUSEADDR only lets a relaunch bind while old connections
-            # sit in TIME_WAIT; a second live server on the port still fails, as the handover needs.
-            self.socket.setsockopt(socket.SOL_SOCKET, socket.SO_REUSEADDR, 1)
+        launch.claim(self.socket)
         # Skip HTTPServer's reverse DNS lookup (socket.getfqdn), which can stall startup.
         socketserver.TCPServer.server_bind(self)
         self.server_name, self.server_port = self.server_address[:2]
-
-
-def open_app(url):
-    """Open Leaf in its own app window (Edge or Chrome app mode), else in the default browser."""
-    window = ['--app=' + url, '--window-size=1280,880', '--no-first-run']
-    if sys.platform == 'win32':
-        for edge in (Path('C:/Program Files (x86)/Microsoft/Edge/Application/msedge.exe'),
-                     Path('C:/Program Files/Microsoft/Edge/Application/msedge.exe')):
-            if edge.exists():
-                subprocess.Popen([str(edge), *window])
-                return
-    elif sys.platform == 'darwin':
-        for folder in (Path('/Applications'), Path.home() / 'Applications'):
-            for browser in ('Google Chrome.app', 'Microsoft Edge.app', 'Brave Browser.app', 'Chromium.app'):
-                if (folder / browser).exists():
-                    # -n: a running browser ignores --args otherwise; the new process hands the
-                    # window to the running one and exits.
-                    subprocess.Popen(['open', '-na', str(folder / browser), '--args', *window],
-                                     stdout=subprocess.DEVNULL, stderr=subprocess.DEVNULL)
-                    return
-    webbrowser.open(url)
 
 
 def alert(message):
@@ -2662,20 +2957,37 @@ def keep_model_fresh():
         _model_check.wait(6 * 3600)
 
 
+def start_connections(port):
+    """At launch: the hotkey when it is on, and the browser's link after Leaf has moved."""
+    try:
+        keys = connections.read(DATA_DIR).get('hotkey') or {}
+        if hotkey.AVAILABLE and keys.get('on') and keys.get('key') in hotkey.KEYS:
+            desktop_helper().start(keys['key'])
+        if DATA_DIR == DEFAULT_DATA_DIR:
+            browser_link.refresh(DATA_DIR, port)
+            login = hotkey.starts_at_login()
+            if FROZEN and login and login != program_command('--background'):
+                hotkey.set_login(program_command('--background'))
+    except OSError as error:
+        request_logger(DATA_DIR).error('connections %s', type(error).__name__)
+
+
 def main():
-    global DATA_DIR
+    global DATA_DIR, _server
     parser = argparse.ArgumentParser()
-    parser.add_argument('--port', type=int, default=49183)
+    parser.add_argument('--port', type=int, default=launch.PORT)
     parser.add_argument('--no-browser', action='store_true')
     parser.add_argument('--data-dir')
     parser.add_argument('--exit-when-closed', action='store_true', help='with --no-browser: still stop when the last page closes (tests)')
+    parser.add_argument('--background', action='store_true', help='no window: started by the browser extension or at sign-in')
     # Older macOS passes -psn_… to apps opened from Finder.
     args = parser.parse_args([arg for arg in sys.argv[1:] if not arg.startswith('-psn_')])
     if args.data_dir:
         DATA_DIR = Path(args.data_dir).resolve()
+    args.no_browser |= args.background
     url = f'http://127.0.0.1:{args.port}'
     try:
-        server = Server(('127.0.0.1', args.port), Handler)
+        server = Server.on(_early, Handler) if _early else Server(('127.0.0.1', args.port), Handler)
     except OSError:
         server = None
         running = probe(url)  # loopback only: is it Leaf, and which build?
@@ -2687,25 +2999,30 @@ def main():
                     open_app(url)
                 return
         if server is None:
+            if args.background:
+                raise SystemExit(1)   # nobody asked for a window: no dialog either
             alert(f'本地端口被其他程序占用。请关闭占用 {args.port} 端口的程序后重试。')
             raise SystemExit(1)
     initialize()
-    instance = {'pid':os.getpid(), 'port':args.port, 'build':BUILD_ID, 'token':TOKEN}
-    try:
-        instance_file().write_text(json.dumps(instance), encoding='utf-8')
-    except OSError:
-        pass
-    if not args.no_browser or args.exit_when_closed:
+    _server = server
+    write_instance()
+    if not args.no_browser or args.exit_when_closed or args.background:
         # Closing the last window stops the service (see Presence).
-        server.presence = Presence(lambda: threading.Thread(target=server.shutdown, daemon=True).start())
+        server.presence = Presence(lambda: threading.Thread(target=server.shutdown, daemon=True).start(),
+                                   resident=lambda: bool(_desktop and _desktop.key))
+        if args.background:
+            server.presence.hold()
+        threading.Thread(target=start_connections, args=(args.port,), daemon=True).start()
     threading.Thread(target=keep_model_fresh, daemon=True).start()
-    if not args.no_browser:
-        threading.Timer(0.2, open_app, (url,)).start()
+    if not args.no_browser and not _early:
+        open_app(url)                  # the port is open; the page waits the moment until it is served
     try:
         server.serve_forever(poll_interval=0.3)
     except KeyboardInterrupt:
         pass
     finally:
+        if _desktop:
+            _desktop.stop()    # takes the tray icon away
         server.server_close()
         try:
             if json.loads(instance_file().read_text(encoding='utf-8')).get('pid') == os.getpid():

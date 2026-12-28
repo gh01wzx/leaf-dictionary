@@ -49,7 +49,7 @@ async function loadReview({focus = null, manual = false} = {}) {
   const request = reviewRequest.start();
   review = {card:null, shown:false, busy:false, loading:true};
   const box = $('#review-content');
-  if (!box.firstElementChild) box.innerHTML = '<div class="skeleton glass tall"><span></span><span></span><span></span></div>';
+  if (!box.firstElementChild) box.innerHTML = '<div class="skeleton tall"><span></span><span></span><span></span></div>';
   try {
     await api('day-plan', {});
     if (!request.current()) return;
@@ -59,6 +59,8 @@ async function loadReview({focus = null, manual = false} = {}) {
     const {card, stats} = await api('review?' + params, undefined, request.signal);
     if (!request.current()) return;
     const complete = {...statsData, ...stats};
+    // The quick answer has no week; today's bar follows the goal, which counts the same words.
+    if (complete.week && complete.today in complete.week) complete.week = {...complete.week, [complete.today]: complete.goal.done};
     renderStats(complete);
     review = {card, shown:false, busy:false, loading:false, clock:card ? new StudyClock() : null};
     if (card) {
@@ -73,10 +75,11 @@ async function loadReview({focus = null, manual = false} = {}) {
       renderReviewDone(complete);
     }
     // History and forecasts are separate from the quick next-card response.
-    if (!card || $('#review-overview').open || !statsData.week) refreshStats().catch(() => {});
+    if (!statsData.week) refreshStats({force: true}).catch(() => {});        // one asked for earlier would come too late to count
+    else if (!card || $('#review-overview').open) refreshStats().catch(() => {});
   } catch (error) {
     if (request.current() && error.name !== 'AbortError') {
-      box.innerHTML = `<div class="notice glass"><p>${escapeHTML(error.message)}</p><button class="button secondary" id="retry-review">重新加载</button></div>`;
+      box.innerHTML = `<div class="notice"><p>${escapeHTML(error.message)}</p><button class="button secondary" id="retry-review">重新加载</button></div>`;
     }
   } finally { if (request.current()) review.loading = false; }
 }
@@ -108,12 +111,12 @@ function renderReviewCard(card) {
         ${card.target_needs_review ? '<p class="muted small">原目标义项已变化，当前练习核心意思。可在生词本重新选择。</p>' : ''}
         <button class="button primary" id="reveal">翻开答案 <kbd>空格</kbd></button>`;
   }
-  $('#review-content').innerHTML = `<article class="review-card glass strong" data-mode="${card.mode}">
+  $('#review-content').innerHTML = `<article class="review-card surface" data-mode="${card.mode}">
     <div class="review-top"><span class="mode-tag">${tag}</span></div><div class="review-prompt">${prompt}</div>
     <div id="review-answer" class="review-answer" hidden></div>
     <div class="button-row" id="study-disposition"><button class="link-button" id="study-defer">今天先放下</button>
     <button class="link-button" id="study-report">题目不合适</button></div></article>
-    <div id="rating-dock" class="rating-dock glass strong" hidden><div class="rating-buttons">
+    <div id="rating-dock" class="rating-dock" hidden><div class="rating-buttons">
     ${RATINGS.map(([n, label, help]) => `<button class="rate r${n}" data-rating="${n}"><kbd>${n}</kbd><strong>${label}</strong><small>${help}</small></button>`).join('')}</div>
     <p class="muted small rating-tip">按翻开答案之前的回忆评分。</p></div>`;
   (cloze ? $('#cloze-input') : $('#reveal'))?.focus({preventScroll:true});
@@ -346,14 +349,13 @@ function renderReviewDone(stats) {
     : ready ? '<button class="button primary" id="retry-review">继续学习</button>'
     : plan.batch ? `<div class="stepper extra-stepper"><button class="icon-button" data-extra-by="-5" aria-label="少加 5 个">−</button><input id="extra-count" type="number" min="1" max="${plan.available}" step="1" value="${plan.batch}" aria-label="${plan.held ? '要再复习的词数' : '要加学的新词数'}"><button class="icon-button" data-extra-by="5" aria-label="多加 5 个">＋</button></div>
       <button class="button primary continue-learning" data-extra-new="${plan.batch}">${icon('plus')}<span>${Study.extraLabel(q, plan.batch)}</span></button>`
-    : '<button class="button primary" data-view="lookup">继续阅读</button>';
+    : '<button class="button primary" data-view="read">去读书</button>';
   const tomorrow = Object.values(stats.forecast || {})[0] || 0;
   const next = !ready && stats.active ? (tomorrow ? `明天约有 ${tomorrow} 个词到期。` : q.next_due ? `下一次复习：${dateLabel(q.next_due)}。` : '') : '';
-  $('#review-content').innerHTML = `<div class="done glass strong">
-    <div class="done-icon ${g.met_goal ? 'ok' : ''}">${icon(g.met_goal ? 'check' : q.next_due ? 'clock' : 'leaf')}</div>
+  $('#review-content').innerHTML = `<div class="done">
     <h2>${!ready && pending ? '当前可做任务已结束' : plan.title}</h2><p class="muted done-description">${!ready && pending ? '还有词留待后续巩固。' : plan.description}${!ready && q.looked_up_words ? `<br>今天查过 ${q.looked_up_words} 个到期的词，刚看过答案不算数，留到明天再考。` : ''}</p>
     ${stats.total ? `<div class="done-progress"><strong>${g.done}</strong><span>个词今天已学<span class="muted small">每日目标 ${g.target} 个 · 最低 ${g.minimum} 个</span></span>${g.met_goal ? '<span class="pill ok">目标达成</span>' : ''}</div>` : ''}
-    <div class="done-actions">${action}${q.manual_tasks ? '<button class="button secondary" id="practice-one">再练一个</button>' : ''}${stats.total && stats.active && (plan.batch || ready) ? '<button class="button ghost" data-view="lookup">回到阅读</button>' : ''}</div>
+    <div class="done-actions">${action}${q.manual_tasks ? '<button class="button secondary" id="practice-one">再练一个</button>' : ''}${stats.total && stats.active && (plan.batch || ready) ? '<button class="button ghost" data-view="read">去读书</button>' : ''}</div>
     ${plan.batch && stats.active ? `<p class="muted small" id="extra-cost">${Study.extraCost(q, plan.batch)}</p>
       <p class="muted small">${plan.held ? '等得最久的先来' : `还有 ${q.new_total} 个未学新词，从最常用的开始加`} · 一次最多 ${plan.available} 个</p>` : ''}
     ${next ? `<div class="next-review">${icon('clock')}<span>${next}</span></div>` : ''}

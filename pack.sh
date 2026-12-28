@@ -3,6 +3,8 @@
 #   ./pack.sh              build Leaf.app next to data/ and smoke-test it on disposable data
 #   ./pack.sh --test       also run the unit and front-end tests first
 #   ./pack.sh --no-smoke   skip the packaged smoke test
+#   ./pack.sh --with-data  put the dictionaries inside Leaf.app (for the download: macOS runs a freshly
+#                          downloaded app from another place, where a data folder beside it is not found)
 # PyInstaller goes into build/mac-venv, so the system Python stays untouched.
 # If packaging or the smoke test fails, the previous Leaf.app is restored.
 set -euo pipefail
@@ -10,12 +12,14 @@ cd "$(dirname "$0")"
 root="$PWD"
 started=$SECONDS
 run_tests=0
+with_data=()
 smoke=1
 for option in "$@"; do
   case "$option" in
     --test) run_tests=1 ;;
     --no-smoke) smoke=0 ;;
-    *) echo "Unknown option: $option (use --test or --no-smoke)" >&2; exit 2 ;;
+    --with-data) with_data=(--add-data "$root/data/dictionary.sqlite3:data" --add-data "$root/data/learner.sqlite3:data") ;;
+    *) echo "Unknown option: $option (use --test, --no-smoke or --with-data)" >&2; exit 2 ;;
   esac
 done
 step() { printf '\033[36m==> %s\033[0m\n' "$1"; }
@@ -49,7 +53,7 @@ if [ "$run_tests" = 1 ]; then
   step 'Running unit tests'
   "$python" -m unittest discover -s tests
   step 'Running front-end tests'
-  node --test tests/test_requests.cjs tests/test_study.cjs
+  node --test tests/test_requests.cjs tests/test_study.cjs tests/test_reading.cjs
 fi
 
 app="$root/Leaf.app"
@@ -72,14 +76,16 @@ step 'Packaging Leaf.app'
 # Small files travel inside Leaf.app. The two large dictionaries (about 180 MB) stay in
 # the data folder next to Leaf.app, the same layout as Leaf.exe on Windows.
 rm -rf "$root/build/mac-dist"
+"$python" scripts/pack_web.py || fail 'Could not collect the web files.'
 PYTHONPATH="$root/vendor" "$venv/bin/python" -m PyInstaller --noconfirm --log-level WARN --windowed --name Leaf \
   --osx-bundle-identifier local.leaf.dictionary \
   --distpath "$root/build/mac-dist" --workpath "$root/build/mac-work" --specpath "$root/build/mac" \
   --paths "$root/vendor" --hidden-import fsrs --exclude-module fsrs.optimizer \
   --exclude-module torch --exclude-module pandas --exclude-module numpy \
-  --add-data "$root/web:web" --add-data "$root/data/manifest.json:data" --add-data "$root/data/insights.json:data" \
+  --add-data "$root/build/web:web" --add-data "$root/extension:extension" --add-data "$root/data/manifest.json:data" --add-data "$root/data/insights.json:data" \
   --add-data "$root/licenses:licenses" --add-data "$root/definitions/core.json:definitions" \
   --add-data "$root/definitions/variants.json:definitions" --add-data "$root/definitions/gist.json:definitions" \
+  ${with_data[@]+"${with_data[@]}"} \
   "$root/app.py" || fail 'Packaging failed.'
 mv "$root/build/mac-dist/Leaf.app" "$app" || fail 'Could not move Leaf.app into place.'
 

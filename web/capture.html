@@ -1,0 +1,24 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="leaf-token" content="__CSRF_TOKEN__">
+  <meta name="color-scheme" content="light dark">
+  <title>Leaf 查词</title>
+  <link rel="icon" href="/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="/style.css?v=__BUILD__">
+  <link rel="stylesheet" href="/capture.css?v=__BUILD__">
+  <script src="/requests.js?v=__BUILD__" defer></script>
+  <script src="/passage.js?v=__BUILD__" defer></script>
+  <script src="/card.js?v=__BUILD__" defer></script>
+  <script src="/capture.js?v=__BUILD__" defer></script>
+</head>
+<body class="capture">
+  <form id="ask" role="search"><label class="sr-only" for="word">英文单词或短语</label><input id="word" class="field" lang="en" spellcheck="false" autocomplete="off" maxlength="120" placeholder="输入一个词"><button class="button secondary" type="submit">查词</button></form>
+  <section id="passage" hidden><p class="muted small">点句子里的词</p><p id="words" class="context-words" lang="en"></p></section>
+  <p id="hint" class="muted" role="status"></p>
+  <main id="card"></main>
+  <details id="more" hidden><summary>加上原句</summary><textarea id="sentence" rows="3" maxlength="3000" lang="en" aria-label="原句" placeholder="把这句原文粘贴到这里"></textarea></details>
+</body>
+</html>
