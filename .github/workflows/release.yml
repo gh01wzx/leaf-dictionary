@@ -1,0 +1,82 @@
+name: Release
+
+# A tag such as v2.1.1 builds Leaf for Windows and macOS from that commit, checks each download
+# the way a new user meets it (unpacked in an empty folder), and prepares a draft release.
+on:
+  push:
+    tags: ['v*']
+
+permissions:
+  contents: read
+
+jobs:
+  windows:
+    runs-on: windows-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Build
+        shell: pwsh
+        run: |
+          python -m pip install pyinstaller
+          ./build.ps1 -NoSmoke
+          python scripts/release_zip.py
+      - name: Check the download
+        shell: pwsh
+        run: |
+          Expand-Archive build/Leaf-*-windows.zip "$env:RUNNER_TEMP/new"
+          python tests/packaged_smoke.py --allow-missing-voice --program "$env:RUNNER_TEMP/new/Leaf/Leaf.exe"
+      - uses: actions/upload-artifact@v4
+        with:
+          name: windows
+          path: build/Leaf-*-windows.zip
+          compression-level: 0
+          retention-days: 3
+
+  macos:
+    runs-on: macos-latest
+    timeout-minutes: 25
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Build
+        run: |
+          ./pack.sh --no-smoke --with-data
+          mkdir -p build
+          version="$(sed -n "s/^VERSION = '\(.*\)'/\1/p" app.py)"
+          ditto -c -k --keepParent Leaf.app "build/Leaf-$version-macos-arm64.zip"
+      - name: Check the download
+        run: |
+          ditto -x -k build/Leaf-*-macos-arm64.zip "$RUNNER_TEMP/new"
+          codesign --verify --deep --strict "$RUNNER_TEMP/new/Leaf.app"
+          python tests/packaged_smoke.py --allow-missing-voice --program "$RUNNER_TEMP/new/Leaf.app/Contents/MacOS/Leaf"
+      - uses: actions/upload-artifact@v4
+        with:
+          name: macos
+          path: build/Leaf-*-macos-arm64.zip
+          compression-level: 0
+          retention-days: 3
+
+  release:
+    needs: [windows, macos]
+    runs-on: ubuntu-latest
+    permissions:
+      contents: write
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/download-artifact@v4
+        with:
+          path: files
+          merge-multiple: true
+      - name: Prepare the draft
+        env:
+          GH_TOKEN: ${{ github.token }}
+          TAG: ${{ github.ref_name }}
+        run: |
+          (cd files && sha256sum *.zip | tee SHA256SUMS.txt)
+          gh release create "$TAG" --draft --verify-tag --title "Leaf ${TAG#v}" --notes-file "docs/releases/$TAG.md" files/*
