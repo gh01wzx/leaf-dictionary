@@ -14,9 +14,11 @@
   --fill-strong: rgba(60, 72, 64, .14);
   --text: #1c1f1d;
   --text-2: #434843;
-  --text-3: #6a706b;
+  --text-3: #5f6560;
   --accent: #157a4a;
-  /* Two greens: --accent for words and thin lines, --solid for whole faces such as buttons, which on a dark page must be deep. */
+  /* Two greens: --accent for words and thin lines, which must stand out from the greys; --solid for whole faces such as buttons, deep
+     enough on a dark page for white letters. Three strengths of text: what is read, what explains it, labels. On dark pages count
+     APCA, not the older ratio: at least 75, 75 and 60, and the greens well apart from the label grey. */
   --solid: #157a4a;
   --solid-hover: #0f6a3e;
   --on-solid: #fff;
@@ -54,10 +56,10 @@
     --desk: #0c0e0d; --bg: #191c1a; --side: #1b1f1d; --surface: #222624; --raise: #2a2f2c;
     --hairline: rgba(255, 255, 255, .09); --hairline-strong: rgba(255, 255, 255, .17);
     --fill: rgba(255, 255, 255, .065); --fill-strong: rgba(255, 255, 255, .13);
-    --text: #ebedea; --text-2: #c6cac6; --text-3: #979d98;
-    --accent: #7fb094; --accent-soft: rgba(127, 176, 148, .13); --solid: #28583f; --solid-hover: #31694c; --on-solid: #e4eee7; --bar: #4a7f62; --lip: rgba(255, 255, 255, .13);
-    --mark: rgba(255, 214, 10, .27); --spot: #ffcf48; --known: #1b5c3b; --ok: #7fb094; --warn: #e7a546; --bad: #ff8076;
-    --r1: #ff8076; --r2: #e7a546; --r3: #7fb094; --r4: #7ab4ff; --goal-below: #e7a546;
+    --text: #f1f3f0; --text-2: #d3d8d3; --text-3: #b5bcb6;
+    --accent: #6ccf9b; --accent-soft: rgba(108, 207, 155, .14); --solid: #2b7a52; --solid-hover: #33895e; --on-solid: #fff; --bar: #419a6d; --lip: rgba(255, 255, 255, .16);
+    --mark: rgba(255, 214, 10, .27); --spot: #ffcf48; --known: #1b5c3b; --ok: #6ccf9b; --warn: #f0b65f; --bad: #ffa29a;
+    --r1: #ffa29a; --r2: #f0b65f; --r3: #6ccf9b; --r4: #7ab4ff; --goal-below: #e7a546;
     --edge: rgba(255, 255, 255, .085); --gloss: linear-gradient(rgba(255, 255, 255, .06), rgba(255, 255, 255, 0) 70%);
     --low: inset 0 1px 0 var(--edge), 0 1px 2px rgba(0, 0, 0, .45); --sheet: inset 0 1px 0 var(--edge), 0 0 0 1px rgba(255, 255, 255, .055), 0 18px 36px -22px #000;
     --fall: rgba(0, 0, 0, .5); --shadow: inset 0 1px 0 rgba(255, 255, 255, .11), 0 2px 6px rgba(0, 0, 0, .35), 0 24px 54px -12px rgba(0, 0, 0, .85);
@@ -68,10 +70,10 @@
   --desk: #0c0e0d; --bg: #191c1a; --side: #1b1f1d; --surface: #222624; --raise: #2a2f2c;
   --hairline: rgba(255, 255, 255, .09); --hairline-strong: rgba(255, 255, 255, .17);
   --fill: rgba(255, 255, 255, .065); --fill-strong: rgba(255, 255, 255, .13);
-  --text: #ebedea; --text-2: #c6cac6; --text-3: #979d98;
-  --accent: #7fb094; --accent-soft: rgba(127, 176, 148, .13); --solid: #28583f; --solid-hover: #31694c; --on-solid: #e4eee7; --bar: #4a7f62; --lip: rgba(255, 255, 255, .13);
-  --mark: rgba(255, 214, 10, .27); --spot: #ffcf48; --known: #1b5c3b; --ok: #7fb094; --warn: #e7a546; --bad: #ff8076;
-  --r1: #ff8076; --r2: #e7a546; --r3: #7fb094; --r4: #7ab4ff; --goal-below: #e7a546;
+  --text: #f1f3f0; --text-2: #d3d8d3; --text-3: #b5bcb6;
+  --accent: #6ccf9b; --accent-soft: rgba(108, 207, 155, .14); --solid: #2b7a52; --solid-hover: #33895e; --on-solid: #fff; --bar: #419a6d; --lip: rgba(255, 255, 255, .16);
+  --mark: rgba(255, 214, 10, .27); --spot: #ffcf48; --known: #1b5c3b; --ok: #6ccf9b; --warn: #f0b65f; --bad: #ffa29a;
+  --r1: #ffa29a; --r2: #f0b65f; --r3: #6ccf9b; --r4: #7ab4ff; --goal-below: #e7a546;
   --edge: rgba(255, 255, 255, .085); --gloss: linear-gradient(rgba(255, 255, 255, .06), rgba(255, 255, 255, 0) 70%);
   --low: inset 0 1px 0 var(--edge), 0 1px 2px rgba(0, 0, 0, .45); --sheet: inset 0 1px 0 var(--edge), 0 0 0 1px rgba(255, 255, 255, .055), 0 18px 36px -22px #000;
   --fall: rgba(0, 0, 0, .5); --shadow: inset 0 1px 0 rgba(255, 255, 255, .11), 0 2px 6px rgba(0, 0, 0, .35), 0 24px 54px -12px rgba(0, 0, 0, .85);
@@ -84,13 +86,14 @@ html { height: 100%; -webkit-text-size-adjust: 100%; }
 body { margin: 0; min-height: 100%; background: var(--desk); color: var(--text); font: 15px/1.6 var(--font); -webkit-font-smoothing: antialiased; }
 button, input, textarea, select { font: inherit; color: inherit; }
 button { cursor: pointer; }
+::placeholder { color: var(--text-3); opacity: 1; }
 a { color: var(--accent); text-decoration: none; }
 a:hover { text-decoration: underline; }
 svg { display: block; width: 18px; height: 18px; flex: none; }
 h1, h2, h3 { font-family: var(--font-display); font-weight: 600; margin: 0; }
 p { margin: 0; }
 kbd { display: inline-block; min-width: 20px; text-align: center; font: 500 11.5px/1 var(--font-en); padding: 4px 5px; border-radius: 5px; background: var(--fill); color: var(--text-3); border: 1px solid var(--hairline); }
-.button kbd { background: transparent; border: 0; color: inherit; opacity: .7; padding: 0; min-width: 0; }
+.button kbd { background: transparent; border: 0; color: inherit; opacity: .88; padding: 0; min-width: 0; }
 mark { background: var(--mark); color: inherit; border-radius: 3px; padding: 0 1px; }
 :focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; border-radius: 6px; }
 .sr-only { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; }
@@ -289,6 +292,7 @@ textarea { width: 100%; resize: vertical; line-height: 1.55; }
 .speech.compact .speech-slow { display: none; }
 .core { padding: 16px 0 14px; border-top: 1px solid var(--hairline); }
 .core-head { display: flex; justify-content: space-between; align-items: center; gap: 10px; margin-bottom: 6px; }
+.core-head .link-button { color: var(--text-3); font-weight: 400; }
 .label { display: inline-flex; align-items: center; font-size: 13px; font-weight: 600; color: var(--text-3); }
 .gist { margin: 2px 0 12px; font-size: 16px; line-height: 1.7; }
 .gist-tag { display: block; font-size: 13px; font-weight: 600; color: var(--text-3); }
@@ -435,7 +439,7 @@ blockquote cite .link-button { padding: 0; font-size: 12.5px; }
 .rate { position: relative; display: grid; justify-items: center; gap: 2px; padding: 10px 24px; border-radius: var(--radius-m); border: 1px solid var(--hairline); background: var(--surface); box-shadow: var(--low); transition: background .12s, border-color .12s, transform .08s; }
 .rate strong { font-size: 15px; font-weight: 600; }
 .rate small { font-size: 12px; color: var(--text-3); text-align: center; line-height: 1.35; }
-.rate kbd { position: absolute; left: 8px; top: 8px; }
+.rate kbd { position: absolute; left: 8px; top: 8px; color: var(--text-2); }
 .rate.r1 strong { color: var(--r1); } .rate.r2 strong { color: var(--r2); } .rate.r3 strong { color: var(--r3); }
 .rate.r1:hover { border-color: var(--r1); } .rate.r2:hover { border-color: var(--r2); } .rate.r3:hover { border-color: var(--r3); }
 .rate.suggested { border-width: 2px; border-color: currentColor; }

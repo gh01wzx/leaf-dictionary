@@ -138,8 +138,8 @@ class ServerTests(TempData, unittest.TestCase):
         self.post('capture-ping', {'version':'<b>'}, app.CAPTURE_TOKEN, browser_link.EXTENSION_ORIGIN)
         self.assertEqual(app.connection_info()['browser']['seen']['version'], '1.0.0')
         for browser in ('edge', 'chrome', 'netscape'):
-            self.post('capture-ping', {'version':'1.2.2', 'browser':browser}, app.CAPTURE_TOKEN, browser_link.EXTENSION_ORIGIN)
-        self.assertEqual(app.connection_info()['browser']['seen']['in'], {'edge':'1.2.2', 'chrome':'1.2.2'})
+            self.post('capture-ping', {'version':'1.2.3', 'browser':browser}, app.CAPTURE_TOKEN, browser_link.EXTENSION_ORIGIN)
+        self.assertEqual(app.connection_info()['browser']['seen']['in'], {'edge':'1.2.3', 'chrome':'1.2.3'})
 
     def test_connecting_opens_the_guide_in_that_browser(self):
         with mock.patch.object(browser_link, 'browsers', return_value={'edge':'msedge.exe'}), mock.patch.object(browser_link, 'connect') as connect, \

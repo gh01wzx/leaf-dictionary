@@ -6,17 +6,17 @@
   --accent: #157a4a; --solid: #157a4a; --solid-hover: #0f6a3e; --on-solid: #fff; --bar: #157a4a; --lip: rgba(255, 255, 255, .28); --accent-soft: rgba(21, 122, 74, .12); --mark: rgba(255, 196, 0, .42); --spot: #ffd246; --known: #bfe6cd; --bad: #b92a22; --edge: rgba(255, 255, 255, .8); --gloss: linear-gradient(rgba(255, 255, 255, .15), rgba(255, 255, 255, 0) 70%); --low: inset 0 1px 0 var(--edge), 0 1px 2px rgba(40, 30, 10, .12);
   --fall: rgba(40, 30, 10, .2); --sheet: inset 0 1px 0 var(--edge), 0 0 0 1px var(--hairline), 0 16px 34px -24px rgba(40, 30, 10, .5); --shadow: inset 0 1px 0 var(--edge), 0 2px 6px rgba(40, 30, 10, .09), 0 22px 48px -14px rgba(40, 30, 10, .38);
 }
-.reader[data-paper="white"] { --desk: #e7e7e3; --bg: #fff; --side: #fafaf8; --text: #1a1a1a; --text-2: #444; --text-3: #6b6b6b; }
-.reader[data-paper="sepia"] { --desk: #e2d7c0; --spot: #ffc93c; --known: #bcdcb8; --bg: #f7f0e1; --side: #f5edda; --raise: #fdf8ed; --surface: #fdf8ed; --text: #372e22; --text-2: #564a3a; --text-3: #766952; }
-.reader[data-paper="green"] { --desk: #c9d5c4; --known: #a3d5ad; --bg: #e3ebdf; --side: #dfe8da; --raise: #f0f5ed; --surface: #f0f5ed; --text: #232d21; --text-2: #414d3e; --text-3: #5d6a59; }
+.reader[data-paper="white"] { --desk: #e7e7e3; --bg: #fff; --side: #fafaf8; --text: #1a1a1a; --text-2: #444; --text-3: #606060; }
+.reader[data-paper="sepia"] { --desk: #e2d7c0; --spot: #ffc93c; --known: #bcdcb8; --bg: #f7f0e1; --side: #f5edda; --raise: #fdf8ed; --surface: #fdf8ed; --text: #372e22; --text-2: #564a3a; --text-3: #665a44; }
+.reader[data-paper="green"] { --desk: #c9d5c4; --known: #a3d5ad; --bg: #e3ebdf; --side: #dfe8da; --raise: #f0f5ed; --surface: #f0f5ed; --text: #232d21; --text-2: #414d3e; --text-3: #4f5b4b; }
 .reader[data-paper="night"] {
   color-scheme: dark; --desk: #050606; --bg: #101211; --side: #121513; --surface: #1a1d1b; --raise: #232725; --hairline: rgba(255, 255, 255, .09); --hairline-strong: rgba(255, 255, 255, .17); --fill: rgba(255, 255, 255, .065); --fill-strong: rgba(255, 255, 255, .13);
-  --text: #c3c7c2; --text-2: #aab0ab; --text-3: #858c86; --accent: #74a088; --accent-soft: rgba(116, 160, 136, .13); --solid: #234c37; --solid-hover: #2b5c43; --on-solid: #d8e2db; --lip: rgba(255, 255, 255, .11); --mark: rgba(255, 214, 10, .27); --spot: #ecbe42; --known: #184e33; --bad: #ff8076;
+  --text: #d6dad5; --text-2: #c4cac5; --text-3: #b3bab4; --accent: #69ca98; --accent-soft: rgba(105, 202, 152, .13); --solid: #256a47; --solid-hover: #2d7a53; --on-solid: #f2f6f3; --bar: #37835d; --lip: rgba(255, 255, 255, .13); --mark: rgba(255, 214, 10, .27); --spot: #ecbe42; --known: #184e33; --bad: #ffa29a;
   --edge: rgba(255, 255, 255, .07); --gloss: linear-gradient(rgba(255, 255, 255, .05), rgba(255, 255, 255, 0) 70%); --low: inset 0 1px 0 var(--edge), 0 1px 2px rgba(0, 0, 0, .5); --sheet: inset 0 1px 0 var(--edge), 0 0 0 1px rgba(255, 255, 255, .05), 0 18px 36px -22px #000;
   --fall: rgba(0, 0, 0, .6); --shadow: inset 0 1px 0 rgba(255, 255, 255, .1), 0 2px 6px rgba(0, 0, 0, .4), 0 24px 54px -12px #000;
 }
 /* The word card lives in a shadow root and takes its colours from here. */
-.reader { --leaf-bg: transparent; --leaf-text: var(--text); --leaf-soft: var(--text-3); --leaf-line: var(--hairline-strong); --leaf-fill: var(--fill); --leaf-fill2: var(--accent-soft); --leaf-accent: var(--accent); --leaf-solid: var(--solid); --leaf-on: var(--on-solid); --leaf-lip: var(--lip); --leaf-spot: var(--spot); --leaf-ink: var(--ink); --leaf-gloss: var(--gloss); }
+.reader { --leaf-bg: transparent; --leaf-text: var(--text); --leaf-mid: var(--text-2); --leaf-soft: var(--text-3); --leaf-line: var(--hairline-strong); --leaf-fill: var(--fill); --leaf-fill2: var(--accent-soft); --leaf-accent: var(--accent); --leaf-solid: var(--solid); --leaf-on: var(--on-solid); --leaf-lip: var(--lip); --leaf-spot: var(--spot); --leaf-ink: var(--ink); --leaf-gloss: var(--gloss); }
 
 .reader-bar { display: flex; align-items: center; gap: 2px; padding: 0 10px; min-width: 0; }
 .bar-button { display: inline-flex; align-items: center; gap: 6px; height: 34px; padding: 0 9px; border: 0; border-radius: 8px; background: none; color: var(--text-3); font-size: 13.5px; flex: none; }
@@ -103,12 +103,12 @@
 .bubble .speech-button { height: 30px; min-width: 30px; padding: 0; margin: 0 -4px; }
 .bubble-form { font-size: 13px; color: var(--text-3); }
 .bubble-form b { font: 600 16px/1.4 var(--font-word); color: var(--text); margin-right: 7px; }
-.bubble-senses { list-style: none; margin: 0 7px; padding: 0; display: grid; gap: 5px; line-height: 1.5; font-size: 15px; }
+.bubble-senses { list-style: none; margin: 0 7px; padding: 0; display: grid; gap: 5px; line-height: 1.5; font-size: 15.5px; }
 .bubble-senses span { display: -webkit-box; -webkit-line-clamp: 2; -webkit-box-orient: vertical; overflow: hidden; }
 .bubble-senses li:only-child span { -webkit-line-clamp: 4; }
 .bubble-senses small { margin-right: 6px; font-size: 12.5px; color: var(--text-3); }
 .bubble-foot { display: flex; align-items: center; gap: 11px; min-height: 30px; margin: 8px 6px 0; font-size: 13px; color: var(--text-3); white-space: nowrap; }
-.bubble-foot .link-button { font-size: 13px; }
+.bubble-foot .link-button { font-size: 13px; color: var(--text-2); font-weight: 400; }   /* green is kept for the one button and for what is saved */
 .add-word { display: inline-flex; align-items: center; gap: 5px; height: 30px; padding: 0 12px 0 9px; border: 0; border-radius: var(--radius-s); background: var(--gloss), var(--solid); color: var(--on-solid); font-weight: 600; font-size: 13.5px; box-shadow: inset 0 1px 0 var(--lip), 0 1px 2px rgba(0, 0, 0, .25); transition: transform .08s; }
 .add-word:hover { background: var(--gloss), var(--solid-hover); }
 .add-word:disabled { opacity: .6; }
