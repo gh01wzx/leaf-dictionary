@@ -397,7 +397,7 @@ class BookTests(TempData, unittest.TestCase):
         self.assertEqual(app.bookshelf.delete({'id':added['id']})['books'], [])
         self.assertEqual(self.files(), [])
         # The same file finds its highlights again.
-        self.assertEqual([mark['text'] for mark in app.bookshelf.open(self.add(epub(), 'back.epub')['id'])['marks']], ['said'])
+        self.assertEqual([mark['text'] for mark in app.bookshelf.open(self.add(raw, 'back.epub')['id'])['marks']], ['said'])
 
     def test_what_cannot_be_read_says_why(self):
         for raw, name, reason in ((epub(encrypted=True), 'a.epub', 'DRM'), (b'PK\x03\x04 cut off', 'b.epub', '完整'), (b'x', 'c.pdf', '完整'), (b' \n ', 'd.txt', '没有文字')):
