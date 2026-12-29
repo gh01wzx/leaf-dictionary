@@ -2296,7 +2296,7 @@ SCRIPT = 'text/javascript; charset=utf-8'
 ASSETS = {'/':('index.html', 'text/html; charset=utf-8'), '/app.js':('app.js', SCRIPT),
     '/capture':('capture.html', 'text/html; charset=utf-8'), '/capture.js':('capture.js', SCRIPT), '/capture.css':('capture.css', 'text/css; charset=utf-8'),
     '/passage.js':('passage.js', SCRIPT), '/marks.js':('marks.js', SCRIPT), '/card.js':('card.js', SCRIPT), '/reader.js':('reader.js', SCRIPT),
-    '/connect.js':('connect.js', SCRIPT), '/window.js':('window.js', SCRIPT), '/motion.js':('motion.js', SCRIPT), '/pages.js':('pages.js', SCRIPT), '/shelf.js':('shelf.js', SCRIPT), '/translate.js':('translate.js', SCRIPT),
+    '/connect.js':('connect.js', SCRIPT), '/window.js':('window.js', SCRIPT), '/motion.js':('motion.js', SCRIPT), '/groups.js':('groups.js', SCRIPT), '/pages.js':('pages.js', SCRIPT), '/shelf.js':('shelf.js', SCRIPT), '/translate.js':('translate.js', SCRIPT),
     '/reader.css':('reader.css', 'text/css; charset=utf-8'),
     '/install':('install.html', 'text/html; charset=utf-8'), '/install.js':('install.js', SCRIPT), '/install.css':('install.css', 'text/css; charset=utf-8'),
     '/pdf/pdf.min.mjs':('pdf/pdf.min.mjs', SCRIPT), '/pdf/pdf.worker.min.mjs':('pdf/pdf.worker.min.mjs', SCRIPT),

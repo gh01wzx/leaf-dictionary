@@ -287,7 +287,7 @@ textarea { width: 100%; resize: vertical; line-height: 1.55; }
 .result-actions { display: flex; gap: var(--s8); align-items: center; padding-top: var(--s6); }
 .word-line { display: flex; align-items: center; gap: var(--s12); flex-wrap: wrap; }
 .headword { font: 500 var(--t-hero)/1.15 var(--font-head); letter-spacing: -.02em; word-break: break-word; }
-.headword:focus { outline: none; }
+.headword:focus, .review-answer:focus { outline: none; }
 .word-meta { display: flex; flex-wrap: wrap; gap: var(--s4) var(--s12); align-items: center; margin-top: var(--s4); color: var(--text-3); font-size: var(--t-label); }
 .phonetic { font-family: "Segoe UI", "Lucida Sans Unicode", "Arial Unicode MS", var(--font-en); color: var(--text-2); }
 .speech { display: inline-flex; gap: var(--s2); }
@@ -546,7 +546,7 @@ dialog::backdrop { background: var(--veil); }
 .setting p { margin-top: var(--s2); }
 .setting > .link-button, .setting > .button, .setting > .pill { flex: none; white-space: nowrap; }
 .stepper { display: inline-flex; align-items: center; height: var(--high); border: 1px solid var(--hairline); border-radius: var(--radius-s); background: var(--raise); box-shadow: var(--low); flex: none; overflow: hidden; }
-.stepper input { width: 46px; text-align: center; border: 0; background: transparent; font: 600 var(--t-body) var(--font-en); outline: none; -moz-appearance: textfield; }
+.stepper input { align-self: stretch; width: 46px; text-align: center; border: 0; background: transparent; font: 600 var(--t-body) var(--font-en); outline: none; -moz-appearance: textfield; }
 .stepper input::-webkit-inner-spin-button { -webkit-appearance: none; }
 .stepper .icon-button { height: 100%; border-radius: 0; }
 .science strong { color: var(--text); }
@@ -670,4 +670,21 @@ dialog:not([open]) { pointer-events: none; }
 @starting-style { dialog[open] { opacity: 0; translate: var(--from); } .sheet[open] { opacity: 1; } dialog[open]::backdrop { opacity: 0; } }
 @media (prefers-reduced-motion: reduce) {
   *, *::before, *::after, *::backdrop { animation-duration: .01ms !important; transition-duration: .01ms !important; }
+}
+
+/* ---------------------------------------------------------------- the system's high contrast */
+/* The system takes away every ground, shadow and colour of ours, so what is chosen, how far a bar has come and where a
+   sheet ends are drawn again with its own colours. Nothing here is used otherwise. */
+@media (forced-colors: active) {
+  .surface, .bubble, .toast, .rating-dock, dialog { border: 1px solid CanvasText; }
+  :is(.nav-item, .tabbar button).active, .settings-nav [aria-selected="true"], .segmented button[aria-checked="true"] { forced-color-adjust: none; background: Highlight; color: HighlightText; }
+  .segmented [aria-checked="true"]::after { display: none; }
+  .tabs [aria-selected="true"]::after, .meter span, .goal-bar span, .forecast-track span, .bar-track span { forced-color-adjust: none; background: Highlight; }
+  .meter, .goal-bar, .forecast-track { outline: 1px solid CanvasText; }
+  .switch span:first-of-type { border: 1px solid ButtonText; }
+  .switch span:first-of-type::after { top: 2px; left: 2px; forced-color-adjust: none; background: ButtonText; }
+  .switch input:checked + span { forced-color-adjust: none; background: Highlight; } .switch input:checked + span::after { background: HighlightText; }
+  .ring-track { stroke: GrayText; } .ring-value { stroke: Highlight; }
+  .button.primary { border: 2px solid ButtonText; }
+  mark { forced-color-adjust: none; background: Mark; color: MarkText; }
 }

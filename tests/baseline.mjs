@@ -227,10 +227,35 @@ try {
     await page.send('Emulation.setEmulatedMedia', {features: []});
     await page.js(`document.querySelector('#reader-options').hidden || document.querySelector('#reader-look').click()`); await sleep(250);
   });
+  await check('the keyboard: arrows inside tabs and choices, and it comes back to the button', async () => {
+    const at = () => page.js(`(el => el.id || el.dataset.shelf || el.dataset.panel || el.dataset.side || el.dataset.value || el.dataset.themeChoice || el.tagName)(document.activeElement)`);
+    // In the book: after a click of the mouse the arrows turn the page, after Tab they go through the tabs.
+    const middle = await page.js(`(() => { const r = document.querySelector('[data-side="words"]').getBoundingClientRect(); return [r.x + r.width / 2, r.y + r.height / 2]; })()`);
+    await page.click(...middle); const before = await place(); await page.key('ArrowRight'); await sleep(200); assert.notEqual(await place(), before, 'the page turns'); assert.equal(await page.js(`document.querySelector('[data-side="words"]').ariaSelected`), 'true');
+    await page.key('ArrowLeft'); await sleep(200);
+    await page.js(`document.querySelector('#reader-look').focus()`); await page.key('Tab'); assert.equal(await at(), 'reader-side');
+    await page.js(`document.querySelector('[data-side="words"]').focus()`); const still = await place(); await page.key('ArrowRight'); assert.equal(await at(), 'marks'); await page.key('ArrowRight'); assert.equal(await at(), 'word'); assert.equal(await place(), still, 'the page stays');
+    await page.js(`document.querySelector('#reader-look').focus()`); await page.key('Enter'); await sleep(200); assert.ok(await page.js(`document.querySelector('#reader-options').contains(document.activeElement)`), 'the choices have the keyboard');
+    await page.key('Tab'); await page.key('Tab'); assert.equal(await at(), 'auto', 'one stop for the papers');
+    await page.key('Tab'); assert.equal(await at(), 'pages'); await page.key('ArrowRight'); await sleep(300); assert.equal(await at(), 'scroll', 'the choice keeps the keyboard'); await page.key('ArrowLeft'); await sleep(300); assert.equal(await at(), 'pages');
+    await page.key('Escape'); assert.equal(await at(), 'reader-look');
+    await page.js(`document.querySelector('#reader-contents').focus()`); await page.key('Enter'); await sleep(250); await page.js(`document.querySelector('#drawer-close').focus()`); await page.key('Enter'); assert.equal(await at(), 'reader-contents');
+    await page.js(`document.querySelector('#paper').focus()`); await page.click(...middle); await press('[data-side="word"]');
+  });
   await check('F08 the place is kept, Back closes the book', async () => {
     for (let i = 0; i < 3; i++) { await page.key('d'); await sleep(200); }
     const at = await place(); await press('#reader-back'); await page.until(`!Reader.isOpen`); await sleep(500); await press('#now-book button, #book-list .book-open'); await page.until(`Reader.isOpen`); await sleep(700); assert.equal(await place(), at);
     await page.js(`history.back()`); await page.until(`!Reader.isOpen`);
+  });
+  await check('the keyboard outside a book; the system\'s high contrast shows what is chosen', async () => {
+    const at = () => page.js(`document.activeElement.dataset.shelf || document.activeElement.dataset.panel || document.activeElement.dataset.themeChoice || document.activeElement.tagName`);
+    await view('read'); await page.js(`document.querySelector('[data-shelf="books"]').focus()`); await page.key('ArrowRight'); await sleep(200); assert.equal(await at(), 'marks'); assert.ok(await shown('#marks-panel')); await page.key('ArrowLeft'); await sleep(200); assert.equal(await at(), 'books');
+    await view('settings'); await press('[data-panel="study"]'); await page.key('ArrowDown'); assert.equal(await at(), 'look'); assert.ok(await shown('#panel-look'));
+    await page.js(`document.querySelector('#setting-theme [aria-checked="true"]').focus()`); const was = await at(); await page.key('ArrowRight'); await sleep(100); assert.notEqual(await at(), was); assert.equal(await page.js(`document.activeElement.ariaChecked`), 'true'); await page.key('ArrowLeft'); await sleep(100); assert.equal(await at(), was);
+    const grounds = () => page.js(`[...document.querySelectorAll('#setting-theme button, #settings-nav button')].map(el => getComputedStyle(el).backgroundColor + ' ' + (el.ariaChecked || el.ariaSelected))`);
+    await page.send('Emulation.setEmulatedMedia', {features: [{name: 'forced-colors', value: 'active'}]}); await sleep(300);
+    for (const choice of await grounds()) assert.equal(/, 0\) |rgb\(255, 255, 255\) |rgb\(0, 0, 0\) /.test(choice), !choice.endsWith('true'), choice);
+    await page.send('Emulation.setEmulatedMedia', {features: []}); await press('[data-panel="study"]');
   });
   await check('F13 the small window and the guide', async () => {
     await page.go(leaf.url + '/capture'); await screen('capture'); await page.go(leaf.url + '/install?in=edge'); await screen('install'); await page.go(leaf.url);

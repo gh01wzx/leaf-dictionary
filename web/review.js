@@ -113,7 +113,7 @@ function renderReviewCard(card) {
   }
   $('#review-content').innerHTML = `<article class="review-card surface" data-mode="${card.mode}">
     <div class="review-top"><span class="mode-tag">${tag}</span></div><div class="review-prompt">${prompt}</div>
-    <div id="review-answer" class="review-answer" hidden></div>
+    <div id="review-answer" class="review-answer" tabindex="-1" hidden></div>
     <div class="button-row" id="study-disposition"><button class="link-button" id="study-defer">今天先放下</button>
     <button class="link-button" id="study-report">题目不合适</button></div></article>
     <div id="rating-dock" class="rating-dock" hidden><div class="rating-buttons">
@@ -133,6 +133,7 @@ function revealAnswer() {
     '<form class="own-sentence" id="own-sentence"><label for="own-sentence-text">记录一个例句</label><div class="inline-field"><input id="own-sentence-text" maxlength="500" lang="en"><button class="button secondary" type="submit">保存</button></div></form>';
   section.hidden = false;
   bindFolds(section);
+  if (document.activeElement === $('#reveal')) section.focus({preventScroll:true});      // Tab goes on into the answer
   $('#reveal').remove();
   $('#rating-dock').hidden = false;
   // Hear the word with its meaning. A device without a voice stays quiet; a sound already playing goes on.

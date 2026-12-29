@@ -388,7 +388,8 @@ const Reader = (() => {
     if (chapter || isPDF()) moved(false, true);
   }
   function showDrawer(which) {
-    const el = $('#reader-drawer'), open = Boolean(which);
+    const el = $('#reader-drawer'), open = Boolean(which), inside = el.contains(document.activeElement);
+    if (!open) LeafGroups.giveBack(el, $(drawer === 'find' ? '#reader-find' : '#reader-contents'));
     el.hidden = !open; root().classList.toggle('finding', open && which === 'find');      // the page moves aside, so that no hit lies under the list
     $('#reader-contents').setAttribute('aria-expanded', String(open && which === 'contents'));
     if (!open) { paint('leaf-find', []); find = null; return; }
@@ -396,7 +397,10 @@ const Reader = (() => {
     $$('#reader-drawer [data-drawer]').forEach(b => b.setAttribute('aria-selected', String(b.dataset.drawer === which)));
     $('#reader-toc').hidden = which !== 'contents'; $('#reader-search').hidden = which !== 'find';
     if (which === 'find') { $('#find-text').focus(); $('#find-text').select(); }
-    else $('#reader-toc [aria-current]')?.scrollIntoView({block: 'center'});
+    else {
+      $('#reader-toc [aria-current]')?.scrollIntoView({block: 'center'});
+      if (LeafGroups.byKeyboard && !inside) $('#reader-toc [aria-current], #reader-toc button')?.focus({preventScroll: true});
+    }
   }
   let findTimer = null, findRequest = 0;
   async function search() {
@@ -1022,7 +1026,11 @@ const Reader = (() => {
     // The same controls as before keep their place and the keyboard; only what is chosen changes.
     const box = $('#reader-options'), next = document.createElement('template'); next.innerHTML = html;
     const controls = root => [...root.querySelectorAll('button, input, output')], name = el => [el.tagName, el.dataset.look, el.dataset.value, el.dataset.size].join(), now = controls(box), then = controls(next.content);
-    if (now.map(name).join(' ') !== then.map(name).join(' ')) { box.replaceChildren(next.content); return; }
+    if (now.map(name).join(' ') !== then.map(name).join(' ')) {
+      const at = box.contains(document.activeElement) && name(document.activeElement);
+      box.replaceChildren(next.content); if (at) controls(box).find(el => name(el) === at)?.focus();
+      return;
+    }
     now.forEach((el, i) => {
       if (el.tagName === 'INPUT') el.checked = then[i].checked;
       else if (el.tagName === 'OUTPUT') el.textContent = then[i].textContent;
@@ -1050,7 +1058,7 @@ const Reader = (() => {
     else { const at = FONTS.findIndex(size => size >= look.size); look.size = FONTS[Math.max(0, Math.min(FONTS.length - 1, at + by))]; remember(); dismiss(); dress(); layout(); }
     if (!$('#reader-options').hidden) drawOptions();
   }
-  function closeOptions() { $('#reader-options').hidden = true; $('#reader-look').setAttribute('aria-expanded', 'false'); }
+  function closeOptions() { LeafGroups.giveBack($('#reader-options'), $('#reader-look')); $('#reader-options').hidden = true; $('#reader-look').setAttribute('aria-expanded', 'false'); }
 
   // ---------------------------------------------------------------- keys, wheel, touch
   function key(event) {
@@ -1238,11 +1246,16 @@ const Reader = (() => {
     on('#reader-find', 'click', () => showDrawer($('#reader-drawer').hidden || drawer !== 'find' ? 'find' : false));
     on('#drawer-close', 'click', () => showDrawer(false));
     on('#reader-side', 'click', () => showPanel(!panelShown()));
-    on('#reader-look', 'click', () => { const open = $('#reader-options').hidden; closeOptions(); if (open) { drawOptions(); $('#reader-options').hidden = false; $('#reader-look').setAttribute('aria-expanded', 'true'); } });
+    on('#reader-look', 'click', () => { const open = $('#reader-options').hidden; closeOptions(); if (open) { drawOptions(); $('#reader-options').hidden = false; $('#reader-look').setAttribute('aria-expanded', 'true'); if (LeafGroups.byKeyboard) $('#reader-options button').focus(); } });
+    on('#reader-options', 'keydown', event => {              // Tab past either end puts the choices away, back to their button
+      if (event.key !== 'Tab') return;
+      const stops = $$('#reader-options button, #reader-options input').filter(el => el.tabIndex >= 0);
+      if (document.activeElement === stops.at(event.shiftKey ? 0 : -1)) { event.preventDefault(); closeOptions(); }
+    });
     on('#reader-drawer', 'click', event => {
       const tab = event.target.closest('[data-drawer]'), entry = event.target.closest('[data-entry]'), hit = event.target.closest('[data-hit]');
       if (tab) showDrawer(tab.dataset.drawer);
-      if (entry) { showDrawer(false); return jump(book.toc[entry.dataset.entry]); }
+      if (entry) { showDrawer(false); paper().focus({preventScroll: true}); return jump(book.toc[entry.dataset.entry]); }
       if (hit) return openHit(find[hit.dataset.hit]);
     });
     on('#find-form', 'submit', event => { event.preventDefault(); return search(); });
