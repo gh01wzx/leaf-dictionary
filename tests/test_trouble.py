@@ -173,5 +173,29 @@ class RunningTests(helpers.TempData, unittest.TestCase):
             self.assertIn('空的', answer['error'])
 
 
+class SleepTests(unittest.TestCase):
+    def test_a_computer_that_slept_finds_its_window_still_open(self):
+        """The watcher may wake before the page has reported again; hours asleep are not hours without a page."""
+        clock, waits, stopped = [1000.0], threading.Semaphore(0), threading.Event()
+        class Pause:
+            def wait(self, seconds):
+                waits.acquire(timeout=5)
+        with mock.patch.object(app, 'monotonic', lambda: clock[0]), mock.patch.object(app.Presence, 'pause', Pause().wait):
+            presence = app.Presence(stopped.set)
+            presence.update('page', 'open')
+            clock[0] += 30; waits.release()
+            clock[0] += 8 * 3600; waits.release()           # asleep over night
+            self.assertFalse(stopped.wait(.3))
+            self.assertEqual(list(presence.clients), ['page'])
+            # A window that really vanished is still noticed.
+            for _ in range(app.Presence.STALE // 30 + 2):
+                clock[0] += 30; waits.release()
+                for _ in range(500):
+                    if not waits._value or stopped.is_set():
+                        break
+                    threading.Event().wait(.001)
+            self.assertTrue(stopped.wait(2))
+
+
 if __name__ == '__main__':
     unittest.main()

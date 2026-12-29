@@ -2806,6 +2806,7 @@ class Presence:
     STALE = 30 * 60
     FIRST_PAGE = 3 * 60
     HOLD = 20 * 60
+    WATCH = 30
 
     def __init__(self, stop, resident=lambda: False):
         self.stop, self.resident, self.clients, self.lock = stop, resident, {}, threading.Lock()
@@ -2844,10 +2845,19 @@ class Presence:
         if unused:
             self.stop()
 
+    def pause(self, seconds):
+        threading.Event().wait(seconds)
+
     def _watch(self):
+        last = monotonic()
         while True:
-            threading.Event().wait(30)
+            self.pause(self.WATCH)
             with self.lock:
+                # The computer slept: its pages could not report, and this thread may wake before they do.
+                asleep = monotonic() - last - self.WATCH
+                last = monotonic()
+                if asleep > self.WATCH:
+                    self.clients = {client:seen + asleep for client, seen in self.clients.items()}
                 cutoff = monotonic() - self.STALE
                 for client in [c for c, seen in self.clients.items() if seen < cutoff]:
                     del self.clients[client]
