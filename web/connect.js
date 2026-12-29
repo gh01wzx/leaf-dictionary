@@ -48,6 +48,7 @@ const Connect = (() => {
     if (!info.browser.program || !opened && info.browser.seen) return;
     timer = setTimeout(async () => {
       if (currentView !== 'settings') return;
+      if (document.hidden || $('#panel-connect').hidden) return wait();       // nobody is looking at the row this is for
       try {
         const latest = await api('connections');
         if (Object.keys(latest.browser.seen?.in || {}).length > known) { info = latest; opened = null; render(); toast('浏览器已连上'); return; }

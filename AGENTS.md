@@ -39,7 +39,7 @@ The ledger is bundled into the exe and shown for every word it covers, collected
 | `browser_link.py`, `extension/` | Native-messaging host that starts Leaf for the browser; the unpacked Edge/Chrome extension |
 | `hotkey.py`, `connections.py` | Windows global hotkey, tray icon and small window; per-computer settings in `connections.json` |
 | `trouble.py` | What the owner reads when the collection is empty, damaged, locked, newer or cannot be written: the cause, the newest usable backup and the steps. Leaf never starts an empty collection where backups with words exist, and `fail` in `app.py` shows the text in the window that is open already |
-| `launch.py` | First moments of an ordinary start: takes the port and opens the window before the slow imports; `QUEUE`: how many requests may wait (the default 5 made pages stall for half a second or fail) |
+| `launch.py` | First moments of an ordinary start: takes the port and opens the window before the slow imports; `sign_folder` / `sweep_folders`: Leaf.exe holds a mark in the folder it unpacked to, and a later start removes marked folders nobody holds (Windows lets a folder be renamed under a running program, so only the open mark protects it); `QUEUE`: how many requests may wait (the default 5 made pages stall for half a second or fail) |
 | `offline_speech.py`, `paths.py` | Offline speech (Windows System.Speech, macOS `say`); program / dictionary / personal-data locations (source and frozen) |
 | `definitions/` | Curated definitions: ledger `core.json`, `batches/`, `base-forms.json`, `LOG.md`, `history/` (text before the first rewrite) |
 | `scripts/definitions.py` | status / pending / check / apply / forms / convert |

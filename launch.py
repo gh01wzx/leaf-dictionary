@@ -6,6 +6,7 @@ the page's first request waits in the port's queue until the service answers.
 import json
 import os
 from pathlib import Path
+import shutil
 import socket
 import subprocess
 import sys
@@ -31,6 +32,35 @@ def claim(sock):
         # On macOS and Linux SO_REUSEADDR only lets a relaunch bind while old connections
         # sit in TIME_WAIT; a second live server on the port still fails, as the handover needs.
         sock.setsockopt(socket.SOL_SOCKET, socket.SO_REUSEADDR, 1)
+
+
+SIGNED = 'leaf-unpacked-here'
+
+
+def sign_folder(folder):
+    """Leaf.exe unpacks itself to a folder of its own and removes it when it ends. A program that is killed cannot:
+    with this mark a later start knows the folder as Leaf's. The caller keeps the open file as long as it runs.
+    Windows lets a folder be renamed under a running program, but not around an open file."""
+    try:
+        return open(Path(folder) / SIGNED, 'w', encoding='utf-8')
+    except OSError:
+        return None
+
+
+def sweep_folders(mine):
+    """Remove what killed programs left: only folders with the mark, and only when no program holds it."""
+    mine = Path(mine)
+    for folder in mine.parent.glob('_MEI*'):
+        if folder == mine:
+            continue
+        try:
+            if not folder.name.endswith('-leaf-old'):
+                if not (folder / SIGNED).is_file():
+                    continue
+                folder = folder.rename(folder.with_name(folder.name + '-leaf-old'))      # refused while a program holds the mark
+            shutil.rmtree(folder)
+        except OSError:
+            continue
 
 
 def window_place(folder):

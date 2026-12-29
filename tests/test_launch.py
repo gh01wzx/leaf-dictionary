@@ -1,6 +1,8 @@
 """Leaf's window: where it opens, what is remembered, and a second start that finds the first window."""
 import json
+from pathlib import Path
 import sys
+import tempfile
 import threading
 import unittest
 from unittest import mock
@@ -85,6 +87,64 @@ class SecondStartTests(helpers.TempData, unittest.TestCase):
     @unittest.skipUnless(sys.platform == 'win32', 'windows are looked for on Windows only')
     def test_a_title_nobody_has_shows_nothing(self):
         self.assertFalse(app.hotkey.show_window(['Leaf test: a window that does not exist']))
+
+
+class LeftoverTests(unittest.TestCase):
+    """Leaf.exe unpacks itself to a temporary folder; a killed program leaves it behind."""
+
+    def setUp(self):
+        temp = tempfile.TemporaryDirectory()
+        self.addCleanup(temp.cleanup)
+        self.root = Path(temp.name)
+
+    def folder(self, name, signed=True):
+        folder = self.root / name
+        (folder / 'web').mkdir(parents=True)
+        (folder / 'web' / 'app.js').write_text('x', encoding='utf-8')
+        if signed:
+            launch.sign_folder(folder).close()
+        return folder
+
+    def test_only_folders_with_the_mark_go(self):
+        mine, left, other = self.folder('_MEI1'), self.folder('_MEI2'), self.folder('_MEI3', signed=False)
+        half, elsewhere = self.folder('_MEI4-leaf-old', signed=False), self.folder('Documents')
+        launch.sweep_folders(mine)
+        self.assertEqual([folder.exists() for folder in (mine, left, other, half, elsewhere)], [True, False, True, False, True])
+
+    @unittest.skipUnless(sys.platform == 'win32', 'Leaf.exe is a Windows program')
+    def test_a_folder_a_program_still_uses_stays_whole(self):
+        mine, used = self.folder('_MEI1'), self.folder('_MEI2')
+        with launch.sign_folder(used):               # what a running Leaf does
+            launch.sweep_folders(mine)
+            self.assertTrue((used / launch.SIGNED).is_file() and (used / 'web' / 'app.js').is_file())
+        launch.sweep_folders(mine)
+        self.assertFalse(used.exists())
+
+
+class SnapshotTests(helpers.TempData, unittest.TestCase):
+    def test_the_newest_ten_of_a_kind_are_kept_and_nothing_else_is_touched(self):
+        helpers.collect('bank')
+        folder = app.DATA_DIR / 'backups'
+        folder.mkdir(exist_ok=True)
+        others = ['before-import-of-mine.sqlite3', 'before-definitions-2026-11-29-r1-20261129T005446749755Z.sqlite3', 'daily-2026-01-01-20260101T000000000000Z.sqlite3',
+                  *(f'before-restore-202601{day:02}T000000000000Z.sqlite3' for day in range(1, 13))]
+        for name in others:
+            (folder / name).write_bytes(b'x')
+        made = [app.backup_learning_database('before-import').name for _ in range(13)]
+        self.assertEqual(sorted(path.name for path in folder.iterdir()), sorted(others + made[-10:]))
+
+
+class SearchTests(helpers.TempData, unittest.TestCase):
+    def test_the_dictionaries_are_asked_once_for_a_word_without_a_curated_definition(self):
+        app.known_as.cache_clear(); app.learned_as.cache_clear()
+        helpers.collect('bank')
+        with mock.patch.dict(app.CORE_DEFINITIONS, clear=True), mock.patch.object(app, 'lookup', wraps=app.lookup) as asked:
+            app.known_as.cache_clear()
+            first = app.library_page('银行')
+            once = asked.call_count
+            self.assertEqual(app.library_page('银行'), first)
+        self.assertEqual([card['word'] for card in first['cards']], ['bank'])
+        self.assertEqual(asked.call_count, once)
 
 
 if __name__ == '__main__':

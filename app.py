@@ -51,6 +51,9 @@ import browser_link
 import launch
 from launch import open_app
 
+if FROZEN and sys.platform == 'win32':
+    _signed = launch.sign_folder(BUNDLE)          # held until this program ends
+
 if __name__ == '__main__' and browser_link.is_host_call(sys.argv[1:]):
     # Started by the browser for the extension: answer it without loading the dictionaries.
     host_parser = argparse.ArgumentParser()
@@ -380,6 +383,9 @@ def initialize_locked():
     refresh_dictionary_cards()
 
 
+KEPT_SNAPSHOTS = {'before-import', 'before-restore'}      # made by a button in the settings, so there can be many
+
+
 def backup_learning_database(prefix):
     backup_dir = DATA_DIR / 'backups'
     backup_dir.mkdir(exist_ok=True)
@@ -395,6 +401,13 @@ def backup_learning_database(prefix):
         temporary.replace(backup_path)
     finally:
         temporary.unlink(missing_ok=True)
+    if prefix in KEPT_SNAPSHOTS:                  # the newest ten of a kind; the daily ones have their own rule
+        same = re.compile(re.escape(prefix) + r'-\d{8}T\d+Z\.sqlite3')
+        for old in sorted((path for path in backup_dir.iterdir() if same.fullmatch(path.name)), reverse=True)[10:]:
+            try:
+                old.unlink()
+            except OSError:
+                continue
     return backup_path
 
 
@@ -556,7 +569,7 @@ def update_settings(data):
     if 'daily_minutes' in data:
         value = data['daily_minutes']
         if not isinstance(value, int) or isinstance(value, bool) or not 0 <= value <= 180:
-            raise ValueError('每天学习时间请填写 0 到 180 之间的整数分钟。')
+            raise ValueError('每日学习时间请填写 0 到 180 之间的整数分钟。')
         changes['daily_minutes'] = value
     if 'retention' in data:
         value = data['retention']
@@ -939,13 +952,23 @@ def curated_definition(*words):
 def definition_candidates(word):
     if word in CORE_DEFINITIONS:
         return (word,)
-    entry = lookup(word)
-    lemma = entry.get('word', '')
-    variants = phrase_variants(word)
+    lemma, variants = known_as(word)
     if curated_definition(lemma, *variants):
         return (word, lemma, *variants)
+    return (word, lemma, *variants, learned_as(word, lemma))
+
+
+# A search in the word book asks these for every word that has no curated definition. The dictionaries do not change
+# while Leaf runs, so each word is looked up once.
+@lru_cache(maxsize=32768)
+def known_as(word):
+    return lookup(word).get('word', ''), tuple(phrase_variants(word))
+
+
+@lru_cache(maxsize=32768)
+def learned_as(word, lemma):
     learned = learner_entry(word, lemma)
-    return (word, lemma, *variants, learned['word'] if learned else '')
+    return learned['word'] if learned else ''
 
 
 def resolve_definition(personal, fallback, *candidates):
@@ -3019,7 +3042,7 @@ def keep_model_fresh():
             study_service.refresh_model()
         except Exception as error:   # the current parameters stay in use
             try:
-                request_logger(DATA_DIR).error('memory model %s %s', type(error).__name__, error)
+                request_logger(DATA_DIR).error('memory model %s', type(error).__name__)
             except OSError:
                 pass
         _model_check.wait(6 * 3600)
@@ -3082,6 +3105,8 @@ def main():
             server.presence.hold()
         threading.Thread(target=start_connections, args=(args.port,), daemon=True).start()
     threading.Thread(target=keep_model_fresh, daemon=True).start()
+    if FROZEN and sys.platform == 'win32':
+        threading.Thread(target=launch.sweep_folders, args=(BUNDLE,), daemon=True).start()
     if not args.no_browser and not _early:
         open_app(url)                  # the port is open; the page waits the moment until it is served
     try:
