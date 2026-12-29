@@ -202,6 +202,10 @@ class LearningTests(unittest.TestCase):
                 self.assertIn(app.TOKEN,html)
                 self.assertIn(app.VERSION,html)
                 self.assertIn("connect-src 'self'",response.headers['Content-Security-Policy'])
+                # A PDF can try to run code through PDF.js 5.6 (GHSA-hq66-cqwq-w95j); this policy is what stops it.
+                rules=dict(rule.strip().split(' ',1) for rule in response.headers['Content-Security-Policy'].split(';'))
+                self.assertEqual((rules['script-src'],rules['default-src'],rules['base-uri']),("'self'","'self'","'none'"))
+                self.assertNotIn('unsafe',response.headers['Content-Security-Policy'])
             for token,origin in [('wrong',None),(app.TOKEN,'https://example.com')]:
                 with self.assertRaises(urllib.error.HTTPError) as cm:
                     call('/api/explain',{'query':'bank','save':True},token,origin)
