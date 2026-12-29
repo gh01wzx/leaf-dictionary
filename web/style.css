@@ -594,6 +594,10 @@ code { font: 12.5px/1.5 Consolas, Menlo, monospace; background: var(--fill); pad
 .toast .link-button { font-weight: 600; flex: none; }
 body:has(#view-review:not([hidden])):not(.reading) .toast { top: 12px; bottom: auto; left: auto; right: 14px; transform: none; max-width: min(460px, calc(100vw - 28px)); }
 .farewell { display: grid; place-items: center; min-height: 100vh; padding: 20px; }
+.trouble > div { width: min(620px, 100%); padding: 34px 38px; border-radius: var(--radius-l); background: var(--raise); border: 1px solid var(--hairline); box-shadow: var(--shadow); }
+.trouble ol { margin: 18px 0 0; padding-left: 22px; line-height: 1.7; }
+.trouble li + li { margin-top: 12px; }
+.trouble span + br + span { font-size: 13px; color: var(--text-2); overflow-wrap: anywhere; user-select: all; }
 
 /* ---------------------------------------------------------------- narrow windows */
 @media (max-width: 1080px) {

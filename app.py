@@ -74,6 +74,7 @@ import hotkey  # noqa: E402
 import learning  # noqa: E402
 import memory_model  # noqa: E402
 import study_backup  # noqa: E402
+import trouble  # noqa: E402
 import weread  # noqa: E402
 from dictionary_engine import PRESENTATION_VERSION, make_result  # noqa: E402
 from learner_dictionary import forms as learner_forms  # noqa: E402
@@ -237,8 +238,11 @@ class ClosingConnection(sqlite3.Connection):
             self.close()
 
 
+LOCK_WAIT = 8       # seconds to wait while another program holds the collection; then the page says so
+
+
 def connect():
-    db = sqlite3.connect(DATA_DIR / 'learning.sqlite3', timeout=20, factory=ClosingConnection)
+    db = sqlite3.connect(DATA_DIR / 'learning.sqlite3', timeout=LOCK_WAIT, factory=ClosingConnection)
     db.row_factory = sqlite3.Row
     db.execute('PRAGMA foreign_keys=ON')
     return db
@@ -305,6 +309,7 @@ def initialize():
     if DATA_DIR == DEFAULT_DATA_DIR:
         migrate_legacy_data(LEGACY_DATA_DIR, DATA_DIR)
     DATA_DIR.mkdir(parents=True, exist_ok=True)
+    trouble.check(DATA_DIR)
     with collection_lock():
         initialize_locked()
 
@@ -316,7 +321,7 @@ def initialize_locked():
             version = db.execute('PRAGMA user_version').fetchone()[0]
             existing = db.execute("SELECT 1 FROM sqlite_master WHERE type='table' AND name='cards'").fetchone()
         if version > SCHEMA_VERSION:
-            raise RuntimeError('学习数据库由较新的 Leaf 创建，请使用新版打开。')
+            raise trouble.newer()
         if existing and version < SCHEMA_VERSION:
             backup_learning_database('before-schema-upgrade')
     with connect() as db:
@@ -396,7 +401,7 @@ def backup_learning_database(prefix):
 @contextmanager
 def collection_lock():
     """Serialize snapshot and write across both Leaf and its maintenance scripts."""
-    with sqlite3.connect(DATA_DIR / 'write-lock.sqlite3', timeout=20, factory=ClosingConnection) as lock:
+    with sqlite3.connect(DATA_DIR / 'write-lock.sqlite3', timeout=LOCK_WAIT, factory=ClosingConnection) as lock:
         lock.execute('BEGIN IMMEDIATE')
         yield
 
@@ -418,7 +423,7 @@ def daily_backup():
     try:
         backup_learning_database(prefix)
     except (OSError, sqlite3.Error) as error:
-        raise BackupFailure('无法保存本地备份，请检查磁盘空间和数据目录后重试。') from error
+        raise BackupFailure(trouble.WHILE_SAVING.get(trouble.cause(error), '无法保存本地备份，请检查磁盘空间和数据目录后重试。')) from error
     for old in sorted(folder.glob('daily-*.sqlite3'), reverse=True)[14:]:
         try:
             old.unlink()
@@ -433,7 +438,7 @@ def collection_write(*, snapshot=None, backup=True):
             try:
                 backup_learning_database(snapshot)
             except (OSError, sqlite3.Error) as error:
-                raise BackupFailure('无法保存操作前的备份，请检查磁盘空间和数据目录后重试。') from error
+                raise BackupFailure(trouble.WHILE_SAVING.get(trouble.cause(error), '无法保存操作前的备份，请检查磁盘空间和数据目录后重试。')) from error
         elif backup:
             daily_backup()
         with connect() as db:
@@ -2585,6 +2590,12 @@ class Handler(BaseHTTPRequestHandler):
         try:
             if path == '/api/health':
                 return self.send({'app':APP_ID, 'version':VERSION, 'build':BUILD_ID})
+            explanation = getattr(self.server, 'trouble', None)
+            if explanation and (path == '/' or path.startswith('/api/')):
+                if path == '/':
+                    self.send(explanation, mime='text/html; charset=utf-8')
+                    return self.server.told.set()
+                return self.send({'error':'Leaf 没有启动成功。', 'code':'trouble'}, 503)
             if path == '/api/info':
                 return self.send(app_info())
             if path == '/api/settings':
@@ -2653,6 +2664,9 @@ class Handler(BaseHTTPRequestHandler):
         except (ValueError, TypeError):
             self.error('查询条件无效，请重新选择。', 400, 'invalid_input')
         except Exception as error:
+            kind = trouble.cause(error)
+            if kind in trouble.WHILE_READING:
+                return self.error(trouble.WHILE_READING[kind], 503, kind, error)
             self.error('读取失败，请重试。', 500, 'internal_error', error)
 
     def refuse(self, reason):
@@ -2674,22 +2688,28 @@ class Handler(BaseHTTPRequestHandler):
         origin, token = self.headers.get('Origin'), self.headers.get('X-Leaf-Token') or ''
         extension = origin in browser_link.ORIGINS
         if not self.trusted_host() or not secrets.compare_digest(token.encode(), (CAPTURE_TOKEN if extension else TOKEN).encode()):
-            return self.refuse('页面已过期，请刷新。')
+            return self.refuse('Leaf 重新启动过，正在刷新这个窗口。')
         if extension and path not in CAPTURE_ROUTES and path not in ('/api/capture-speech', '/api/capture-file'):
             return self.refuse('Not allowed')
         if origin and not extension and origin not in (f'http://127.0.0.1:{self.server.server_port}', f'http://localhost:{self.server.server_port}'):
             return self.refuse('Invalid origin')
+        if getattr(self.server, 'trouble', None):
+            return self.send({'error':'Leaf 没有启动成功。', 'code':'trouble'}, 503)
         if extension and self.server.presence:
             self.server.presence.hold()
         try:
             size = int(self.headers.get('Content-Length', '0'))
             if path in ('/api/book-import', '/api/capture-file'):
+                if not size:
+                    raise ValueError('这个文件是空的，可能没有下载完。')
                 if not 0 < size <= books.FILE_LIMIT:
                     raise ValueError(f'请选择不超过 {books.FILE_LIMIT >> 20} MB 的文件。')
                 self.connection.settimeout(60)
                 name = parse_qs(urlsplit(self.path).query).get('name', [''])[0]
                 return self.send(bookshelf.add(self.rfile, size, name[:300]))
             if path == '/api/import-file':
+                if not size:
+                    raise ValueError('这个备份文件是空的，请选择另一份。')
                 if not 0 < size <= BACKUP_FILE_LIMIT:
                     raise ValueError('请选择不超过 64 MiB 的 Leaf 备份文件。')
                 self.connection.settimeout(30)
@@ -2763,6 +2783,9 @@ class Handler(BaseHTTPRequestHandler):
         except (ValueError, KeyError, TypeError, json.JSONDecodeError) as e:
             self.error(str(e) if str(e) else '输入格式不正确。', 400, 'invalid_input')
         except Exception as error:
+            kind = trouble.cause(error)
+            if kind:
+                return self.error(trouble.WHILE_SAVING[kind], 503, kind, error)
             self.error('操作未能完成，请刷新后查看当前状态。', 500, 'internal_error', error)
 
 
@@ -2907,6 +2930,7 @@ def bind_after_handover(port, attempts=40):
 class Server(ThreadingHTTPServer):
     daemon_threads = True
     presence = None
+    trouble = None                     # a page (trouble.page) instead of Leaf: the collection cannot be used
     allow_reuse_address = False        # launch.claim says why
     request_queue_size = launch.QUEUE
 
@@ -3005,8 +3029,8 @@ def main():
                 raise SystemExit(1)   # nobody asked for a window: no dialog either
             alert(f'本地端口被其他程序占用。请关闭占用 {args.port} 端口的程序后重试。')
             raise SystemExit(1)
+    _server = server                   # `fail` answers the open window with it
     initialize()
-    _server = server
     write_instance()
     if not args.no_browser or args.exit_when_closed or args.background:
         # Closing the last window stops the service (see Presence).
@@ -3033,22 +3057,36 @@ def main():
             pass
 
 
+def fail(error):
+    """Leaf cannot start. Say why, and what to do: in the window that is open already, or else in a dialog."""
+    details = ''
+    for folder in (DATA_DIR, HOME):
+        try:
+            folder.mkdir(parents=True, exist_ok=True)
+            (folder / 'leaf-error.log').write_text(traceback.format_exc(), encoding='utf-8')
+            details = f'错误详情保存在：\n{folder / "leaf-error.log"}'
+            break
+        except OSError:
+            continue
+    title, steps = trouble.explain(error, DATA_DIR)
+    if details and not isinstance(error, trouble.Trouble):
+        steps = [*steps, details]
+    if _early and _server:
+        _server.told, _server.trouble = threading.Event(), trouble.page(title, steps)
+        threading.Thread(target=_server.serve_forever, kwargs={'poll_interval':.1}, daemon=True).start()
+        if _server.told.wait(25):
+            threading.Event().wait(5)          # its style and icon, too
+            return True
+    if FROZEN and sys.platform in ('win32', 'darwin') and '--background' not in sys.argv:
+        alert(title + '\n\n' + '\n\n'.join(f'{n}. {step}' for n, step in enumerate(steps, 1)))
+        return True
+    return False
+
+
 if __name__ == '__main__':
     try:
         main()
-    except Exception:
-        import traceback
-        error_path = None
-        for folder in (DATA_DIR, HOME):
-            try:
-                folder.mkdir(parents=True, exist_ok=True)
-                (folder / 'leaf-error.log').write_text(traceback.format_exc(), encoding='utf-8')
-                error_path = folder / 'leaf-error.log'
-                break
-            except OSError:
-                continue
-        if FROZEN and sys.platform in ('win32', 'darwin'):
-            alert('启动失败。请确认数据文件夹可以写入：\n' + str(DATA_DIR) +
-                  (f'\n错误详情保存在 {error_path}' if error_path else ''))
-        else:
+    except Exception as error:
+        if not fail(error):
             raise
+        raise SystemExit(1)
