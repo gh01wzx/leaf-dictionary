@@ -278,6 +278,26 @@ try {
     await page.send('Emulation.setDeviceMetricsOverride', {width: 400, height: 780, deviceScaleFactor: 1, mobile: false});
     for (const name of ['read', 'lookup', 'review', 'library', 'settings']) { await view(name); await sleep(250); assert.ok(await page.js(`document.documentElement.scrollWidth <= innerWidth + 1`), name + ' is wider than the window'); await screen('narrow-' + name); }
   });
+  await page.send('Emulation.setDeviceMetricsOverride', {width: 1280, height: 860, deviceScaleFactor: 1, mobile: false});
+  await check('F06 F12 a definition in own words and back; an own sentence', async () => {
+    await view('lookup'); await page.js(`(() => { const q = document.querySelector('#query'); q.value = 'harbour'; q.form.requestSubmit(); })()`); await page.until(`document.querySelector('#search-result .headword')?.textContent === 'harbour'`);
+    const edit = () => page.js(`[...document.querySelectorAll('#search-result button')].find(b => b.textContent.includes('改写')).click()`), save = words => page.js(`(() => { const box = document.querySelector('#definition-text'); box.value = ${JSON.stringify(words)}; box.dispatchEvent(new Event('input', {bubbles: true})); document.querySelector('#definition-save').click(); })()`);
+    await edit(); await page.until(`document.querySelector('#definition-dialog').open && document.querySelector('#definition-text').value !== undefined`); await sleep(200); await save('【常用】名词：船停的地方'); await page.until(`!document.querySelector('#definition-dialog').open`); await page.until(`document.querySelector('#search-result').innerText.includes('船停的地方')`);
+    await edit(); await page.until(`document.querySelector('#definition-restore').checkVisibility()`); await press('#definition-restore'); await page.until(`!document.querySelector('#search-result').innerText.includes('船停的地方')`);
+    const id = await page.js(`api('library?status=all&q=harbour&sort=recent&limit=40').then(d => d.cards[0].id)`); await page.js(`openCard(${id}).then(() => true)`); await page.until(`document.querySelector('#sheet-sentence')`);
+    await page.js(`(() => { document.querySelector('#sheet-sentence-text').value = 'We watched the boats in the harbour.'; document.querySelector('#sheet-sentence').requestSubmit(); })()`); await page.until(`document.querySelector('#sheet-contexts').innerText.includes('We watched the boats')`); await page.key('Escape');
+  });
+  await check('F01 F08 F12 a file dropped on the window opens; the slider; the way back', async () => {
+    await view('read');
+    const drop = kind => page.js(`(() => { const data = new DataTransfer(); data.items.add(new File([${JSON.stringify(say.map(line => line.replace('lighthouse', 'windmill')).join('\n\n'))}], 'The windmill.txt', {type: 'text/plain'})); dispatchEvent(new DragEvent('${kind}', {dataTransfer: data, bubbles: true, cancelable: true})); })()`);
+    await drop('dragenter'); assert.ok(await shown('#drop-hint')); await drop('drop'); await page.until(`Reader.isOpen && document.querySelector('#reader-title').textContent.includes('windmill')`); await sleep(600); assert.ok(!await shown('#drop-hint'));
+    const start = await place(); await page.js(`(() => { const s = document.querySelector('#reader-slider'); s.value = 600; s.dispatchEvent(new Event('input', {bubbles: true})); s.dispatchEvent(new Event('change', {bubbles: true})); })()`); await sleep(600); const there = await place(); assert.notEqual(there, start);
+    await press('#reader-return'); await sleep(500); assert.equal(await place(), start); await page.js(`Reader.close({back: false})`);
+  });
+  await check('F12 the last page: Leaf ends when asked', async () => {
+    await view('settings'); await press('[data-panel="data"]'); await press('#quit-button'); await page.until(`document.querySelector('#confirm-dialog').open`); await press('#confirm-ok'); await page.until(`document.querySelector('.farewell')`); assert.match(await text('.farewell'), /学习记录已保存/);
+    for (let i = 0; i < 50 && leaf.child.exitCode === null; i++) await sleep(100); assert.equal(leaf.child.exitCode, 0);
+  });
   if (process.argv.includes('--write')) { writeFileSync(file, JSON.stringify(seen, null, 1) + '\n'); console.log('baseline written: ' + Object.keys(seen).length + ' screens'); }
   else await check('no control has come or gone', async () => {
     const changes = [];
