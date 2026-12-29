@@ -599,10 +599,8 @@ async function loadLibrary(append = false) {
   if (append) params.set('cursor', libraryCursor);
   else {
     libraryCursor = null;
-    displayedWords.clear();
     more.hidden = true;
-    list.replaceChildren();
-    summary.textContent = '正在读取…';
+    if (!list.childElementCount) summary.textContent = '正在读取…';
   }
   libraryBusy = true;
   list.setAttribute('aria-busy', 'true');
@@ -611,6 +609,7 @@ async function loadLibrary(append = false) {
     const data = await api('library?' + params, undefined, request.signal);
     if (!request.current()) return;
     libraryCursor = data.next_cursor;
+    if (!append) { displayedWords.clear(); list.replaceChildren(); }
     const fragment = document.createElement('template'), markup = [];
     for (const row of data.cards) {
       if (displayedWords.has(row.id)) continue;
