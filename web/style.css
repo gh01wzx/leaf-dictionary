@@ -190,6 +190,7 @@ textarea { width: 100%; resize: vertical; line-height: 1.55; }
 .tabs [role="tab"], .tabs [data-filter] { position: relative; flex: none; padding: var(--s8) 0 var(--s10); border: 0; background: none; color: var(--text-3); font-size: var(--t-label); }
 .tabs [role="tab"]:hover, .tabs [data-filter]:hover { color: var(--text); }
 .tabs [aria-selected="true"] { color: var(--text); font-weight: 600; }
+.tabs > button:focus-visible { outline-offset: -2px; }      /* the row scrolls sideways and would cut the ring */
 .tabs [aria-selected="true"]::after { content: ""; position: absolute; left: 0; right: 0; bottom: 0; height: 2px; border-radius: var(--radius-xs) var(--radius-xs) 0 0; background: var(--accent); }
 .count { margin-left: var(--s6); font: 500 var(--t-micro)/1 var(--font-en); color: var(--text-3); }
 .switch { position: relative; display: inline-block; width: 42px; height: 25px; flex: none; }
