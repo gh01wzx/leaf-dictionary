@@ -105,7 +105,7 @@
 .bubble-senses li:first-child { font-weight: 600; }
 .bubble-foot { display: flex; align-items: center; gap: var(--s12); min-height: var(--high-s); margin: var(--s8) var(--s6) 0; font-size: var(--t-small); color: var(--text-3); white-space: nowrap; }
 .bubble-foot .link-button { font-size: var(--t-small); color: var(--text-2); font-weight: 400; }   /* green is kept for the one button and for what is saved */
-.add-word { display: inline-flex; align-items: center; gap: var(--s6); height: var(--high-s); padding: 0 var(--s12) 0 var(--s8); border: 0; border-radius: var(--radius-s); background: var(--gloss), var(--solid); color: var(--on-solid); font-weight: 600; font-size: var(--t-small); box-shadow: var(--face); transition: transform var(--d-press); }
+.add-word { display: inline-flex; align-items: center; gap: var(--s6); height: var(--high-s); padding: 0 var(--s12) 0 var(--s8); border: 0; border-radius: var(--radius-s); background: var(--gloss), var(--solid); color: var(--on-solid); font-weight: 600; font-size: var(--t-small); box-shadow: var(--face); }
 .add-word:hover { background: var(--gloss), var(--solid-hover); }
 .add-word:disabled { opacity: .6; }
 .add-word svg { width: 16px; height: 16px; stroke-width: var(--stroke-bold); }
@@ -148,6 +148,7 @@
 .pin.noted::before { display: none; }
 .pin svg { width: 16px; height: 16px; stroke-width: var(--stroke-bold); transition: transform var(--d-swift); }
 .pin:hover::before, .pin:hover svg { transform: scale(1.35); }
+.pin:active::before, .pin:active svg { transform: scale(1.1); }
 
 /* ---------------------------------------------------------------- right panel */
 .reader-divider { position: relative; cursor: col-resize; touch-action: none; }
@@ -207,6 +208,7 @@
 .option .segmented button { padding: 0 var(--s10); }
 .papers { display: flex; gap: var(--s8); }
 .papers button { width: 30px; height: 30px; border-radius: 50%; border: 1px solid var(--hairline-strong); font-size: var(--t-micro); padding: 0; }
+.papers button:hover { border-color: var(--text-3); }
 .papers button[aria-checked="true"] { box-shadow: 0 0 0 2px var(--raise), 0 0 0 4px var(--accent); }
 .papers [data-value="auto"] { background: linear-gradient(135deg, #fbfbfb 50%, #14161a 50%); } .papers [data-value="white"] { background: #fff; } .papers [data-value="sepia"] { background: #f3e6c9; } .papers [data-value="green"] { background: #cfdcc9; } .papers [data-value="night"] { background: #0f1013; }
 .option-size { display: inline-flex; align-items: center; gap: var(--s4); }

@@ -1012,13 +1012,22 @@ const Reader = (() => {
   const option = (label, control) => `<div class="option"><span>${label}</span>${control}</div>`;
   function drawOptions() {
     const size = isPDF() ? Math.round(look.zoom * 100) + '%' : look.size;
-    $('#reader-options').innerHTML = option(isPDF() ? '缩放' : '字号', `<span class="option-size"><button class="icon-button" data-size="-1" aria-label="小一点">−</button><output>${size}</output><button class="icon-button" data-size="1" aria-label="大一点">＋</button></span>`) +
+    const html = option(isPDF() ? '缩放' : '字号', `<span class="option-size"><button class="icon-button" data-size="-1" aria-label="小一点">−</button><output>${size}</output><button class="icon-button" data-size="1" aria-label="大一点">＋</button></span>`) +
       option('纸张', `<div class="papers" role="radiogroup" aria-label="纸张">${Object.entries(PAPERS).map(([value, label]) => `<button role="radio" data-look="paper" data-value="${value}" aria-checked="${look.paper === value}" aria-label="${label}" title="${label}"></button>`).join('')}</div>`) +
       (isPDF() ? '' : option('翻页方式', segment('flow', {pages: '翻页', scroll: '滚动'})) + (look.flow === 'pages' ? option('分栏', segment('columns', {auto: '自动', one: '单栏'})) : '') +
         option('字体', segment('font', {serif: '衬线', sans: '无衬线'})) + option('行距', segment('leading', {tight: '紧', normal: '适中', loose: '松'})) +
         option('栏宽', segment('width', {narrow: '窄', normal: '适中', wide: '宽'})) + option('两端对齐', switchHTML('justify', '两端对齐')) +
         option('难词上方标中文', segment('hints', {off: '关', few: '少', many: '多'}))) +
       option('词旁也显示释义', switchHTML('bubble', '词旁也显示释义')) + option('标出生词本里的词', switchHTML('known', '标出生词本里的词')) + (Translate.supported() ? option('查词时带上整句中文', switchHTML('sentence', '查词时带上整句中文')) : '');
+    // The same controls as before keep their place and the keyboard; only what is chosen changes.
+    const box = $('#reader-options'), next = document.createElement('template'); next.innerHTML = html;
+    const controls = root => [...root.querySelectorAll('button, input, output')], name = el => [el.tagName, el.dataset.look, el.dataset.value, el.dataset.size].join(), now = controls(box), then = controls(next.content);
+    if (now.map(name).join(' ') !== then.map(name).join(' ')) { box.replaceChildren(next.content); return; }
+    now.forEach((el, i) => {
+      if (el.tagName === 'INPUT') el.checked = then[i].checked;
+      else if (el.tagName === 'OUTPUT') el.textContent = then[i].textContent;
+      else if (el.getAttribute('aria-checked') !== then[i].getAttribute('aria-checked')) el.setAttribute('aria-checked', then[i].getAttribute('aria-checked'));
+    });
   }
   function change(name, value) {
     look[name] = value; remember();

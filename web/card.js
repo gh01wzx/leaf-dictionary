@@ -30,7 +30,7 @@ button:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
 .add{display:inline-flex;align-items:center;gap:6px;height:32px;padding:0 12px 0 10px;border-radius:10px;background:var(--gloss),var(--solid);color:var(--on);font-weight:600;font-size:13px;white-space:nowrap;box-shadow:inset 0 1px 0 var(--lip),0 1px 2px rgba(0,0,0,.28)}
 .add svg{width:16px;height:16px;stroke-width:2.2}
 .add:hover{filter:brightness(1.08)}
-.add:active{transform:scale(.975)}
+.add,.icon{transition:background .14s,filter .14s,scale .08s}.add:active,.icon:active{scale:.965}.link:active{opacity:.6}
 .add:disabled{opacity:.6;cursor:default;filter:none}
 .senses{display:grid;gap:8px;margin:12px 0 0;padding:0;list-style:none;font-size:16px}
 .senses li{display:grid;grid-template-columns:15px 1fr;gap:6px}
@@ -53,7 +53,7 @@ button:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
 .note{color:var(--soft);margin:10px 0 0}
 .wait{height:12px;border-radius:5px;background:var(--fill);margin-top:12px}
 .wait:nth-child(2){width:75%}
-@media (prefers-reduced-motion:no-preference){.pop{animation:in .12s ease-out}@keyframes in{from{opacity:0;transform:translateY(4px)}}}
+@media (prefers-reduced-motion:no-preference){.pop{animation:in .14s ease-out}@keyframes in{from{opacity:0;transform:translateY(4px)}}}
 `;
   const ICONS = {
     speaker: 'm11 5-6 4H2v6h3l6 4V5Z M15 8.5a5 5 0 0 1 0 7 M18 5.5a9 9 0 0 1 0 13',

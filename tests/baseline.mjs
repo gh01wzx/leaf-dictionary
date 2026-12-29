@@ -117,6 +117,9 @@ try {
     assert.ok(await shown('.done-description'), 'the page at the end'); await screen('review-done', '#view-review');
   });
   await check('F05 the word book: filters, orders, search', async () => {
+    await view('library'); await page.until(`document.querySelector('.word-row') && !libraryBusy`);
+    assert.ok(await page.js(`(() => { document.querySelector('[data-filter="due"]').click(); return document.querySelectorAll('.word-row').length > 0; })()`), 'the old rows stay until the new ones are here');
+    await page.until(`!libraryBusy`); await press('[data-filter="all"]'); await page.until(`!libraryBusy`);
     await view('library'); await page.until(`document.querySelectorAll('#library-list .word-row').length === 5`); await screen('library', '#view-library');
     for (const name of ['due', 'new', 'learning', 'mastered', 'struggling', 'paused', 'trash', 'all']) { await press(`[data-filter="${name}"]`); await page.until(`!libraryBusy`); await sleep(60); if (name === 'trash') await screen('library-trash', '#view-library'); }
     assert.equal(await page.js(`document.querySelectorAll('#library-list .word-row').length`), 5);
@@ -206,9 +209,23 @@ try {
     await press('#reader-look'); await page.until(`document.querySelector('#reader-options').checkVisibility()`); await screen('reader-options', '#reader-options');
     const count = await page.js(`document.querySelectorAll('#reader-options button, #reader-options input').length`); assert.ok(count >= 24, String(count));
     const size = () => page.js(`getComputedStyle(document.querySelector('#book-page')).fontSize`), was = await size(); await press('#reader-options [data-size="1"]'); await sleep(200); assert.notEqual(await size(), was); await press('#reader-options [data-size="-1"]');
+    await page.js(`document.querySelector('[data-look="width"][data-value="wide"]').focus()`); await page.key('Enter'); await sleep(80); assert.equal(await page.js(`document.activeElement.dataset.value + document.activeElement.getAttribute('aria-checked')`), 'widetrue', 'the keyboard stays on the choice'); await page.js(`document.querySelector('[data-look="width"][data-value="normal"]').click()`);
     const desk = () => page.js(`getComputedStyle(document.querySelector('#paper')).backgroundColor + getComputedStyle(document.querySelector('#reader')).backgroundColor`), looks = new Set();
     for (const i of [1, 2, 3, 4, 0]) { await page.js(`document.querySelectorAll('.papers button')[${i}].click()`); await sleep(120); looks.add(await desk()); } assert.ok(looks.size >= 4, 'papers differ');
     await page.key('Escape'); await page.until(`!document.querySelector('#reader-options').checkVisibility()`);
+  });
+  await check('motion: short, never on a key that turns the page, none with reduced motion', async () => {
+    // What is running just after an action: the longest time, in milliseconds.
+    const longest = act => page.js(`(async () => { document.getAnimations().forEach(a => a.finish()); ${act}; document.body.offsetWidth; await new Promise(requestAnimationFrame);
+      return Math.max(0, ...document.getAnimations().map(a => a.effect.getComputedTiming().endTime)); })()`);
+    const open = `document.querySelector('#reader-look').click()`, choose = value => `document.querySelector('[data-look="leading"][data-value="${value}"]').click()`, contents = `document.querySelector('#reader-contents').click()`;
+    const turn = `document.dispatchEvent(new KeyboardEvent('keydown', {key: 'd', bubbles: true}))`;
+    assert.equal(await longest(turn), 0, 'a page turns at once');
+    for (const act of [open, choose('loose'), contents, contents, open]) { const time = await longest(act); assert.ok(time > 60 && time <= 200, `${act}: ${time}`); }
+    await page.send('Emulation.setEmulatedMedia', {features: [{name: 'prefers-reduced-motion', value: 'reduce'}]});
+    for (const act of [open, choose('normal'), contents, contents, open]) assert.ok(await longest(act) <= 1, act);
+    await page.send('Emulation.setEmulatedMedia', {features: []});
+    await page.js(`document.querySelector('#reader-options').hidden || document.querySelector('#reader-look').click()`); await sleep(250);
   });
   await check('F08 the place is kept, Back closes the book', async () => {
     for (let i = 0; i < 3; i++) { await page.key('d'); await sleep(200); }
