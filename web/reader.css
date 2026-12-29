@@ -38,10 +38,10 @@
 /* The hand that turns the page. */
 .gripping, .gripping * { cursor: grabbing !important; }
 .gripping .page-turn { visibility: hidden; }
-.paper { height: 100%; }
+.paper { height: 100%; outline: none; }
 [data-flow="pages"] .paper { position: relative; overflow: hidden; margin: 0 auto; }
 [data-flow="pages"] .paper::after { content: ""; position: absolute; top: 0; left: var(--end, 0); width: 1px; height: 1px; }
-[data-flow="scroll"] .paper { position: relative; overflow: auto; overscroll-behavior: contain; outline: none; }
+[data-flow="scroll"] .paper { position: relative; overflow: auto; overscroll-behavior: contain; }
 .page-turn { position: absolute; z-index: 3; top: 0; bottom: 0; width: var(--margin, 56px); display: grid; place-items: center; border: 0; background: none; color: var(--text-3); padding: 0; }
 .page-turn.before { left: 0; } .page-turn.after { right: 0; }
 .page-turn svg { width: 26px; height: 26px; opacity: 0; transition: opacity .15s; }

@@ -154,6 +154,25 @@ try {
     await moves(() => press('#page-before'), 'button for the page before', false);
     await moves(() => page.key('End'), 'End'); await moves(() => page.key('Home'), 'Home', false);
   });
+  await check('F18 Space turns the page as soon as a book is open, by mouse or by keyboard', async () => {
+    for (const by of ['mouse', 'keyboard']) {
+      await page.js(`Reader.close()`); await sleep(500);
+      if (by === 'mouse') { const [x, y] = await page.js(`(() => { const r = document.querySelector('#book-list .book-open').getBoundingClientRect(); return [r.x + r.width / 2, r.y + 40]; })()`); await page.click(x, y); }
+      else { await page.js(`document.querySelector('#book-list .book-open').focus()`); await page.key('Enter'); }
+      await page.until('Reader.isOpen'); await sleep(700); await page.key('Home'); await sleep(250);
+      const from = await place(); await page.key(' '); await sleep(300); const next = await place(); assert.ok(next > from, `Space after opening by ${by}`);
+      await page.key(' ', 'Shift'); await sleep(300); assert.equal(await place(), from, 'Shift+Space turns back');
+    }
+  });
+  await check('F08 behind an open book nothing can be reached; closing goes back to its cover', async () => {
+    const outside = new Set();
+    for (let i = 0; i < 40; i++) { await page.key('Tab'); const at = await page.js(`(() => { const e = document.activeElement; return e === document.body || e.closest('#reader, #toast') ? '' : e.id || e.textContent.trim().slice(0, 20); })()`); if (at) outside.add(at); }
+    assert.deepEqual([...outside], []);
+    await page.js(`Reader.close()`); await sleep(500);
+    assert.ok(await page.js(`document.activeElement.matches('.book-open, #now-book button')`), 'the focus is on the book');
+    assert.equal(await page.js(`document.querySelectorAll('[inert]').length`), 0);
+    await page.key('Enter'); await page.until('Reader.isOpen'); await sleep(600);
+  });
   await check('F10 a click looks a word up, S keeps it, Esc and the right button put it away', async () => {
     const [x, y] = (await spot('stories')).middle;
     await page.click(x, y); await page.until(`document.querySelector('#bubble').checkVisibility() && /故事/.test(document.querySelector('#bubble').innerText)`); await sleep(300); await screen('reader-word', '#reader');

@@ -71,7 +71,7 @@ const Reader = (() => {
     book = data; chapter = null; trail = []; words = null; met = new Map(); known = {saved: {}, hints: {}};
     try { sessionStorage.setItem('leaf-open-book', id); } catch {}
     document.title = book.title; document.body.classList.add('reading');
-    root().hidden = false; root().dataset.kind = book.kind;
+    behind(true); root().hidden = false; root().dataset.kind = book.kind;
     $('#reader-title').textContent = book.title; $('#reader-chapter').textContent = '';
     page().replaceChildren(); $('#reader-toc').replaceChildren(); $('#find-hits').replaceChildren(); $('#find-text').value = ''; $('#find-note').textContent = '';
     showSide('word'); showIdle(); countWords();
@@ -93,16 +93,20 @@ const Reader = (() => {
     if (isPDF()) Pages.close();
     maps = []; drawn = []; $('#mark-pins').replaceChildren(); chapters.clear();
   }
+  // The book covers the whole window: what lies behind it must not take a key or be read out.
+  function behind(covered) { for (const el of $$('body > .skip-link, body > .app, body > .tabbar')) el.inert = covered; }
   function close({back = true} = {}) {
     if (!isOpen()) return;
+    const id = book.id;
     save(); request++;
     clear(); stopSpeech(); clearInterval(clock);
     book = chapter = null;
-    root().hidden = true; document.body.classList.remove('reading'); document.title = 'Leaf · 英文阅读';
+    behind(false); root().hidden = true; document.body.classList.remove('reading'); document.title = 'Leaf · 英文阅读';
     try { sessionStorage.removeItem('leaf-open-book'); } catch {}
     paintTitleBar();
     if (back && history.state?.book) history.back();
-    if (currentView === 'read') Shelf.open().catch(failed);
+    // The keyboard goes on from the book just closed.
+    if (currentView === 'read') Shelf.open().then(() => { if (!isOpen() && document.activeElement === document.body) $(`#now-book [data-book="${id}"], #book-list [data-book="${id}"]`)?.focus({preventScroll: true}); }).catch(failed);
   }
 
   // ---------------------------------------------------------------- chapters
