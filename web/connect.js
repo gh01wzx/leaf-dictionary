@@ -67,7 +67,7 @@ const Connect = (() => {
       const action = event.target.closest('[data-connect]')?.dataset.connect;
       if (action === 'install') { opened = event.target.closest('button').dataset.browser; change('browser-link', {on: true, browser: opened}); }
       if (action === 'browser-off') { opened = null; change('browser-link', {on: false}, '已断开浏览器'); }
-      if (action === 'weread-off' && await confirmAction('删除微信读书 Key？', '以后要用时需要重新填写。收过的词不受影响。', '删除')) { try { await api('weread', {action: 'forget-key'}); await load(); toast('已删除 Key'); } catch (problem) { toast(problem.message, true); } }
+      if (action === 'weread-off' && await confirmAction('删除微信读书 Key？', '以后要用时需要重新填写。生词本里的词不受影响。', '删除', true)) { try { await api('weread', {action: 'forget-key'}); await load(); toast('已删除 Key'); } catch (problem) { toast(problem.message, true); } }
     });
     root.addEventListener('change', event => {
       if (event.target.id === 'hotkey-on') change('hotkey', {on: event.target.checked}, event.target.checked ? '' : '快捷键已关闭');

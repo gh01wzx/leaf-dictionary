@@ -195,7 +195,7 @@ const Shelf = (() => {
   function renderHighlights() {
     const left = items.filter(item => !item.done), done = items.filter(item => item.done);
     panel(`<div class="weread-head"><button class="link-button" id="weread-back">← 全部书</button><h2>${escapeHTML(chosen.title)}</h2>${left.length ? '<button class="button secondary" id="weread-all">全部标为已处理</button>' : ''}</div>
-      <p class="muted small">点句子里的词来查。收过词的划线会移到“已处理”。${chosen.other ? `另有 ${chosen.other} 条中文划线，没有列出。` : ''}</p>
+      <p class="muted small">点句子里的词来查。存过词的划线会移到“已处理”。${chosen.other ? `另有 ${chosen.other} 条中文划线，没有列出。` : ''}</p>
       ${left.length ? `<div class="highlights">${left.map(highlightHTML).join('')}</div>` : `<div class="empty"><strong>${items.length ? '这本书的划线都处理完了' : '这本书没有英文划线'}</strong></div>`}
       ${done.length ? `<details class="fold"><summary>已处理<span class="muted">${done.length}</span></summary><div class="highlights">${done.map(highlightHTML).join('')}</div></details>` : ''}`);
     $('#weread-back').addEventListener('click', () => loadBooks().catch(failed));
@@ -232,7 +232,7 @@ const Shelf = (() => {
       if (opened) return Reader.open(opened.dataset.book);
       if (removed) {
         const book = books.find(each => each.id === removed.dataset.bookRemove);
-        if (await confirmAction(`移除《${book.title}》？`, '只删除 Leaf 里的这份副本。你电脑上原来的文件、收过的词都不受影响；划线会留在“我的划线”里，以后再添加同一个文件，还能点回原文。', '移除')) render(await api('book-delete', {id: book.id}));
+        if (await confirmAction(`移除《${book.title}》？`, '只删除 Leaf 里的这份副本。你电脑上原来的文件、生词本里的词都不受影响；划线会留在“我的划线”里，以后再添加同一个文件，还能点回原文。', '移除', true)) render(await api('book-delete', {id: book.id}));
       }
     }));
     $('#marks-panel').addEventListener('click', run(markedAction));

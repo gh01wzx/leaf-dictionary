@@ -112,8 +112,8 @@
         </form>
             <div id="search-result" aria-live="polite"></div>
           </div></div>
-          <aside class="split-side" id="home" aria-label="最近收录">
-            <div class="side-head"><h2>最近收录</h2><button class="link-button" data-view="library">全部生词</button></div>
+          <aside class="split-side" id="home" aria-label="最近加入">
+            <div class="side-head"><h2>最近加入</h2><button class="link-button" data-view="library">全部生词</button></div>
             <div id="recent-list" class="recent-list"></div>
           </aside>
         </div>
@@ -161,7 +161,7 @@
           <div><h1 id="library-title">生词本</h1><p class="muted" id="library-summary" role="status"></p></div>
           <div class="head-actions">
             <label class="mini-search"><span data-icon="search"></span><input id="library-search" placeholder="搜索单词、释义或出处" aria-label="搜索生词"></label>
-            <select id="library-sort" class="select" aria-label="排序"><option value="recent">最近收录</option><option value="due">下次复习</option><option value="alpha">按字母</option></select>
+            <select id="library-sort" class="select" aria-label="排序"><option value="recent">最近加入</option><option value="due">下次复习</option><option value="alpha">按字母</option></select>
           </div>
         </header>
         <div class="library-tools"><div class="tabs" id="library-filter" role="tablist" aria-label="筛选">
@@ -207,12 +207,12 @@
               <div class="stepper"><button class="icon-button" data-adjust="daily_minimum" data-by="-1" aria-label="减少最低目标">−</button><input id="setting-minimum" data-setting="daily_minimum" type="number" min="1" max="500" step="1" aria-label="最低目标"><button class="icon-button" data-adjust="daily_minimum" data-by="1" aria-label="增加最低目标">＋</button></div>
             </div>
             <div class="setting">
-              <div><strong>每天学习时间</strong><p class="muted small">单位是分钟。先排复习，剩下的时间排新词；复习多的日子新词自动减少。隔几天没学、到期的词太多时，会分到后面几天。填 0 表示不按时间安排，到期的全部排在当天。自动计划的设置从下一学习日生效。</p></div>
-              <div class="stepper"><button class="icon-button" data-adjust="daily_minutes" data-by="-5" aria-label="减少每天学习时间">−</button><input id="setting-minutes" data-setting="daily_minutes" type="number" min="0" max="180" step="1" aria-label="每天学习时间（分钟）"><button class="icon-button" data-adjust="daily_minutes" data-by="5" aria-label="增加每天学习时间">＋</button></div>
+              <div><strong>每日学习时间</strong><p class="muted small">单位是分钟。先排复习，剩下的时间排新词；复习多的日子新词自动减少。隔几天没学、到期的词太多时，会分到后面几天。填 0 表示不按时间安排，到期的全部排在当天。自动计划的设置从下一学习日生效。</p></div>
+              <div class="stepper"><button class="icon-button" data-adjust="daily_minutes" data-by="-5" aria-label="减少每日学习时间">−</button><input id="setting-minutes" data-setting="daily_minutes" type="number" min="0" max="180" step="1" aria-label="每日学习时间（分钟）"><button class="icon-button" data-adjust="daily_minutes" data-by="5" aria-label="增加每日学习时间">＋</button></div>
             </div>
             <div class="setting">
               <div><strong>每日新词上限</strong><p class="muted small">每天最多安排的新词数。完成后仍可一轮轮加学，不受每日目标限制。</p></div>
-              <div class="stepper"><button class="icon-button" data-adjust="new_per_day" data-by="-5" aria-label="减少每天新词">−</button><input id="setting-new" data-setting="new_per_day" type="number" min="0" max="100" step="1" aria-label="每天新词数"><button class="icon-button" data-adjust="new_per_day" data-by="5" aria-label="增加每天新词">＋</button></div>
+              <div class="stepper"><button class="icon-button" data-adjust="new_per_day" data-by="-5" aria-label="减少每日新词">−</button><input id="setting-new" data-setting="new_per_day" type="number" min="0" max="100" step="1" aria-label="每日新词数"><button class="icon-button" data-adjust="new_per_day" data-by="5" aria-label="增加每日新词">＋</button></div>
             </div>
             <div class="setting">
               <div><strong>目标记住率</strong><p class="muted small" id="retention-note">到期时还能想起的概率。越高复习越频繁。</p></div>
@@ -260,17 +260,17 @@
                   <dt>右键点</dt><dd>收起：释义、菜单、目录，谁在最上面就收谁</dd>
                   <dt>右键拖</dt><dd>翻页：往左是下一页，往右是上一页。滚动模式和 PDF 里，也能抓着纸上下移动</dd>
                   <dt><kbd>A</kbd> <kbd>S</kbd> <kbd>D</kbd></dt><dd>上一页 · 留下 · 下一页。查着词时，<kbd>S</kbd> 加入生词本；选着一段话时，<kbd>S</kbd> 划线</dd>
-                </dl><p class="muted small">滚轮、空格、方向键照样翻页，<kbd>Esc</kbd> 等于点右键，<kbd>Ctrl</kbd>+滚轮改字号，<kbd>Ctrl</kbd>+<kbd>F</kbd> 在书里搜索，<kbd>P</kbd> 朗读。</p></section>
+                </dl><p class="muted small">滚轮、空格、方向键照样翻页，<kbd>Esc</kbd> 等于点右键，<kbd>Ctrl</kbd>+滚轮改字号，<kbd data-mod>Ctrl</kbd>+<kbd>F</kbd> 在书里搜索，<kbd>P</kbd> 朗读。</p></section>
                 <section><h3>复习</h3><dl class="keys">
                   <dt><kbd>空格</kbd></dt><dd>翻开答案</dd>
                   <dt><kbd>1</kbd>–<kbd>3</kbd></dt><dd>不记得 / 费力想起 / 记得</dd>
                   <dt><kbd>↵</kbd></dt><dd>拼写时检查，看完反馈后进入下一词</dd>
-                  <dt><kbd>Alt</kbd>+<kbd>P</kbd></dt><dd>拼写时听读音</dd>
-                  <dt><kbd>Ctrl</kbd>+<kbd>Z</kbd></dt><dd>撤销刚才的评分</dd>
+                  <dt><kbd data-alt>Alt</kbd>+<kbd>P</kbd></dt><dd>拼写时听读音</dd>
+                  <dt><kbd data-mod>Ctrl</kbd>+<kbd>Z</kbd></dt><dd>撤销刚才的评分</dd>
                 </dl></section>
                 <section><h3>其他页面</h3><dl class="keys">
                   <dt><kbd>/</kbd></dt><dd>查词</dd>
-                  <dt><kbd>S</kbd></dt><dd>加入生词本（有原形时收录原形）</dd>
+                  <dt><kbd>S</kbd></dt><dd>加入生词本（有原形时加入原形）</dd>
                   <dt><kbd>R</kbd></dt><dd>开始复习</dd>
                   <dt><kbd>P</kbd></dt><dd>朗读当前词</dd>
                 </dl></section>
@@ -281,7 +281,7 @@
               <ul class="science">
               <li><strong>先想再看。</strong>主动回忆比反复阅读记得牢得多（检索练习效应，Roediger &amp; Karpicke 2006）。</li>
               <li><strong>间隔重复。</strong>FSRS-6 按每天第一次的回答，把下次复习安排到合适的那一天。间隔按学习日计算，昨晚学、今天下午复习也算隔了一天。今天到期的词和新词组成今日任务，打开就能学完，不用等时间。</li>
-              <li><strong>按时间安排新词。</strong>先排复习，再按你近两周的速度用新词补满每天的学习时间。最近 7 天收录的词优先，每四个留一个位置给更早收录的，都从常用到生僻。</li>
+              <li><strong>按时间安排新词。</strong>先排复习，再按你近两周的速度用新词补满每天的学习时间。最近 7 天加入的词优先，每四个留一个位置给更早加入的，都从常用到生僻。</li>
               <li><strong>积压慢慢清。</strong>停几天再回来，到期的词可能很多。每天最多排到设定时间的 1.25 倍，等得最久的先来，其余分到后面几天，清完再加新词。</li>
               <li><strong>按你的记忆校准。</strong>算法先用通用参数。隔日复习满 400 次后，每 30 天用你自己的记录重新计算一次，只有检验下来预测更准才换上。</li>
               <li><strong>查过的词明天再考。</strong>到期的词当天在 Leaf 或阅读小卡片里查过，就不算正式复习，改到明天；间隔也从查词那天算起，免得高估记忆。</li>

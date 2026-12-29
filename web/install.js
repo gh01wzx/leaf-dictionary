@@ -18,7 +18,7 @@ if (!/^zh/.test(navigator.language)) {
   document.querySelectorAll('.dev-name').forEach(el => { el.textContent = 'Developer mode'; });
   $('load-name').textContent = 'Load unpacked';
 }
-if (mac) document.querySelectorAll('ol kbd').forEach(el => { if (el.textContent === 'Ctrl') el.textContent = '⌘'; });
+if (mac) document.querySelectorAll('kbd, .alt').forEach(el => { el.textContent = {Ctrl: '⌘', Alt: '⌥', Shift: '⇧'}[el.textContent] || el.textContent; });
 
 const problem = text => { $('problem').textContent = text; $('problem').hidden = !text; };
 async function post(path) {

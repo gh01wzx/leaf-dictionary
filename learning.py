@@ -433,7 +433,7 @@ class StudyService:
             chosen = next((item for item in self.examples(card,target['key']) if item['key']==state['example']),None)
             if chosen:
                 cloze = app.build_cloze(word,forms,[{**chosen,'hint':text}],0)
-        prompt = cloze or app.build_spelling(word,forms,text or '写出之前收录的英文词')
+        prompt = cloze or app.build_spelling(word,forms,text or '写出之前加入的英文词')
         prompt.setdefault('alone',False)
         prompt['hint'] = app.hide_word(app.mask_answer(prompt['hint'],forms),word)
         prompt['full_gist'] = card['explanation'].get('gist','')   # stays on the server until the answer is in

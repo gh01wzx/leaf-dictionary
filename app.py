@@ -888,7 +888,7 @@ def base_form(word):
             base_doc = learner_headword(base) if found else None
         if base_doc and (not independent or frequency_rank(base) < frequency_rank(word)):
             return {'word':base, 'kind':'inflection', 'label':label, 'primary':not independent,
-                'note':(f'{word} 是 {base} 的{label}。' + ('它本身也是常用词，可以按需要选择收录哪一个。' if independent
+                'note':(f'{word} 是 {base} 的{label}。' + ('它本身也是常用词，可以按需要选择加入哪一个。' if independent
                         else f'建议学原形 {base}，变化形式自然就能认出来。'))}
     if word in NOT_DERIVED:
         return None
@@ -1594,7 +1594,7 @@ def rate(data):
             raise ReviewConflict('学习模式已更新，请刷新页面。')
         row = db.execute('SELECT * FROM cards WHERE id=? AND deleted_at IS NULL AND paused=0', (card_id,)).fetchone()
         if not row:
-            raise ReviewConflict('这个词已暂停或移除，已为你更新复习列表。')
+            raise ReviewConflict('这个词已暂停或移到回收站，已为你更新复习列表。')
         if data.get('version') != row['card_json'] or (
             'state_version' in data and data['state_version'] != row['state_version']):
             raise ReviewConflict('这个词已经记录过本次回答，已为你更新复习列表。')
@@ -1667,7 +1667,7 @@ def add_sentence(data):
     with collection_write() as db:
         card = db.execute('SELECT word FROM cards WHERE id=? AND deleted_at IS NULL', (card_id,)).fetchone()
         if not card:
-            raise ReviewConflict('这个词已移除。')
+            raise ReviewConflict('这个词已经不在生词本里。')
         remember_encounter(db, card_id, text, OWN_SENTENCE)
         encounters = [dict(r) for r in db.execute('SELECT context,source,created FROM encounters WHERE card_id=? ORDER BY created DESC,id DESC', (card_id,))]
     forms = word_forms(card['word'])
@@ -2747,7 +2747,7 @@ class Handler(BaseHTTPRequestHandler):
                     check_collection_epoch(db, data)
                     card_id = int(data['id'])
                     if not db.execute('UPDATE cards SET paused=1-paused,state_version=state_version+1 WHERE id=? AND deleted_at IS NULL', (card_id,)).rowcount:
-                        raise ReviewConflict('这个词已被移除。')
+                        raise ReviewConflict('这个词已经不在生词本里。')
                     paused = bool(db.execute('SELECT paused FROM cards WHERE id=?', (card_id,)).fetchone()[0])
                 return self.send({'ok':True, 'paused':paused, 'stats':stats()})
             if path in ('/api/delete', '/api/restore'):
@@ -3001,10 +3001,10 @@ def alert(message):
     try:
         if sys.platform == 'win32':
             import ctypes
-            ctypes.windll.user32.MessageBoxW(0, message, 'Leaf 词典', 0x10)
+            ctypes.windll.user32.MessageBoxW(0, message, 'Leaf', 0x10)
         elif sys.platform == 'darwin':
             subprocess.run(['osascript', '-e', 'on run argv', '-e',
-                            'display alert "Leaf 词典" message (item 1 of argv) as critical', '-e', 'end run', message],
+                            'display alert "Leaf" message (item 1 of argv) as critical', '-e', 'end run', message],
                            capture_output=True, timeout=300)
     except (OSError, subprocess.TimeoutExpired):
         pass

@@ -357,7 +357,7 @@ class Helper:
             ready.set()
             return
         self.icon = user32.CreateIconFromResourceEx(self.icon_bytes, len(self.icon_bytes), True, 0x00030000, 32, 32, 0)
-        self.tip = f'Leaf 词典 · {label} 查选中的词'
+        self.tip = f'Leaf · {label} 查选中的词'
         self.restarted = user32.RegisterWindowMessageW('TaskbarCreated')
         self.window = window
         self._tray(0)

@@ -60,6 +60,12 @@ function applySizes(root) {
   root.querySelectorAll('[data-w]').forEach(el => { el.style.width = el.dataset.w + '%'; });
   root.querySelectorAll('[data-b]').forEach(el => { el.style.bottom = el.dataset.b + '%'; });
 }
+// The same keys carry other names on a Mac.
+const MAC = /Mac/.test(navigator.platform), KEY_MOD = MAC ? '⌘' : 'Ctrl', KEY_ALT = MAC ? '⌥' : 'Alt';
+if (MAC) {
+  $$('[data-mod]').forEach(el => { el.textContent = KEY_MOD; }); $$('[data-alt]').forEach(el => { el.textContent = KEY_ALT; });
+  $$('[title*="Ctrl+"]').forEach(el => { el.title = el.title.replace('Ctrl+', KEY_MOD); });
+}
 function decorate(root = document) { root.querySelectorAll('[data-icon]').forEach(el => { el.innerHTML = icon(el.dataset.icon); }); }
 
 const token = $('meta[name="leaf-token"]').content;
@@ -101,9 +107,9 @@ function toast(message, options = {}) {
   toastTimer = setTimeout(() => { el.hidden = true; }, options.duration || (options.action ? 6500 : options.error ? 6000 : 2800));
 }
 function dateLabel(value, options = {}) { return new Date(value).toLocaleDateString('zh-CN', {month:'numeric', day:'numeric', ...options}); }
-function confirmAction(title, message, ok = '确认') {
+function confirmAction(title, message, ok = '确认', takesAway = false) {
   const dialog = $('#confirm-dialog');
-  $('#confirm-title').textContent = title; $('#confirm-message').textContent = message; $('#confirm-ok').textContent = ok;
+  $('#confirm-title').textContent = title; $('#confirm-message').textContent = message; $('#confirm-ok').textContent = ok; $('#confirm-ok').classList.toggle('danger', takesAway);
   dialog.returnValue = ''; dialog.showModal();
   return new Promise(resolve => dialog.addEventListener('close', () => resolve(dialog.returnValue === 'ok'), {once:true}));
 }
@@ -364,7 +370,7 @@ function saveButtonHTML(result) {
   const saved = result.saved_card;
   if (result.can_save === false) return '<span class="pill muted-pill">暂缺中文解释</span>';
   // When a base form is suggested, collecting that is the main action; this form stays available.
-  if (!saved && result.base_form?.primary) return `<button class="button ghost" id="save-word">仍收录 ${escapeHTML(result.query)}</button>`;
+  if (!saved && result.base_form?.primary) return `<button class="button ghost" id="save-word">仍加入 ${escapeHTML(result.query)}</button>`;
   if (!saved) return `<button class="button primary" id="save-word">${icon('plus')}加入生词本 <kbd>S</kbd></button>`;
   const newContext = result.context && (result.context !== saved.context || result.source !== saved.source);
   if (newContext) return `<button class="button secondary" id="save-word">${icon('quote')}保存这条原句</button>`;
@@ -406,19 +412,19 @@ async function saveBase() {
   if (button) button.disabled = true;
   try {
     const data = await api('explain', {query:base.word, context:result.context, source:result.source, save:true});
-    if (!data.saved_card) throw new Error('这个词暂时无法收录，请稍后重试。');
+    if (!data.saved_card) throw new Error('这个词暂时不能加入生词本，请稍后重试。');
     refreshStats({force:true}).catch(() => {});
     toast(`已加入生词本：${base.word}（来自 ${result.query}）`, {action:data.newly_collected ? async () => {
       const card = data.saved_card;
       await api('undo-collection', {id:card.id, created:card.created, version:card.card_json});
-      await refreshStats({force:true}); toast('已从生词本移除');
+      await refreshStats({force:true}); toast('已撤销，没有加入生词本');
       if (currentResult === data) { data.saved_card = null; renderResult(); }
     } : undefined});
     if (currentResult === result) { currentResult = data; $('#query').value = base.word; renderResult(); }
   } catch (error) { toast(error.message, true); if (button?.isConnected) button.disabled = false; }
   finally { saveBusy = false; }
 }
-// The keyboard shortcut S follows the main action; the "仍收录" button always saves this form.
+// The keyboard shortcut S follows the main action; the "仍加入" button always saves this form.
 async function saveSurface() {
   if (!currentResult || saveBusy || !$('#save-word') || currentResult.can_save === false) return;
   return saveThisForm();
@@ -435,14 +441,14 @@ async function saveThisForm() {
   if (button) { button.disabled = true; }
   try {
     const data = await api('explain', {query:result.query, context:result.context, source:result.source, save:true});
-    if (!data.saved_card) throw new Error('这个词暂时无法收录，请稍后重试。');
+    if (!data.saved_card) throw new Error('这个词暂时不能加入生词本，请稍后重试。');
     if (currentResult === result) { currentResult = data; renderResult(); }
     refreshStats({force:true}).catch(() => {});
     if (data.newly_collected) toast('已加入生词本，将在复习中出现', {action:async () => {
       const card = data.saved_card;
       await api('undo-collection', {id:card.id, created:card.created, version:card.card_json});
       if (currentResult?.query === data.query) { currentResult.saved_card = null; renderResult(); }
-      await refreshStats({force:true}); toast('已从生词本移除');
+      await refreshStats({force:true}); toast('已撤销，没有加入生词本');
     }});
     else toast('原句已保存，复习进度不变');
   } catch (error) { toast(error.message, true); if (button?.isConnected) button.disabled = false; }
@@ -622,7 +628,7 @@ async function loadLibrary(append = false) {
     summary.textContent = `${filtered ? '找到' : '共'} ${data.total.toLocaleString()} 个词`;
     more.hidden = !libraryCursor;
     more.textContent = `再显示 ${Math.min(libraryPageSize, Math.max(1, data.total - displayedWords.size))} 个`;
-    if (!displayedWords.size) list.innerHTML = filtered ? '<div class="empty"><strong>没有符合条件的词</strong><p class="muted">换个关键词或筛选试试。</p><button class="button secondary" id="reset-library">显示全部</button></div>'
+    if (!displayedWords.size) list.innerHTML = libraryFilter === 'trash' && !q ? '<div class="empty"><strong>回收站是空的</strong><p class="muted">移到回收站的词会放在这里，可以随时恢复。</p><button class="button secondary" id="reset-library">显示全部</button></div>' : filtered ? '<div class="empty"><strong>没有符合条件的词</strong><p class="muted">换个关键词或筛选试试。</p><button class="button secondary" id="reset-library">显示全部</button></div>'
       : '<div class="empty"><strong>留下你想学会的词</strong><button class="button primary" data-view="lookup">去查词</button></div>';
   } catch (error) {
     if (request.current() && error.name !== 'AbortError') {
@@ -656,7 +662,7 @@ async function openCard(id) {
   try {
     const detail = await api('card?explain=1&id=' + Number(id), undefined, request.signal);
     if (!request.current() || !sheet.open) return;
-    if (!detail.card) { sheet.close(); toast('这个词已被移除', true); return; }
+    if (!detail.card) { sheet.close(); toast('这个词已经不在生词本里', true); return; }
     sheetCard = detail.card;
     api('study-exposure', {word:detail.card.word}).catch(() => {});
     sheetResult = detail.result;
@@ -699,7 +705,7 @@ function renderSheet(detail, result) {
     p.is_new ? '' : p.learned ? '阶段达标' : `阶段进度：预计能记住 ${Math.min(Math.floor(p.stability || 0), p.goal_days)} / ${p.goal_days} 天${p.spelled ? '，已拼对' : settings && !settings.typing ? '' : '，还没拼对'}`,
     p.retrievability != null ? `模型估计记忆强度 ${Math.round(p.retrievability * 100)}%` : '',
     p.learned && p.stability ? `预计能记住 ${Math.round(p.stability)} 天` : '',
-    `${dateLabel(card.created, {year:'numeric'})} 收录`,
+    `${dateLabel(card.created, {year:'numeric'})} 加入`,
   ].filter(Boolean);
   if (detail.study?.spell_day && !card.paused) facts.push(`拼写检查 ${detail.study.spell_day}`);
   if (p.legacy_learned) facts.push('旧版阶段达标');
@@ -840,9 +846,9 @@ document.addEventListener('click', async event => {
     }
     if (el.dataset.sheetDelete) {
       const epoch = sheetCard?.collection_epoch;
-      if (!await confirmAction('移到回收站？', '该词会退出复习队列。原句和学习记录可以一起恢复。', '移到回收站')) return;
+      if (!await confirmAction('移到回收站？', '该词会退出复习队列。原句和学习记录可以一起恢复。', '移到回收站', true)) return;
       const data = await api('delete', {id:Number(el.dataset.sheetDelete), collection_epoch:epoch}); refreshStats({force:true}).catch(() => {});
-      $('#card-sheet').close(); toast('已移除'); if (currentView === 'library') loadLibrary();
+      $('#card-sheet').close(); toast('已移到回收站'); if (currentView === 'library') loadLibrary();
       if (currentResult?.saved_card?.id === Number(el.dataset.sheetDelete)) { currentResult.saved_card = null; renderResult(); }
       return;
     }
@@ -955,7 +961,7 @@ $('#import-file').addEventListener('change', async event => {
     const message = restore
       ? `${counts} 完整恢复会替换当前词汇和学习记录，并还原 ${preview.changed_settings} 项不同的设置。Leaf 会先保存当前数据库。`
       : `${counts} 新增 ${preview.new} 个词，${preview.existing} 个词已有记录，保留本机进度与设置。`;
-    if (!await confirmAction(restore ? '用备份完整恢复？' : '合并这份备份？', message, restore ? '完整恢复' : '合并')) return;
+    if (!await confirmAction(restore ? '用备份完整恢复？' : '合并这份备份？', message, restore ? '完整恢复' : '合并', restore)) return;
     const result = await api('apply-backup', {token:preview.token, restore});
     setLastRated(null);
     clearLookup();

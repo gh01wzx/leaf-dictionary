@@ -926,7 +926,7 @@ const Reader = (() => {
   }
   async function copy(text) {
     try { await navigator.clipboard.writeText(text); toast('已复制'); }
-    catch { toast('没有复制成功，请选中后按 Ctrl+C', true); }
+    catch { toast(`没有复制成功，请选中后按 ${KEY_MOD}+C`, true); }
   }
 
   // ---------------------------------------------------------------- right panel

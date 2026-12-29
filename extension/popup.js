@@ -5,6 +5,7 @@ const HELP = {
   start_failed: 'Leaf 没有启动成功。请双击 Leaf 打开一次再试。',
 };
 const say = text => { $('message').textContent = text; $('message').hidden = !text; };
+if (/Mac/.test(navigator.platform)) $('alt').textContent = 'Option ⌥';
 let port = null;
 chrome.runtime.sendMessage({type: 'status'}).then(answer => {
   $('status').textContent = answer.ok ? '已连接' : '没有连上';

@@ -121,7 +121,7 @@ try {
     assert.ok(await page.js(`(() => { document.querySelector('[data-filter="due"]').click(); return document.querySelectorAll('.word-row').length > 0; })()`), 'the old rows stay until the new ones are here');
     await page.until(`!libraryBusy`); await press('[data-filter="all"]'); await page.until(`!libraryBusy`);
     await view('library'); await page.until(`document.querySelectorAll('#library-list .word-row').length === 5`); await screen('library', '#view-library');
-    for (const name of ['due', 'new', 'learning', 'mastered', 'struggling', 'paused', 'trash', 'all']) { await press(`[data-filter="${name}"]`); await page.until(`!libraryBusy`); await sleep(60); if (name === 'trash') await screen('library-trash', '#view-library'); }
+    for (const name of ['due', 'new', 'learning', 'mastered', 'struggling', 'paused', 'trash', 'all']) { await press(`[data-filter="${name}"]`); await page.until(`!libraryBusy`); await sleep(60); if (name === 'trash') { assert.match(await text('#library-list'), /回收站是空的/); await screen('library-trash', '#view-library'); } }
     assert.equal(await page.js(`document.querySelectorAll('#library-list .word-row').length`), 5);
     assert.equal(await page.js(`document.querySelector('#library-sort').options.length`), 3);
     await page.js(`(() => { const s = document.querySelector('#library-search'); s.value = 'harb'; s.dispatchEvent(new Event('input', {bubbles: true})); })()`); await page.until(`document.querySelectorAll('#library-list .word-row').length === 1`);
@@ -259,6 +259,16 @@ try {
   });
   await check('F13 the small window and the guide', async () => {
     await page.go(leaf.url + '/capture'); await screen('capture'); await page.go(leaf.url + '/install?in=edge'); await screen('install'); await page.go(leaf.url);
+  });
+  await check('F13 the small window says so when a word cannot be heard', async () => {
+    await page.go(leaf.url + '/capture'); await page.js(`(() => { const real = fetch; window.fetch = (to, more) => String(to).includes('/api/speech') ? Promise.resolve(new Response('{"error": "这台电脑没有英语声音。"}', {status: 503})) : real(to, more); document.querySelector('#word').value = 'harbour'; document.querySelector('#ask').requestSubmit(); })()`);
+    await page.until(`document.querySelector('#card').firstElementChild`); await sleep(500); await page.key('p'); await page.until(`document.querySelector('#hint').textContent.includes('没有英语声音')`); await page.go(leaf.url);
+  });
+  await check('a Mac shows the names of its own keys', async () => {
+    await page.send('Emulation.setUserAgentOverride', {userAgent: await page.js('navigator.userAgent'), platform: 'MacIntel'}); await page.go(leaf.url); await view('settings'); await press('[data-panel="keys"]');
+    const keys = await text('#panel-keys'); assert.match(keys, /⌘\s*\+\s*Z/); assert.match(keys, /⌥\s*\+\s*P/); assert.match(await page.js(`document.querySelector('#reader-find').title`), /⌘F/);
+    await page.go(leaf.url + '/install?in=chrome'); assert.match(await page.js(`document.body.textContent`), /⌘ T[^]*按住 ⌥ 再点[^]*⌥ ⇧ L/);
+    await page.send('Emulation.setUserAgentOverride', {userAgent: await page.js('navigator.userAgent'), platform: 'Win32'}); await page.go(leaf.url); await view('settings'); await press('[data-panel="study"]');
   });
   await check('F20 a backup goes out and comes back', async () => {
     const answer = await page.js(`(async () => { const file = await (await fetch('/api/export?format=leafbackup')).blob(); const sent = await fetch('/api/import-file', {method: 'POST', headers: {'Content-Type': 'application/octet-stream', 'X-Leaf-Token': token}, body: file}); return [file.size, sent.status, Object.keys(await sent.json())]; })()`);

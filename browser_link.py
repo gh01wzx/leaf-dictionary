@@ -158,7 +158,7 @@ def launcher(folder, port):
 def connect(folder, port):
     """Let Edge and Chrome start Leaf for our extension. Only the current user is affected."""
     (folder / 'browser').mkdir(parents=True, exist_ok=True)
-    text = json.dumps({'name':HOST_NAME, 'description':'Leaf 词典', 'path':launcher(folder, port), 'type':'stdio',
+    text = json.dumps({'name':HOST_NAME, 'description':'Leaf', 'path':launcher(folder, port), 'type':'stdio',
                        'allowed_origins':[origin + '/' for origin in ORIGINS]}, ensure_ascii=False, indent=1)
     if sys.platform == 'win32':
         import winreg

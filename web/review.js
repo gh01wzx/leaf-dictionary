@@ -100,7 +100,7 @@ function renderReviewCard(card) {
     }).join('');
     prompt = `<p class="cloze-meaning"><span class="label">意思</span> <span>${senseLinesHTML(cloze.hint)}</span></p>
         ${gistHTML(cloze.gist)}
-        <div class="cloze-tools">${questionSpeechControls()}<span class="muted small">可以先听读音 <kbd>Alt</kbd>+<kbd>P</kbd></span></div>
+        <div class="cloze-tools">${questionSpeechControls()}<span class="muted small">可以先听读音 <kbd>${KEY_ALT}</kbd>+<kbd>P</kbd></span></div>
         <p class="cloze-sentence" lang="en">${sentence}</p>
         ${cloze.alone ? `<p class="muted small">${cloze.letters} 个字母 · 已给首字母</p>` : ''}
         <div id="cloze-feedback" aria-live="polite"></div>

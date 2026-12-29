@@ -29,6 +29,7 @@
   --solid-hover: light-dark(#0f6a3e, #308358);
   --on-solid: #fff;
   --bar: light-dark(#157a4a, #36a56b);
+  --stop: light-dark(#b3382f, #a0443c); --stop-hover: light-dark(#9a2d25, #ad4d44);      /* the button that takes something away */
   --gist: light-dark(#14512f, #c4ecd6);      /* the one-sentence gist, on --accent-soft */
   --pick: light-dark(#ffffff, #454850);      /* the chosen one of several */
   --current: light-dark(#eaeaec, #303238);   /* the open one in a list on a sheet */
@@ -159,6 +160,7 @@ body:has(.app) { overflow: hidden; }
 .button.ghost { background: transparent; color: var(--text-2); font-weight: 500; }
 .button.ghost:hover:not(:disabled) { background: var(--fill); }
 .button.danger { color: var(--bad); }
+.button.primary.danger { background: var(--gloss), var(--stop); color: var(--on-solid); } .button.primary.danger:hover:not(:disabled) { background: var(--gloss), var(--stop-hover); }
 .button.wide { width: 100%; margin-top: var(--s16); }
 .button.large { height: var(--high-l); padding: 0 var(--s20); font-size: var(--t-body); }
 .link-button { display: inline-flex; align-items: center; gap: var(--s6); padding: var(--s4) 0; border: 0; background: none; color: var(--accent); font-weight: 500; font-size: var(--t-label); text-align: left; }

@@ -10,14 +10,14 @@
     let accent = 'en-US';
     try { accent = localStorage.getItem('leaf-speech-accent') || accent; } catch {}
     const response = await fetch('/api/speech', {method: 'POST', headers: {'Content-Type': 'application/json', 'X-Leaf-Token': token}, body: JSON.stringify({word, accent, slow: false})});
-    if (!response.ok) return;
+    if (!response.ok) throw new Error((await response.json().catch(() => ({}))).error || '读音暂时无法播放。');
     player?.pause();
     player = new Audio(URL.createObjectURL(await response.blob()));
     player.onended = () => URL.revokeObjectURL(player.src);
-    player.play().catch(() => {});
+    await player.play();
   }
   const card = LeafCard.create({
-    call: (name, data) => api('capture-' + name, data), speak: word => speak(word).catch(() => {}),
+    call: (name, data) => api('capture-' + name, data), speak: word => speak(word).then(() => { $('#hint').textContent = ''; }, error => { if (error.name !== 'AbortError') $('#hint').textContent = /[一-鿿]/.test(error.message) ? error.message : '读音未能播放，请检查声音输出后重试。'; }),
     place: 'plain', parent: $('#card'), theme: () => document.documentElement.dataset.theme || null,
   });
 

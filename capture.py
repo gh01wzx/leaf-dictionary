@@ -112,7 +112,7 @@ class CaptureService:
             result = app.dictionary_explain({'query':word, 'context':sentence, 'source':source, 'save':True})
             card = result.get('saved_card')
             if not card:
-                raise ValueError('这个词没有中文解释，暂时不能收录。')
+                raise ValueError('这个词没有中文解释，暂时不能加入生词本。')
             url = clean_link(data.get('url', ''))
             if source and url:
                 with app.connect() as db:

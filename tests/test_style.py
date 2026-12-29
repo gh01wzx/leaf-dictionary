@@ -120,7 +120,7 @@ class ColourTests(unittest.TestCase):
         *[(text, '--fill', ground) for text in ('--text', '--text-2', '--text-3') for ground in ('--bg', '--side', '--surface', '--raise')],
         *[('--accent', '--accent-soft', ground) for ground in ('--bg', '--side', '--surface', '--raise')],
         *[('--gist', '--accent-soft', ground) for ground in ('--side', '--surface', '--raise')],
-        ('--on-solid', '--solid'), ('--on-solid', '--solid-hover'), ('--text', '--pick'), ('--ink', '--spot'),
+        ('--on-solid', '--solid'), ('--on-solid', '--solid-hover'), ('--on-solid', '--stop'), ('--on-solid', '--stop-hover'), ('--text', '--pick'), ('--ink', '--spot'),
         *[('--text', wash, '--bg') for wash in ('--known', '--mark', '--found', '--wash-blue', '--wash-purple', '--wash-pink', '--wash-yellow', '--wash-green')],
         *[('--bad', ground) for ground in ('--bg', '--surface', '--raise')],
     ]
