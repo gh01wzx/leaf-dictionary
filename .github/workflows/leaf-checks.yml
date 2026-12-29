@@ -24,6 +24,14 @@ jobs:
         run: python -m unittest discover -s tests
       - name: JavaScript tests
         run: node --test tests/test_requests.cjs tests/test_study.cjs tests/test_reading.cjs
+      - name: Every screen, key and mouse move in a real browser
+        run: node tests/baseline.mjs --shots build/shots
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: screens-windows
+          path: build/shots
+          retention-days: 7
       - name: Build and check the Windows executable
         shell: pwsh
         run: |
@@ -46,6 +54,14 @@ jobs:
         run: python -m unittest discover -s tests
       - name: JavaScript tests
         run: node --test tests/test_requests.cjs tests/test_study.cjs tests/test_reading.cjs
+      - name: Every screen, key and mouse move in a real browser
+        run: node tests/baseline.mjs --shots build/shots
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: screens-macos
+          path: build/shots
+          retention-days: 7
       - name: Source smoke test
         run: python tests/packaged_smoke.py --source --allow-missing-voice
       - name: Build and check the Mac app

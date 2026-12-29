@@ -47,7 +47,7 @@ The ledger is bundled into the exe and shown for every word it covers, collected
 | `docs/reading-experience.md` | How the reader's interactions were compared and chosen |
 | `scripts/build_learner.py`, `build_dictionary.py` | Rebuild `data/learner.sqlite3` / `data/dictionary.sqlite3` (not needed to run) |
 | `reviews/` | Audit records of the learner dictionary and the one-off word import |
-| `tests/` | `python -m unittest discover -s tests` and `node --test tests/test_requests.cjs tests/test_study.cjs tests/test_reading.cjs`; `python tests/packaged_smoke.py` runs the built exe |
+| `tests/` | `python -m unittest discover -s tests` and `node --test tests/test_requests.cjs tests/test_study.cjs tests/test_reading.cjs`; `python tests/packaged_smoke.py` runs the built exe; `node tests/baseline.mjs` plays every screen, key and mouse move in a real browser and compares the controls with `tests/baseline.json` (`--write` accepts a wanted change, `--shots DIR` keeps pictures) |
 
 ## Review model (keep consistent)
 
