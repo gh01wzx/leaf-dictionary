@@ -2387,7 +2387,7 @@ _server = None    # the running server, for the routes and the tray icon
 def desktop_helper():
     global _desktop
     if _desktop is None and hotkey.AVAILABLE:
-        _desktop = hotkey.Helper(icon=(BUNDLE / 'web' / 'icon-32.png').read_bytes(), on_text=inbox.put,
+        _desktop = hotkey.Helper(icon=(BUNDLE / 'icons' / 'leaf.ico').read_bytes(), on_text=inbox.put,
             open_card=lambda: open_app(app_url('/capture'), hotkey.WINDOW_SIZE), open_leaf=lambda: open_app(app_url()),
             quit_leaf=lambda: _server.shutdown())
     return _desktop

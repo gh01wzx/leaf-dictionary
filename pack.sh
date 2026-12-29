@@ -44,9 +44,10 @@ if [ ! -x "$venv/bin/python" ]; then
   step 'Creating the build environment (build/mac-venv)'
   "$python" -m venv "$venv"
 fi
-if ! "$venv/bin/python" -c 'import PyInstaller' 2>/dev/null; then
+if ! cmp -s scripts/build-requirements.txt "$venv/leaf-requirements.txt"; then
   step 'Installing PyInstaller'
-  "$venv/bin/python" -m pip install --quiet --upgrade pip pyinstaller
+  "$venv/bin/python" -m pip install --quiet -r scripts/build-requirements.txt
+  cp scripts/build-requirements.txt "$venv/leaf-requirements.txt"
 fi
 
 if [ "$run_tests" = 1 ]; then
@@ -78,7 +79,7 @@ step 'Packaging Leaf.app'
 rm -rf "$root/build/mac-dist"
 "$python" scripts/pack_web.py || fail 'Could not collect the web files.'
 PYTHONPATH="$root/vendor" "$venv/bin/python" -m PyInstaller --noconfirm --log-level WARN --windowed --name Leaf \
-  --osx-bundle-identifier local.leaf.dictionary \
+  --osx-bundle-identifier local.leaf.dictionary --icon "$root/icons/leaf.icns" \
   --distpath "$root/build/mac-dist" --workpath "$root/build/mac-work" --specpath "$root/build/mac" \
   --paths "$root/vendor" --hidden-import fsrs --exclude-module fsrs.optimizer \
   --exclude-module torch --exclude-module pandas --exclude-module numpy \
@@ -87,6 +88,11 @@ PYTHONPATH="$root/vendor" "$venv/bin/python" -m PyInstaller --noconfirm --log-le
   --add-data "$root/definitions/variants.json:definitions" --add-data "$root/definitions/gist.json:definitions" \
   ${with_data[@]+"${with_data[@]}"} \
   "$root/app.py" || fail 'Packaging failed.'
+# The version for Finder; the signature covers it, so the app is signed again (on this Mac only, without an account).
+version="$(sed -n "s/^VERSION = '\(.*\)'/\1/p" app.py)"
+plist="$root/build/mac-dist/Leaf.app/Contents/Info.plist"
+plutil -replace CFBundleShortVersionString -string "$version" "$plist" && plutil -replace CFBundleVersion -string "$version" "$plist" || fail 'Could not write the version.'
+codesign --force --deep --sign - "$root/build/mac-dist/Leaf.app" 2>/dev/null && codesign --verify --deep --strict "$root/build/mac-dist/Leaf.app" || fail 'Could not sign Leaf.app.'
 mv "$root/build/mac-dist/Leaf.app" "$app" || fail 'Could not move Leaf.app into place.'
 
 if [ "$smoke" = 1 ]; then

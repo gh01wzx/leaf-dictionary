@@ -44,6 +44,7 @@ The ledger is bundled into the exe and shown for every word it covers, collected
 | `definitions/` | Curated definitions: ledger `core.json`, `batches/`, `base-forms.json`, `LOG.md`, `history/` (text before the first rewrite) |
 | `scripts/definitions.py` | status / pending / check / apply / forms / convert |
 | `scripts/pack_web.py` | `build/web` for packaging: `pdf/cmaps` and `pdf/standard_fonts` become `pdf/parts.zip`, so the exe unpacks 180 files fewer (`pdf_part` reads either) |
+| `icons/`, `scripts/make_icons.mjs`, `scripts/version_info.py`, `scripts/build-requirements.txt` | Icons of the programs (drawn from `web/favicon.svg`), the version Windows shows, the one version of PyInstaller for every build (this computer has it in `vendor/`, git-ignored) |
 | `scripts/build_extension.py`, `docs/extension-store.md` | Zip and texts for the browsers' extension stores |
 | `docs/reading-experience.md` | How the reader's interactions were compared and chosen |
 | `scripts/build_learner.py`, `build_dictionary.py` | Rebuild `data/learner.sqlite3` / `data/dictionary.sqlite3` (not needed to run) |

@@ -300,6 +300,15 @@ class HotkeyTests(TempData, unittest.TestCase):
                 app.change_hotkey(data)
 
     @unittest.skipUnless(hotkey.AVAILABLE, 'Windows only')
+    def test_the_icon_beside_the_clock_has_a_picture_for_every_scale(self):
+        ico = (Path(app.__file__).parent / 'icons' / 'leaf.ico').read_bytes()
+        for side, taken in ((16, 16), (20, 20), (24, 24), (30, 32), (32, 32), (40, 40), (56, 64), (400, 256)):
+            picture = hotkey.icon_picture(ico, side)
+            self.assertEqual((picture[:4], int.from_bytes(picture[16:20], 'big')), (b'\x89PNG', taken))
+            icon = hotkey.user32.CreateIconFromResourceEx(picture, len(picture), True, 0x00030000, side, side, 0)
+            self.assertTrue(icon)
+
+    @unittest.skipUnless(hotkey.AVAILABLE, 'Windows only')
     def test_the_window_stays_on_the_screen(self):
         for pointer in ((10, 10), (1900, 1060), (960, 540), (-1900, 500)):
             area = (-1920, 0, 0, 1040) if pointer[0] < 0 else (0, 0, 1920, 1040)

@@ -23,7 +23,7 @@ foreach ($required in 'data\dictionary.sqlite3', 'data\learner.sqlite3') {
 python -c "import importlib.util, sys; sys.exit(0 if importlib.util.find_spec('PyInstaller') else 1)"
 if ($LASTEXITCODE -ne 0) {
   Write-Step 'Installing PyInstaller'
-  Invoke-Native 'Installing PyInstaller' { python -m pip install pyinstaller }
+  Invoke-Native 'Installing PyInstaller' { python -m pip install -r scripts/build-requirements.txt }
 }
 
 if ($Test) {
@@ -51,16 +51,17 @@ try {
   Write-Step 'Packaging Leaf.exe'
   $env:PYTHONPATH = Join-Path $taskRoot 'vendor'
   Invoke-Native 'Collecting the web files' { python scripts/pack_web.py }
+  Invoke-Native 'Writing the version' { python scripts/version_info.py }
   # Small files travel inside Leaf.exe. The two large dictionaries (about 180 MB)
   # stay in the data folder next to Leaf.exe, so launching does not unpack them
   # to a temporary folder every time.
-  $addData = foreach ($item in 'build\web;web', 'extension;extension', 'data\manifest.json;data', 'data\insights.json;data', 'licenses;licenses',
+  $addData = foreach ($item in 'build\web;web', 'extension;extension', 'data\manifest.json;data', 'data\insights.json;data', 'licenses;licenses', 'icons\leaf.ico;icons',
                                'definitions\core.json;definitions', 'definitions\variants.json;definitions', 'definitions\gist.json;definitions') {
     $source, $target = $item -split ';'
     '--add-data'; ((Join-Path $taskRoot $source) + ';' + $target)
   }
   Invoke-Native 'Packaging' {
-    python -m PyInstaller --noconfirm --log-level WARN --windowed --onefile --name Leaf --distpath $taskRoot `
+    python -m PyInstaller --noconfirm --log-level WARN --windowed --onefile --name Leaf --icon (Join-Path $taskRoot 'icons\leaf.ico') --version-file (Join-Path $taskRoot 'build\version.txt') --distpath $taskRoot `
       --workpath (Join-Path $taskRoot 'build') --specpath (Join-Path $taskRoot 'build') --paths (Join-Path $taskRoot 'vendor') `
       --hidden-import fsrs --exclude-module fsrs.optimizer --exclude-module torch --exclude-module pandas --exclude-module numpy `
       @addData (Join-Path $taskRoot 'app.py')

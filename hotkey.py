@@ -7,6 +7,7 @@ ctypes and the documented Win32 calls are used; on other systems nothing here ru
 import ctypes
 import os
 import re
+import struct
 import sys
 import threading
 import time
@@ -301,6 +302,22 @@ if AVAILABLE:
             user32.SetForegroundWindow(window)
 
 
+def icon_picture(ico, side):
+    """The picture of an .ico file made for this many pixels, or the next larger one."""
+    count = struct.unpack_from('<HHH', ico)[2]
+    sizes = [struct.unpack_from('<BBBBHHII', ico, 6 + 16 * at) for at in range(count)]
+    *_, length, offset = min(sizes, key=lambda entry: ((entry[0] or 256) < side, abs((entry[0] or 256) - side)))
+    return ico[offset:offset + length]
+
+
+def small_icon(window):
+    """Pixels of an icon beside the clock: 16 at 100 %, 24 at 150 %."""
+    try:
+        return user32.GetSystemMetricsForDpi(49, user32.GetDpiForWindow(window)) or 32       # SM_CXSMICON
+    except AttributeError:                       # Windows before 10
+        return 32
+
+
 class Helper:
     """The background thread that owns the hotkey and the tray icon."""
     WM_DESTROY, WM_CLOSE, WM_HOTKEY, WM_TRAY = 0x0002, 0x0010, 0x0312, 0x8001
@@ -356,7 +373,9 @@ class Helper:
             user32.UnregisterClassW(name, instance)
             ready.set()
             return
-        self.icon = user32.CreateIconFromResourceEx(self.icon_bytes, len(self.icon_bytes), True, 0x00030000, 32, 32, 0)
+        side = small_icon(window)
+        picture = icon_picture(self.icon_bytes, side)
+        self.icon = user32.CreateIconFromResourceEx(picture, len(picture), True, 0x00030000, side, side, 0)
         self.tip = f'Leaf · {label} 查选中的词'
         self.restarted = user32.RegisterWindowMessageW('TaskbarCreated')
         self.window = window
