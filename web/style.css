@@ -7,9 +7,9 @@
    its side from color-scheme, and so does a paper of the reader. */
 :root {
   color-scheme: light dark;
-  --desk: light-dark(#e6e9e1, #0b0d11);      /* what the sheets lie on */
-  --bg: light-dark(#fbfbf8, #14161a);
-  --side: light-dark(#f6f7f2, #191b20);
+  --desk: light-dark(#e5e5e7, #0b0d11);      /* what the sheets lie on */
+  --bg: light-dark(#fbfbfb, #14161a);
+  --side: light-dark(#f5f5f6, #191b20);
   --surface: light-dark(#ffffff, #26282d);
   --raise: light-dark(#ffffff, #303238);
   --hairline: light-dark(rgba(24, 26, 32, .10), rgba(255, 255, 255, .09));
@@ -31,7 +31,7 @@
   --bar: light-dark(#157a4a, #36a56b);
   --gist: light-dark(#14512f, #c4ecd6);      /* the one-sentence gist, on --accent-soft */
   --pick: light-dark(#ffffff, #454850);      /* the chosen one of several */
-  --current: light-dark(#ffffff, #303238);   /* the open one in a list on a sheet */
+  --current: light-dark(#eaeaec, #303238);   /* the open one in a list on a sheet */
   --mark: light-dark(rgba(255, 204, 0, .38), rgba(255, 214, 10, .27));
   /* the word being looked up; its letters; words already collected; what a search found */
   --spot: light-dark(#ffd246, #ffcf48); --ink: #221a00; --known: light-dark(#bfe6cd, #1b5c3b); --found: rgba(255, 150, 40, .45);

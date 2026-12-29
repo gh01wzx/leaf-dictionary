@@ -2,7 +2,7 @@
 .reader { position: fixed; inset: 0; z-index: 30; display: grid; grid-template-rows: 46px minmax(0, 1fr) 36px; background: var(--desk); color: var(--text); }
 /* Papers. "auto" keeps Leaf's own colours; the others take the light or the dark side of every pair and lay their own ground. */
 .reader[data-paper="white"], .reader[data-paper="sepia"], .reader[data-paper="green"] { color-scheme: light; --pick: var(--raise); }
-.reader[data-paper="white"] { --desk: #e7e7e3; --bg: #fff; --side: #fafaf8; --text: #1a1a1a; --text-2: #444; }
+.reader[data-paper="white"] { --desk: #e6e6e7; --bg: #fff; --side: #fafafa; --text: #1a1a1a; --text-2: #444; }
 .reader[data-paper="sepia"] { --desk: #e2d7c0; --spot: #ffc93c; --known: #bcdcb8; --bg: #f7f0e1; --side: #f5edda; --raise: #fdf8ed; --surface: #fdf8ed; --text: #372e22; --text-2: #564a3a; --text-3: #655943; --accent: #0f633b; }
 .reader[data-paper="green"] { --desk: #c9d5c4; --known: #a3d5ad; --bg: #e3ebdf; --side: #dfe8da; --raise: #f0f5ed; --surface: #f0f5ed; --text: #232d21; --text-2: #414d3e; --text-3: #4a5646; --accent: #0c5a35; }
 .reader[data-paper="night"] {
@@ -208,7 +208,7 @@
 .papers { display: flex; gap: var(--s8); }
 .papers button { width: 30px; height: 30px; border-radius: 50%; border: 1px solid var(--hairline-strong); font-size: var(--t-micro); padding: 0; }
 .papers button[aria-checked="true"] { box-shadow: 0 0 0 2px var(--raise), 0 0 0 4px var(--accent); }
-.papers [data-value="auto"] { background: linear-gradient(135deg, #fbfbf8 50%, #14161a 50%); } .papers [data-value="white"] { background: #fff; } .papers [data-value="sepia"] { background: #f3e6c9; } .papers [data-value="green"] { background: #cfdcc9; } .papers [data-value="night"] { background: #0f1013; }
+.papers [data-value="auto"] { background: linear-gradient(135deg, #fbfbfb 50%, #14161a 50%); } .papers [data-value="white"] { background: #fff; } .papers [data-value="sepia"] { background: #f3e6c9; } .papers [data-value="green"] { background: #cfdcc9; } .papers [data-value="night"] { background: #0f1013; }
 .option-size { display: inline-flex; align-items: center; gap: var(--s4); }
 .option-size output { min-width: 30px; text-align: center; }
 .reader-foot { display: grid; grid-template-columns: minmax(0, 1fr) minmax(120px, 460px) minmax(0, 1fr); align-items: center; gap: var(--s16); padding: 0 var(--s20); font-size: var(--t-small); }

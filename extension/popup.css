@@ -1,4 +1,4 @@
-:root { color-scheme: light dark; --text: light-dark(#1d1d1f, #f5f5f7); --soft: light-dark(#606068, #c0c0c7); --line: light-dark(rgba(24, 26, 32, .19), rgba(255, 255, 255, .17)); --green: light-dark(#127043, #4cd890); --solid: light-dark(#157a4a, #2b7a52); --on: #fff; --back: light-dark(#fbfbf8, #14161a); --bad: light-dark(#b92a22, #ff9d95); }
+:root { color-scheme: light dark; --text: light-dark(#1d1d1f, #f5f5f7); --soft: light-dark(#606068, #c0c0c7); --line: light-dark(rgba(24, 26, 32, .19), rgba(255, 255, 255, .17)); --green: light-dark(#127043, #4cd890); --solid: light-dark(#157a4a, #2b7a52); --on: #fff; --back: light-dark(#fbfbfb, #14161a); --bad: light-dark(#b92a22, #ff9d95); }
 * { box-sizing: border-box; }
 [hidden] { display: none !important; }
 body { width: 296px; margin: 0; padding: 16px 16px 12px; background: var(--back); color: var(--text); font: 14px/1.5 "Segoe UI", "Microsoft YaHei UI", "PingFang SC", system-ui, sans-serif; }
