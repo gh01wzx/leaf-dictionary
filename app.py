@@ -2296,7 +2296,7 @@ SCRIPT = 'text/javascript; charset=utf-8'
 ASSETS = {'/':('index.html', 'text/html; charset=utf-8'), '/app.js':('app.js', SCRIPT),
     '/capture':('capture.html', 'text/html; charset=utf-8'), '/capture.js':('capture.js', SCRIPT), '/capture.css':('capture.css', 'text/css; charset=utf-8'),
     '/passage.js':('passage.js', SCRIPT), '/marks.js':('marks.js', SCRIPT), '/card.js':('card.js', SCRIPT), '/reader.js':('reader.js', SCRIPT),
-    '/connect.js':('connect.js', SCRIPT), '/pages.js':('pages.js', SCRIPT), '/shelf.js':('shelf.js', SCRIPT), '/translate.js':('translate.js', SCRIPT),
+    '/connect.js':('connect.js', SCRIPT), '/window.js':('window.js', SCRIPT), '/pages.js':('pages.js', SCRIPT), '/shelf.js':('shelf.js', SCRIPT), '/translate.js':('translate.js', SCRIPT),
     '/reader.css':('reader.css', 'text/css; charset=utf-8'),
     '/install':('install.html', 'text/html; charset=utf-8'), '/install.js':('install.js', SCRIPT), '/install.css':('install.css', 'text/css; charset=utf-8'),
     '/pdf/pdf.min.mjs':('pdf/pdf.min.mjs', SCRIPT), '/pdf/pdf.worker.min.mjs':('pdf/pdf.worker.min.mjs', SCRIPT),
@@ -2768,9 +2768,12 @@ class Handler(BaseHTTPRequestHandler):
                 client = text_field(data, 'client', 80)
                 if not client or data.get('state') not in ('open', 'closed'):
                     raise ValueError('页面状态格式不正确。')
+                launch.remember_window(DATA_DIR, data.get('window'))
                 if self.server.presence:
-                    self.server.presence.update(client, data['state'])
+                    self.server.presence.update(client, data['state'], text_field(data, 'title', 300))
                 return self.send({'ok':True, 'build':BUILD_ID})
+            if path == '/api/windows':
+                return self.send({'titles':self.server.presence.titles() if self.server.presence else []})
             self.send({'error':'Not found'}, 404)
         except SpeechUnavailable as e:
             self.error(str(e), 503, 'speech_unavailable')
@@ -2810,6 +2813,7 @@ class Presence:
 
     def __init__(self, stop, resident=lambda: False):
         self.stop, self.resident, self.clients, self.lock = stop, resident, {}, threading.Lock()
+        self.names = {}
         self.first_page = self.until = monotonic() + self.FIRST_PAGE   # time for the first page to open
         self.timer = None
         threading.Thread(target=self._watch, daemon=True).start()
@@ -2818,8 +2822,17 @@ class Presence:
         with self.lock:
             self.until = max(self.until, monotonic() + (seconds or self.HOLD))
 
-    def update(self, client, state):
+    def titles(self):
+        """The titles of Leaf's own open windows, for a second start that brings one of them forward."""
         with self.lock:
+            return [title for title in self.names.values() if title]
+
+    def update(self, client, state, title=''):
+        with self.lock:
+            if state == 'open' and title:
+                self.names[client] = title
+            elif state != 'open':
+                self.names.pop(client, None)
             if self.timer:
                 self.timer.cancel()
                 self.timer = None
@@ -2861,6 +2874,7 @@ class Presence:
                 cutoff = monotonic() - self.STALE
                 for client in [c for c, seen in self.clients.items() if seen < cutoff]:
                     del self.clients[client]
+                    self.names.pop(client, None)
                 unused = self.timer is None and self._unused()
             if unused:
                 self.stop()
@@ -2926,6 +2940,24 @@ def stop_running_instance(url, port):
         return 'stopped' in result.stdout
     except (OSError, subprocess.TimeoutExpired):
         return False
+
+
+def show_running(url, port):
+    """Leaf is open already: bring its window forward instead of opening a second one. False when there is none to show."""
+    if not hotkey.AVAILABLE:
+        return False
+    for recorded in running_instances():
+        try:
+            info = json.loads(recorded.read_text(encoding='utf-8'))
+            if info.get('port') != port or not info.get('token'):
+                continue
+            request = urllib.request.Request(url + '/api/windows', data=b'{}', headers={
+                'Content-Type':'application/json', 'X-Leaf-Token':info['token'], 'Host':f'127.0.0.1:{port}'})
+            with urllib.request.urlopen(request, timeout=3) as response:
+                return hotkey.show_window(json.load(response)['titles'])
+        except Exception:
+            continue
+    return False
 
 
 def bind_after_handover(port, attempts=40):
@@ -3031,7 +3063,7 @@ def main():
             if running.get('build') != BUILD_ID and stop_running_instance(url, args.port):
                 server = bind_after_handover(args.port)
             if server is None:
-                if not args.no_browser:
+                if not args.no_browser and not show_running(url, args.port):
                     open_app(url)
                 return
         if server is None:

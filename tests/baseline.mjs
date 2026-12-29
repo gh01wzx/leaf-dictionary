@@ -168,8 +168,8 @@ try {
     const outside = new Set();
     for (let i = 0; i < 40; i++) { await page.key('Tab'); const at = await page.js(`(() => { const e = document.activeElement; return e === document.body || e.closest('#reader, #toast') ? '' : e.id || e.textContent.trim().slice(0, 20); })()`); if (at) outside.add(at); }
     assert.deepEqual([...outside], []);
-    await page.js(`Reader.close()`); await sleep(500);
-    assert.ok(await page.js(`document.activeElement.matches('.book-open, #now-book button')`), 'the focus is on the book');
+    await page.js(`Reader.close()`); 
+    await page.until(`document.activeElement.matches('.book-open, #now-book button')`);
     assert.equal(await page.js(`document.querySelectorAll('[inert]').length`), 0);
     await page.key('Enter'); await page.until('Reader.isOpen'); await sleep(600);
   });

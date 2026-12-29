@@ -264,6 +264,18 @@ if AVAILABLE:
         user32.EnumWindows(WNDENUMPROC(visit), 0)
         return found[0] if found else None
 
+    def show_window(titles):
+        """Bring the first window with one of these titles to the front, as it is."""
+        window = next(filter(None, map(find_window, titles)), None)
+        if not window:
+            return False
+        if user32.IsIconic(window):
+            user32.ShowWindow(window, 9)
+        if not user32.SetForegroundWindow(window):
+            press((MASK_KEY, 0), (MASK_KEY, KEY_UP))   # the program that made the last input may
+            user32.SetForegroundWindow(window)
+        return True
+
     def place(area, pointer, size, gap=18):
         """Beside the pointer, inside the screen: right of it, else left; never over it when it fits."""
         left, top, right, bottom = area

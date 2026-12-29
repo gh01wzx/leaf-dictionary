@@ -106,7 +106,7 @@ const Reader = (() => {
     paintTitleBar();
     if (back && history.state?.book) history.back();
     // The keyboard goes on from the book just closed.
-    if (currentView === 'read') Shelf.open().then(() => { if (!isOpen() && document.activeElement === document.body) $(`#now-book [data-book="${id}"], #book-list [data-book="${id}"]`)?.focus({preventScroll: true}); }).catch(failed);
+    if (currentView === 'read') Shelf.open().then(() => { if (!isOpen() && (document.activeElement === document.body || root().contains(document.activeElement))) $(`#now-book [data-book="${id}"], #book-list [data-book="${id}"]`)?.focus({preventScroll: true}); }).catch(failed);
   }
 
   // ---------------------------------------------------------------- chapters

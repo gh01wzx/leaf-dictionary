@@ -23,7 +23,7 @@ jobs:
       - name: Python tests
         run: python -m unittest discover -s tests
       - name: JavaScript tests
-        run: node --test tests/test_requests.cjs tests/test_study.cjs tests/test_reading.cjs
+        run: node --test tests/test_requests.cjs tests/test_study.cjs tests/test_reading.cjs tests/test_window.cjs
       - name: Every screen, key and mouse move in a real browser
         run: node tests/baseline.mjs --shots build/shots && node tests/service_gone.mjs
       - uses: actions/upload-artifact@v4
@@ -53,7 +53,7 @@ jobs:
       - name: Python tests
         run: python -m unittest discover -s tests
       - name: JavaScript tests
-        run: node --test tests/test_requests.cjs tests/test_study.cjs tests/test_reading.cjs
+        run: node --test tests/test_requests.cjs tests/test_study.cjs tests/test_reading.cjs tests/test_window.cjs
       - name: Every screen, key and mouse move in a real browser
         run: node tests/baseline.mjs --shots build/shots && node tests/service_gone.mjs
       - uses: actions/upload-artifact@v4

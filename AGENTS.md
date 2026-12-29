@@ -32,7 +32,7 @@ The ledger is bundled into the exe and shown for every word it covers, collected
 | `dictionary_engine.py`, `learner_dictionary.py`, `learner_corrections.py` | Dictionary presentation from Open Dictionary (learner) + ECDICT |
 | `learning.py`, `study_backup.py` | Review protocol, queues, history, new-word plans, and portable review state |
 | `memory_model.py` | Personal FSRS-6 parameters in pure Python: replay, fit, and the held-out check that decides whether they are used |
-| `web/` | `index.html`, `app.js` (UI), `review.js` (study session), `study.js`, `requests.js`, `speech.js`, `style.css` (tokens, layout); `card.js` + `passage.js` (word card, sentence finding), `marks.js` (rules of highlights, no page needed), `shelf.js` (first screen, 我的划线, WeRead highlights), `reader.js` + `reader.css`, `pages.js` (PDF pages), `translate.js` (the browser's own translator), `connect.js`, `capture.*` (the hotkey's window), `install.*` (the extension guide), `pdf/` (PDF.js, unmodified) |
+| `web/` | `index.html`, `app.js` (UI), `review.js` (study session), `study.js`, `requests.js`, `speech.js`, `style.css` (tokens, layout); `card.js` + `passage.js` (word card, sentence finding), `marks.js` (rules of highlights, no page needed), `shelf.js` (first screen, 我的划线, WeRead highlights), `reader.js` + `reader.css`, `pages.js` (PDF pages), `translate.js` (the browser's own translator), `window.js` (Leaf's own window comes back where it was left: localStorage for the page, `window` in `connections.json` for `launch.open_app`), `connect.js`, `capture.*` (the hotkey's window), `install.*` (the extension guide), `pdf/` (PDF.js, unmodified) |
 | `capture.py` | The word card for reading (`lookup`, `save`), cleaning of passages and links, table `source_links` |
 | `books.py`, `book_formats.py`, `kindle.py` | Shelf, reading place and time, highlights, search, looked-up words (tables `books`, `book_days`, `book_marks`, `book_titles`, `book_lookups`; files in `books/` of the data folder); every format becomes the same plain blocks; MOBI/AZW3 |
 | `weread.py` | WeRead highlights through the official gateway (table `weread_done`) |
@@ -48,7 +48,7 @@ The ledger is bundled into the exe and shown for every word it covers, collected
 | `docs/reading-experience.md` | How the reader's interactions were compared and chosen |
 | `scripts/build_learner.py`, `build_dictionary.py` | Rebuild `data/learner.sqlite3` / `data/dictionary.sqlite3` (not needed to run) |
 | `reviews/` | Audit records of the learner dictionary and the one-off word import |
-| `tests/` | `python -m unittest discover -s tests` and `node --test tests/test_requests.cjs tests/test_study.cjs tests/test_reading.cjs`; `python tests/packaged_smoke.py` runs the built exe; `node tests/service_gone.mjs` stops Leaf behind an open window; `node tests/baseline.mjs` plays every screen, key and mouse move in a real browser and compares the controls with `tests/baseline.json` (`--write` accepts a wanted change, `--shots DIR` keeps pictures) |
+| `tests/` | `python -m unittest discover -s tests` and `node --test tests/test_requests.cjs tests/test_study.cjs tests/test_reading.cjs tests/test_window.cjs`; `python tests/packaged_smoke.py` runs the built exe; `node tests/service_gone.mjs` stops Leaf behind an open window; `node tests/baseline.mjs` plays every screen, key and mouse move in a real browser and compares the controls with `tests/baseline.json` (`--write` accepts a wanted change, `--shots DIR` keeps pictures) |
 
 ## Review model (keep consistent)
 

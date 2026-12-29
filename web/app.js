@@ -1030,9 +1030,10 @@ function expired() {
 }
 const clientId = (crypto.randomUUID && crypto.randomUUID()) || String(Math.random()).slice(2);
 function reportPresence(state) {
+  const place = LeafWindow.remember();            // there is no event for a window that was moved
   return fetch('/api/presence', {method:'POST', keepalive:state === 'closed',
     headers:{'Content-Type':'application/json', 'X-Leaf-Token':token},
-    body:JSON.stringify({client:clientId, state})})
+    body:JSON.stringify({client:clientId, state, title:document.title, ...(place && {window:place})})})
     .then(response => { if (response.status === 403 && state === 'open') expired(); })
     .catch(() => {});
 }
