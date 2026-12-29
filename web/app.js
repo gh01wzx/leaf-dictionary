@@ -42,9 +42,9 @@ const icons = {
   back:'<path d="M15 5l-7 7 7 7"/>',
   left:'<path d="M15 5l-7 7 7 7"/>',
   right:'<path d="m9 5 7 7-7 7"/>',
-  list:'<path d="M9 6h11M9 12h11M9 18h11"/><path d="M4.5 6h.01M4.5 12h.01M4.5 18h.01" stroke-width="2.4"/>',
+  list:'<path d="M9 6h11M9 12h11M9 18h11"/><path d="M4.5 6h.01M4.5 12h.01M4.5 18h.01" class="bold"/>',
   'mouse-left':'<rect x="6" y="3" width="12" height="18" rx="6"/><path d="M12 3v7H6"/><path d="M12 3a6 6 0 0 0-6 6v1h6z" fill="currentColor"/>',
-  'mouse-draw':'<rect x="7.5" y="4" width="9" height="14" rx="4.5"/><path d="M12 4a4.5 4.5 0 0 0-4.500 4.500V10H12z" fill="currentColor"/><path d="M4 21.500h16" stroke-width="2.400"/>',
+  'mouse-draw':'<rect x="7.5" y="4" width="9" height="14" rx="4.5"/><path d="M12 4a4.5 4.5 0 0 0-4.500 4.500V10H12z" fill="currentColor"/><path d="M4 21.500h16" class="bold"/>',
   note:'<path d="M5 4.500h14a1.500 1.500 0 0 1 1.500 1.500v9a1.500 1.500 0 0 1-1.500 1.500h-7L7.500 20v-3.500H5A1.500 1.500 0 0 1 3.500 15V6A1.500 1.500 0 0 1 5 4.500Z"/><path d="M8 9h8M8 12.500h5"/>',
   'mouse-right':'<rect x="6" y="3" width="12" height="18" rx="6"/><path d="M12 3v7h6"/><path d="M12 3a6 6 0 0 1 6 6v1h-6z" fill="currentColor"/>',
   'mouse-drag':'<rect x="7.5" y="4" width="9" height="14" rx="4.5"/><path d="M12 4a4.5 4.5 0 0 1 4.5 4.5V10H12z" fill="currentColor"/><path d="M4 9.5 1.8 12 4 14.500M20 9.500l2.200 2.500L20 14.500"/>',
@@ -53,7 +53,7 @@ const icons = {
   copy:'<rect x="8" y="8" width="12" height="12" rx="2.5"/><path d="M4 15V6a2 2 0 0 1 2-2h9"/>',
   pen:'<path d="M12 20h9"/><path d="M16.5 3.5a2.1 2.1 0 0 1 3 3L7 19l-4 1 1-4 12.5-12.5Z"/>',
 };
-function icon(name) { return `<svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">${icons[name] || ''}</svg>`; }
+function icon(name) { return `<svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round">${icons[name] || ''}</svg>`; }
 // Inline style attributes are blocked by the page's CSP; set sizes through the CSSOM.
 function applySizes(root) {
   root.querySelectorAll('[data-h]').forEach(el => el.style.setProperty('--h', el.dataset.h + '%'));
@@ -125,7 +125,7 @@ function applyTheme(choice) {
 // The app window's title bar takes the colour of what is under it.
 function paintTitleBar() {
   const reading = !$('#reader').hidden;
-  $('meta[name="theme-color"]').content = getComputedStyle(reading ? $('#reader') : document.documentElement).getPropertyValue('--desk').trim();
+  $('meta[name="theme-color"]').content = getComputedStyle(reading ? $('#reader') : document.body).backgroundColor;
 }
 matchMedia('(prefers-color-scheme: dark)').addEventListener('change', paintTitleBar);
 let themeChoice = 'auto';

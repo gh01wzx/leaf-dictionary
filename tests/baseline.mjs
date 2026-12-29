@@ -188,6 +188,13 @@ try {
     await press('#mark-pins button'); await page.until(`document.querySelector('#selection-bar').checkVisibility()`); await screen('reader-mark', '#selection-bar');
     await page.js(`[...document.querySelectorAll('#selection-bar button')].find(b => /删除/.test(b.textContent + b.title + b.getAttribute('aria-label'))).click()`); await page.until(`api('book-marks').then(d => !JSON.stringify(d).includes('children gathered beside'))`);
   });
+  await check('F09 a change of theme or paper reaches the open word card', async () => {
+    const letters = () => page.js(`getComputedStyle(document.querySelector('#reader')).color`), card = () => page.inside('leaf-word-card', 'word', 'function () { return getComputedStyle(this).color; }');
+    await page.js(`document.querySelector('[data-side="word"]').click()`); const seen = new Set();
+    for (const theme of ['light', 'dark']) { await page.js(`document.documentElement.dataset.theme = '${theme}'`); await sleep(60); seen.add(await letters()); assert.equal(await card(), await letters(), theme); }
+    for (const paper of ['sepia', 'green', 'night', 'white']) { await page.js(`document.querySelector('#reader').dataset.paper = '${paper}'`); await sleep(60); seen.add(await letters()); assert.equal(await card(), await letters(), paper); }
+    assert.equal(seen.size, 6); await page.js(`document.querySelector('#reader').dataset.paper = 'auto'`);
+  });
   await check('F08 F18 contents, search in the book, the panel', async () => {
     await page.key('Escape'); await press('#reader-contents'); await page.until(`document.querySelector('#reader-drawer').checkVisibility()`); await sleep(150); await screen('reader-contents', '#reader-drawer'); await press('#drawer-close');
     await page.js(`document.activeElement.blur()`); await page.key('f', mac ? 'Meta' : 'Control'); await page.until(`document.activeElement.id === 'find-text'`); await page.type('breeze'); await page.key('Enter'); await page.until(`document.querySelectorAll('#find-hits button').length > 5`); await screen('reader-find', '#reader-drawer'); await press('#drawer-close');

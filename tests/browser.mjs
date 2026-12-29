@@ -95,6 +95,19 @@ export async function startBrowser(options = []) {
         await ask('Input.dispatchKeyEvent', {type: 'keyUp', ...event, text: undefined});
       },
       async type(text) { await ask('Input.insertText', {text}); },
+      /** A question to an element inside a closed shadow root: ask(host, class name, 'function () { return ... this ... }'). */
+      async inside(host, name, question) {
+        const {root} = await ask('DOM.getDocument', {depth: -1, pierce: true});
+        const look = (node, within) => {
+          const list = node.attributes || [], at = list.indexOf('class'), here = within || node.localName === host;
+          if (within && at >= 0 && list[at + 1].split(' ').includes(name)) return node;
+          for (const next of [...(node.shadowRoots || []), ...(node.children || [])]) { const found = look(next, here); if (found) return found; }
+          return null;
+        };
+        const node = look(root, false); if (!node) throw new Error(`no ${name} in ${host}`);
+        const {object} = await ask('DOM.resolveNode', {backendNodeId: node.backendNodeId});
+        return (await ask('Runtime.callFunctionOn', {objectId: object.objectId, functionDeclaration: question, returnByValue: true})).result.value;
+      },
       async shot(file) { writeFileSync(file, Buffer.from((await ask('Page.captureScreenshot', {format: 'png'})).data, 'base64')); },
     };
     if (url) await tab.go(url);

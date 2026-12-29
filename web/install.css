@@ -1,33 +1,33 @@
 /* The guide for putting the extension into a browser (/install). Colours come from style.css. */
 body.guide { display: block; overflow: auto; min-height: 100vh; height: auto; background: var(--bg); }
-.guide main { max-width: 760px; margin: 0 auto; padding: 52px 28px 80px; }
-.guide header { display: flex; align-items: center; gap: 16px; margin-bottom: 26px; }
-.guide h1 { font-size: 26px; line-height: 1.3; margin: 0; }
+.guide main { max-width: 760px; margin: 0 auto; padding: var(--s56) var(--s24) 80px; }
+.guide header { display: flex; align-items: center; gap: var(--s16); margin-bottom: var(--s24); }
+.guide h1 { font-size: var(--t-word); line-height: 1.3; margin: 0; }
 .guide ol { list-style: none; counter-reset: step; margin: 0; padding: 0; }
-.guide ol > li { counter-increment: step; display: grid; grid-template-columns: 34px minmax(0, 1fr) 210px; gap: 0 18px; align-items: center; padding: 24px 0; border-top: 1px solid var(--hairline); }
-.guide ol > li::before { content: counter(step); align-self: start; width: 32px; height: 32px; border-radius: 50%; background: var(--accent-soft); color: var(--accent); font: 650 16px/32px var(--font-en); text-align: center; }
-.guide h2 { font-size: 18px; margin: 1px 0 4px; }
-.guide .act { margin: 13px 0 0; }
-.guide .act + .small { margin-top: 12px; }
-.guide kbd { padding: 1px 6px; }
-.pic { height: 104px; border: 1px solid var(--hairline); border-radius: 12px; background: var(--side); display: flex; align-items: center; justify-content: center; color: var(--text-2); font-size: 13px; }
-.pic-bar { align-items: flex-start; justify-content: flex-start; gap: 5px; padding: 13px; position: relative; }
+.guide ol > li { counter-increment: step; display: grid; grid-template-columns: 34px minmax(0, 1fr) 210px; gap: 0 var(--s16); align-items: center; padding: var(--s24) 0; border-top: 1px solid var(--hairline); }
+.guide ol > li::before { content: counter(step); align-self: start; width: 32px; height: 32px; border-radius: 50%; background: var(--accent-soft); color: var(--accent); font: 600 var(--t-read)/32px var(--font-en); text-align: center; }
+.guide h2 { font-size: var(--t-lead); margin: 1px 0 var(--s4); }
+.guide .act { margin: var(--s12) 0 0; }
+.guide .act + .small { margin-top: var(--s12); }
+.guide kbd { padding: 1px var(--s6); }
+.pic { height: 104px; border: 1px solid var(--hairline); border-radius: var(--radius-s); background: var(--side); display: flex; align-items: center; justify-content: center; color: var(--text-2); font-size: var(--t-small); }
+.pic-bar { align-items: flex-start; justify-content: flex-start; gap: var(--s6); padding: var(--s12); position: relative; }
 .pic-bar i { width: 8px; height: 8px; border-radius: 50%; background: var(--fill-strong); }
-.pic-bar span { position: absolute; left: 13px; right: 13px; top: 36px; padding: 5px 11px; border: 1.5px solid var(--accent); border-radius: 99px; background: var(--surface); font: 12.5px/1.5 var(--font-en); }
-.pic-switch { gap: 13px; }
-.pic-switch b { width: 40px; height: 22px; border-radius: 99px; background: var(--solid); position: relative; }
+.pic-bar span { position: absolute; left: 13px; right: 13px; top: 36px; padding: var(--s6) var(--s12); border: 1.5px solid var(--accent); border-radius: var(--round); background: var(--surface); font: var(--t-small)/1.5 var(--font-en); }
+.pic-switch { gap: var(--s12); }
+.pic-switch b { width: 40px; height: 22px; border-radius: var(--round); background: var(--solid); position: relative; }
 .pic-switch b::after { content: ""; position: absolute; right: 3px; top: 3px; width: 16px; height: 16px; border-radius: 50%; background: var(--on-solid); }
-.pic svg { width: 96px; height: 64px; fill: none; stroke: var(--text-3); stroke-width: 2; stroke-linejoin: round; stroke-linecap: round; }
-.pic .arrow { stroke: var(--accent); stroke-width: 2.5; }
-#waiting { display: flex; align-items: center; gap: 10px; margin-top: 6px; padding: 18px 0; border-top: 1px solid var(--hairline); color: var(--text-2); }
+.pic svg { width: 96px; height: 64px; fill: none; stroke: var(--text-3); stroke-width: var(--stroke-bold); stroke-linejoin: round; stroke-linecap: round; }
+.pic .arrow { stroke: var(--accent); stroke-width: var(--stroke-bold); }
+#waiting { display: flex; align-items: center; gap: var(--s10); margin-top: var(--s6); padding: var(--s16) 0; border-top: 1px solid var(--hairline); color: var(--text-2); }
 #waiting .dot { width: 9px; height: 9px; border-radius: 50%; background: var(--accent); animation: breathe 1.6s ease-in-out infinite; }
 @keyframes breathe { 50% { opacity: .25; } }
 @media (prefers-reduced-motion: reduce) { #waiting .dot { animation: none; } }
-.done-line { display: flex; align-items: center; gap: 12px; font-size: 18px; font-weight: 600; }
+.done-line { display: flex; align-items: center; gap: var(--s12); font-size: var(--t-lead); font-weight: 600; }
 .done-line span { width: 32px; height: 32px; border-radius: 50%; background: var(--solid); color: var(--on-solid); display: grid; place-items: center; flex: none; }
-.guide blockquote { margin: 18px 0; padding: 22px 26px; border: 1px solid var(--hairline); border-radius: 14px; background: var(--surface); font: 20px/1.75 var(--font-en); }
+.guide blockquote { margin: var(--s16) 0; padding: var(--s20) var(--s24); border: 1px solid var(--hairline); border-radius: var(--radius); background: var(--surface); font: var(--t-title)/1.75 var(--font-en); }
 .guide blockquote p { margin: 0; }
-.guide #done ul { margin: 0 0 20px; padding: 0; list-style: none; }
-.guide #done li { padding: 9px 0; border-bottom: 1px solid var(--hairline); color: var(--text-2); }
+.guide #done ul { margin: 0 0 var(--s20); padding: 0; list-style: none; }
+.guide #done li { padding: var(--s8) 0; border-bottom: 1px solid var(--hairline); color: var(--text-2); }
 .guide #done li b { color: var(--text); font-weight: 600; }
 @media (max-width: 640px) { .guide ol > li { grid-template-columns: 34px minmax(0, 1fr); } .pic { display: none; } }

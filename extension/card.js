@@ -4,42 +4,44 @@
 // It lives in a shadow root so that a page's styles and Leaf's never touch each other.
 globalThis.LeafCard = (() => {
   const CSS = `
-:host{all:initial}
+:host{all:initial;color-scheme:inherit}
 *{box-sizing:border-box}
-.card{--bg:var(--leaf-bg,#fff);--text:var(--leaf-text,#1d1d1f);--mid:var(--leaf-mid,#3c3c43);--gist:var(--leaf-gist,#14512f);--soft:var(--leaf-soft,#606068);--line:var(--leaf-line,rgba(28,34,30,.12));--fill:var(--leaf-fill,rgba(118,118,128,.10));--fill2:var(--leaf-fill2,rgba(21,122,74,.12));--accent:var(--leaf-accent,#157a4a);--solid:var(--leaf-solid,#157a4a);--on:var(--leaf-on,#fff);--lip:var(--leaf-lip,rgba(255,255,255,.28));--spot:var(--leaf-spot,#ffd54a);--ink:var(--leaf-ink,#221a00);--gloss:var(--leaf-gloss,linear-gradient(rgba(255,255,255,.15),rgba(255,255,255,0) 70%));--edge:rgba(255,255,255,.95);--bad:#b3261e;
+.card{--bg:var(--leaf-bg,#fff);--text:var(--leaf-text,#1d1d1f);--mid:var(--leaf-mid,#3c3c43);--gist:var(--leaf-gist,#14512f);--soft:var(--leaf-soft,#606068);--line:var(--leaf-line,rgba(24,26,32,.19));--fill:var(--leaf-fill,rgba(118,118,128,.10));--fill2:var(--leaf-fill2,rgba(21,122,74,.12));--accent:var(--leaf-accent,#127043);--solid:var(--leaf-solid,#157a4a);--on:var(--leaf-on,#fff);--lip:var(--leaf-lip,rgba(255,255,255,.28));--spot:var(--leaf-spot,#ffd246);--ink:var(--leaf-ink,#221a00);--gloss:var(--leaf-gloss,linear-gradient(rgba(255,255,255,.15),rgba(255,255,255,0) 70%));--edge:rgba(255,255,255,.95);--bad:#b92a22;
  width:380px;max-width:100%;max-height:inherit;overflow:auto;scrollbar-width:thin;overscroll-behavior:contain;color:var(--text);background:var(--bg);border:1px solid var(--line);border-radius:14px;
- box-shadow:inset 0 1px 0 var(--edge),0 2px 6px rgba(20,28,24,.1),0 22px 48px -14px rgba(20,28,24,.4);
+ box-shadow:inset 0 1px 0 var(--edge),0 2px 6px rgba(22,24,32,.1),0 23px 50px -13px rgba(22,24,32,.4);
  font:400 14px/1.55 "Segoe UI Variable Text","Segoe UI",-apple-system,"PingFang SC","Microsoft YaHei UI","Microsoft YaHei",sans-serif;text-align:left;letter-spacing:normal;user-select:text}
-.card.dark{--edge:rgba(255,255,255,.11);--bg:var(--leaf-bg,#26282d);--text:var(--leaf-text,#f5f5f7);--mid:var(--leaf-mid,#d1d1d6);--gist:var(--leaf-gist,#c4ecd6);--soft:var(--leaf-soft,#c0c0c7);--line:var(--leaf-line,rgba(255,255,255,.14));--fill:var(--leaf-fill,rgba(120,120,128,.20));--fill2:var(--leaf-fill2,rgba(60,207,130,.16));--accent:var(--leaf-accent,#4cd890);--solid:var(--leaf-solid,#2b7a52);--on:var(--leaf-on,#fff);--lip:var(--leaf-lip,rgba(255,255,255,.16));--gloss:var(--leaf-gloss,linear-gradient(rgba(255,255,255,.06),rgba(255,255,255,0) 70%));--spot:var(--leaf-spot,#ffcf48);--bad:#ff9d95}
+.card.dark{--edge:rgba(255,255,255,.11);--bg:var(--leaf-bg,#26282d);--text:var(--leaf-text,#f5f5f7);--mid:var(--leaf-mid,#d1d1d6);--gist:var(--leaf-gist,#c4ecd6);--soft:var(--leaf-soft,#c0c0c7);--line:var(--leaf-line,rgba(255,255,255,.17));--fill:var(--leaf-fill,rgba(120,120,128,.20));--fill2:var(--leaf-fill2,rgba(60,207,130,.16));--accent:var(--leaf-accent,#4cd890);--solid:var(--leaf-solid,#2b7a52);--on:var(--leaf-on,#fff);--lip:var(--leaf-lip,rgba(255,255,255,.16));--gloss:var(--leaf-gloss,linear-gradient(rgba(255,255,255,.06),rgba(255,255,255,0) 70%));--spot:var(--leaf-spot,#ffcf48);--bad:#ff9d95}
+.pop .card{color-scheme:light}
+.pop .card.dark{color-scheme:dark}
 .plain .card{width:100%;box-shadow:none;border:0;border-radius:0;background:transparent;font-size:15px}
-.plain .in{padding:2px 0 14px}
-.in{padding:16px 18px 14px}
+.plain .in{padding:2px 0 12px}
+.in{padding:16px 16px 12px}
 .head{display:flex;align-items:center;gap:4px}
-.word{font:500 27px/1.2 Georgia,Cambria,"Times New Roman",serif;letter-spacing:-.015em;margin:0 2px 0 0;overflow-wrap:anywhere;min-width:0;outline:none}
+.word{font:500 28px/1.2 Georgia,Cambria,"Times New Roman",serif;letter-spacing:-.015em;margin:0 2px 0 0;overflow-wrap:anywhere;min-width:0;outline:none}
 .space{flex:1}
-.sub{color:var(--soft);font-size:12.5px;margin-top:3px;display:flex;gap:4px 10px;flex-wrap:wrap}
+.sub{color:var(--soft);font-size:13px;margin-top:4px;display:flex;gap:4px 10px;flex-wrap:wrap}
 button{font:inherit;color:inherit;background:none;border:0;padding:0;margin:0;cursor:pointer;text-align:left}
 button:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
-.icon{width:30px;height:30px;border-radius:50%;display:grid;place-items:center;color:var(--soft);flex:none}
+.icon{width:32px;height:32px;border-radius:50%;display:grid;place-items:center;color:var(--soft);flex:none}
 .icon:hover{background:var(--fill)}
 .icon svg{width:17px;height:17px}
-.gist{margin:14px 0 0;padding:9px 12px;border-radius:10px;background:var(--fill2);font-size:14.5px;line-height:1.65;color:var(--gist)}
-.act{display:flex;align-items:center;flex-wrap:wrap;gap:4px 14px;margin-top:11px;min-height:32px;font-size:13px}
-.add{display:inline-flex;align-items:center;gap:6px;height:32px;padding:0 14px 0 11px;border-radius:9px;background:var(--gloss),var(--solid);color:var(--on);font-weight:600;font-size:13.5px;white-space:nowrap;box-shadow:inset 0 1px 0 var(--lip),0 1px 2px rgba(0,0,0,.25)}
+.gist{margin:12px 0 0;padding:10px 12px;border-radius:10px;background:var(--fill2);font-size:14px;line-height:1.7;color:var(--gist)}
+.act{display:flex;align-items:center;flex-wrap:wrap;gap:4px 12px;margin-top:12px;min-height:32px;font-size:13px}
+.add{display:inline-flex;align-items:center;gap:6px;height:32px;padding:0 12px 0 10px;border-radius:10px;background:var(--gloss),var(--solid);color:var(--on);font-weight:600;font-size:13px;white-space:nowrap;box-shadow:inset 0 1px 0 var(--lip),0 1px 2px rgba(0,0,0,.28)}
 .add svg{width:16px;height:16px;stroke-width:2.2}
 .add:hover{filter:brightness(1.08)}
 .add:active{transform:scale(.975)}
 .add:disabled{opacity:.6;cursor:default;filter:none}
-.senses{display:grid;gap:7px;margin:13px 0 0;padding:0;list-style:none;font-size:16px}
+.senses{display:grid;gap:8px;margin:12px 0 0;padding:0;list-style:none;font-size:16px}
 .senses li{display:grid;grid-template-columns:15px 1fr;gap:6px}
 .senses li:only-child{grid-template-columns:1fr}
 .senses li:first-child{font-weight:600}
 .pattern{font-size:.86em;font-weight:400;color:var(--soft)}
-.n{color:var(--soft);font-size:12.5px;font-weight:400;line-height:24px}
+.n{color:var(--soft);font-size:13px;font-weight:400;line-height:24px}
 .senses li:only-child .n{display:none}
-.pos{color:var(--soft);font-size:12.5px;font-weight:400;margin-right:7px}
-.sentence{margin:15px 0 0;padding-left:10px;border-left:2px solid var(--line);font:400 14px/1.6 "Segoe UI Variable Text","Segoe UI",-apple-system,BlinkMacSystemFont,system-ui,sans-serif;overflow-wrap:anywhere}
-.sentence mark{background:var(--spot);color:var(--ink);border-radius:3px;padding:0 2px}
+.pos{color:var(--soft);font-size:13px;font-weight:400;margin-right:8px}
+.sentence{margin:16px 0 0;padding-left:10px;border-left:2px solid var(--line);font:400 14px/1.6 "Segoe UI Variable Text","Segoe UI",-apple-system,BlinkMacSystemFont,system-ui,sans-serif;overflow-wrap:anywhere}
+.sentence mark{background:var(--spot);color:var(--ink);border-radius:5px;padding:0 2px}
 .source{color:var(--soft);font-size:12px;margin-top:4px;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
 .foot{margin-top:12px;font-size:13px}
 .link{color:var(--accent)}
@@ -49,7 +51,7 @@ button:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
 .ok{color:var(--accent);font-weight:600}
 .error{color:var(--bad)}
 .note{color:var(--soft);margin:10px 0 0}
-.wait{height:12px;border-radius:6px;background:var(--fill);margin-top:12px}
+.wait{height:12px;border-radius:5px;background:var(--fill);margin-top:12px}
 .wait:nth-child(2){width:75%}
 @media (prefers-reduced-motion:no-preference){.pop{animation:in .12s ease-out}@keyframes in{from{opacity:0;transform:translateY(4px)}}}
 `;
@@ -74,7 +76,7 @@ button:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
   }
   function icon(name) {
     const svg = document.createElementNS(NS, 'svg'), path = document.createElementNS(NS, 'path');
-    for (const [key, value] of Object.entries({viewBox: '0 0 24 24', fill: 'none', stroke: 'currentColor', 'stroke-width': '1.7', 'stroke-linecap': 'round', 'stroke-linejoin': 'round', 'aria-hidden': 'true'})) svg.setAttribute(key, value);
+    for (const [key, value] of Object.entries({viewBox: '0 0 24 24', fill: 'none', stroke: 'currentColor', 'stroke-width': '1.6', 'stroke-linecap': 'round', 'stroke-linejoin': 'round', 'aria-hidden': 'true'})) svg.setAttribute(key, value);
     path.setAttribute('d', ICONS[name]); svg.append(path);
     return svg;
   }
