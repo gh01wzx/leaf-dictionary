@@ -82,7 +82,7 @@ from learner_dictionary import info as learner_info  # noqa: E402
 from learner_dictionary import stored_explanation  # noqa: E402
 from offline_speech import SpeechUnavailable, pronounce, speech_status  # noqa: E402
 
-VERSION = '2.1.3'
+VERSION = '2.2.0'
 APP_ID = 'leaf-offline-dictionary-v1'
 TOKEN = secrets.token_urlsafe(32)
 # The browser extension gets this one instead: it opens the CAPTURE_ROUTES and nothing else.
@@ -2290,7 +2290,7 @@ weread_service = weread.Highlights(sys.modules[__name__])
 SCRIPT = 'text/javascript; charset=utf-8'
 ASSETS = {'/':('index.html', 'text/html; charset=utf-8'), '/app.js':('app.js', SCRIPT),
     '/capture':('capture.html', 'text/html; charset=utf-8'), '/capture.js':('capture.js', SCRIPT), '/capture.css':('capture.css', 'text/css; charset=utf-8'),
-    '/passage.js':('passage.js', SCRIPT), '/card.js':('card.js', SCRIPT), '/reader.js':('reader.js', SCRIPT),
+    '/passage.js':('passage.js', SCRIPT), '/marks.js':('marks.js', SCRIPT), '/card.js':('card.js', SCRIPT), '/reader.js':('reader.js', SCRIPT),
     '/connect.js':('connect.js', SCRIPT), '/pages.js':('pages.js', SCRIPT), '/shelf.js':('shelf.js', SCRIPT), '/translate.js':('translate.js', SCRIPT),
     '/reader.css':('reader.css', 'text/css; charset=utf-8'),
     '/install':('install.html', 'text/html; charset=utf-8'), '/install.js':('install.js', SCRIPT), '/install.css':('install.css', 'text/css; charset=utf-8'),
@@ -2564,7 +2564,7 @@ class Handler(BaseHTTPRequestHandler):
                              '/api/speech', '/api/presence', '/api/extra-new', '/api/connections', '/api/browser-link', '/api/browser-folder',
                              '/api/hotkey', '/api/capture-next', '/api/capture-speech', '/api/capture-file', '/api/books', '/api/book-chapter',
                              '/api/book-image', '/api/book-import', '/api/book-place', '/api/book-delete', '/api/weread',
-                             '/api/book', '/api/book-cover', '/api/book-file', '/api/book-search', '/api/book-words', '/api/book-details',
+                             '/api/book', '/api/book-cover', '/api/book-file', '/api/book-search', '/api/book-words', '/api/book-marks', '/api/book-details',
                              '/api/book-url', '/api/book-text', '/api/book-mark', '/api/book-lookup', '/api/text-words',
                              *CAPTURE_ROUTES}:
                 route = '/other'
@@ -2606,6 +2606,8 @@ class Handler(BaseHTTPRequestHandler):
                 return self.send_file(bookshelf.file(bookshelf.row(arg('id'))))
             if path == '/api/book-search':
                 return self.send(bookshelf.search(arg('id'), arg('q')[:200]))
+            if path == '/api/book-marks':
+                return self.send(bookshelf.all_marks())
             if path == '/api/book-words':
                 return self.send(bookshelf.words(arg('id')))
             if path == '/api/suggest':

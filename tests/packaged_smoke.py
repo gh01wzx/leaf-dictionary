@@ -106,7 +106,7 @@ def main():
             assert re.search(r'id="context-panel"[^>]*hidden', html)
             assert 'id="definition-dialog"' in html and 'id="card-sheet"' in html
             for asset, expected in (('requests.js','LatestRequest'),('speech.js','speakWord'),('study.js','checkAnswer'),('app.js','libraryPageSize'),('review.js','study-answer'),('style.css','prefers-reduced-motion'),
-                                    ('passage.js','LeafPassage'),('card.js','LeafCard'),('reader.js','TextMap'),('shelf.js','book-import'),('pages.js','pdf.min.mjs'),('translate.js','Translator'),('reader.css','.bubble'),('connect.js','browser-link'),('capture.js','capture-next'),('capture.css','.capture'),
+                                    ('passage.js','LeafPassage'),('marks.js','LeafMarks'),('card.js','LeafCard'),('reader.js','TextMap'),('shelf.js','book-import'),('pages.js','pdf.min.mjs'),('translate.js','Translator'),('reader.css','.bubble'),('connect.js','browser-link'),('capture.js','capture-next'),('capture.css','.capture'),
                                     ('install','leaf-guide'),('install.js','leafExtension'),('install.css','body'),('pdf/pdf.min.mjs','getDocument'),('pdf/pdf.worker.min.mjs','WorkerMessageHandler')):
                 with urllib.request.urlopen(BASE+'/'+asset) as response:
                     assert expected in response.read().decode('utf-8-sig')

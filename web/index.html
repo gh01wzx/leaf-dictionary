@@ -15,6 +15,7 @@
   <script src="/speech.js?v=__BUILD__" defer></script>
   <script src="/review.js?v=__BUILD__" defer></script>
   <script src="/passage.js?v=__BUILD__" defer></script>
+  <script src="/marks.js?v=__BUILD__" defer></script>
   <script src="/card.js?v=__BUILD__" defer></script>
   <script src="/translate.js?v=__BUILD__" defer></script>
   <script src="/pages.js?v=__BUILD__" defer></script>
@@ -72,9 +73,10 @@
           </section>
         </div>
         <div class="tabs" id="shelf-tabs" role="tablist" aria-label="阅读来源">
-          <button role="tab" data-shelf="books">书架</button><button role="tab" data-shelf="weread">微信读书划线</button>
+          <button role="tab" data-shelf="books">书架</button><button role="tab" data-shelf="marks">我的划线</button><button role="tab" data-shelf="weread">微信读书划线</button>
         </div>
         <div id="book-list"></div>
+        <div id="marks-panel" hidden></div>
         <div id="weread-panel" hidden></div>
       </section>
 
@@ -249,11 +251,12 @@
             <article class="panel" id="panel-keys" hidden>
               <h2>怎么操作</h2>
               <div class="key-groups">
-                <section class="key-wide"><h3>读书：鼠标三下，键盘三个键</h3><dl class="keys">
-                  <dt>左键点</dt><dd>查这个词。按住拖过几个词，查短语；拖过一句话，划线、翻译</dd>
+                <section class="key-wide"><h3>读书：点是查词，拖是划线</h3><dl class="keys">
+                  <dt>左键点</dt><dd>查这个词</dd>
+                  <dt>左键拖</dt><dd>选一段话，划线、写笔记、翻译；短的也能查短语。点页边的圆点，可以改颜色、改笔记或删掉</dd>
                   <dt>右键点</dt><dd>收起：释义、菜单、目录，谁在最上面就收谁</dd>
                   <dt>右键拖</dt><dd>翻页：往左是下一页，往右是上一页。滚动模式和 PDF 里，也能抓着纸上下移动</dd>
-                  <dt><kbd>A</kbd> <kbd>S</kbd> <kbd>D</kbd></dt><dd>上一页 · 加入生词本 · 下一页</dd>
+                  <dt><kbd>A</kbd> <kbd>S</kbd> <kbd>D</kbd></dt><dd>上一页 · 留下 · 下一页。查着词时，<kbd>S</kbd> 加入生词本；选着一段话时，<kbd>S</kbd> 划线</dd>
                 </dl><p class="muted small">滚轮、空格、方向键照样翻页，<kbd>Esc</kbd> 等于点右键，<kbd>Ctrl</kbd>+滚轮改字号，<kbd>Ctrl</kbd>+<kbd>F</kbd> 在书里搜索，<kbd>P</kbd> 朗读。</p></section>
                 <section><h3>复习</h3><dl class="keys">
                   <dt><kbd>空格</kbd></dt><dd>翻开答案</dd>
@@ -325,7 +328,7 @@
       </aside>
       <div class="reader-stage" id="reader-stage">
         <button class="page-turn before" id="page-before" aria-label="上一页" tabindex="-1"><span data-icon="left"></span></button>
-        <div class="paper" id="paper"><article id="book-page" class="book-page" lang="en"></article></div>
+        <div class="paper" id="paper"><article id="book-page" class="book-page" lang="en"></article><div id="mark-pins" class="mark-pins"></div></div>
         <button class="page-turn after" id="page-after" aria-label="下一页" tabindex="-1"><span data-icon="right"></span></button>
         <div class="bubble" id="bubble" role="dialog" aria-label="释义" hidden></div>
         <div class="bubble toolbar" id="selection-bar" role="toolbar" aria-label="选中的文字" hidden></div>

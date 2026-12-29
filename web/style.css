@@ -30,6 +30,8 @@
   /* the word being looked up; its letters; words already collected */
   --spot: #ffd246; --ink: #221a00; --known: #bfe6cd;
   --pick: #fff;                          /* the chosen one of several */
+  /* the reader's three pens for highlights (and two older ones): a line and a wash, never the amber or green of words */
+  --pen-blue: #2f78dc; --wash-blue: rgba(47, 120, 220, .17); --pen-purple: #8250d8; --wash-purple: rgba(130, 80, 216, .16); --pen-pink: #d6447c; --wash-pink: rgba(214, 68, 124, .15); --pen-yellow: #c99a00; --wash-yellow: rgba(255, 205, 30, .38); --pen-green: #2f9a57; --wash-green: rgba(80, 190, 110, .28);
   --ok: #1a7f45;
   --warn: #935300;
   --bad: #b92a22;
@@ -62,6 +64,7 @@
     --text: #f5f5f7; --text-2: #d1d1d6; --text-3: #c0c0c7;
     --accent: #4cd890; --accent-soft: rgba(60, 207, 130, .16); --gist: #c4ecd6; --pick: #454850; --solid: #2b7a52; --solid-hover: #33895e; --on-solid: #fff; --bar: #36a56b; --lip: rgba(255, 255, 255, .16);
     --mark: rgba(255, 214, 10, .27); --spot: #ffcf48; --known: #1b5c3b; --ok: #4fd68a; --warn: #f2ad47; --bad: #ff9d95;
+    --pen-blue: #90beff; --wash-blue: rgba(84, 146, 255, .27); --pen-purple: #cbadff; --wash-purple: rgba(160, 112, 255, .28); --pen-pink: #ff9cc0; --wash-pink: rgba(255, 92, 148, .25); --pen-yellow: #f0c93c; --wash-yellow: rgba(255, 205, 30, .26); --pen-green: #66cf8e; --wash-green: rgba(80, 190, 110, .26);
     --r1: #ff9d95; --r2: #f2ad47; --r3: #4fd68a; --r4: #7ab4ff; --goal-below: #e7a546;
     --edge: rgba(255, 255, 255, .085); --gloss: linear-gradient(rgba(255, 255, 255, .06), rgba(255, 255, 255, 0) 70%);
     --low: inset 0 1px 0 var(--edge), 0 1px 2px rgba(0, 0, 0, .45); --sheet: inset 0 1px 0 var(--edge), 0 0 0 1px rgba(255, 255, 255, .055), 0 18px 36px -22px #000;
@@ -76,6 +79,7 @@
   --text: #f5f5f7; --text-2: #d1d1d6; --text-3: #c0c0c7;
   --accent: #4cd890; --accent-soft: rgba(60, 207, 130, .16); --gist: #c4ecd6; --pick: #454850; --solid: #2b7a52; --solid-hover: #33895e; --on-solid: #fff; --bar: #36a56b; --lip: rgba(255, 255, 255, .16);
   --mark: rgba(255, 214, 10, .27); --spot: #ffcf48; --known: #1b5c3b; --ok: #4fd68a; --warn: #f2ad47; --bad: #ff9d95;
+  --pen-blue: #90beff; --wash-blue: rgba(84, 146, 255, .27); --pen-purple: #cbadff; --wash-purple: rgba(160, 112, 255, .28); --pen-pink: #ff9cc0; --wash-pink: rgba(255, 92, 148, .25); --pen-yellow: #f0c93c; --wash-yellow: rgba(255, 205, 30, .26); --pen-green: #66cf8e; --wash-green: rgba(80, 190, 110, .26);
   --r1: #ff9d95; --r2: #f2ad47; --r3: #4fd68a; --r4: #7ab4ff; --goal-below: #e7a546;
   --edge: rgba(255, 255, 255, .085); --gloss: linear-gradient(rgba(255, 255, 255, .06), rgba(255, 255, 255, 0) 70%);
   --low: inset 0 1px 0 var(--edge), 0 1px 2px rgba(0, 0, 0, .45); --sheet: inset 0 1px 0 var(--edge), 0 0 0 1px rgba(255, 255, 255, .055), 0 18px 36px -22px #000;
@@ -576,6 +580,13 @@ code { font: 12.5px/1.5 Consolas, Menlo, monospace; background: var(--fill); pad
 .highlight > footer { display: flex; gap: 4px 16px; align-items: center; flex-wrap: wrap; margin-top: 4px; }
 .highlight > footer > span { flex: 1; }
 .highlight.done > p { opacity: .6; }
+.marks-head { display: flex; align-items: center; justify-content: space-between; gap: 14px; flex-wrap: wrap; max-width: 860px; min-height: 36px; margin: 14px 0 6px; }
+.marked { max-width: 860px; }
+.marked > summary strong { font: 600 17px/1.4 var(--font-head); color: var(--text); overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+.marked > summary .muted { flex: 1; white-space: nowrap; }
+.marked .kept { margin-left: 14px; }
+.marked .kept button.kept-text { font-size: 16px; line-height: 1.65; }
+.marked .kept button.kept-text:disabled { cursor: default; opacity: 1; color: inherit; }
 
 /* ---------------------------------------------------------------- toast */
 .toast { position: fixed; left: 50%; bottom: 26px; transform: translateX(-50%); z-index: 100; display: flex; align-items: center; gap: 16px; padding: 10px 17px; border-radius: var(--radius); background: var(--raise); border: 1px solid var(--hairline); box-shadow: var(--shadow); font-size: 14px; max-width: calc(100vw - 32px); }

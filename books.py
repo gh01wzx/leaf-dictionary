@@ -37,10 +37,11 @@ HARD = 3000                        # frequency rank from which a word may get a 
 WORD = re.compile(r"[A-Za-z]+(?:['’-][A-Za-z]+)*")
 IDENT = re.compile('[0-9a-f]{16}')
 KINDS = {*book_formats.KINDS.values(), 'web', 'note'}
-COLORS = ('yellow', 'blue', 'pink', 'purple', 'green')     # green is what collected words look like, so it is no longer offered
+COLORS = ('blue', 'purple', 'pink', 'yellow', 'green')     # the last two look like words (looked up, collected): kept for older highlights, no longer offered
 TABLES = {
     'books':('id', 'title', 'author', 'kind', 'meta', 'added', 'opened', 'chapter', 'block', 'share'),
     'book_marks':('id', 'book', 'n', 'block', 'start', 'last', 'stop', 'text', 'note', 'color', 'created'),
+    'book_titles':('book', 'title', 'author'),
     'book_lookups':('book', 'word', 'form', 'n', 'block', 'sentence', 'times', 'created'),
     'book_days':('day', 'book', 'seconds', 'characters'),
 }
@@ -56,6 +57,8 @@ def initialize(db):
         block INTEGER NOT NULL, start INTEGER NOT NULL, last INTEGER NOT NULL, stop INTEGER NOT NULL,
         text TEXT NOT NULL, note TEXT NOT NULL, color TEXT NOT NULL, created TEXT NOT NULL)''')
     db.execute('CREATE INDEX IF NOT EXISTS book_marks_book ON book_marks(book)')
+    # The names of books taken off the shelf whose highlights stay.
+    db.execute('CREATE TABLE IF NOT EXISTS book_titles(book TEXT PRIMARY KEY, title TEXT NOT NULL, author TEXT NOT NULL)')
     db.execute('''CREATE TABLE IF NOT EXISTS book_lookups(book TEXT NOT NULL, word TEXT NOT NULL, form TEXT NOT NULL,
         n INTEGER NOT NULL, block INTEGER NOT NULL, sentence TEXT NOT NULL, times INTEGER NOT NULL, created TEXT NOT NULL,
         PRIMARY KEY(book, word))''')
@@ -434,6 +437,7 @@ class Bookshelf:
             rows = [dict(row) for row in db.execute('SELECT * FROM books ORDER BY opened DESC')]
             seconds = dict(db.execute('SELECT book,SUM(seconds) FROM book_days GROUP BY book'))
             days, speed, met = self.days(db), self.speed(db), self.met_today(db)
+            marks = db.execute('SELECT COUNT(*) FROM book_marks').fetchone()[0]
         books = []
         for row in rows:
             meta = json.loads(row['meta'])
@@ -443,7 +447,7 @@ class Bookshelf:
                           'cover':bool(meta.get('cover')), 'url':meta.get('url', ''), 'site':meta.get('site', ''),
                           'minutes':round(seconds.get(row['id'], 0) / 60), 'left':round(total * (1 - share) / speed) if total else 0,
                           'started':bool(row['chapter'] or row['share'] or row['block']), 'missing':not self.file(row).exists()})
-        return {'books':books, 'days':days, 'met':met}
+        return {'books':books, 'days':days, 'met':met, 'marks':marks}
 
     def met_today(self, db):
         """Words looked up in books today and not collected, to pick from when the reading is over; the book is the last one."""
@@ -556,6 +560,8 @@ class Bookshelf:
         """Take Leaf's copy off the shelf. Collected words, sentences and highlights stay."""
         row = self.row(data.get('id'))
         with self.app.connect() as db:
+            if db.execute('SELECT 1 FROM book_marks WHERE book=?', (row['id'],)).fetchone():
+                db.execute('INSERT OR REPLACE INTO book_titles VALUES(?,?,?)', (row['id'], row['title'], row['author']))
             db.execute('DELETE FROM books WHERE id=?', (row['id'],))
         for path in (self.file(row), self.pack(row['id']), self.folder() / f"{row['id']}.jpg"):
             path.unlink(missing_ok=True)
@@ -589,8 +595,33 @@ class Bookshelf:
             return [dict(row) for row in db.execute('''SELECT id,n,block,start,last,stop,text,note,color,created FROM book_marks
                 WHERE book=? ORDER BY n,block,start''', (ident,))]
 
+    def all_marks(self):
+        """Every highlight, book by book, the book marked last first. Books no longer on the shelf keep their name."""
+        with self.app.connect() as db:
+            marks = [dict(row) for row in db.execute('SELECT id,book,n,block,start,last,stop,text,note,color,created FROM book_marks ORDER BY n,block,start')]
+            names = {row['book']:{'title':row['title'], 'author':row['author'], 'kind':''} for row in db.execute('SELECT * FROM book_titles')}
+            rows = {row['id']:dict(row) for row in db.execute('SELECT * FROM books')}
+        found = {}
+        for mark in marks:
+            found.setdefault(mark.pop('book'), []).append(mark)
+        books = []
+        for ident, mine in found.items():
+            row, contents = rows.get(ident), []
+            here = bool(row) and self.file(row).exists()
+            if here:
+                try:
+                    contents = json.loads(row['meta']).get('toc', []) if row['kind'] == 'pdf' else json.loads(self.part(ident, 'book.json'))['toc']
+                except ValueError:
+                    pass                          # the contents are made again when the book is opened
+            for mark in mine:
+                at = (mark['n'], mark['block'])
+                mark['chapter'] = next((entry['title'] for entry in reversed(contents) if (entry['n'], entry['block']) <= at), '')
+            name = row or names.get(ident) or {'title':'已从书架移除的书', 'author':'', 'kind':''}
+            books.append({'id':ident, 'title':name['title'], 'author':name['author'], 'kind':name['kind'], 'here':here, 'marks':mine})
+        return {'books':sorted(books, key=lambda book: max(mark['created'] for mark in book['marks']), reverse=True)}
+
     def mark(self, data):
-        """Add a highlight, change its note or colour, or take it away."""
+        """Add a highlight, change its note or colour, or take it away. A new one may take the place of those it covers (`replaces`)."""
         ident = str(data.get('id') or '')
         color, note = data.get('color') or COLORS[0], self.app.text_field(data, 'note', 5000)
         if color not in COLORS:
@@ -606,6 +637,10 @@ class Bookshelf:
                 text = self.app.text_field(data, 'text', 20_000)
                 if not all(type(value) is int and 0 <= value < 10_000_000 for value in numbers) or not text or not IDENT.fullmatch(str(data.get('book'))):
                     raise ValueError('这段文字不能划线。')
+                replaces = data.get('replaces') or []
+                if not isinstance(replaces, list) or len(replaces) > 1000 or not all(isinstance(each, str) for each in replaces):
+                    raise ValueError('这段文字不能划线。')
+                db.executemany('DELETE FROM book_marks WHERE id=? AND book=?', [(each, data['book']) for each in replaces])
                 ident = secrets.token_hex(8)
                 db.execute('INSERT INTO book_marks VALUES(?,?,?,?,?,?,?,?,?,?,?)',
                            (ident, data['book'], *numbers, text, note, color, self.app.now().isoformat()))

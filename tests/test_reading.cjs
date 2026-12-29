@@ -3,6 +3,7 @@ const test = require('node:test'), assert = require('node:assert/strict'), fs = 
 const root = path.join(__dirname, '..');
 require('../web/passage.js');
 require('../web/card.js');
+require('../web/marks.js');
 const P = globalThis.LeafPassage;
 const around = (text, word, from = 0) => { const at = text.indexOf(word, from); const s = P.sentenceAt(text, at, at + word.length); assert.equal(s.text.slice(s.start, s.end), P.clean(word)); return s.text; };
 
@@ -53,4 +54,32 @@ test('the card stays inside the window and off the word', () => {
     assert.ok(at.top >= anchor.bottom || at.top + height <= anchor.top || at.left >= anchor.right || at.left + size.width <= anchor.left);
     assert.equal(height, size.height, 'nothing to scroll');
   }
+});
+test('a drag takes whole words, a slipped click only its word', () => {
+  const M = globalThis.LeafMarks, text = 'He “ran” to the well-known harbour, and waited.', take = (from, to, clicks) => { const got = M.snap(text, text.indexOf(from), text.indexOf(to) + to.length, clicks); return got && [text.slice(got.start, got.stop), Boolean(got.word)]; };
+  assert.deepEqual(take('o the well', 'known harb'), ['to the well-known harbour', false]);
+  assert.deepEqual(take('ell-k', 'ell-k'), ['well-known', true]);                 // inside one word
+  assert.deepEqual(take('harbour', 'harbour', 2), ['harbour', true]);             // double click
+  assert.deepEqual(take('harbour', 'harbour', 1), ['harbour', false]);            // drawn from end to end
+  assert.deepEqual(take(' to', 'the '), ['to the', false]);
+  assert.deepEqual(take('“ran”', '“ran”'), ['“ran”', false]);
+  assert.equal(take(', ', ', '), null);
+});
+test('highlights that overlap become one, neighbours stay two', () => {
+  const M = globalThis.LeafMarks, at = (block, start, last, stop, n = 0) => ({n, block, start, last, stop}), a = at(1, 10, 1, 30);
+  assert.ok(M.meets(a, at(1, 29, 2, 5)) && M.meets(at(0, 0, 3, 1), a));
+  assert.ok(!M.meets(a, at(1, 30, 1, 40)) && !M.meets(a, at(1, 0, 1, 10)) && !M.meets(a, at(1, 10, 1, 30, 1)));
+  assert.deepEqual(M.join(a, at(1, 29, 2, 5)), at(1, 10, 2, 5)); assert.deepEqual(M.join(a, at(0, 7, 1, 12)), at(0, 7, 1, 30)); assert.deepEqual(M.join(at(0, 0, 3, 1), a), at(0, 0, 3, 1));
+  assert.ok(M.inside(at(1, 10, 1, 12), a) && M.inside(a, a) && !M.inside(at(1, 9, 1, 12), a) && !M.inside(at(1, 12, 2, 1), a));
+});
+test('highlights copy as Markdown by chapter, in the order of the book', () => {
+  const M = globalThis.LeafMarks, mark = (n, text, note = '') => ({n, block: 0, start: 0, last: 0, stop: 1, text, note});
+  assert.equal(M.markdown('Book', [mark(1, 'later'), mark(0, 'one\ntwo', 'mine'), mark(0, 'more')], each => ['First', 'Second'][each.n]),
+    '# Book\n\n## First\n\n> one\n> two\n\nmine\n\n> more\n\n## Second\n\n> later\n');
+});
+test('no pen looks like a word that is looked up or collected', () => {
+  const M = globalThis.LeafMarks;
+  assert.deepEqual(Object.keys(M.PENS), ['blue', 'purple', 'pink']);
+  const css = fs.readFileSync(path.join(root, 'web/reader.css'), 'utf8') + fs.readFileSync(path.join(root, 'web/style.css'), 'utf8');
+  for (const color of M.PAINTS) assert.ok(css.includes(`::highlight(leaf-${color})`) && css.includes(`--pen-${color}:`) && css.includes(`--wash-${color}:`), color);
 });

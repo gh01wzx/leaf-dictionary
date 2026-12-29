@@ -399,6 +399,36 @@ class BookTests(TempData, unittest.TestCase):
         # The same file finds its highlights again.
         self.assertEqual([mark['text'] for mark in app.bookshelf.open(self.add(raw, 'back.epub')['id'])['marks']], ['said'])
 
+    def test_all_highlights_in_one_place(self):
+        raw = epub()
+        ident = self.add(raw, 'x.epub')['id']
+        self.assertEqual(app.bookshelf.all_marks(), {'books':[]})
+        first = app.bookshelf.mark({'book':ident, 'n':0, 'block':1, 'start':3, 'last':1, 'stop':7, 'text':'said', 'color':'blue'})['id']
+        app.bookshelf.mark({'book':ident, 'n':1, 'block':0, 'start':0, 'last':0, 'stop':6, 'text':'Second', 'color':'pink', 'note':'why'})
+        book = app.bookshelf.all_marks()['books'][0]
+        self.assertEqual((book['title'], book['here'], [(mark['text'], mark['chapter'], mark['note']) for mark in book['marks']]),
+                         ('A Small Book', True, [('said', 'One', ''), ('Second', 'Two', 'why')]))
+        # Drawing on takes the place of the older highlight, in this book only.
+        other = app.bookshelf.add_text({'title':'Other', 'text':'A short text to read, and nothing more than that.'})['id']
+        kept = app.bookshelf.mark({'book':other, 'n':0, 'block':0, 'start':0, 'last':0, 'stop':7, 'text':'A short'})['id']
+        app.bookshelf.mark({'book':ident, 'n':0, 'block':1, 'start':0, 'last':1, 'stop':10, 'text':'He said no', 'color':'purple', 'replaces':[first, kept]})
+        self.assertEqual([[mark['text'] for mark in book['marks']] for book in app.bookshelf.all_marks()['books']], [['He said no', 'Second'], ['A short']])
+        for wrong in ('x', [1], ['x'] * 1001):
+            with self.assertRaises(ValueError):
+                app.bookshelf.mark({'book':ident, 'n':0, 'block':1, 'start':0, 'last':1, 'stop':10, 'text':'no', 'replaces':wrong})
+        # A book taken off the shelf keeps its name here, also after a backup and restore; a highlight is never a word looked up.
+        self.assertEqual(app.bookshelf.delete({'id':ident})['marks'], 3)
+        with app.connect() as db:
+            data = books.export(db)
+            books.validate(json.loads(json.dumps(data)))
+            self.assertEqual(db.execute('SELECT COUNT(*) FROM book_lookups').fetchone()[0], 0)
+            db.execute('DELETE FROM book_titles')
+            books.merge(db, data)
+        gone = next(book for book in app.bookshelf.all_marks()['books'] if book['id'] == ident)
+        self.assertEqual((gone['title'], gone['author'], gone['here'], gone['marks'][0]['chapter']), ('A Small Book', 'Jane Doe', False, ''))
+        self.assertEqual(self.add(raw, 'back.epub')['id'], ident)
+        self.assertTrue(next(book for book in app.bookshelf.all_marks()['books'] if book['id'] == ident)['here'])
+
     def test_what_cannot_be_read_says_why(self):
         for raw, name, reason in ((epub(encrypted=True), 'a.epub', 'DRM'), (b'PK\x03\x04 cut off', 'b.epub', '完整'), (b'x', 'c.pdf', '完整'), (b' \n ', 'd.txt', '没有文字')):
             with self.assertRaisesRegex(ValueError, reason):

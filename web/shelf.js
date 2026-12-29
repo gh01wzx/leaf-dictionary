@@ -1,9 +1,9 @@
 'use strict';
-// The first screen: go on reading, today's review, the books; and the highlights made in WeRead.
+// The first screen: go on reading, today's review, the books; all highlights; and the ones made in WeRead.
 const Shelf = (() => {
   const P = LeafPassage, ACCEPTED = /\.(epub|pdf|mobi|azw3?|prc|fb2|zip|docx|txt|html?|xhtml|md|markdown)$/i;
   const KINDS = {epub: 'EPUB', pdf: 'PDF', mobi: 'MOBI', txt: 'TXT', html: 'HTML', docx: 'Word', md: 'Markdown', fb2: 'FB2', web: '网页文章', note: '粘贴的文字'};
-  let tab = 'books', request = 0, chosen = null, items = [], books = [];
+  let tab = 'books', request = 0, chosen = null, items = [], books = [], marked = [];
   try { tab = localStorage.getItem('leaf-reader-tab') || 'books'; } catch {}
   const failed = error => { if (error?.name !== 'AbortError') toast(error.message, true); };
 
@@ -15,11 +15,12 @@ const Shelf = (() => {
     if (last && books.some(b => b.id === last && !b.missing)) await Reader.open(last);      // the page was loaded again while reading
   }
   async function showTab(next) {
-    tab = next === 'weread' ? 'weread' : 'books';
+    tab = ['weread', 'marks'].includes(next) ? next : 'books';
     try { localStorage.setItem('leaf-reader-tab', tab); } catch {}
     $$('#shelf-tabs [data-shelf]').forEach(b => b.setAttribute('aria-selected', String(b.dataset.shelf === tab)));
-    $('#book-list').hidden = tab !== 'books'; $('#weread-panel').hidden = tab !== 'weread';
+    $('#book-list').hidden = tab !== 'books'; $('#weread-panel').hidden = tab !== 'weread'; $('#marks-panel').hidden = tab !== 'marks';
     render(await api('books'));
+    if (tab === 'marks') return loadMarks();
     if (tab === 'weread') return chosen ? openHighlights(chosen) : loadBooks();
   }
 
@@ -37,7 +38,7 @@ const Shelf = (() => {
     return `${percent(book)}%${book.left ? ` · 还剩${timeText(book.left)}` : ''}`;
   }
   const timeText = minutes => minutes < 60 ? `约 ${Math.max(1, minutes)} 分钟` : `约 ${(minutes / 60).toFixed(minutes < 600 ? 1 : 0).replace('.0', '')} 小时`;
-  function render({books: list, days, met}) {
+  function render({books: list, days, met, marks}) {
     books = list;
     const now = list.find(book => !book.missing && book.started && book.share < .995) || list.find(book => !book.missing);
     $('#now-book').innerHTML = now ? `<div class="go-on">${coverHTML(now)}<div class="go-on-text"><h2 lang="en">${escapeHTML(now.title)}</h2><span class="muted small">${escapeHTML(now.author || now.site || KINDS[now.kind] || '')}</span>
@@ -52,7 +53,7 @@ const Shelf = (() => {
     $('#reading-chart').innerHTML = days.map(day => `<span class="${day.minutes ? '' : 'none'}" data-h="${Math.round(day.minutes / most * 100)}" title="${dateLabel(day.day + 'T12:00:00')}：${day.minutes} 分钟"></span>`).join('');
     $('#book-list').innerHTML = list.length ? `<div class="books">${list.map(book => `<article class="book"><button class="book-open" data-book="${book.id}"${book.missing ? ' disabled' : ''}>${coverHTML(book)}<strong lang="en">${escapeHTML(book.title)}</strong><span class="muted">${escapeHTML(stateOf(book))}</span>${book.started && !book.missing ? `<span class="meter"><span data-w="${percent(book)}"></span></span>` : ''}</button>
         <button class="icon-button book-more" data-book-remove="${book.id}" aria-label="从书架移除 ${escapeHTML(book.title)}" title="从书架移除" data-icon="trash"></button></article>`).join('')}</div>` : '';
-    $('#shelf-tabs').hidden = !list.length && tab === 'books';
+    $('#shelf-tabs').hidden = !list.length && !marks && tab === 'books';
     for (const root of [$('#now'), $('#book-list')]) { applySizes(root); decorate(root); }
   }
   async function addBooks(files) {
@@ -105,6 +106,41 @@ const Shelf = (() => {
   async function trySample() {
     const data = await api('book-text', {title: SAMPLE[0], text: SAMPLE[1].join('\n\n')});
     await Reader.open(data.id);
+  }
+
+  // ---------------------------------------------------------------- my highlights, book by book
+  async function loadMarks() {
+    const mine = ++request, {books: found} = await api('book-marks');
+    if (mine !== request) return;
+    marked = found;
+    const all = marked.reduce((sum, book) => sum + book.marks.length, 0), box = $('#marks-panel');
+    box.innerHTML = all ? `<div class="marks-head"><span class="muted small">共 ${all} 条，点一条回到原文</span>${all >= 8 ? '<label class="mini-search"><span data-icon="search"></span><input id="marks-find" placeholder="搜索划线和笔记" aria-label="搜索划线和笔记" maxlength="100" autocomplete="off" spellcheck="false"></label>' : ''}</div><div id="marks-list"></div>`
+      : '<div class="empty"><strong>还没有划线</strong><p class="muted">读书时按住左键，拖过一段话，再点“划线”。每本书划过的重点和笔记都会收在这里。</p></div>';
+    if (all) drawMarks();
+    decorate(box);
+  }
+  function drawMarks() {
+    const wanted = ($('#marks-find')?.value || '').trim().toLowerCase(), fits = mark => !wanted || (mark.text + '\n' + mark.note).toLowerCase().includes(wanted), box = $('#marks-list');
+    const shown = marked.map(book => ({...book, marks: book.marks.filter(fits)})).filter(book => book.marks.length);
+    box.innerHTML = shown.map((book, i) => `<details class="fold marked" data-marked="${book.id}"${wanted || !i || shown.length < 3 ? ' open' : ''}><summary><strong lang="en">${escapeHTML(book.title)}</strong><span class="muted">${book.marks.length} 条${book.here ? '' : ' · 书不在书架上'}</span><button class="link-button" data-marked-do="copy">复制全部</button></summary>
+      ${book.marks.map(mark => `<article class="kept ${mark.color}" data-kept="${mark.id}"><button class="kept-text" lang="en" data-marked-do="open"${book.here ? '' : ' disabled'}>${escapeHTML(mark.text)}</button>${mark.note ? `<p class="kept-note">${escapeHTML(mark.note)}</p>` : ''}
+        <footer><span>${[book.kind === 'pdf' ? `第 ${mark.n + 1} 页` : mark.chapter, dateLabel(mark.created)].filter(Boolean).map(escapeHTML).join(' · ')}</span><button class="link-button" data-marked-do="remove">删除</button></footer></article>`).join('')}</details>`).join('') || '<p class="muted">没有找到。</p>';
+  }
+  async function markedAction(event) {
+    const button = event.target.closest('[data-marked-do]');
+    if (!button) return;
+    event.preventDefault();                       // the button in the summary does not fold the book
+    const book = marked.find(each => each.id === button.closest('[data-marked]').dataset.marked), mark = book.marks.find(each => each.id === button.closest('[data-kept]')?.dataset.kept), action = button.dataset.markedDo;
+    if (action === 'copy') {
+      try { await navigator.clipboard.writeText(LeafMarks.markdown(book.title, book.marks, each => book.kind === 'pdf' ? `第 ${each.n + 1} 页` : each.chapter)); toast(`已复制 ${book.marks.length} 条划线`); }
+      catch { toast('没有复制成功，请再试一次', true); }
+    }
+    if (action === 'open') return Reader.open(book.id, book.kind === 'pdf' ? {n: mark.n, share: 0} : {n: mark.n, block: mark.block, at: mark.start});
+    if (action === 'remove') {
+      await api('book-mark', {id: mark.id, delete: true});
+      await loadMarks();
+      toast('已删除划线', {action: async () => { const {n, block, start, last, stop, text, note, color} = mark; await api('book-mark', {book: book.id, n, block, start, last, stop, text, note, color}); await loadMarks(); }});
+    }
   }
 
   // ---------------------------------------------------------- WeRead highlights
@@ -196,9 +232,11 @@ const Shelf = (() => {
       if (opened) return Reader.open(opened.dataset.book);
       if (removed) {
         const book = books.find(each => each.id === removed.dataset.bookRemove);
-        if (await confirmAction(`移除《${book.title}》？`, '只删除 Leaf 里的这份副本。你电脑上原来的文件、收过的词都不受影响；以后再添加同一个文件，划线会回来。', '移除')) render(await api('book-delete', {id: book.id}));
+        if (await confirmAction(`移除《${book.title}》？`, '只删除 Leaf 里的这份副本。你电脑上原来的文件、收过的词都不受影响；划线会留在“我的划线”里，以后再添加同一个文件，还能点回原文。', '移除')) render(await api('book-delete', {id: book.id}));
       }
     }));
+    $('#marks-panel').addEventListener('click', run(markedAction));
+    $('#marks-panel').addEventListener('input', drawMarks);
     $('#weread-panel').addEventListener('click', pickHighlight);
     // Files can be dropped anywhere in the window.
     let depth = 0;

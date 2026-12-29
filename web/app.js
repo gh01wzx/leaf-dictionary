@@ -44,6 +44,8 @@ const icons = {
   right:'<path d="m9 5 7 7-7 7"/>',
   list:'<path d="M9 6h11M9 12h11M9 18h11"/><path d="M4.5 6h.01M4.5 12h.01M4.5 18h.01" stroke-width="2.4"/>',
   'mouse-left':'<rect x="6" y="3" width="12" height="18" rx="6"/><path d="M12 3v7H6"/><path d="M12 3a6 6 0 0 0-6 6v1h6z" fill="currentColor"/>',
+  'mouse-draw':'<rect x="7.5" y="4" width="9" height="14" rx="4.5"/><path d="M12 4a4.5 4.5 0 0 0-4.500 4.500V10H12z" fill="currentColor"/><path d="M4 21.500h16" stroke-width="2.400"/>',
+  note:'<path d="M5 4.500h14a1.500 1.500 0 0 1 1.500 1.500v9a1.500 1.500 0 0 1-1.500 1.500h-7L7.500 20v-3.500H5A1.500 1.500 0 0 1 3.500 15V6A1.500 1.500 0 0 1 5 4.500Z"/><path d="M8 9h8M8 12.500h5"/>',
   'mouse-right':'<rect x="6" y="3" width="12" height="18" rx="6"/><path d="M12 3v7h6"/><path d="M12 3a6 6 0 0 1 6 6v1h-6z" fill="currentColor"/>',
   'mouse-drag':'<rect x="7.5" y="4" width="9" height="14" rx="4.5"/><path d="M12 4a4.5 4.5 0 0 1 4.5 4.5V10H12z" fill="currentColor"/><path d="M4 9.5 1.8 12 4 14.500M20 9.500l2.200 2.500L20 14.500"/>',
   panel:'<rect x="3.5" y="4.5" width="17" height="15" rx="2.5"/><path d="M14.5 4.5v15"/>',

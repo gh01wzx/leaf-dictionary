@@ -42,16 +42,16 @@ const Reader = (() => {
   const FONTS = [15, 16, 17, 18, 19, 20, 21, 22, 24, 26, 28, 31, 34], LEADING = {tight: 1.5, normal: 1.7, loose: 1.95}, WIDTH = {narrow: 27, normal: 33, wide: 41};
   const PAPERS = {auto: '跟随外观', white: '白', sepia: '米黄', green: '灰绿', night: '夜间'};
   const HINTS = {off: Infinity, few: 10000, many: 5000};           // from which place in the frequency list a word gets a hint
-  const COLORS = {yellow: '黄', blue: '蓝', pink: '粉', purple: '紫'}, PAINTS = [...Object.keys(COLORS), 'green'];      // green: marks made before collected words turned green
-  const look = {flow: 'pages', size: 19, font: 'serif', leading: 'normal', width: 'normal', columns: 'auto', paper: 'auto', justify: false, hints: 'off', bubble: true, side: null, share: 1 / 3, zoom: 1, known: true, sentence: false};
+  const M = LeafMarks, {PENS, PAINTS} = M;
+  const look = {flow: 'pages', size: 19, font: 'serif', leading: 'normal', width: 'normal', columns: 'auto', paper: 'auto', justify: false, hints: 'off', bubble: true, side: null, share: 1 / 3, zoom: 1, known: true, sentence: false, pen: 'blue'};
   try { Object.assign(look, JSON.parse(localStorage.getItem('leaf-reader') || '{}')); } catch {}
   const remember = () => { try { localStorage.setItem('leaf-reader', JSON.stringify(look)); } catch {} };
 
   let book = null, chapter = null, request = 0;
   let maps = [], before = [], total = 1;                 // of the open chapter: text maps by block, characters before each block
-  let step = 1, pages = 1, anchor = null;                // paged view: distance between pages, their number; anchor: the first character shown
+  let columnStep = 1, step = 1, pages = 1, anchor = null;                // paged view: distance between pages, their number; anchor: the first character shown
   let known = {saved: {}, hints: {}}, words = null;      // collected words and hints for the text on screen; this book's word list
-  let spot = null, trail = [], find = null, drawer = 'contents', side = 'word', draft = null, detailOpen = false;
+  let spot = null, trail = [], find = null, drawer = 'contents', side = 'word', bar = null, detailOpen = false;
   const chapters = new Map();
   const isPDF = () => book?.kind === 'pdf';
   const root = () => $('#reader'), paper = () => $('#paper'), page = () => $('#book-page');
@@ -90,7 +90,7 @@ const Reader = (() => {
     settle(); dismiss(); closeOptions(); showDrawer(false);
     for (const name of ['leaf-saved', 'leaf-find', 'leaf-word', ...PAINTS.map(c => 'leaf-' + c)]) paint(name, []);
     if (isPDF()) Pages.close();
-    maps = []; chapters.clear();
+    maps = []; drawn = []; $('#mark-pins').replaceChildren(); chapters.clear();
   }
   function close({back = true} = {}) {
     if (!isOpen()) return;
@@ -177,14 +177,14 @@ const Reader = (() => {
       const width = Math.floor(two ? Math.min(free, 2 * measure + gap) : Math.min(free, measure)), column = two ? (width - gap) / 2 : width;
       const side = Math.max(26, Math.floor((room - width) / 2));
       // The sheet reaches past its text, so that a page drawn aside goes out at the edge of the paper. The next page must stay hidden there.
-      if (!two) gap = Math.max(gap, side);
+      if (!two) gap = Math.max(gap, side + 8);      // 8: strokes that reach out of their letter
       const past = Math.min(gap, side);
       paper().style.width = width + 2 * past + 'px'; paper().style.padding = `0 ${past}px`; paper().style.height = stage.clientHeight + 'px';      // fixed, so that a moving window does not set the text again at every step
       Object.assign(page().style, {columnCount: two ? 2 : 1, columnGap: gap + 'px', width: width + 'px'});
       root().dataset.columns = two ? 2 : 1;
       style.setProperty('--margin', side + 'px');
       style.setProperty('--tallest', (paper().clientHeight - 60) + 'px');
-      step = width + gap;
+      step = width + gap; columnStep = two ? column + gap : step;
       fitPictures(column, paper().clientHeight - 60);
       pages = countPages();
       paper().style.setProperty('--end', (pages - 1) * step + width + 2 * past - 1 + 'px');      // room to turn to the last page
@@ -198,6 +198,7 @@ const Reader = (() => {
       fitPictures(column, innerHeight * .8);
     }
     if (keep && anchor) { show(anchor); moved(false, true); }
+    drawPins();
   }
   function fitPictures(width, height) {
     page().querySelectorAll('img[data-w0]').forEach(img => {
@@ -223,11 +224,11 @@ const Reader = (() => {
     if (paged()) paper().scrollLeft = Math.max(0, Math.min(pages - 1, Math.floor((rect.left - box.left + paper().scrollLeft + 4) / step))) * step;
     else paper().scrollTop += target.block || target.at ? rect.top - box.top - 11 : -paper().scrollTop;
   }
-  // The first character on the page now: what a new size or the next opening must bring back.
-  function here() {
+  // The first character on the page now: what a new size or the next opening must bring back. With `after`, the first of the next page.
+  function here(after = false) {
     if (!maps.length) return {block: 0, at: 0};
     const box = paper().getBoundingClientRect();
-    const passed = rect => paged() ? rect.right <= box.left + 2 : rect.bottom <= box.top + 14;
+    const passed = rect => after ? rect.left < box.right - 2 : paged() ? rect.right <= box.left + 2 : rect.bottom <= box.top + 14;
     let low = 0, high = maps.length - 1;
     while (low < high) {
       const middle = (low + high) >> 1, rects = maps[middle].root.getClientRects();
@@ -294,6 +295,7 @@ const Reader = (() => {
     $$('#reader-toc [aria-current]').forEach(el => el.removeAttribute('aria-current'));
     if (entry) $(`#reader-toc [data-entry="${book.toc.indexOf(entry)}"]`)?.setAttribute('aria-current', 'true');
     if (!quiet && !saveTimer) saveTimer = setTimeout(save, 700);
+    if (paged()) drawPins();
   }
   const position = () => isPDF() ? {n: Pages.where().n, block: 0} : {n: chapter.n, block: anchor.block, at: anchor.at};
   function entryAt(at = position()) {
@@ -420,16 +422,44 @@ const Reader = (() => {
     }
     paint('leaf-saved', ranges);
   }
+  // A highlight's text on screen, or null while its page is not drawn.
+  function rangeOf(mark) {
+    if (isPDF()) return Pages.maps().find(map => map.n === mark.n)?.range(mark.start, mark.stop) || null;
+    const first = mark.n === chapter?.n && maps[mark.block], last = first && maps[mark.last];
+    if (!last) return null;
+    const range = first.range(mark.start, first === last ? mark.stop : first.text.length);
+    if (first !== last) { const end = last.range(0, mark.stop); range.setEnd(end.endContainer, end.endOffset); }
+    return range;
+  }
+  let drawn = [];                                         // [highlight, range] of those on screen
   function drawMarks() {
-    const ranges = Object.fromEntries(PAINTS.map(color => [color, []])), shown = new Map(live().map(map => [isPDF() ? map.n : map.block, map]));
-    for (const mark of book.marks) {
-      const first = shown.get(isPDF() ? mark.n : mark.block), last = shown.get(isPDF() ? mark.n : mark.last);
-      if (!first || !last || (!isPDF() && mark.n !== chapter.n)) continue;
-      const range = first.range(mark.start, first === last ? mark.stop : first.text.length);
-      if (first !== last) { const end = last.range(0, mark.stop); range.setEnd(end.endContainer, end.endOffset); }
-      ranges[mark.color]?.push(range);
-    }
-    for (const color of PAINTS) paint('leaf-' + color, ranges[color]);
+    drawn = book.marks.map(mark => [mark, rangeOf(mark)]).filter(([, range]) => range);
+    for (const color of PAINTS) paint('leaf-' + color, drawn.filter(([mark]) => mark.color === color).map(([, range]) => range));
+    drawPins();
+  }
+  // Words are touched in the text, highlights in the margin: a dot beside the first line, or a small sheet when there is a note.
+  function drawPins() {
+    const box = $('#mark-pins');
+    if (!book || !drawn.length) { if (box.firstChild) box.replaceChildren(); return; }
+    const frame = paper().getBoundingClientRect(), across = paper().scrollLeft - frame.left, down = paper().scrollTop - frame.top, taken = new Set();
+    const past = parseFloat(paper().style.paddingLeft) || 0, margin = paged() ? 0 : page().getBoundingClientRect().left + parseFloat(getComputedStyle(page()).paddingLeft);
+    box.replaceChildren(...drawn.flatMap(([mark, range]) => {
+      // Turned pages lie side by side: only this page has its dots, or those of the next would show at the edge.
+      const rect = [...range.getClientRects()].find(each => each.width > 0 && (!paged() || each.left >= frame.left && each.left < frame.right - 2));
+      if (!rect) return [];
+      const text = isPDF() ? range.startContainer.parentElement.closest('.pdf-page').getBoundingClientRect().left + 25
+        : paged() ? frame.left + past + Math.floor((rect.left - frame.left - past + 2) / columnStep) * columnStep : margin;
+      let top = Math.round(rect.top + down + (rect.height - 22) / 2);
+      const left = Math.round(text + across - (mark.note ? 24 : 21));
+      while (taken.has(left + ':' + top)) top += 16;
+      taken.add(left + ':' + top);
+      const el = document.createElement('button');
+      el.className = `pin ${mark.color}${mark.note ? ' noted' : ''}`; el.dataset.pin = mark.id; el.lang = 'zh';
+      el.title = mark.note || '这条划线：改颜色、写笔记、删除'; el.setAttribute('aria-label', mark.note ? '划线和笔记' : '划线');
+      if (mark.note) el.innerHTML = icon('note');
+      el.style.left = left + 'px'; el.style.top = top + 'px';
+      return [el];
+    }));
   }
   // Hints wrap a word in an element that draws the meaning above it; the text itself does not change.
   function drawHints() {
@@ -499,48 +529,82 @@ const Reader = (() => {
     const el = (node?.nodeType === 3 ? node.parentElement : node)?.closest?.('#book-page [data-b]');
     return el ? isPDF() ? Pages.map(Number(el.dataset.b)) : maps[Number(el.dataset.b)] : null;
   }
+  // The text drawn over with the left button, or null for a click. On a screen at 125 % Chromium loses the start of about one
+  // drag in twenty, on any page, and selects nothing: then the points where the button went down and up tell it.
+  let pressed = null;
+  function chosen(event) {
+    const selection = getSelection(), from = pressed;
+    pressed = null;
+    if (selection.rangeCount && !selection.isCollapsed) return page().contains(selection.anchorNode) ? selection.getRangeAt(0) : null;
+    if (!from || Math.hypot(event.clientX - from.x, event.clientY - from.y) < 12) return null;
+    const a = caretAt(from.x, from.y), b = caretAt(event.clientX, event.clientY), range = document.createRange();
+    if (!a || !b || !page().contains(a.node) || !page().contains(b.node)) return null;
+    range.setStart(a.node, a.offset); range.setEnd(b.node, b.offset);
+    if (range.collapsed) { range.setStart(b.node, b.offset); range.setEnd(a.node, a.offset); }      // drawn backwards
+    return range.collapsed ? null : range;
+  }
   function pick(event) {
     const link = event.target.closest('a'), action = event.target.closest('[data-turn]');
     if (action) return turn(Number(action.dataset.turn)).catch(failed);
-    const selection = getSelection(), selected = selection.rangeCount && !selection.isCollapsed && page().contains(selection.anchorNode);
-    if (link && !selected) return follow(event, link);
-    if (selected) return pickSelection(selection.getRangeAt(0));
+    const range = chosen(event);
+    if (range) return pickSelection(range, event);
+    if (link) return follow(event, link);
     const caret = caretAt(event.clientX, event.clientY), map = caret && mapAt(caret.node);
     const word = map && P.wordAt(map.text, map.offset(caret.node, caret.offset));
     // A click beside the text finds the nearest letter; only a click on the word itself counts.
     if (!word || ![...map.range(word.start, word.end).getClientRects()].some(rect => event.clientX > rect.left - 5 && event.clientX < rect.right + 5 && event.clientY > rect.top - 6 && event.clientY < rect.bottom + 6)) return void putAway();
     lookAt(map, word.start, word.end);
   }
-  function pickSelection(range) {
+  // Drawn over with the left button: a passage to highlight. It never looks anything up by itself; words are clicked.
+  function pickSelection(range, event) {
     const first = mapAt(range.startContainer);
     let last = mapAt(range.endContainer);
     if (!first) return;
     let start = first.offset(range.startContainer, range.startOffset), stop = last ? last.offset(range.endContainer, range.endOffset) : 0;
     if (!last || (isPDF() && last !== first)) { last = first; stop = first.text.length; }
     if (last !== first && !stop) { const index = maps.indexOf(last); last = maps[index - 1]; stop = last.text.length; }    // dragged to the start of the next paragraph
-    if (first === last) {
-      const text = first.text;
-      while (start < stop && /\s/.test(text[start])) start++;
-      while (stop > start && /\s/.test(text[stop - 1])) stop--;
-      if (start === stop) return;
-      if (P.isPhrase(text.slice(start, stop))) {
-        const a = P.wordAt(text, start), b = P.wordAt(text, stop);
-        return lookAt(first, a && a.start < start ? a.start : start, b && b.end > stop ? b.end : stop, true);
+    // Drawn past the edge of a page: the text on the other pages, which cannot be seen, stays out of it.
+    if (paged()) {
+      const top = here(), next = pageNow() < pages - 1 ? here(true) : null;
+      if (first.block < top.block || first.block === top.block && start < top.at) return pickPlace(maps[top.block], top.at, last, stop, event);
+      if (next && (last.block > next.block || last.block === next.block && stop > next.at)) {
+        last = next.at ? maps[next.block] : maps[next.block - 1]; stop = next.at || last.text.length;
       }
     }
-    dismiss(false);
-    const parts = first === last ? [first.text.slice(start, stop)] : [first.text.slice(start), ...(isPDF() ? [] : maps.slice(first.block + 1, last.block).map(map => map.text)), last.text.slice(0, stop)];
-    draft = {n: first.n, block: isPDF() ? 0 : first.block, start, last: isPDF() ? 0 : last.block, stop, text: parts.map(P.clean).filter(Boolean).join('\n')};
-    drawToolbar(null, range);
+    pickPlace(first, start, last, stop, event);
   }
-  function lookAt(map, start, stop, dragged = false) {
+  function pickPlace(first, start, last, stop, event) {
+    if (first === last) {
+      const taken = M.snap(first.text, start, stop, event.detail);
+      if (!taken) return void putAway();
+      if (taken.word) return lookAt(first, taken.start, taken.stop);
+      ({start, stop} = taken);
+    } else {
+      start = M.snap(first.text, start, first.text.length)?.start ?? start;
+      stop = M.snap(last.text, 0, stop)?.stop ?? stop;
+    }
+    dismiss(false);
+    const at = {n: first.n, block: isPDF() ? 0 : first.block, start, last: isPDF() ? 0 : last.block, stop};
+    at.text = textOf(at);
+    if (!at.text) return;
+    const exact = rangeOf(at);
+    if (!exact) return;
+    getSelection().removeAllRanges(); getSelection().addRange(exact);              // whole words: what is shown is what is kept
+    openBar({at, range: exact, mark: book.marks.find(mark => M.inside(at, mark)) || null, hand: {x: event.clientX, y: event.clientY}});
+  }
+  // The words of a place in the open chapter, paragraph by paragraph.
+  function textOf({n, block, start, last, stop}) {
+    const here = isPDF() ? [Pages.map(n)] : maps.slice(block, last + 1);
+    return here.map((map, i) => map.text.slice(i ? 0 : start, i === here.length - 1 ? stop : undefined)).map(P.clean).filter(Boolean).join('\n');
+  }
+  function lookAt(map, start, stop) {
     const text = map.text.replace(/[\n\t]/g, ' '), form = P.clean(text.slice(start, stop));
     if (spot && spot.map === map && spot.start === start && spot.stop === stop) { if ($('#bubble').hidden) { paint('leaf-word', [spot.range]); drawBubble(card.data, lastState); } return; }     // the second click of a double click; or the card had left
     const sentence = P.sentenceAt(text, start, stop), alone = P.words(sentence.text) <= P.words(form), block = isPDF() ? 0 : map.block;
     dismiss(false);
     const range = map.range(start, stop);
     const wanted = {word: form, form, sentence: alone ? '' : sentence.text, at: sentence, source: source(), url: `leaf:book/${book.id}/${map.n}/${block}`};
-    spot = {map, start, stop, range, asked: wanted, n: map.n, block, dragged};
+    spot = {map, start, stop, range, asked: wanted, n: map.n, block};
     paint('leaf-word', [range]);
     showSide('word');
     $('#side-query').value = ''; $('#side-idle').hidden = true; $('#side-zh').innerHTML = '';
@@ -562,8 +626,8 @@ const Reader = (() => {
   }
   function dismiss(selection = true) {
     if (spot) { spot = null; paint('leaf-word', []); }
-    draft = null; lastState = {};
-    $('#bubble').hidden = true; $('#selection-bar').hidden = true;
+    lastState = {};
+    $('#bubble').hidden = true; closeBar();
     if (selection && !getSelection().isCollapsed && page().contains(getSelection().anchorNode)) getSelection().removeAllRanges();
   }
 
@@ -577,8 +641,8 @@ const Reader = (() => {
     calmed = Date.now();
     return true;
   }
-  const lookingUp = () => !$('#bubble').hidden || !$('#selection-bar').hidden || Boolean(globalThis.Highlight && CSS.highlights.has('leaf-word')) || !getSelection().isCollapsed && page().contains(getSelection().anchorNode);
-  const covered = () => !$('#bubble').hidden || !$('#selection-bar').hidden || !$('#reader-options').hidden || !$('#reader-drawer').hidden && crowded();
+  const lookingUp = () => !$('#bubble').hidden || Boolean(bar) || Boolean(globalThis.Highlight && CSS.highlights.has('leaf-word')) || !getSelection().isCollapsed && page().contains(getSelection().anchorNode);
+  const covered = () => !$('#bubble').hidden || Boolean(bar) || !$('#reader-options').hidden || !$('#reader-drawer').hidden && crowded();
   let calmed = 0;
 
   // Collected: the eye goes back to the line, so the small card leaves by itself and the word turns green.
@@ -604,7 +668,7 @@ const Reader = (() => {
     if (state.loading && el.hidden) return;                    // it comes with its content, in a moment
     if (state.error && !data) { el.innerHTML = `<p>${escapeHTML(state.error.message)}</p>`; el.hidden = false; return place(el, spot.range); }
     if (!data) return;
-    const answer = state.answer, all = data.senses || [], mark = markAt(spot.map, spot.start);
+    const answer = state.answer, all = data.senses || [];
     const link = (name, text) => `<button class="link-button" data-bubble="${name}"${state.busy ? ' disabled' : ''}>${text}</button>`;
     let keep = '';
     if (state.error) keep = `<span class="error-text" role="alert">${escapeHTML(state.error.message)}</span>`;
@@ -619,7 +683,7 @@ const Reader = (() => {
     el.innerHTML = `${other || data.form ? `<p class="bubble-form">${other ? `<b lang="en">${escapeHTML(data.word)}</b>` : ''}${escapeHTML(data.form || '')}</p>` : ''}
       ${data.found ? `<ol class="bubble-senses">${all.slice(0, 3).map(sense => `<li><span>${sense.pos ? `<small>${escapeHTML(sense.pos)}</small>` : ''}${meaningHTML(sense.text)}</span></li>`).join('')}</ol>` : parts.length > 1 ? `<p class="muted">词典里没有这个说法，看其中一个词：</p><p class="bubble-parts" lang="en">${parts.map(part => `<button data-part="${part.at}" data-length="${part.text.length}">${escapeHTML(part.text)}</button>`).join('')}</p>` : '<p class="muted">词典里没有这个词，也许是名字。</p>'}
       ${spot.zh?.where === 'bubble' ? zhHTML(spot.zh) : ''}
-      <div class="bubble-foot">${keep}${data.found ? `<button class="speech-button" data-bubble="speak" aria-label="朗读" title="朗读（P）">${icon('speaker')}</button>` : ''}${spot.times > 1 && !data.saved ? `<span title="在这本书里查过 ${spot.times} 次">查过 ${spot.times} 次</span>` : ''}<span class="spacer"></span>${Translate.supported() && spot.asked.sentence && spot.zh?.where !== 'bubble' ? '<button class="link-button" data-zh="sentence" title="看整句的中文">整句</button>' : ''}${mark || spot.dragged ? link('mark', mark ? '改划线' : '划线') : ''}${more}</div>`;
+      <div class="bubble-foot">${keep}${data.found ? `<button class="speech-button" data-bubble="speak" aria-label="朗读" title="朗读（P）">${icon('speaker')}</button>` : ''}${spot.times > 1 && !data.saved ? `<span title="在这本书里查过 ${spot.times} 次">查过 ${spot.times} 次</span>` : ''}<span class="spacer"></span>${Translate.supported() && spot.asked.sentence && spot.zh?.where !== 'bubble' ? '<button class="link-button" data-zh="sentence" title="看整句的中文">整句</button>' : ''}${more}</div>`;
     el.hidden = false;
     place(el, spot.range);
   }
@@ -640,7 +704,7 @@ const Reader = (() => {
     if (zh.ask) return '<div class="zh"><p>第一次用，浏览器要下载一个翻译模型。只下载一次，以后翻译都在这台电脑上完成，不联网。</p><button class="button secondary" data-zh="again">下载并翻译</button></div>';
     return `<div class="zh"><p class="muted">${zh.loaded ? `正在下载翻译模型 ${Math.round(zh.loaded * 100)}%` : '正在翻译…'}</p></div>`;
   }
-  // `holder` keeps the answer: the word being looked up, or the selection. `draw` shows its state.
+  // `holder` keeps the answer: the word being looked up, or the passage. `draw` shows its state.
   async function translate(holder, text, where, draw, agreed) {
     const zh = holder.zh = {where};
     draw();
@@ -660,15 +724,9 @@ const Reader = (() => {
       if (where === 'panel') { $('#side-zh').innerHTML = at.zh ? zhHTML(at.zh) : ''; } else drawBubble(card.data, lastState);
     }, agreed);
   }
-  function translateSelection(agreed = false) {
-    const at = draft, range = $('#selection-bar').range;
-    if (!at) return;
-    return translate(at, at.text, 'bubble', () => {
-      if (draft !== at) return;
-      $('#selection-bar').hidden = true;
-      const el = $('#bubble');
-      el.innerHTML = zhHTML(at.zh); el.hidden = false; place(el, range);
-    }, agreed);
+  function translatePassage(agreed = false) {
+    const mine = bar;
+    if (mine) return translate(mine, mine.at.text, 'bar', () => { if (bar === mine) drawBar(); }, agreed);
   }
 
   function drawMore(wanted, data) {
@@ -708,41 +766,101 @@ const Reader = (() => {
   }
 
   // ---------------------------------------------------------------- highlights
-  const markAt = (map, at) => book.marks.find(mark => mark.n === map.n && (isPDF() || mark.block <= map.block && mark.last >= map.block) &&
-    (mark.block !== map.block && !isPDF() || mark.start <= at) && (mark.last !== map.block && !isPDF() || mark.stop > at));
-  function drawToolbar(mark, range) {
-    const el = $('#selection-bar');
+  // The bar of a passage. It opens for a new selection, stays a moment once it is highlighted, and comes back
+  // from the dot in the margin: {at: the place and its text, range, mark, made, noting, hand: where the mouse was}.
+  function openBar(next) {
     $('#bubble').hidden = true;
-    el.mark = mark; el.range = range.cloneRange();
-    el.innerHTML = Object.entries(COLORS).map(([color, name]) => `<button class="swatch ${color}" data-mark-color="${color}" aria-pressed="${mark?.color === color}" aria-label="划线：${name}" title="划线"></button>`).join('') +
-      `<span class="divide"></span><button data-mark-do="note">${icon('pen')}笔记</button>` +
-      (mark ? `<button data-mark-do="remove">${icon('trash')}删除</button>` : `${Translate.supported() ? `<button data-mark-do="zh">${icon('translate')}翻译</button>` : ''}<button data-mark-do="copy">${icon('copy')}复制</button>${draft && draft.text.length <= 700 ? `<button data-mark-do="speak">${icon('speaker')}朗读</button>` : ''}`);
-    el.hidden = false;
-    place(el, range);
+    bar = next; drawBar();
   }
-  async function addMark(color, note = '') {
-    const at = draft, {id} = await api('book-mark', {...at, book: book.id, color, note});
-    const mark = {id, ...at, color, note, created: new Date().toISOString()};
-    book.marks.push(mark);
+  function closeBar() {
+    const last = bar;
+    if (!last) return;
+    clearTimeout(leaving);
+    if (last.noting) keepNote(last).catch(failed);
+    bar = null;
+    $('#selection-bar').hidden = true;
+  }
+  const penHTML = mark => `<span class="pens" role="group" aria-label="颜色">${Object.entries(PENS).map(([color, name]) => `<button class="swatch ${color}" data-mark-color="${color}" aria-pressed="${mark.color === color}" aria-label="${name}色" title="${name}色"></button>`).join('')}</span>`;
+  function drawBar() {
+    const el = $('#selection-bar'), {at, mark, made, noting, zh} = bar, act = (name, text, more = '') => `<button data-mark-do="${name}"${more}>${text}</button>`, line = '<span class="divide"></span>';
+    const tools = made ? '' : `${Translate.supported() && !zh ? act('zh', icon('translate') + '翻译') : ''}${P.isPhrase(at.text) ? act('look', icon('search') + (P.words(at.text) > 1 ? '查短语' : '查词')) : ''}${act('copy', icon('copy'), ' class="alone" aria-label="复制" title="复制"')}${at.text.length <= 700 ? act('speak', icon('speaker'), ' class="alone" aria-label="朗读" title="朗读（P）"') : ''}`;
+    const note = act('note', icon('note') + (mark?.note ? '改笔记' : '写笔记'));
+    el.innerHTML = noting ? `<textarea rows="3" maxlength="5000" aria-label="笔记" placeholder="写点什么"></textarea><div class="bar-row"><span class="muted">点别处也会存下</span><span class="spacer"></span>${act('done', '写好了', ' class="strong"')}</div>`
+      : `${mark?.note && !made ? `<p class="bar-note">${escapeHTML(mark.note)}</p>` : ''}<div class="bar-row">${!mark ? act('draw', icon('pen') + '划线', ` class="strong ${look.pen}" title="快捷键 S"`) + note + line + tools
+        : made ? `<span class="ok ${mark.color}" role="status">✓ ${bar.linked ? '已和上一页连成一条' : '已划线'}</span>${penHTML(mark)}${line}${note}${act('undo', '撤销')}` : `${penHTML(mark)}${line}${note}${tools}${line}${act('remove', icon('trash'), ' class="alone" aria-label="删除划线" title="删除划线"')}`}</div>${zh ? zhHTML(zh) : ''}`;
+    if (noting) { const field = el.querySelector('textarea'); field.value = mark.note; el.hidden = false; placeBar(); field.focus({preventScroll: true}); return; }
+    el.hidden = false; placeBar();
+  }
+  // Near the hand that drew it: above a short passage, below the end of a long one.
+  function placeBar() {
+    const el = $('#selection-bar'), stage = $('#reader-stage').getBoundingClientRect();
+    const seen = [...bar.range.getClientRects()].filter(rect => rect.width > 0 && rect.bottom > stage.top && rect.top < stage.bottom && rect.right > stage.left && rect.left < stage.right);
+    el.style.visibility = seen.length ? '' : 'hidden';
+    if (!seen.length) return;
+    const first = seen[0], last = seen.at(-1), hand = bar.hand || {x: first.left, y: first.top}, height = el.offsetHeight, width = el.offsetWidth;
+    const above = first.top - stage.top >= height + 12, below = stage.bottom - last.bottom >= height + 12, short = last.top >= first.top && last.bottom - first.top < 110;
+    const over = above && (!below || short || last.top >= first.top && Math.abs(hand.y - first.top) < Math.abs(hand.y - last.bottom));
+    el.classList.toggle('over', over);
+    el.style.left = Math.max(8, Math.min(hand.x - stage.left - 46, stage.width - width - 8)) + 'px';
+    el.style.top = Math.max(4, Math.min(over ? first.top - stage.top - height - 8 : last.bottom - stage.top + 8, stage.height - height - 4)) + 'px';
+  }
+  // Highlighted, and reading on: the bar leaves by itself, unless the hand is on it.
+  function barLeaves() {
+    const mine = bar;
+    clearTimeout(leaving);
+    leaving = setTimeout(() => { if (bar !== mine) return; if (bar.noting || bar.zh || $('#selection-bar').matches(':hover, :focus-within')) return barLeaves(); closeBar(); }, 2200);
+  }
+  // A sentence that runs over the page: drawn to the end of one page and on from the top of the next, it is one highlight.
+  const goesOn = (mark, at) => paged() && anchor && mark.n === at.n && mark.last === at.block && mark.color === look.pen && at.block === anchor.block && at.start <= anchor.at + 1 &&
+    mark.stop <= at.start && !/\S/.test(maps[at.block].text.slice(mark.stop, at.start));
+  async function drawLine(noting = false) {
+    const mine = bar;
+    if (!mine || mine.mark || mine.busy) return;
+    mine.busy = true;
+    const {at} = mine, color = look.pen, olds = book.marks.filter(mark => M.meets(mark, at) || goesOn(mark, at)), place = olds.reduce(M.join, at), text = olds.length ? textOf(place) : at.text;
+    const note = olds.map(mark => mark.note).filter(Boolean).join('\n'), home = book;
+    try {
+      const {id} = await api('book-mark', {...place, text, book: home.id, color, note, replaces: olds.map(mark => mark.id)});
+      const mark = {id, ...place, text, color, note, created: new Date().toISOString()};
+      home.marks = home.marks.filter(each => !olds.includes(each)); home.marks.push(mark);
+      if (book !== home) return;
+      marksChanged();
+      if (bar !== mine) return;
+      if (!getSelection().isCollapsed) getSelection().removeAllRanges();
+      Object.assign(mine, {mark, olds, made: true, linked: olds.some(old => !M.meets(old, at)), noting, range: rangeOf(mark) || mine.range, at: {...place, text}});
+      drawBar(); barLeaves();
+    } finally { mine.busy = false; }
+  }
+  // Undo gives back the highlights it had taken in.
+  async function undoLine() {
+    const {mark, olds} = bar, back = [];
+    closeBar();
+    if (!olds.length) await api('book-mark', {id: mark.id, delete: true});
+    for (const [i, old] of olds.entries()) back.push({...old, ...await restore(old, i ? [] : [mark.id])});
+    book.marks = [...book.marks.filter(each => each !== mark), ...back];
     marksChanged();
-    return mark;
+  }
+  async function restore(mark, replaces = []) {
+    const {id} = await api('book-mark', {book: book.id, n: mark.n, block: mark.block, start: mark.start, last: mark.last, stop: mark.stop, text: mark.text, note: mark.note, color: mark.color, replaces});
+    return {id};
+  }
+  async function keepNote(from) {
+    const field = $('#selection-bar textarea'), note = field?.value.trim();
+    if (field && note !== from.mark.note) await changeMark(from.mark, {note});
   }
   async function changeMark(mark, change) {
     await api('book-mark', {id: mark.id, color: mark.color, note: mark.note, ...change});
     Object.assign(mark, change);
-    marksChanged();
+    if (book) marksChanged();
   }
   async function removeMark(mark) {
     await api('book-mark', {id: mark.id, delete: true});
     book.marks = book.marks.filter(each => each !== mark);
     marksChanged();
-    toast('已删除划线', {action: async () => {
-      const {id} = await api('book-mark', {book: book.id, n: mark.n, block: mark.block, start: mark.start, last: mark.last, stop: mark.stop, text: mark.text, note: mark.note, color: mark.color});
-      book.marks.push({...mark, id}); marksChanged();
-    }});
+    toast('已删除划线', {action: async () => { const {id} = await restore(mark); book.marks.push({...mark, id}); marksChanged(); }});
   }
   function marksChanged() {
-    book.marks.sort((a, b) => a.n - b.n || a.block - b.block || a.start - b.start);
+    book.marks.sort(M.order);
     drawMarks(); countWords();
     if (side === 'marks') drawMarkList();
   }
@@ -752,16 +870,14 @@ const Reader = (() => {
         ${editing === mark.id ? `<textarea rows="3" maxlength="5000" aria-label="笔记" placeholder="写点什么">${escapeHTML(mark.note)}</textarea><footer><span></span><button class="link-button" data-kept-do="cancel">取消</button><button class="link-button" data-kept-do="save">保存</button></footer>`
           : `${mark.note ? `<p class="kept-note">${escapeHTML(mark.note)}</p>` : ''}<footer><span>${isPDF() ? `第 ${mark.n + 1} 页` : escapeHTML(entryAt(mark)?.title || '')}</span><button class="link-button" data-kept-do="note">${mark.note ? '改笔记' : '写笔记'}</button><button class="link-button" data-kept-do="remove">删除</button></footer>`}</article>`).join('') +
         '<p class="button-row"><button class="button secondary" data-kept-do="copy">复制全部划线</button></p>'
-      : '<p class="side-idle">拖着选中一段文字，就能划线、写笔记。</p>';
+      : '<p class="side-idle">按住左键，拖过一段话，再点“划线”，或按 <kbd>S</kbd>。划过的会列在这里；所有书的划线，在书架旁边的“我的划线”里。</p>';
     box.querySelector('textarea')?.focus();
   }
   async function markAction(event) {
     const button = event.target.closest('[data-kept-do]'), action = button?.dataset.keptDo;
     if (!action) return;
     if (action === 'copy') {
-      let part = null;
-      const text = book.marks.map(mark => { const title = entryAt(mark)?.title, head = title && title !== part ? `\n## ${title}\n` : ''; part = title; return `${head}\n> ${mark.text.replace(/\n/g, '\n> ')}\n${mark.note ? '\n' + mark.note + '\n' : ''}`; }).join('');
-      await copy(`# ${book.title}\n${text}`);
+      await copy(M.markdown(book.title, book.marks, mark => entryAt(mark)?.title));
       return;
     }
     const mark = book.marks.find(each => each.id === button.closest('[data-kept]').dataset.kept);
@@ -841,7 +957,7 @@ const Reader = (() => {
   function showIdle() { $('#side-idle').hidden = false; $('#side-idle').innerHTML = ''; card.close(); $('#side-zh').innerHTML = ''; $('#side-more').innerHTML = ''; $('#side-more').word = null; }
   function idleHTML(saved, looked) {
     const recent = looked.slice(0, 8);
-    $('#side-idle').innerHTML = `<dl class="ways"><div><dt>${icon('mouse-left')}</dt><dd><b>左键</b>点词，查；拖着选，查短语、划线</dd></div><div><dt>${icon('mouse-right')}</dt><dd><b>右键</b>点一下，收起</dd></div><div><dt>${icon('mouse-drag')}</dt><dd><b>右键</b>按住，左右拖，翻页</dd></div><div><dt><kbd>A</kbd></dt><dd>上一页</dd></div><div><dt><kbd>S</kbd></dt><dd>加入生词本</dd></div><div><dt><kbd>D</kbd></dt><dd>下一页</dd></div></dl>` +
+    $('#side-idle').innerHTML = `<dl class="ways"><div><dt>${icon('mouse-left')}</dt><dd><b>左键</b>点一个词，查词</dd></div><div><dt>${icon('mouse-draw')}</dt><dd><b>左键</b>按住，拖过一段话，划线</dd></div><div><dt>${icon('mouse-right')}</dt><dd><b>右键</b>点一下，收起</dd></div><div><dt>${icon('mouse-drag')}</dt><dd><b>右键</b>按住，左右拖，翻页</dd></div><div><dt><kbd>A</kbd></dt><dd>上一页</dd></div><div><dt><kbd>S</kbd></dt><dd>留下：词进生词本，话划上线</dd></div><div><dt><kbd>D</kbd></dt><dd>下一页</dd></div></dl>` +
       (recent.length ? `<h3>最近查过，还没加入生词本</h3>${recent.map(item => metHTML(item, false)).join('')}` : '');
   }
 
@@ -907,8 +1023,15 @@ const Reader = (() => {
       return;
     }
     if (inField() || mod || event.altKey) return;
+    if (bar && ['s', 'p'].includes(name.toLowerCase())) {       // the passage is what is open, not the word looked up before it
+      event.preventDefault(); event.stopImmediatePropagation();
+      if (event.repeat) return;
+      if (name.toLowerCase() === 's') drawLine().catch(failed); else speakPassage(bar.at.text, $('#selection-bar [data-mark-do="speak"]') || document.createElement('button'));
+      return;
+    }
     const onButton = document.activeElement?.closest?.('button, summary, [role="separator"]');
-    // Three keys side by side under the left hand, the mouse in the right: A back, S collect (the card's own key), D on.
+    // Three keys side by side under the left hand, the mouse in the right: A back, D on, and S keeps what is open:
+    // the word (the card's own key) or, above, the passage.
     // The rest is what every reader knows without being told.
     const act = {
       a: () => turn(-1), d: () => turn(1),
@@ -1024,6 +1147,7 @@ const Reader = (() => {
   function start() {
     card = makeCard();
     const run = work => event => Promise.resolve(work(event)).catch(failed), on = (selector, type, work) => $(selector).addEventListener(type, run(work));
+    $('#book-page').addEventListener('mousedown', event => { pressed = event.button ? null : {x: event.clientX, y: event.clientY}; });
     on('#book-page', 'click', pick);
     // The margins turn the page too, but not while something is open: that click only puts it away.
     const edge = by => () => { paper().focus({preventScroll: true}); if (covered()) putAway(); else if (Date.now() - calmed > 400) return turn(by); };
@@ -1041,10 +1165,17 @@ const Reader = (() => {
         if (!book || paged()) return;
         if (!isPDF() && chapter) { anchor = here(); moved(true); }
         if (spot && !$('#bubble').hidden) place($('#bubble'), spot.range);
-        if (!$('#selection-bar').hidden) place($('#selection-bar'), $('#selection-bar').range);
+        if (bar) placeBar();
       });
     }, {passive: true});
-    $('#paper').addEventListener('click', event => { if (event.target === $('#paper')) putAway(); });
+    on('#paper', 'click', event => {
+      const pin = event.target.closest('[data-pin]'), mark = pin && book.marks.find(each => each.id === pin.dataset.pin), range = mark && rangeOf(mark);
+      if (event.target === $('#paper')) return void putAway();
+      if (!range) return;
+      if (bar?.mark === mark && !bar.made) return void putAway();
+      dismiss();
+      openBar({at: mark, range, mark, hand: {x: event.clientX, y: event.clientY}});
+    });
     $('#reader-stage').addEventListener('touchstart', event => { touch = event.touches.length === 1 ? {x: event.touches[0].clientX, y: event.touches[0].clientY} : null; }, {passive: true});
     $('#reader-stage').addEventListener('touchend', event => {
       if (!touch || !paged() || !getSelection().isCollapsed) return;
@@ -1054,8 +1185,8 @@ const Reader = (() => {
     // A selection that ends outside the text still gets its toolbar.
     document.addEventListener('mouseup', event => {
       if (event.button || !isOpen() || page().contains(event.target) || event.target.closest('.bubble, .reader-panel, .reader-drawer, .reader-bar, .reader-foot')) return;
-      const selection = getSelection();
-      if (selection.rangeCount && !selection.isCollapsed && page().contains(selection.anchorNode)) pickSelection(selection.getRangeAt(0));
+      const range = chosen(event);
+      if (range) pickSelection(range, event);
     });
     for (const type of ['mousemove', 'mousedown', 'touchstart']) $('#reader').addEventListener(type, () => { active = Date.now(); }, {passive: true});
 
@@ -1106,27 +1237,29 @@ const Reader = (() => {
     on('#bubble', 'click', event => {
       const action = event.target.closest('[data-bubble]')?.dataset.bubble;
       if (action === 'save') return card.save();
-      if (event.target.closest('[data-zh]')) { const agreed = event.target.dataset.zh === 'again'; return spot ? translateSentence(agreed) : translateSelection(agreed); }
+      if (event.target.closest('[data-zh]')) { const agreed = event.target.dataset.zh === 'again'; return translateSentence(agreed); }
       if (action === 'undo') return card.undo();
       if (action === 'speak') return speakWord(card.data.word, false, event.target.closest('button'));
       if (action === 'more') { showPanel(true); showSide('word'); return; }
       if (event.target.dataset.part) { const from = spot.start + Number(event.target.dataset.part); getSelection().removeAllRanges(); return lookAt(spot.map, from, from + Number(event.target.dataset.length)); }
-      if (action === 'mark') {
-        const mark = markAt(spot.map, spot.start);
-        if (!mark) draft = {n: spot.n, block: spot.block, start: spot.start, last: spot.block, stop: spot.stop, text: P.clean(spot.map.text.slice(spot.start, spot.stop))};
-        drawToolbar(mark || null, spot.range);
-      }
       if (action === 'note') { const [n, block] = event.target.dataset.to.split(':').map(Number); return jump({n, block}); }
     });
-    $('#selection-bar').addEventListener('mousedown', event => event.preventDefault());      // keep the selection
+    $('#selection-bar').addEventListener('mousedown', event => { if (!event.target.closest('textarea, .zh, .bar-note')) event.preventDefault(); });      // keep the selection
+    $('#selection-bar').addEventListener('keydown', event => { if (event.key === 'Enter' && (event.ctrlKey || event.metaKey) && !event.isComposing) { event.preventDefault(); closeBar(); } });
     on('#selection-bar', 'click', async event => {
-      const bar = $('#selection-bar'), color = event.target.closest('[data-mark-color]')?.dataset.markColor, action = event.target.closest('[data-mark-do]')?.dataset.markDo, mark = bar.mark;
-      if (color) { if (mark) await changeMark(mark, {color}); else await addMark(color); dismiss(); }
-      if (action === 'note') { const target = mark || await addMark('yellow'); dismiss(); showPanel(true); showSide('marks'); drawMarkList(target.id); }
-      if (action === 'remove') { await removeMark(mark); dismiss(); }
-      if (action === 'zh') return translateSelection();
-      if (action === 'copy') await copy(draft.text);
-      if (action === 'speak') speakPassage(draft.text, event.target.closest('button'));
+      const color = event.target.closest('[data-mark-color]')?.dataset.markColor, button = event.target.closest('[data-mark-do]'), action = button?.dataset.markDo, mine = bar;
+      if (!mine) return;
+      if (event.target.closest('[data-zh]')) return translatePassage(true);
+      if (color) { look.pen = color; remember(); await changeMark(mine.mark, {color}); if (bar === mine) { drawBar(); if (mine.made) barLeaves(); } }
+      if (action === 'draw') return drawLine();
+      if (action === 'note') { if (!mine.mark) return drawLine(true); mine.noting = true; mine.made = false; return drawBar(); }
+      if (action === 'done') return closeBar();
+      if (action === 'undo') return undoLine();
+      if (action === 'remove') { closeBar(); return removeMark(mine.mark); }
+      if (action === 'zh') return translatePassage();
+      if (action === 'look') { const map = isPDF() ? Pages.map(mine.at.n) : maps[mine.at.block]; dismiss(); return lookAt(map, mine.at.start, mine.at.stop); }
+      if (action === 'copy') await copy(mine.at.text);
+      if (action === 'speak') speakPassage(mine.at.text, button);
     });
     on('#side-zh', 'click', event => { if (event.target.closest('[data-zh]')) return translateSentence(true); });
     on('#reader-panel', 'click', event => { const tab = event.target.closest('[data-side]'); if (tab) showSide(tab.dataset.side); });
@@ -1149,12 +1282,12 @@ const Reader = (() => {
     new ResizeObserver(([entry]) => {
       const size = `${Math.round(entry.contentRect.width)}x${Math.round(entry.contentRect.height)}`;
       if (!isOpen() || size === fitted) return;
-      fitted = size; $('#bubble').hidden = true;
+      fitted = size; $('#bubble').hidden = true; $('#selection-bar').hidden = true;
       clearTimeout(waiting);
       waiting = setTimeout(() => {
         if (!isOpen()) return;
         const began = performance.now();
-        settle(); layout(); if (spot) drawBubble(card.data, lastState);
+        settle(); layout(); if (spot) drawBubble(card.data, lastState); if (bar) { $('#selection-bar').hidden = false; placeBar(); }
         cost = performance.now() - began;
       }, cost > 12 ? 110 : 0);
     }).observe($('#reader-stage'));
