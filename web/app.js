@@ -63,7 +63,7 @@ function applySizes(root) {
 function decorate(root = document) { root.querySelectorAll('[data-icon]').forEach(el => { el.innerHTML = icon(el.dataset.icon); }); }
 
 const token = $('meta[name="leaf-token"]').content;
-const api = LeafRequests.createClient(token);
+const api = LeafRequests.createClient(token, undefined, () => expired());
 const Study = LeafStudy;
 const lookupRequest = new LeafRequests.LatestRequest();
 const suggestRequest = new LeafRequests.LatestRequest();
@@ -1019,12 +1019,21 @@ document.addEventListener('visibilitychange', () => {
 // ------------------------------------------------------------------ window presence
 // Tell the local service this window is open; when the last window closes the
 // service exits, so the next launch always runs the newest Leaf.exe.
+// Leaf was started again behind this window: the window starts again too, but never over something being written.
+let expiredShown = false;
+function expired() {
+  const writing = $$('textarea, #own-sentence-text, #sheet-sentence-text, #definition-text').some(field => field.checkVisibility() && field.value.trim() && field.value !== field.defaultValue);
+  if (!writing) return location.reload();
+  if (expiredShown) return;
+  expiredShown = true;
+  toast('Leaf 重新启动过。把没保存的文字复制下来，再刷新。', {duration: 3600000, actionLabel: '刷新', action: () => location.reload()});
+}
 const clientId = (crypto.randomUUID && crypto.randomUUID()) || String(Math.random()).slice(2);
 function reportPresence(state) {
   return fetch('/api/presence', {method:'POST', keepalive:state === 'closed',
     headers:{'Content-Type':'application/json', 'X-Leaf-Token':token},
     body:JSON.stringify({client:clientId, state})})
-    .then(response => { if (response.status === 403 && state === 'open') location.reload(); })
+    .then(response => { if (response.status === 403 && state === 'open') expired(); })
     .catch(() => {});
 }
 reportPresence('open');

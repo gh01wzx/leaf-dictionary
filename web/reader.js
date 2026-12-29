@@ -63,6 +63,7 @@ const Reader = (() => {
   async function open(id, at = null, panel = null) {
     const mine = ++request;
     if (book) save();
+    await caughtUp;
     const data = await api('book?id=' + encodeURIComponent(id));
     if (mine !== request) return;
     if (!isOpen()) history.pushState({book: id}, '', '#read');
@@ -324,8 +325,36 @@ const Reader = (() => {
     const body = {id: book.id, n: at ? at.n : chapter.n, block: at ? 0 : anchor.block, share: at ? at.share : atEnd() ? 1 : (before[anchor.block] + anchor.at) / total, seconds, characters};
     book.place = {n: body.n, block: body.block, share: body.share};
     seconds = characters = 0;
-    fetch('/api/book-place', {method: 'POST', keepalive: leaving === true, headers: {'Content-Type': 'application/json', 'X-Leaf-Token': token}, body: JSON.stringify(body)}).catch(() => {});
+    keepPlace(body, leaving === true);
   }
+  // Leaf itself may be gone, or have been started again behind an old window. The place then waits in
+  // the browser and goes along with the next one that arrives, or when Leaf opens again.
+  const WAITING = 'leaf-waiting-places';
+  let unheard = false;
+  function waitingPlaces() { try { return JSON.parse(localStorage.getItem(WAITING)) || {}; } catch { return {}; } }
+  function wait(places) { try { Object.keys(places).length ? localStorage.setItem(WAITING, JSON.stringify(places)) : localStorage.removeItem(WAITING); } catch { /* no room: the place is lost, as before */ } }
+  function addWaiting(body) {
+    const places = waitingPlaces(), earlier = places[body.id];
+    places[body.id] = {...body, seconds: body.seconds + (earlier?.seconds || 0), characters: body.characters + (earlier?.characters || 0)};
+    wait(places);
+  }
+  async function keepPlace(body, leaving = false) {
+    if (leaving && unheard) return addWaiting(body);           // the page will not be here to hear the answer
+    const places = waitingPlaces(), earlier = places[body.id];
+    if (earlier) { body.seconds += earlier.seconds; body.characters += earlier.characters; delete places[body.id]; wait(places); }
+    try {
+      const response = await fetch('/api/book-place', {method: 'POST', keepalive: leaving, headers: {'Content-Type': 'application/json', 'X-Leaf-Token': token}, body: JSON.stringify(body)});
+      if (response.status === 400) return;                       // not a place Leaf can keep: trying again would not help
+      if (!response.ok) throw new Error(String(response.status));
+      unheard = false;
+    } catch {
+      addWaiting(body);
+      if (!unheard && isOpen()) toast('Leaf 没有回应，读到的位置先记在这个窗口里。重新打开 Leaf 后会自动补存。', {error: true, duration: 9000});
+      unheard = true;
+    }
+  }
+  let caughtUp = Promise.resolve();      // a book opens only after the places that waited for Leaf have arrived
+  function keepWaitingPlaces() { caughtUp = Promise.all(Object.values(waitingPlaces()).map(body => keepPlace(body))); }
   function startClock() {
     clearInterval(clock); active = Date.now();
     clock = setInterval(() => {
@@ -1145,6 +1174,7 @@ const Reader = (() => {
 
   let touch = null;
   function start() {
+    keepWaitingPlaces();
     card = makeCard();
     const run = work => event => Promise.resolve(work(event)).catch(failed), on = (selector, type, work) => $(selector).addEventListener(type, run(work));
     $('#book-page').addEventListener('mousedown', event => { pressed = event.button ? null : {x: event.clientX, y: event.clientY}; });
