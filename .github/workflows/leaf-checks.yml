@@ -63,6 +63,7 @@ jobs:
           path: build/shots
           retention-days: 7
       - name: ./start brings its own Python, stays on, and starts at sign-in
+        if: ${{ !cancelled() }}
         run: |
           ./start --help
           build/python/bin/python3 tests/packaged_smoke.py --source --allow-missing-voice

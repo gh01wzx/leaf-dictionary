@@ -53,7 +53,7 @@ The root holds only what is started or read first: `start` (Mac), `pack.cmd` (Wi
 | `docs/reading-experience.md` | How the reader's interactions were compared and chosen |
 | `scripts/build_learner.py`, `scripts/build_dictionary.py` | Rebuild `data/learner.sqlite3` / `data/dictionary.sqlite3` (not needed to run) |
 | `docs/reviews/` | Audit records of the learner dictionary and the one-off word import |
-| `tests/` | `python -m unittest discover -s tests` and `node --test tests/test_requests.cjs tests/test_study.cjs tests/test_reading.cjs tests/test_window.cjs`; `python tests/packaged_smoke.py` runs the built exe; `node tests/service_gone.mjs` stops Leaf behind an open window; `node tests/baseline.mjs` plays every screen, key and mouse move in a real browser and compares the controls with `tests/baseline.json` (`--write` accepts a wanted change, `--shots DIR` keeps pictures) |
+| `tests/` | `python -m unittest discover -s tests` and `node --test tests/test_requests.cjs tests/test_study.cjs tests/test_reading.cjs tests/test_window.cjs`; `python tests/packaged_smoke.py` runs the built exe; `node tests/service_gone.mjs` stops Leaf behind an open window; `node tests/baseline.mjs` plays every screen, key and mouse move in a real browser and compares the controls with `tests/baseline.json` (`--write` accepts a wanted change, `--shots DIR` keeps pictures; `LEAF_SLOW=4` plays it on a slower page, `LEAF_BROWSER_FLAGS` adds options for the browser) |
 
 ## Review model (keep consistent)
 

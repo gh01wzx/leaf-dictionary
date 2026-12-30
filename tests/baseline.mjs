@@ -14,6 +14,7 @@ if (shots) mkdirSync(shots, {recursive: true});
 const known = existsSync(file) ? JSON.parse(readFileSync(file, 'utf8')) : {}, seen = {};
 const leaf = await startLeaf(), browser = await startBrowser();
 let page, failed = 0, passed = 0;
+const moving = [{name: 'prefers-reduced-motion', value: 'no-preference'}];      // whatever this computer is set to: GitHub's have no animations
 const mac = process.platform === 'darwin';
 
 async function check(name, work) {
@@ -22,7 +23,10 @@ async function check(name, work) {
     const errors = page.errors.splice(0);
     assert.deepEqual(errors, [], 'errors on the page');
     passed++; console.log('ok   ' + name);
-  } catch (error) { failed++; page?.errors.splice(0); console.log('FAIL ' + name + '\n     ' + String(error.message).split('\n').slice(0, 14).join('\n     ')); }
+  } catch (error) {
+    failed++; page?.errors.splice(0); console.log('FAIL ' + name + '\n     ' + String(error.message).split('\n').slice(0, 14).join('\n     '));
+    console.log('     on the page: ' + await page?.js(`[...document.querySelectorAll('.toast, .error-text, dialog[open]')].filter(el => el.checkVisibility()).map(el => el.innerText.replace(/\\s+/g, ' ').slice(0, 160)).join(' | ')`).catch(() => ''));
+  }
 }
 /** The controls a person can use now: kind and name, without what changes from day to day. */
 const controls = scope => page.js(`(() => {
@@ -30,7 +34,7 @@ const controls = scope => page.js(`(() => {
   for (const el of document.querySelector(${JSON.stringify(scope)}).querySelectorAll('button, a[href], input, select, textarea, summary, [role=separator]')) {
     if (el.type === 'file' ? el.closest('[hidden]:not(input)') : !el.checkVisibility({visibilityProperty: true})) continue;
     const label = el.getAttribute('aria-label') || el.labels?.[0]?.textContent || el.title || el.textContent || el.placeholder || el.value;
-    const name = label.replace(/\\s+/g, ' ').trim().replace(/\\d+(\\.\\d+)?/g, '#');
+    const name = label.replace(/\\s+/g, ' ').trim().replace(/\\d+(\\.\\d+)?/g, '#').replace('⌘', 'Ctrl+');
     out.add((el.getAttribute('role') || (el.type && el.tagName === 'INPUT' ? el.type : el.tagName.toLowerCase())) + ' ' + name.slice(0, 60));
   }
   return [...out].sort();
@@ -63,7 +67,10 @@ const spot = words => page.until(`(() => {
 const say = Array.from({length: 90}, (_, i) => `Paragraph ${i + 1}. The old lighthouse keeper charged nothing for the stories he told, and every evening the children gathered beside the quiet harbour to listen. A gentle breeze carried the smell of salt across the wooden pier.`);
 
 try {
-  page = await browser.page(leaf.url);
+  page = await browser.page(null); await page.send('Emulation.setEmulatedMedia', {features: moving});
+  // An answer of the settings can be made to come late (lag, in milliseconds), as on a slow computer.
+  await page.send('Page.addScriptToEvaluateOnNewDocument', {source: `{ const real = window.fetch; window.lag = 0; window.fetch = async (url, more) => { const answer = await real(url, more); if (window.lag && String(url).endsWith('/api/connections')) await new Promise(done => setTimeout(done, window.lag)); return answer; }; }`});
+  await page.go(leaf.url);
   await check('F01 first start: welcome and the sample text', async () => {
     await page.until(`document.querySelector('#view-read').checkVisibility()`); await sleep(400); await screen('read-first');
     assert.match(await text('#view-read'), /./);
@@ -224,7 +231,7 @@ try {
     for (const act of [open, choose('loose'), contents, contents, open]) { const time = await longest(act); assert.ok(time > 60 && time <= 200, `${act}: ${time}`); }
     await page.send('Emulation.setEmulatedMedia', {features: [{name: 'prefers-reduced-motion', value: 'reduce'}]});
     for (const act of [open, choose('normal'), contents, contents, open]) assert.ok(await longest(act) <= 1, act);
-    await page.send('Emulation.setEmulatedMedia', {features: []});
+    await page.send('Emulation.setEmulatedMedia', {features: moving});
     await page.js(`document.querySelector('#reader-options').hidden || document.querySelector('#reader-look').click()`); await sleep(250);
   });
   await check('the keyboard: arrows inside tabs and choices, and it comes back to the button', async () => {
@@ -255,7 +262,7 @@ try {
     const grounds = () => page.js(`[...document.querySelectorAll('#setting-theme button, #settings-nav button')].map(el => getComputedStyle(el).backgroundColor + ' ' + (el.ariaChecked || el.ariaSelected))`);
     await page.send('Emulation.setEmulatedMedia', {features: [{name: 'forced-colors', value: 'active'}]}); await sleep(300);
     for (const choice of await grounds()) assert.equal(/, 0\) |rgb\(255, 255, 255\) |rgb\(0, 0, 0\) /.test(choice), !choice.endsWith('true'), choice);
-    await page.send('Emulation.setEmulatedMedia', {features: []}); await press('[data-panel="study"]');
+    await page.send('Emulation.setEmulatedMedia', {features: moving}); await press('[data-panel="study"]');
   });
   await check('F13 the small window and the guide', async () => {
     await page.go(leaf.url + '/capture'); await screen('capture'); await page.go(leaf.url + '/install?in=edge'); await screen('install'); await page.go(leaf.url);
@@ -283,7 +290,9 @@ try {
     await view('lookup'); await page.js(`(() => { const q = document.querySelector('#query'); q.value = 'harbour'; q.form.requestSubmit(); })()`); await page.until(`document.querySelector('#search-result .headword')?.textContent === 'harbour'`);
     const edit = () => page.js(`[...document.querySelectorAll('#search-result button')].find(b => b.textContent.includes('改写')).click()`), save = words => page.js(`(() => { const box = document.querySelector('#definition-text'); box.value = ${JSON.stringify(words)}; box.dispatchEvent(new Event('input', {bubbles: true})); document.querySelector('#definition-save').click(); })()`);
     await edit(); await page.until(`document.querySelector('#definition-dialog').open && document.querySelector('#definition-text').value !== undefined`); await sleep(200); await save('【常用】名词：船停的地方'); await page.until(`!document.querySelector('#definition-dialog').open`); await page.until(`document.querySelector('#search-result').innerText.includes('船停的地方')`);
-    await edit(); await page.until(`document.querySelector('#definition-restore').checkVisibility()`); await press('#definition-restore'); await page.until(`!document.querySelector('#search-result').innerText.includes('船停的地方')`);
+    await edit(); await page.until(`document.querySelector('#definition-restore').checkVisibility()`);
+    await page.js(`(() => { document.querySelector('#definition-dialog').close(); [...document.querySelectorAll('#search-result button')].find(b => b.textContent.includes('改写')).click(); })()`); await sleep(120);      // open again before the page has heard of the closing
+    await press('#definition-restore'); await page.until(`!document.querySelector('#search-result').innerText.includes('船停的地方')`);
     const id = await page.js(`api('library?status=all&q=harbour&sort=recent&limit=40').then(d => d.cards[0].id)`); await page.js(`openCard(${id}).then(() => true)`); await page.until(`document.querySelector('#sheet-sentence')`);
     await page.js(`(() => { document.querySelector('#sheet-sentence-text').value = 'We watched the boats in the harbour.'; document.querySelector('#sheet-sentence').requestSubmit(); })()`); await page.until(`document.querySelector('#sheet-contexts').innerText.includes('We watched the boats')`); await page.key('Escape');
   });
@@ -299,6 +308,9 @@ try {
     const now = () => page.js(`['stay', 'login'].map(name => document.querySelector('#background-' + name).checked)`);
     assert.deepEqual(await now(), [true, true]);
     for (const [name, both] of [['stay', [false, true]], ['login', [false, false]], ['stay', [true, false]], ['login', [true, true]]]) { await page.js(`(() => { const box = document.querySelector('#background-${name}'); box.focus(); box.click(); })()`); await page.until(`JSON.stringify(${JSON.stringify(both)}) === JSON.stringify(['stay', 'login'].map(name => document.querySelector('#background-' + name).checked)) && document.activeElement.id === 'background-${name}' && api('connections').then(d => JSON.stringify([d.background.stay, d.background.login]) === ${JSON.stringify(JSON.stringify(both))})`); }
+    // The answer to opening the settings comes after the choice: it must not turn the switch back.
+    await view('read'); await page.js(`(() => { lag = 500; navigate('settings'); })()`); await sleep(150); await page.js(`document.querySelector('#background-stay').click()`); await sleep(800); assert.deepEqual(await now(), [false, true]);
+    await page.js(`(() => { lag = 0; document.querySelector('#background-stay').click(); })()`); await page.until(`api('connections').then(d => d.background.stay)`);
   });
   await check('F12 the last page: Leaf ends when asked', async () => {
     await view('settings'); await press('[data-panel="start"]'); await press('#quit-button'); await page.until(`document.querySelector('#confirm-dialog').open`); await press('#confirm-ok'); await page.until(`document.querySelector('.farewell')`); assert.match(await text('.farewell'), /学习记录已保存/);

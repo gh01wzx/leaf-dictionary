@@ -918,7 +918,7 @@ $('#context').addEventListener('input', () => { clearTimeout($('#context').t); $
 $('#definition-form').addEventListener('submit', event => { event.preventDefault(); persistDefinition(); });
 $('#definition-text').addEventListener('input', updateDefinitionInput);
 $('#definition-dialog').addEventListener('cancel', event => { if (definitionBusy) event.preventDefault(); });
-$('#definition-dialog').addEventListener('close', () => { definitionEditor = null; });
+$('#definition-dialog').addEventListener('close', () => { if (!$('#definition-dialog').open) definitionEditor = null; });      // the news of a closing comes late: it may be open again
 $('#card-sheet').addEventListener('close', () => { if ($('#card-sheet').open) return; sheetRequest.cancel(); sheetCard = null; sheetResult = null; stopSpeech(); });
 $('#card-sheet').addEventListener('click', event => { if (event.target === $('#card-sheet')) $('#card-sheet').close(); });
 document.addEventListener('submit', async event => {

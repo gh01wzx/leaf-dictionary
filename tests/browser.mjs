@@ -37,7 +37,7 @@ export async function startBrowser(options = []) {
   if (!program) throw new Error('No Edge or Chrome on this computer');
   const profile = mkdtempSync(join(tmpdir(), 'leaf-browser-'));
   const child = spawn(program, ['--headless=new', '--remote-debugging-pipe', '--no-first-run', '--no-default-browser-check', '--disable-sync', '--mute-audio',
-    '--user-data-dir=' + profile, ...options, 'about:blank'], {stdio: ['ignore', 'ignore', 'ignore', 'pipe', 'pipe']});
+    '--user-data-dir=' + profile, ...options, ...(process.env.LEAF_BROWSER_FLAGS || '').split(' ').filter(Boolean), 'about:blank'], {stdio: ['ignore', 'ignore', 'ignore', 'pipe', 'pipe']});
   const waiting = new Map(), listeners = []; let last = 0, buffer = '';
   child.stdio[4].on('data', part => {
     buffer += part;
@@ -66,6 +66,7 @@ export async function startBrowser(options = []) {
     });
     await ask('Page.enable'); await ask('Runtime.enable');
     await ask('Emulation.setDeviceMetricsOverride', {width, height, deviceScaleFactor: 1, mobile: false});
+    if (process.env.LEAF_SLOW) await ask('Emulation.setCPUThrottlingRate', {rate: Number(process.env.LEAF_SLOW)});      // a computer that many times slower
     const js = async (expression, extra = {}) => {
       const answer = await ask('Runtime.evaluate', {expression, awaitPromise: true, returnByValue: true, ...extra});
       if (answer.exceptionDetails) throw new Error(answer.exceptionDetails.exception?.description || answer.exceptionDetails.text);

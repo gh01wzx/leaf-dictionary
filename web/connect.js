@@ -2,6 +2,7 @@
 // Settings of this computer: browser extension, hotkey, WeRead key; staying in the background and starting with the computer.
 const Connect = (() => {
   let info = null, timer = null, error = '', opened = null;
+  let turn = 0;       // an answer that was asked for before the latest change is out of date when it arrives
   const row = (title, note, control) => `<div class="setting"><div><strong>${title}</strong>${note}</div>${control}</div>`;
   const small = text => `<p class="muted small">${text}</p>`;
   const toggle = (id, label, on, disabled = false) => `<label class="switch"><input type="checkbox" id="${id}"${on ? ' checked' : ''}${disabled ? ' disabled' : ''}><span></span><span class="sr-only">${label}</span></label>`;
@@ -45,8 +46,9 @@ const Connect = (() => {
     if (at && document.activeElement.id !== at) document.getElementById(at)?.focus({preventScroll: true});      // a switch drawn anew keeps the keyboard
   }
   async function load() {
-    info = await api('connections');
-    render(); wait();
+    const mine = ++turn, latest = await api('connections');
+    if (mine !== turn) return;
+    info = latest; render(); wait();
   }
   // While the extension is being installed, notice by itself when it says hello.
   function wait() {
@@ -56,18 +58,22 @@ const Connect = (() => {
     timer = setTimeout(async () => {
       if (currentView !== 'settings') return;
       if (document.hidden || $('#panel-connect').hidden) return wait();       // nobody is looking at the row this is for
+      const mine = turn;
       try {
         const latest = await api('connections');
+        if (mine !== turn) return;
         if (Object.keys(latest.browser.seen?.in || {}).length > known) { info = latest; opened = null; render(); toast('浏览器已连上'); return; }
       } catch {}
       wait();
     }, 2500);
   }
   async function change(path, data, done) {
+    const mine = ++turn; let latest;
     error = '';
-    try { info = await api(path, data); if (done) toast(done); }
-    catch (problem) { error = path === 'hotkey' ? problem.message : ''; if (!error) toast(problem.message, true); info = await api('connections'); }
-    render(); wait();
+    try { latest = await api(path, data); if (done) toast(done); }
+    catch (problem) { error = path === 'hotkey' ? problem.message : ''; if (!error) toast(problem.message, true); latest = await api('connections'); }
+    if (mine !== turn) return;
+    info = latest; render(); wait();
   }
   function start() {
     const root = $('#connections');
