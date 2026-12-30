@@ -26,6 +26,7 @@
   <script src="/reader.js?v=__BUILD__" defer></script>
   <script src="/shelf.js?v=__BUILD__" defer></script>
   <script src="/connect.js?v=__BUILD__" defer></script>
+  <script src="/sync.js?v=__BUILD__" defer></script>
   <script src="/app.js?v=__BUILD__" defer></script>
 </head>
 <body>
@@ -188,7 +189,7 @@
             <button role="tab" data-panel="study">复习计划</button>
             <button role="tab" data-panel="look">外观与读音</button>
             <button role="tab" data-panel="start">启动和退出</button>
-            <button role="tab" data-panel="data">数据与备份</button>
+            <button role="tab" data-panel="data">同步与备份</button>
             <button role="tab" data-panel="keys">操作和快捷键</button>
             <button role="tab" data-panel="how">复习怎样安排</button>
           </nav>
@@ -247,8 +248,9 @@
               <div class="setting"><div><strong>退出 Leaf</strong><p class="muted small">完全停止，后台也不留。学习记录会自动保存。</p></div><button class="button ghost danger" id="quit-button">退出</button></div>
             </article>
             <article class="panel" id="panel-data" hidden>
-              <h2>数据与备份</h2>
-              <p class="muted">所有内容只保存在这台电脑上。备份包含生词、复习记录、阅读位置和划线，不包含书的文件；在新电脑上重新添加同一个文件，位置和划线会自己回来。</p>
+              <h2>同步与备份</h2>
+              <div id="sync"></div>
+              <p class="muted setting-start">所有内容只保存在这台电脑上。备份包含生词、复习记录、阅读位置和划线，不包含书的文件；在新电脑上重新添加同一个文件，位置和划线会自己回来。</p>
               <div class="button-row">
                 <a class="button secondary" href="/api/export?format=leafbackup" download>导出备份</a>
                 <button class="button secondary" id="import-button">合并备份</button>

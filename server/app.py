@@ -81,6 +81,7 @@ import memory_model  # noqa: E402
 import menubar  # noqa: E402
 import startup  # noqa: E402
 import study_backup  # noqa: E402
+import sync  # noqa: E402
 import trouble  # noqa: E402
 import weread  # noqa: E402
 from dictionary_engine import PRESENTATION_VERSION, make_result  # noqa: E402
@@ -2241,7 +2242,7 @@ def restore_backup_rows(db, payload):
 
 
 _import_lock = threading.Lock()
-_model_check = threading.Event()
+_model_check = threading.Event()        # look at the memory model now
 _pending_imports = {}
 
 
@@ -2312,8 +2313,54 @@ def apply_backup(data):
     return {**result, 'restored':restore, 'settings':settings if restore else get_settings()}
 
 
+def pack_backup(data):
+    """A backup as one compressed file that another Leaf takes, or a ValueError."""
+    validate_backup(data)
+    raw = json.dumps(data, ensure_ascii=False, allow_nan=False, separators=(',', ':')).encode('utf-8')
+    if len(raw) > BACKUP_JSON_LIMIT:
+        raise ValueError('备份内容超过可导入容量。')
+    compressed = gzip.compress(raw, compresslevel=6)
+    if len(compressed) > BACKUP_FILE_LIMIT:
+        raise ValueError('压缩备份超过可导入容量。')
+    return compressed
+
+
+# ------------------------------------------------- the word lists of two computers
+
+def sync_export():
+    data = export_backup(2)
+    del data['reading']        # words only: books and highlights stay where they are read
+    return pack_backup(data)
+
+
+def sync_merge(raw):
+    """Add the words of the other computer. A word that is here already keeps its own progress. How many were new?"""
+    data, _ = decode_backup(raw)
+    data.pop('reading', None)
+    count = 'SELECT COUNT(*) FROM cards WHERE deleted_at IS NULL'
+    with collection_write(snapshot='before-import') as db:
+        before = db.execute(count).fetchone()[0]
+        merge_backup(db, data, data['cards'], data['encounters'], data['reviews'], data['definition_overrides'], archive_conflicts=True)
+        db.execute("INSERT INTO settings VALUES('collection_epoch',?) ON CONFLICT(key) DO UPDATE SET value=excluded.value",
+                   (json.dumps(secrets.token_hex(12)),))
+        added = db.execute(count).fetchone()[0] - before
+    _model_check.set()
+    return added
+
+
+def sync_explain(error):
+    try:
+        request_logger(DATA_DIR).error('sync %s', type(error).__name__)
+    except OSError:
+        pass
+    if isinstance(error, (BackupFailure, ReviewConflict)) or type(error) is ValueError and str(error):
+        return str(error)
+    return trouble.WHILE_SAVING.get(trouble.cause(error), '生词没能合并，请重新启动 Leaf 后再试。')
+
+
 # --------------------------------------------------------------------- HTTP
 
+word_sync = sync.Sync({'app':APP_ID, 'sync':1, 'schema':SCHEMA_VERSION, 'schedule':SCHEDULE_VERSION}, sync_export, sync_merge, sync_explain)
 study_service = learning.StudyService(sys.modules[__name__])
 capture_service = capture.CaptureService(sys.modules[__name__])
 bookshelf = books.Bookshelf(sys.modules[__name__])
@@ -2323,7 +2370,7 @@ SCRIPT = 'text/javascript; charset=utf-8'
 ASSETS = {'/':('index.html', 'text/html; charset=utf-8'), '/app.js':('app.js', SCRIPT),
     '/capture':('capture.html', 'text/html; charset=utf-8'), '/capture.js':('capture.js', SCRIPT), '/capture.css':('capture.css', 'text/css; charset=utf-8'),
     '/passage.js':('passage.js', SCRIPT), '/marks.js':('marks.js', SCRIPT), '/wheel.js':('wheel.js', SCRIPT), '/card.js':('card.js', SCRIPT), '/reader.js':('reader.js', SCRIPT),
-    '/connect.js':('connect.js', SCRIPT), '/window.js':('window.js', SCRIPT), '/motion.js':('motion.js', SCRIPT), '/groups.js':('groups.js', SCRIPT), '/pages.js':('pages.js', SCRIPT), '/shelf.js':('shelf.js', SCRIPT), '/translate.js':('translate.js', SCRIPT),
+    '/connect.js':('connect.js', SCRIPT), '/sync.js':('sync.js', SCRIPT), '/window.js':('window.js', SCRIPT), '/motion.js':('motion.js', SCRIPT), '/groups.js':('groups.js', SCRIPT), '/pages.js':('pages.js', SCRIPT), '/shelf.js':('shelf.js', SCRIPT), '/translate.js':('translate.js', SCRIPT),
     '/reader.css':('reader.css', 'text/css; charset=utf-8'),
     '/install':('install.html', 'text/html; charset=utf-8'), '/install.js':('install.js', SCRIPT), '/install.css':('install.css', 'text/css; charset=utf-8'),
     '/pdf/pdf.min.mjs':('pdf/pdf.min.mjs', SCRIPT), '/pdf/pdf.worker.min.mjs':('pdf/pdf.worker.min.mjs', SCRIPT),
@@ -2655,7 +2702,7 @@ class Handler(BaseHTTPRequestHandler):
                              '/api/hotkey', '/api/background', '/api/capture-next', '/api/capture-speech', '/api/capture-file', '/api/books', '/api/book-chapter',
                              '/api/book-image', '/api/book-import', '/api/book-place', '/api/book-delete', '/api/weread',
                              '/api/book', '/api/book-cover', '/api/book-file', '/api/book-search', '/api/book-words', '/api/book-marks', '/api/book-details',
-                             '/api/book-url', '/api/book-text', '/api/book-mark', '/api/book-lookup', '/api/text-words',
+                             '/api/book-url', '/api/book-text', '/api/book-mark', '/api/book-lookup', '/api/text-words', '/api/sync',
                              *CAPTURE_ROUTES}:
                 route = '/other'
             try:
@@ -2723,14 +2770,7 @@ class Handler(BaseHTTPRequestHandler):
             if path == '/api/export':
                 if arg('format') == 'leafbackup':
                     try:
-                        data = export_backup(2)
-                        validate_backup(data)
-                        raw = json.dumps(data, ensure_ascii=False, allow_nan=False, separators=(',', ':')).encode('utf-8')
-                        if len(raw) > BACKUP_JSON_LIMIT:
-                            raise ValueError('备份内容超过可导入容量。')
-                        compressed = gzip.compress(raw, compresslevel=6)
-                        if len(compressed) > BACKUP_FILE_LIMIT:
-                            raise ValueError('压缩备份超过可导入容量。')
+                        compressed = pack_backup(export_backup(2))
                     except (ValueError, KeyError, TypeError):
                         return self.error('无法生成可导入的备份。请保留数据目录下 backups 文件夹中的 SQLite 快照。',
                                           422, 'backup_not_exportable')
@@ -2818,7 +2858,7 @@ class Handler(BaseHTTPRequestHandler):
                 '/api/browser-link':connect_browser, '/api/browser-folder':show_extension, '/api/hotkey':change_hotkey, '/api/background':change_background, '/api/capture-next':inbox.after,
                 '/api/book-place':bookshelf.place, '/api/book-delete':bookshelf.delete, '/api/book-details':bookshelf.details,
                 '/api/book-url':bookshelf.add_url, '/api/book-text':bookshelf.add_text, '/api/book-mark':bookshelf.mark,
-                '/api/book-lookup':bookshelf.looked_up, '/api/text-words':bookshelf.text_words, '/api/weread':weread_service.answer,
+                '/api/book-lookup':bookshelf.looked_up, '/api/text-words':bookshelf.text_words, '/api/weread':weread_service.answer, '/api/sync':word_sync.answer,
                 **CAPTURE_ROUTES,
             }
             if path in routes:

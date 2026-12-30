@@ -41,7 +41,7 @@ def newest_backup(folder):
 def recovery(folder):
     found = newest_backup(folder)
     if not found:
-        return ['没有找到可用的自动备份。如果导出过备份文件，可以把数据文件夹改名，重新打开 Leaf，再在“设置 → 数据与备份”里导入。',
+        return ['没有找到可用的自动备份。如果导出过备份文件，可以把数据文件夹改名，重新打开 Leaf，再在“设置 → 同步与备份”里导入。',
                 f'数据文件夹：{folder}']
     file, moment, words = found
     return [f'你的词还在。最近一份自动备份是 {moment.month} 月 {moment.day} 日 {moment:%H:%M} 的，有 {words} 个词：\n{file}',

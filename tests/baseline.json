@@ -220,8 +220,11 @@
  "settings-data": [
   "a 导出备份",
   "button 合并备份",
+  "button 同步",
   "button 完整恢复",
-  "file "
+  "button 显示同步码",
+  "file ",
+  "text 同步码"
  ],
  "settings-keys": [],
  "settings-how": [],
@@ -444,12 +447,12 @@
   "number 每日新词数",
   "number 每日目标",
   "radio #%",
+  "tab 同步与备份",
   "tab 启动和退出",
   "tab 复习怎样安排",
   "tab 复习计划",
   "tab 外观与读音",
   "tab 操作和快捷键",
-  "tab 数据与备份",
   "tab 网页与收词"
  ]
 }

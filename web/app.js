@@ -1006,7 +1006,7 @@ document.addEventListener('keydown', event => {
 
 // ------------------------------------------------------------------ start
 decorate();
-Reader.start(); Shelf.start(); Connect.start();
+Reader.start(); Shelf.start(); Connect.start(); Sync.start();
 {
   // The browser extension opens a page it has sent over as /?book=<id>.
   const asked = new URLSearchParams(location.search).get('book');

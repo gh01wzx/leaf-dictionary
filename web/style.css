@@ -566,6 +566,9 @@ dialog::backdrop { background: var(--veil); }
 .key-wide { grid-column: 1 / -1; }
 .key-wide > p { margin-top: var(--s16); line-height: 2; }
 .steps { margin: var(--s4) 0 0; padding: 0; list-style: none; display: grid; }
+.sync-code { margin: var(--s8) 0 var(--s4); font: 600 var(--t-word)/1.3 Consolas, Menlo, monospace; color: var(--accent); letter-spacing: 1px; white-space: nowrap; user-select: all; }
+.sync-done { color: var(--ok); font-size: var(--t-label); }
+.setting-start { padding-top: var(--s16); border-top: 1px solid var(--hairline); }
 .control-row { display: inline-flex; align-items: center; gap: var(--s12); flex: none; }
 code { font: var(--t-small)/1.5 Consolas, Menlo, monospace; background: var(--fill); padding: var(--s2) var(--s6); border-radius: var(--radius-xs); overflow-wrap: anywhere; }
 
