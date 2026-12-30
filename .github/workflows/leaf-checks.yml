@@ -25,7 +25,7 @@ jobs:
       - name: JavaScript tests
         run: node --test tests/test_requests.cjs tests/test_study.cjs tests/test_reading.cjs tests/test_window.cjs tests/test_wheel.cjs
       - name: Every screen, key and mouse move in a real browser
-        run: node tests/baseline.mjs --shots build/shots && node tests/service_gone.mjs
+        run: node tests/baseline.mjs --shots build/shots && node tests/service_gone.mjs && node tests/one_window.mjs
       - uses: actions/upload-artifact@v7
         if: always()
         with:
@@ -55,7 +55,7 @@ jobs:
       - name: JavaScript tests
         run: node --test tests/test_requests.cjs tests/test_study.cjs tests/test_reading.cjs tests/test_window.cjs tests/test_wheel.cjs
       - name: Every screen, key and mouse move in a real browser
-        run: node tests/baseline.mjs --shots build/shots && node tests/service_gone.mjs
+        run: node tests/baseline.mjs --shots build/shots && node tests/service_gone.mjs && node tests/one_window.mjs
       - uses: actions/upload-artifact@v7
         if: always()
         with:

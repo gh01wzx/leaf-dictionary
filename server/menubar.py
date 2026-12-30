@@ -1,11 +1,14 @@
-"""Leaf's icon in the menu bar of a Mac, for looking a word up at any time.
+"""Leaf's two icons on a Mac: the program in the Dock, and a leaf in the menu bar for looking a word up at any time.
 
-A click opens the small lookup window under the icon, whatever program is in front; the right button
+The one in the Dock is there as long as Leaf runs, with or without a window; a click brings the window back.
+Its name and picture come from build/Leaf.app, the folder ./start runs Leaf from (scripts/mac_app.sh).
+
+The one in the menu bar opens the small lookup window under it, whatever program is in front; the right button
 (or Control and a click) has a menu: 打开 Leaf, 查词, 退出 Leaf. It is there while Leaf stays on without
 a window, like the tray icon on Windows (hotkey.py). Only ctypes and Apple's own frameworks are used.
 
 macOS wants all of this on the main thread, so there `loop` runs and the server gets a thread of its own.
-Nothing polls: without an icon the main thread sleeps, with one it waits for the next click. The page and
+Nothing polls: the main thread sleeps until the next click. The page of the lookup window and
 the processes WebKit starts for it are given back REST seconds after the window was closed.
 """
 import ctypes
@@ -68,11 +71,13 @@ if AVAILABLE:
 
 
 class Helper:
-    """The icon, with the same start and stop as the tray icon on Windows. A Mac has no hotkey: the key stays None."""
+    """Both icons. The one in the menu bar has the same start and stop as the tray icon on Windows. A Mac has no hotkey: the key stays None.
+
+    `quit_leaf` stops the server and waits for it; `put_away` is what remains when macOS itself ends the program."""
     key = None
 
-    def __init__(self, *, page, open_leaf, quit_leaf):
-        self.page, self.open_leaf, self.quit_leaf = page, open_leaf, quit_leaf
+    def __init__(self, *, page, open_leaf, quit_leaf, put_away=lambda: None, picture=None):
+        self.page, self.open_leaf, self.quit_leaf, self.put_away, self.picture = page, open_leaf, quit_leaf, put_away, picture
         self.error = ''
         self.wanted = self.ended = False
         self.wake = threading.Event()
@@ -104,21 +109,26 @@ class Helper:
     # ------------------------------------------------ on the main thread
 
     def loop(self):
-        """Until `end`. AppKit is loaded with the first icon, not before."""
+        """Until `end`. Where nobody is signed in to a desktop there is nothing to show, and it only waits."""
+        if not self.ended and has_screen():
+            return self._run()
         while not self.ended:
             self.wake.wait()
             self.wake.clear()
-            if self.wanted and not self.ended and has_screen():
-                return self._run()
         return None
 
     def _run(self):
         framework('AppKit')
         pool = send(send('NSAutoreleasePool', 'alloc'), 'init')
         self.app = send('NSApplication', 'sharedApplication')
-        send(self.app, 'setActivationPolicy:', 1, types=(LONG,), result=ctypes.c_bool)      # an icon, but not in the Dock
+        if self.picture and not send(send('NSBundle', 'mainBundle'), 'bundleIdentifier'):   # run by Python itself: the Dock would show Python's
+            picture = send(send('NSImage', 'alloc'), 'initWithContentsOfFile:', text(str(self.picture)))
+            if picture:
+                send(self.app, 'setApplicationIconImage:', picture, result=None)
+        send(self.app, 'setActivationPolicy:', 0, types=(LONG,), result=ctypes.c_bool)      # a program of the Dock
         self._class()
-        self._edit_menu()
+        send(self.app, 'setDelegate:', self.target, result=None)
+        self._menus()
         # The browser asks this program for words: macOS must not put it to sleep like an app nobody sees.
         reason = text('Leaf answers its pages')
         self.awake = send(send('NSProcessInfo', 'processInfo'), 'beginActivityWithOptions:reason:', 0x00EFFFFF, reason, types=(ctypes.c_uint64, P))
@@ -139,8 +149,24 @@ class Helper:
             call = method(lambda _self, _selector, _object, work=work: work())
             self._kept.append(call)
             _objc.class_addMethod(kind, selector(name), ctypes.cast(call, P), b'v@:@')
+        # What macOS asks the program itself: its icon in the Dock was clicked; it is to end.
+        reopen = ctypes.CFUNCTYPE(ctypes.c_bool, P, P, P, ctypes.c_bool)(lambda _self, _selector, _app, _windows: self._reopened())
+        ending = ctypes.CFUNCTYPE(ctypes.c_ulong, P, P, P)(lambda _self, _selector, _app: self._ending())
+        self._kept += [reopen, ending]
+        _objc.class_addMethod(kind, selector('applicationShouldHandleReopen:hasVisibleWindows:'), ctypes.cast(reopen, P), b'B@:@B')
+        _objc.class_addMethod(kind, selector('applicationShouldTerminate:'), ctypes.cast(ending, P), b'Q@:@')
         _objc.objc_registerClassPair(kind)
         self.target = send(send(kind, 'alloc'), 'init')
+
+    def _reopened(self):
+        self._apart(self.open_leaf)
+        return False                         # there is no window of AppKit's to bring back
+
+    def _ending(self):
+        """退出 in the Dock, or the Mac is being switched off. After this macOS ends the process without coming back to Python."""
+        self.quit_leaf()
+        self.put_away()
+        return 1
 
     @staticmethod
     def _apart(work):
@@ -152,13 +178,18 @@ class Helper:
             send(item, 'setTarget:', target, result=None)
         return item
 
-    def _edit_menu(self):
-        """Never seen, but without it ⌘C, ⌘V, ⌘A and ⌘Z do nothing in the lookup window."""
-        bar, holder, edit = (send(send(send(kind, 'alloc'), 'init'), 'autorelease') for kind in ('NSMenu', 'NSMenuItem', 'NSMenu'))
-        for title, action, key in (('撤销', 'undo:', 'z'), ('重做', 'redo:', 'Z'), ('剪切', 'cut:', 'x'), ('复制', 'copy:', 'c'), ('粘贴', 'paste:', 'v'), ('全选', 'selectAll:', 'a')):
-            send(edit, 'addItem:', self._menu_item(title, action, key), result=None)
-        send(holder, 'setSubmenu:', edit, result=None)
-        send(bar, 'addItem:', holder, result=None)
+    def _menus(self):
+        """At the top of the screen while Leaf is in front. Without the second one ⌘C, ⌘V, ⌘A and ⌘Z do nothing in the lookup window."""
+        bar = send(send(send('NSMenu', 'alloc'), 'init'), 'autorelease')
+        for title, entries in (
+                ('Leaf', (('打开 Leaf', 'leafOpen:', 'n', self.target), ('退出 Leaf', 'leafQuit:', 'q', self.target))),
+                ('编辑', (('撤销', 'undo:', 'z'), ('重做', 'redo:', 'Z'), ('剪切', 'cut:', 'x'), ('复制', 'copy:', 'c'), ('粘贴', 'paste:', 'v'), ('全选', 'selectAll:', 'a')))):
+            holder = send(send(send('NSMenuItem', 'alloc'), 'init'), 'autorelease')
+            menu = send(send(send('NSMenu', 'alloc'), 'initWithTitle:', text(title)), 'autorelease')
+            for entry in entries:
+                send(menu, 'addItem:', self._menu_item(*entry), result=None)
+            send(holder, 'setSubmenu:', menu, result=None)
+            send(bar, 'addItem:', holder, result=None)
         send(self.app, 'setMainMenu:', bar, result=None)
 
     def _sync(self):

@@ -66,7 +66,7 @@ const Reader = (() => {
     await caughtUp;
     const data = await api('book?id=' + encodeURIComponent(id));
     if (mine !== request) return;
-    if (!isOpen()) history.pushState({book: id}, '', '#read');
+    if (!isOpen()) LeafWindow.visit({book: id}, '#read');
     clear();
     book = data; chapter = null; trail = []; words = null; met = new Map(); known = {saved: {}, hints: {}};
     try { sessionStorage.setItem('leaf-open-book', id); } catch {}
@@ -104,7 +104,7 @@ const Reader = (() => {
     behind(false); root().hidden = true; document.body.classList.remove('reading'); document.title = 'Leaf · 英文阅读';
     try { sessionStorage.removeItem('leaf-open-book'); } catch {}
     paintTitleBar();
-    if (back && history.state?.book) history.back();
+    if (back && history.state?.book) LeafWindow.back();
     // The keyboard goes on from the book just closed.
     if (currentView === 'read') Shelf.open().then(() => { if (!isOpen() && (document.activeElement === document.body || root().contains(document.activeElement))) $(`#now-book [data-book="${id}"], #book-list [data-book="${id}"]`)?.focus({preventScroll: true}); }).catch(failed);
   }
@@ -329,7 +329,14 @@ const Reader = (() => {
     const body = {id: book.id, n: at ? at.n : chapter.n, block: at ? 0 : anchor.block, share: at ? at.share : atEnd() ? 1 : (before[anchor.block] + anchor.at) / total, seconds, characters};
     book.place = {n: body.n, block: body.block, share: body.share};
     seconds = characters = 0;
-    keepPlace(body, leaving === true);
+    return keepPlace(body, leaving === true);
+  }
+  /** Another window takes over: the place is saved, and it opens this book there. */
+  async function handOver() {
+    if (!isOpen()) return null;
+    const id = book.id;
+    await save(true);
+    return book?.id === id ? {id, place: {...book.place, saved: true}} : null;
   }
   // Leaf itself may be gone, or have been started again behind an old window. The place then waits in
   // the browser and goes along with the next one that arrives, or when Leaf opens again.
@@ -1113,7 +1120,7 @@ const Reader = (() => {
 
   // The right button. A click puts away what is open; held and drawn sideways it turns the page, which follows the hand.
   // Where the text scrolls, the hand moves it up and down as well.
-  let grip = null, swiped = false, gripped = 0, gliding = null, warned = false;
+  let grip = null, swiped = false, gripped = -1e4, gliding = null, warned = false;
   const still = () => matchMedia('(prefers-reduced-motion: reduce)').matches;
   function take(event) {
     if (event.button !== 2 || inFieldAt(event.target)) return;
@@ -1184,7 +1191,7 @@ const Reader = (() => {
   // Edge has mouse gestures of its own: the same movement to the left means "back" there. Leaf stays in the book.
   function heldBack() {
     if (!grip && performance.now() - gripped > 900) return false;
-    history.pushState({book: book.id}, '', '#read');
+    LeafWindow.visit({book: book.id}, '#read');
     if (!warned) { warned = true; toast('Edge 自带的“鼠标手势”也在用右键拖动。在 Edge 的设置里搜“鼠标手势”，关掉就不会打架。', {duration: 12000}); }
     return true;
   }
@@ -1356,5 +1363,5 @@ const Reader = (() => {
     if (currentView !== 'read') await navigate('read');
     await open(id, {n: Number(n), block: Number(block)});
   }
-  return {start, open, close, goTo: goBack, look, get isOpen() { return isOpen(); }};
+  return {start, open, close, handOver, goTo: goBack, look, get isOpen() { return isOpen(); }};
 })();

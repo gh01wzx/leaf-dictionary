@@ -82,6 +82,17 @@ class ChoiceTests(TempData, unittest.TestCase):
         app.keep_login()
         self.assertEqual(self.entry, other)
 
+    def test_leaf_in_the_dock_takes_the_place_of_the_same_leaf_without_it(self):
+        connections.change(app.DATA_DIR, login=True)
+        python, dock = app.program_command('--login'), ['/leaf/build/Leaf.app/Contents/MacOS/Leaf', *app.program_command('--login')[1:]]
+        self.entry = list(python)
+        with mock.patch.object(app, 'program_command', return_value=dock):
+            app.keep_login()
+        self.assertEqual(self.entry, dock)
+        with mock.patch.object(app.Path, 'exists', return_value=True):
+            app.keep_login()                              # started by Python itself, for a test: the entry stays
+        self.assertEqual(self.entry, dock)
+
     def test_another_folder_never_changes_the_computer(self):
         with mock.patch.object(app, 'DEFAULT_DATA_DIR', Path('elsewhere')):
             self.assertFalse(app.change_background({'login':False})['background']['login'])

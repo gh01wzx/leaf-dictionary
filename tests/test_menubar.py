@@ -1,4 +1,4 @@
-"""The icon in the menu bar of a Mac, and the server that sleeps until somebody asks."""
+"""The icons of a Mac, in the Dock and in the menu bar, and the server that sleeps until somebody asks."""
 import json
 import os
 from pathlib import Path
@@ -40,8 +40,40 @@ helper.loop()
 print('ended', helper.web is None)
 '''
 
+# The icon in the Dock: a click on it, then 退出 there. macOS ends the program itself; what is after `loop` is not reached.
+DOCK = '''
+import ctypes, sys, threading, time
+sys.path.insert(0, sys.argv[1])
+import menubar
+if not menubar.has_screen():
+    print('SKIP'); raise SystemExit
+say = lambda *words: print(*words, flush=True)
+helper = menubar.Helper(page='about:blank', open_leaf=lambda: say('open'), quit_leaf=lambda: say('stop'), put_away=lambda: say('put away'), picture=sys.argv[2])
+def on_main(target, name, wait=True):
+    menubar.send(target, 'performSelectorOnMainThread:withObject:waitUntilDone:', menubar.selector(name), None, wait, types=(menubar.P, menubar.P, ctypes.c_bool), result=None)
+def play():
+    while not helper.target or not menubar.send(helper.app, 'isRunning', result=ctypes.c_bool):
+        time.sleep(.05)
+    say('policy', menubar.send(helper.app, 'activationPolicy', result=menubar.LONG), 'menu bar', bool(helper.item))
+    asked = menubar.send(helper.target, 'applicationShouldHandleReopen:hasVisibleWindows:', helper.app, False, types=(menubar.P, ctypes.c_bool), result=ctypes.c_bool)
+    time.sleep(.3)
+    on_main(helper.app, 'terminate:', wait=False)
+threading.Thread(target=play, daemon=True).start()
+helper.loop()
+say('never')
+'''
+
 
 class IconTests(TempData, unittest.TestCase):
+    @unittest.skipUnless(menubar.AVAILABLE, 'the Dock of a Mac')
+    def test_the_dock_opens_leaf_and_ends_it_in_order(self):
+        here = Path(menubar.__file__).parent
+        done = subprocess.run([sys.executable, '-B', '-c', DOCK, str(here), str(here.parent / 'icons' / 'leaf.icns')], capture_output=True, text=True, timeout=30)
+        if done.stdout.strip() == 'SKIP':
+            self.skipTest('nobody is signed in to a desktop here')
+        self.assertEqual(done.stdout.split('\n'), ['policy 0 menu bar False', 'open', 'stop', 'put away', ''], done.stderr)
+        self.assertEqual(done.returncode, 0)
+
     @unittest.skipUnless(menubar.AVAILABLE, 'the menu bar of a Mac')
     def test_it_comes_and_goes_and_the_main_thread_returns(self):
         done = subprocess.run([sys.executable, '-B', '-c', PROGRAM, str(Path(menubar.__file__).parent)], capture_output=True, text=True, timeout=30)
@@ -49,9 +81,9 @@ class IconTests(TempData, unittest.TestCase):
             self.skipTest('nobody is signed in to a desktop here')
         self.assertEqual(done.stdout.split('\n')[:2], ['True True True', 'ended True'], done.stderr)
 
-    def test_without_an_icon_nothing_of_macos_is_loaded(self):
+    def test_without_a_desktop_nothing_of_macos_is_loaded(self):
         helper = menubar.Helper(page='', open_leaf=None, quit_leaf=None)
-        with mock.patch.object(helper, '_run') as run:
+        with mock.patch.object(menubar, 'has_screen', lambda: False, create=True), mock.patch.object(helper, '_run') as run:
             threading.Timer(.1, helper.end).start()
             helper.loop()
         self.assertFalse(run.called)

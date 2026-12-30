@@ -57,7 +57,8 @@ export async function startBrowser(options = []) {
     setTimeout(() => { if (waiting.delete(id)) reject(new Error('No answer to ' + method)); }, 20000).unref();
   });
 
-  async function page(url, width = 1280, height = 860) {
+  /** A tab, or with `own` Leaf's own window as `--app` opens it: it says it has no bars, and its history begins with Leaf. */
+  async function page(url, width = 1280, height = 860, {own = false} = {}) {
     const {targetId} = await send('Target.createTarget', {url: 'about:blank', newWindow: true});
     const {sessionId} = await send('Target.attachToTarget', {targetId, flatten: true});
     const ask = (method, params) => send(method, params, sessionId), errors = [];
@@ -77,6 +78,7 @@ export async function startBrowser(options = []) {
     const mouse = (type, x, y, more = {}) => ask('Input.dispatchMouseEvent', {type, x, y, button: 'left', ...more});
     const tab = {
       errors, js, send: ask,
+      async there() { return (await send('Target.getTargets')).targetInfos.some(target => target.targetId === targetId); },
       async go(to) { await ask('Page.navigate', {url: to}); await tab.until(`document.readyState === 'complete'`); await sleep(250); },
       async until(expression, ms = 8000) {
         for (const end = Date.now() + ms; Date.now() < end; await sleep(40)) { const value = await js(expression).catch(() => null); if (value) return value; }
@@ -113,7 +115,10 @@ export async function startBrowser(options = []) {
       },
       async shot(file) { writeFileSync(file, Buffer.from((await ask('Page.captureScreenshot', {format: 'png'})).data, 'base64')); },
     };
-    if (url) await tab.go(url);
+    if (own) {
+      await ask('Page.addScriptToEvaluateOnNewDocument', {source: `{ const real = matchMedia; window.matchMedia = query => query === '(display-mode: standalone)' ? {matches: true} : real.call(window, query); }`});
+      await js(`(location.replace(${JSON.stringify(url)}), 1)`); await tab.until(`document.readyState === 'complete' && typeof LeafWindow === 'object'`);
+    } else if (url) await tab.go(url);
     return tab;
   }
   const gone = new Promise(done => child.on('exit', done));

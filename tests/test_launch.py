@@ -84,6 +84,28 @@ class SecondStartTests(helpers.TempData, unittest.TestCase):
             self.assertFalse(app.show_running(url, 1), 'another port is another program')
         self.assertEqual(launch.window_place(app.DATA_DIR), (200, -12, 1100, 700, False))
 
+    def test_an_icon_shows_the_open_window_and_opens_one_only_without(self):
+        server = mock.Mock(server_port=5, presence=app.Presence(lambda: None))
+        with mock.patch.object(app, '_server', server), mock.patch.object(app, 'open_app') as opened, \
+                mock.patch.object(app.hotkey, 'AVAILABLE', True), mock.patch.object(app.hotkey, 'show_window', create=True, side_effect=bool) as show:
+            app.open_leaf()
+            opened.assert_called_once_with('http://127.0.0.1:5')
+            server.presence.update('page', 'open', 'Leaf · 英文阅读')
+            app.open_leaf()
+            self.assertEqual((opened.call_count, show.call_args[0][0]), (1, ['Leaf · 英文阅读']))
+            with mock.patch.object(app.hotkey, 'AVAILABLE', False):      # a Mac: the new window takes over from the old one
+                app.open_leaf()
+            self.assertEqual((opened.call_count, show.call_count), (2, 2))
+
+    def test_both_icons_open_leaf_that_way(self):
+        for module, there in (('menubar', 'MENU_BAR'), ('hotkey', 'AVAILABLE')):
+            with mock.patch.object(app, '_desktop', None), mock.patch.object(app, '_server', mock.Mock(server_port=5)), \
+                    mock.patch.object(app, 'MENU_BAR', there == 'MENU_BAR'), mock.patch.object(app.hotkey, 'AVAILABLE', True), \
+                    mock.patch.object(app.hotkey, 'WINDOW_SIZE', (1, 1), create=True), \
+                    mock.patch.object(getattr(app, module), 'Helper', create=True) as helper:
+                app.desktop_helper()
+                self.assertIs(helper.call_args[1]['open_leaf'], app.open_leaf, module)
+
     @unittest.skipUnless(sys.platform == 'win32', 'windows are looked for on Windows only')
     def test_a_title_nobody_has_shows_nothing(self):
         self.assertFalse(app.hotkey.show_window(['Leaf test: a window that does not exist']))

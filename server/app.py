@@ -2462,10 +2462,11 @@ def desktop_helper():
     """The icon beside the clock: with the hotkey in the tray of Windows, for looking words up in the menu bar of a Mac."""
     global _desktop
     if _desktop is None and MENU_BAR:
-        _desktop = menubar.Helper(page=app_url('/capture?in=menu'), open_leaf=lambda: open_app(app_url()), quit_leaf=lambda: _server.shutdown())
+        _desktop = menubar.Helper(page=app_url('/capture?in=menu'), open_leaf=open_leaf, quit_leaf=lambda: _server.shutdown(),
+            put_away=lambda: put_away(_server), picture=BUNDLE / 'icons' / 'leaf.icns')
     if _desktop is None and hotkey.AVAILABLE:
         _desktop = hotkey.Helper(icon=(BUNDLE / 'icons' / 'leaf.ico').read_bytes(), on_text=inbox.put,
-            open_card=lambda: open_app(app_url('/capture'), hotkey.WINDOW_SIZE), open_leaf=lambda: open_app(app_url()),
+            open_card=lambda: open_app(app_url('/capture'), hotkey.WINDOW_SIZE), open_leaf=open_leaf,
             quit_leaf=lambda: _server.shutdown())
     return _desktop
 
@@ -2475,6 +2476,15 @@ _desktop = None
 
 def app_url(path=''):
     return f'http://127.0.0.1:{_server.server_port}{path}'
+
+
+def open_leaf():
+    """From an icon: the window that is open comes forward, and only without one a new one opens.
+
+    macOS lets no program choose among the windows of a browser, so there a new one opens every time.
+    It takes over what the one before shows, and that one closes itself (`only` in window.js)."""
+    if not (hotkey.AVAILABLE and _server.presence and hotkey.show_window(_server.presence.titles())):
+        open_app(app_url())
 
 
 def run_desktop(key):
@@ -2531,14 +2541,16 @@ def change_background(data):
 
 
 def keep_login():
-    """Leaf starts with the computer unless that was switched off, and the entry follows the program when it moves."""
+    """Leaf starts with the computer unless that was switched off, and the entry follows the program when it moves.
+
+    A Leaf of the Dock (build/Leaf.app) takes the place of the same Leaf run by Python itself, never the other way round."""
     if not CAN_STAY:
         return
     wanted, present = program_command('--login'), startup.command()
     if connections.read(DATA_DIR).get('login') is None:
         startup.set_command(wanted)
         connections.change(DATA_DIR, login=True)
-    elif present and present != wanted and (FROZEN or not all(Path(part).exists() for part in present if not part.startswith('--'))):
+    elif present and present != wanted and (FROZEN or '.app/' in wanted[0] and present[1:] == wanted[1:] or not all(Path(part).exists() for part in present if not part.startswith('--'))):
         startup.set_command(wanted)
 
 
@@ -3186,7 +3198,7 @@ def keep_model_fresh():
 
 
 def serve(server):
-    """Answer until shutdown. With an icon in the menu bar the main thread belongs to macOS, and the server gets its own."""
+    """Answer until shutdown. With icons on a Mac the main thread belongs to macOS, and the server gets its own."""
     if not (MENU_BAR and server.presence):
         return server.serve_forever()
     helper = desktop_helper()
@@ -3223,6 +3235,18 @@ def start_connections(port):
             keep_login()
     except OSError as error:
         request_logger(DATA_DIR).error('connections %s', type(error).__name__)
+
+
+def put_away(server):
+    """The last steps, after the server has stopped."""
+    if _desktop:
+        _desktop.stop()    # takes the icon beside the clock away
+    server.server_close()
+    try:
+        if json.loads(instance_file().read_text(encoding='utf-8')).get('pid') == os.getpid():
+            instance_file().unlink()
+    except (OSError, ValueError):
+        pass
 
 
 def main():
@@ -3279,14 +3303,7 @@ def main():
     except KeyboardInterrupt:
         pass
     finally:
-        if _desktop:
-            _desktop.stop()    # takes the tray icon away
-        server.server_close()
-        try:
-            if json.loads(instance_file().read_text(encoding='utf-8')).get('pid') == os.getpid():
-                instance_file().unlink()
-        except (OSError, ValueError):
-            pass
+        put_away(server)
 
 
 def fail(error):

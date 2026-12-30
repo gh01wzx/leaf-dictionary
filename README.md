@@ -7,9 +7,9 @@
 Leaf 是一款英文阅读器（Windows 和 macOS）：左边读书，点一下不认识的词，旁边就是中文意思；想记住就点“加入生词本”，词和原句一起存下，按 FSRS-6 提醒复习。词典、书和生词都在本机，无需账号。只有三件事会联网，而且都要你先动手：粘贴一个网址来读、第一次用整句翻译（浏览器下载一次模型）、打开“微信读书划线”。
 
 - **下载**：[Releases](https://github.com/gh01wzx/leaf-dictionary/releases/latest) 里有 Windows 和 Mac（Apple 芯片）的打包版，词库已经在里面。
-- **启动**：Windows 双击 `Leaf.exe`（用 `.\pack` 生成，`data/` 词库要和它放在一起）。Mac 在仓库目录运行 `./start`：第一次会把 Python 下载到 `build/python`，不装进系统，然后自动打开 Leaf。
-- **留在后台、开机启动**：关掉窗口后 Leaf 留在后台，开机时自动启动，两项都默认打开，可以在“设置 → 启动和退出”里关掉。要让窗口回来，Windows 双击右下角的图标，Mac 右键点菜单栏里的叶子图标，选“打开 Leaf”。Mac 上左键点这个图标会弹出查词小窗，随时可以查词和收词。从 `Leaf.app` 打开时没有这两项，关掉窗口就退出。
-- **查词**：输入单词查询，按 `S` 收录，可保存原句、编辑释义，也可以按建议收录原形。
+- **启动**：Windows 双击 `Leaf.exe`（用 `.\pack` 生成，`data/` 词库要和它放在一起）。Mac 在仓库目录运行 `./start`：第一次会把 Python 下载到 `build/python`，不装进系统，然后自动打开 Leaf。运行时程序坞里有 Leaf 的图标；想让它一直在那里，右键点图标，选“选项 → 在程序坞中保留”，以后点它就能启动。从程序坞启动或开机启动时，macOS 会问一次能否访问“文稿”文件夹（生词本在里面），选择允许。
+- **留在后台、开机启动**：关掉窗口后 Leaf 留在后台，开机时自动启动，两项都默认打开，可以在“设置 → 启动和退出”里关掉。要让窗口回来，Windows 双击右下角的图标，Mac 点程序坞里的 Leaf。Leaf 只有一个窗口：再打开一次，会回到原来的窗口，或者由新窗口接着显示原来的内容。Mac 屏幕右上角的叶子图标是查词小窗，在哪个软件里都能点开查词和收词。从 `Leaf.app` 打开时没有这两项，关掉窗口就退出。
+- **查词**：打开 Leaf 就是查词页，输入单词查询，按 `S` 收录，可保存原句、编辑释义，也可以按建议收录原形。
 - **读书**：把文件拖进窗口就能读。支持 EPUB、PDF、MOBI、AZW3、FB2、DOCX、TXT、HTML、Markdown，也可以粘贴网址或文字。有 DRM 的书打不开，扫描版 PDF 没有文字，点不了词。
   - 点一个词，词旁出现两三条短释义，右侧三分之一的栏里是完整释义、原句和例句。想记住就点“加入生词本”（或按 `S`），不用选意思。正在查的词是黄底，生词本里的词是绿底。
   - **划线**：左键按住拖过一段话，点“划线”（或按 `S`），也可以写笔记、翻译、复制、朗读。划线和学词互不相干：拖动不会查词，划过的内容不进生词本，也不进复习；划线里的词照样能点着查。有蓝、紫、粉三种笔色，页边的小圆点用来改颜色、写笔记和删除。首页“我的划线”收着每本书的划线，可以搜索、跳回原处、整本复制成 Markdown。
@@ -32,8 +32,8 @@ Leaf 是一款英文阅读器（Windows 和 macOS）：左边读书，点一下�
 Leaf is an English reader for Chinese speakers, on Windows and macOS. Read on the left, click a word you do not know, and its Chinese meaning appears beside it; press 加入生词本 and the word is saved with its sentence and scheduled for review with FSRS-6. The dictionary, the books, and the vocabulary stay on your computer, without an account. Three things go online, each only when you ask: opening a web address, the first whole-sentence translation (the browser downloads its model once), and WeRead highlights.
 
 - **Download** the packaged version for Windows or macOS (Apple silicon) from [Releases](https://github.com/gh01wzx/leaf-dictionary/releases/latest); the dictionaries are included.
-- **Start Leaf** with `Leaf.exe` on Windows (built by `.\pack`; the `data/` dictionary folder stays next to it). On a Mac run `./start` in the repository: the first time it downloads a Python of its own into `build/python`, installs nothing on the system, and opens Leaf.
-- **Background and sign-in**: Leaf stays on when its window closes and starts with the computer. Both are on at first and can be switched off under 设置 → 启动和退出. To get the window back, double-click the tray icon on Windows, or right-click the leaf in the menu bar on a Mac. A plain click on that leaf opens a small window to look up and save a word at any time. `Leaf.app` has neither: it ends with its window.
+- **Start Leaf** with `Leaf.exe` on Windows (built by `.\pack`; the `data/` dictionary folder stays next to it). On a Mac run `./start` in the repository: the first time it downloads a Python of its own into `build/python`, installs nothing on the system, and opens Leaf. Leaf has its icon in the Dock while it runs; right-click it and choose Options → Keep in Dock to start Leaf from there. Started from the Dock or at sign-in, macOS asks once whether Leaf may access the Documents folder, where the word list is; allow it.
+- **Background and sign-in**: Leaf stays on when its window closes and starts with the computer. Both are on at first and can be switched off under 设置 → 启动和退出. To get the window back, double-click the tray icon on Windows, or click Leaf in the Dock of a Mac. Leaf has one window: opened again, it is the same one, or a new one that goes on where the old one was. The leaf in the menu bar of a Mac opens a small window to look up and save a word at any time. `Leaf.app` has neither: it ends with its window.
 - **Look up a word** by typing it. Press `S` to save it. You can keep the source sentence, edit the definition, or save the suggested base form.
 - **Read**: drop a file into the window. Leaf opens EPUB, PDF, MOBI, AZW3, FB2, DOCX, TXT, HTML, and Markdown, and also a web address or pasted text. Books with DRM cannot be opened, and a scanned PDF has no text to click.
   - Click a word: a few short meanings appear beside it, and the panel on the right third shows the full entry, the sentence, and examples. Press 加入生词本 (or `S`) to save the word. The word being looked up is amber; saved words are green. Drag over a few words to look up a phrase, or over a passage to highlight, annotate, or translate it.

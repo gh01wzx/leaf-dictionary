@@ -9,7 +9,7 @@ function windowIn({bars = false, screen, at = {}, kept = null, again = false}) {
   const store = values => ({getItem: key => values[key] ?? null, setItem: (key, value) => { values[key] = String(value); }});
   const local = kept ? {'leaf-window': JSON.stringify(kept)} : {}, moves = [];
   const context = {screen: {availLeft: 0, availTop: 0, ...screen}, document: {hidden: false}, matchMedia: query => ({matches: query.includes('standalone') !== bars}), localStorage: store(local),
-    sessionStorage: store(again ? {'leaf-window': '1'} : {}), screenX: at.x ?? 10, screenY: at.y ?? 10, outerWidth: at.w ?? 1265, outerHeight: at.h ?? 1380,
+    navigator: {platform: 'MacIntel'}, sessionStorage: store(again ? {'leaf-window': '1'} : {}), screenX: at.x ?? 10, screenY: at.y ?? 10, outerWidth: at.w ?? 1265, outerHeight: at.h ?? 1380,
     addEventListener() {}, setTimeout, clearTimeout,
     resizeTo(w, h) { moves.push('size'); context.outerWidth = w; context.outerHeight = h; }, moveTo(x, y) { moves.push('place'); context.screenX = x; context.screenY = y; }};
   context.window = context.globalThis = context;

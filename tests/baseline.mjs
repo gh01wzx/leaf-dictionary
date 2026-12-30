@@ -72,7 +72,8 @@ try {
   await page.send('Page.addScriptToEvaluateOnNewDocument', {source: `{ const real = window.fetch; window.lag = 0; window.fetch = async (url, more) => { const answer = await real(url, more); if (window.lag && String(url).endsWith('/api/connections')) await new Promise(done => setTimeout(done, window.lag)); return answer; }; }`});
   await page.go(leaf.url);
   await check('F01 first start: welcome and the sample text', async () => {
-    await page.until(`document.querySelector('#view-read').checkVisibility()`); await sleep(400); await screen('read-first');
+    await page.until(`document.activeElement.id === 'query'`); assert.ok(await shown('#view-lookup') && !await shown('#view-read'), 'Leaf opens for looking a word up');
+    await view('read'); await page.until(`document.querySelector('#view-read').checkVisibility()`); await sleep(400); await screen('read-first');
     assert.match(await text('#view-read'), /./);
   });
   await check('F01 a text is added in the dialog and opens', async () => {

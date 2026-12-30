@@ -29,7 +29,7 @@ const Connect = (() => {
   }
   function backgroundHTML({background, hotkey}) {
     if (!background.available) return row('留在后台和开机启动', small('从 Leaf.app 打开时不支持，关掉窗口就会退出。在终端用 ./start 启动时可以用。'), '');
-    const back = {tray: '任务栏右下角有它的图标，双击打开，右键退出。', menu: '屏幕右上角的菜单栏里有它的图标：点一下随时查词，点右键可以打开或退出 Leaf。'}[background.icon] || '再启动一次 Leaf，窗口就会回来。';
+    const back = {tray: '任务栏右下角有它的图标，双击打开，右键退出。', menu: '程序坞里有它的图标，点一下就回到窗口。屏幕右上角的叶子图标是查词小窗，在哪个软件里都能用。'}[background.icon] || '再启动一次 Leaf，窗口就会回来。';
     return row('关闭窗口后留在后台', small(background.stay ? back : hotkey.on ? '全局快捷键开着时，Leaf 仍然会留在后台。' : '现在关掉最后一个窗口，Leaf 就会退出。'), toggle('background-stay', '关闭窗口后留在后台', background.stay)) +
       row('开机时自动启动', small('登录电脑后在后台准备好，不打开窗口。'), toggle('background-login', '开机时自动启动', background.login));
   }

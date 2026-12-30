@@ -85,7 +85,7 @@ const RATING_NAMES = {1:'不记得', 2:'费力想起', 3:'记得', 4:'记得'}; 
 const stateLabel = progress => progress.learned ? '阶段达标' : STATE_LABEL[progress.state] || '';
 const STATE_LABEL = {new:'新词', learning:'学习中', relearning:'重新学习', review:'复习中'};
 
-let currentView = 'read', currentResult = null, statsData = null, settings = null;
+let currentView = 'lookup', currentResult = null, statsData = null, settings = null;
 let review = {card:null, shown:false, busy:false, loading:false, startedAt:0, check:null, hintLevel:0, hintBase:0, suggested:null};
 let lastRated = null, waitTimer = null, undoBusy = false, extraBusy = false, extraRequest = null;
 let libraryFilter = 'all', libraryCursor = null, libraryBusy = false;
@@ -247,7 +247,7 @@ function refreshStats({force = false} = {}) {
 // ------------------------------------------------------------------ navigation
 const VIEWS = ['read', 'lookup', 'review', 'library', 'settings'];
 async function navigate(view, {focus = null} = {}) {
-  if (!VIEWS.includes(view)) view = 'read';
+  if (!VIEWS.includes(view)) view = 'lookup';
   if (currentView !== view) { stopSpeech(); review.clock?.pause(); }
   if (Reader.isOpen) Reader.close();
   libraryRequest.cancel(); libraryBusy = false; reviewRequest.cancel(); review.loading = false;
@@ -262,7 +262,7 @@ async function navigate(view, {focus = null} = {}) {
     if (active) el.setAttribute('aria-current', 'page'); else el.removeAttribute('aria-current');
   });
   if (location.hash !== '#' + view) {
-    if (location.hash && VIEWS.includes(location.hash.slice(1))) history.pushState(null, '', '#' + view);
+    if (location.hash && VIEWS.includes(location.hash.slice(1))) LeafWindow.visit(null, '#' + view);
     else history.replaceState(null, '', '#' + view);
   }
   $('#main').scrollTo({top:0, behavior:'instant'});
@@ -1008,11 +1008,30 @@ document.addEventListener('keydown', event => {
 decorate();
 Reader.start(); Shelf.start(); Connect.start(); Sync.start();
 {
-  // The browser extension opens a page it has sent over as /?book=<id>.
-  const asked = new URLSearchParams(location.search).get('book');
-  if (asked) history.replaceState(null, '', '/');
-  navigate(location.hash.slice(1) || 'read').then(() => { if (/^[0-9a-f]{16}$/.test(asked || '')) return Reader.open(asked); }).catch(error => toast(error.message, true));
+  // The browser extension opens a page it has sent over as /?book=<id>. Otherwise Leaf opens for looking a word up.
+  const asked = /^[0-9a-f]{16}$/.exec(new URLSearchParams(location.search).get('book'))?.[0];
+  if (location.search) history.replaceState(null, '', '/');
+  const opened = navigate(location.hash.slice(1) || (asked ? 'read' : 'lookup')).then(() => asked && Reader.open(asked)).catch(error => toast(error.message, true));
+  LeafWindow.only({
+    writing,
+    waits: () => toast('Leaf 在新窗口里打开了。这里还有没保存的文字，保存或清空以后，这个窗口会自己关掉。', {duration: 3600000}),
+    async handOver() {
+      stopSpeech();
+      return {view: currentView, word: currentView === 'lookup' && currentResult?.query, book: await Reader.handOver()};
+    },
+    async follow({view, word, book}) {
+      await opened;
+      if (view !== currentView) await navigate(view);
+      if (book) await Reader.open(book.id, book.place).catch(error => toast(error.message, true)); else if (word) await searchWord(word);
+    },
+    stuck() {
+      reportPresence('closed'); gone = true; document.title = 'Leaf 已在另一个窗口打开';
+      document.body.innerHTML = '<div class="farewell"><div class="done"><h2>Leaf 已在另一个窗口打开</h2><p class="muted">这个窗口可以关掉了。</p></div></div>';
+    },
+  });
 }
+// A link inside the page would add to the window's history.
+$('.skip-link').addEventListener('click', event => { event.preventDefault(); $('#main').focus(); });
 setInterval(() => { if (!document.hidden && !review.busy && !(currentView === 'review' && !review.card)) refreshStats().catch(() => {}); }, 60000);
 $('#review-overview').addEventListener('toggle', event => {
   if (event.target.open) refreshStats().catch(() => {});
@@ -1028,16 +1047,19 @@ document.addEventListener('visibilitychange', () => {
 // Tell the local service this window is open; when the last window closes the
 // service exits, so the next launch always runs the newest Leaf.exe.
 // Leaf was started again behind this window: the window starts again too, but never over something being written.
-let expiredShown = false;
+let expiredShown = false, gone = false;
+function writing() {
+  return $$('textarea, #own-sentence-text, #sheet-sentence-text, #definition-text').some(field => field.checkVisibility() && field.value.trim() && field.value !== field.defaultValue);
+}
 function expired() {
-  const writing = $$('textarea, #own-sentence-text, #sheet-sentence-text, #definition-text').some(field => field.checkVisibility() && field.value.trim() && field.value !== field.defaultValue);
-  if (!writing) return location.reload();
+  if (!writing()) return location.reload();
   if (expiredShown) return;
   expiredShown = true;
   toast('Leaf 重新启动过。把没保存的文字复制下来，再刷新。', {duration: 3600000, actionLabel: '刷新', action: () => location.reload()});
 }
 const clientId = (crypto.randomUUID && crypto.randomUUID()) || String(Math.random()).slice(2);
 function reportPresence(state) {
+  if (gone) return Promise.resolve();
   const place = LeafWindow.remember();            // there is no event for a window that was moved
   return fetch('/api/presence', {method:'POST', keepalive:state === 'closed',
     headers:{'Content-Type':'application/json', 'X-Leaf-Token':token},
@@ -1047,6 +1069,7 @@ function reportPresence(state) {
 }
 reportPresence('open');
 setInterval(() => reportPresence('open'), 20000);
+new MutationObserver(() => reportPresence('open')).observe($('title'), {childList: true});      // Windows finds the window by its title
 window.addEventListener('pagehide', event => { if (!event.persisted) reportPresence('closed'); });
 window.addEventListener('pageshow', event => { if (event.persisted) reportPresence('open'); });
 document.addEventListener('visibilitychange', () => { if (!document.hidden) reportPresence('open'); });

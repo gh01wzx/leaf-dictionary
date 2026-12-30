@@ -1,7 +1,8 @@
 #!/bin/bash
 # Starts Leaf on a Mac from this folder: ./start
 # The first time it downloads a Python of its own into build/python. Nothing is installed on the Mac itself.
-# Leaf then runs on its own: this terminal can be closed. Run ./start again to get its window back;
+# Leaf then runs on its own, with its icon in the Dock: this terminal can be closed, and a click on the icon brings the window back.
+# After an update run ./start again: the new Leaf takes the place of the one that runs.
 # 设置 → 启动和退出 ends it, and decides whether it stays without a window and starts with the Mac.
 # With options (./start --help) it runs here, in the terminal, until Control-C.
 # Words, books and settings are kept apart, in ~/Documents/tools data/Leaf.
@@ -34,13 +35,18 @@ if [ "$("$python" -c 'import platform; print(platform.python_version())' 2>/dev/
   trap - EXIT
 fi
 
-if [ $# -gt 0 ]; then exec "$python" server/app.py "$@"; fi
+# The same Python under the name Leaf, for the Dock. Without it Leaf runs all the same.
+bash scripts/mac_app.sh || true
+program="$PWD/build/Leaf.app/Contents/MacOS/Leaf"
+if [ ! -x "$program" ]; then program="$python"; fi
 
-nohup "$python" server/app.py >build/leaf.log 2>&1 </dev/null &
+if [ $# -gt 0 ]; then exec "$program" server/app.py "$@"; fi
+
+nohup "$program" server/app.py >build/leaf.log 2>&1 </dev/null &
 leaf=$!
 for _ in $(seq 100); do
   if curl -fs --noproxy '*' -m 2 -o /dev/null http://127.0.0.1:49183/api/health; then
-    echo 'Leaf 已打开，在后台运行，这个终端可以关掉。窗口关了以后，再运行 ./start 就会回来。'
+    echo 'Leaf 已打开，在后台运行，这个终端可以关掉。窗口关了以后，点程序坞里的 Leaf 图标就会回来。'
     exit 0
   fi
   kill -0 "$leaf" 2>/dev/null || break
