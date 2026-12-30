@@ -3,15 +3,16 @@
 One computer shows a code, the other takes it. They then speak to each other directly, each sends its collection and
 adds the words of the other. Leaf's own server stays on 127.0.0.1; this port is open only while a code is shown.
 
-A code is twelve letters for 60 bits: the end of the address (16), a secret made for this one time (40), and a check for
-slips of the pen (4). Both sides stretch the secret with scrypt and the random numbers of this connection into keys, so
-that nothing on the way can read, change or replay what is sent. Anyone else in the network gets five guesses at 2**40.
+A code is six digits: the last part of the address and one of 3906 secrets, made for this one time. So short a secret
+must not be guessed at leisure from recorded traffic, so the keys come from SPEKE (Jablon 1996): a Diffie-Hellman exchange
+whose base is the code. Whoever does not know the code gets one guess for each connection, and three in all.
 """
 import errno
 import hashlib
 import hmac
 import ipaddress
 import json
+import queue
 import re
 import secrets
 import socket
@@ -25,9 +26,15 @@ import unicodedata
 PORT = 49187
 OPEN = 5 * 60            # seconds a code is good for
 WAIT = 25                # seconds the page waits for news in one request
-GUESSES = 5
-HELLO = b'LEAFSYNC1\n'
-LETTERS = '0123456789ABCDEFGHJKMNPQRSTVWXYZ'          # without I, L, O and U, which are read as something else
+GUESSES = 3
+HELLO = b'LEAFSYNC2\n'
+SECRETS = 10 ** 6 // 256
+PRIME = int('FFFFFFFFFFFFFFFFC90FDAA22168C234C4C6628B80DC1CD129024E088A67CC74020BBEA63B139B22514A08798E3404DD'     # RFC 3526, group 14
+            'EF9519B3CD3A431B302B0A6DF25F14374FE1356D6D51C245E485B576625E7EC6F44C42E9A637ED6B0BFF5CB6F406B7ED'
+            'EE386BFB5A899FA5AE9F24117C4B1FE649286651ECE45B3DC2007CB8A163BF0598DA48361C55D39A69163FA8FD24CF5F'
+            '83655D23DCA3AD961C62F356208552BB9ED529077096966D670C354E4ABC9804F1746C08CA18217C32905E462E36CE3B'
+            'E39E772C180E86039B2783A2EC07A28FB5C55DF06F4C52C9DE2BCBF6955817183995497CEA956AE515D2261898FA0510'
+            '15728E5A8AACAA68FFFFFFFFFFFFFFFF', 16)
 HOME = [ipaddress.ip_network(net) for net in ('192.168.0.0/16', '10.0.0.0/8', '172.16.0.0/12')]
 SMALL, LARGE = 4096, 64 * 1024 * 1024 + 4096
 
@@ -65,28 +72,28 @@ def addresses():
 
 # ------------------------------------------------------------------ the code
 
-def check(value):
-    return hashlib.sha256(b'leaf-code' + value.to_bytes(7, 'big')).digest()[0] >> 4
-
-
 def make_code(address):
-    value = int.from_bytes(ipaddress.ip_address(address).packed[2:], 'big') << 40 | secrets.randbits(40)
-    value = value << 4 | check(value)
-    text = ''.join(LETTERS[value >> 5 * place & 31] for place in reversed(range(12)))
-    return '-'.join((text[:4], text[4:8], text[8:]))
+    number = ipaddress.ip_address(address).packed[3] * SECRETS + secrets.randbelow(SECRETS)
+    return f'{number // 1000:03d} {number % 1000:03d}'
 
 
 def read_code(text):
-    """(the end of the address, the secret) of a code as somebody typed it."""
-    text = unicodedata.normalize('NFKC', text).upper().translate(str.maketrans('OIL', '011'))
-    text = ''.join(letter for letter in text if letter.isalnum())
-    value = 0
-    for letter in text:
-        value = value << 5 | max(0, LETTERS.find(letter))
-    if len(text) != 12 or set(text) - set(LETTERS) or value & 15 != check(value >> 4):
-        raise SyncError('同步码不对，请照着另一台电脑上显示的再输一遍。')
-    value >>= 4
-    return (value >> 40).to_bytes(2, 'big'), (value & (1 << 40) - 1).to_bytes(5, 'big')
+    """(the last part of the address, the six digits) of a code as somebody typed it."""
+    text = re.sub(r'[\s-]', '', unicodedata.normalize('NFKC', text))
+    if len(text) > 6:
+        raise SyncError('同步码是 6 位数字。如果另一台显示的更长，请先把那台的 Leaf 也更新。')
+    if not re.fullmatch('[0-9]{6}', text) or int(text) // SECRETS > 255:
+        raise SyncError('同步码不对，请照着另一台电脑上显示的 6 位数字再输一遍。')
+    return int(text) // SECRETS, text
+
+
+def places(last, found):
+    """Where a computer can be whose address ends in `last`: beside this one, or else in the wider network (up to /20)
+    that some routers make."""
+    nets = list(dict.fromkeys(tuple(ipaddress.ip_address(address).packed[:3]) for address in found))
+    near = [f'{one}.{two}.{three}.{last}' for one, two, three in nets]
+    wide = [f'{one}.{two}.{three & 240 | step}.{last}' for one, two, three in nets for step in range(16)]
+    return near, [place for place in dict.fromkeys(wide) if place not in near]
 
 
 # ------------------------------------------------------------------ one connection
@@ -94,15 +101,20 @@ def read_code(text):
 class Line:
     """Sealed messages over one connection: SHAKE-256 as the key stream, HMAC-SHA256 over number and text."""
 
-    def __init__(self, connection, secret, asking):
+    def __init__(self, connection, code, asking):
         self.connection = connection
-        mine = secrets.token_bytes(16)
+        base = pow(int.from_bytes(hashlib.shake_256(b'leaf-sync ' + code.encode()).digest(288), 'big') % PRIME, 2, PRIME)
+        own = secrets.randbits(256)
+        mine = pow(base, own, PRIME).to_bytes(256, 'big')
         connection.sendall(HELLO + mine)
-        greeting = self.take(len(HELLO) + 16)
-        if not greeting.startswith(HELLO):
+        if self.take(len(HELLO)) != HELLO:
             raise ConnectionError('not Leaf')
-        theirs = greeting[len(HELLO):]
-        keys = hashlib.scrypt(secret, salt=mine + theirs if asking else theirs + mine, n=2 ** 14, r=8, p=1, dklen=128)
+        theirs = self.take(256)
+        number = int.from_bytes(theirs, 'big')
+        if not 1 < number < PRIME - 1:              # these would give the same key whatever the code is
+            raise PermissionError('no key')
+        shared = pow(number, 2 * own, PRIME).to_bytes(256, 'big')
+        keys = hashlib.shake_256(b'leaf-sync keys ' + (mine + theirs if asking else theirs + mine) + shared).digest(128)
         ours, others = (keys[:64], keys[64:]) if asking else (keys[64:], keys[:64])
         self.out, self.into, self.sent, self.seen = ours, others, 0, 0
 
@@ -204,7 +216,7 @@ class Sync:
         threading.Thread(target=self.wait_at, args=(door, read_code(code)[1]), daemon=True, name='leaf-sync').start()
         return self.tell(door, phase='waiting', code=code, minutes=OPEN // 60)
 
-    def wait_at(self, door, secret):
+    def wait_at(self, door, code):
         until, wrong = monotonic() + OPEN, 0
         try:
             while wrong < GUESSES and (left := until - monotonic()) > 0:
@@ -216,7 +228,7 @@ class Sync:
                 with connection:
                     try:
                         connection.settimeout(10)
-                        line = Line(connection, secret, asking=False)
+                        line = Line(connection, code, asking=False)
                         theirs = json.loads(line.receive())
                     except PermissionError:
                         wrong += 1
@@ -259,18 +271,18 @@ class Sync:
     # -------------------------------------------------------------- the computer that takes the code
 
     def join(self, typed):
-        end, secret = read_code(typed)
+        last, code = read_code(typed)
         shown = self.state.get('code')
-        if shown and read_code(shown) == (end, secret):
+        if shown and read_code(shown)[1] == code:
             raise SyncError('这是这台电脑自己的同步码，请到另一台电脑上输入。')
         found = addresses()
         if not found:
             raise SyncError('这台电脑没有连上 Wi-Fi，连上后再试。')
         self.tell(None, phase='off')
-        connection = self.reach([str(ipaddress.ip_address(start + end)) for start in dict.fromkeys(ipaddress.ip_address(address).packed[:2] for address in found)])
+        connection = self.reach(places(last, found))
         with connection:
             try:
-                line = Line(connection, secret, asking=True)
+                line = Line(connection, code, asking=True)
                 line.send(self.about)
                 theirs = json.loads(line.receive())
             except (OSError, ValueError) as error:
@@ -300,16 +312,24 @@ class Sync:
             pass
 
     @staticmethod
-    def reach(places):
-        blocked = False
-        for place in places:
+    def reach(groups):
+        answers, blocked = queue.Queue(), False
+
+        def knock(place):
             try:
-                connection = socket.create_connection((place, PORT), timeout=4)
-                connection.settimeout(10)
-                return connection
+                answers.put(socket.create_connection((place, PORT), timeout=4))
             except OSError as error:
-                blocked |= error.errno == errno.EHOSTUNREACH
-        message = '连不上另一台电脑。请确认两台连着同一个 Wi-Fi，那边的同步码还在显示。'
+                answers.put(error)
+        for group in groups:
+            for place in group:
+                threading.Thread(target=knock, args=(place,), daemon=True).start()
+            for _ in group:
+                answer = answers.get()
+                if not isinstance(answer, OSError):
+                    answer.settimeout(10)
+                    return answer
+                blocked |= answer.errno == errno.EHOSTUNREACH and group is groups[0]
+        message = '连不上另一台电脑。请核对同步码，并确认两台连着同一个 Wi-Fi，那边的同步码还在显示。'
         if blocked and sys.platform == 'darwin':
             message += '也请看一下“系统设置 → 隐私与安全性 → 本地网络”，那里要允许 Leaf。'
         raise SyncError(message + '还不行就反过来：在这台显示同步码，到那台输入。')

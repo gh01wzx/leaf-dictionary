@@ -23,35 +23,39 @@ def free_port():
 
 
 class CodeTests(unittest.TestCase):
-    def test_a_code_says_where_and_what(self):
-        for address in ('192.168.1.49', '10.20.255.0', '172.16.0.7'):
-            code = sync.make_code(address)
-            self.assertRegex(code, r'^[0-9A-HJKMNP-TV-Z]{4}(-[0-9A-HJKMNP-TV-Z]{4}){2}$')
-            end, secret = sync.read_code(code)
-            self.assertEqual(list(end), [int(part) for part in address.split('.')[2:]])
-            self.assertEqual(len(secret), 5)
-        self.assertNotEqual(sync.make_code('10.0.0.1'), sync.make_code('10.0.0.1'), 'a new secret every time')
+    def test_a_code_is_six_digits_and_says_where(self):
+        for address in ('192.168.1.49', '10.20.255.0', '172.16.0.255'):
+            for _ in range(50):
+                code = sync.make_code(address)
+                self.assertRegex(code, r'^[0-9]{3} [0-9]{3}$')
+                last, digits = sync.read_code(code)
+                self.assertEqual((str(last), digits), (address.split('.')[3], code.replace(' ', '')))
+        self.assertGreater(len({sync.make_code('10.0.0.1') for _ in range(50)}), 40, 'a new secret every time')
 
     def test_a_code_may_be_typed_carelessly(self):
         code = sync.make_code('192.168.1.10')
-        want = sync.read_code(code)
-        wide = ''.join(chr(ord(letter) + 0xFEE0) for letter in code)
-        for typed in (code.lower(), code.replace('-', ''), f'  {code.replace("-", " ")} ', code.replace('0', 'o').replace('1', 'l'), wide):
-            self.assertEqual(sync.read_code(typed), want, typed)
+        wide = ''.join(chr(ord(letter) + 0xFEE0) for letter in code if letter != ' ')
+        for typed in (code.replace(' ', ''), code.replace(' ', '-'), f'  {code}\n', ' '.join(code), wide):
+            self.assertEqual(sync.read_code(typed), sync.read_code(code), typed)
 
-    def test_most_slips_are_noticed_before_anything_is_sent(self):
-        code, missed = sync.make_code('192.168.1.10').replace('-', ''), 0
-        for place in range(12):
-            for letter in set(sync.LETTERS) - {code[place]}:
-                try:
-                    sync.read_code(code[:place] + letter + code[place + 1:])
-                    missed += 1
-                except sync.SyncError:
-                    pass
-        self.assertLess(missed, 12 * 31 / 6)
-        for typed in ('', code[:-1], code + '0', '同步码', 'U' * 12):
-            with self.assertRaises(sync.SyncError):
+    def test_what_is_no_code_is_refused_before_anything_is_sent(self):
+        for typed in ('', '12345', 'abcdef', '同步码', '999999', '12e456'):
+            with self.assertRaisesRegex(sync.SyncError, '再输一遍'):
                 sync.read_code(typed)
+        with self.assertRaisesRegex(sync.SyncError, '也更新'):
+            sync.read_code('04RH-MNK9-F323')
+
+    def test_the_other_computer_is_looked_for_beside_this_one_first(self):
+        near, wide = sync.places(9, ['192.168.70.20', '192.168.70.21', '10.0.0.5'])
+        self.assertEqual(near, ['192.168.70.9', '10.0.0.9'])
+        self.assertEqual(len(wide), 30)
+        self.assertIn('192.168.68.9', wide, 'a network of a mesh router, 192.168.68.0/22')
+        self.assertFalse(set(near) & set(wide))
+
+    def test_the_group_is_a_safe_prime(self):
+        for number in (sync.PRIME, sync.PRIME // 2):
+            self.assertTrue(all(pow(base, number - 1, number) == 1 for base in (2, 3, 5, 7)))
+        self.assertEqual(sync.PRIME.bit_length(), 2048)
 
     def test_only_addresses_of_a_network_at_home_count(self):
         for address in sync.addresses():
@@ -59,7 +63,7 @@ class CodeTests(unittest.TestCase):
 
 
 class LineTests(unittest.TestCase):
-    def pair(self, one=b'secret', other=b'secret'):
+    def pair(self, one='123456', other='123456'):
         here, there = socket.socketpair()
         for end in (here, there):
             end.settimeout(5)
@@ -83,7 +87,7 @@ class LineTests(unittest.TestCase):
         self.assertEqual(there.receive(), b'')
 
     def test_another_code_a_change_and_a_repetition_are_refused(self):
-        here, there = self.pair(other=b'guess')
+        here, there = self.pair(other='123457')
         here.send(b'words')
         with self.assertRaises(PermissionError):
             there.receive()
@@ -100,6 +104,14 @@ class LineTests(unittest.TestCase):
         self.assertEqual(there.receive(), b'words')
         with self.assertRaises(PermissionError):
             there.receive()
+
+    def test_a_number_that_fixes_the_key_is_refused(self):
+        for number in (0, 1, sync.PRIME - 1, sync.PRIME, sync.PRIME + 1):
+            here, there = socket.socketpair()
+            with here, there:
+                here.sendall(sync.HELLO + number.to_bytes(256, 'big'))
+                with self.assertRaises(PermissionError):
+                    sync.Line(there, '123456', asking=False)
 
     def test_nothing_long_is_read_before_the_code_is_proven(self):
         here, there = self.pair()
@@ -232,12 +244,14 @@ class TwoComputers(helpers.TempData, unittest.TestCase):
         with patch.object(app.books, 'export', side_effect=lambda db: {'books':[]}):
             self.assertNotIn('reading', app.decode_backup(app.sync_export())[0])
 
-    def test_a_wrong_code_changes_nothing_and_five_close_the_door(self):
+    def test_a_wrong_code_changes_nothing_and_three_close_the_door(self):
         self.on(self.windows, helpers.collect, 'bank')
         code = self.there.answer({'action':'offer'})['code']
-        for _ in range(sync.GUESSES):
+        digits = int(code.replace(' ', ''))
+        for step in range(1, sync.GUESSES + 1):          # the same address, another secret
+            wrong = digits // sync.SECRETS * sync.SECRETS + (digits + step) % sync.SECRETS
             with self.assertRaisesRegex(sync.SyncError, '同步码不对或者已经过期'):
-                self.here.answer({'action':'join', 'code':sync.make_code('127.0.0.1')})
+                self.here.answer({'action':'join', 'code':f'{wrong:06d}'})
         self.assertEqual(self.last(self.there, 'over')['phase'], 'over')
         with self.assertRaisesRegex(sync.SyncError, '连不上'):
             self.here.answer({'action':'join', 'code':code})

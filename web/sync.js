@@ -14,7 +14,7 @@ const Sync = (() => {
   }
   function joinHTML() {
     if (state.phase === 'waiting' || state.phase === 'busy') return '';
-    return `<div class="setting"><div><strong>输入另一台的同步码</strong>${bad(problem)}</div><form class="inline-field" id="sync-form"><label class="sr-only" for="sync-code">同步码</label><input id="sync-code" autocomplete="off" autocapitalize="characters" spellcheck="false" placeholder="XXXX-XXXX-XXXX" maxlength="24"${joining ? ' disabled' : ''}><button class="button secondary"${joining ? ' disabled' : ''}>${joining ? '正在同步…' : '同步'}</button></form></div>`;
+    return `<div class="setting"><div><strong>输入另一台的同步码</strong>${bad(problem)}</div><form class="inline-field" id="sync-form"><label class="sr-only" for="sync-code">同步码</label><input id="sync-code" inputmode="numeric" autocomplete="off" spellcheck="false" placeholder="6 位数字" maxlength="20"${joining ? ' disabled' : ''}><button class="button secondary"${joining ? ' disabled' : ''}>${joining ? '正在同步…' : '同步'}</button></form></div>`;
   }
   function render() {
     const typed = $('#sync-code')?.value, inside = $('#sync').contains(document.activeElement), at = document.activeElement?.id;

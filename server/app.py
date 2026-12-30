@@ -2360,7 +2360,7 @@ def sync_explain(error):
 
 # --------------------------------------------------------------------- HTTP
 
-word_sync = sync.Sync({'app':APP_ID, 'sync':1, 'schema':SCHEMA_VERSION, 'schedule':SCHEDULE_VERSION}, sync_export, sync_merge, sync_explain)
+word_sync = sync.Sync({'app':APP_ID, 'sync':2, 'schema':SCHEMA_VERSION, 'schedule':SCHEDULE_VERSION}, sync_export, sync_merge, sync_explain)
 study_service = learning.StudyService(sys.modules[__name__])
 capture_service = capture.CaptureService(sys.modules[__name__])
 bookshelf = books.Bookshelf(sys.modules[__name__])
