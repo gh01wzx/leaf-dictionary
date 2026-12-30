@@ -272,7 +272,7 @@ class StudyTests(helpers.TempData, unittest.TestCase):
 
     def review_words(self, count, days_ago=0):
         """Record one review each for `count` distinct words on a past study day."""
-        when = app.day_start(app.study_day(app.now())) - timedelta(days=days_ago) + timedelta(hours=1)
+        when = min(app.day_start(app.study_day(app.now())) + timedelta(hours=1), app.now()) - timedelta(days=days_ago)     # never later than now: a day begins at 04:00
         with app.connect() as db:
             ids = [r[0] for r in db.execute('SELECT id FROM cards ORDER BY id LIMIT ?', (count,))]
             for card_id in ids:
