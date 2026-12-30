@@ -126,6 +126,13 @@ class TwoComputers(helpers.TempData, unittest.TestCase):
         self.here, self.there = self.computer(self.mac), self.computer(self.windows)
         self.addCleanup(self.there.answer, {'action':'cancel'})
 
+    def tearDown(self):
+        for folder in (self.mac, self.windows):         # Windows removes no folder with an open file in it
+            for handler in app.request_logger(folder).handlers:
+                handler.close()
+        app.request_logger.cache_clear()
+        super().tearDown()
+
     def on(self, folder, work, *arguments):
         with self.turn:
             before, app.DATA_DIR = app.DATA_DIR, folder
