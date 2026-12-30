@@ -122,5 +122,5 @@ export async function startBrowser(options = []) {
     return tab;
   }
   const gone = new Promise(done => child.on('exit', done));
-  return {page, send, async close() { send('Browser.close').catch(() => {}); await Promise.race([gone, sleep(4000)]); clear(profile); }};
+  return {page, send, profile, async close() { send('Browser.close').catch(() => {}); await Promise.race([gone, sleep(4000)]); clear(profile); }};
 }

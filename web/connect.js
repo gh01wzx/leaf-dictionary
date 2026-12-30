@@ -7,17 +7,21 @@ const Connect = (() => {
   const small = text => `<p class="muted small">${text}</p>`;
   const toggle = (id, label, on, disabled = false) => `<label class="switch"><input type="checkbox" id="${id}"${on ? ' checked' : ''}${disabled ? ' disabled' : ''}><span></span><span class="sr-only">${label}</span></label>`;
 
-  function browserHTML({browser}) {
+  function browserHTML({browser, background}) {
     const seen = browser.program && browser.seen, at = seen?.in || {}, names = browser.browsers.map(each => each.name).join('、');
     const note = small('在网页上双击一个词，旁边就是 Leaf 的释义，想记住就点“加入生词本”，原句一起存下。看到长文章，点一下就送进 Leaf 的阅读器。不用先打开 Leaf。');
-    if (!browser.browsers.length) return row('浏览器', note + small('这台电脑上没有找到 Edge 或 Chrome。Safari 暂时不支持。'), '');
+    const others = browser.others.length ? small(`${browser.browsers.length ? '也' : '这台电脑上没有找到能装的浏览器。'}支持 ${browser.others.join('、')}，电脑上装了哪个，这里就会出现哪个。`) : '';
+    const safari = /Mac/.test(navigator.platform) ? row('Safari', small(`还装不了：Safari 只长期保留苹果付费开发者签过名的扩展。${background.icon === 'menu' ? '在 Safari 里查词和收词，先用屏幕右上角的叶子图标。' : ''}想读整篇文章，把网址粘贴到“阅读”页里。`), '') : '';
+    if (!browser.browsers.length) return row('浏览器扩展', note + others, '') + safari;
     const rows = browser.browsers.map(({id, name, store}) => {
       const here = at[id] || (seen && !Object.keys(at).length && browser.browsers.length === 1 ? seen.version : '');
-      if (here) return row(name, small('已连上。点地址栏右边的 Leaf 图标，可以把整页送进 Leaf，或关掉某个网站。'), '<span class="pill ok">已连上</span>');
-      return row(name, opened === id ? small(`${store ? '商店页面已经在浏览器里打开，点那里的安装按钮。' : '说明已经在浏览器里打开，照着做三步就好。'}装好后这里会自己变成“已连上”。`) : small('大约一分钟，只要装一次。以后 Leaf 更新，扩展会跟着更新。'),
+      const again = id === 'firefox' && !store;        // Firefox forgets an extension without Mozilla's signature when it ends
+      if (here && again && opened !== id) return row(name, small('装过。退出 Firefox 后要再装一次，因为它只长期保留 Mozilla 签过名的扩展。'), `<button class="button secondary" data-connect="install" data-browser="${id}">再装一次</button>`);
+      if (here && !again) return row(name, small('已连上。点地址栏右边的 Leaf 图标，可以把整页送进 Leaf，或关掉某个网站。'), '<span class="pill ok">已连上</span>');
+      return row(name, opened === id ? small(`${store ? '商店页面已经在浏览器里打开，点那里的安装按钮。' : '说明已经在浏览器里打开，照着做三步就好。'}装好后这里会自己变成“已连上”。`) : small(again ? '大约一分钟。退出 Firefox 后要再装一次，因为它只长期保留 Mozilla 签过名的扩展。' : '大约一分钟，只要装一次。以后 Leaf 更新，扩展会跟着更新。'),
         `<button class="button ${opened === id ? 'secondary' : 'primary'}" data-connect="install" data-browser="${id}">${opened === id ? store ? '再打开一次' : '再打开一次说明' : `装到 ${name}`}</button>`);
     });
-    return row('浏览器扩展', note, seen ? '<button class="link-button" data-connect="browser-off">断开</button>' : '') + rows.join('');
+    return row('浏览器扩展', note + others, seen ? '<button class="link-button" data-connect="browser-off">断开</button>' : '') + rows.join('') + safari;
   }
   function hotkeyHTML({hotkey}) {
     if (!hotkey.available) return row('全局快捷键', small('目前只支持 Windows。'), '');

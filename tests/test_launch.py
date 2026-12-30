@@ -1,6 +1,9 @@
 """Leaf's window: where it opens, what is remembered, and a second start that finds the first window."""
+from http.client import HTTPConnection
 import json
 from pathlib import Path
+import socket
+import subprocess
 import sys
 import tempfile
 import threading
@@ -32,13 +35,20 @@ class WindowTests(helpers.TempData, unittest.TestCase):
             self.assertIn('--window-size=1280,700', self.options(), 'and not larger than the screen')
         with mock.patch.object(launch, 'work_area', return_value=None):
             self.assertFalse([part for part in self.options() if part.startswith('--window-position')])
-        launch.remember_window(app.DATA_DIR, PLACE)
+        connections.change(app.DATA_DIR, window=PLACE)            # from a window before 2.6, which the browser finds no more
         self.assertIn('--window-size=1100,700', self.options())
         self.assertIn('--window-position=200,-12', self.options())
-        launch.remember_window(app.DATA_DIR, {**PLACE, 'max':True})
+        connections.change(app.DATA_DIR, window={**PLACE, 'max':True})
         with mock.patch.object(launch, 'work_area', return_value=(0, 0, 2560, 1400)):
             self.assertIn('--window-size=2560,1400', self.options())
         self.assertIn('--window-size=460,660', self.options((460, 660)), 'the small window has its own size')
+
+    def test_a_browser_that_knows_the_place_is_not_told_one(self):
+        """It would keep it as long as it runs: for the owner's own windows, and for Leaf's after it was moved."""
+        connections.change(app.DATA_DIR, window=PLACE)
+        launch.remember_window(app.DATA_DIR, PLACE)               # the same place, but now the browser has it, too
+        self.assertFalse([part for part in self.options() if part.startswith('--window-')])
+        self.assertIn('--window-size=460,660', self.options((460, 660)))
 
     def test_other_settings_stay_and_the_file_is_written_only_for_something_new(self):
         connections.change(app.DATA_DIR, hotkey={'on':True, 'key':'Alt+Q'})
@@ -58,6 +68,32 @@ class WindowTests(helpers.TempData, unittest.TestCase):
             self.assertIn('--window-size=1280,880', self.options(), text)
 
 
+class NameTests(helpers.TempData, unittest.TestCase):
+    """A browser remembers the place of a window by its address, but never finds one with dots again."""
+
+    def test_the_window_is_opened_by_a_name_and_the_page_has_one_address(self):
+        with mock.patch.object(launch.subprocess, 'Popen') as started, mock.patch.object(launch.Path, 'exists', return_value=True):
+            launch.open_app('http://127.0.0.1:49183/capture', (460, 660))
+        self.assertIn('--app=http://localhost:49183/capture', started.call_args[0][0])
+        server = app.Server(('127.0.0.1', 0), app.Handler)
+        threading.Thread(target=server.serve_forever, daemon=True).start()
+        self.addCleanup(server.server_close)
+        self.addCleanup(server.shutdown)
+        port = server.server_port
+
+        def get(path, name):
+            line = HTTPConnection('127.0.0.1', port, timeout=5)
+            self.addCleanup(line.close)
+            line.request('GET', path, headers={'Host':f'{name}:{port}'})
+            answer = line.getresponse()
+            return answer.status, answer.headers['Location']
+        for path in ('/', '/capture', '/install?in=edge', '/?book=5'):
+            self.assertEqual(get(path, 'localhost'), (302, f'http://127.0.0.1:{port}{path}'))
+            self.assertEqual(get(path, '127.0.0.1'), (200, None))
+        self.assertEqual(get('/api/health', 'localhost'), (200, None))
+        self.assertEqual(get('/', 'example.com')[0], 403)
+
+
 class SecondStartTests(helpers.TempData, unittest.TestCase):
     def test_the_window_that_is_open_is_named_and_shown(self):
         server = app.Server(('127.0.0.1', 0), app.Handler)
@@ -65,7 +101,7 @@ class SecondStartTests(helpers.TempData, unittest.TestCase):
         threading.Thread(target=server.serve_forever, kwargs={'poll_interval':.02}, daemon=True).start()
         self.addCleanup(server.server_close)
         self.addCleanup(server.shutdown)
-        url = f'http://127.0.0.1:{server.server_port}'
+        url, files = f'http://127.0.0.1:{server.server_port}', [app.instance_file()]
 
         def report(**data):
             with urlopen(Request(url + '/api/presence', data=json.dumps({'client':'page', 'state':'open', **data}).encode(), headers={'X-Leaf-Token':app.TOKEN}), timeout=5) as answer:
@@ -73,16 +109,67 @@ class SecondStartTests(helpers.TempData, unittest.TestCase):
         with mock.patch.object(app, '_server', server):
             app.write_instance()
         with mock.patch.object(app.hotkey, 'AVAILABLE', True), mock.patch.object(app.hotkey, 'show_window', create=True, side_effect=bool) as show:
-            self.assertFalse(app.show_running(url, server.server_port), 'no window: the caller opens one')
+            self.assertFalse(launch.show_running(server.server_port, files), 'no window: the caller opens one')
             report(title='Leaf · 英文阅读', window=PLACE)
-            self.assertTrue(app.show_running(url, server.server_port))
+            self.assertTrue(launch.show_running(server.server_port, files))
             report(title='A Book')
-            self.assertTrue(app.show_running(url, server.server_port))
+            self.assertTrue(launch.show_running(server.server_port, files))
             self.assertEqual(show.call_args[0][0], ['A Book'])
             report(state='closed', title='A Book')
-            self.assertFalse(app.show_running(url, server.server_port))
-            self.assertFalse(app.show_running(url, 1), 'another port is another program')
+            self.assertFalse(launch.show_running(server.server_port, files))
+            self.assertFalse(launch.show_running(1, files), 'another port is another program')
         self.assertEqual(launch.window_place(app.DATA_DIR), (200, -12, 1100, 700, False))
+
+    def start_again(self, server, *changes):
+        """A second ordinary start, as a program of its own. Answers its exit code, the windows it opened and the modules it loaded."""
+        script = ("import json,runpy,sys\nsys.path.insert(0,sys.argv[1])\nimport launch,hotkey\nopened=[]\n"
+                  "launch.open_app=opened.append\nhotkey.show_window=lambda titles: bool(titles)\n" + '\n'.join(changes) +
+                  "\nprogram=sys.argv[1]; sys.argv=['app.py',*sys.argv[2:]]\n"
+                  "try: runpy.run_path(program+'/app.py',run_name='__main__')\n"
+                  "except SystemExit as end: print(json.dumps([end.code, opened, sorted(set(sys.modules) & {'sqlite3','http.server','fsrs','books'})]))")
+        folder = Path(app.__file__).resolve().parent
+        result = subprocess.run([sys.executable, '-c', script, str(folder), '--port', str(server.server_port), '--data-dir', str(app.DATA_DIR)],
+                                capture_output=True, text=True, timeout=60)
+        self.assertTrue(result.stdout, result.stderr)
+        return json.loads(result.stdout)
+
+    def test_a_second_start_is_over_before_anything_slow_is_loaded(self):
+        server = app.Server(('127.0.0.1', 0), app.Handler)
+        server.presence = app.Presence(lambda: None)
+        threading.Thread(target=server.serve_forever, daemon=True).start()
+        self.addCleanup(server.server_close)
+        self.addCleanup(server.shutdown)
+        with mock.patch.object(app, '_server', server):
+            app.write_instance()
+        url = f'http://127.0.0.1:{server.server_port}'
+        self.assertEqual(self.start_again(server), [None, [url], []], 'no window yet: it opens one')
+        if app.hotkey.AVAILABLE:
+            server.presence.update('page', 'open', 'Leaf')
+            self.assertEqual(self.start_again(server), [None, [], []], 'the window that is open comes forward')
+        # Another build: the way through main(), which replaces the older one. It is stopped here where it would do so.
+        code, opened, loaded = self.start_again(server, "launch.program_mark=lambda: 'other'", "launch.show_running=lambda *_: sys.exit(7)",
+                                                "import urllib.request; urllib.request.urlopen=lambda *a, **k: sys.exit(8)")
+        self.assertEqual((code, opened), (8, []))
+        self.assertIn('books', loaded)
+
+    def test_a_stranger_on_the_port_is_not_taken_for_leaf(self):
+        for answer in (b'', b'HTTP/1.0 200 OK\r\n\r\n[]', b'HTTP/1.0 200 OK\r\n\r\n{"app": "other", "build": "1"}', b'HTTP/1.0 404 No\r\n\r\n{}', b'\xff' * 40):
+            with socket.create_server(('127.0.0.1', 0)) as other, mock.patch.object(launch, 'open_app') as opened:
+                def reply():
+                    line = other.accept()[0]
+                    with line:
+                        line.recv(4096)
+                        line.sendall(answer)
+                threading.Thread(target=reply, daemon=True).start()
+                self.assertFalse(launch.hand_over(other.getsockname()[1], app.DATA_DIR), answer)
+                self.assertFalse(opened.called)
+
+    def test_only_a_start_without_other_options_opens_the_window_at_once(self):
+        self.assertEqual(launch.ordinary([]), (launch.PORT, launch.DEFAULT_DATA_DIR))
+        self.assertEqual(launch.ordinary(['-psn_0_1']), (launch.PORT, launch.DEFAULT_DATA_DIR))
+        self.assertEqual(launch.ordinary(['--port', '5', '--data-dir', str(app.DATA_DIR)]), (5, app.DATA_DIR.resolve()))
+        for arguments in (['--no-browser'], ['--login'], ['--help'], ['--port', 'x'], ['--port'], ['chrome-extension://a/']):
+            self.assertIsNone(launch.ordinary(arguments), arguments)
 
     def test_an_icon_shows_the_open_window_and_opens_one_only_without(self):
         server = mock.Mock(server_port=5, presence=app.Presence(lambda: None))
@@ -112,7 +199,7 @@ class SecondStartTests(helpers.TempData, unittest.TestCase):
 
 
 class LeftoverTests(unittest.TestCase):
-    """Leaf.exe unpacks itself to a temporary folder; a killed program leaves it behind."""
+    """The files of earlier builds of Leaf.exe, beside it or, before 2.6, in the temporary folder."""
 
     def setUp(self):
         temp = tempfile.TemporaryDirectory()
@@ -128,18 +215,18 @@ class LeftoverTests(unittest.TestCase):
         return folder
 
     def test_only_folders_with_the_mark_go(self):
-        mine, left, other = self.folder('_MEI1'), self.folder('_MEI2'), self.folder('_MEI3', signed=False)
-        half, elsewhere = self.folder('_MEI4-leaf-old', signed=False), self.folder('Documents')
-        launch.sweep_folders(mine)
+        mine, left, other = self.folder('program-1'), self.folder('program-2'), self.folder('program-3', signed=False)
+        half, elsewhere = self.folder('program-4-leaf-old', signed=False), self.folder('Documents')
+        launch.sweep_folders(mine, self.root.glob('program-*'))
         self.assertEqual([folder.exists() for folder in (mine, left, other, half, elsewhere)], [True, False, True, False, True])
 
     @unittest.skipUnless(sys.platform == 'win32', 'Leaf.exe is a Windows program')
     def test_a_folder_a_program_still_uses_stays_whole(self):
-        mine, used = self.folder('_MEI1'), self.folder('_MEI2')
+        mine, used = self.folder('program-1'), self.folder('program-2')
         with launch.sign_folder(used):               # what a running Leaf does
-            launch.sweep_folders(mine)
+            launch.sweep_folders(mine, self.root.glob('program-*'))
             self.assertTrue((used / launch.SIGNED).is_file() and (used / 'web' / 'app.js').is_file())
-        launch.sweep_folders(mine)
+        launch.sweep_folders(mine, self.root.glob('program-*'))
         self.assertFalse(used.exists())
 
 

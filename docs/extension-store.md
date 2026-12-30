@@ -4,10 +4,25 @@
 
 ## 步骤
 
-1. 用自己的微软账号注册 Edge 扩展开发者（合作伙伴中心，个人免费）。Chrome 应用商店要一次性注册费。
+1. 用自己的微软账号注册 Edge 扩展开发者（合作伙伴中心，个人免费）。Chrome 应用商店要一次性注册费。Brave、Vivaldi、Opera、Arc 都能从 Chrome 应用商店安装。
 2. 运行 `python scripts/build_extension.py`，得到 `build/leaf-extension-<版本>.zip`。它去掉了固定 ID 用的 `key`，商店会给一个新 ID。
 3. 上传，可见性选“隐藏”（只有拿到链接的人能装），填下面的文字，提交审核。
-4. 通过后，把商店给的 ID 和页面地址填进 `browser_link.py` 的 `STORE`，重新打包 Leaf。设置页的按钮会直接打开商店页面。
+4. 通过后，把商店给的 ID 和页面地址填进 `server/browser_link.py` 的 `STORE`，重新打包 Leaf。设置页的按钮会直接打开商店页面。
+
+## Firefox：不上架，只签名
+
+正式版 Firefox 只长期保留 Mozilla 签过名的扩展，没签名的在退出 Firefox 时就没了。签名免费，也不用公开上架：
+
+1. 在 addons.mozilla.org 注册开发者账号。
+2. 上传 `python scripts/build_extension.py` 生成的 `build/leaf-extension-firefox-<版本>.zip`，分发方式选“自行分发”（On your own）。
+3. 自动检查通过后，下载签好的 `.xpi`，拖进 Firefox 就长期有效。要给别人用，把 `.xpi` 放进 GitHub 的发布页，再把它的地址填进 `STORE['firefox']['page']`，设置页的按钮会直接打开它。
+
+扩展的名字 `leaf@local.leaf.dictionary`（`FIREFOX_ID`）第一次签名后就归这个账号，不要再改。每次升级扩展都要重新签名。
+
+## Safari：还没有做
+
+- 长期安装要加入苹果开发者计划（按年付费），把扩展包进一个签名的 Mac 程序。没有签名的扩展，最多用一天，或到退出 Safari 为止。
+- Safari 的扩展只能和包着它的那个程序通信，不能像别的浏览器那样启动 Leaf。所以还要另写一种配对方式，并先弄清 Safari 的扩展能不能访问 `http://127.0.0.1`。
 
 ## 商店里填的文字
 

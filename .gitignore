@@ -4,6 +4,7 @@ dist/
 *.spec
 Leaf.exe
 Leaf.*.exe
+program-*/
 Leaf.app/
 Leaf.old-*.app/
 

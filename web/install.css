@@ -17,6 +17,7 @@ body.guide { display: block; overflow: auto; min-height: 100vh; height: auto; ba
 .pic-switch { gap: var(--s12); }
 .pic-switch b { width: 40px; height: 22px; border-radius: var(--round); background: var(--solid); position: relative; }
 .pic-switch b::after { content: ""; position: absolute; right: 3px; top: 3px; width: 16px; height: 16px; border-radius: 50%; background: var(--on-solid); }
+.pic-button span { padding: var(--s6) var(--s12); border: 1.5px solid var(--accent); border-radius: var(--radius-s); background: var(--surface); }
 .pic svg { width: 96px; height: 64px; fill: none; stroke: var(--text-3); stroke-width: var(--stroke-bold); stroke-linejoin: round; stroke-linecap: round; }
 .pic .arrow { stroke: var(--accent); stroke-width: var(--stroke-bold); }
 #waiting { display: flex; align-items: center; gap: var(--s10); margin-top: var(--s6); padding: var(--s16) 0; border-top: 1px solid var(--hairline); color: var(--text-2); }

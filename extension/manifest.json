@@ -1,7 +1,7 @@
 {
   "manifest_version": 3,
   "name": "Leaf 英文阅读",
-  "version": "1.2.7",
+  "version": "1.2.8",
   "description": "在网页上双击英文单词，看 Leaf 的中文释义，按“加入生词本”就连同原句存好。也能把整篇文章送进 Leaf 阅读器。全部在本机完成。",
   "key": "MIIBIjANBgkqhkiG9w0BAQEFAAOCAQ8AMIIBCgKCAQEAwF4UplqT/MZRxscyN47XHk0JLY/Vg74ND6KrjYQoBlJcWTDI6yFKL3Hzhmtkq3FOW3tdzTYJbjmRVjPDGExOyszSVNwbTEJfKrqvsAoXRAm0d69/zrNB+zpahPLZnYTpnD/HnqEsSk9N5zcWlFqPG0p51A4rnnAKQtkKN/WV2Abeb7nS7WbX291eha9zZNPjppRG8SvnkcSpLxWU5YB+kQZi3aaJLw34ByTDxM/zjnQ/TQFW+OB2HjpOLKrjSuhoMnvtvYMZWSU8PoMt0nDOaN+TxZFpXq3CvYmbZlRpGR94uX18tnjD6ZUj10Y11vHhlH1JMjmGYlDSAW3iGX1HawIDAQAB",
   "minimum_chrome_version": "116",

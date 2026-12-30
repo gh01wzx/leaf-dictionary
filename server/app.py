@@ -15,7 +15,13 @@ Review design (see README "复习是怎样安排的"):
 """
 from __future__ import annotations
 
-import argparse
+import sys
+
+import launch
+
+_early = launch.head_start(sys.argv[1:]) if __name__ == '__main__' else None      # before everything that takes time
+
+import argparse  # noqa: E402
 from contextlib import contextmanager
 from datetime import date, datetime, time, timedelta, timezone
 from functools import lru_cache
@@ -38,7 +44,6 @@ import socket
 import socketserver
 import sqlite3
 import subprocess
-import sys
 import tempfile
 import threading
 from time import monotonic
@@ -50,7 +55,6 @@ import zipfile
 from paths import BUNDLE, DEFAULT_DATA_DIR, FROZEN, HOME, LEGACY_DATA_DIR, data_file
 
 import browser_link
-import launch
 from launch import open_app
 
 if FROZEN and sys.platform == 'win32':
@@ -65,8 +69,6 @@ if __name__ == '__main__' and browser_link.is_host_call(sys.argv[1:]):
     browser_link.serve_host(Path(host_args.data_dir or DEFAULT_DATA_DIR), host_args.port,
                             ('--data-dir', host_args.data_dir) if host_args.data_dir else ())
     raise SystemExit
-
-_early = launch.head_start(sys.argv[1:]) if __name__ == '__main__' else None      # before the slow imports
 
 sys.path.insert(0, str(BUNDLE / 'vendor'))
 from fsrs import Card, Rating, Scheduler, State  # noqa: E402
@@ -92,7 +94,7 @@ from learner_dictionary import stored_explanation  # noqa: E402
 from offline_speech import SpeechUnavailable, pronounce, speech_status  # noqa: E402
 
 VERSION = '2.5.0'
-APP_ID = 'leaf-offline-dictionary-v1'
+APP_ID = launch.APP_ID
 TOKEN = secrets.token_urlsafe(32)
 # The browser extension gets this one instead: it opens the CAPTURE_ROUTES and nothing else.
 CAPTURE_TOKEN = secrets.token_urlsafe(32)
@@ -2378,6 +2380,7 @@ ASSETS = {'/':('index.html', 'text/html; charset=utf-8'), '/app.js':('app.js', S
     '/requests.js':('requests.js', 'text/javascript; charset=utf-8'), '/speech.js':('speech.js', 'text/javascript; charset=utf-8'),
     '/study.js':('study.js', 'text/javascript; charset=utf-8'), '/style.css':('style.css', 'text/css; charset=utf-8'),
     '/favicon.svg':('favicon.svg', 'image/svg+xml')}
+PAGES = {path for path, (name, _) in ASSETS.items() if name.endswith('.html')}
 
 
 PDF_PART = re.compile(r'/pdf/(cmaps|standard_fonts)/([\w.-]+)')     # character maps and fonts for PDFs without their own
@@ -2561,8 +2564,10 @@ def connection_info(_data=None):
     active = _desktop.key if _desktop else None
     return {
         'browser':{'program':browser_link.registered(DATA_DIR), 'folder':str(browser_link.extension_folder(DATA_DIR)),
+                   'firefox':str(browser_link.firefox_folder(DATA_DIR) / 'manifest.json'),
                    'version':browser_link.extension_version(DATA_DIR), 'seen':saved.get('extension'),
-                   'browsers':[{'id':name, 'name':browser_link.NAMES[name], 'store':bool(browser_link.STORE[name]['page'])} for name in browser_link.browsers()]},
+                   'browsers':[{'id':name, 'name':browser_link.NAMES[name], 'store':bool(browser_link.STORE[name]['page'])} for name in browser_link.browsers()],
+                   'others':browser_link.others()},
         'hotkey':{'available':hotkey.AVAILABLE, 'on':bool(keys.get('on')), 'key':keys.get('key', hotkey.DEFAULT_KEY),
                   'active':active, 'error':_desktop.error if _desktop else '',
                   'choices':[{'id':ident, 'label':label} for ident, (label, _, _) in hotkey.KEYS.items()]},
@@ -2601,10 +2606,13 @@ def connect_browser(data):
     return connection_info()
 
 
-def show_extension(_data):
+def show_extension(data):
     browser_link.install(DATA_DIR)
-    browser_link.show_folder(browser_link.extension_folder(DATA_DIR))
-    return {'folder':str(browser_link.extension_folder(DATA_DIR))}
+    folder = browser_link.extension_folder(DATA_DIR)
+    if data.get('browser') == 'firefox' and browser_link.firefox_folder(DATA_DIR).exists():
+        folder = browser_link.firefox_folder(DATA_DIR) / 'manifest.json'        # Firefox wants this file, not its folder
+    browser_link.show_folder(folder)
+    return {'folder':str(folder)}
 
 
 def change_hotkey(data):
@@ -2731,6 +2739,13 @@ class Handler(BaseHTTPRequestHandler):
         qs = parse_qs(parsed.query)
         arg = lambda key, default='': qs.get(key, [default])[0]  # noqa: E731
         path = parsed.path
+        if path in PAGES and self.headers['Host'].startswith('localhost'):
+            # The name is only for the browser's memory of the window (launch.by_name). The page has one address.
+            self.send_response(302)
+            self.send_header('Location', f'http://127.0.0.1:{self.server.server_port}{self.path}')
+            self.send_header('Cache-Control', 'no-store')
+            self.send_header('Content-Length', '0')
+            return self.end_headers()
         try:
             if path == '/api/health':
                 return self.send({'app':APP_ID, 'version':VERSION, 'build':BUILD_ID})
@@ -2823,7 +2838,7 @@ class Handler(BaseHTTPRequestHandler):
     def do_POST(self):
         path = urlsplit(self.path).path
         origin, token = self.headers.get('Origin'), self.headers.get('X-Leaf-Token') or ''
-        extension = origin in browser_link.ORIGINS
+        extension = browser_link.from_extension(origin)
         if not self.trusted_host() or not secrets.compare_digest(token.encode(), (CAPTURE_TOKEN if extension else TOKEN).encode()):
             return self.refuse('Leaf 重新启动过，正在刷新这个窗口。')
         if extension and path not in CAPTURE_ROUTES and path not in ('/api/capture-speech', '/api/capture-file'):
@@ -3018,20 +3033,7 @@ class Presence:
                 return
 
 
-def compute_build_id():
-    """Identifies this exact program, so a newer copy can replace an older running one."""
-    if FROZEN:
-        stat = Path(sys.executable).stat()
-        return f'{VERSION}-{stat.st_size}-{int(stat.st_mtime)}'
-    digest = hashlib.sha1()
-    sources = (*(BUNDLE / 'server').glob('*.py'), *(BUNDLE / 'web').glob('*'), *(BUNDLE / 'vendor' / 'fsrs').glob('*.py'),
-               CORE_LEDGER, VARIANTS_FILE, data_file('insights.json'), data_file('manifest.json'))
-    for path in sorted(path for path in sources if path.is_file()):
-        digest.update(path.read_bytes())
-    return f'{VERSION}-{digest.hexdigest()[:10]}'
-
-
-BUILD_ID = compute_build_id()
+BUILD_ID = f'{VERSION}-{launch.program_mark()}'
 
 
 def instance_file():
@@ -3077,24 +3079,6 @@ def stop_running_instance(url, port):
         return 'stopped' in result.stdout
     except (OSError, subprocess.TimeoutExpired):
         return False
-
-
-def show_running(url, port):
-    """Leaf is open already: bring its window forward instead of opening a second one. False when there is none to show."""
-    if not hotkey.AVAILABLE:
-        return False
-    for recorded in running_instances():
-        try:
-            info = json.loads(recorded.read_text(encoding='utf-8'))
-            if info.get('port') != port or not info.get('token'):
-                continue
-            request = urllib.request.Request(url + '/api/windows', data=b'{}', headers={
-                'Content-Type':'application/json', 'X-Leaf-Token':info['token'], 'Host':f'127.0.0.1:{port}'})
-            with urllib.request.urlopen(request, timeout=3) as response:
-                return hotkey.show_window(json.load(response)['titles'])
-        except Exception:
-            continue
-    return False
 
 
 def bind_after_handover(port, attempts=40):
@@ -3237,6 +3221,13 @@ def start_connections(port):
         request_logger(DATA_DIR).error('connections %s', type(error).__name__)
 
 
+def sweep():
+    """The files of earlier builds of Leaf.exe: beside it, and in the temporary folder, where they went before 2.6."""
+    launch.sweep_folders(BUNDLE, Path(tempfile.gettempdir()).glob('_MEI*'))
+    if DATA_DIR == DEFAULT_DATA_DIR:        # not from a test, which may be about to bring the earlier build back
+        launch.sweep_folders(BUNDLE, BUNDLE.parent.glob('program-*'))
+
+
 def put_away(server):
     """The last steps, after the server has stopped."""
     if _desktop:
@@ -3274,7 +3265,7 @@ def main():
             if running.get('build') != BUILD_ID and stop_running_instance(url, args.port):
                 server = bind_after_handover(args.port)
             if server is None:
-                if not args.no_browser and not show_running(url, args.port):
+                if not args.no_browser and not launch.show_running(args.port, running_instances()):
                     open_app(url)
                 return
         if server is None:
@@ -3295,7 +3286,7 @@ def main():
         threading.Thread(target=start_connections, args=(args.port,), daemon=True).start()
     threading.Thread(target=keep_model_fresh, daemon=True).start()
     if FROZEN and sys.platform == 'win32':
-        threading.Thread(target=launch.sweep_folders, args=(BUNDLE,), daemon=True).start()
+        threading.Thread(target=sweep, daemon=True).start()
     if not args.no_browser and not _early:
         open_app(url)                  # the port is open; the page waits the moment until it is served
     try:

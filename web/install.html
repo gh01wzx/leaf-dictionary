@@ -31,6 +31,23 @@
         <div class="pic pic-drag" aria-hidden="true"><svg viewBox="0 0 96 64" width="96" height="64"><path d="M8 16h16l5 6h27v26H8z"/><path class="arrow" d="M62 36h22m-7-7 7 7-7 7"/></svg></div>
       </li>
     </ol>
+    <ol id="steps-firefox" hidden>
+      <li>
+        <div><h2>打开调试页</h2><p>点按钮复制地址，按 <kbd>Ctrl</kbd> <kbd>T</kbd> 开一个新标签页，粘贴，回车。</p>
+          <p class="act"><button class="button primary" id="copy-firefox">复制 about:debugging</button></p></div>
+        <div class="pic pic-bar" aria-hidden="true"><i></i><i></i><i></i><span>about:debugging</span></div>
+      </li>
+      <li>
+        <div><h2>点“<span id="firefox-load">临时载入附加组件…</span>”</h2><p>它在那一页的上方，点了会弹出选文件的窗口。</p></div>
+        <div class="pic pic-button" aria-hidden="true"><span id="firefox-picture">临时载入附加组件…</span></div>
+      </li>
+      <li>
+        <div><h2>选中 manifest.json</h2><p>点按钮复制它的位置，<span class="paste">粘贴到弹出的窗口里</span>，再点“打开”。</p>
+          <p class="act"><button class="button primary" id="copy-manifest">复制文件位置</button></p>
+          <p class="muted small">Firefox 只长期保留 Mozilla 签过名的扩展。这样装的，退出 Firefox 后要再装一次。</p></div>
+        <div class="pic pic-drag" aria-hidden="true"><svg viewBox="0 0 96 64" width="96" height="64"><path d="M32 8h22l12 12v36H32z"/><path d="M54 8v12h12"/></svg></div>
+      </li>
+    </ol>
     <p id="waiting" role="status"><span class="dot"></span>装好后，这一页会自己变。</p>
     <section id="done" hidden>
       <p class="done-line" role="status"><span aria-hidden="true">✓</span>装好了。现在双击下面任何一个词试试：</p>

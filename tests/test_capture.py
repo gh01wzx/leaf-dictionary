@@ -227,6 +227,7 @@ class BrowserLinkTests(unittest.TestCase):
 
     def test_only_browser_calls_are_host_calls(self):
         self.assertTrue(browser_link.is_host_call([browser_link.EXTENSION_ORIGIN + '/', '--parent-window=0']))
+        self.assertTrue(browser_link.is_host_call([r'C:\browser\com.leaf.dictionary.firefox.json', browser_link.FIREFOX_ID]), 'Firefox')
         self.assertFalse(browser_link.is_host_call(['--background', '--port', '49183']))
 
     def test_the_extension_has_the_id_leaf_trusts(self):
@@ -252,15 +253,63 @@ class BrowserLinkTests(unittest.TestCase):
             with mock.patch.object(browser_link, 'EXTENSION_SOURCE', folder / 'nothing'), self.assertRaises(ValueError):
                 browser_link.install(folder)
 
+    def test_firefox_gets_a_copy_in_its_own_words(self):
+        with tempfile.TemporaryDirectory() as temp:
+            folder = Path(temp)
+            with mock.patch.object(browser_link, 'browsers', return_value={'edge':'x'}):
+                browser_link.install(folder)
+            self.assertFalse(browser_link.firefox_folder(folder).exists(), 'only where there is a Firefox')
+            with mock.patch.object(browser_link, 'browsers', return_value={'firefox':'x'}):
+                browser_link.install(folder)
+            chrome, firefox = (json.loads((place / 'manifest.json').read_text(encoding='utf-8'))
+                               for place in (browser_link.extension_folder(folder), browser_link.firefox_folder(folder)))
+            names = [sorted(path.relative_to(place).as_posix() for path in place.rglob('*')) for place in (browser_link.extension_folder(folder), browser_link.firefox_folder(folder))]
+            self.assertEqual(*names)
+        self.assertEqual(firefox['background'], {'scripts':['background.js']})
+        self.assertEqual(firefox['browser_specific_settings']['gecko']['id'], browser_link.FIREFOX_ID)
+        self.assertNotIn('upgrade-insecure-requests', firefox['content_security_policy']['extension_pages'])
+        self.assertFalse({'key', 'minimum_chrome_version'} & set(firefox))
+        for same in ('version', 'permissions', 'host_permissions', 'content_scripts', 'commands'):
+            self.assertEqual(firefox[same], chrome[same])
+
+    def test_who_may_use_the_key_of_the_extension(self):
+        for origin in (browser_link.EXTENSION_ORIGIN, 'moz-extension://0a1b2c3d-1111-2222-3333-0123456789ab'):
+            self.assertTrue(browser_link.from_extension(origin), origin)
+        for origin in (None, '', 'https://example.com', 'chrome-extension://' + 'a' * 32, 'moz-extension://example.com', 'moz-extension://0a1b2c3d-1111-2222-3333-0123456789ab.example.com', 'null'):
+            self.assertFalse(browser_link.from_extension(origin), origin)
+
+    def test_every_browser_can_be_found_and_has_its_guide(self):
+        guide = (Path(browser_link.BUNDLE) / 'web' / 'install.js').read_text(encoding='utf-8')
+        for ident, browser in browser_link.BROWSERS.items():
+            self.assertRegex(guide, rf"\b{ident}: \['{browser.name}', '[a-z]+:")
+            self.assertTrue(browser.app and browser.support, ident)
+            self.assertEqual(bool(browser.program), bool(browser.registry), ident)
+        with tempfile.TemporaryDirectory() as temp, mock.patch.object(Path, 'home', return_value=Path(temp)), mock.patch.object(browser_link.sys, 'platform', 'darwin'):
+            for browser in browser_link.BROWSERS.values():
+                (Path(temp) / 'Applications' / browser.app).mkdir(parents=True)
+            self.assertEqual(set(browser_link.browsers()), set(browser_link.BROWSERS))
+            browser_link.connect(Path(temp) / 'data', 49183)
+            manifests = {path.parent.parent.relative_to(Path(temp) / 'Library' / 'Application Support').as_posix():json.loads(path.read_text(encoding='utf-8'))
+                         for path in Path(temp).rglob('com.leaf.dictionary.json')}
+            self.assertEqual(set(manifests), {browser.support for browser in browser_link.BROWSERS.values()})
+            self.assertEqual({name for name, manifest in manifests.items() if 'allowed_extensions' in manifest}, {'Mozilla'})
+            browser_link.disconnect(Path(temp) / 'data')
+            self.assertFalse(list(Path(temp).rglob('com.leaf.dictionary.json')))
+
     @unittest.skipUnless(sys.platform == 'win32', 'registry')
     def test_connect_and_disconnect(self):
         import winreg
-        root = r'Software\LeafTests\NativeMessagingHosts'
-        self.addCleanup(lambda: [winreg.DeleteKey(winreg.HKEY_CURRENT_USER, path) for path in (root, r'Software\LeafTests')])
-        with tempfile.TemporaryDirectory() as temp, mock.patch.object(browser_link, 'REGISTRY', (root,)):
+        root = r'Software\LeafTests'
+        places = {ident:browser._replace(registry=root + '\\' + ('Mozilla' if ident == 'firefox' else 'Chrome')) for ident, browser in browser_link.BROWSERS.items()}
+        self.addCleanup(lambda: [winreg.DeleteKey(winreg.HKEY_CURRENT_USER, path) for path in (root + r'\Mozilla', root + r'\Chrome', root)])
+        with tempfile.TemporaryDirectory() as temp, mock.patch.object(browser_link, 'BROWSERS', places), \
+                mock.patch.object(browser_link, 'browsers', return_value={'firefox':'firefox.exe', 'brave':'brave.exe'}):
             folder = Path(temp)
             self.assertEqual(browser_link.registered(folder), '')
             browser_link.connect(folder, 49183)
+            firefox = json.loads(Path(browser_link._registry_value(root + r'\Mozilla')).read_text(encoding='utf-8'))
+            self.assertEqual((firefox['allowed_extensions'], firefox['name']), ([browser_link.FIREFOX_ID], 'com.leaf.dictionary'))
+            self.assertNotIn('allowed_origins', firefox)
             program = browser_link.registered(folder)
             self.assertTrue(program.endswith('leaf-host.bat') and Path(program).exists())
             manifest = json.loads((folder / 'browser' / 'com.leaf.dictionary.json').read_text(encoding='utf-8'))

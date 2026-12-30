@@ -27,6 +27,10 @@ test('a window comes back where it was left, also when the browser was running a
   const {moves} = windowIn({screen: large, kept: {x: 200, y: 120, w: 1100, h: 700}, at: {x: 200, y: 120, w: 1100, h: 700}});
   assert.deepEqual(moves, [], 'nothing jumps when the browser did as asked');
 });
+test('a window the browser has put somewhere itself does not jump', () => {
+  assert.deepEqual(windowIn({screen: large, kept: {x: 200, y: 120, w: 1100, h: 700}, at: {x: 420, y: 90, w: 1000, h: 800}}).moves, []);
+  assert.deepEqual(windowIn({screen: large, at: {x: 420, y: 90, w: 1000, h: 800}}).moves, [], 'also when the page knows no place');
+});
 test('a window left on a screen that is gone, or made tiny, can be seen and used', () => {
   assert.deepEqual(windowIn({screen: large, kept: {x: 5200, y: 300, w: 1500, h: 1000}}).place(), [1060, 300, 1500, 1000]);
   assert.deepEqual(windowIn({screen: large, kept: {x: -3000, y: -900, w: 210, h: 200}}).place(), [0, 0, 480, 420]);

@@ -140,7 +140,8 @@ class LearningTests(unittest.TestCase):
             self.assertIsNone(launch.head_start(['--no-browser']))      # with options main() decides
             sock = launch.head_start([])
             self.assertTrue(there.wait(5))
-            self.assertIsNone(launch.head_start([]))                    # a second Leaf leaves the port to the first
+            with mock.patch.object(launch, 'ask', side_effect=OSError):
+                self.assertIsNone(launch.head_start([]))                # another program has the port: main() says so
         self.assertEqual(opened, [f'http://127.0.0.1:{port}'])
         # A page that asked before the service was ready gets its answer.
         with socket.create_connection(('127.0.0.1', port), timeout=5) as early:

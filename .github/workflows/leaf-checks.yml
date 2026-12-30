@@ -26,6 +26,9 @@ jobs:
         run: node --test tests/test_requests.cjs tests/test_study.cjs tests/test_reading.cjs tests/test_window.cjs tests/test_wheel.cjs
       - name: Every screen, key and mouse move in a real browser
         run: node tests/baseline.mjs --shots build/shots && node tests/service_gone.mjs && node tests/one_window.mjs
+      - name: The extension in Edge, Chrome and Firefox
+        if: ${{ !cancelled() }}
+        run: node tests/extension.mjs edge chrome firefox
       - uses: actions/upload-artifact@v7
         if: always()
         with:
@@ -56,6 +59,9 @@ jobs:
         run: node --test tests/test_requests.cjs tests/test_study.cjs tests/test_reading.cjs tests/test_window.cjs tests/test_wheel.cjs
       - name: Every screen, key and mouse move in a real browser
         run: node tests/baseline.mjs --shots build/shots && node tests/service_gone.mjs && node tests/one_window.mjs
+      - name: The extension in Edge, Chrome and Firefox
+        if: ${{ !cancelled() }}
+        run: node tests/extension.mjs edge chrome firefox
       - uses: actions/upload-artifact@v7
         if: always()
         with:

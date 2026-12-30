@@ -1,11 +1,13 @@
 'use strict';
-// Leaf's own window (Edge or Chrome without its bars) opens where it was left. launch.py asks the browser
-// for that place, but a browser that is running already ignores it, so the window sees to it itself, before
-// anything is drawn. A tab in an ordinary browser window is never moved.
+// Leaf's own window (Edge or Chrome without its bars) opens where it was left. The browser keeps that place itself.
+// Only when it knows none, the first time, it puts the window in the corner of the screen; then the window sees to
+// it here, before anything is drawn. Anywhere else it stays: a window that jumps is worse than one a little off.
+// A tab in an ordinary browser window is never moved.
 // There is one such window: the newest takes over from the one before (`only`).
 globalThis.LeafWindow = (() => {
   let born = 0;                                    // when this window opened; loading the page again does not make it newer
   const KEY = 'leaf-window', SIZE = {w: 1280, h: 880}, LEAST = {w: 480, h: 420};
+  const CORNER = 24;                               // browsers leave 10 there, on a Mac 22
   const own = () => matchMedia('(display-mode: standalone)').matches;
   const room = () => ({x: screen.availLeft || 0, y: screen.availTop || 0, w: screen.availWidth, h: screen.availHeight});
   const kept = () => { try { return JSON.parse(localStorage.getItem(KEY)); } catch { return null; } };
@@ -33,7 +35,7 @@ globalThis.LeafWindow = (() => {
     try { if (!own() || (born = Number(sessionStorage.getItem(KEY)))) return; sessionStorage.setItem(KEY, born = Date.now()); } catch { return; }      // loaded again: it stays where it is
     const place = kept(), area = room(), filled = outerWidth >= area.w && outerHeight >= area.h;
     const to = place?.max ? area : fit(place, area);
-    if (filled && place?.max) return;
+    if (filled && place?.max || screenX - area.x > CORNER || screenY - area.y > CORNER) return;
     if (Math.abs(outerWidth - to.w) > 2 || Math.abs(outerHeight - to.h) > 2) resizeTo(to.w, to.h);
     if (Math.abs(screenX - to.x) > 2 || Math.abs(screenY - to.y) > 2) moveTo(to.x, to.y);
   }

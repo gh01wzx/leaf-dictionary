@@ -2,7 +2,9 @@
 // Talks to Leaf on this computer. Pages never see the port or the key: content scripts send a
 // message here, and this worker makes the request.
 const HOST = 'com.leaf.dictionary';
-const BROWSER = /\bEdg\//.test(navigator.userAgent) ? 'edge' : 'chrome', hello = () => ({version: chrome.runtime.getManifest().version, browser: BROWSER});
+const agent = navigator.userAgent, BROWSER = /\bFirefox\//.test(agent) ? 'firefox' : /\bEdg\//.test(agent) ? 'edge' : /\bOPR\//.test(agent) ? 'opera' : 'chrome';
+// Brave, Vivaldi and Arc call themselves Chrome. Which one this is, Leaf's guide has told when it was installed.
+const hello = async () => ({version: chrome.runtime.getManifest().version, browser: (await chrome.storage.local.get('browser')).browser || BROWSER});
 const ROUTES = {lookup: 'capture-lookup', save: 'capture-save', undo: 'capture-undo', speech: 'capture-speech'};
 let link = null, waking = null;
 
@@ -16,13 +18,13 @@ function wake() {
     let answer;
     try { answer = await chrome.runtime.sendNativeMessage(HOST, {type: 'wake'}); }
     catch (error) {
-      const missing = /not found|forbidden/i.test(error.message);
+      const missing = /not found|forbidden|no such native|permission/i.test(error.message);
       throw new LeafError(missing ? 'not_connected' : 'start_failed', missing ? '还没有和 Leaf 连接。' : 'Leaf 没有启动成功。');
     }
     if (!answer?.ok) throw new LeafError('start_failed', 'Leaf 没有启动成功。');
     link = {port: answer.port, token: answer.token};
     await chrome.storage.session.set({link});
-    post('capture-ping', hello()).catch(() => {});   // Leaf's settings page shows that it works
+    hello().then(data => post('capture-ping', data)).catch(() => {});   // Leaf's settings page shows that it works
     update(answer.extension);
     return link;
   })().finally(() => { waking = null; });
@@ -107,7 +109,7 @@ chrome.runtime.onMessage.addListener((message, sender, reply) => {
   }
   if (!sender.url?.startsWith(chrome.runtime.getURL(''))) return false;      // the rest is for the popup, not for scripts in pages
   if (message?.type === 'status') {
-    call('capture-ping', hello()).then(value => reply({ok: true, value: {...value, port: link.port}}), fail);
+    hello().then(data => call('capture-ping', data)).then(value => reply({ok: true, value: {...value, port: link.port}}), fail);
     return true;
   }
   if (message?.type === 'read') {
@@ -123,12 +125,13 @@ chrome.runtime.onInstalled.addListener(async () => {
     chrome.contextMenus.create({id: 'look', title: '用 Leaf 查“%s”', contexts: ['selection']});
     chrome.contextMenus.create({id: 'read', title: '在 Leaf 里读这一页', contexts: ['page', 'selection'], documentUrlPatterns: ['http://*/*', 'https://*/*']});
   });
-  call('capture-ping', hello()).catch(() => {});
+  const tabs = await chrome.tabs.query({url: ['http://*/*', 'https://*/*'], discarded: false});
+  const guide = tabs.find(tab => /^http:\/\/127\.0\.0\.1:\d+\/install\b/.test(tab.url)), browser = guide && new URL(guide.url).searchParams.get('in');
+  if (browser) await chrome.storage.local.set({browser});
+  hello().then(data => call('capture-ping', data)).catch(() => {});
   // Pages that were open already get the card too, without a reload.
   const scripts = chrome.runtime.getManifest().content_scripts;
-  for (const tab of await chrome.tabs.query({url: ['http://*/*', 'https://*/*'], discarded: false})) {
-    chrome.scripting.executeScript({target: {tabId: tab.id, allFrames: false}, files: scripts[1].js}).catch(() => {});
-    // The guide in Leaf's own words: come back to it, it says what to try first.
-    if (/^http:\/\/127\.0\.0\.1:\d+\/install\b/.test(tab.url)) chrome.tabs.update(tab.id, {active: true}).catch(() => {});
-  }
+  for (const tab of tabs) chrome.scripting.executeScript({target: {tabId: tab.id, allFrames: false}, files: scripts[1].js}).catch(() => {});
+  // The guide in Leaf's own words: come back to it, it says what to try first.
+  if (guide) chrome.tabs.update(guide.id, {active: true}).catch(() => {});
 });

@@ -57,11 +57,12 @@ def ask_host(program, temp):
 def check_bundle(program):
     """The extension is used only when the owner connects a browser, so look for it inside the program."""
     if sys.platform == 'win32':
-        from PyInstaller.archive.readers import CArchiveReader
-        names = {name.replace('\\', '/') for name in CArchiveReader(str(program)).toc}
+        sys.path.insert(0, str(ROOT / 'scripts'))
+        from release_zip import program_files
+        inside = program_files(program)
     else:
         inside = program.parents[1] / 'Resources'
-        names = {path.relative_to(inside).as_posix() for path in inside.rglob('*')}
+    names = {path.relative_to(inside).as_posix() for path in inside.rglob('*')}
     for path in (ROOT / 'extension').rglob('*'):
         assert path.is_dir() or path.relative_to(ROOT).as_posix() in names, path
     print('Browser extension bundled')
