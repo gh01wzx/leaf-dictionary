@@ -8,6 +8,7 @@ import json
 import os
 import sys
 import threading
+import time
 
 _lock = threading.RLock()
 
@@ -16,24 +17,42 @@ def settings_file(folder):
     return folder / 'connections.json'
 
 
-def read(folder):
+def _patiently(work):
+    """Windows refuses a file for the moment somebody else has it open: another window, or the browser's host."""
+    for pause in (.01, .02, .05, .1, .2):
+        try:
+            return work()
+        except PermissionError:
+            time.sleep(pause)
+    return work()
+
+
+def _load(folder):
     try:
-        data = json.loads(settings_file(folder).read_text(encoding='utf-8'))
-        return data if isinstance(data, dict) else {}
-    except (OSError, ValueError):
+        data = json.loads(_patiently(lambda: settings_file(folder).read_text(encoding='utf-8')))
+    except (FileNotFoundError, ValueError):
         return {}
+    return data if isinstance(data, dict) else {}
+
+
+def read(folder):
+    with _lock:
+        try:
+            return _load(folder)
+        except OSError:
+            return {}
 
 
 def change(folder, **values):
-    """Store some values; None removes one."""
+    """Store some values; None removes one. A file that cannot be read stays as it is: the other values are in it."""
     with _lock:
-        data = {key:value for key, value in {**read(folder), **values}.items() if value is not None}
+        data = {key:value for key, value in {**_load(folder), **values}.items() if value is not None}
         target = settings_file(folder)
         temporary = target.with_suffix('.tmp')
         temporary.write_text(json.dumps(data, ensure_ascii=False, indent=1), encoding='utf-8')
         if os.name == 'posix':
             temporary.chmod(0o600)
-        temporary.replace(target)
+        _patiently(lambda: temporary.replace(target))
         return data
 
 

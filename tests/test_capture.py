@@ -288,6 +288,32 @@ class ConnectionTests(unittest.TestCase):
         self.assertEqual(connections.reveal(''), '')
 
 
+    def test_settings_survive_being_read_while_they_change(self):
+        """Windows refuses to replace a file that is open: a change got lost, or was built on nothing and dropped the rest."""
+        with tempfile.TemporaryDirectory() as temp:
+            folder, going, empty = Path(temp), threading.Event(), []
+            connections.change(folder, weread_key='kept')
+            def outside():                                  # another program, without Leaf's lock
+                while not going.is_set():
+                    try:
+                        connections.settings_file(folder).read_bytes()
+                    except PermissionError:
+                        pass
+                    going.wait(.002)
+            readers = [threading.Thread(target=outside), threading.Thread(target=lambda: [connections.read(folder) or empty.append(1) for _ in range(400)])]
+            for reader in readers:
+                reader.start()
+            for number in range(60):
+                connections.change(folder, number=number)
+            going.set()
+            for reader in readers:
+                reader.join()
+            self.assertEqual((connections.read(folder), empty), ({'weread_key':'kept', 'number':59}, []))
+            with mock.patch.object(connections, '_patiently', side_effect=PermissionError), self.assertRaises(PermissionError):
+                connections.change(folder, number=60)       # unreadable: nothing is written over it
+            self.assertEqual(connections.read(folder)['weread_key'], 'kept')
+
+
 class HotkeyTests(TempData, unittest.TestCase):
     def test_titles(self):
         for title, expected in (('Emma.pdf - WPS Office', 'Emma'), ('News - The Guardian - 个人 - Microsoft\u200b Edge', 'News - The Guardian'),
