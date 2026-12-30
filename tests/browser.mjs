@@ -21,7 +21,7 @@ const freePort = () => new Promise(done => { const server = createServer(); serv
 export async function startLeaf(extra = []) {
   const data = mkdtempSync(join(tmpdir(), 'leaf-test-')), port = await freePort();
   const python = process.env.PYTHON || (process.platform === 'win32' ? 'python' : 'python3');
-  const child = spawn(python, [join(ROOT, 'app.py'), '--no-browser', '--port', String(port), '--data-dir', data, ...extra], {cwd: ROOT, stdio: 'ignore'});
+  const child = spawn(python, [join(ROOT, 'server', 'app.py'), '--no-browser', '--port', String(port), '--data-dir', data, ...extra], {cwd: ROOT, stdio: 'ignore'});
   const url = `http://127.0.0.1:${port}`;
   for (let i = 0; ; i++) {
     try { if ((await fetch(url + '/api/health')).ok) break; } catch { /* not there yet */ }

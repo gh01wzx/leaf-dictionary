@@ -72,7 +72,7 @@ try {
     await press('#add-text'); await page.until(`document.querySelector('#add-dialog').open`); await screen('dialog-add', '#add-dialog');
     await page.js(`(() => { document.querySelector('#add-source').value = ${JSON.stringify(say.join('\n\n'))}; document.querySelector('#add-source').dispatchEvent(new Event('input', {bubbles: true})); if (document.querySelector('#add-title').checkVisibility()) document.querySelector('#add-title').value = 'The harbour'; })()`);
     await press('#add-go'); await page.until(`Reader.isOpen && !document.querySelector('#add-dialog').open`); await sleep(500);
-    await page.js(`Reader.close({back: false})`); await view('read'); await page.until(`document.querySelectorAll('#book-list .book-open').length === 1`); await screen('read');
+    await page.js(`Reader.close({back: false})`); await view('read'); await page.until(`document.querySelectorAll('#book-list .book-open').length === 1 && !document.querySelector('#reader').checkVisibility()`); await screen('read');
   });
   await check('F01 the other shelves', async () => {
     for (const name of ['我的划线', '微信读书划线', '书架']) {
@@ -138,7 +138,7 @@ try {
   });
   await check('F07 F16 every page of the settings', async () => {
     await view('settings');
-    for (const name of ['connect', 'study', 'look', 'data', 'keys', 'how']) { await press(`[data-panel="${name}"]`); await page.until(`document.querySelector('#panel-${name}').checkVisibility()`); await sleep(name === 'connect' ? 500 : 80); await screen('settings-' + name, '#panel-' + name); }
+    for (const name of ['connect', 'study', 'look', 'start', 'data', 'keys', 'how']) { await press(`[data-panel="${name}"]`); await page.until(`document.querySelector('#panel-${name}').checkVisibility()`); await sleep(name === 'connect' ? 500 : 80); await screen('settings-' + name, '#panel-' + name); }
     const before = await page.js(`api('settings').then(s => s.daily_goal)`);
     await press('[data-panel="study"]'); await page.js(`(() => { const f = document.querySelector('#setting-goal'); f.value = ${before + 1}; f.dispatchEvent(new Event('change', {bubbles: true})); })()`);
     await page.until(`api('settings').then(s => s.daily_goal === ${before + 1})`);
@@ -294,8 +294,14 @@ try {
     const start = await place(); await page.js(`(() => { const s = document.querySelector('#reader-slider'); s.value = 600; s.dispatchEvent(new Event('input', {bubbles: true})); s.dispatchEvent(new Event('change', {bubbles: true})); })()`); await sleep(600); const there = await place(); assert.notEqual(there, start);
     await press('#reader-return'); await sleep(500); assert.equal(await place(), start); await page.js(`Reader.close({back: false})`);
   });
+  await check('the settings decide whether Leaf stays on and starts with the computer', async () => {
+    await view('settings'); await press('[data-panel="start"]'); await page.until(`document.querySelector('#background-stay')`);
+    const now = () => page.js(`['stay', 'login'].map(name => document.querySelector('#background-' + name).checked)`);
+    assert.deepEqual(await now(), [true, true]);
+    for (const [name, both] of [['stay', [false, true]], ['login', [false, false]], ['stay', [true, false]], ['login', [true, true]]]) { await page.js(`(() => { const box = document.querySelector('#background-${name}'); box.focus(); box.click(); })()`); await page.until(`JSON.stringify(${JSON.stringify(both)}) === JSON.stringify(['stay', 'login'].map(name => document.querySelector('#background-' + name).checked)) && document.activeElement.id === 'background-${name}' && api('connections').then(d => JSON.stringify([d.background.stay, d.background.login]) === ${JSON.stringify(JSON.stringify(both))})`); }
+  });
   await check('F12 the last page: Leaf ends when asked', async () => {
-    await view('settings'); await press('[data-panel="data"]'); await press('#quit-button'); await page.until(`document.querySelector('#confirm-dialog').open`); await press('#confirm-ok'); await page.until(`document.querySelector('.farewell')`); assert.match(await text('.farewell'), /学习记录已保存/);
+    await view('settings'); await press('[data-panel="start"]'); await press('#quit-button'); await page.until(`document.querySelector('#confirm-dialog').open`); await press('#confirm-ok'); await page.until(`document.querySelector('.farewell')`); assert.match(await text('.farewell'), /学习记录已保存/);
     for (let i = 0; i < 50 && leaf.child.exitCode === null; i++) await sleep(100); assert.equal(leaf.child.exitCode, 0);
   });
   if (process.argv.includes('--write')) { writeFileSync(file, JSON.stringify(seen, null, 1) + '\n'); console.log('baseline written: ' + Object.keys(seen).length + ' screens'); }

@@ -4,7 +4,7 @@ import json
 import sqlite3
 from pathlib import Path
 
-ROOT = Path(__file__).resolve().parent
+ROOT = Path(__file__).resolve().parents[1]
 
 def build():
     dest = ROOT / 'data' / 'dictionary.sqlite3'

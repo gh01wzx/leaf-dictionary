@@ -1,0 +1,51 @@
+#!/bin/bash
+# Starts Leaf on a Mac from this folder: ./start
+# The first time it downloads a Python of its own into build/python. Nothing is installed on the Mac itself.
+# Leaf then runs on its own: this terminal can be closed. Run ./start again to get its window back;
+# 设置 → 启动和退出 ends it, and decides whether it stays without a window and starts with the Mac.
+# With options (./start --help) it runs here, in the terminal, until Control-C.
+# Words, books and settings are kept apart, in ~/Documents/tools data/Leaf.
+set -euo pipefail
+cd "$(dirname "$0")"
+
+release=20261215
+version=3.12.16
+python="$PWD/build/python/bin/python3"
+unset PYTHONHOME PYTHONPATH      # only what is in this folder counts, whatever else the terminal has set up
+
+if [ "$("$python" -c 'import platform; print(platform.python_version())' 2>/dev/null)" != "$version" ]; then
+  case "$(uname -s) $(uname -m)" in
+    'Darwin arm64')  machine=aarch64; sum=8f49cf65aeaf5f9e412ba809c8fd298bdd062e51995dcbe68fc566d70495ead4 ;;
+    'Darwin x86_64') machine=x86_64;  sum=b97d29d167d50b9e266b853edfcf8a2ff7923fb063cdf72c7e8f62e4ea9fc2f6 ;;
+    *) echo './start 只用于 Mac。Windows 请双击 Leaf.exe。 · ./start is for a Mac; on Windows open Leaf.exe.' >&2; exit 1 ;;
+  esac
+  echo "第一次运行：下载 Python ${version}（约 23 MB），只放在 build/python 里…"
+  mkdir -p build
+  new="$(mktemp -d "$PWD/build/python-new.XXXXXX")"
+  trap 'rm -rf "${new:?}"' EXIT
+  curl -fL --retry 3 --progress-bar -o "$new/python.tar.gz" \
+    "https://github.com/astral-sh/python-build-standalone/releases/download/$release/cpython-$version%2B$release-$machine-apple-darwin-install_only.tar.gz" ||
+    { echo '下载没有成功。检查网络后再运行一次 ./start。' >&2; exit 1; }
+  echo "$sum  $new/python.tar.gz" | shasum -a 256 -c - >/dev/null 2>&1 || { echo '下载的文件不完整，请再运行一次 ./start。' >&2; exit 1; }
+  tar -xzf "$new/python.tar.gz" -C "$new"
+  if [ -e build/python ]; then mv build/python "$new/old"; fi      # an older one goes away with the rest
+  mv "$new/python" build/python
+  rm -rf "${new:?}"
+  trap - EXIT
+fi
+
+if [ $# -gt 0 ]; then exec "$python" server/app.py "$@"; fi
+
+nohup "$python" server/app.py >build/leaf.log 2>&1 </dev/null &
+leaf=$!
+for _ in $(seq 100); do
+  if curl -fs --noproxy '*' -m 2 -o /dev/null http://127.0.0.1:49183/api/health; then
+    echo 'Leaf 已打开，在后台运行，这个终端可以关掉。窗口关了以后，再运行 ./start 就会回来。'
+    exit 0
+  fi
+  kill -0 "$leaf" 2>/dev/null || break
+  sleep 0.2
+done
+echo 'Leaf 没有正常启动：' >&2
+tail -n 20 build/leaf.log >&2
+exit 1

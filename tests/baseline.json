@@ -212,11 +212,15 @@
   "radio 自动",
   "select 英语口音"
  ],
+ "settings-start": [
+  "button 退出",
+  "checkbox 关闭窗口后留在后台",
+  "checkbox 开机时自动启动"
+ ],
  "settings-data": [
   "a 导出备份",
   "button 合并备份",
   "button 完整恢复",
-  "button 退出",
   "file "
  ],
  "settings-keys": [],
@@ -440,6 +444,7 @@
   "number 每日新词数",
   "number 每日目标",
   "radio #%",
+  "tab 启动和退出",
   "tab 复习怎样安排",
   "tab 复习计划",
   "tab 外观与读音",

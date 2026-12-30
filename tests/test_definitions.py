@@ -4,8 +4,8 @@ from pathlib import Path
 import tempfile
 import unittest
 from unittest.mock import patch
+import helpers  # first: it puts server/ on sys.path
 import app
-import helpers
 
 
 class DefinitionTests(unittest.TestCase):

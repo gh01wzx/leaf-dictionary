@@ -4,8 +4,8 @@ from unittest.mock import patch
 import json
 import unittest
 
+import helpers  # first: it puts server/ on sys.path
 import app
-import helpers
 
 from fsrs import Card, Rating, State
 

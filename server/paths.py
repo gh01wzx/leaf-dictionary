@@ -4,13 +4,13 @@ import sys
 
 FROZEN = bool(getattr(sys, 'frozen', False))
 # Files bundled inside the program (web assets, licences) or the source tree.
-BUNDLE = Path(getattr(sys, '_MEIPASS', Path(__file__).resolve().parent))
+BUNDLE = Path(getattr(sys, '_MEIPASS', Path(__file__).resolve().parent.parent))
 
 
 def program_folder():
     """The folder the user sees: next to Leaf.exe, next to Leaf.app, or the project folder."""
     if not FROZEN:
-        return Path(__file__).resolve().parent
+        return BUNDLE
     executable = Path(sys.executable).resolve()
     # macOS: <folder>/Leaf.app/Contents/MacOS/Leaf -> <folder>
     if sys.platform == 'darwin' and executable.parent.name == 'MacOS' and executable.parents[1].name == 'Contents':

@@ -17,8 +17,8 @@ vendor/*
 # Personal learning data stays on this computer (Documents/tools data/Leaf;
 # user_data/ is where builds before 1.6 kept it)
 user_data/
-reviews/words-import-2026-11-02/after-import-backup.json
-reviews/words-import-2026-11-02/rehearsal/
+docs/reviews/words-import-2026-11-02/after-import-backup.json
+docs/reviews/words-import-2026-11-02/rehearsal/
 leaf-error.log
 
 # Local tooling and caches

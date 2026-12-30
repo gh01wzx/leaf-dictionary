@@ -39,7 +39,7 @@
 - [机器可读审查汇总](learner-audit.json)
 - [逐项修改与来源](learner-changes.jsonl)
 - [待核实用法清单](learner-review-queue.jsonl)
-- [编辑修订内容](../learner_corrections.py)
-- [原始发布包](../downloads/open-dictionary-v2/distribution.jsonl.gz)
+- [编辑修订内容](../../server/learner_corrections.py)
+- [原始发布包](../../data/open-dictionary-v2/distribution.jsonl.gz)
 
 原数据来自 [Open Dictionary v2.0](https://github.com/ahpxex/open-dictionary/releases/tag/v2.0)，上游为 Wiktionary 贡献者与 Wiktextract。本地衍生数据及修订内容按 [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/) 共享。词义修订参考 Collins 等词典的相应条目，未接入它们的完整商业词库；每项修改的链接见修改记录。

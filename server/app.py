@@ -76,6 +76,7 @@ import connections  # noqa: E402
 import hotkey  # noqa: E402
 import learning  # noqa: E402
 import memory_model  # noqa: E402
+import startup  # noqa: E402
 import study_backup  # noqa: E402
 import trouble  # noqa: E402
 import weread  # noqa: E402
@@ -2423,12 +2424,67 @@ def app_url(path=''):
     return f'http://127.0.0.1:{_server.server_port}{path}'
 
 
+def run_desktop(key):
+    """The tray icon while Leaf stays on without a window, with the hotkey when there is a key. Returns why the key cannot be used."""
+    helper = desktop_helper()
+    error = helper.start(key) if key else ''
+    if error or not key:
+        if _stay:
+            helper.start(None)
+        else:
+            helper.stop()
+        helper.error = error
+    return error
+
+
+# Leaf stays on when its last window closes, and starts with the computer: both on until the owner switches them off.
+# A double click on Leaf.app never reaches a second copy while the first one runs, so there it still ends with its window.
+CAN_STAY = startup.AVAILABLE and not (FROZEN and sys.platform == 'darwin')
+_stay = CAN_STAY
+
+
 def program_command(*arguments):
-    """This program with these arguments, as a command line for Windows."""
+    """This program with these arguments."""
     if FROZEN:
-        return hotkey.login_command([str(Path(sys.executable).resolve())], arguments)
+        return [str(Path(sys.executable).resolve()), *arguments]
     quiet = Path(sys.executable).with_name('pythonw.exe')
-    return hotkey.login_command([str(quiet if quiet.exists() else sys.executable), str(BUNDLE / 'app.py')], arguments)
+    return [str(quiet if quiet.exists() else sys.executable), str(Path(__file__).resolve()), *arguments]
+
+
+def background_info():
+    saved = connections.read(DATA_DIR)
+    # Only the real collection starts with the computer; for another folder (tests) the choice is just kept.
+    login = bool(startup.command()) if DATA_DIR == DEFAULT_DATA_DIR else saved.get('login', True) is True
+    return {'available':CAN_STAY, 'stay':CAN_STAY and saved.get('stay', True) is True, 'login':CAN_STAY and login}
+
+
+def change_background(data):
+    global _stay
+    if not CAN_STAY:
+        raise ValueError('从 Leaf.app 启动时不支持留在后台。')
+    if not data or any(name not in ('stay', 'login') or type(value) is not bool for name, value in data.items()):
+        raise ValueError('启动选项格式不正确。')
+    if 'login' in data and DATA_DIR == DEFAULT_DATA_DIR:
+        startup.set_command(program_command('--login') if data['login'] else [])
+    connections.change(DATA_DIR, **data)
+    if 'stay' in data:
+        _stay = data['stay']
+        if hotkey.AVAILABLE and _server and _server.presence:
+            keys = connections.read(DATA_DIR).get('hotkey') or {}
+            run_desktop(keys.get('key') if keys.get('on') else None)
+    return connection_info()
+
+
+def keep_login():
+    """Leaf starts with the computer unless that was switched off, and the entry follows the program when it moves."""
+    if not CAN_STAY:
+        return
+    wanted, present = program_command('--login'), startup.command()
+    if connections.read(DATA_DIR).get('login') is None:
+        startup.set_command(wanted)
+        connections.change(DATA_DIR, login=True)
+    elif present and present != wanted and (FROZEN or not all(Path(part).exists() for part in present if not part.startswith('--'))):
+        startup.set_command(wanted)
 
 
 def connection_info(_data=None):
@@ -2441,9 +2497,10 @@ def connection_info(_data=None):
                    'version':browser_link.extension_version(DATA_DIR), 'seen':saved.get('extension'),
                    'browsers':[{'id':name, 'name':browser_link.NAMES[name], 'store':bool(browser_link.STORE[name]['page'])} for name in browser_link.browsers()]},
         'hotkey':{'available':hotkey.AVAILABLE, 'on':bool(keys.get('on')), 'key':keys.get('key', hotkey.DEFAULT_KEY),
-                  'active':active, 'error':_desktop.error if _desktop else '', 'login':bool(hotkey.starts_at_login()),
+                  'active':active, 'error':_desktop.error if _desktop else '',
                   'choices':[{'id':ident, 'label':label} for ident, (label, _, _) in hotkey.KEYS.items()]},
         'weread':{'key':bool(saved.get('weread_key'))},
+        'background':background_info(),
     }
 
 
@@ -2487,21 +2544,18 @@ def change_hotkey(data):
     if not hotkey.AVAILABLE:
         raise ValueError('全局快捷键目前只支持 Windows。')
     current = {'on':False, 'key':hotkey.DEFAULT_KEY, **(connections.read(DATA_DIR).get('hotkey') or {})}
-    if 'on' in data and type(data['on']) is not bool or 'login' in data and type(data['login']) is not bool \
-            or data.get('key', current['key']) not in hotkey.KEYS:
+    if 'on' in data and type(data['on']) is not bool or data.get('key', current['key']) not in hotkey.KEYS:
         raise ValueError('快捷键选项格式不正确。')
     wanted = {'on':data.get('on', current['on']), 'key':data.get('key', current['key'])}
     if wanted['on']:
-        error = desktop_helper().start(wanted['key'])
+        error = run_desktop(wanted['key'])
         if error:
             if current['on']:
-                desktop_helper().start(current['key'])
+                run_desktop(current['key'])
             raise ValueError(error)
     elif _desktop:
-        _desktop.stop()
+        run_desktop(None)
     connections.change(DATA_DIR, hotkey=wanted)
-    if not wanted['on'] or 'login' in data:
-        hotkey.set_login(program_command('--background') if wanted['on'] and data.get('login') else '')
     return connection_info()
 
 
@@ -2590,7 +2644,7 @@ class Handler(BaseHTTPRequestHandler):
                              '/api/explain', '/api/rate', '/api/undo', '/api/undo-collection', '/api/sentence',
                              '/api/same-meaning', '/api/definition', '/api/delete', '/api/restore', '/api/toggle',
                              '/api/speech', '/api/presence', '/api/extra-new', '/api/connections', '/api/browser-link', '/api/browser-folder',
-                             '/api/hotkey', '/api/capture-next', '/api/capture-speech', '/api/capture-file', '/api/books', '/api/book-chapter',
+                             '/api/hotkey', '/api/background', '/api/capture-next', '/api/capture-speech', '/api/capture-file', '/api/books', '/api/book-chapter',
                              '/api/book-image', '/api/book-import', '/api/book-place', '/api/book-delete', '/api/weread',
                              '/api/book', '/api/book-cover', '/api/book-file', '/api/book-search', '/api/book-words', '/api/book-marks', '/api/book-details',
                              '/api/book-url', '/api/book-text', '/api/book-mark', '/api/book-lookup', '/api/text-words',
@@ -2753,7 +2807,7 @@ class Handler(BaseHTTPRequestHandler):
                 '/api/study-hint':study_service.letter, '/api/study-exposure':study_service.expose,
                 '/api/study-target':study_service.set_target, '/api/study-extra-new':study_service.add_new,
                 '/api/study-timing':study_service.feedback, '/api/study-report-feedback':study_service.report_feedback,
-                '/api/browser-link':connect_browser, '/api/browser-folder':show_extension, '/api/hotkey':change_hotkey, '/api/capture-next':inbox.after,
+                '/api/browser-link':connect_browser, '/api/browser-folder':show_extension, '/api/hotkey':change_hotkey, '/api/background':change_background, '/api/capture-next':inbox.after,
                 '/api/book-place':bookshelf.place, '/api/book-delete':bookshelf.delete, '/api/book-details':bookshelf.details,
                 '/api/book-url':bookshelf.add_url, '/api/book-text':bookshelf.add_text, '/api/book-mark':bookshelf.mark,
                 '/api/book-lookup':bookshelf.looked_up, '/api/text-words':bookshelf.text_words, '/api/weread':weread_service.answer,
@@ -2822,11 +2876,11 @@ class Presence:
     it is closed (a keepalive request on pagehide). A reload closes and reopens
     within the grace period, so it does not stop the service. If a window
     vanishes without saying goodbye (crash, killed browser) the service stops
-    after STALE seconds without a heartbeat. Closing the window therefore
-    really closes Leaf, and the next double-click starts the current build.
+    after STALE seconds without a heartbeat.
 
-    Two things keep it running without a window: the browser extension, for HOLD
-    seconds after each card, and the global hotkey (`resident`) as long as it is on.
+    Without a window it goes on while `resident` says so (the owner's setting, on
+    at first, or the global hotkey), for HOLD seconds after each card of the
+    browser extension, and after a sign-in until the first window has been open.
     """
     GRACE = 6
     STALE = 30 * 60
@@ -2860,7 +2914,7 @@ class Presence:
                 self.timer.cancel()
                 self.timer = None
             if state == 'open':
-                if not self.clients and self.until <= self.first_page:
+                if not self.clients and (self.until <= self.first_page or self.until == float('inf')):
                     self.until = 0    # the first page is here: from now on it decides
                 self.clients[client] = monotonic()
             else:
@@ -2871,7 +2925,7 @@ class Presence:
                     self.timer.start()
 
     def _unused(self):
-        """No page, no recent card and no hotkey. Call with the lock held."""
+        """No page, no recent card and no reason to stay. Call with the lock held."""
         return not self.clients and monotonic() >= self.until and not self.resident()
 
     def _stop_if_unused(self):
@@ -2910,7 +2964,7 @@ def compute_build_id():
         stat = Path(sys.executable).stat()
         return f'{VERSION}-{stat.st_size}-{int(stat.st_mtime)}'
     digest = hashlib.sha1()
-    sources = (*BUNDLE.glob('*.py'), *(BUNDLE / 'web').glob('*'), *(BUNDLE / 'vendor' / 'fsrs').glob('*.py'),
+    sources = (*(BUNDLE / 'server').glob('*.py'), *(BUNDLE / 'web').glob('*'), *(BUNDLE / 'vendor' / 'fsrs').glob('*.py'),
                CORE_LEDGER, VARIANTS_FILE, data_file('insights.json'), data_file('manifest.json'))
     for path in sorted(path for path in sources if path.is_file()):
         digest.update(path.read_bytes())
@@ -3049,32 +3103,33 @@ def keep_model_fresh():
 
 
 def start_connections(port):
-    """At launch: the hotkey when it is on, and the browser's link after Leaf has moved."""
+    """At launch: the tray icon and the hotkey, the start at sign-in, and the browser's link after Leaf has moved."""
     try:
         keys = connections.read(DATA_DIR).get('hotkey') or {}
-        if hotkey.AVAILABLE and keys.get('on') and keys.get('key') in hotkey.KEYS:
-            desktop_helper().start(keys['key'])
+        key = keys.get('key') if keys.get('on') and keys.get('key') in hotkey.KEYS else None
+        if hotkey.AVAILABLE and (key or _stay):
+            run_desktop(key)
         if DATA_DIR == DEFAULT_DATA_DIR:
             browser_link.refresh(DATA_DIR, port)
-            login = hotkey.starts_at_login()
-            if FROZEN and login and login != program_command('--background'):
-                hotkey.set_login(program_command('--background'))
+            keep_login()
     except OSError as error:
         request_logger(DATA_DIR).error('connections %s', type(error).__name__)
 
 
 def main():
-    global DATA_DIR, _server
+    global DATA_DIR, _server, _stay
     parser = argparse.ArgumentParser()
     parser.add_argument('--port', type=int, default=launch.PORT)
     parser.add_argument('--no-browser', action='store_true')
     parser.add_argument('--data-dir')
     parser.add_argument('--exit-when-closed', action='store_true', help='with --no-browser: still stop when the last page closes (tests)')
-    parser.add_argument('--background', action='store_true', help='no window: started by the browser extension or at sign-in')
+    parser.add_argument('--background', action='store_true', help='no window: started by the browser extension')
+    parser.add_argument('--login', action='store_true', help='no window, and wait for the first one: started at sign-in')
     # Older macOS passes -psn_… to apps opened from Finder.
     args = parser.parse_args([arg for arg in sys.argv[1:] if not arg.startswith('-psn_')])
     if args.data_dir:
         DATA_DIR = Path(args.data_dir).resolve()
+    args.background |= args.login
     args.no_browser |= args.background
     url = f'http://127.0.0.1:{args.port}'
     try:
@@ -3097,12 +3152,13 @@ def main():
     _server = server                   # `fail` answers the open window with it
     initialize()
     write_instance()
+    _stay = background_info()['stay']
     if not args.no_browser or args.exit_when_closed or args.background:
-        # Closing the last window stops the service (see Presence).
+        # What happens when the last window closes: see Presence.
         server.presence = Presence(lambda: threading.Thread(target=server.shutdown, daemon=True).start(),
-                                   resident=lambda: bool(_desktop and _desktop.key))
+                                   resident=lambda: _stay or bool(_desktop and _desktop.key))
         if args.background:
-            server.presence.hold()
+            server.presence.hold(float('inf') if args.login else None)
         threading.Thread(target=start_connections, args=(args.port,), daemon=True).start()
     threading.Thread(target=keep_model_fresh, daemon=True).start()
     if FROZEN and sys.platform == 'win32':
@@ -3144,7 +3200,7 @@ def fail(error):
         if _server.told.wait(25):
             threading.Event().wait(5)          # its style and icon, too
             return True
-    if FROZEN and sys.platform in ('win32', 'darwin') and '--background' not in sys.argv:
+    if FROZEN and sys.platform in ('win32', 'darwin') and not {'--background', '--login'} & set(sys.argv):
         alert(title + '\n\n' + '\n\n'.join(f'{n}. {step}' for n, step in enumerate(steps, 1)))
         return True
     return False

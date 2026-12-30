@@ -39,7 +39,7 @@ owner 要的是：**读完这一句，就知道这个词在描绘什么、几个
 1. **被隐藏的 8,801 条短语里约四成是真正需要讲的习语**（pay through the nose、wet behind the ears、there's no love lost between）。当时脚本看的是“旧稿写得差”，不是“这个短语不用讲”。
 2. **921 条名单不全**，名单外的多义短语也有不少只列义项的。
 3. （第 0 轮已清掉）**556 条以“同一个来源”开头**，其中一半是单义词。这是写给检查脚本看的套话，读者看不懂。
-4. **词源本地就有资料可查，以前没用**：`downloads/open-dictionary-v2/distribution.jsonl.gz` 里有词源原文，盖住 B 层 86%、A 层 66% 的词。salary 一直写着“盐钱”（上次改的是 etymology 那条），scat、hooker 的说法和资料不符（这三条第 0 轮已改）。
+4. **词源本地就有资料可查，以前没用**：`data/open-dictionary-v2/distribution.jsonl.gz` 里有词源原文，盖住 B 层 86%、A 层 66% 的词。salary 一直写着“盐钱”（上次改的是 etymology 那条），scat、hooker 的说法和资料不符（这三条第 0 轮已改）。
 5. **原流程送审的是旧稿**：`gist-sample --batch-file` 读的是台账里的旧文字，不是刚写好的那批。
 6. **第二次返工会漏**：`gist-repair --list` 会跳过所有已在 `rework-` 批次里的词，D 层那 999 条再也进不了队。
 7. **审查者和写作者都看不到哪些是常用义**：出块时【常用】标记被删了，长释义还在 80 字处截断（748 条）。
@@ -396,7 +396,7 @@ there's no love lost between|画:爱没有丢|容易读反：不是“爱没有�
 都改在 `scripts/definitions.py`，测试加在 `tests/test_gist_quality.py`。旧命令保持能用。**每一项都要对上“验收”里的数字；对不上先查原因，不要改数字。** 数字是 2026-12-22 在提交 41809f1 上用原型脚本跑出来的。
 
 **1. 资料索引 `gist-source --build`、`gist-source <词>`**
-- 逐行读 `downloads/open-dictionary-v2/distribution.jsonl.gz`，只留台账里有的词（用 `normalized_headword` 小写对应），写到 `definitions/inbox/source.json`（不进 git）。
+- 逐行读 `data/open-dictionary-v2/distribution.jsonl.gz`，只留台账里有的词（用 `normalized_headword` 小写对应），写到 `definitions/inbox/source.json`（不进 git）。
 - 每个词留：`etymologies` 的 `etymology_id`、`pos_members`、`text`；`etymology_note`（说明）；`memory_hook`（联想）；`pos_groups` 的 `etymology_id`、`proper_name`、各义项的 `priority`。
 - ⚑ 多源改成这样算：有 `core` 或 `common` 义项、不是专名、而且有词源原文的 `etymology_id` 不止一个。存回 `gist-tiers.json` 的 `multi`。
 - 验收：23,770 个词，其中 18,165 个有词源原文。⚑ 从 3,429 降到 1,618（B 1,238、D 189、C 73、A 56、E 54、P1 8）。mint、peer、seal、grave、clip、stunt 是 ⚑；abbot、agar、five 不是。

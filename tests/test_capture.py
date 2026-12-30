@@ -295,13 +295,16 @@ class HotkeyTests(TempData, unittest.TestCase):
             self.assertEqual(hotkey.clean_title(title), expected)
 
     def test_bad_choices_are_refused(self):
-        for data in ({'on':'yes'}, {'key':'ctrl+c'}, {'login':1}):
+        for data in ({'on':'yes'}, {'key':'ctrl+c'}):
             with self.assertRaises(ValueError):
                 app.change_hotkey(data)
+        for data in ({'login':1}, {'stay':'yes'}, {}, {'other':True}):
+            with self.assertRaises(ValueError):
+                app.change_background(data)
 
     @unittest.skipUnless(hotkey.AVAILABLE, 'Windows only')
     def test_the_icon_beside_the_clock_has_a_picture_for_every_scale(self):
-        ico = (Path(app.__file__).parent / 'icons' / 'leaf.ico').read_bytes()
+        ico = (app.BUNDLE / 'icons' / 'leaf.ico').read_bytes()
         for side, taken in ((16, 16), (20, 20), (24, 24), (30, 32), (32, 32), (40, 40), (56, 64), (400, 256)):
             picture = hotkey.icon_picture(ico, side)
             self.assertEqual((picture[:4], int.from_bytes(picture[16:20], 'big')), (b'\x89PNG', taken))

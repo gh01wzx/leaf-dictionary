@@ -884,7 +884,7 @@ document.addEventListener('click', async event => {
         restoreBackup = el.id === 'restore-button';
         return $('#import-file').click();
       case 'quit-button':
-        if (await confirmAction('退出 Leaf？', '学习记录已自动保存。直接关闭窗口也会退出；下次双击 Leaf 即可重新打开。', '退出')) {
+        if (await confirmAction('退出 Leaf？', '学习记录已自动保存。后台也会停止，下次启动 Leaf 即可重新打开。', '退出')) {
           await api('quit', {});
           document.body.innerHTML = '<div class="farewell"><div class="done"><h2>学习记录已保存</h2><p class="muted">本地服务已停止，可以关闭这个窗口了。</p></div></div>';
         }

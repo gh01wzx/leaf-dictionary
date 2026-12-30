@@ -19,7 +19,7 @@ try {
   await page.until(`document.querySelector('#toast').checkVisibility() && document.querySelector('#toast-text').textContent.includes('自动补存')`);
   const reached = await page.js(`Object.values(JSON.parse(localStorage.getItem('leaf-waiting-places')))[0].share`);
   assert.ok(reached > saved, `${reached} is further than ${saved}`);
-  again = spawn(process.env.PYTHON || (process.platform === 'win32' ? 'python' : 'python3'), [join(ROOT, 'app.py'), '--no-browser', '--port', port, '--data-dir', leaf.data], {cwd: ROOT, stdio: 'ignore'});
+  again = spawn(process.env.PYTHON || (process.platform === 'win32' ? 'python' : 'python3'), [join(ROOT, 'server', 'app.py'), '--no-browser', '--port', port, '--data-dir', leaf.data], {cwd: ROOT, stdio: 'ignore'});
   for (let i = 0; i < 100; i++) { try { if ((await fetch(leaf.url + '/api/health')).ok) break; } catch {} await sleep(100); }
   await page.js(`(reportPresence('open'), 1)`); await other.js(`(reportPresence('open'), 1)`);      // the next heartbeat, without waiting 20 seconds
   await page.until(`localStorage.getItem('leaf-waiting-places') === null && api('books').then(d => d.books.find(b => b.id === '${id}').share >= ${reached} - .01)`);

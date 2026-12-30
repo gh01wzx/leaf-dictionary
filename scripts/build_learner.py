@@ -15,12 +15,12 @@ import sys
 import zlib
 
 ROOT = Path(__file__).resolve().parents[1]
-sys.path.insert(0,str(ROOT))
+sys.path.insert(0,str(ROOT/'server'))
 from dictionary_engine import READABLE_ENTRIES
 from learner_corrections import (ADDITIONS, ALIASES, OVERVIEWS, SENSE_PATCHES,
     FIELD_ADDITIONS, REFERENCES, LICENSE_NOTICE, sense, FUNCTION_WORDS, FUNCTION_OVERVIEWS, function_sense)
 
-INPUT = ROOT/'downloads/open-dictionary-v2/distribution.jsonl.gz'
+INPUT = ROOT/'data/open-dictionary-v2/distribution.jsonl.gz'
 EXPECTED_ARCHIVE = '69af69cdc685b5dce465613d1cc8fffb598eb46714f57cf73bd6606c2ceb7e43'
 EXPECTED_CONTENT = '95026a4b78aa83f1f32481e8ff30ea3f7d942b648b3d6e66ef64ca3a194cb66e'
 LEGACY = {'obsolete','archaic','dated','rare'}
@@ -215,9 +215,9 @@ def build():
     db.commit()
     if db.execute('PRAGMA integrity_check').fetchone()[0]!='ok':raise RuntimeError('Built database failed integrity check')
     db.close();stage.replace(target)
-    (ROOT/'reviews/learner-audit.json').write_text(json.dumps(report,ensure_ascii=False,indent=2),encoding='utf-8')
+    (ROOT/'docs/reviews/learner-audit.json').write_text(json.dumps(report,ensure_ascii=False,indent=2),encoding='utf-8')
     for name,records in [('learner-changes.jsonl',events),('learner-review-queue.jsonl',flags)]:
-        with (ROOT/'reviews'/name).open('w',encoding='utf-8') as out:
+        with (ROOT/'docs/reviews'/name).open('w',encoding='utf-8') as out:
             for record in records:out.write(json.dumps(record,ensure_ascii=False)+'\n')
     (ROOT/'licenses/Open-Dictionary-CC-BY-SA-4.0.txt').write_text(LICENSE_NOTICE,encoding='utf-8')
     print(json.dumps(dict(counts)),flush=True)

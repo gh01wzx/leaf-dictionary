@@ -18,7 +18,7 @@ START = """Leaf
 
 
 def main():
-    version = re.search(r"^VERSION = '([^']+)'", (ROOT / 'app.py').read_text(encoding='utf-8'), re.M)[1]
+    version = re.search(r"^VERSION = '([^']+)'", (ROOT / 'server' / 'app.py').read_text(encoding='utf-8'), re.M)[1]
     target = ROOT / 'build' / f'Leaf-{version}-windows.zip'
     target.parent.mkdir(exist_ok=True)
     with zipfile.ZipFile(target, 'w', zipfile.ZIP_DEFLATED) as archive:

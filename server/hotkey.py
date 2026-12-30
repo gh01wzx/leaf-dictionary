@@ -1,8 +1,9 @@
 """A global hotkey for words in any Windows program (a PDF in WPS, an e-mail, a chat).
 
 Pressing it copies the selection, reads it, puts the old clipboard back and shows the small
-Leaf window beside the pointer. A tray icon shows that Leaf is running and can end it. Only
-ctypes and the documented Win32 calls are used; on other systems nothing here runs.
+Leaf window beside the pointer. A tray icon shows that Leaf is running and can end it; it is
+there without a hotkey, too, while Leaf stays on without a window. Only ctypes and the
+documented Win32 calls are used; on other systems nothing here runs.
 """
 import ctypes
 import os
@@ -22,7 +23,6 @@ KEYS = {   # name: label, modifiers, virtual key
 DEFAULT_KEY = 'alt+q'
 WINDOW_TITLE = 'Leaf 查词'
 WINDOW_SIZE = (460, 660)
-RUN_KEY, RUN_NAME = r'Software\Microsoft\Windows\CurrentVersion\Run', 'Leaf'
 # Ctrl+C there stops the running program instead of copying.
 TERMINALS = {'ConsoleWindowClass', 'CASCADIA_HOSTING_WINDOW_CLASS', 'mintty', 'PuTTY', 'VirtualConsoleClass'}
 PROGRAMS = re.compile(
@@ -331,7 +331,7 @@ class Helper:
         self.error = ''
 
     def start(self, key):
-        """Listen for this key; returns '' or why it cannot be used."""
+        """Show the tray icon and listen for this key (None: only the icon); returns '' or why it cannot be used."""
         with self.lock:
             self.stop()
             ready = threading.Event()
@@ -355,7 +355,7 @@ class Helper:
             self.thread = self.key = None
 
     def _run(self, key, ready):
-        label, modifiers, code = KEYS[key]
+        label, modifiers, code = KEYS[key] if key else ('', 0, 0)
         try:   # real pixels, so that the window lands beside the pointer on scaled screens
             user32.SetThreadDpiAwarenessContext(ctypes.c_void_p(-4))
         except AttributeError:
@@ -366,7 +366,7 @@ class Helper:
         window_class = WNDCLASS(lpfnWndProc=self._procedure, hInstance=instance, lpszClassName=name)
         user32.RegisterClassW(ctypes.byref(window_class))
         window = user32.CreateWindowExW(0, name, 'Leaf', 0, 0, 0, 0, 0, None, None, instance, None)
-        if not window or not user32.RegisterHotKey(window, 1, modifiers | MOD_NOREPEAT, code):
+        if not window or key and not user32.RegisterHotKey(window, 1, modifiers | MOD_NOREPEAT, code):
             self.error = f'{label} 已被其他程序占用，请换一个。' if window else '无法在后台运行快捷键。'
             if window:
                 user32.DestroyWindow(window)
@@ -376,7 +376,7 @@ class Helper:
         side = small_icon(window)
         picture = icon_picture(self.icon_bytes, side)
         self.icon = user32.CreateIconFromResourceEx(picture, len(picture), True, 0x00030000, side, side, 0)
-        self.tip = f'Leaf · {label} 查选中的词'
+        self.tip = f'Leaf · {label} 查选中的词' if key else 'Leaf'
         self.restarted = user32.RegisterWindowMessageW('TaskbarCreated')
         self.window = window
         self._tray(0)
@@ -465,33 +465,3 @@ class Helper:
                 window = find_window(WINDOW_TITLE)
         if window:
             bring_forward(window, (point.x, point.y))
-
-
-# ------------------------------------------------------------ start at login
-
-def login_command(program, arguments):
-    return ' '.join(f'"{part}"' for part in (*program, )) + ''.join(' ' + part for part in arguments)
-
-
-def starts_at_login():
-    if not AVAILABLE:
-        return ''
-    import winreg
-    try:
-        with winreg.OpenKey(winreg.HKEY_CURRENT_USER, RUN_KEY) as key:
-            return winreg.QueryValueEx(key, RUN_NAME)[0]
-    except OSError:
-        return ''
-
-
-def set_login(command):
-    """Start Leaf in the background when this Windows user signs in; '' stops doing so."""
-    import winreg
-    with winreg.CreateKey(winreg.HKEY_CURRENT_USER, RUN_KEY) as key:
-        if command:
-            winreg.SetValueEx(key, RUN_NAME, 0, winreg.REG_SZ, command)
-        else:
-            try:
-                winreg.DeleteValue(key, RUN_NAME)
-            except FileNotFoundError:
-                pass

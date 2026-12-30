@@ -108,7 +108,7 @@ class NamesTests(unittest.TestCase):
         self.assertEqual({name for name in defined - used if name not in scripts}, set())
 
     def test_no_rule_without_something_to_dress(self):
-        pages = ' '.join(path.read_text(encoding='utf-8') for pattern in ('*.js', '*.html') for path in (ROOT / 'web').glob(pattern)) + (ROOT / 'trouble.py').read_text(encoding='utf-8')
+        pages = ' '.join(path.read_text(encoding='utf-8') for pattern in ('*.js', '*.html') for path in (ROOT / 'web').glob(pattern)) + (ROOT / 'server' / 'trouble.py').read_text(encoding='utf-8')
         made = {'b-cap', 'b-li', 'b-pre', 'b-quote', 'd1', 'd2', 'd3', 'markedContent', *(f'tone-{number}' for number in range(6))}     # put together by a script or a book
         classes = {name for text in TEXT.values() for selector, _ in rules(text) for name in re.findall(r'\.([a-zA-Z][\w-]*)', selector)}
         self.assertEqual({name for name in classes - made if not re.search(rf'(?<![\w-]){re.escape(name)}(?![\w-])', pages)}, set())

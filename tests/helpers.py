@@ -3,7 +3,7 @@ from pathlib import Path
 import sys
 import tempfile
 
-sys.path.insert(0, str(Path(__file__).resolve().parents[1]))
+sys.path.insert(0, str(Path(__file__).resolve().parents[1] / 'server'))
 import app  # noqa: E402
 
 # No test may reach the owner's real data (Documents/tools data/Leaf) or migrate user_data.

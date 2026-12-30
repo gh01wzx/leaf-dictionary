@@ -14,7 +14,7 @@ ROOT = Path(__file__).resolve().parents[1]
 class CodeTests(helpers.TempData, unittest.TestCase):
     def test_no_name_is_defined_twice_in_one_scope(self):
         """A second definition replaces the first one for every caller, without an error."""
-        for path in [*ROOT.glob('*.py'), *ROOT.glob('scripts/*.py'), *ROOT.glob('tests/*.py')]:
+        for path in [*ROOT.glob('server/*.py'), *ROOT.glob('scripts/*.py'), *ROOT.glob('tests/*.py')]:
             tree = ast.parse(path.read_text(encoding='utf-8'))
             for scope in [tree] + [n for n in ast.walk(tree) if isinstance(n, ast.ClassDef)]:
                 names = Counter(n.name for n in scope.body if isinstance(n, (ast.FunctionDef, ast.ClassDef)))

@@ -9,7 +9,7 @@ from unittest import mock
 import zipfile
 import urllib.error
 import urllib.request
-sys.path.insert(0, str(Path(__file__).resolve().parents[1]))
+sys.path.insert(0, str(Path(__file__).resolve().parents[1] / 'server'))
 import app
 import helpers
 

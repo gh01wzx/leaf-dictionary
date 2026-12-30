@@ -10,4 +10,4 @@
 | `learner-review-queue.jsonl` | 仍待人工核实的疑似问题（同上生成） |
 | [words-import-2026-11-02/](words-import-2026-11-02/README.md) | 从旧笔记 `words.md` 导入 900 多个生词的核对记录 |
 
-生词本核心释义的整理记录在 [definitions/](../definitions/README.md)。
+生词本核心释义的整理记录在 [definitions/](../../definitions/README.md)。

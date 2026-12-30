@@ -1,14 +1,15 @@
 #!/bin/bash
 # Builds Leaf.app on a Mac and checks it. One command does everything:
-#   ./pack.sh              build Leaf.app next to data/ and smoke-test it on disposable data
-#   ./pack.sh --test       also run the unit and front-end tests first
-#   ./pack.sh --no-smoke   skip the packaged smoke test
-#   ./pack.sh --with-data  put the dictionaries inside Leaf.app (for the download: macOS runs a freshly
+#   ./scripts/pack.sh              build Leaf.app next to data/ and smoke-test it on disposable data
+#   ./scripts/pack.sh --test       also run the unit and front-end tests first
+#   ./scripts/pack.sh --no-smoke   skip the packaged smoke test
+#   ./scripts/pack.sh --with-data  put the dictionaries inside Leaf.app (for the download: macOS runs a freshly
 #                          downloaded app from another place, where a data folder beside it is not found)
-# PyInstaller goes into build/mac-venv, so the system Python stays untouched.
+# To run Leaf from this folder without building anything: ./start
+# PyInstaller goes into build/mac-venv, so the system Python stays untouched. The Python of ./start is used when it is there.
 # If packaging or the smoke test fails, the previous Leaf.app is restored.
 set -euo pipefail
-cd "$(dirname "$0")"
+cd "$(dirname "$0")/.."
 root="$PWD"
 started=$SECONDS
 run_tests=0
@@ -25,7 +26,7 @@ done
 step() { printf '\033[36m==> %s\033[0m\n' "$1"; }
 
 python=""
-for candidate in python3 python3.14 python3.13 python3.12 python3.11; do
+for candidate in "$root/build/python/bin/python3" python3 python3.14 python3.13 python3.12 python3.11; do
   if command -v "$candidate" >/dev/null 2>&1 && "$candidate" -c 'import sys; sys.exit(sys.version_info < (3, 11))' 2>/dev/null; then
     python="$candidate"
     break
@@ -87,9 +88,9 @@ PYTHONPATH="$root/vendor" "$venv/bin/python" -m PyInstaller --noconfirm --log-le
   --add-data "$root/licenses:licenses" --add-data "$root/definitions/core.json:definitions" \
   --add-data "$root/definitions/variants.json:definitions" --add-data "$root/definitions/gist.json:definitions" \
   ${with_data[@]+"${with_data[@]}"} \
-  "$root/app.py" || fail 'Packaging failed.'
+  "$root/server/app.py" || fail 'Packaging failed.'
 # The version for Finder; the signature covers it, so the app is signed again (on this Mac only, without an account).
-version="$(sed -n "s/^VERSION = '\(.*\)'/\1/p" app.py)"
+version="$(sed -n "s/^VERSION = '\(.*\)'/\1/p" server/app.py)"
 plist="$root/build/mac-dist/Leaf.app/Contents/Info.plist"
 plutil -replace CFBundleShortVersionString -string "$version" "$plist" && plutil -replace CFBundleVersion -string "$version" "$plist" || fail 'Could not write the version.'
 codesign --force --deep --sign - "$root/build/mac-dist/Leaf.app" 2>/dev/null && codesign --verify --deep --strict "$root/build/mac-dist/Leaf.app" || fail 'Could not sign Leaf.app.'

@@ -5,8 +5,8 @@ import unittest
 from unittest.mock import patch
 from uuid import uuid4
 
+import helpers  # first: it puts server/ on sys.path
 import app
-import helpers
 import learning
 
 

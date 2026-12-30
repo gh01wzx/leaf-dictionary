@@ -15,7 +15,7 @@ def text(version):
 
 
 if __name__ == '__main__':
-    version = re.search(r"^VERSION = '([^']+)'", (ROOT / 'app.py').read_text(encoding='utf-8'), re.M)[1]
+    version = re.search(r"^VERSION = '([^']+)'", (ROOT / 'server' / 'app.py').read_text(encoding='utf-8'), re.M)[1]
     (ROOT / 'build').mkdir(exist_ok=True)
     (ROOT / 'build' / 'version.txt').write_text(text(version), encoding='utf-8')
     print(f'Leaf {version}')

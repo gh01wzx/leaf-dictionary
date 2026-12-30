@@ -186,6 +186,7 @@
             <button role="tab" data-panel="connect">网页与收词</button>
             <button role="tab" data-panel="study">复习计划</button>
             <button role="tab" data-panel="look">外观与读音</button>
+            <button role="tab" data-panel="start">启动和退出</button>
             <button role="tab" data-panel="data">数据与备份</button>
             <button role="tab" data-panel="keys">操作和快捷键</button>
             <button role="tab" data-panel="how">复习怎样安排</button>
@@ -239,6 +240,11 @@
                 <select id="speech-accent" class="select" aria-label="英语口音"><option value="en-US">美式英语</option></select>
               </div>
             </article>
+            <article class="panel" id="panel-start" hidden>
+              <h2>启动和退出</h2>
+              <div id="background"></div>
+              <div class="setting"><div><strong>退出 Leaf</strong><p class="muted small">完全停止，后台也不留。学习记录会自动保存。</p></div><button class="button ghost danger" id="quit-button">退出</button></div>
+            </article>
             <article class="panel" id="panel-data" hidden>
               <h2>数据与备份</h2>
               <p class="muted">所有内容只保存在这台电脑上。备份包含生词、复习记录、阅读位置和划线，不包含书的文件；在新电脑上重新添加同一个文件，位置和划线会自己回来。</p>
@@ -249,7 +255,6 @@
                 <input type="file" id="import-file" accept=".json,.leafbackup,application/json,application/gzip" hidden>
               </div>
               <div id="app-info" class="info-list"></div>
-              <div class="setting"><div><strong>退出 Leaf</strong><p class="muted small">关闭窗口就会退出。开着全局快捷键时，关掉窗口后 Leaf 会留在后台。</p></div><button class="button ghost danger" id="quit-button">退出</button></div>
             </article>
             <article class="panel" id="panel-keys" hidden>
               <h2>怎么操作</h2>

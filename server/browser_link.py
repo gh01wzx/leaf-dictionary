@@ -191,8 +191,8 @@ def refresh(folder, port):
     current = registered(folder)
     if not current:
         return
-    if FROZEN and Path(current) != Path(sys.executable).resolve():
-        connect(folder, port)
+    if Path(current) != Path(sys.executable).resolve() if FROZEN else Path(current).parent == folder / 'browser':
+        connect(folder, port)             # from source: its script names the place of app.py and of Python
     install(folder)
 
 

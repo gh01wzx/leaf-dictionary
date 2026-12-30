@@ -1,11 +1,11 @@
 # Leaf — notes for AI agents
 
-Leaf is an English reader (books, PDFs, web articles) with an offline English → Chinese dictionary and FSRS vocabulary review, used by one person on Windows and macOS. Python standard-library HTTP server (`app.py`) + vanilla JS front end (`web/`), packaged into `Leaf.exe` (Windows) or `Leaf.app` (macOS) with PyInstaller. Replies and UI text are in Chinese.
+Leaf is an English reader (books, PDFs, web articles) with an offline English → Chinese dictionary and FSRS vocabulary review, used by one person on Windows and macOS. Python standard-library HTTP server (`server/app.py`) + vanilla JS front end (`web/`), packaged into `Leaf.exe` (Windows) or `Leaf.app` (macOS) with PyInstaller. Replies and UI text are in Chinese.
 
 ## Ground rules
 
 - **The personal data** (word list, review history, settings, backups) lives in `Documents/tools data/Leaf` (`paths.DEFAULT_DATA_DIR`), outside the repository. Builds before 1.6 kept it in `user_data/` beside the program; the first launch copies that folder over once (`migrate_legacy_data`) and leaves it as a backup. Never commit either, or anything generated from them except through the definitions workflow below; `user_data/` is git-ignored.
-- **Test against a copy of the data**, never the real collection: `python app.py --no-browser --port 49195 --data-dir <temp copy>`. Scripts that change the collection (`scripts/definitions.py apply / convert`) back it up first to `backups/` in the data folder.
+- **Test against a copy of the data**, never the real collection: `python server/app.py --no-browser --port 49195 --data-dir <temp copy>`. Scripts that change the collection (`scripts/definitions.py apply / convert`) back it up first to `backups/` in the data folder.
 - Big read-only dictionaries live in `data/` beside `Leaf.exe` / `Leaf.app`; they are not bundled into the program.
 - Work on `main`; push when the owner asks. Commit messages in English.
 
@@ -26,8 +26,11 @@ The ledger is bundled into the exe and shown for every word it covers, collected
 
 ## Layout
 
+The root holds only what is started or read first: `start` (Mac), `pack.cmd` (Windows build), `README.md`, `AGENTS.md`. Python modules live in `server/` and import each other by name; the paths below without a folder are there. New files go into a folder, never into the root.
+
 | Path | What |
 |---|---|
+| `start` | Runs Leaf from the folder on a Mac: downloads a pinned, checked Python into `build/python` the first time, then starts `server/app.py` on its own (`nohup`, output in `build/leaf.log`) and waits until it answers. macOS has bash 3.2: write `${name}` before Chinese text |
 | `app.py` | Server: lookup, base forms (`base_form`), collection, daily review task (`queue_counts`, `pick_next`, `rate`), stats, backups, window presence / single instance |
 | `dictionary_engine.py`, `learner_dictionary.py`, `learner_corrections.py` | Dictionary presentation from Open Dictionary (learner) + ECDICT |
 | `learning.py`, `study_backup.py` | Review protocol, queues, history, new-word plans, and portable review state |
@@ -38,6 +41,7 @@ The ledger is bundled into the exe and shown for every word it covers, collected
 | `weread.py` | WeRead highlights through the official gateway (table `weread_done`) |
 | `browser_link.py`, `extension/` | Native-messaging host that starts Leaf for the browser; the unpacked Edge/Chrome extension |
 | `hotkey.py`, `connections.py` | Windows global hotkey, tray icon and small window; per-computer settings in `connections.json` |
+| `startup.py` | Start at sign-in: a `Run` value on Windows, a LaunchAgent on macOS |
 | `trouble.py` | What the owner reads when the collection is empty, damaged, locked, newer or cannot be written: the cause, the newest usable backup and the steps. Leaf never starts an empty collection where backups with words exist, and `fail` in `app.py` shows the text in the window that is open already |
 | `launch.py` | First moments of an ordinary start: takes the port and opens the window before the slow imports; `sign_folder` / `sweep_folders`: Leaf.exe holds a mark in the folder it unpacked to, and a later start removes marked folders nobody holds (Windows lets a folder be renamed under a running program, so only the open mark protects it); `QUEUE`: how many requests may wait (the default 5 made pages stall for half a second or fail) |
 | `offline_speech.py`, `paths.py` | Offline speech (Windows System.Speech, macOS `say`); program / dictionary / personal-data locations (source and frozen) |
@@ -47,8 +51,8 @@ The ledger is bundled into the exe and shown for every word it covers, collected
 | `icons/`, `scripts/make_icons.mjs`, `scripts/version_info.py`, `scripts/build-requirements.txt` | Icons of the programs (drawn from `web/favicon.svg`), the version Windows shows, the one version of PyInstaller for every build (this computer has it in `vendor/`, git-ignored) |
 | `scripts/build_extension.py`, `docs/extension-store.md` | Zip and texts for the browsers' extension stores |
 | `docs/reading-experience.md` | How the reader's interactions were compared and chosen |
-| `scripts/build_learner.py`, `build_dictionary.py` | Rebuild `data/learner.sqlite3` / `data/dictionary.sqlite3` (not needed to run) |
-| `reviews/` | Audit records of the learner dictionary and the one-off word import |
+| `scripts/build_learner.py`, `scripts/build_dictionary.py` | Rebuild `data/learner.sqlite3` / `data/dictionary.sqlite3` (not needed to run) |
+| `docs/reviews/` | Audit records of the learner dictionary and the one-off word import |
 | `tests/` | `python -m unittest discover -s tests` and `node --test tests/test_requests.cjs tests/test_study.cjs tests/test_reading.cjs tests/test_window.cjs`; `python tests/packaged_smoke.py` runs the built exe; `node tests/service_gone.mjs` stops Leaf behind an open window; `node tests/baseline.mjs` plays every screen, key and mouse move in a real browser and compares the controls with `tests/baseline.json` (`--write` accepts a wanted change, `--shots DIR` keeps pictures) |
 
 ## Review model (keep consistent)
@@ -65,7 +69,7 @@ The ledger is bundled into the exe and shown for every word it covers, collected
 - Validated explicit example binding is necessary for assessed sentence cloze. Otherwise use the selected core meaning (or default common meaning) and the initial-letter cue. Possible synonym matches never prove equivalence.
 - Question state lives on the server and expires on study-day rollover. Submitted event IDs and request IDs are persistent. Undo restores the previous FSRS and auxiliary state and marks the event reverted. Seeing an answer cannot be undone.
 - Migrations, backups and imports preserve the older rows and current scheduler state. Additional tables are described in `study_backup.py`. Exercise data changes only on disposable copies.
-- Versioned assets (/app.js?v=<build>) are cached as immutable. Restart app.py after edits.
+- Versioned assets (/app.js?v=<build>) are cached as immutable. Restart `server/app.py` after edits.
 
 ## Collecting while reading (keep consistent)
 
@@ -74,7 +78,7 @@ The ledger is bundled into the exe and shown for every word it covers, collected
 - `extension/` is bundled into the program; `browser_link.install` copies it to `extension/` in the data folder (on connect, and at launch while connected), and the browser loads it from there. Its ID is fixed by `key` in the manifest; Leaf accepts that origin and the store IDs in `browser_link.STORE` only. The extension gets `CAPTURE_TOKEN`, which opens `CAPTURE_ROUTES`, `/api/capture-speech` and `/api/capture-file` only; never give it the page token.
 - Browsers refuse `edge://extensions` from outside and never install an unpacked extension silently, so 装到 Edge opens the guide `/install?in=edge` in that browser. With a store page in `STORE`, it opens that page instead.
 - `browser_link.serve_host` runs before the heavy imports in `app.py` and must write nothing but messages to stdout. Leaf writes the registry entries only when the owner presses 连接浏览器, and removes them on 断开.
-- `Presence`: card activity keeps the server for 20 minutes (`HOLD`), the hotkey keeps it until quit.
+- `Presence`: without a window Leaf goes on while `_stay` (设置 → 启动和退出, on by default) or the hotkey says so; card activity keeps it for 20 minutes (`HOLD`); started with `--login` it waits for its first window. The first ordinary start with the real data folder writes the sign-in entry (`keep_login`); a no is kept in `connections.json` (`login`, `stay`). A server on another data folder never touches the entry. `Leaf.app` has neither choice (`CAN_STAY`): macOS sends a double click to the copy that already runs.
 - WeRead's web reader draws text on a canvas: `weread-page.js` records the letters in the page's own world and rebuilds lines, paragraphs and punctuation. A double click on an English word is kept from WeRead's own dictionary panel; everything else stays WeRead's.
 - Network, only on the owner's action: `weread.py` (only `i.weread.qq.com`) and `books.fetch_page` (the address the owner typed). `translate.js` uses the browser's on-device translator and asks before its one download. The WeRead key is the owner's: stored with DPAPI in `connections.json`, never logged, exported or shown.
 - The new tables are additive and `SCHEMA_VERSION` is unchanged, so 1.6 can open the same data.
@@ -97,12 +101,12 @@ The ledger is bundled into the exe and shown for every word it covers, collected
 ## Build and release
 
 ```powershell
-.\pack          # build.ps1 via pack.cmd: installs PyInstaller if missing, builds Leaf.exe, runs tests/packaged_smoke.py
+.\pack          # scripts/build.ps1 via pack.cmd: installs PyInstaller if missing, builds Leaf.exe, runs tests/packaged_smoke.py
 .\pack -Test    # also runs the unit and node tests first; -NoSmoke skips the smoke test
 ```
 
-On macOS `./pack.sh` (`--test`, `--no-smoke`) does the same for `Leaf.app`, with PyInstaller in `build/mac-venv`; `Leaf.command` starts the source version. This Windows machine cannot run them: the `macos` job in `.github/workflows/leaf-checks.yml` (pull requests, or run it by hand with `gh workflow run leaf-checks.yml`) runs the tests and builds and smoke-tests `Leaf.app`.
+On macOS `./start` runs the source version, which is what the owner uses there; `./scripts/pack.sh` (`--test`, `--no-smoke`) builds `Leaf.app`, with PyInstaller in `build/mac-venv`. This Windows machine cannot run them: the `macos` job in `.github/workflows/leaf-checks.yml` (pull requests, or run it by hand with `gh workflow run leaf-checks.yml`) runs the tests and builds and smoke-tests `Leaf.app`.
 
-**Release** (when the owner asks): raise `VERSION`, write `docs/releases/v<version>.md`, push `main`, then push the tag `v<version>`. `.github/workflows/release.yml` builds both programs from the tag, unpacks each download in an empty folder and smoke-tests it there, and prepares a draft; look at it, then `gh release edit v<version> --draft=false --latest`. The Windows zip holds `Leaf.exe` and `data/`; the Mac app carries the dictionaries inside (`pack.sh --with-data`), because macOS starts a fresh download from another place.
+**Release** (when the owner asks): raise `VERSION`, write `docs/releases/v<version>.md`, push `main`, then push the tag `v<version>`. `.github/workflows/release.yml` builds both programs from the tag, unpacks each download in an empty folder and smoke-tests it there, and prepares a draft; look at it, then `gh release edit v<version> --draft=false --latest`. The Windows zip holds `Leaf.exe` and `data/`; the Mac app carries the dictionaries inside (`scripts/pack.sh --with-data`), because macOS starts a fresh download from another place.
 
-`Leaf.exe` stops when its last window closes, and a newer build replaces an older running one on launch, so the owner only needs to close and reopen the window after a rebuild. `build.ps1` renames a running `Leaf.exe` aside (`Leaf.old-*.exe`, deleted on a later build once unlocked) and restores it if packaging or the smoke test fails. The onefile exe spawns a child process: stop test instances with `taskkill /T`, not just the parent.
+A newer build replaces an older running one when `Leaf.exe` (or `./start`) is launched; opening the window from the tray icon keeps the old one. `scripts/build.ps1` renames a running `Leaf.exe` aside (`Leaf.old-*.exe`, deleted on a later build once unlocked) and restores it if packaging or the smoke test fails. The onefile exe spawns a child process: stop test instances with `taskkill /T`, not just the parent.

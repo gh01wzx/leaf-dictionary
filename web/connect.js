@@ -1,5 +1,5 @@
 'use strict';
-// Settings for collecting words while reading: browser extension, hotkey, WeRead key.
+// Settings of this computer: browser extension, hotkey, WeRead key; staying in the background and starting with the computer.
 const Connect = (() => {
   let info = null, timer = null, error = '', opened = null;
   const row = (title, note, control) => `<div class="setting"><div><strong>${title}</strong>${note}</div>${control}</div>`;
@@ -24,8 +24,13 @@ const Connect = (() => {
     const label = hotkey.choices.find(c => c.id === hotkey.key)?.label || '';
     const problem = error || (hotkey.on && !hotkey.active ? hotkey.error || '快捷键没有生效。' : '');
     return row('全局快捷键', small(hotkey.on ? `在任何软件里（比如 WPS 的 PDF）选中一个词或一整句，按 ${escapeHTML(label)}。Leaf 会留在后台，托盘里有它的图标，右键可以退出。` : '在 WPS 的 PDF 或别的软件里选中一个词或一整句，按快捷键就弹出查词小窗。打开后，关掉窗口 Leaf 也会留在后台。') +
-        (problem ? `<p class="error-text">${escapeHTML(problem)}</p>` : ''), `<span class="control-row">${choices}${toggle('hotkey-on', '全局快捷键', hotkey.on)}</span>`) +
-      (hotkey.on ? row('登录电脑时在后台启动', small('不打开窗口。这样开机后快捷键就能用。'), toggle('hotkey-login', '登录电脑时在后台启动', hotkey.login)) : '');
+        (problem ? `<p class="error-text">${escapeHTML(problem)}</p>` : ''), `<span class="control-row">${choices}${toggle('hotkey-on', '全局快捷键', hotkey.on)}</span>`);
+  }
+  function backgroundHTML({background, hotkey}) {
+    if (!background.available) return row('留在后台和开机启动', small('从 Leaf.app 打开时不支持，关掉窗口就会退出。在终端用 ./start 启动时可以用。'), '');
+    const back = hotkey.available ? '任务栏右下角有它的图标，双击打开，右键退出。' : '再启动一次 Leaf，窗口就会回来。';
+    return row('关闭窗口后留在后台', small(background.stay ? back : hotkey.on ? '全局快捷键开着时，Leaf 仍然会留在后台。' : '现在关掉最后一个窗口，Leaf 就会退出。'), toggle('background-stay', '关闭窗口后留在后台', background.stay)) +
+      row('开机时自动启动', small('登录电脑后在后台准备好，不打开窗口。'), toggle('background-login', '开机时自动启动', background.login));
   }
   function wereadHTML({weread}) {
     if (weread.key) return row('微信读书划线', small('Key 已保存在这台电脑上。在“阅读 → 微信读书划线”里查，只在你打开那一页时联网。'), '<button class="link-button" data-connect="weread-off">删除 Key</button>');
@@ -33,9 +38,11 @@ const Connect = (() => {
       `<form class="inline-field" id="weread-form"><label class="sr-only" for="weread-key">微信读书 Key</label><input id="weread-key" type="password" autocomplete="off" spellcheck="false" placeholder="wrk-…" maxlength="300"><button class="button secondary" type="submit">保存</button></form>`;
   }
   function render() {
-    const typed = $('#weread-key')?.value;
+    const typed = $('#weread-key')?.value, at = document.activeElement?.id;
     $('#connections').innerHTML = browserHTML(info) + hotkeyHTML(info) + wereadHTML(info);
+    $('#background').innerHTML = backgroundHTML(info);
     if (typed && $('#weread-key')) $('#weread-key').value = typed;
+    if (at && document.activeElement.id !== at) document.getElementById(at)?.focus({preventScroll: true});      // a switch drawn anew keeps the keyboard
   }
   async function load() {
     info = await api('connections');
@@ -73,7 +80,10 @@ const Connect = (() => {
     root.addEventListener('change', event => {
       if (event.target.id === 'hotkey-on') change('hotkey', {on: event.target.checked}, event.target.checked ? '' : '快捷键已关闭');
       if (event.target.id === 'hotkey-key') change('hotkey', {key: event.target.value});
-      if (event.target.id === 'hotkey-login') change('hotkey', {login: event.target.checked}, '已保存');
+    });
+    $('#background').addEventListener('change', event => {
+      const name = {'background-stay': 'stay', 'background-login': 'login'}[event.target.id];
+      if (name) change('background', {[name]: event.target.checked}, '已保存');
     });
     root.addEventListener('submit', async event => {
       event.preventDefault();

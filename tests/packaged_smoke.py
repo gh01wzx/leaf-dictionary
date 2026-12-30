@@ -19,7 +19,7 @@ BASE = 'http://127.0.0.1:49186'
 def ask_host(program, temp):
     """What the browser does for the extension: start the program with pipes and ask it for a running Leaf."""
     link = '49187'
-    sys.path.insert(0, str(ROOT))
+    sys.path.insert(0, str(ROOT / 'server'))
     import browser_link
     host = subprocess.Popen([*program, browser_link.EXTENSION_ORIGIN + '/', '--parent-window=0', '--port', link, '--data-dir', temp],
                             stdin=subprocess.PIPE, stdout=subprocess.PIPE)
@@ -72,10 +72,10 @@ def main():
     parser.add_argument('--allow-missing-voice', action='store_true')
     parser.add_argument('--program', type=Path, help='a program somewhere else, such as an unpacked download')
     args = parser.parse_args()
-    expected_version = re.search(r"^VERSION = '([^']+)'", (ROOT / 'app.py').read_text(encoding='utf-8'), re.M)[1]
+    expected_version = re.search(r"^VERSION = '([^']+)'", (ROOT / 'server' / 'app.py').read_text(encoding='utf-8'), re.M)[1]
     with tempfile.TemporaryDirectory(prefix='leaf-packaged-') as temp:
         packaged = args.program or (ROOT / 'Leaf.app' / 'Contents' / 'MacOS' / 'Leaf' if sys.platform == 'darwin' else ROOT / 'Leaf.exe')
-        program = [sys.executable, str(ROOT / 'app.py')] if args.source else [str(packaged)]
+        program = [sys.executable, str(ROOT / 'server' / 'app.py')] if args.source else [str(packaged)]
         process = subprocess.Popen([*program, '--no-browser', '--port', '49186', '--data-dir', temp])
         token = None
         def api(path, data=None):

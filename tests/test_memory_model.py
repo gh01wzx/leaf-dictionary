@@ -4,8 +4,8 @@ from random import Random
 import unittest
 from unittest.mock import patch
 
+import helpers  # first: it puts server/ on sys.path
 import app
-import helpers
 import memory_model
 
 DEFAULT = memory_model.DEFAULT_PARAMETERS

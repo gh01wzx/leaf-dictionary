@@ -36,7 +36,7 @@ jobs:
         shell: pwsh
         run: |
           python -m pip install -r scripts/build-requirements.txt
-          ./build.ps1 -NoSmoke
+          ./scripts/build.ps1 -NoSmoke
           python tests/packaged_smoke.py --allow-missing-voice
 
   macos:
@@ -62,9 +62,19 @@ jobs:
           name: screens-macos
           path: build/shots
           retention-days: 7
-      - name: Source smoke test
-        run: python tests/packaged_smoke.py --source --allow-missing-voice
+      - name: ./start brings its own Python, stays on, and starts at sign-in
+        run: |
+          ./start --help
+          build/python/bin/python3 tests/packaged_smoke.py --source --allow-missing-voice
+          answers() { for _ in $(seq 60); do curl -fs -m 2 http://127.0.0.1:49183/api/health && return; sleep 0.5; done; cat build/leaf.log; return 1; }
+          ./start && answers
+          agent="$HOME/Library/LaunchAgents/local.leaf.dictionary.plist"
+          for _ in $(seq 40); do [ -f "$agent" ] && break; sleep 0.5; done
+          plutil -p "$agent"
+          pkill -f server/app.py; sleep 2
+          launchctl bootstrap "gui/$(id -u)" "$agent" && answers
+          pkill -f server/app.py
       - name: Build and check the Mac app
         run: |
-          ./pack.sh --no-smoke
+          ./scripts/pack.sh --no-smoke
           python tests/packaged_smoke.py --allow-missing-voice

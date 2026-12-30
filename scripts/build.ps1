@@ -7,7 +7,7 @@
 param([switch]$Test, [switch]$NoSmoke)
 
 $ErrorActionPreference = 'Stop'
-$taskRoot = $PSScriptRoot
+$taskRoot = Split-Path -Parent $PSScriptRoot
 Set-Location -LiteralPath $taskRoot
 $started = Get-Date
 function Write-Step($text) { Write-Host "==> $text" -ForegroundColor Cyan }
@@ -64,7 +64,7 @@ try {
     python -m PyInstaller --noconfirm --log-level WARN --windowed --onefile --name Leaf --icon (Join-Path $taskRoot 'icons\leaf.ico') --version-file (Join-Path $taskRoot 'build\version.txt') --distpath $taskRoot `
       --workpath (Join-Path $taskRoot 'build') --specpath (Join-Path $taskRoot 'build') --paths (Join-Path $taskRoot 'vendor') `
       --hidden-import fsrs --exclude-module fsrs.optimizer --exclude-module torch --exclude-module pandas --exclude-module numpy `
-      @addData (Join-Path $taskRoot 'app.py')
+      @addData (Join-Path $taskRoot 'server\app.py')
   }
   if (-not $NoSmoke) {
     Write-Step 'Smoke-testing the packaged Leaf.exe on disposable data'
