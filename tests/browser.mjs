@@ -11,6 +11,9 @@ export const sleep = ms => new Promise(done => setTimeout(done, ms));
 const PROGRAMS = process.platform === 'win32'
   ? ['C:/Program Files (x86)/Microsoft/Edge/Application/msedge.exe', 'C:/Program Files/Microsoft/Edge/Application/msedge.exe', 'C:/Program Files/Google/Chrome/Application/chrome.exe']
   : ['/Applications/Google Chrome.app/Contents/MacOS/Google Chrome', '/Applications/Microsoft Edge.app/Contents/MacOS/Microsoft Edge', '/usr/bin/google-chrome', '/usr/bin/chromium'];
+/** The Python Leaf runs with: a Mac's own is too old for it, so there the one ./start has downloaded comes first. */
+const OWN = join(ROOT, 'build', 'python', 'bin', 'python3');
+export const PYTHON = process.env.PYTHON || (process.platform === 'win32' ? 'python' : existsSync(OWN) ? OWN : 'python3');
 const KEYS = {Escape: 27, Enter: 13, ArrowRight: 39, ArrowLeft: 37, ArrowDown: 40, ArrowUp: 38, Tab: 9, PageUp: 33, PageDown: 34, End: 35, Home: 36, ' ': 32};
 const MODIFIERS = {Alt: 1, Control: 2, Meta: 4, Shift: 8};
 
@@ -20,12 +23,11 @@ const freePort = () => new Promise(done => { const server = createServer(); serv
 /** Leaf from the source, on a free port, with an empty collection of its own. */
 export async function startLeaf(extra = []) {
   const data = mkdtempSync(join(tmpdir(), 'leaf-test-')), port = await freePort();
-  const python = process.env.PYTHON || (process.platform === 'win32' ? 'python' : 'python3');
-  const child = spawn(python, [join(ROOT, 'server', 'app.py'), '--no-browser', '--port', String(port), '--data-dir', data, ...extra], {cwd: ROOT, stdio: 'ignore'});
+  const child = spawn(PYTHON, [join(ROOT, 'server', 'app.py'), '--no-browser', '--port', String(port), '--data-dir', data, ...extra], {cwd: ROOT, stdio: 'ignore'});
   const url = `http://127.0.0.1:${port}`;
   for (let i = 0; ; i++) {
     try { if ((await fetch(url + '/api/health')).ok) break; } catch { /* not there yet */ }
-    if (i > 300 || child.exitCode !== null) throw new Error('Leaf did not start');
+    if (i > 300 || child.exitCode !== null) throw new Error(`Leaf did not start with ${PYTHON}. It needs Python 3.11 or newer: on a Mac run ./start once, or name one in PYTHON.`);
     await sleep(100);
   }
   const ended = new Promise(done => child.on('exit', done));

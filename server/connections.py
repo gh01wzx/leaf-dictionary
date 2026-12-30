@@ -6,6 +6,8 @@ not in the collection and not in its backups.
 import base64
 import json
 import os
+import secrets
+import subprocess
 import sys
 import threading
 import time
@@ -79,17 +81,49 @@ def _dpapi(name, raw):
         kernel.LocalFree(ctypes.cast(result.data, ctypes.c_void_p))
 
 
+KEYCHAIN = ()                                 # the user's own; the tests name one of theirs
+SERVICE = 'Leaf'
+
+
+def _keychain(command, *arguments):
+    """macOS encrypts what is in the keychain. Commands go in as text: arguments of a program can be read by others.
+    Everything in them is letters, digits and +/=, so nothing needs quoting but a keychain's own path."""
+    line = ' '.join((command, '-s', SERVICE, *arguments, *(f'"{path}"' for path in KEYCHAIN)))
+    try:
+        return subprocess.run(['/usr/bin/security', '-i'], input=line + '\n', capture_output=True, text=True, timeout=60).stdout.strip()
+    except (OSError, subprocess.TimeoutExpired):
+        return ''
+
+
 def protect(text):
+    """What to keep in connections.json for this secret: encrypted on Windows, on a Mac the name of its place in the keychain."""
     raw = text.encode('utf-8')
     if sys.platform == 'win32':
         return 'dpapi:' + base64.b64encode(_dpapi('CryptProtectData', raw)).decode('ascii')
+    if sys.platform == 'darwin':
+        stored = 'keychain:' + secrets.token_hex(8)
+        _keychain('add-generic-password', '-a', stored.partition(':')[2], '-w', base64.b64encode(raw).decode('ascii'))
+        if reveal(stored) != text:
+            raise ValueError('没能存进 Mac 的钥匙串。请确认“登录”钥匙串没有锁住，再试一次。')
+        return stored
     return 'plain:' + base64.b64encode(raw).decode('ascii')   # the file itself is private to the user
+
+
+def forget(stored):
+    """Remove what `protect` left outside connections.json."""
+    kind, _, value = (stored or '').partition(':')
+    if kind == 'keychain' and sys.platform == 'darwin' and value.isalnum():
+        _keychain('delete-generic-password', '-a', value)
 
 
 def reveal(stored):
     """The secret, or '' when it was stored by another account or computer."""
     try:
         kind, _, value = stored.partition(':')
+        if kind == 'keychain':
+            if sys.platform != 'darwin' or not value.isalnum():
+                return ''
+            value = _keychain('find-generic-password', '-a', value, '-w')
         raw = base64.b64decode(value)
         return (_dpapi('CryptUnprotectData', raw) if kind == 'dpapi' else raw).decode('utf-8')
     except (OSError, ValueError, AttributeError):

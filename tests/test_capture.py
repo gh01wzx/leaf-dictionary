@@ -3,6 +3,7 @@ import io
 import json
 from pathlib import Path
 import struct
+import subprocess
 import sys
 import tempfile
 import threading
@@ -285,8 +286,26 @@ class ConnectionTests(unittest.TestCase):
             connections.change(Path(temp), weread_key=None)
             self.assertEqual(connections.read(Path(temp)), {'other':1})
         self.assertEqual(connections.reveal('dpapi:bm90IG91cnM='), '')
+        for stored in ('keychain:0123456789abcdef', 'keychain:', 'keychain:a -w b'):
+            self.assertEqual(connections.reveal(stored), '')
         self.assertEqual(connections.reveal(''), '')
 
+
+    @unittest.skipUnless(sys.platform == 'darwin', 'the keychain of a Mac')
+    def test_a_mac_keeps_the_secret_in_a_keychain(self):
+        with tempfile.TemporaryDirectory() as temp:
+            chain = str(Path(temp) / 'a test.keychain')
+            subprocess.run(['security', 'create-keychain', '-p', 'test', chain], check=True)
+            self.addCleanup(subprocess.run, ['security', 'delete-keychain', chain], capture_output=True)
+            with mock.patch.object(connections, '_keychain', connections.use_keychain), mock.patch.object(connections, 'KEYCHAIN', (chain,)):
+                stored = connections.protect('wrk-secret-123')
+                self.assertRegex(stored, r'^keychain:[0-9a-f]{16}$')
+                self.assertEqual(connections.reveal(stored), 'wrk-secret-123')
+                connections.forget(stored)
+                self.assertEqual(connections.reveal(stored), '')
+                with mock.patch.object(connections.subprocess, 'run', side_effect=OSError), self.assertRaisesRegex(ValueError, '钥匙串'):
+                    connections.protect('wrk-secret-123')
+            subprocess.run(['security', 'delete-keychain', chain], check=True)
 
     def test_settings_survive_being_read_while_they_change(self):
         """Windows refuses to replace a file that is open: a change got lost, or was built on nothing and dropped the rest."""
@@ -579,8 +598,12 @@ class WeReadTests(TempData, unittest.TestCase):
         ask({'action':'done', 'ids':['x_1'], 'undo':True})
         self.assertFalse(any(i['done'] for i in ask({'action':'highlights', 'book':'1'})['items']))
         self.assertEqual({url for url, _, _ in self.calls}, {weread.GATEWAY})
+        first = connections.read(app.DATA_DIR)['weread_key']
+        ask({'action':'save-key', 'key':'wrk-abcdefgh12'})
         ask({'action':'forget-key'})
         self.assertFalse(app.connection_info()['weread']['key'])
+        if sys.platform == 'darwin':
+            self.assertEqual(connections.reveal(first), '', 'an older key does not stay in the keychain')
 
     def test_the_key_is_in_no_backup(self):
         app.weread_service.answer({'action':'save-key', 'key':'wrk-abcdefgh12'})

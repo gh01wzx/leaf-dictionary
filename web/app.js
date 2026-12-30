@@ -66,6 +66,8 @@ if (MAC) {
   $$('[data-mod]').forEach(el => { el.textContent = KEY_MOD; }); $$('[data-alt]').forEach(el => { el.textContent = KEY_ALT; });
   $$('[title*="Ctrl+"]').forEach(el => { el.title = el.title.replace('Ctrl+', KEY_MOD); });
 }
+/** The key belongs to an input method: Enter takes its letters over, Esc drops them. A Mac passes these keys on to the page, Windows does not. */
+function composing(event) { return event.isComposing || event.keyCode === 229; }
 function decorate(root = document) { root.querySelectorAll('[data-icon]').forEach(el => { el.innerHTML = icon(el.dataset.icon); }); }
 
 const token = $('meta[name="leaf-token"]').content;
@@ -979,6 +981,7 @@ window.addEventListener('pagehide', stopSpeech);
 window.addEventListener('hashchange', () => { const v = location.hash.slice(1); if (v !== currentView || Reader.isOpen) navigate(v); });
 
 document.addEventListener('keydown', event => {
+  if (composing(event)) return;
   if (event.key === 'Escape') stopSpeech();
   if (event.repeat || anyDialogOpen() || Reader.isOpen) return;
   const mod = event.ctrlKey || event.metaKey;

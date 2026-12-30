@@ -3,6 +3,7 @@
 (() => {
   const $ = selector => document.querySelector(selector), P = LeafPassage;
   const token = $('meta[name="leaf-token"]').content, api = LeafRequests.createClient(token);
+  const inMenu = new URLSearchParams(location.search).get('in') === 'menu';      // under the icon in a Mac's menu bar (menubar.py)
   let source = '', sentence = '', seen = null, player = null, current = null;
   try { const theme = localStorage.getItem('leaf-theme'); if (theme === 'light' || theme === 'dark') document.documentElement.dataset.theme = theme; } catch {}
 
@@ -66,12 +67,16 @@
   });
   addEventListener('keydown', event => {
     const typing = ['INPUT', 'TEXTAREA'].includes(document.activeElement?.tagName);
+    if (event.isComposing || event.keyCode === 229) return;      // an input method's own Enter or Esc
     if (event.key === 'Escape') { window.close(); return; }
     if (!typing && card.key(event)) event.preventDefault();
   });
 
+  // Under the icon there is no hotkey to wait for. The window is only hidden when it closes: opened again, it is ready for the next word.
+  const ready = () => { if (!document.hidden) { $('#word').focus(); $('#word').select(); } };
+  if (inMenu) { document.addEventListener('visibilitychange', ready); addEventListener('focus', ready); ready(); }
   // Wait for the next press of the hotkey while this window stays open.
-  (async () => {
+  else (async () => {
     let failures = 0;
     while (failures < 5) {
       try {

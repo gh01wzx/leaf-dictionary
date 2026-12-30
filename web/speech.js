@@ -1,5 +1,5 @@
 'use strict';
-// Windows offline audio: one active player, bounded cache, shared voice discovery.
+// Offline audio from the computer's own voices: one active player, bounded cache, shared voice discovery.
 let speechAccent='en-US', speechInfo=null, speechRequest=0, speechController=null, speechPlayer=null, speechURL=null, speechButton=null;
 const speechCache=new Map();
 try { speechAccent=localStorage.getItem('leaf-speech-accent') || 'en-US'; } catch {}
@@ -8,7 +8,7 @@ function pronunciationControls(word, compact=false) {
 }
 // A spelling question asks the server for its own answer's sound, so the word never reaches the page first.
 function questionSpeechControls() {
-  return `<span class="speech"><button type="button" class="speech-button" data-speak-question="1" aria-label="听读音" title="听读音（P，输入时 Alt+P）">${icon('speaker')}</button><button type="button" class="speech-button speech-slow" data-speak-question="1" data-slow="true" aria-label="慢速听读音" title="慢速朗读">慢</button></span>`;
+  return `<span class="speech"><button type="button" class="speech-button" data-speak-question="1" aria-label="听读音" title="听读音（P，输入时 ${MAC ? '⌥P' : 'Alt+P'}）">${icon('speaker')}</button><button type="button" class="speech-button speech-slow" data-speak-question="1" data-slow="true" aria-label="慢速听读音" title="慢速朗读">慢</button></span>`;
 }
 function stopSpeech() {
   speechRequest++;

@@ -294,7 +294,8 @@ textarea { width: 100%; resize: vertical; line-height: 1.55; }
 .headword { font: 500 var(--t-hero)/1.15 var(--font-head); letter-spacing: -.02em; word-break: break-word; }
 .headword:focus, .review-answer:focus { outline: none; }
 .word-meta { display: flex; flex-wrap: wrap; gap: var(--s4) var(--s12); align-items: center; margin-top: var(--s4); color: var(--text-3); font-size: var(--t-label); }
-.phonetic { font-family: "Segoe UI", "Lucida Sans Unicode", "Arial Unicode MS", var(--font-en); color: var(--text-2); }
+/* Fonts that put the tie of t͡ʃ over its two letters; Arial Unicode MS, on every Mac, does not. */
+.phonetic { font-family: "Segoe UI", "Lucida Grande", "Lucida Sans Unicode", "Helvetica Neue", var(--font-en); color: var(--text-2); }
 .speech { display: inline-flex; gap: var(--s2); }
 .speech-button { display: inline-grid; place-items: center; min-width: var(--high-s); height: var(--high-s); padding: 0 var(--s8); border: 1px solid var(--hairline-strong); border-radius: var(--round); background: transparent; color: var(--accent); font-size: var(--t-micro); font-weight: 600; }
 .speech-button:hover { background: var(--accent-soft); }

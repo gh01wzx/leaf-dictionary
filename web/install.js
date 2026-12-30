@@ -18,6 +18,7 @@ if (!/^zh/.test(navigator.language)) {
   document.querySelectorAll('.dev-name').forEach(el => { el.textContent = 'Developer mode'; });
   $('load-name').textContent = 'Load unpacked';
 }
+if (mac) $('paste').innerHTML = '在弹出的窗口里按 <kbd>⇧</kbd> <kbd>⌘</kbd> <kbd>G</kbd>，粘贴，回车，再点“选择”';
 if (mac) document.querySelectorAll('kbd, .alt').forEach(el => { el.textContent = {Ctrl: '⌘', Alt: '⌥', Shift: '⇧'}[el.textContent] || el.textContent; });
 
 const problem = text => { $('problem').textContent = text; $('problem').hidden = !text; };

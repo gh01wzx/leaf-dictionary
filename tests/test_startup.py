@@ -65,7 +65,8 @@ class ChoiceTests(TempData, unittest.TestCase):
     def test_the_first_start_switches_it_on_and_a_no_is_kept(self):
         app.keep_login()
         self.assertEqual(self.entry, app.program_command('--login'))
-        self.assertEqual(app.background_info(), {'available':True, 'stay':True, 'login':True})
+        self.assertEqual(app.background_info(), {'available':True, 'stay':True, 'login':True,
+                                                 'icon':{'win32':'tray', 'darwin':'menu'}.get(sys.platform, '')})
         self.assertFalse(app.change_background({'login':False})['background']['login'])
         app.keep_login()
         self.assertEqual(self.entry, [])

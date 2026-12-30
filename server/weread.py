@@ -68,12 +68,17 @@ class Highlights:
         if not KEY.fullmatch(key):
             raise ValueError('Key 的格式不对。它以 wrk- 开头，请完整复制。')
         request(key, '/user/notebooks', count=1)    # a wrong key is reported now, not at the first use
-        connections.change(self.app.DATA_DIR, weread_key=connections.protect(key))
+        self._keep(connections.protect(key))
         return {'key':True}
 
     def forget_key(self, _data):
-        connections.change(self.app.DATA_DIR, weread_key=None)
+        self._keep(None)
         return {'key':False}
+
+    def _keep(self, stored):
+        before = connections.read(self.app.DATA_DIR).get('weread_key')
+        connections.change(self.app.DATA_DIR, weread_key=stored)
+        connections.forget(before)
 
     def ask(self, api_name, **parameters):
         key = self.key()

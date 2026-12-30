@@ -158,6 +158,11 @@ try {
     for (const key of ['a', 'ArrowLeft', 'PageUp']) await moves(() => page.key(key), key, false);
     assert.equal(await place(), start);
     await moves(() => page.send('Input.dispatchMouseEvent', {type: 'mouseWheel', x: 420, y: 420, deltaX: 0, deltaY: 120}), 'wheel');
+    // A push on a touchpad goes on for a second after the fingers have left it, and turns one page.
+    await page.key('Home'); await sleep(200); const first = await place(); await page.key('d'); await sleep(300); const one = await place() - first; await page.key('a'); await sleep(300);
+    await page.js(`new Promise(done => { const el = document.querySelector('#book-page'), start = performance.now(), roll = () => { const t = performance.now() - start, size = t < 100 ? t * .4 : 40 * Math.exp((100 - t) / 325);
+      if (t > 100 && size < 1) return done(true); el.dispatchEvent(new WheelEvent('wheel', {deltaX: size, bubbles: true, cancelable: true})); setTimeout(roll, 16); }; roll(); })`);
+    await sleep(300); assert.equal(await place() - first, one, 'one push, one page'); await page.key('Home'); await sleep(200);
     await moves(() => page.drag([600, 430], [260, 434], {button: 'right'}), 'right button drawn to the left');
     await moves(() => page.drag([300, 430], [660, 434], {button: 'right'}), 'right button drawn to the right', false);
     await moves(() => press('#page-after'), 'button for the next page');
@@ -264,8 +269,23 @@ try {
     for (const choice of await grounds()) assert.equal(/, 0\) |rgb\(255, 255, 255\) |rgb\(0, 0, 0\) /.test(choice), !choice.endsWith('true'), choice);
     await page.send('Emulation.setEmulatedMedia', {features: moving}); await press('[data-panel="study"]');
   });
+  await check('Enter and Esc of a Chinese input method stay with it', async () => {
+    await page.go(leaf.url); await view('review');
+    await page.js(`(() => { window.sent = []; window.kept = [checkCloze, review.card]; checkCloze = () => sent.push(document.querySelector('#cloze-input').value);
+      const field = Object.assign(document.createElement('input'), {id: 'cloze-input'}); document.querySelector('#view-review').append(field); review.card = {mode: 'cloze'}; field.focus(); })()`);
+    await page.send('Input.imeSetComposition', {text: 're luc tant', selectionStart: 11, selectionEnd: 11}); await page.key('Enter'); await sleep(60);
+    assert.deepEqual(await page.js('sent'), [], 'Enter takes the letters over, it does not answer');
+    await page.send('Input.imeSetComposition', {text: '', selectionStart: 0, selectionEnd: 0}); await page.type('reluctant'); await page.key('Enter'); await sleep(60);
+    assert.deepEqual(await page.js('sent'), ['reluctant']);
+    await page.js(`document.querySelector('#cloze-input').remove(); [checkCloze, review.card] = kept`);
+    await view('read'); await press('#now-book button, #book-list .book-open'); await page.until('Reader.isOpen'); await sleep(500); await press('#reader-find'); await page.until(`document.activeElement.id === 'find-text'`);
+    await page.send('Input.imeSetComposition', {text: 'gu', selectionStart: 2, selectionEnd: 2}); await page.key('Escape'); await sleep(60); assert.equal(await page.js('document.activeElement.id'), 'find-text');
+    await page.send('Input.imeSetComposition', {text: '', selectionStart: 0, selectionEnd: 0}); await page.js(`Reader.close({back: false})`); await view('read');
+  });
   await check('F13 the small window and the guide', async () => {
-    await page.go(leaf.url + '/capture'); await screen('capture'); await page.go(leaf.url + '/install?in=edge'); await screen('install'); await page.go(leaf.url);
+    await page.go(leaf.url + '/capture'); await screen('capture');
+    await page.go(leaf.url + '/capture?in=menu'); assert.equal(await page.js(`document.activeElement.id + document.querySelector('#hint').textContent`), 'word', 'under the menu bar icon it is ready to type, with no word about a hotkey');
+    await page.go(leaf.url + '/install?in=edge'); await screen('install'); await page.go(leaf.url);
   });
   await check('F13 the small window says so when a word cannot be heard', async () => {
     await page.go(leaf.url + '/capture'); await page.js(`(() => { const real = fetch; window.fetch = (to, more) => String(to).includes('/api/speech') ? Promise.resolve(new Response('{"error": "这台电脑没有英语声音。"}', {status: 503})) : real(to, more); document.querySelector('#word').value = 'harbour'; document.querySelector('#ask').requestSubmit(); })()`);
@@ -274,7 +294,7 @@ try {
   await check('a Mac shows the names of its own keys', async () => {
     await page.send('Emulation.setUserAgentOverride', {userAgent: await page.js('navigator.userAgent'), platform: 'MacIntel'}); await page.go(leaf.url); await view('settings'); await press('[data-panel="keys"]');
     const keys = await text('#panel-keys'); assert.match(keys, /⌘\s*\+\s*Z/); assert.match(keys, /⌥\s*\+\s*P/); assert.match(await page.js(`document.querySelector('#reader-find').title`), /⌘F/);
-    await page.go(leaf.url + '/install?in=chrome'); assert.match(await page.js(`document.body.textContent`), /⌘ T[^]*按住 ⌥ 再点[^]*⌥ ⇧ L/);
+    await page.go(leaf.url + '/install?in=chrome'); assert.match(await page.js(`document.body.textContent`), /⌘ T[^]*⇧ ⌘ G[^]*按住 ⌥ 再点[^]*⌥ ⇧ L/);
     await page.send('Emulation.setUserAgentOverride', {userAgent: await page.js('navigator.userAgent'), platform: 'Win32'}); await page.go(leaf.url); await view('settings'); await press('[data-panel="study"]');
   });
   await check('F20 a backup goes out and comes back', async () => {

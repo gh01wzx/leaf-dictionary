@@ -271,7 +271,7 @@ function playReviewAudio() {
 }
 
 document.addEventListener('keydown', event => {
-  if (event.target.id === 'extra-count' && event.key === 'Enter' && !event.repeat) $('[data-extra-new]')?.click();
+  if (event.target.id === 'extra-count' && event.key === 'Enter' && !event.repeat && !composing(event)) $('[data-extra-new]')?.click();
 });
 document.addEventListener('change', event => {
   if (event.target.id === 'extra-count') setExtraCount(event.target.value);

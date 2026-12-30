@@ -31,7 +31,9 @@ import os
 from pathlib import Path
 import re
 import secrets
+import selectors
 import shutil
+import signal
 import socket
 import socketserver
 import sqlite3
@@ -76,6 +78,7 @@ import connections  # noqa: E402
 import hotkey  # noqa: E402
 import learning  # noqa: E402
 import memory_model  # noqa: E402
+import menubar  # noqa: E402
 import startup  # noqa: E402
 import study_backup  # noqa: E402
 import trouble  # noqa: E402
@@ -87,7 +90,7 @@ from learner_dictionary import info as learner_info  # noqa: E402
 from learner_dictionary import stored_explanation  # noqa: E402
 from offline_speech import SpeechUnavailable, pronounce, speech_status  # noqa: E402
 
-VERSION = '2.4.0'
+VERSION = '2.5.0'
 APP_ID = 'leaf-offline-dictionary-v1'
 TOKEN = secrets.token_urlsafe(32)
 # The browser extension gets this one instead: it opens the CAPTURE_ROUTES and nothing else.
@@ -2319,7 +2322,7 @@ weread_service = weread.Highlights(sys.modules[__name__])
 SCRIPT = 'text/javascript; charset=utf-8'
 ASSETS = {'/':('index.html', 'text/html; charset=utf-8'), '/app.js':('app.js', SCRIPT),
     '/capture':('capture.html', 'text/html; charset=utf-8'), '/capture.js':('capture.js', SCRIPT), '/capture.css':('capture.css', 'text/css; charset=utf-8'),
-    '/passage.js':('passage.js', SCRIPT), '/marks.js':('marks.js', SCRIPT), '/card.js':('card.js', SCRIPT), '/reader.js':('reader.js', SCRIPT),
+    '/passage.js':('passage.js', SCRIPT), '/marks.js':('marks.js', SCRIPT), '/wheel.js':('wheel.js', SCRIPT), '/card.js':('card.js', SCRIPT), '/reader.js':('reader.js', SCRIPT),
     '/connect.js':('connect.js', SCRIPT), '/window.js':('window.js', SCRIPT), '/motion.js':('motion.js', SCRIPT), '/groups.js':('groups.js', SCRIPT), '/pages.js':('pages.js', SCRIPT), '/shelf.js':('shelf.js', SCRIPT), '/translate.js':('translate.js', SCRIPT),
     '/reader.css':('reader.css', 'text/css; charset=utf-8'),
     '/install':('install.html', 'text/html; charset=utf-8'), '/install.js':('install.js', SCRIPT), '/install.css':('install.css', 'text/css; charset=utf-8'),
@@ -2409,7 +2412,10 @@ _server = None    # the running server, for the routes and the tray icon
 
 
 def desktop_helper():
+    """The icon beside the clock: with the hotkey in the tray of Windows, for looking words up in the menu bar of a Mac."""
     global _desktop
+    if _desktop is None and MENU_BAR:
+        _desktop = menubar.Helper(page=app_url('/capture?in=menu'), open_leaf=lambda: open_app(app_url()), quit_leaf=lambda: _server.shutdown())
     if _desktop is None and hotkey.AVAILABLE:
         _desktop = hotkey.Helper(icon=(BUNDLE / 'icons' / 'leaf.ico').read_bytes(), on_text=inbox.put,
             open_card=lambda: open_app(app_url('/capture'), hotkey.WINDOW_SIZE), open_leaf=lambda: open_app(app_url()),
@@ -2441,6 +2447,7 @@ def run_desktop(key):
 # A double click on Leaf.app never reaches a second copy while the first one runs, so there it still ends with its window.
 CAN_STAY = startup.AVAILABLE and not (FROZEN and sys.platform == 'darwin')
 _stay = CAN_STAY
+MENU_BAR = CAN_STAY and menubar.AVAILABLE
 
 
 def program_command(*arguments):
@@ -2455,7 +2462,8 @@ def background_info():
     saved = connections.read(DATA_DIR)
     # Only the real collection starts with the computer; for another folder (tests) the choice is just kept.
     login = bool(startup.command()) if DATA_DIR == DEFAULT_DATA_DIR else saved.get('login', True) is True
-    return {'available':CAN_STAY, 'stay':CAN_STAY and saved.get('stay', True) is True, 'login':CAN_STAY and login}
+    return {'available':CAN_STAY, 'stay':CAN_STAY and saved.get('stay', True) is True, 'login':CAN_STAY and login,
+            'icon':'tray' if hotkey.AVAILABLE else 'menu' if MENU_BAR else ''}
 
 
 def change_background(data):
@@ -2469,9 +2477,9 @@ def change_background(data):
     connections.change(DATA_DIR, **data)
     if 'stay' in data:
         _stay = data['stay']
-        if hotkey.AVAILABLE and _server and _server.presence:
+        if (hotkey.AVAILABLE or MENU_BAR) and _server and _server.presence:
             keys = connections.read(DATA_DIR).get('hotkey') or {}
-            run_desktop(keys.get('key') if keys.get('on') else None)
+            run_desktop(keys.get('key') if hotkey.AVAILABLE and keys.get('on') else None)
     return connection_info()
 
 
@@ -3053,6 +3061,41 @@ class Server(ThreadingHTTPServer):
     allow_reuse_address = False        # launch.claim says why
     request_queue_size = launch.QUEUE
 
+    def __init__(self, *arguments, **options):
+        self._ended = threading.Event()
+        self._bell, self._ear = socket.socketpair()       # shutdown rings, serve_forever hears it
+        super().__init__(*arguments, **options)
+
+    def serve_forever(self, poll_interval=None):
+        """Until shutdown. The standard loop looks for a shutdown several times a second, day and night;
+        this one sleeps until there is a request, so an idle Leaf never wakes the processor."""
+        self._ended.clear()
+        try:
+            with selectors.DefaultSelector() as selector:
+                selector.register(self, selectors.EVENT_READ)
+                selector.register(self._ear, selectors.EVENT_READ)
+                while True:
+                    ready = {key.fileobj for key, _ in selector.select()}
+                    if self._ear in ready:
+                        self._ear.recv(64)
+                        return
+                    self._handle_request_noblock()
+        finally:
+            self._ended.set()
+
+    def shutdown(self):
+        """Ends serve_forever and waits for that. Not from its own thread."""
+        try:
+            self._bell.send(b'x')
+        except OSError:                    # closed: it has ended already
+            pass
+        self._ended.wait()
+
+    def server_close(self):
+        super().server_close()
+        self._bell.close()
+        self._ear.close()
+
     @classmethod
     def on(cls, sock, handler):
         """A server on a port that launch.head_start has taken already."""
@@ -3102,13 +3145,39 @@ def keep_model_fresh():
         _model_check.wait(6 * 3600)
 
 
+def serve(server):
+    """Answer until shutdown. With an icon in the menu bar the main thread belongs to macOS, and the server gets its own."""
+    if not (MENU_BAR and server.presence):
+        return server.serve_forever()
+    helper = desktop_helper()
+
+    def answer():
+        try:
+            server.serve_forever()
+        finally:
+            helper.end()
+    threading.Thread(target=answer, daemon=True, name='leaf-server').start()
+    # Control-C reaches Python only between two of its own steps, and there are none while macOS waits for a click.
+    # So the signal rings this bell, which ends the server and with it the loop, and interrupts nothing by itself.
+    ear, bell = socket.socketpair()
+    bell.setblocking(False)
+    signal.set_wakeup_fd(bell.fileno())
+    before = signal.signal(signal.SIGINT, lambda *_: None)
+    threading.Thread(target=lambda: ear.recv(1) and server.shutdown(), daemon=True).start()
+    try:
+        return helper.loop()
+    finally:
+        signal.signal(signal.SIGINT, before)
+        signal.set_wakeup_fd(-1)
+
+
 def start_connections(port):
-    """At launch: the tray icon and the hotkey, the start at sign-in, and the browser's link after Leaf has moved."""
+    """At launch: the icon beside the clock and the hotkey, the start at sign-in, and the browser's link after Leaf has moved."""
     try:
         keys = connections.read(DATA_DIR).get('hotkey') or {}
         key = keys.get('key') if keys.get('on') and keys.get('key') in hotkey.KEYS else None
-        if hotkey.AVAILABLE and (key or _stay):
-            run_desktop(key)
+        if hotkey.AVAILABLE and (key or _stay) or MENU_BAR and _stay:
+            run_desktop(key if hotkey.AVAILABLE else None)
         if DATA_DIR == DEFAULT_DATA_DIR:
             browser_link.refresh(DATA_DIR, port)
             keep_login()
@@ -3166,7 +3235,7 @@ def main():
     if not args.no_browser and not _early:
         open_app(url)                  # the port is open; the page waits the moment until it is served
     try:
-        server.serve_forever(poll_interval=0.3)
+        serve(server)
     except KeyboardInterrupt:
         pass
     finally:

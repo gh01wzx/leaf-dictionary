@@ -1062,7 +1062,7 @@ const Reader = (() => {
 
   // ---------------------------------------------------------------- keys, wheel, touch
   function key(event) {
-    if (!isOpen() || anyDialogOpen()) return;
+    if (!isOpen() || anyDialogOpen() || composing(event)) return;
     active = Date.now();
     const mod = event.ctrlKey || event.metaKey, name = event.key;
     if (mod && name.toLowerCase() === 'f') { event.preventDefault(); showDrawer('find'); return; }
@@ -1097,22 +1097,18 @@ const Reader = (() => {
       Promise.resolve(act()).catch(failed);
     } else if (!event.repeat && card.key(event)) { event.preventDefault(); event.stopImmediatePropagation(); }
   }
-  let wheel = 0, wheelAt = 0, turnedAt = 0;
+  let resized = 0, rolls = LeafWheel.create();
   function rolled(event) {
     active = Date.now();
     if (event.ctrlKey) {                         // the letters, not the whole window
       event.preventDefault();
-      if (Date.now() - turnedAt > 90 && event.deltaY) { turnedAt = Date.now(); resize(event.deltaY < 0 ? 1 : -1); }
+      if (Date.now() - resized > 90 && event.deltaY) { resized = Date.now(); resize(event.deltaY < 0 ? 1 : -1); }
       return;
     }
     if (!paged()) return;
     event.preventDefault();
-    const now = Date.now(), delta = Math.abs(event.deltaY) > Math.abs(event.deltaX) ? event.deltaY : event.deltaX;
-    if (now - wheelAt > 180) wheel = 0;          // a new movement
-    wheelAt = now; wheel += delta * (event.deltaMode ? 30 : 1);
-    // One notch of a wheel, or one push on a touchpad, is one page; what the push still sends after it is ignored.
-    if (Math.abs(wheel) < 50 || now - turnedAt < 320) return;
-    turnedAt = now; turn(wheel > 0 ? 1 : -1).catch(failed); wheel = 0;
+    const by = rolls(event, event.timeStamp);
+    if (by) turn(by).catch(failed);
   }
 
   // The right button. A click puts away what is open; held and drawn sideways it turns the page, which follows the hand.

@@ -30,7 +30,7 @@ if ($Test) {
   Write-Step 'Running unit tests'
   Invoke-Native 'Unit tests' { python -m unittest discover -s tests }
   Write-Step 'Running front-end tests'
-  Invoke-Native 'Front-end tests' { node --test tests/test_requests.cjs tests/test_study.cjs tests/test_reading.cjs tests/test_window.cjs }
+  Invoke-Native 'Front-end tests' { node --test tests/test_requests.cjs tests/test_study.cjs tests/test_reading.cjs tests/test_window.cjs tests/test_wheel.cjs }
 }
 
 $exe = Join-Path $taskRoot 'Leaf.exe'

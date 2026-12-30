@@ -55,7 +55,7 @@ if [ "$run_tests" = 1 ]; then
   step 'Running unit tests'
   "$python" -m unittest discover -s tests
   step 'Running front-end tests'
-  node --test tests/test_requests.cjs tests/test_study.cjs tests/test_reading.cjs tests/test_window.cjs
+  node --test tests/test_requests.cjs tests/test_study.cjs tests/test_reading.cjs tests/test_window.cjs tests/test_wheel.cjs
 fi
 
 app="$root/Leaf.app"
